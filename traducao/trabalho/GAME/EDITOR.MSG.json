@@ -1,0 +1,1328 @@
+{
+ "arquivo": "GAME/EDITOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "OPTIONS",
+   "pt": "OPÇÕES"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "CANCEL",
+   "pt": "CANCELAR"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "PRINT",
+   "pt": "IMPRIMIR"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "AGE",
+   "pt": "IDADE"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "SEX",
+   "pt": "SEXO"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "NAME",
+   "pt": "NOME"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "MALE",
+   "pt": "HOMEM"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "FEMALE",
+   "pt": "MULHER"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "PERKS",
+   "pt": "VANTAGENS"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "KARMA",
+   "pt": "KARMA"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "KILLS",
+   "pt": "MORTES"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "SKILL POINTS",
+   "pt": "PONTOS DE PERÍCIA"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Level:",
+   "pt": "Nível:"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Exp:",
+   "pt": "Exp:"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Next Level:",
+   "pt": "Próx. Nível:"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "CHAR POINTS",
+   "pt": "PONTOS"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "SKILLS",
+   "pt": "PERÍCIAS"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You must use all character points",
+   "pt": "Você deve usar todos os pontos de personagem"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "before starting the game!",
+   "pt": "antes de começar o jogo!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Character Points",
+   "pt": "Pontos de Personagem"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Amount of free character points that can be added to one of the basic stats.",
+   "pt": "Quantidade de pontos de personagem livres que podem ser somados a um dos atributos básicos."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Next Level",
+   "pt": "Próximo Nível"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The amount of experience points needed to move up to the next level.",
+   "pt": "A quantidade de pontos de experiência necessária para subir ao próximo nível."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Perks",
+   "pt": "Vantagens"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Karma",
+   "pt": "Karma"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Kills",
+   "pt": "Mortes"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Perks add additional abilities. Every third experience level, you can choose one perk.",
+   "pt": "As vantagens dão habilidades adicionais. A cada três níveis de experiência, você pode escolher uma vantagem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "These are the effects of the choices you make during the game.",
+   "pt": "Estes são os efeitos das escolhas que você faz durante o jogo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "A counter that keeps track of the type and numbers of creatures you have slaughtered, or have seen killed in your presence.",
+   "pt": "Um contador que registra o tipo e o número de criaturas que você abateu, ou que viu serem mortas na sua presença."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Skill Points",
+   "pt": "Pontos de Perícia"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Use free skill points to increase the level of a skill.",
+   "pt": "Use pontos de perícia livres para aumentar o nível de uma perícia."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "At maximum level.",
+   "pt": "No nível máximo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Unable to increment it.",
+   "pt": "Não é possível aumentar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "At minimum level.",
+   "pt": "No nível mínimo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Unable to decrement it.",
+   "pt": "Não é possível diminuir."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No free skill points available.",
+   "pt": "Sem pontos de perícia livres."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Base:",
+   "pt": "Base:"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "TAG SKILLS",
+   "pt": "MARCAR PERÍCIAS"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "OPTIONAL TRAITS",
+   "pt": "TRAÇOS OPCIONAIS"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You already have the maximum of",
+   "pt": "Você já tem o máximo de"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "three tag skills!",
+   "pt": "três perícias marcadas!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You must select all tag skills",
+   "pt": "Você deve marcar todas as perícias"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "before starting the game!",
+   "pt": "antes de começar o jogo!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Tag Skills",
+   "pt": "Perícias Marc."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Tag skills are skills your character specializes in.  Each tag skill gains +20%, and increases twice as fast.  You must pick three tag skills.",
+   "pt": "Perícias marcadas são aquelas em que o seu personagem se especializa.  Cada perícia marcada ganha +20% e aumenta duas vezes mais rápido.  Você deve escolher três perícias marcadas."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Optional Traits",
+   "pt": "Traços Opcionais"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Optional traits describe your character in more detail.  All traits will have positive and negative effects.  You may choose up to two traits during creation.",
+   "pt": "Os traços opcionais descrevem melhor o seu personagem.  Todos os traços têm efeitos positivos e negativos.  Você pode escolher até dois traços na criação."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You already have the maximum of",
+   "pt": "Você já tem o máximo de"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "two traits!",
+   "pt": "dois traços!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Skills",
+   "pt": "Perícias"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Skills are learned knowledge.  Skills increase by experience, or during the course of the game by special events.  The higher the skill level, the better you are at that skill.",
+   "pt": "Perícias são conhecimento aprendido.  Elas aumentam com a experiência, ou ao longo do jogo por eventos especiais.  Quanto maior o nível da perícia, melhor você é nela."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "PICK A PERK",
+   "pt": "ESCOLHA VANTAGEM"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "PICK A NEW TRAIT",
+   "pt": "ESCOLHA UM NOVO TRAÇO"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "LOSE A TRAIT",
+   "pt": "PERCA UM TRAÇO"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "PICK A NEW TAG SKILL",
+   "pt": "ESCOLHA PERÍCIA MARCADA"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "TRAITS",
+   "pt": "TRAÇOS"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "All stats must be between 1 and 10",
+   "pt": "Todos os atributos devem estar entre 1 e 10"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "before starting the game!",
+   "pt": "antes de começar o jogo!"
+  },
+  {
+   "i": 59,
+   "n": 200,
+   "som": "",
+   "en": "V.Bad",
+   "pt": "M.Ruim"
+  },
+  {
+   "i": 60,
+   "n": 201,
+   "som": "",
+   "en": "Bad",
+   "pt": "Ruim"
+  },
+  {
+   "i": 61,
+   "n": 202,
+   "som": "",
+   "en": "Poor",
+   "pt": "Fraco"
+  },
+  {
+   "i": 62,
+   "n": 203,
+   "som": "",
+   "en": "Fair",
+   "pt": "Razoáv"
+  },
+  {
+   "i": 63,
+   "n": 204,
+   "som": "",
+   "en": "Avrg",
+   "pt": "Médio"
+  },
+  {
+   "i": 64,
+   "n": 205,
+   "som": "",
+   "en": "Good",
+   "pt": "Bom"
+  },
+  {
+   "i": 65,
+   "n": 206,
+   "som": "",
+   "en": "V.Good",
+   "pt": "M.Bom"
+  },
+  {
+   "i": 66,
+   "n": 207,
+   "som": "",
+   "en": "Great",
+   "pt": "Ótimo"
+  },
+  {
+   "i": 67,
+   "n": 208,
+   "som": "",
+   "en": "Exclnt",
+   "pt": "Excel"
+  },
+  {
+   "i": 68,
+   "n": 209,
+   "som": "",
+   "en": "Heroic",
+   "pt": "Heroico"
+  },
+  {
+   "i": 69,
+   "n": 300,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 70,
+   "n": 301,
+   "som": "",
+   "en": "Action Points ",
+   "pt": "Pontos de Ação "
+  },
+  {
+   "i": 71,
+   "n": 302,
+   "som": "",
+   "en": "Armor Class",
+   "pt": "Cl. de Armadura"
+  },
+  {
+   "i": 72,
+   "n": 303,
+   "som": "",
+   "en": "Unarmed Damage",
+   "pt": "Dano Desarmado"
+  },
+  {
+   "i": 73,
+   "n": 304,
+   "som": "",
+   "en": "Melee Damage",
+   "pt": "Dano Corpo a Corpo"
+  },
+  {
+   "i": 74,
+   "n": 305,
+   "som": "",
+   "en": "Damage Res.  ",
+   "pt": "Res. a Dano  "
+  },
+  {
+   "i": 75,
+   "n": 306,
+   "som": "",
+   "en": "Poison Res.   ",
+   "pt": "Res. a Veneno   "
+  },
+  {
+   "i": 76,
+   "n": 307,
+   "som": "",
+   "en": "Radiation Res.",
+   "pt": "Res. à Radiação"
+  },
+  {
+   "i": 77,
+   "n": 308,
+   "som": "",
+   "en": "Sequence",
+   "pt": "Sequência"
+  },
+  {
+   "i": 78,
+   "n": 309,
+   "som": "",
+   "en": "Healing Rate",
+   "pt": "Taxa de Cura"
+  },
+  {
+   "i": 79,
+   "n": 310,
+   "som": "",
+   "en": "Critical Chance",
+   "pt": "Chance Acerto Crítico"
+  },
+  {
+   "i": 80,
+   "n": 311,
+   "som": "",
+   "en": "Carry Weight",
+   "pt": "Cap. de Carga"
+  },
+  {
+   "i": 81,
+   "n": 312,
+   "som": "",
+   "en": "Poisoned",
+   "pt": "Envenenado"
+  },
+  {
+   "i": 82,
+   "n": 313,
+   "som": "",
+   "en": "Radiated",
+   "pt": "Radioativo"
+  },
+  {
+   "i": 83,
+   "n": 314,
+   "som": "",
+   "en": "Eye Damage",
+   "pt": "Dano nos Olhos"
+  },
+  {
+   "i": 84,
+   "n": 315,
+   "som": "",
+   "en": "Crippled Right Arm",
+   "pt": "Braço Dir. Inutilizado"
+  },
+  {
+   "i": 85,
+   "n": 316,
+   "som": "",
+   "en": "Crippled Left Arm",
+   "pt": "Braço Esq. Inutilizado"
+  },
+  {
+   "i": 86,
+   "n": 317,
+   "som": "",
+   "en": "Crippled Right Leg",
+   "pt": "Perna Dir. Inutilizada"
+  },
+  {
+   "i": 87,
+   "n": 318,
+   "som": "",
+   "en": "Crippled Left Leg",
+   "pt": "Perna Esq. Inutilizada"
+  },
+  {
+   "i": 88,
+   "n": 400,
+   "som": "",
+   "en": "Your character has been poisoned.  Poison will do damage over a period of time, until cured or it passes from your system.",
+   "pt": "O seu personagem foi envenenado.  O veneno causa dano ao longo do tempo, até ser curado ou sair do seu organismo."
+  },
+  {
+   "i": 89,
+   "n": 401,
+   "som": "",
+   "en": "Your character is suffering from a significant amount of Radiation poisoning.  The more radiation damage, the more deadly the effect.",
+   "pt": "O seu personagem sofre de um grau significativo de envenenamento por radiação.  Quanto maior o dano da radiação, mais letal o efeito."
+  },
+  {
+   "i": 90,
+   "n": 402,
+   "som": "",
+   "en": "This means your character has been seriously hit in one or both of your eyes.  This affects your Perception.",
+   "pt": "Isso significa que o seu personagem foi gravemente atingido em um ou nos dois olhos.  Isso afeta a sua Percepção."
+  },
+  {
+   "i": 91,
+   "n": 403,
+   "som": "",
+   "en": "The right arm has been severely hurt, and cannot function well.  If one arm has been crippled, you cannot use two-handed weapons.  If both arms have been crippled, you cannot attack with weapons.",
+   "pt": "O braço direito foi gravemente ferido e não funciona bem.  Se um braço está inutilizado, você não pode usar armas de duas mãos.  Se os dois braços estão inutilizados, você não pode atacar com armas."
+  },
+  {
+   "i": 92,
+   "n": 404,
+   "som": "",
+   "en": "Your character's left arm has been severely hurt, and cannot function well.  If one arm has been crippled, you cannot use two-handed weapons.  If both arms have been crippled, you cannot attack with weapons.",
+   "pt": "O braço esquerdo do seu personagem foi gravemente ferido e não funciona bem.  Se um braço está inutilizado, você não pode usar armas de duas mãos.  Se os dois braços estão inutilizados, você não pode atacar com armas."
+  },
+  {
+   "i": 93,
+   "n": 405,
+   "som": "",
+   "en": "Your character has a crippled right leg.",
+   "pt": "O seu personagem está com a perna direita inutilizada."
+  },
+  {
+   "i": 94,
+   "n": 406,
+   "som": "",
+   "en": "Your character has a crippled left leg.",
+   "pt": "O seu personagem está com a perna esquerda inutilizada."
+  },
+  {
+   "i": 95,
+   "n": 500,
+   "som": "",
+   "en": "January",
+   "pt": "Janeiro"
+  },
+  {
+   "i": 96,
+   "n": 501,
+   "som": "",
+   "en": "February",
+   "pt": "Fevereiro"
+  },
+  {
+   "i": 97,
+   "n": 502,
+   "som": "",
+   "en": "March",
+   "pt": "Março"
+  },
+  {
+   "i": 98,
+   "n": 503,
+   "som": "",
+   "en": "April",
+   "pt": "Abril"
+  },
+  {
+   "i": 99,
+   "n": 504,
+   "som": "",
+   "en": "May",
+   "pt": "Maio"
+  },
+  {
+   "i": 100,
+   "n": 505,
+   "som": "",
+   "en": "June",
+   "pt": "Junho"
+  },
+  {
+   "i": 101,
+   "n": 506,
+   "som": "",
+   "en": "July",
+   "pt": "Julho"
+  },
+  {
+   "i": 102,
+   "n": 507,
+   "som": "",
+   "en": "August",
+   "pt": "Agosto"
+  },
+  {
+   "i": 103,
+   "n": 508,
+   "som": "",
+   "en": "September",
+   "pt": "Setembro"
+  },
+  {
+   "i": 104,
+   "n": 509,
+   "som": "",
+   "en": "October",
+   "pt": "Outubro"
+  },
+  {
+   "i": 105,
+   "n": 510,
+   "som": "",
+   "en": "November",
+   "pt": "Novembro"
+  },
+  {
+   "i": 106,
+   "n": 511,
+   "som": "",
+   "en": "December",
+   "pt": "Dezembro"
+  },
+  {
+   "i": 107,
+   "n": 600,
+   "som": "",
+   "en": "SAVE",
+   "pt": "SALVAR"
+  },
+  {
+   "i": 108,
+   "n": 601,
+   "som": "",
+   "en": "LOAD",
+   "pt": "CARREGAR"
+  },
+  {
+   "i": 109,
+   "n": 602,
+   "som": "",
+   "en": "PRINT TO FILE",
+   "pt": "IMPRIMIR EM ARQUIVO"
+  },
+  {
+   "i": 110,
+   "n": 603,
+   "som": "",
+   "en": "ERASE",
+   "pt": "APAGAR"
+  },
+  {
+   "i": 111,
+   "n": 604,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 112,
+   "n": 605,
+   "som": "",
+   "en": "Are you sure you want to erase",
+   "pt": "Tem certeza de que quer apagar"
+  },
+  {
+   "i": 113,
+   "n": 606,
+   "som": "",
+   "en": "the current character?",
+   "pt": "o personagem atual?"
+  },
+  {
+   "i": 114,
+   "n": 607,
+   "som": "",
+   "en": " was successfully saved.",
+   "pt": " foi salvo com sucesso."
+  },
+  {
+   "i": 115,
+   "n": 608,
+   "som": "",
+   "en": " was successfully loaded.",
+   "pt": " foi carregado com sucesso."
+  },
+  {
+   "i": 116,
+   "n": 609,
+   "som": "",
+   "en": "already exists.",
+   "pt": "já existe."
+  },
+  {
+   "i": 117,
+   "n": 610,
+   "som": "",
+   "en": "Do you wish to overwrite?",
+   "pt": "Deseja sobrescrever?"
+  },
+  {
+   "i": 118,
+   "n": 611,
+   "som": "",
+   "en": "Error saving ",
+   "pt": "Erro ao salvar "
+  },
+  {
+   "i": 119,
+   "n": 612,
+   "som": "",
+   "en": "Error loading ",
+   "pt": "Erro ao carregar "
+  },
+  {
+   "i": 120,
+   "n": 613,
+   "som": "",
+   "en": "Character file invalid.",
+   "pt": "Arquivo de personagem inválido."
+  },
+  {
+   "i": 121,
+   "n": 614,
+   "som": "",
+   "en": "Character data invalid.",
+   "pt": "Dados do personagem inválidos."
+  },
+  {
+   "i": 122,
+   "n": 615,
+   "som": "",
+   "en": "Error reading file list!",
+   "pt": "Erro ao ler a lista de arquivos!"
+  },
+  {
+   "i": 123,
+   "n": 616,
+   "som": "",
+   "en": "PRINT",
+   "pt": "IMPRIMIR"
+  },
+  {
+   "i": 124,
+   "n": 617,
+   "som": "",
+   "en": "PLAYER",
+   "pt": "JOGADOR"
+  },
+  {
+   "i": 125,
+   "n": 618,
+   "som": "",
+   "en": "BLANK.GCD",
+   "pt": "BLANK.GCD"
+  },
+  {
+   "i": 126,
+   "n": 620,
+   "som": "",
+   "en": "FALLOUT",
+   "pt": "FALLOUT"
+  },
+  {
+   "i": 127,
+   "n": 621,
+   "som": "",
+   "en": "VAULT-13 PERSONNEL RECORD",
+   "pt": "FICHA DE PESSOAL DO REFÚGIO 13"
+  },
+  {
+   "i": 128,
+   "n": 622,
+   "som": "",
+   "en": "hours",
+   "pt": "horas"
+  },
+  {
+   "i": 129,
+   "n": 623,
+   "som": "",
+   "en": " ::: Statistics :::",
+   "pt": " ::: Atributos ::: "
+  },
+  {
+   "i": 130,
+   "n": 624,
+   "som": "",
+   "en": "       Strength:",
+   "pt": "          Força:"
+  },
+  {
+   "i": 131,
+   "n": 625,
+   "som": "",
+   "en": "        Hit Points:",
+   "pt": "      Pts. de Vida:"
+  },
+  {
+   "i": 132,
+   "n": 626,
+   "som": "",
+   "en": "        Sequence:",
+   "pt": "       Sequência:"
+  },
+  {
+   "i": 133,
+   "n": 627,
+   "som": "",
+   "en": "     Perception:",
+   "pt": "      Percepção:"
+  },
+  {
+   "i": 134,
+   "n": 628,
+   "som": "",
+   "en": "       Armor Class:",
+   "pt": "      Cl. Armadura:"
+  },
+  {
+   "i": 135,
+   "n": 629,
+   "som": "",
+   "en": "        Healing Rate:",
+   "pt": "        Taxa de Cura:"
+  },
+  {
+   "i": 136,
+   "n": 630,
+   "som": "",
+   "en": "      Endurance:",
+   "pt": "    Resistência:"
+  },
+  {
+   "i": 137,
+   "n": 631,
+   "som": "",
+   "en": "     Action Points:",
+   "pt": "      Pts. de Ação:"
+  },
+  {
+   "i": 138,
+   "n": 632,
+   "som": "",
+   "en": "      Critical Chance:",
+   "pt": "     Chance Ac. Crít.:"
+  },
+  {
+   "i": 139,
+   "n": 633,
+   "som": "",
+   "en": "       Charisma:",
+   "pt": "        Carisma:"
+  },
+  {
+   "i": 140,
+   "n": 634,
+   "som": "",
+   "en": "      Melee Damage:",
+   "pt": "      Dano C. a C.:"
+  },
+  {
+   "i": 141,
+   "n": 635,
+   "som": "",
+   "en": "         Carry Weight:",
+   "pt": "        Cap. de Carga:"
+  },
+  {
+   "i": 142,
+   "n": 636,
+   "som": "",
+   "en": "   Intelligence:",
+   "pt": "   Inteligência:"
+  },
+  {
+   "i": 143,
+   "n": 637,
+   "som": "",
+   "en": "       Damage Res.:",
+   "pt": "       Res. a Dano:"
+  },
+  {
+   "i": 144,
+   "n": 638,
+   "som": "",
+   "en": "        Agility:",
+   "pt": "      Agilidade:"
+  },
+  {
+   "i": 145,
+   "n": 639,
+   "som": "",
+   "en": "    Radiation Res.:",
+   "pt": "   Res. à Radiação:"
+  },
+  {
+   "i": 146,
+   "n": 640,
+   "som": "",
+   "en": "           Luck:",
+   "pt": "          Sorte:"
+  },
+  {
+   "i": 147,
+   "n": 641,
+   "som": "",
+   "en": "       Poison Res.:",
+   "pt": "       Res. Veneno:"
+  },
+  {
+   "i": 148,
+   "n": 642,
+   "som": "",
+   "en": "  Name:",
+   "pt": "  Nome:"
+  },
+  {
+   "i": 149,
+   "n": 643,
+   "som": "",
+   "en": "Age:",
+   "pt": "Idade:"
+  },
+  {
+   "i": 150,
+   "n": 644,
+   "som": "",
+   "en": "               Gender:",
+   "pt": "                 Sexo:"
+  },
+  {
+   "i": 151,
+   "n": 645,
+   "som": "",
+   "en": "Male",
+   "pt": "Homem"
+  },
+  {
+   "i": 152,
+   "n": 646,
+   "som": "",
+   "en": "Female",
+   "pt": "Mulher"
+  },
+  {
+   "i": 153,
+   "n": 647,
+   "som": "",
+   "en": " Level:",
+   "pt": " Nível:"
+  },
+  {
+   "i": 154,
+   "n": 648,
+   "som": "",
+   "en": "                Exp:",
+   "pt": "                Exp:"
+  },
+  {
+   "i": 155,
+   "n": 649,
+   "som": "",
+   "en": "Next Level:",
+   "pt": " Próx. Nv.:"
+  },
+  {
+   "i": 156,
+   "n": 650,
+   "som": "",
+   "en": " ::: Traits :::           ::: Perks :::           ::: Karma :::",
+   "pt": " ::: Traços :::           ::: Vantagens :::       ::: Karma :::"
+  },
+  {
+   "i": 157,
+   "n": 651,
+   "som": "",
+   "en": " ::: Skills :::                ::: Kills :::",
+   "pt": " ::: Perícias :::             ::: Mortes :::"
+  },
+  {
+   "i": 158,
+   "n": 652,
+   "som": "",
+   "en": " ::: Inventory :::",
+   "pt": "::: Inventário :::"
+  },
+  {
+   "i": 159,
+   "n": 653,
+   "som": "",
+   "en": "                                      Total Weight:",
+   "pt": "                                        Peso Total:"
+  },
+  {
+   "i": 160,
+   "n": 1000,
+   "som": "",
+   "en": "Reputation (General) ",
+   "pt": "Reputação (Geral) "
+  },
+  {
+   "i": 161,
+   "n": 1001,
+   "som": "",
+   "en": "Berserker",
+   "pt": "Berserker"
+  },
+  {
+   "i": 162,
+   "n": 1002,
+   "som": "",
+   "en": "Champion",
+   "pt": "Campeão"
+  },
+  {
+   "i": 163,
+   "n": 1003,
+   "som": "",
+   "en": "Childkiller",
+   "pt": "Mata-Crianças"
+  },
+  {
+   "i": 164,
+   "n": 1004,
+   "som": "",
+   "en": "Nuka Cola Craving",
+   "pt": "Vício em Nuka-Cola"
+  },
+  {
+   "i": 165,
+   "n": 1005,
+   "som": "",
+   "en": "Buffout Craving",
+   "pt": "Vício em Anabol"
+  },
+  {
+   "i": 166,
+   "n": 1006,
+   "som": "",
+   "en": "Mentats Craving",
+   "pt": "Vício em Mentats"
+  },
+  {
+   "i": 167,
+   "n": 1007,
+   "som": "",
+   "en": "Psycho Craving",
+   "pt": "Vício em Psycho"
+  },
+  {
+   "i": 168,
+   "n": 1008,
+   "som": "",
+   "en": "RadAway Craving",
+   "pt": "Vício em RadAway"
+  },
+  {
+   "i": 169,
+   "n": 1009,
+   "som": "",
+   "en": "Alcohol Craving",
+   "pt": "Vício em Álcool"
+  },
+  {
+   "i": 170,
+   "n": 1100,
+   "som": "",
+   "en": "This is a ranged stat that represents your general reputation. The higher the number, the better known and respected you are. If your rep is negative, you are hated by some for your evil actions.",
+   "pt": "Este é um valor em escala que representa a sua reputação geral. Quanto maior o número, mais conhecido e respeitado você é. Se a sua reputação for negativa, alguns odeiam você por suas ações malignas."
+  },
+  {
+   "i": 171,
+   "n": 1101,
+   "som": "",
+   "en": "You have killed a large number of people. This is generally not a good thing to get known for. People from the wrong side of the track will like you a little more, however.",
+   "pt": "Você matou um grande número de pessoas. Em geral, isso não é uma boa fama. Gente do lado errado da cidade, porém, vai gostar um pouco mais de você."
+  },
+  {
+   "i": 172,
+   "n": 1102,
+   "som": "",
+   "en": "Your actions have revealed you to be a champion of the people. You war against evil and villainy is widely known. Honorable people will respect you better.",
+   "pt": "Suas ações revelaram você como um campeão do povo. Sua guerra contra o mal e a vilania é conhecida por todos. Pessoas honradas vão respeitar você mais."
+  },
+  {
+   "i": 173,
+   "n": 1103,
+   "som": "",
+   "en": "You have killed children, the youth of the wasteland. This is considered to be a really bad thing. You evil, evil person.",
+   "pt": "Você matou crianças, a juventude dos Ermos. Isso é considerado algo realmente péssimo. Que pessoa cruel, cruel."
+  },
+  {
+   "i": 174,
+   "n": 1104,
+   "som": "",
+   "en": "You thoroughly enjoy Nuka-Cola, the cola of the post-nuclear world.",
+   "pt": "Você aprecia de verdade a Nuka-Cola, a cola do mundo pós-nuclear."
+  },
+  {
+   "i": 175,
+   "n": 1105,
+   "som": "",
+   "en": "You crave the chem Buffout. You must take this chem on an ongoing basis or suffer the effects of downtime.",
+   "pt": "Você deseja o Narco Anabol. Precisa tomá-lo continuamente ou sofrer os efeitos da abstinência."
+  },
+  {
+   "i": 176,
+   "n": 1106,
+   "som": "",
+   "en": "You are suffering from Mentat craving. You must take this particular chem or suffer downtime.",
+   "pt": "Você sofre de desejo por Mentats. Precisa tomar esse Narco ou sofrer a abstinência."
+  },
+  {
+   "i": 177,
+   "n": 1107,
+   "som": "",
+   "en": "You have a chem craving. If you do not take Psycho on a regular schedule, you will suffer. If you do, others will suffer.",
+   "pt": "Você tem desejo por um Narco. Se não tomar Psycho com regularidade, você vai sofrer. Se tomar, os outros vão sofrer."
+  },
+  {
+   "i": 178,
+   "n": 1108,
+   "som": "",
+   "en": "Your body craves Radaway. While not life threatening, you must take it regularly.",
+   "pt": "O seu corpo deseja RadAway. Embora não ameace a vida, você precisa tomá-lo com regularidade."
+  },
+  {
+   "i": 179,
+   "n": 1109,
+   "som": "",
+   "en": "You have a problem with alcohol. Actually, you have many problems with your drinking habits.",
+   "pt": "Você tem um problema com álcool. Na verdade, você tem vários problemas com o seu jeito de beber."
+  },
+  {
+   "i": 180,
+   "n": 1110,
+   "som": "",
+   "en": "TEMPORARY - What is this?",
+   "pt": "TEMPORÁRIO - O que é isto?"
+  },
+  {
+   "i": 181,
+   "n": 5000,
+   "som": "",
+   "en": "Sorry, you can only print your",
+   "pt": "Desculpe, só é possível imprimir o seu"
+  },
+  {
+   "i": 182,
+   "n": 5001,
+   "som": "",
+   "en": "character in the full version.",
+   "pt": "personagem na versão completa."
+  },
+  {
+   "i": 183,
+   "n": 5002,
+   "som": "",
+   "en": "Sorry, you can only save your",
+   "pt": "Desculpe, só é possível salvar o seu"
+  },
+  {
+   "i": 184,
+   "n": 5003,
+   "som": "",
+   "en": "character in the full version.",
+   "pt": "personagem na versão completa."
+  },
+  {
+   "i": 185,
+   "n": 5004,
+   "som": "",
+   "en": "Sorry, you can only load a saved",
+   "pt": "Desculpe, só é possível carregar um"
+  },
+  {
+   "i": 186,
+   "n": 5005,
+   "som": "",
+   "en": "character in the full version.",
+   "pt": "personagem salvo na versão completa."
+  },
+  {
+   "i": 187,
+   "n": 5006,
+   "som": "",
+   "en": "CHEAT MODE",
+   "pt": "MODO TRAPAÇA"
+  },
+  {
+   "i": 188,
+   "n": 5007,
+   "som": "",
+   "en": "Not available in demo.",
+   "pt": "Indisponível na demo."
+  }
+ ]
+}

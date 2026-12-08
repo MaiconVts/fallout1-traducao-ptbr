@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/MBVATS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "off",
+   "pt": "desligado"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This is where you would be considered dead.",
+   "pt": "Aqui é onde a sua morte seria declarada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "off",
+   "pt": "desligado"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "on",
+   "pt": "ligado"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "off",
+   "pt": "desligado"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "This is where you would be considered dead.",
+   "pt": "Aqui é onde a sua morte seria declarada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This is where you would be considered dead.",
+   "pt": "Aqui é onde a sua morte seria declarada."
+  }
+ ]
+}

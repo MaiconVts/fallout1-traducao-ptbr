@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FIELDGEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Your attempt to re-wire the field emitter fails.",
+   "pt": "A sua tentativa de refazer a fiação do emissor de campo falha."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You turn off the field emitter.",
+   "pt": "Você desliga o emissor de campo."
+  }
+ ]
+}

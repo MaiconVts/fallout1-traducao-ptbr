@@ -1,0 +1,355 @@
+{
+ "arquivo": "GAME/WORLDMAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 200,
+   "som": "",
+   "en": "Cavern Entrance",
+   "pt": "Entrada da Caverna"
+  },
+  {
+   "i": 1,
+   "n": 201,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 2,
+   "n": 202,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 3,
+   "n": 203,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 4,
+   "n": 210,
+   "som": "",
+   "en": "Desert Entrance",
+   "pt": "Entrada do Deserto"
+  },
+  {
+   "i": 5,
+   "n": 211,
+   "som": "",
+   "en": "Caverns/Entrance",
+   "pt": "Cavernas/Entrada"
+  },
+  {
+   "i": 6,
+   "n": 212,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 7,
+   "n": 213,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 8,
+   "n": 220,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 9,
+   "n": 221,
+   "som": "",
+   "en": "Garden",
+   "pt": "Hortas"
+  },
+  {
+   "i": 10,
+   "n": 222,
+   "som": "",
+   "en": "Brahmin Pen",
+   "pt": "Curral de Brahmin"
+  },
+  {
+   "i": 11,
+   "n": 230,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 12,
+   "n": 231,
+   "som": "",
+   "en": "Crash House",
+   "pt": "Crash House"
+  },
+  {
+   "i": 13,
+   "n": 232,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 14,
+   "n": 240,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 15,
+   "n": 250,
+   "som": "",
+   "en": "Hotel",
+   "pt": "Hotel"
+  },
+  {
+   "i": 16,
+   "n": 251,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 17,
+   "n": 252,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 18,
+   "n": 260,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 19,
+   "n": 261,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 20,
+   "n": 262,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 21,
+   "n": 263,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 22,
+   "n": 264,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 23,
+   "n": 265,
+   "som": "",
+   "en": "Cave",
+   "pt": "Caverna"
+  },
+  {
+   "i": 24,
+   "n": 270,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 25,
+   "n": 271,
+   "som": "",
+   "en": "Level 1",
+   "pt": "Nível 1"
+  },
+  {
+   "i": 26,
+   "n": 272,
+   "som": "",
+   "en": "Level 2",
+   "pt": "Nível 2"
+  },
+  {
+   "i": 27,
+   "n": 273,
+   "som": "",
+   "en": "Level 3",
+   "pt": "Nível 3"
+  },
+  {
+   "i": 28,
+   "n": 274,
+   "som": "",
+   "en": "Level 4",
+   "pt": "Nível 4"
+  },
+  {
+   "i": 29,
+   "n": 280,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 30,
+   "n": 281,
+   "som": "",
+   "en": "Stronghold Level 1",
+   "pt": "Fortaleza Nível 1"
+  },
+  {
+   "i": 31,
+   "n": 282,
+   "som": "",
+   "en": "Stronghold Level 2",
+   "pt": "Fortaleza Nível 2"
+  },
+  {
+   "i": 32,
+   "n": 283,
+   "som": "",
+   "en": "Vats Level 1",
+   "pt": "Tanques Nível 1"
+  },
+  {
+   "i": 33,
+   "n": 284,
+   "som": "",
+   "en": "Vats Level 2",
+   "pt": "Tanques Nível 2"
+  },
+  {
+   "i": 34,
+   "n": 290,
+   "som": "",
+   "en": "Crater",
+   "pt": "Cratera"
+  },
+  {
+   "i": 35,
+   "n": 291,
+   "som": "",
+   "en": "Level 1",
+   "pt": "Nível 1"
+  },
+  {
+   "i": 36,
+   "n": 300,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 37,
+   "n": 301,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 38,
+   "n": 302,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 39,
+   "n": 303,
+   "som": "",
+   "en": "Fortress",
+   "pt": "Fortaleza"
+  },
+  {
+   "i": 40,
+   "n": 304,
+   "som": "",
+   "en": "Warehouse",
+   "pt": "Armazém"
+  },
+  {
+   "i": 41,
+   "n": 310,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 42,
+   "n": 311,
+   "som": "",
+   "en": "Interior",
+   "pt": "Interior"
+  },
+  {
+   "i": 43,
+   "n": 500,
+   "som": "",
+   "en": "You gained 10,000 experience points!",
+   "pt": "Você ganhou 10.000 pontos de experiência!"
+  },
+  {
+   "i": 44,
+   "n": 501,
+   "som": "",
+   "en": "Ruins",
+   "pt": "Ruínas"
+  },
+  {
+   "i": 45,
+   "n": 1000,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 46,
+   "n": 1001,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 47,
+   "n": 1002,
+   "som": "",
+   "en": "City",
+   "pt": "Cidade"
+  },
+  {
+   "i": 48,
+   "n": 1003,
+   "som": "",
+   "en": "Coast",
+   "pt": "Costa"
+  },
+  {
+   "i": 49,
+   "n": 1004,
+   "som": "",
+   "en": "Unknown",
+   "pt": "Desconhecido"
+  }
+ ]
+}

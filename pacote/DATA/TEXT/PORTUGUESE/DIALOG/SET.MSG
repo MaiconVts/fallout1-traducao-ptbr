@@ -1,0 +1,274 @@
+{100}{}{Você vê Set, o líder de Necropolis.}
+{101}{Set00}{É bom você ter um motivo matador para ficar na minha sombra. "Próximo do cardápio" te lembra alguma coisa... normie?}
+{102}{}{Matador, sem dúvida. Pelo visto encontrei o chefe, hã, o cara.}
+{103}{}{Nossa, o que houve com o seu rosto?}
+{104}{}{Uau, você é bem esperto para um necrótico.}
+{105}{}{Nada disso?}
+{106}{Set01}{Hora simples. Eu sou Set. Eu mando. Entendeu?}
+{107}{}{Segundo as minhas informações, você é só um lacaio de segunda categoria.}
+{108}{}{Entendi.}
+{109}{}{Mais alguma coisa que eu deva saber?}
+{110}{Set01a}{Bom.}
+{111}{}{O que posso fazer por você?}
+{112}{Set02}{O que é isso? Puxa-saco? Escute, andarilho, eu não faço negócio com normies, então bajulação não vai te dar lugar na mesa principal.}
+{113}{}{A fumaça vai sair por um monte de buracos quando eu terminar.}
+{114}{}{Minhas desculpas. Eu queria causar uma boa impressão.}
+{115}{}{Não quis dizer nada com isso.}
+{116}{Set03}{[Gemido] Vou te comer inteiro e cantar aquela musiquinha da "Barriga Feliz". Eu tenho uma barriga feliz...}
+{117}{Set04}{Hora da verdade, lixo? Vou adorar te espremer.}
+{118}{}{O que estiver no seu coldre é melhor ser maior que a sua boca... Coisa que duvido.}
+{119}{}{Esprema isto...}
+{120}{}{Nada disso?}
+{121}{Set05}{Bem. Vejo algum potencial aqui... hehe... Tenho companheiros de brincadeira para você, meu brilhante normie. Castigue os mutantes do galpão de água por mim. É, é, dá para fazer... sim?}
+{122}{}{Hã, tá bom.}
+{123}{}{Nada disso.}
+{124}{Set06}{Excelente. Dê aos mutantes a última lição e depois volte caminhando... Hmm. Se eu mandar os meus necróticos ficarem longe de você, os mutantes podem ouvir e saber. Então olha só, é hora do favor. Eu fico quieto. Entendeu?}
+{125}{}{Entendi.}
+{126}{}{E os necróticos?}
+{127}{}{Hã, tá bom!}
+{128}{}{Hã?}
+{129}{Set07}{Evite os meus necróticos, se você gosta da sua pele no lugar. Os meus que não conseguirem parar um normie merecem o último descanso. Vá como puder.}
+{130}{Set08}{Você está comendo o meu tempo! Deixe de existir, de um jeito ou de outro!}
+{131}{Set09}{Você não faz ideia de quem é a sombra que está pisando.}
+{132}{}{Um lacaio de segunda categoria. Conheço o seu chefe. Ele não está contente.}
+{133}{}{Nem você.}
+{134}{}{Desculpe, tenho um senso de humor esquisito.}
+{135}{Set10}{Você anda para ele? É o espião dele, certo? Veio para me esfolar? Ah, eu juro, você também vai virar lápide.}
+{136}{}{Opa, não entenda errado. Eu não sou dele. Vim ajudar.}
+{137}{}{Tente, cara de espaguete.}
+{138}{Set10a}{Não pareceu.}
+{139}{}{Entendo. Ele é um problema meu também. Fale comigo.}
+{140}{Set11}{Necropolis era minha. Não era grande coisa, mas era um lugar decente para a minha gente. Aí o Mestre apareceu. Ele podia ter me destruído, mas foi mais fácil para ele só deixar uns mutantes por aqui para ficar de olho.}
+{141}{}{O que eu posso fazer, e o que você vai fazer por mim?}
+{142}{}{Parece grande demais para mim. Estou fora.}
+{143}{Set12}{Os mutantes do galpão de água precisam de um cochilo na terra. Faz a minha sombra crescer. Você os corta e as recompensas correm para você. Informação também.}
+{144}{}{Feito.}
+{145}{}{É muito trabalho. A gente se vê por aí.}
+{146}{Set13}{Quer emprego, andarilho? Me mostre que sabe brigar. Derrube os mutantes do galpão de água. Dê a eles uma hora ruim e você está dentro.}
+{147}{}{Pode deixar.}
+{148}{}{De jeito nenhum, cara de espaguete.}
+{149}{Set14}{Não. Mais perguntas?}
+{150}{}{Ahhh, acho que não. O que posso fazer por você?}
+{151}{}{É. Tem dificuldade de usar fio dental?}
+{152}{Set15}{Tão engraçado que o meu rosto dói. Tente de novo e os meus Elites vão te espremer. Entendeu?}
+{153}{}{Entendi.}
+{154}{}{Ainda não estou muito claro...}
+{155}{}{O seu rosto dói mesmo.}
+{156}{Set16}{Meu nome é Set. O seu é Dor-no-Mundo. Aceite um acordo e eu troco o seu apelido. Está ouvindo?}
+{157}{}{Claro. Melhor que sangrar no seu chão.}
+{158}{}{Nada disso. Mande os capangas.}
+{159}{}{Aham.}
+{160}{}{Nada disso!}
+{161}{Set17}{Marche até o galpão de água, deixe os mutantes de cochilo na terra. Faça isso e você continua andarilho. Não faça e você descansa.}
+{162}{}{Parece que esses caras te assustam um pouco. Quer falar sobre isso?}
+{163}{}{Por mim, tudo bem. Fechado.}
+{164}{}{Você tem cara engraçada, e fala engraçado.}
+{165}{Set18}{Muito bem. Você ganhou o meu olhar, andarilho. Siga Garret para receber a sua recompensa. Agora. Estou ocupado.}
+{166}{}{Tá bom. Valeu.}
+{167}{}{É isso! Valeu, agora some daqui?}
+{168}{}{Mãe?}
+{169}{Set19}{Olhe antes de chiar. Você vai gostar. Seria uma pena me irritar, agora... que estou feliz.}
+{170}{}{Peço desculpas pelo meu rompante, mas estou com uma certa preocupação aqui.}
+{171}{}{Desculpe, sem problema.}
+{172}{}{Ei, eu não vou me contentar com sobras.}
+{173}{Set20}{[Gemido] É, é. Siga Garret, e mostre os seus dentes brancos também. E não se preocupe, eu cumpro a palavra. O Mestre manda no jogo.}
+{174}{}{O Mestre?}
+{175}{}{Tá, valeu.}
+{176}{Set21}{Se você não cuida das costas, vai usar a faca dele, e ele vai usar a sua pele. Os mutantes dele sombreiam os Ermos, principalmente ao sul daqui.}
+{177}{}{Se o Mestre é tão forte, quem pode desafiá-lo?}
+{178}{}{Ele não me assusta.}
+{179}{Set21a}{Deveria.}
+{180}{Set22}{Prole da Catedral, os cidadãos do Hub, até nós, necróticos. Ninguém consegue empurrar a sombra dele agora. Mas a nossa luz vai brilhar mais da próxima vez. Ho-ho, sim.}
+{181}{}{Boa sorte.}
+{182}{Set23}{Siga Garret e vá embora.}
+{183}{}{Certo.}
+{184}{}{Vá se danar.}
+{185}{Set24}{Você pode ser sobra. Vá embora agora, sem a sua recompensa, ou esta noite você vai para a mesa.}
+{186}{}{Se é assim que você quer.}
+{187}{}{Vá se danar.}
+{188}{Set25}{Nenhuma palavra chegou ao meu ouvido sobre os mutantes do galpão de água terem parado de respirar. É importante para os meus planos. Diga que é um problema enterrado.}
+{189}{}{Ah, sim. Nada demais, já cuidei de tudo. Confie em mim.}
+{190}{}{Não, ainda estou trabalhando nisso.}
+{191}{}{Nada disso.}
+{192}{Set26}{Ahhh, satisfatório. Siga Garret até a sua recompensa.}
+{193}{Set27}{Você rouba o meu tempo com as suas mentiras. Saia da minha sombra antes que... morra. Morra! Simplesmente morra!}
+{194}{Set28}{Ande agora. Resolva os mutantes e depois volte. Não antes.}
+{195}{Set29}{Pego pelos meus, hein? Eu te dei a real sobre eles. Agora você paga. Sem fiado.}
+{196}{Set30}{Eu sou Set. Por que você pisa na minha sombra?}
+{197}{}{Eu sou o portador da morte. Caia de joelhos e implore por misericórdia.}
+{198}{}{Eu sou o portador da morte. Caia de joelhos e implore por misericórdia... Ou me dê um sanduíche, estou com bastante fome.}
+{199}{}{Vim ver o chefe. É você?}
+{200}{}{Nossa, que caso sério de acne!}
+{201}{}{Hã, sei lá.}
+{202}{Set31}{Normies. Se você tivesse me causado tremores, os meus portões estariam tão abertos assim?}
+{203}{}{Eu matei necróticos. Matei mutantes. Matei coisas que você nem imagina. Ninguém fica no meu caminho.}
+{204}{}{Que tal uma plástica no rosto... Vai ficar bonito na minha parede.}
+{205}{Set32}{Você derrubou os do galpão de água. Acho isso satisfatório. Por isso, vou dar palavras. Depois seguimos em direções opostas.}
+{206}{}{Por que não "seguimos em direções opostas" agora?}
+{207}{}{Por mim, tudo bem.}
+{208}{Set33}{Um aviso. O Sul faz cachorro grande choramingar e esconder o rabo. Se ideias dançarem na sua cabeça, eu faço os cachorros grandes se fazerem de mortos. Por outro lado, você limpou o galpão. Garret vai te levar até a gratidão.}
+{209}{Set34}{O riso é difícil por aqui. Você limpou o galpão?}
+{210}{}{É o fato.}
+{211}{}{Ah, não. Não fui eu.}
+{212}{Set35}{Meu erro, sua perda. O trabalho cresce, você deveria andar agora.}
+{213}{Set36}{Ah, sim. Nenhuma pegada na areia. Bom. Satisfatório. Ande com Garret até a gratidão.}
+{214}{Set38}{Eu projeto a sombra. Se isso é tudo, retire-se.}
+{215}{}{Vim receber a recompensa por uns mutantes.}
+{216}{}{Valeu, acho que já vou indo.}
+{217}{}{Seria mais rápido se eu retirasse você.}
+{218}{Set39}{Viável. Siga Garret até a gratidão e depois ande por outro caminho.}
+{219}{Set40}{Motivos para agressão? Ande e os meus ficam parados. Fale e os meus se mexem.}
+{220}{}{Desculpe, tentativa ruim de humor.}
+{221}{}{Já era hora. Estava morrendo de tédio esperando o seu rosto melhorar.}
+{222}{Set41}{Ahh, o normie pensador. Você matou os do galpão, sim? Veio pela recompensa?}
+{223}{}{Aham.}
+{224}{}{Nada disso, mim vir chutar bunda feia.}
+{225}{Set42a}{Agora é ruim. Ande.}
+{226}{}{Eu mereço alguma informação.}
+{227}{}{Que tal eu andar na sua cara?}
+{228}{}{Entendi.}
+{229}{}{Nada disso?}
+{230}{Set43}{Tudo bem. Rápido. O quê?}
+{231}{}{Você não resolveria os mutantes por conta própria. Eu me pergunto por quê. Resposta: alguém te assusta. Por quê?}
+{232}{}{Por que precisou de mim para matar os mutantes? Por que não usou os seus necróticos?}
+{233}{}{Como diabos você tem coragem de chamar essa porcaria toda de recompensa?}
+{234}{Set44}{Eu não tremo. Uso as ferramentas do momento. Você serve, é recompensado, vai embora.}
+{235}{}{Você está blefando.}
+{236}{}{Se você diz.}
+{237}{}{Acho que isso é uma ameaça!}
+{238}{Set45}{Você nem lê as entrelinhas. A menos que Necropolis seja o seu lar para sempre, ande. Não tenho tempo para um saco de sangue tolo.}
+{239}{}{Que tal o seu próprio saco de cadáver?}
+{240}{}{Entendi.}
+{241}{}{Me morda.}
+{242}{Set45a}{Com prazer...}
+{243}{Set46}{Nenhum blefe, nenhum truque. O Mestre não me faz tremer. Ande. A sua recepção acabou.}
+{244}{}{Valeu pelo seu tempo.}
+{245}{}{Acha que te fumar vai trazer de volta a minha hospitalidade? Por mim, tudo bem.}
+{246}{Set47}{Por que mandar um necrótico para um trabalho de criança? Me deixe em paz.}
+{247}{Set48}{Estou cansado. Você já foi.}
+{248}{Set49}{Semeie e chore! Quero você morto! Morto!}
+{249}{Set50}{Vejo o seu truque e ele causa dor a um de nós. Escolha curta: remova os mutantes ou morra.}
+{250}{}{Já vou cuidar disso.}
+{251}{}{A lista é maior. O #3 é: e se eu arrancar a sua cabeça?}
+{252}{Set51}{Ainda na minha sombra? Por que as línguas dos normies balançam e tiram o movimento dos próprios ossos? Hora de sair, ande agora.}
+{253}{Set52}{O que significa a sua presença?}
+{254}{}{Pouca coisa, só espalhando a notícia de que o Mestre está morto.}
+{255}{}{Acabou a bunda para chutar e pensei no seu rosto.}
+{256}{}{Hã. Mestre fazer bum.}
+{257}{Set52a}{Quer dizer morto?}
+{258}{}{Aham.}
+{259}{Set53}{Caloroso. Satisfatório. As suas necessidades são os meus desejos. Diga quais.}
+{260}{}{Preciso de informação sobre os Tanques.}
+{261}{}{Eu poderia usar mais armas e equipamento.}
+{262}{}{Não, valeu.}
+{263}{}{Preciso de coisas.}
+{264}{}{Nada disso.}
+{265}{Set54}{Alguns dos meus escaparam das correntes. Fizeram aquele serviço dos mutantes.}
+{266}{}{O que eles disseram?}
+{267}{}{Mutantes, hein? Provavelmente vou precisar de mais armas.}
+{268}{Set55}{Grande noroeste, longe da vida. Ocupado com guardas e direção traiçoeira. Se esse é o seu caminho, ande por ele alinhado com os meus pensamentos.}
+{269}{Set56}{Garret vai passar o que estiver disponível.}
+{270}{Set57}{Você. Fez sumir o nosso chip processador de água. Trocou... pela sua vida!}
+{271}{}{Nós dois precisamos de chips funcionando. Pelo visto só existe um. Tem algum outro método em que ainda não pensamos?}
+{272}{}{Eu precisava do chip para salvar o meu próprio Refúgio. Desculpe.}
+{273}{}{Um "desculpe" resolve?}
+{274}{}{Quer de volta?}
+{275}{}{Hã?}
+{276}{Set58}{Um caminho, talvez. Existe uma bomba alternativa, mas não o seu funcionamento. Nenhum dos meus consegue respirar essa vida.}
+{277}{}{Talvez eu devesse dar uma olhada na bomba.}
+{278}{}{Que pena. Acho que vocês vão ficar com sede.}
+{279}{Set59}{Garret vai te levar. Reviva a bomba, fique com o chip.}
+{280}{}{Valeu.}
+{281}{Set60}{Vou beber de você ainda quente, depois tirar de você já frio.}
+{282}{}{Não está comigo.}
+{283}{}{Que tal comer terra, em vez disso.}
+{284}{Set61}{Então morra antes dos meus!}
+{285}{Set62}{Ideias não vão mais importar para você.}
+{286}{}{Pelo visto isso é um "não"?}
+{287}{Set63}{O seu preço é pertencer a Necropolis para sempre.}
+{288}{}{Meio caro. Que tal eu te tirar do cargo, em vez disso?}
+{289}{}{Nada disso!}
+{290}{Set64}{Pelo chip, você pode andar.}
+{291}{}{Peguei! Não está mais comigo!}
+{292}{}{Tá bom, aqui está.}
+{293}{}{Prefiro ver você morto.}
+{294}{Set65}{[Set passa o chip de água a um necrótico, que sai correndo com ele.] Se a sua sombra tocar Necropolis de novo, vai se fundir para sempre.}
+{295}{Set200}{Como dito...}
+{296}{Set201}{Já afirmado...}
+{297}{Set202}{Não faço negócio com normies.}
+{298}{Set203}{Converse com Garret. O meu tempo voa.}
+{299}{Set204}{A sua cabeça está vazia?}
+{300}{Set205}{O benefício é só seu. Esta troca é falha.}
+{301}{Set206}{Pensamentos que não estão em minha posse}
+{302}{Set207}{A hora é errada. A noite é apropriada para a sua sombra.}
+{303}{Set208}{Guardas! Prendam o normie!}
+{304}{Set209}{Guardas, acabem com este incômodo!}
+{305}{Set300}{O significado dele não tem lugar aqui. Nenhum.}
+{306}{Set301}{O futuro. Sobrevivência em qualquer lugar. Nós superamos os normies.}
+{307}{Set302}{Um erro do mundo. Uma mancha na minha vista. Odeio cada faceta.}
+{308}{Set303}{Onde a sua sombra se deita. Meu lar. Minha regra. Um lugar onde a força cresce.}
+{309}{Set304}{O começo. Mundo em cinzas, cinzas em crescimento. A nossa vida.}
+{310}{Set305}{Ideais equivocados. Nada para a minha vista, nada mesmo.}
+{311}{Set306}{Muitos dos seus. Alguns úteis, mas há truques demais.}
+{312}{Set307}{Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam.}
+{313}{Set308}{Centro do abastecimento de água de Necropolis. Envenenado pela presença dos mutantes. Me deixa vazio só de pensar.}
+{314}{Set309}{Fornece o que é necessário.}
+{315}{Set310}{Abaixo dos meus pensamentos.}
+{316}{Set311}{Fora dos meus pensamentos.}
+
+
+
+#
+# Set Tell-Me-Abouts
+#
+{970}{Set01}{Hora simples. Eu sou Set. Eu mando. Entendeu?}
+
+{980}{Set206}{Pensamentos que não estão em minha posse}
+{981}{Set310}{Abaixo dos meus pensamentos.}
+{982}{Set311}{Fora dos meus pensamentos.}
+
+{1000}{}{Mestre}
+{1001}{}{Necróticos}
+{1002}{}{Mutantes}
+{1003}{}{Necropolis}
+{1004}{}{Guerra}
+{1005}{}{Unidade}
+{1006}{}{Hub}
+{1007}{}{Irmandade}
+{1008}{}{Galpão}
+{1009}{}{Catedral}
+{1010}{}{Chip}
+{1011}{}{Salão}
+{1012}{}{Prole}
+{1013}{}{Garret}
+{1014}{}{Set}
+{1015}{}{Mutantes}
+{1016}{}{Irmandade do Aço}
+{1017}{}{Galpão de Água}
+{1018}{}{Prole da Catedral}
+{1019}{}{Prole}
+{1020}{}{Galpão de Água}
+{1021}{}{Água}
+
+{1100}{Set300}{O significado dele não tem lugar aqui. Nenhum.}
+{1101}{Set301}{O futuro. Sobrevivência em qualquer lugar. Nós superamos os normies.}
+{1102}{Set302}{Um erro para o mundo. Uma mancha na minha vista. Odeio cada faceta.}
+{1103}{Set303}{Onde a sua sombra se deita. Meu lar. Minha regra. Um lugar onde a força cresce.}
+{1104}{Set304}{O começo. Mundo em cinzas, cinzas em crescimento. A nossa vida.}
+{1105}{Set305}{Ideais equivocados. Nada para a minha vista, nada mesmo.}
+{1106}{Set306}{Muitos dos seus. Alguns úteis, mas há truques demais.}
+{1107}{Set307}{Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam.}
+{1108}{Set309}{Fornece o que é necessário.}
+{1109}{Set310}{Abaixo dos meus pensamentos.}
+{1110}{Set311}{Fora dos meus pensamentos.}
+{1111}{Set204}{A sua cabeça está vazia?}
+{1112}{Set310}{Abaixo dos meus pensamentos.}
+{1113}{Set204}{A sua cabeça está vazia?}
+{1114}{Set01}{Hora simples. Eu sou Set. Eu mando. Entendeu?}
+{1115}{Set302}{Um erro para o mundo. Uma mancha na minha vista. Odeio cada faceta.}
+{1116}{Set307}{Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam.}
+{1117}{Set309}{Fornece o que é necessário.}
+{1118}{Set310}{Abaixo dos meus pensamentos.}
+{1119}{Set310}{Abaixo dos meus pensamentos.}
+{1120}{Set309}{Fornece o que é necessário.}
+{1121}{Set309}{Fornece o que é necessário.}

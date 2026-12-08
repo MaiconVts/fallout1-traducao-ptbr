@@ -1,0 +1,1006 @@
+{
+ "arquivo": "DIALOG/TANDI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Tandi.",
+   "pt": "Você vê Tandi."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What else is around these parts?",
+   "pt": "O que mais tem por essas bandas?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Have you heard any stories from down south?",
+   "pt": "Você ouviu alguma história lá do sul?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "How do you like it here?",
+   "pt": "Você gosta daqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Well, that's about it. Thanks for your time.",
+   "pt": "Bom, é isso. Valeu pelo seu tempo."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "TAND_1",
+   "en": "Hi!  I heard there was a traveller in town, but I was\r\n kinda skeptical until I saw you.  My name's Tandi, what's yours?",
+   "pt": "Oi! Ouvi dizer que tinha alguém de fora na cidade, mas fiquei meio desconfiada até ver você. Meu nome é Tandi, e o seu?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The name is ",
+   "pt": "O nome é "
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": ".\r\n Remember it.",
+   "pt": ". Lembre-se dele."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "tand_2",
+   "en": "Well..how do you like our little town?  Bored yet?",
+   "pt": "Então... o que achou da nossa cidadezinha? Já entediou?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "It's okay. Can I ask you a few questions, though?",
+   "pt": "Tudo bem. Mas posso fazer algumas perguntas?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hell, yes. There's nothing to do here but watch the Brahma mate.",
+   "pt": "Com certeza. Aqui não tem nada para fazer além de ver os Brahmin acasalarem."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I guess it's okay.",
+   "pt": "Acho que é legal."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Well, yes. It is a bit boring.",
+   "pt": "Bom, sim. É meio entediante."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "TAND_3",
+   "en": " Sure, I guess.  I've never been out of here, so I don't know\r\n what help I can be.  So, what'cha need?",
+   "pt": "Claro, pode ser. Eu nunca saí daqui, então não sei como posso ajudar. Mas... do que você precisa?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "TAND_4",
+   "en": "Yeah.  Well you don't\r\n live here.  There's nothing interesting to do, and believe you me, Brahma\r\n Tipping gets old real fast.",
+   "pt": "É, mas você não mora aqui. Não tem nada interessante para fazer, e pode acreditar: derrubar brahmin dormindo enjoa bem rápido."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "If you're so bored, why don't you leave?",
+   "pt": "Se você está tão entediada, por que não vai embora?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, I'm sure you're exaggerating.",
+   "pt": "Bom, tenho certeza de que você está exagerando."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "It seems nice and safe here.",
+   "pt": "Parece um lugar bom e seguro."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "TAND_5",
+   "en": "Me, leave?  I wish.  I don't know\r\n enough to leave alone and no one else wants to go, and worst of all, my father\r\n says he would have a heart attack if something happened to me! ",
+   "pt": "Eu, sair daqui? Quem dera. Eu não sei o bastante para ir sozinha, ninguém mais quer ir, e o pior: meu pai diz que teria um ataque do coração se acontecesse alguma coisa comigo!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Tough situation. Can I ask you a few questions, though?",
+   "pt": "Situação difícil. Mas posso fazer algumas perguntas?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Shoot, I have to go. Good luck.",
+   "pt": "Ih, preciso ir. Boa sorte."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "TAND_6",
+   "en": "Uh...I have to stand over here now. ",
+   "pt": "Ah... é que eu tenho que ficar aqui agora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "TAND_12",
+   "en": "You live here all your life and see how you like it!  Anything\r\n else you want to know?",
+   "pt": "Vive aqui a vida inteira e depois me conta se você gosta! Mais alguma coisa que você quer saber?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "TAND_13",
+   "en": "Yeah, real safe...and so boring I think my brain's going to\r\n leak out of my ear at any moment.",
+   "pt": "Ah, bem seguro, sim... e tão chato que acho que meu cérebro vai vazar pela orelha a qualquer momento."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Why don't you leave?",
+   "pt": "Por que você não vai embora?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sorry to hear that, but I don't have much time.\r\n Can I ask you a few questions?",
+   "pt": "Sinto muito por isso, mas não tenho muito tempo. Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "TAND_14",
+   "en": "Finally!  Someone else who\r\n sees! Of course, you've probably been everywhere, so this must be hell for\r\n you.",
+   "pt": "Finalmente! Alguém que enxerga! Mas, claro, você já deve ter ido a todo lugar, então aqui deve ser um inferno para você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "If you're so bored, why don't you leave?",
+   "pt": "Se você está tão entediada, por que não vai embora?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, I'm sure you're exaggerating.",
+   "pt": "Bom, tenho certeza de que você está exagerando."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "It seems nice and safe here.",
+   "pt": "Parece um lugar bom e seguro."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "TAND_15",
+   "en": "Junktown's to the southwest, but I don't know how far.\r\n Then there's some weird place below that called the City of Death.  Oh, oh\r\n yeah there's this other place...Oh, shoot, what was that?  Oh, yeah, the\r\n Hub.",
+   "pt": "Junktown fica ao sudoeste, mas não sei a que distância. Depois tem um lugar estranho mais abaixo, chamado Cidade da Morte. Ah, ah, sim, tem outro lugar também... Ah, droga, qual era? Ah, é! O Hub."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "tand_15a",
+   "en": "There's a bunch of cities down south.  But since you're such a\r\n great traveler, I'm sure you know that already.",
+   "pt": "Tem um monte de cidades ao sul. Mas, como você viaja tanto, com certeza já sabe disso."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "TAND_16",
+   "en": "No problem. Anything else?",
+   "pt": "Sem problema. Mais alguma coisa?"
+  },
+  {
+   "i": 38,
+   "n": 300,
+   "som": "tand_16a",
+   "en": "Yeah, whatever.",
+   "pt": "Ah, tá, tanto faz."
+  },
+  {
+   "i": 39,
+   "n": 138,
+   "som": "TAND_20",
+   "en": "We got Rad\r\n Scorpions!  I mean, I know it's not a good thing, but no one's died from the\r\n stings.  And it's the closest thing to excitement we've got here!",
+   "pt": "Temos Escorpiões Radioativos! Quer dizer, sei que não é coisa boa, mas ninguém morreu das ferroadas. E é a coisa mais perto de emoção que a gente tem aqui!"
+  },
+  {
+   "i": 40,
+   "n": 139,
+   "som": "TAND_21",
+   "en": "Nothing much, since you whomped those Rad Scorpions. Gee, I\r\n wish I could have seen that.",
+   "pt": "Nada de mais, depois que você acabou com aqueles Escorpiões Radioativos. Nossa, queria muito ter visto isso."
+  },
+  {
+   "i": 41,
+   "n": 140,
+   "som": "TAND_22",
+   "en": "Same as always.  Bo-ring.",
+   "pt": "A mesma coisa de sempre. Que cha-ta."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "tand_23b",
+   "en": "Just stuff.",
+   "pt": "Ah, umas coisas."
+  },
+  {
+   "i": 43,
+   "n": 141,
+   "som": "tand_23g",
+   "en": "The weirdest story I've heard is about the Death Claw.",
+   "pt": "A história mais esquisita que ouvi é a do Destroçador."
+  },
+  {
+   "i": 44,
+   "n": 143,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 45,
+   "n": 144,
+   "som": "",
+   "en": "Deathclaw?",
+   "pt": "Destroçador?"
+  },
+  {
+   "i": 46,
+   "n": 145,
+   "som": "TAND_24",
+   "en": "It's okay, I guess.  I mean, it is home and all, but it's so\r\n boring!  You know, I want to see the world.",
+   "pt": "É legal, eu acho. Quer dizer, é a minha casa e tudo, mas é tão chato! Sabe, eu quero ver o mundo."
+  },
+  {
+   "i": 47,
+   "n": 146,
+   "som": "",
+   "en": "If you're so bored, why don't you leave?",
+   "pt": "Se você está tão entediada, por que não vai embora?"
+  },
+  {
+   "i": 48,
+   "n": 147,
+   "som": "",
+   "en": "Well, I'm sure it's not that bad.",
+   "pt": "Bom, tenho certeza de que não é tão ruim assim."
+  },
+  {
+   "i": 49,
+   "n": 148,
+   "som": "",
+   "en": "It seems nice and safe here.",
+   "pt": "Parece um lugar bom e seguro."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "tand_27f",
+   "en": "Listen...uh...but I...uh...I-I like guys, okay?  Whew!  Uh,\r\n excuse me, I got stuff to do.",
+   "pt": "Escuta... é que... eu... e-eu gosto de garotos, tá? Ufa! Ah, com licença, tenho umas coisas para fazer."
+  },
+  {
+   "i": 51,
+   "n": 149,
+   "som": "tand_27m",
+   "en": "I'm not that kind of girl,\r\n mister. Go find a Brahma or something.",
+   "pt": "Eu não sou esse tipo de garota, moço. Vai procurar um brahmin ou coisa assim."
+  },
+  {
+   "i": 52,
+   "n": 151,
+   "som": "TAND_28",
+   "en": "Well, thanks for talking.\r\n We don't get many strangers here, so it's always good to talk to new people.\r\n Well, see ya! ",
+   "pt": "Bom, valeu pela conversa. A gente quase não recebe estranhos por aqui, então é sempre bom conversar com gente nova. Bom, tchau!"
+  },
+  {
+   "i": 53,
+   "n": 152,
+   "som": "",
+   "en": "'Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 54,
+   "n": 153,
+   "som": "TAND_29",
+   "en": "Uh, listen.  I have to go take care of the\r\n Brahmas.  It was, uh, nice talking to ya. ",
+   "pt": "Ah, olha, eu tenho que ir cuidar dos brahmin. Foi, é, legal conversar com você."
+  },
+  {
+   "i": 55,
+   "n": 154,
+   "som": "tand_30a",
+   "en": "Hello again!  What\r\n can I help you with now?",
+   "pt": "Oi de novo! Em que posso ajudar agora?"
+  },
+  {
+   "i": 56,
+   "n": 155,
+   "som": "",
+   "en": "Can I ask you a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 57,
+   "n": 156,
+   "som": "",
+   "en": "Nothing. Goodbye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 58,
+   "n": 157,
+   "som": "TAND_35",
+   "en": "Uh...hey, thanks. Later.",
+   "pt": "Ah... ei, valeu. Até mais."
+  },
+  {
+   "i": 59,
+   "n": 158,
+   "som": "TAND_36",
+   "en": "Hi!  I was afraid that you\r\n were gone and I wasn't going to get a chance to thank you for rescuing me.\r\n Aw!  That was great!  Action, adventure...Anyway, if there's anything that I\r\n can do for you, you just ask.",
+   "pt": "Oi! Eu tinha medo de você ter ido embora e eu não ter chance de agradecer por me salvar. Nossa! Foi demais! Ação, aventura... Enfim, se eu puder fazer qualquer coisa por você, é só pedir."
+  },
+  {
+   "i": 60,
+   "n": 159,
+   "som": "",
+   "en": "How about a few more questions?",
+   "pt": "Que tal mais algumas perguntas?"
+  },
+  {
+   "i": 61,
+   "n": 160,
+   "som": "",
+   "en": "How about you and I...well, you know...get together.",
+   "pt": "Que tal a gente... bom, você sabe... ficar?"
+  },
+  {
+   "i": 62,
+   "n": 161,
+   "som": "",
+   "en": "Nope, that's it, thanks.",
+   "pt": "Não, é só isso, valeu."
+  },
+  {
+   "i": 63,
+   "n": 162,
+   "som": "",
+   "en": "Dungh!!",
+   "pt": "Dungh!!"
+  },
+  {
+   "i": 64,
+   "n": 163,
+   "som": "TAND_37",
+   "en": "Who are you?  What do you want?",
+   "pt": "Quem é você? O que você quer?"
+  },
+  {
+   "i": 65,
+   "n": 164,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 66,
+   "n": 165,
+   "som": "",
+   "en": ", and your father sent me.",
+   "pt": ", e o seu pai me mandou aqui."
+  },
+  {
+   "i": 67,
+   "n": 166,
+   "som": "",
+   "en": "I'm your fairy god-mother. What's it look like?",
+   "pt": "Sou a sua fada madrinha. Está parecendo o quê?"
+  },
+  {
+   "i": 68,
+   "n": 167,
+   "som": "",
+   "en": "Duh.",
+   "pt": "Dã."
+  },
+  {
+   "i": 69,
+   "n": 168,
+   "som": "TAND_38",
+   "en": "Father sent you!?  Are you here to get me out?",
+   "pt": "Meu pai mandou você?! Veio me tirar daqui?"
+  },
+  {
+   "i": 70,
+   "n": 169,
+   "som": "",
+   "en": "Yes, so just sit tight. I'll get you out.",
+   "pt": "Sim, então fique firme. Eu tiro você daqui."
+  },
+  {
+   "i": 71,
+   "n": 170,
+   "som": "",
+   "en": "No, he just sent me to look at you.",
+   "pt": "Não, ele só me mandou para dar uma olhada em você."
+  },
+  {
+   "i": 72,
+   "n": 171,
+   "som": "TAND_39",
+   "en": "Well, what's your plan?",
+   "pt": "Então, qual é o seu plano?"
+  },
+  {
+   "i": 73,
+   "n": 172,
+   "som": "",
+   "en": "Just wait for the doors to open. Then run for it!",
+   "pt": "É só esperar as portas abrirem. Aí corra!"
+  },
+  {
+   "i": 74,
+   "n": 173,
+   "som": "",
+   "en": "I'm going to fight the Khan leader in exchange\r\n for your freedom.",
+   "pt": "Vou lutar contra o líder dos Khans em troca da sua liberdade."
+  },
+  {
+   "i": 75,
+   "n": 174,
+   "som": "TAND_40",
+   "en": "That's it?  That's your plan.\r\n Ugh!  All right.  But hurry.  I heard them talking and I didn't like their\r\n plans. ",
+   "pt": "Só isso? Esse é o seu plano? Ugh! Tá bom. Mas anda logo. Eu ouvi eles conversando e não gostei nada dos planos deles."
+  },
+  {
+   "i": 76,
+   "n": 175,
+   "som": "TAND_41",
+   "en": "You?  Fight him?  You\r\n got to be kidding me!  [Sigh] Listen, if you come up with another plan, let me\r\n know, okay? ",
+   "pt": "Você? Lutar com ele? Só pode ser brincadeira! [Suspiro] Escuta, se você tiver outro plano, me avisa, tá?"
+  },
+  {
+   "i": 77,
+   "n": 176,
+   "som": "TAND_42",
+   "en": "Oh, aren't we the sarcastic one?  Are you going to\r\n get me out, or what!?",
+   "pt": "Ah, olha só, temos alguém sarcástico! Você vai me tirar daqui ou não?!"
+  },
+  {
+   "i": 78,
+   "n": 177,
+   "som": "",
+   "en": "Yeah. Just hold on, and when you see the door open, run for it.",
+   "pt": "Sim. Aguente firme e, quando vir a porta abrir, corra!"
+  },
+  {
+   "i": 79,
+   "n": 178,
+   "som": "",
+   "en": "I'm going to fight the Khan leader in exchange for your freedom.",
+   "pt": "Vou lutar contra o líder dos Khans em troca da sua liberdade."
+  },
+  {
+   "i": 80,
+   "n": 179,
+   "som": "TAND_43",
+   "en": "Oh, it's you again! Are you going to get\r\n me out?",
+   "pt": "Ah, é você de novo! Você vai me tirar daqui?"
+  },
+  {
+   "i": 81,
+   "n": 180,
+   "som": "",
+   "en": "Yes, so just sit tight. I'll get you out.",
+   "pt": "Sim, então fique firme. Eu tiro você daqui."
+  },
+  {
+   "i": 82,
+   "n": 181,
+   "som": "",
+   "en": "No, I'm just stopping by to say hi.",
+   "pt": "Não, só passei para dar um oi."
+  },
+  {
+   "i": 83,
+   "n": 182,
+   "som": "",
+   "en": "Duh.",
+   "pt": "Dã."
+  },
+  {
+   "i": 84,
+   "n": 183,
+   "som": "tand_43a",
+   "en": "Hello, anybody home?  Could you get me out of here?\r\n Could you GET ME OUT OF HERE!",
+   "pt": "Alô, tem alguém aí? Dá para me tirar daqui? Dá para ME TIRAR DAQUI!"
+  },
+  {
+   "i": 85,
+   "n": 184,
+   "som": "tand_43b",
+   "en": "This is no time to talk, we have to get out of here.",
+   "pt": "Não é hora de conversar, a gente precisa sair daqui."
+  },
+  {
+   "i": 86,
+   "n": 185,
+   "som": "TAND_44",
+   "en": "Aradesh is my father.  He's okay, as far as dad's go.",
+   "pt": "Aradesh é meu pai. Ele é legal, para ser pai."
+  },
+  {
+   "i": 87,
+   "n": 186,
+   "som": "TAND_45",
+   "en": "That's me.  Who else did you think it was?",
+   "pt": "Sou eu mesma. Quem mais você achou que fosse?"
+  },
+  {
+   "i": 88,
+   "n": 187,
+   "som": "TAND_46",
+   "en": "Razlo's the old guy on the east side of town.  He's a pretty\r\n good doctor, though, even if he is a fossil. ",
+   "pt": "O Razlo é o velhinho do lado leste da cidade. É um ótimo médico, mesmo sendo um fóssil."
+  },
+  {
+   "i": 89,
+   "n": 188,
+   "som": "TAND_47",
+   "en": "Seth's the captain of the guards.  My father tried to set\r\n us up once, but he is not my type.",
+   "pt": "O Seth é o capitão da guarda. Meu pai já tentou nos juntar uma vez, mas ele não faz o meu tipo."
+  },
+  {
+   "i": 90,
+   "n": 189,
+   "som": "TAND_48",
+   "en": "Agatha's the oldest one here.  We all love her, especially\r\n her stories.  Go by and see her if you want a good yarn.",
+   "pt": "A Agatha é a mais velha daqui. A gente adora ela, principalmente as histórias dela. Passa lá para ver, se quiser ouvir uma boa história."
+  },
+  {
+   "i": 91,
+   "n": 190,
+   "som": "TAND_49",
+   "en": "Pretty\r\n bad bunch or so I've heard.  My father knows more about them.  He never tells\r\n me much about the outside world.",
+   "pt": "Um bando bem ruim, pelo que ouvi dizer. Meu pai sabe mais sobre eles. Ele nunca me conta muita coisa sobre o mundo lá fora."
+  },
+  {
+   "i": 92,
+   "n": 191,
+   "som": "TAND_50",
+   "en": "That's where we get all our water. It's been here since before I was born.",
+   "pt": "É de lá que vem toda a nossa água. Está aí desde antes de eu nascer."
+  },
+  {
+   "i": 93,
+   "n": 192,
+   "som": "TAND_51",
+   "en": "I've actually seen one, even if it was from far away. They're\r\n nasty creatures, with claws and a big stinger.  And their poison can be\r\n deadly if it isn't treated.  You should talk to my dad, Aradesh, he knows\r\n more about them. ",
+   "pt": "Eu já vi um, mesmo que de longe. São criaturas nojentas, com garras e um ferrão enorme. E o veneno pode ser mortal se não for tratado. Você devia falar com meu pai, o Aradesh, ele sabe mais sobre isso."
+  },
+  {
+   "i": 94,
+   "n": 193,
+   "som": "TAND_52",
+   "en": "I heard a tale from a traveller up from the south.  He said the\r\n Death Claw was a creature that killed people at night.  He said no one can\r\n catch it, because it can disappear like smoke.  Not that I believe it, of course.",
+   "pt": "Ouvi uma história de um viajante que veio do sul. Ele disse que o Destroçador era uma criatura que matava gente à noite. Disse que ninguém consegue pegar, porque ele some como fumaça. Não que eu acredite, claro."
+  },
+  {
+   "i": 95,
+   "n": 194,
+   "som": "TAND_53",
+   "en": "Junktown's a small city to the southwest. It's supposed to\r\n have pretty good trading, but my father won't even look into it.  He says we\r\n need to stay 'protected'.  Yeah, right.  Caged is more like it. ",
+   "pt": "Junktown é uma cidade pequena ao sudoeste. Dizem que o comércio lá é muito bom, mas meu pai nem quer ouvir falar. Diz que a gente precisa ficar 'protegido'. Ah, claro. Enjaulado é o que a gente está."
+  },
+  {
+   "i": 96,
+   "n": 195,
+   "som": "TAND_54",
+   "en": "The Hub is supposed to be a great city to the south.  I've\r\n always wanted to see it, but I've never got the chance. ",
+   "pt": "Dizem que o Hub é uma cidade enorme ao sul. Eu sempre quis conhecer, mas nunca tive a chance."
+  },
+  {
+   "i": 97,
+   "n": 196,
+   "som": "TAND_55",
+   "en": "I don't\r\n know, but the guy who told me about it was really scared of it.  He said that\r\n the undead walked the streets! ",
+   "pt": "Não sei, mas o cara que me contou tinha muito medo desse lugar. Ele disse que os mortos andavam pelas ruas!"
+  },
+  {
+   "i": 98,
+   "n": 197,
+   "som": "TAND_62",
+   "en": "I don't know.  You might want to ask Seth or my father about it, though.",
+   "pt": "Não sei. Mas talvez você possa perguntar ao Seth ou ao meu pai."
+  },
+  {
+   "i": 99,
+   "n": 198,
+   "som": "TAND_63",
+   "en": "Hmm...Doesn't ring a bell. ",
+   "pt": "Hum... não me lembra nada."
+  },
+  {
+   "i": 100,
+   "n": 199,
+   "som": "TAND_64",
+   "en": "Hm...nope.  I never heard of it. ",
+   "pt": "Hum... não. Nunca ouvi falar."
+  },
+  {
+   "i": 101,
+   "n": 200,
+   "som": "TAND_65",
+   "en": "Hey!  What do you think you're doing?  Put that back! ",
+   "pt": "Ei! O que você pensa que está fazendo? Põe isso de volta!"
+  },
+  {
+   "i": 102,
+   "n": 201,
+   "som": "TAND_66",
+   "en": "That's it!  I'm going to tell my father! ",
+   "pt": "Chega! Vou contar para o meu pai!"
+  },
+  {
+   "i": 103,
+   "n": 202,
+   "som": "TAND_67",
+   "en": "What the hell do you think you're doing?  Stop that! ",
+   "pt": "Que diabos você pensa que está fazendo? Para com isso!"
+  },
+  {
+   "i": 104,
+   "n": 203,
+   "som": "TAND_68",
+   "en": "What are you doing here? You better leave\r\n before my father wakes up.",
+   "pt": "O que você está fazendo aqui? É melhor ir embora antes que meu pai acorde."
+  },
+  {
+   "i": 105,
+   "n": 204,
+   "som": "TAND_69",
+   "en": "Like I said...",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 106,
+   "n": 205,
+   "som": "TAND_70",
+   "en": "Listen, I already told you... ",
+   "pt": "Escuta, eu já te falei..."
+  },
+  {
+   "i": 107,
+   "n": 206,
+   "som": "TAND_71",
+   "en": "Again?  Hello?  How many times have I\r\n have to tell you this?  You have too much wax in your ears or something?",
+   "pt": "De novo? Alô? Quantas vezes eu vou ter que repetir? Você está com muita cera nos ouvidos, é isso?"
+  },
+  {
+   "i": 108,
+   "n": 207,
+   "som": "TAND_72",
+   "en": "Oh yeah, I heard of that, but you should go talk to Agatha.\r\n She'd know more than I would.",
+   "pt": "Ah, é, eu já ouvi falar disso, mas você devia conversar com a Agatha. Ela sabe mais do que eu."
+  },
+  {
+   "i": 109,
+   "n": 208,
+   "som": "",
+   "en": "Let's get outta here.",
+   "pt": "Vamos dar o fora daqui."
+  },
+  {
+   "i": 110,
+   "n": 300,
+   "som": "",
+   "en": "Wow! This is nothing like Shady Sands.",
+   "pt": "Uau! Isto não tem nada a ver com Shady Sands."
+  },
+  {
+   "i": 111,
+   "n": 301,
+   "som": "",
+   "en": "Hey, what's that over there?",
+   "pt": "Ei, o que é aquilo ali?"
+  },
+  {
+   "i": 112,
+   "n": 302,
+   "som": "",
+   "en": "I can't wait to tell people in Shady Sands about the outside world.",
+   "pt": "Mal posso esperar para contar às pessoas de Shady Sands sobre o mundo lá fora."
+  },
+  {
+   "i": 113,
+   "n": 303,
+   "som": "",
+   "en": "You seen any more radscorpions?",
+   "pt": "Você viu mais algum Escorpião Radioativo?"
+  },
+  {
+   "i": 114,
+   "n": 304,
+   "som": "",
+   "en": "Where are we going now?",
+   "pt": "Para onde vamos agora?"
+  },
+  {
+   "i": 115,
+   "n": 305,
+   "som": "",
+   "en": "When are we going to get there?",
+   "pt": "Quando a gente vai chegar lá?"
+  },
+  {
+   "i": 116,
+   "n": 980,
+   "som": "TAND_62",
+   "en": "I don't know.  You might want to ask Seth or my father about it, though.",
+   "pt": "Não sei. Mas talvez você possa perguntar ao Seth ou ao meu pai."
+  },
+  {
+   "i": 117,
+   "n": 981,
+   "som": "TAND_63",
+   "en": "Hmm...Doesn't ring a bell. ",
+   "pt": "Hum... não me lembra nada."
+  },
+  {
+   "i": 118,
+   "n": 982,
+   "som": "TAND_64",
+   "en": "Hm...nope.  I never heard of it. ",
+   "pt": "Hum... não. Nunca ouvi falar."
+  },
+  {
+   "i": 119,
+   "n": 1000,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 120,
+   "n": 1001,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 121,
+   "n": 1002,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 122,
+   "n": 1003,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 123,
+   "n": 1004,
+   "som": "",
+   "en": "Well",
+   "pt": "Poço"
+  },
+  {
+   "i": 124,
+   "n": 1005,
+   "som": "",
+   "en": "Scorpions",
+   "pt": "Escorpiões Radioativos"
+  },
+  {
+   "i": 125,
+   "n": 1006,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 126,
+   "n": 1007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 127,
+   "n": 1008,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 128,
+   "n": 1009,
+   "som": "",
+   "en": "City",
+   "pt": "Cidade"
+  },
+  {
+   "i": 129,
+   "n": 1010,
+   "som": "",
+   "en": "Scorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 130,
+   "n": 1011,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 131,
+   "n": 1100,
+   "som": "TAND_44",
+   "en": "Aradesh is my father.  He's okay, as far as dad's go.",
+   "pt": "Aradesh é meu pai. Ele é legal, para ser pai."
+  },
+  {
+   "i": 132,
+   "n": 1101,
+   "som": "TAND_45",
+   "en": "That's me.  Who else did you think it was?",
+   "pt": "Sou eu mesma. Quem mais você achou que fosse?"
+  },
+  {
+   "i": 133,
+   "n": 1102,
+   "som": "TAND_47",
+   "en": "Seth's the captain of the guards.  My father tried to set\r\n us up once, but he is not my type.",
+   "pt": "O Seth é o capitão da guarda. Meu pai já tentou nos juntar uma vez, mas ele não faz o meu tipo."
+  },
+  {
+   "i": 134,
+   "n": 1103,
+   "som": "TAND_49",
+   "en": "Pretty bad bunch or so I've heard.  My father knows more\r\n about them.  He never tells me much about the outside world.",
+   "pt": "Um bando bem ruim, pelo que ouvi dizer. Meu pai sabe mais sobre eles. Ele nunca me conta muita coisa sobre o mundo lá fora."
+  },
+  {
+   "i": 135,
+   "n": 1104,
+   "som": "TAND_50",
+   "en": "That's where we get all our water. It's been here since before I was born.",
+   "pt": "É de lá que vem toda a nossa água. Está aí desde antes de eu nascer."
+  },
+  {
+   "i": 136,
+   "n": 1105,
+   "som": "TAND_51",
+   "en": "I've actually seen one, even if it was from far away. They're\r\n nasty creatures, with claws and a big stinger.  And their poison can be\r\n deadly if it isn't treated.  You should talk to my dad, Aradesh, he knows\r\n more about them. ",
+   "pt": "Eu já vi um, mesmo que de longe. São criaturas nojentas, com garras e um ferrão enorme. E o veneno pode ser mortal se não for tratado. Você devia falar com meu pai, o Aradesh, ele sabe mais sobre isso."
+  },
+  {
+   "i": 137,
+   "n": 1106,
+   "som": "TAND_52",
+   "en": "I heard a tale from a traveller up from the south.  He said the\r\n Death Claw was a creature that killed people at night.  He said no one can\r\n catch it, because it can disappear like smoke.  Not that I believe it, of course.",
+   "pt": "Ouvi uma história de um viajante que veio do sul. Ele disse que o Destroçador era uma criatura que matava gente à noite. Disse que ninguém consegue pegar, porque ele some como fumaça. Não que eu acredite, claro."
+  },
+  {
+   "i": 138,
+   "n": 1107,
+   "som": "TAND_53",
+   "en": "Junktown's a small city to the southwest. It's supposed to\r\n have pretty good trading, but my father won't even look into it.  He says we\r\n need to stay 'protected'.  Yeah, right.  Caged is more like it. ",
+   "pt": "Junktown é uma cidade pequena ao sudoeste. Dizem que o comércio lá é muito bom, mas meu pai nem quer ouvir falar. Diz que a gente precisa ficar 'protegido'. Ah, claro. Enjaulado é o que a gente está."
+  },
+  {
+   "i": 139,
+   "n": 1108,
+   "som": "TAND_54",
+   "en": "The Hub is supposed to be a great city to the south.  I've\r\n always wanted to see it, but I've never got the chance. ",
+   "pt": "Dizem que o Hub é uma cidade enorme ao sul. Eu sempre quis conhecer, mas nunca tive a chance."
+  },
+  {
+   "i": 140,
+   "n": 1109,
+   "som": "TAND_55",
+   "en": "I don't know, but the guy who told me about it was really\r\n scared of it.  He said that the undead walked the streets! ",
+   "pt": "Não sei, mas o cara que me contou tinha muito medo desse lugar. Ele disse que os mortos andavam pelas ruas!"
+  },
+  {
+   "i": 141,
+   "n": 1110,
+   "som": "TAND_51",
+   "en": "I've actually seen one, even if it was from far away. They're\r\n nasty creatures, with claws and a big stinger.  And their poison can be\r\n deadly if it isn't treated.  You should talk to my dad, Aradesh, he knows\r\n more about them. ",
+   "pt": "Eu já vi um, mesmo que de longe. São criaturas nojentas, com garras e um ferrão enorme. E o veneno pode ser mortal se não for tratado. Você devia falar com meu pai, o Aradesh, ele sabe mais sobre isso."
+  },
+  {
+   "i": 142,
+   "n": 1111,
+   "som": "TAND_49",
+   "en": "Pretty bad bunch or so I've heard.  My father knows more\r\n about them.  He never tells me much about the outside world.",
+   "pt": "Um bando bem ruim, pelo que ouvi dizer. Meu pai sabe mais sobre eles. Ele nunca me conta muita coisa sobre o mundo lá fora."
+  }
+ ]
+}

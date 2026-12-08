@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/GENLOCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The container appears locked.",
+   "pt": "O recipiente parece trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You deftly pick the lock.",
+   "pt": "Você arromba a fechadura com destreza."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This lock is beyond your ability to pick.",
+   "pt": "Esta fechadura está além da sua habilidade de arrombamento."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to pick the lock.",
+   "pt": "Você não consegue arrombar a fechadura."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The locker is already unlocked.",
+   "pt": "O armário já está destrancado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You break your picks in the lock.",
+   "pt": "Você quebra as suas gazuas na fechadura."
+  }
+ ]
+}

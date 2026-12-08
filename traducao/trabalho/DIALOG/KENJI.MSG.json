@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/KENJI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The gunman pays you no heed.",
+   "pt": "O pistoleiro não dá atenção a você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The gunman sneers at you as he passes by.",
+   "pt": "O pistoleiro lança um olhar de desprezo para você ao passar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a shady looking gunslinger.",
+   "pt": "Você vê um pistoleiro de aparência suspeita."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Gizmo sends his regards!",
+   "pt": "Gizmo manda lembranças!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You gain 400 experience points for helping Killian fight the assassin.",
+   "pt": "Você ganha 400 pontos de experiência por ajudar o Killian a combater o assassino."
+  }
+ ]
+}

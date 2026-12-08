@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/HUBFLRCD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a flower child.",
+   "pt": "Você vê uma criança-flor."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello! Would you… oh, excuse me…",
+   "pt": "Olá! Você gostaria... ah, com licença..."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You! I heard about you! You kill kids and eat them! Mother Jain! Mother Jain! Help!",
+   "pt": "Você! Eu ouvi falar de você! Você mata crianças e come elas! Madre Jain! Madre Jain! Socorro!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Would you like a flower, mister?",
+   "pt": "Quer uma flor, moço?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Would you like a flower, madam?",
+   "pt": "Quer uma flor, moça?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Empty",
+   "pt": "Vazio"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Is there anything special about this place?",
+   "pt": "Tem alguma coisa especial neste lugar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What's so special about the flower?",
+   "pt": "O que tem de especial na flor?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What are you charging, kid?",
+   "pt": "Quanto você está cobrando, criança?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Sure. I could get off on stomping it to pieces!",
+   "pt": "Claro. Eu ia adorar pisotear isso até virar pó!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "[sniff, sniff]. Smell nice!",
+   "pt": "[fungada, fungada]. Cheiro bom!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "[sniff, sniff]. Smell yuck!",
+   "pt": "[fungada, fungada]. Cheiro de coisa ruim!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Silly! You already got a flower!",
+   "pt": "Que bobagem! Você já tem uma flor!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Do you want the flower or don't you!",
+   "pt": "Você quer a flor ou não quer?!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'll take the flower if you tell me a little about this place.",
+   "pt": "Eu pego a flor se você me contar um pouco sobre este lugar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What's so special about the flower?",
+   "pt": "O que tem de especial na flor?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Enough about the damn flower. Just answer the question!",
+   "pt": "Chega de falar dessa maldita flor. Só responda à pergunta!"
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "It's a Unity Rose. It's the color of the Holy Flame, and represents the peace and harmony we'll have\r\n when the Children of the Cathedral helps everyone in the whole world become friendly and strong!  Uh, do you want one?",
+   "pt": "É uma Rosa da Unidade. Tem a cor da Chama Sagrada e representa a paz e a harmonia que vamos ter quando a Prole da Catedral ajudar o mundo inteiro a ficar amigável e forte! Hã, você quer uma?"
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Empty",
+   "pt": "Vazio"
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Now how's a rose going to do all that?",
+   "pt": "E como uma rosa vai fazer tudo isso?"
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "Tell me about the Holy Flame…",
+   "pt": "Fale-me da Chama Sagrada..."
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "How much is it, kid?",
+   "pt": "Quanto custa, criança?"
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 26,
+   "n": 128,
+   "som": "",
+   "en": "Look. I don't want your damn flower.",
+   "pt": "Escute. Eu não quero a sua maldita flor."
+  },
+  {
+   "i": 27,
+   "n": 129,
+   "som": "",
+   "en": "It's free. We don't believe in money. The Holy Flame takes care of all of our needs! It's so wonderful!\r\n You should join us in our Cathedral of Happiness! Uh, do you want one?",
+   "pt": "É de graça. A gente não acredita em dinheiro. A Chama Sagrada cuida de todas as nossas necessidades! É tão maravilhoso! Você devia se juntar a nós na nossa Catedral da Felicidade! Hã, você quer uma?"
+  },
+  {
+   "i": 28,
+   "n": 130,
+   "som": "",
+   "en": "Tell me about the Cathedral…",
+   "pt": "Fale-me da Catedral..."
+  },
+  {
+   "i": 29,
+   "n": 131,
+   "som": "",
+   "en": "Tell me about the Holy Flame…",
+   "pt": "Fale-me da Chama Sagrada..."
+  },
+  {
+   "i": 30,
+   "n": 132,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 31,
+   "n": 128,
+   "som": "",
+   "en": "Look. I don't want your damn flower.",
+   "pt": "Escute. Eu não quero a sua maldita flor."
+  },
+  {
+   "i": 32,
+   "n": 135,
+   "som": "",
+   "en": "Thank you, oh thank you! I gave away a flower! Isn't that great…",
+   "pt": "Valeu, ah, valeu mesmo! Eu dei uma flor! Que legal, né?..."
+  },
+  {
+   "i": 33,
+   "n": 136,
+   "som": "",
+   "en": "You're mean! I hate you! I hope you get eaten by the Holy Flame!",
+   "pt": "Que maldade! Eu te odeio! Tomara que a Chama Sagrada te devore!"
+  },
+  {
+   "i": 34,
+   "n": 137,
+   "som": "",
+   "en": "They sure do! Have one! I gave away a flower! Isn't that great…",
+   "pt": "Com certeza! Pegue uma! Eu dei uma flor! Que legal, né?..."
+  },
+  {
+   "i": 35,
+   "n": 138,
+   "som": "",
+   "en": "You're stupid! I hope the Holy Flame kills you before you can say anymore stupid things. Mother Jain,\r\n watch out for the stupid man!",
+   "pt": "Que burrice! Tomara que a Chama Sagrada te mate antes que você diga mais bobagens. Madre Jain, cuidado com essa pessoa burra!"
+  },
+  {
+   "i": 36,
+   "n": 139,
+   "som": "",
+   "en": "We're the Children of the Cathedral. We've been commanded by the Holy Flame itself to feed the hungry\r\n and heal the sick. We're going to spread peace and unity everywhere…and everything will be soooo good! Here,\r\n have your flower!",
+   "pt": "Somos a Prole da Catedral. A própria Chama Sagrada nos mandou alimentar os famintos e curar os doentes. Vamos espalhar paz e unidade por todo lugar... e tudo vai ficar tããão bom! Tome, aqui está a sua flor!"
+  },
+  {
+   "i": 37,
+   "n": 140,
+   "som": "",
+   "en": "I don't think you want a flower at all. You're being mean to me!",
+   "pt": "Acho que você não quer flor nenhuma. Você está sendo mau comigo!"
+  },
+  {
+   "i": 38,
+   "n": 141,
+   "som": "",
+   "en": "Roses won't do that, silly! Only people can change the world. And with the Holy Flame as our master,\r\n we'll be sure to make everything nice and special! So would you like a flower…",
+   "pt": "Rosa não faz isso, ora! Só as pessoas podem mudar o mundo. E com a Chama Sagrada como nosso mestre, a gente vai deixar tudo bonito e especial! Então, você quer uma flor?..."
+  },
+  {
+   "i": 39,
+   "n": 142,
+   "som": "",
+   "en": "Tell me about the Cathedral…",
+   "pt": "Fale-me da Catedral..."
+  },
+  {
+   "i": 40,
+   "n": 143,
+   "som": "",
+   "en": "Tell me about the Holy Flame…",
+   "pt": "Fale-me da Chama Sagrada..."
+  },
+  {
+   "i": 41,
+   "n": 144,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 42,
+   "n": 145,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 43,
+   "n": 146,
+   "som": "",
+   "en": "I'll show you silly, you little...",
+   "pt": "Eu vou te mostrar quem é bobo, seu pirralho..."
+  },
+  {
+   "i": 44,
+   "n": 147,
+   "som": "",
+   "en": "That's the fire that cleansed the world, and if we obey it, it'll never do it again! It wants us be\r\n smart and peaceful and unified and stuff! So would you like a flower?",
+   "pt": "É o fogo que purificou o mundo, e se a gente obedecer, ele nunca mais vai fazer isso! Ele quer que a gente seja inteligente e pacífico e unido e tal! Então, você quer uma flor?"
+  },
+  {
+   "i": 45,
+   "n": 148,
+   "som": "",
+   "en": "Tell me about this unity…",
+   "pt": "Fale-me dessa unidade..."
+  },
+  {
+   "i": 46,
+   "n": 149,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 47,
+   "n": 150,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 48,
+   "n": 151,
+   "som": "",
+   "en": "Enough with the damn flower!",
+   "pt": "Chega dessa maldita flor!"
+  },
+  {
+   "i": 49,
+   "n": 152,
+   "som": "",
+   "en": "It's a wonderful place near the ocean, where people spend all their time praising the Holy Flame and\r\n being good. And everyone there is kind, except maybe Father Lasher. Uh…would you like a flower?",
+   "pt": "É um lugar maravilhoso perto do oceano, onde as pessoas passam o tempo todo louvando a Chama Sagrada e sendo boas. E todo mundo lá é gentil, menos talvez o Padre Lasher. Hã... você quer uma flor?"
+  },
+  {
+   "i": 50,
+   "n": 153,
+   "som": "",
+   "en": "Tell me about Father Lasher…",
+   "pt": "Fale-me do Padre Lasher..."
+  },
+  {
+   "i": 51,
+   "n": 154,
+   "som": "",
+   "en": "Sure, kid!",
+   "pt": "Claro, criança!"
+  },
+  {
+   "i": 52,
+   "n": 155,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 53,
+   "n": 151,
+   "som": "",
+   "en": "Enough with the damn flower!",
+   "pt": "Chega dessa maldita flor!"
+  }
+ ]
+}

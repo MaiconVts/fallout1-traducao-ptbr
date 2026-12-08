@@ -1,0 +1,100 @@
+{100}{}{Pelo que se vê, eles não devem ter viajado muito longe. Devem ter uma toca por perto.}
+{101}{}{Parece que eles viajaram até aqui de algum lugar próximo.}
+{102}{}{Parece que eles viajaram de algum lugar bem ao norte daqui.}
+{103}{}{Pelo visto, estavam apenas vagando pelos Ermos.}
+{104}{}{Você se meteu no meio de uma batalha feroz entre Escorpiões Radioativos e Ratos-Toupeira.}
+{105}{}{EMBOSCADA!!!}
+{106}{}{Você se deparou com uma grande matilha de Escorpiões Radioativos!}
+{107}{}{Você se deparou com uma matilha de Escorpiões Radioativos.}
+{108}{}{Você se deparou com uma família de Ratos-Toupeira.}
+{109}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva uma hora a mais.}
+{110}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais  }
+{111}{}{ horas.}
+{112}{}{Sua reserva de água está acabando, e a sua busca de uma hora não encontra mais água. A desidratação severa se instala, causando  }
+{113}{}{ pontos de dano à saúde.}
+{114}{}{Sua reserva de água está acabando, e a sua busca de  }
+{115}{}{ horas não encontra mais água. A desidratação severa se instala, causando  }
+{116}{}{ pontos de dano à saúde.}
+{117}{}{Você procura água na paisagem do alto deserto por uma hora, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu um ponto de dano à saúde.}
+{118}{}{Você procura água na paisagem do alto deserto por uma hora, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu  }
+{119}{}{ pontos de dano à saúde.}
+{120}{}{Você procura água na paisagem do alto deserto por  }
+{121}{}{ horas, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu um ponto de dano à saúde.}
+{122}{}{Você procura água na paisagem do alto deserto por  }
+{123}{}{ horas, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu  }
+{124}{}{ pontos de dano à saúde.}
+{125}{}{Você consegue evitar a desidratação graças às suas reservas de água.}
+#{12600}{}{Radscorpions hunt Mole rats among the ruined city walls.}
+{126}{}{Você topou com uns Escorpiões Radioativos caçando Ratos-Toupeira.}
+{127}{}{Humanoides magros e hostis, de pele esverdeada, se aproximam.}
+{128}{}{Sucata e pedras estão espalhadas por todo lado.}
+{129}{}{Um Escorpião Radioativo solitário emboscou você!}
+{130}{}{Você nota aqui um cadáver parcialmente devorado.}
+{131}{}{ESTOURO DA MANADA!!!}
+{132}{}{Você tropeça numa grande matilha de Escorpiões Radioativos!}
+{133}{}{Invasores emboscam você!}
+{134}{}{Uma matilha de escorpiões radioativos agressivos ataca do deserto!}
+{135}{}{Você encontra um grupo de guardas em patrulha.}
+{136}{}{Você encontra um comerciante com vários guardas.}
+{137}{}{Você vê um camponês conduzindo vários Brahmin.}
+{143}{}{Invasores!!!}
+{144}{}{Você se deparou com uma grande reunião de Ratos-Toupeira.}
+{145}{}{Você encontra um bando de Escorpiões Radioativos selvagens.}
+{146}{}{Você encontra uns camponeses sob ataque.}
+{169}{}{Você tropeça numa família de Escorpiões Radioativos.}
+{170}{}{Você encontra um comerciante viajante e seus guardas.}
+{171}{}{Você encontra um viajante morto.}
+#{17100}{}{You encounter a traveler.}
+#{17200}{}{You have stumbled across a small patch of ruined and deserted buildings.}
+{172}{}{Você tropeçou em alguns itens largados no chão.}
+{173}{}{Você avista os restos de uma caravana sendo saqueada por Invasores.}
+{196}{}{Escorpiões Radioativos se aproximando!}
+{197}{}{Ih... um grupo de ataque!}
+{198}{}{Você vê um Invasor solitário ao longe.}
+{199}{}{Você chega aos restos de um campo de batalha, com corpos espalhados por todo lado.}
+{200}{}{Escorpiões Radioativos se aproximando!}
+{223}{}{Você avista uma matilha de coiotes selvagens vagando.}
+{224}{}{Você nota vários indivíduos fazendo reconhecimento.}
+{225}{}{Você encontra um pequeno grupo de comerciantes e guardas.}
+{226}{}{Você vê uma pequena guerra em andamento: homens contra mutantes!}
+{227}{}{Uma imensa horda de Escorpiões Radioativos vem nesta direção!}
+{250}{}{Vários homens em Armadura Potente se aproximam de você.}
+{251}{}{Você vê um grupo de comerciantes e guardas.}
+{252}{}{Você vê uma batalha violenta em andamento entre vários Invasores do Deserto e um grupo de homens em Armadura Potente.}
+{253}{}{Você vê vários mutantes explorando um trecho de terreno hostil.}
+{254}{}{Você vê umas criaturas estranhas adiante...}
+{25500}{}{Você avista as ruínas de um minúsculo vilarejo.}
+{255}{}{Você encontra alguns itens.}
+{256}{}{Uma unidade de patrulha de Supermutantes está passando por perto!}
+{279}{}{Adiante, você vê sucata espalhada pela areia.}
+{280}{}{Você tropeça num bando de guerra de Supermutantes.}
+{281}{}{Você tropeça numa matilha de criaturas bizarras.}
+{282}{}{Você tropeça numa matilha de Escorpiões Radioativos famintos.}
+{283}{}{Você sente náusea, e o ar parece ondular com o calor.}
+{284}{}{Você tropeçou numa criatura flutuante bizarra.}
+{285}{}{Você encontra algo saído de um velho filme de ficção científica.}
+{286}{}{O Destroçador!!}
+{287}{}{Você tropeça numa matilha migratória de Escorpiões Radioativos.}
+{288}{}{Você encontra uma criatura mutante do deserto.}
+{299}{}{Você vê vários Escorpiões Radioativos a certa distância.}
+{300}{}{Você dá de cara com um camponês maltrapilho.}
+{301}{}{Você encontra um Rato-Toupeira.}
+{302}{}{O Destroçador!!}
+{303}{}{Você tropeça numa matilha migratória de Escorpiões Radioativos.}
+{304}{}{Scene_Type ==  }
+{305}{}{Você encontra o que sobrou dos guardas hostis do comerciante Duc.}
+{306}{}{Uma unidade de patrulha de mutantes está passando por perto, e com eles vêm umas criaturas estranhas!}
+{307}{}{Um pequeno bando de guerra de Supermutantes embosca você.}
+{308}{}{Parece que você se meteu numa guerra de gangues violenta!}
+{309}{}{Um grupo de membros de gangue hostis irrompe!}
+{310}{}{Um pequeno grupo de Invasores ataca!}
+{311}{}{Um pequeno grupo de membros de gangue ataca!}
+{312}{}{Ratos atacam você de repente!}
+{313}{}{Um enxame de Mantis ataca você de repente!}
+# Some special encounter text
+{314}{}{Ei! Eles estão mesmo lá fora.}
+{315}{}{Você vê um caminhão tombado ao longe.}
+{316}{}{Você tropeça em alguns carros destruídos no meio dos Ermos.}
+{317}{}{Ao nordeste, você avista uma cabine de polícia.}
+{318}{}{Você encontra uma manada de Brahmin selvagens. Você sente que há algo errado...}
+

@@ -1,0 +1,29 @@
+{100}{}{Posto de Segurança}
+{101}{}{Este terminal, 'Tylier', controla as Operações das Forças Especiais. Apresente a autorização de voz.}
+{102}{}{Nuna!}
+{103}{}{Ajuda eu. Eu tá com dodói.}
+{104}{}{Deixa eu entrar.}
+{105}{}{Eu sou }
+{106}{}{. Deixa eu passar.}
+{107}{}{O que você faz aqui?}
+{108}{}{Voz não reconhecida. Situação dos sistemas de segurança: armados.}
+{109}{}{Sou o sistema de segurança do Nível Azul. Todos os sistemas armados.}
+{110}{}{Você pode desarmar os sistemas?}
+{111}{}{Por que os sistemas estão armados se a guerra acabou?}
+{112}{}{Valeu.}
+{113}{}{Fui programado para manter os sistemas armados até que pessoal autorizado insira o código de voz correto.}
+{114}{}{Você desarma os sistemas para mim?}
+{115}{}{Tchau.}
+{116}{}{Substituição de voz: Gama Delta Delta. Desarmar todos os sistemas.}
+{117}{}{Você não tem autorização. Acesso negado.}
+{118}{}{Código inválido. Acesso negado.}
+{119}{}{Substituição de voz: Gama Ômicron Delta. Desarmar sistemas.}
+{120}{}{Substituição de voz: Ômicron Delta Delta. Desarmar sistemas.}
+{121}{}{Substituição de voz: Alfa Delta Delta. Desarmar sistemas.}
+{122}{}{Substituição de voz: Delta Ômicron Gama. Desarmar sistemas.}
+{123}{}{Tchau.}
+{124}{}{Substituição de voz confirmada. Desarmando os sistemas de segurança.}
+{125}{}{Não recebi ordens em contrário. O acesso à rede está indisponível; o processador central ZAX aparentemente foi destruído.}
+{126}{}{Tá bom. Substituição de voz: Sigma Alfa Delta. Desarmar sistemas.}
+{127}{}{Tchau.}
+{128}{}{Os sistemas de segurança estão desarmados no momento.}

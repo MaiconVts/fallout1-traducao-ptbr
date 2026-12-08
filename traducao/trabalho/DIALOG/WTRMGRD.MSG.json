@@ -1,0 +1,152 @@
+{
+ "arquivo": "DIALOG/WTRMGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard for the Water Merchants.",
+   "pt": "Você vê um guarda dos Water Merchants."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Halt. Non-merchant members are not allowed near the water tower\r\n or the pumps.",
+   "pt": "Alto. Quem não é membro dos comerciantes não pode chegar perto da Torre d'Água ou das bombas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're not allowed back here, leave now!",
+   "pt": "Você não pode ficar aqui atrás, saia agora!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This is area is off limits! Move away from the pumps.",
+   "pt": "Esta área é proibida! Afaste-se das bombas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Back away if you value your hide.",
+   "pt": "Afaste-se se dá valor à sua pele."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Last warning! Leave.",
+   "pt": "Último aviso! Saia."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You better leave while you still can.",
+   "pt": "É melhor sair enquanto ainda pode."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You have seconds to leave or be shot.",
+   "pt": "Você tem segundos para sair ou vai levar um tiro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Are you deaf? Leave now!",
+   "pt": "Não ouviu? Saia agora!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "That's it.",
+   "pt": "Chega."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You'll have to learn the hard way.",
+   "pt": "Vai aprender do jeito difícil."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You just don't listen.",
+   "pt": "Você simplesmente não escuta."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Teach him a lesson.",
+   "pt": "Deem uma lição nele."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Teach her a lesson.",
+   "pt": "Deem uma lição nela."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Non-merchant members are not allowed near the water tower or the pumps.",
+   "pt": "Quem não é membro dos comerciantes não pode chegar perto da Torre d'Água ou das bombas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You should leave.",
+   "pt": "Você deveria sair."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "We don't trust anyone, and we're not starting with you.",
+   "pt": "Não confiamos em ninguém, e não vamos começar por você."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You better stay away from the pumps.",
+   "pt": "É melhor ficar longe das bombas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "If you need something go to the Merchant's Chamber.",
+   "pt": "Se precisar de alguma coisa, vá à Câmara dos Comerciantes."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "We'll shoot. Don't even think of it.",
+   "pt": "Vamos atirar. Nem pense nisso."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "We won't let anyone jeopardize the life's blood of the Hub.",
+   "pt": "Não vamos deixar ninguém pôr em risco o sangue vital do Hub."
+  }
+ ]
+}

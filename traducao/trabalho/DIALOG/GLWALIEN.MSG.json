@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/GLWALIEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A frozen corpse.",
+   "pt": "Um cadáver congelado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This is definitely not of terrestrial origin.",
+   "pt": "Isto definitivamente não é de origem terrestre."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This body might be some kind of genetic experiment.",
+   "pt": "Este corpo pode ser algum tipo de experimento genético."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What? It's a dead body.",
+   "pt": "O quê? É um cadáver."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This frozen body looks odd.",
+   "pt": "Este corpo congelado parece estranho."
+  }
+ ]
+}

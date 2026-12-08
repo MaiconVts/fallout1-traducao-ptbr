@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/SEMICOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dim glowing computer.",
+   "pt": "Você vê um computador com um brilho fraco."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There is a trickle of power coming in. Most of the power seems\r\n to have been routed to maintain the few systems which are still\r\n semi-functioning.",
+   "pt": "Entra um fio de energia. A maior parte da energia parece ter sido desviada para manter os poucos sistemas que ainda estão semifuncionando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You notice nothing unusual.",
+   "pt": "Você não nota nada de incomum."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This computer is making a weird humming noise.",
+   "pt": "Este computador está fazendo um ruído estranho de zumbido."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "A monitor connected to this computer is printing the word\r\n 'System failure.' over and over.",
+   "pt": "Um monitor ligado a este computador está imprimindo a frase 'Falha no sistema.' sem parar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This computer appears to have been attacked by a ghoul.",
+   "pt": "Este computador parece ter sido atacado por um necrótico."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Lights are flashing on this computer but it seems random to you.",
+   "pt": "Luzes piscam neste computador, mas parecem aleatórias para você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This computer gives you a harmless shock when you touch it.",
+   "pt": "Este computador dá um choque inofensivo em você quando você o toca."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Upon inspection you notice that this computer has been used\r\n as a home by rats.",
+   "pt": "Ao inspecionar, você nota que este computador foi usado como lar por ratos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Random numbers are printing across a screen connected to this system.",
+   "pt": "Números aleatórios são impressos em uma tela ligada a este sistema."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This computer is making the worst noise you have ever heard. The\r\n word 'Jared' is displayed on the monitor.",
+   "pt": "Este computador está fazendo o pior ruído que você já ouviu. A palavra 'Jared' aparece no monitor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Half of this computer is black and charred from an old fire.",
+   "pt": "Metade deste computador está preta e carbonizada por um antigo incêndio."
+  }
+ ]
+}

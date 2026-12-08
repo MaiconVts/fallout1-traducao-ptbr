@@ -1,0 +1,146 @@
+{100}{}{Você vê Demetre.}
+{101}{}{Ei, e aí! Como vai? O nome é Demetre, Demetre Romara, chefe da melhor caravana dos Ermos. Está procurando trabalho?}
+{102}{}{Hmmm, você não parece nada forte, mas... então você DEVE mandar muito bem com armas para ter sobrevivido lá fora! Aposto que, quando a coisa aperta, você luta pra valer!}
+{103}{}{Você parece bem em forma.}
+{104}{}{Você parece bem forte.}
+{105}{}{Nossa, você parece forte!}
+{106}{}{Nossa! Você parece capaz de levantar uma montanha!}
+{107}{}{É, e daí?}
+{108}{}{E o que você tem com isso?}
+{109}{}{Hã?}
+{110}{}{É exatamente o que procuramos! Você gosta da emoção e da adrenalina de uma batalha, não gosta?! Balas voando para todo lado, zunindo na sua cabeça, rachando o inimigo ao meio, vendo o medo nos olhos dele! Ahhhh, isso é que é vida! Você parece o tipo de pessoa que nos serviria bem, e nós pagamos bem! Ah, se pagamos! Acabamos de abrir algumas vagas, se você tiver interesse; mas é claro que tem, não é?!}
+{111}{}{Quanto pagam?}
+{112}{}{Eu mato qualquer coisa que entrar no nosso caminho!}
+{113}{}{Não, valeu.}
+{114}{}{Preciso de um chip de água.}
+{115}{}{O que você sabe sobre as caravanas desaparecidas?}
+{116}{}{Preciso ir.}
+{117}{}{Ugggg uggg!}
+{118}{}{Pagamos 600 Hub Bucks por serviço! Em cada trecho! Dizem que pegamos todas as rotas perigosas, mas eu digo que são as mais empolgantes! Você precisa de um pouco de emoção na vida, não é? Claro que precisa!}
+{119}{}{Puxa, acho que é exatamente isso que eu procuro!}
+{120}{}{Você sempre fala tão alto?}
+{121}{}{Perigoso?}
+{122}{}{Não, valeu, parceiro.}
+{123}{}{Pode apostar que é! Vá falar com a Keri na sala ao lado, ela avisa quando sai a próxima caravana.}
+{124}{}{Parceiro? Que diabo é isso? Bom, tanto faz pra mim.}
+{125}{}{O que foi, tem medo de barulho alto ou coisa assim?}
+{126}{}{Sim.}
+{127}{}{Só à noite.}
+{128}{}{Não, só estava me perguntando se você era surdo ou burro.}
+{129}{}{Não, mas meus ouvidos estavam começando a doer.}
+{130}{}{Ha! Talvez os dois! Bom, vá falar com a Keri na sala ao lado se quiser um trabalho.}
+{131}{}{Você é do tipo que se acha esperto, é? Bom, pra mim tanto faz! Contanto que defenda as caravanas, eu fico satisfeito. Vá falar com a Keri na sala ao lado se quiser um trabalho.}
+{132}{}{Ha! Essa foi boa! Bom, se acha que aguenta a escuridão, venha falar comigo.}
+{133}{}{Claro que é perigoso -- senão por que eu soltaria 600 Hub Bucks?}
+{134}{}{Ah, tudo bem. Tchau.}
+{135}{}{Mesmo assim eu aceito o trabalho.}
+{136}{}{Saia daqui antes que eu arranque a sua cabeça!}
+{137}{}{Eu vou enfiar a sua cabeça onde o sol não bate!}
+{138}{}{Chega!}
+{139}{}{Claro que vai! Vá falar com a Keri na sala ao lado, ela cuida das escalas.}
+{140}{}{Puxa, que decepção, mas tudo bem.}
+{141}{}{Isso! Gostei de você! Contratação fechada! Vá falar com a Keri na sala ao lado, ela vai colocar você em uma caravana.}
+{142}{}{Um chip de água? Hmmm, nunca ouvi falar. Talvez você queira perguntar em alguma das lojas lá fora -- elas têm um monte de coisa. Então, queria um trabalho?}
+{143}{}{Bom, quanto paga?}
+{144}{}{Não, na verdade não.}
+{145}{}{Não muito, só perdi duas. Realmente não faço ideia de por que atacam os Far Go Traders mais do que qualquer outro.}
+{146}{}{Alguma suspeita?}
+{147}{}{E as suas rotas e a carga?}
+{148}{}{Certo, valeu.}
+{149}{}{Quem quer que esteja fazendo isso deve ter um grupo de invasores e tanto. Nossas caravanas são bem armadas e era de se esperar que alguém já tivesse escapado. Não deixam nem rastro.}
+{150}{}{Então, quanto paga esse trabalho?}
+{151}{}{E as suas rotas e a carga?}
+{152}{}{Certo, valeu.}
+{153}{}{Ora, nós vamos a lugares mais perigosos que eles e a nossa carga é melhor!}
+{154}{}{Como assim, a sua carga é melhor?}
+{155}{}{Só conferindo, valeu.}
+{156}{}{Isso é conversa fiada!}
+{157}{}{Bom, tudo bem -- talvez não seja melhor, mas carregamos uma variedade maior que a deles.}
+{158}{}{Certo, valeu.}
+{159}{}{Sabe, a Beth anda falando de um Destroçador. Eu investigaria isso se fosse você! Ouvi uns boatos de outras fontes sobre algo rondando à noite no noroeste.}
+{160}{}{Desculpe, mas nos pagam bem para garantir que o serviço seja feito! Só contratamos os melhores! Precisamos de homens e mulheres confiáveis nessas caravanas!}
+{161}{}{Como se eu quisesse mesmo um trabalho, seu idiota gritão!}
+{162}{}{Desculpe o incômodo.}
+{163}{}{Por favor, posso ter outro trabalho?}
+{164}{}{Huta?}
+{165}{}{Eu disse que não vamos contratar você!}
+{166}{}{Desculpe, cansei de correr riscos com você!}
+{167}{}{Você está perdendo o seu tempo aqui!}
+{168}{}{Por favor, pare de me incomodar!}
+{169}{}{Cai fora.}
+{170}{}{Demetre ignora você.}
+{171}{}{Não contrato viciados em Narcos imundos! Se quer trabalho, é melhor se desintoxicar!}
+{172}{}{Eu não tenho vício em Nar... quer dizer... Argh!}
+{173}{}{Blé!}
+{174}{}{Usando Narcos, é? Ainda bem que não vamos contratar você de novo!}
+{175}{}{Claro que não! Acho que você não faz ideia do quanto está em jogo! Não podemos correr o risco! Eu nem sei como os Far Go Traders ainda estão no negócio com tantas caravanas desaparecidas!}
+{176}{}{Desculpe, você vai ter que ver se alguma das outras casas arrisca com você. Eu não posso me dar ao luxo de arriscar de novo.}
+{177}{}{Saia daqui, você me dá nojo!}
+{178}{}{Ei! O que você pensa que está fazendo?}
+{179}{}{Isso leva ao nosso depósito.}
+{180}{}{Só pode ser aberta do outro lado.}
+{181}{}{Você é esquisito.}
+{182}{}{Você está perdendo o seu tempo.}
+{183}{}{Ele ignora você.}
+{184}{}{E então? Quer um trabalho ou não? Estou oferecendo uma ótima chance de emoção e muito dinheiro! Nunca se tem demais de nenhum dos dois!}
+{185}{}{Ah, é. Quanto era mesmo?}
+{186}{}{Eu mato qualquer coisa que entrar no nosso caminho!}
+{187}{}{Não, valeu.}
+{188}{}{Preciso de um chip de água.}
+{189}{}{O que você sabe sobre as caravanas desaparecidas?}
+{190}{}{Preciso ir.}
+{191}{}{Ruk luk?}
+{192}{}{Ei, você fez um ótimo trabalho naquela última caravana -- mandou bem! Precisa de alguma coisa?}
+{193}{}{É, queria outro trabalho.}
+{194}{}{Preciso de um chip de água.}
+{195}{}{O que você sabe sobre as caravanas desaparecidas?}
+{196}{}{Não. Só passei para dar um oi.}
+{197}{}{Nada, tchau.}
+{198}{}{Perdemos toda a nossa carga! Sinto muito, mas não podemos mais contratar você.}
+{199}{}{Você teve sorte, quase perdemos aquela caravana de onde você fugiu! Sinto muito, mas não podemos mais contratar você para nenhum trabalho.}
+{200}{}{Não estamos contratando, então o que você quer?}
+{201}{}{Cai fora! Não estamos contratando.}
+{202}{}{Preciso de um chip de água.}
+{203}{}{Conte o que você sabe sobre as caravanas desaparecidas.}
+{204}{}{Quero a sua cara feia fora do meu caminho!}
+{205}{}{Quero a sua cabeça num espeto!}
+{206}{}{Deixa pra lá.}
+{207}{}{Ruk luk?}
+{208}{}{Acha que aguenta o tranco? Não me faça rir!}
+{209}{}{Bom, você deveria falar com a minha filha, a Keri; ela cuida de tudo isso! Está na sala ao lado.}
+{210}{}{Eu já disse. Fale com a Keri na sala ao lado.}
+{211}{}{A sua filha?}
+{212}{}{Aquela coisa feia é a sua filha? Isso explica muita coisa!}
+{213}{}{Certo.}
+{214}{}{Sim, ela é o meu orgulho e alegria! Não é linda? Fale com ela quando quiser outro trabalho. Um dia... espero que logo, eu possa me aposentar e ela assuma o meu lugar.}
+{215}{}{Não vai poder se estiverem os dois mortos!}
+{216}{}{Certo, valeu.}
+{217}{}{Você ousa insultar a família dos outros? Eu devia arrancar o seu coração!}
+{218}{}{Desculpe, eu só estava brincando!}
+{219}{}{Eu vou fazer mais do que insultar você!}
+{220}{}{Tarde demais para pedir desculpas! [O rosto dele fica bem vermelho... depois, numa voz calma e controlada.] Suma, antes que eu cumpra a minha ameaça!}
+{221}{}{Essa é a sua tentativa fracassada de ameaça?}
+{222}{}{Não é uma ameaça! Você está prestes a morrer!}
+{223}{}{Pois é, eu me esforcei ao máximo!}
+{224}{}{Não, desculpe. Preciso ir. Tchau!}
+{225}{}{Bom, tenho que admitir, já ouvi melhores.}
+{226}{}{É, eu sei. Até mais.}
+{227}{}{Bom, você ainda vai morrer!}
+{228}{}{Hã, tudo bem.}
+{229}{}{Então, o que está esperando? Há caravanas para tocar!}
+{230}{}{Elas ainda não estão prontas para partir.}
+{231}{}{Ainda tenho algumas coisas para fazer primeiro.}
+{232}{}{Preciso de um chip de água.}
+{233}{}{Conte o que você sabe sobre as caravanas desaparecidas.}
+{234}{}{Certo, tchau.}
+{235}{}{Rik rok?}
+{236}{}{Roerow?}
+{237}{}{Droga! Você está perdendo muita ação boa! Tenho certeza de que há muita gente, criatura e coisa esperando para atacar as caravanas! Nada supera um bom tiroteio! Aqui, pegue isto, vai servir de brinquedo até a próxima caravana ficar pronta. [Ele entrega uma granada de fragmentação.]}
+{238}{}{Droga! As nossas caravanas chegam a partir algum dia?}
+{239}{}{E o seu barco?}
+{240}{}{Não demore muito.}
+{241}{}{Keri, a agenda já está fechada?}
+{242}{}{Você precisa matar o inimigo antes que ele pegue você!}
+{243}{}{Não há nada como espremer a vida dos seus inimigos!}
+{244}{}{Nem pensar!}
+{245}{}{Droga, cadê a minha arma?!}

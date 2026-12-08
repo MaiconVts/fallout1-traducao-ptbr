@@ -1,0 +1,250 @@
+{
+ "arquivo": "DIALOG/LARYKNIG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Knight.",
+   "pt": "Você vê um Cavaleiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello Initiate. I'm Larry, how may I help you?",
+   "pt": "Olá, Iniciante. Eu sou o Larry, em que posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Vree said you could show me a laser pistol?",
+   "pt": "A Vree disse que você poderia me mostrar uma pistola laser?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Vree said you could give me a laser pistol.",
+   "pt": "A Vree disse que você poderia me dar uma pistola laser."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh, okay...",
+   "pt": "Hã, certo..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh, yea. These things are great. It's range is... well, as far\r\n as you can see. (Larry continues to talk for what seems like hours, but\r\n you seem to pick a few things up about the use of energy weapons.)",
+   "pt": "Ah, sim. Estas coisas são ótimas. O alcance é... bem, até onde a vista alcança. (Larry continua falando por horas, ao que parece, mas você acaba aprendendo algumas coisas sobre o uso de armas de energia.)"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Huh? But she knows these aren't ready yet... Oh, she must have\r\n meant show. Yea, I can show you. You see it runs off of energy cells\r\n that are constructed out of... (Larry goes on for what seems hours but\r\n you seem to pick a few things up about energy weapons.)",
+   "pt": "Hã? Mas ela sabe que elas ainda não estão prontas... Ah, ela deve ter querido dizer mostrar. Sim, posso mostrar. Veja, ela funciona com células de energia que são feitas de... (Larry continua por horas, ao que parece, mas você acaba aprendendo algumas coisas sobre armas de energia.)"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sure she did. I think you should leave outsider.",
+   "pt": "Claro que disse. Acho melhor você ir embora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I don't like liars, please leave.",
+   "pt": "Não gosto de mentirosos, por favor, saia."
+  },
+  {
+   "i": 10,
+   "n": 200,
+   "som": "",
+   "en": "This isn't right at all.",
+   "pt": "Isto não está certo de jeito nenhum."
+  },
+  {
+   "i": 11,
+   "n": 201,
+   "som": "",
+   "en": "There we go.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 12,
+   "n": 202,
+   "som": "",
+   "en": "The firing mechanism keeps jamming.",
+   "pt": "O mecanismo de disparo não para de travar."
+  },
+  {
+   "i": 13,
+   "n": 203,
+   "som": "",
+   "en": "That's much better.",
+   "pt": "Agora sim, muito melhor."
+  },
+  {
+   "i": 14,
+   "n": 204,
+   "som": "",
+   "en": "Almost got it.",
+   "pt": "Quase lá."
+  },
+  {
+   "i": 15,
+   "n": 205,
+   "som": "",
+   "en": "This is going to take a while.",
+   "pt": "Isto vai demorar um pouco."
+  },
+  {
+   "i": 16,
+   "n": 206,
+   "som": "",
+   "en": "That's the problem!",
+   "pt": "Era esse o problema!"
+  },
+  {
+   "i": 17,
+   "n": 207,
+   "som": "",
+   "en": "John, I think I isolated the problem.",
+   "pt": "John, acho que isolei o problema."
+  },
+  {
+   "i": 18,
+   "n": 208,
+   "som": "",
+   "en": "Damn!",
+   "pt": "Droga!"
+  },
+  {
+   "i": 19,
+   "n": 209,
+   "som": "",
+   "en": "Darn!",
+   "pt": "Poxa!"
+  },
+  {
+   "i": 20,
+   "n": 210,
+   "som": "",
+   "en": "My fault!",
+   "pt": "Foi culpa minha!"
+  },
+  {
+   "i": 21,
+   "n": 211,
+   "som": "",
+   "en": "I'm okay.",
+   "pt": "Estou bem."
+  },
+  {
+   "i": 22,
+   "n": 212,
+   "som": "",
+   "en": "Okay, that hurt.",
+   "pt": "Certo, isso doeu."
+  },
+  {
+   "i": 23,
+   "n": 213,
+   "som": "",
+   "en": "I meant to do that.",
+   "pt": "Foi de propósito."
+  },
+  {
+   "i": 24,
+   "n": 214,
+   "som": "",
+   "en": "Why does that keep happening?",
+   "pt": "Por que isso continua acontecendo?"
+  },
+  {
+   "i": 25,
+   "n": 215,
+   "som": "",
+   "en": "My eyes!",
+   "pt": "Meus olhos!"
+  },
+  {
+   "i": 26,
+   "n": 216,
+   "som": "",
+   "en": "You're not a knight.",
+   "pt": "Você não é um Cavaleiro."
+  },
+  {
+   "i": 27,
+   "n": 217,
+   "som": "",
+   "en": "I need to talk to a knight.",
+   "pt": "Preciso falar com um Cavaleiro."
+  },
+  {
+   "i": 28,
+   "n": 218,
+   "som": "",
+   "en": "I don't understand, the power cells keep shorting out.",
+   "pt": "Não entendo, as células de energia não param de entrar em curto."
+  },
+  {
+   "i": 29,
+   "n": 219,
+   "som": "",
+   "en": "You should stand back these can be dangerous.",
+   "pt": "É melhor ficar longe, isto pode ser perigoso."
+  },
+  {
+   "i": 30,
+   "n": 220,
+   "som": "",
+   "en": "Please don't distract me.",
+   "pt": "Por favor, não me distraia."
+  },
+  {
+   "i": 31,
+   "n": 221,
+   "som": "",
+   "en": "Watch where you're standing.",
+   "pt": "Cuidado onde pisa."
+  },
+  {
+   "i": 32,
+   "n": 222,
+   "som": "",
+   "en": "You lost?",
+   "pt": "Você se perdeu?"
+  },
+  {
+   "i": 33,
+   "n": 223,
+   "som": "",
+   "en": "Sorry, I can't talk right now.",
+   "pt": "Desculpe, não posso conversar agora."
+  },
+  {
+   "i": 34,
+   "n": 300,
+   "som": "",
+   "en": "Energy Weapons increases 5%.",
+   "pt": "Armas de Energia aumentou 5%."
+  }
+ ]
+}

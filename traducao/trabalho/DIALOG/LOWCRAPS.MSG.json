@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/LOWCRAPS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you the low stakes Craps table. It costs $20 to play.",
+   "pt": "Você vê diante de si a mesa de Craps de apostas baixas. Custa $20 para jogar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You rolled a 7. You win!!",
+   "pt": "Você tirou 7. Você ganhou!!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You roll snake eyes. You lose.",
+   "pt": "Você tirou dois uns. Você perdeu."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You rolled ",
+   "pt": "Você tirou "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "! You win!!",
+   "pt": "! Você ganhou!!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You rolled ",
+   "pt": "Você tirou "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ". You lose.",
+   "pt": ". Você perdeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You rolled ",
+   "pt": "Você tirou "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " before rolling your point. You lose.",
+   "pt": " antes de tirar o seu ponto. Você perdeu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You rolled your point. You win.",
+   "pt": "Você tirou o seu ponto. Você ganhou."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You rolled ",
+   "pt": "Você tirou "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": ". This is your point. Rolling again.",
+   "pt": ". Este é o seu ponto. Jogando de novo."
+  }
+ ]
+}

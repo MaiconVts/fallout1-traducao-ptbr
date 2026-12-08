@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/MUTFRUIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You eat the fruit.",
+   "pt": "Você come a fruta."
+  }
+ ]
+}

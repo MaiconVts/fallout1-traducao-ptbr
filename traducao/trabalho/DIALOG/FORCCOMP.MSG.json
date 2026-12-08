@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FORCCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This computer is marked: Force Field Controls.",
+   "pt": "Este computador está marcado: Controles do Campo de Força."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You manipulate the computer and a moment later it sparks once\r\n and then shuts down.",
+   "pt": "Você mexe no computador e, um instante depois, ele solta uma faísca e desliga."
+  }
+ ]
+}

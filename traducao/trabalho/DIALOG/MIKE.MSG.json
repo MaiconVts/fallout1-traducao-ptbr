@@ -1,0 +1,103 @@
+{
+ "arquivo": "DIALOG/MIKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mike, the Old Town guard.",
+   "pt": "Você vê Mike, o guarda de Old Town."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Yeah, whatta' you want?",
+   "pt": "É, o que você quer?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "a...dum...um...",
+   "pt": "a...hã...um..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm not from around here. What part of town is this?",
+   "pt": "Não sou daqui. Que parte da cidade é esta?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Do you know where I can find a Water Chip?",
+   "pt": "Você sabe onde posso achar um chip de água?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Um... Bye.",
+   "pt": "Hum... Tchau."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ha. Just another Junkie. Go crash somewhere else, Junkhead.",
+   "pt": "Ha. Mais um que vive nas drogas. Vá desmaiar em outro lugar, cabeça de droga."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah. You must be lost. Most people wouldn't be caught dead in this part of town. This is the Eastside, or some call it Old Town. The Wastes of the Wastes.",
+   "pt": "É. Parece que você se perdeu. A maioria das pessoas não seria vista nem morta nesta parte da cidade. Este é o Eastside, ou Old Town, como alguns chamam. Os Ermos dos Ermos."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Do you know where I can find a Water Chip?",
+   "pt": "Você sabe onde posso achar um chip de água?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thanks for the info.  Bye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Water Chip? What are you? On dope? A chip made of water?",
+   "pt": "Chip de água? Está sob efeito de quê? Um chip feito de água?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Don't you be mouthing off to me, punk. Now I'm gonna have to put you in the ground.",
+   "pt": "Não venha me responder, figura. Agora vou ter que te enterrar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm not from around here. What part of town am I in?",
+   "pt": "Não sou daqui. Em que parte da cidade estou?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "arquivo": "DIALOG/CALEB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is Caleb, leader of the Regulators.",
+   "pt": "Este é o Caleb, líder dos Regulators."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a stern man in his thirties.",
+   "pt": "Você vê um homem sério na casa dos trinta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You should know that we don't like strangers here.  What do you want?",
+   "pt": "Fique sabendo que não gostamos de estranhos por aqui. O que você quer?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Good day. May I be of some assistance?",
+   "pt": "Bom dia. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm",
+   "pt": "Sou"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You have the look of someone important.",
+   "pt": "Você tem cara de gente importante."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Can you tell me a little about Adytum?",
+   "pt": "Pode me falar um pouco sobre Adytum?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can you tell me what's going on here in the Boneyard?",
+   "pt": "Pode me dizer o que está acontecendo aqui no Boneyard?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What's the history behind the Regulators?",
+   "pt": "Qual é a história dos Regulators?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Tell me more about the Children and the Followers.",
+   "pt": "Conte mais sobre a Prole e os Seguidores."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where can I find Zimmerman?",
+   "pt": "Onde posso encontrar o Zimmerman?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Have a nice day. Thanks.",
+   "pt": "Tenha um bom dia. Valeu."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nice enough town. Me an' the Regulators work hard to keep it that way.\r\n Anyone in particular you want to know about?",
+   "pt": "Cidadezinha boa. Eu e os Regulators trabalhamos duro para ela continuar assim. Quer saber de alguém em particular?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Who runs Adytum?",
+   "pt": "Quem manda em Adytum?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Who does trading here?",
+   "pt": "Quem faz o comércio aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nothing else, thanks.",
+   "pt": "Mais nada, valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Stay out of trouble, got it?\r\n I'm Caleb, and that's a name for you to remember,\r\n 'cause I'll be the one comin' after you if you screw up.",
+   "pt": "Fique longe de encrenca, entendeu? Eu sou o Caleb, e é um nome para você guardar, porque vou ser eu quem vai atrás de você se fizer besteira."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm Caleb. I train and organize the Regulators here.",
+   "pt": "Sou o Caleb. Eu treino e organizo os Regulators aqui."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yah, I guess. You got the Blades up north, a pretty pathetic herd\r\n of people, and the Gun Runners a little north and a ways to the east\r\n through the DeathClaw Playground.",
+   "pt": "É, acho que sim. Tem os Blades ao norte, um bando de gente bem patética, e os Gun Runners um pouco ao norte e um pedaço a leste, passando pelo Parquinho dos Destroçadores."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Also, a ways to the south of here you have the Children of the Cathedral,\r\n who run a hospital an' a big church. Up a little bit to the north and to\r\n the east you got the loony Followers of the Apocalypse, who are all peace-types.",
+   "pt": "Além disso, um pedaço ao sul daqui fica a Prole da Catedral, que toca um hospital e uma igreja grande. Um pouco ao norte e a leste ficam os malucos dos Seguidores do Apocalipse, todos do tipo pacifista."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Stay out of trouble.",
+   "pt": "Fique longe de encrenca."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You have a good day, too.",
+   "pt": "Tenha um bom dia você também."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You back again?",
+   "pt": "Voltou de novo?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "How c'n I help ya', son?",
+   "pt": "Como posso ajudar, rapaz?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What c'n I do fer ya', miss?",
+   "pt": "O que posso fazer por você, moça?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You'd best keep your weapons put away while you're in town.",
+   "pt": "É melhor manter as armas guardadas enquanto estiver na cidade."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Guga gu.",
+   "pt": "Guga gu."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry, but I don't have time for you.  Run along.",
+   "pt": "Desculpe, mas não tenho tempo para você. Circulando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Adytum here's run by Jon Zimmerman. He's an upright fella,\r\n takes good care o' the town. You should go an' see 'im. Anything else?",
+   "pt": "Adytum é comandada por Jon Zimmerman. É um sujeito correto, cuida bem da cidade. Vá falar com ele. Mais alguma coisa?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tine runs a shop over near the gates. It's down below the little bunker.\r\n He does all th' tradin' with the Hub and with outsiders like you. Anything else?",
+   "pt": "O Tine tem uma loja perto dos portões. Fica embaixo do bunkerzinho. Ele faz todo o comércio com o Hub e com forasteiros como você. Mais alguma coisa?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "We are the police force for Adytum. Most folks 'round here know\r\n enough not to cause any trouble.",
+   "pt": "Somos a força policial de Adytum. A maioria do povo por aqui sabe o suficiente para não causar problema."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm in charge of training the Regulators an' makin' sure that the skags are working hard enough, and that no one moves in on us here. Anythin' else?",
+   "pt": "Eu cuido de treinar os Regulators, de garantir que os skags estejam trabalhando o bastante e de impedir que alguém invada o nosso território. Mais alguma coisa?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, the Children of the Cathedral all live in this big\r\n black church-type building. They have some sort of big god,\r\n an' they go around tryin' to convert people to their cult.",
+   "pt": "Bem, a Prole da Catedral mora toda nesse prédio preto enorme, parecido com uma igreja. Eles têm um deus grande e saem por aí tentando converter gente para o culto deles."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You'll find him in the big building to the southwest.\r\n He might be able to put enough sentences together to let you know\r\n that we're looking for some help with the Blades.",
+   "pt": "Você vai encontrá-lo no prédio grande a sudoeste. Talvez ele consiga juntar frases suficientes para avisar que estamos procurando ajuda com os Blades."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What's going on with the Blades?",
+   "pt": "O que está acontecendo com os Blades?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanx for the info. Goodbye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Sure. What else do you want to know?",
+   "pt": "Claro. O que mais quer saber?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "They've done something to Zimmerman's half witted son.\r\n But like I said, go talk to Zimmerman about it.",
+   "pt": "Fizeram alguma coisa com o filho meio abobado do Zimmerman. Mas, como falei, vá falar com o Zimmerman sobre isso."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "All right I get the picture. I'll go talk to Zimmerman.",
+   "pt": "Tá bom, entendi. Vou falar com o Zimmerman."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So, Zimmerman gave you the scoop on the Blades. Whatever.\r\n I'm sure he'll want to know when you've done the job.",
+   "pt": "Então o Zimmerman contou sobre os Blades. Tanto faz. Tenho certeza de que ele vai querer saber quando o serviço estiver feito."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Where are the Blades?",
+   "pt": "Onde estão os Blades?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Why haven't you guys taken care of it yourself?",
+   "pt": "Por que vocês mesmos não resolveram isso?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yeah, I'll be back when the jobs done.",
+   "pt": "É, volto quando o serviço estiver feito."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "They're all to the north of here. You won't be able to miss their stench.\r\n Anything else?",
+   "pt": "Estão todos ao norte daqui. Não tem como não sentir o fedor deles. Mais alguma coisa?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "'cause its a waste of our time. I got better things to do\r\n than get out there and kill a few skags. Take more time showerin'\r\n up afterwards than dealin' with them. Anything else?",
+   "pt": "Porque é perda de tempo. Tenho coisa melhor a fazer do que sair por aí matando meia dúzia de skags. Levo mais tempo tomando banho depois do que lidando com eles. Mais alguma coisa?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "So you're back. Go talk to Zimmerman",
+   "pt": "Então voltou. Vá falar com o Zimmerman."
+  }
+ ]
+}

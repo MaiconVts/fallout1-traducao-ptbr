@@ -1,0 +1,260 @@
+{100}{}{Você vê Loxley, líder da Guilda dos Ladrões.}
+{101}{LOX_0}{É um presentinho dos meus pais. Aliás, de umas gerações antes deles. Gostou?}
+{102}{}{Combina com você.}
+{103}{}{Não, ofende os meus ouvidos.}
+{104}{LOX_0A}{Ora, obrigado. Dá um certo trabalho mantê-lo, com tão pouco refinamento por aqui, sabe como é. Mas chega disso. Loxley é o nome. E o seu?}
+{105}{}{Me chamo }
+{106}{}{.}
+{107}{}{E o que você tem a ver com isso?}
+{108}{}{Que lugar é este?}
+{110}{LOX_1F}{Que façanha admirável atravessar as defesas assim! Qual é o seu nome, querida?}
+{109}{LOX_1M}{Que belo feito atravessar as defesas, meu caro! Estou deveras impressionado. Diga-me o seu nome!}
+{111}{}{Me chamo }
+{112}{}{.}
+{113}{}{E o que você tem a ver com isso?}
+{114}{}{Que lugar é este?}
+
+# TRANSLATION NOTE: The following line is the player addressing Loxley (who is male).
+{115}{}{Você tem um sotaque bem interessante, sabia?}
+
+{116}{}{Você fala feito um idiota.}
+{117}{}{Nuhhh?}
+{118}{LOX_2F}{Um prazer conhecer você, na verdade... por ora. Vamos despachar logo a outra cortesia, sim? Que diabos, diabos, diabos você faz aqui?!}
+{119}{}{Quero entrar para o Círculo.}
+{120}{}{Preciso te perguntar algumas coisas.}
+{121}{}{Estou levando vocês todos para a cadeia.}
+{122}{LOX_3}{Ah, que gentil. Alguém querendo entrar. Pois bem, você trabalhou o bastante para merecer uma espiada. Mas se quer mesmo entrar, terá de fazer o Segundo Teste.}
+{123}{}{O que é isso?}
+{124}{}{Parece assustador... que tal eu passar?}
+{125}{}{Hã... qual foi o primeiro teste?}
+{126}{LOX_4}{Bastante simples, na verdade. Você prova que leva jeito para o roubo. Se conseguir, o mundo é seu! Se não, nunca mais nos verá. A menos que venha nos procurar. E se não entendeu, essa última parte é uma ameaça.}
+{127}{}{Qual é o teste?}
+{128}{}{Quer dizer que vocês vão mudar este lugar todo de endereço se eu falhar, ou tentar me matar?}
+{129}{}{Você está me ameaçando?}
+{130}{LOX_5}{É tão, tão simples. Em Heights você encontra a casa de Daren Hightower, gorda e madura, pronta para a colheita. Vai encarar a vida?! Aceita o desafio?}
+{131}{}{Estou nessa!}
+{132}{}{Nem pensar!}
+{134}{LOX_6F}{Esse é o espírito, querida!}
+{133}{LOX_6M}{Esse é o espírito, meu caro!}
+{135}{LOX_6B}{Fale com a Jasmine, na sala aqui fora. Ela dará os detalhes, um mapa e umas lembrancinhas para ajudar no caminho. Mas lembre-se: se pensar sequer em nos entregar à polícia, seremos uma lembrança antes de eles chegarem. Mas chega de tristeza. Até logo, boa sorte e tchauzinho!}
+{136}{LOX_7}{Pois então, por que diabos você está aqui? Turismo? O ambiente? Meu belo rosto?}
+{137}{}{Não, vim fazer algumas perguntas.}
+{138}{}{O rosto, certamente não.}
+{139}{}{Você tem razão, quero entrar para o Círculo.}
+{140}{LOX_8}{Só isso? Algumas perguntas! Pois bem, ou você tem uma coragem incrível ou é de uma burrice sem tamanho. Pergunte, pergunte!... e depois lhe mostraremos a porta, certo?}
+{141}{LOX_9}{Só pode estar brincando! Acha que eu cairia numa conversa dessas! Fora, ralé!}
+{142}{LOX_10}{Ora, que atitudezinha! Mas aqui somos todos amigos, não somos?}
+{143}{}{Não vejo por quê.}
+{144}{}{Você tem razão. Desculpe.}
+{145}{LOX_11}{Ohhh, coração partido. Perdemos a chance de camaradagem. [Suspiro] Jasmine, acompanhe esta criaturinha até a porta.}
+{146}{LOX_12}{Ooh, uma troca de farpas. Gosto de quem joga no limite. Creio que você será uma ótima adição ao nosso alegre grupinho. O que me diz?}
+{147}{}{Certo!}
+{148}{}{Digo que você é um lunático.}
+{149}{lox_12b}{Certo!}
+{150}{LOX_13}{Ora, que besteira. Lamento ouvir isso, na verdade. Você teria se dado muito bem no ramo. Mas o Círculo não é para os terminalmente estúpidos. Então, Jasmine, mostre a porta à nossa visita, por favor.}
+{151}{LOX_14}{Ora, o que pensa que eu sou? Se quer assassinato a sangue-frio, fale com Decker e seu bando. Se você falhar, o que parece muito mais provável a esta altura, simplesmente desapareceremos. Agora, então, quer tentar ou não?}
+{152}{}{Claro.}
+{153}{}{Não.}
+{154}{LOX_16}{Oh, não. Estou tão assustado. A vida é tão difícil. Loxley, prefiro ser covarde a vida inteira a ter um único momento de triunfo. Ah, é só mais gente sem coragem, não é? Fora!}
+{155}{LOX_17}{Ainda não percebeu, não é? O Primeiro Teste era só chegar até aqui! É a única razão pela qual estou considerando você.}
+{156}{}{Certo, farei o que você quiser!!}
+{157}{}{Qual é o próximo teste?}
+{158}{}{Bom, só preciso te fazer algumas perguntas.}
+{159}{LOX_18}{Ha ha ha. Ooh, isso é bastante divertido. Nos levar para a cadeia, é? E como, posso perguntar, você pretende realizar tal proeza?}
+{160}{}{Venham em silêncio e ninguém se machuca.}
+{161}{}{Bom, talvez eu deixe vocês em paz desta vez.}
+{162}{LOX_21}{O que tenho a ver com isso? É simples, na verdade. Diga-me o seu nome, ou lhe mostramos a porta.}
+{163}{}{Certo. Me chamo }
+{164}{}{.}
+{165}{}{Que tal eu mostrar a minha bota?}
+{166}{LOX_22}{Este é o famoso Círculo dos Ladrões! Pensei que soubesse, já que atravessou todas as defesas e afins. Mas não importa. Você tem bastante potencial, e o Círculo bem que precisa de alguém como você.}
+{167}{}{Certo, o que eu tenho que fazer?}
+{168}{}{Não, valeu. Mas gostaria de fazer algumas perguntas.}
+{169}{}{Nem pensar.}
+{170}{LOX_23}{Pois bem, você atravessou as minhas defesas, então certamente tem talento. Qual é o seu nome?}
+{171}{}{Me chamo }
+{172}{}{.}
+{173}{}{E o que você tem a ver com isso?}
+{174}{}{Que lugar é este?}
+
+# TRANSLATION NOTE: The following line is the player addressing Loxley (who is male).
+{175}{}{Você tem um sotaque bem interessante, sabia?}
+
+{176}{}{Você fala feito um idiota.}
+{177}{LOX_24}{O que diabos você quer?}
+{178}{}{O que eu fiz? Por que tanta hostilidade?}
+{179}{}{Ficar longe de você.}
+
+# TRANSLATION NOTE: The following line is the player addressing Loxley (who is male).
+{180}{}{Ei, estou do seu lado. Vim com boas intenções.}
+
+{181}{LOX_25}{Não gosto de você. Não sei por quê, e não me importo.}
+{182}{}{Me dê uma chance!}
+{183}{}{Bom, então você é só um idiota, não é?}
+{184}{LOX_26}{Obrigado por um momento tão encantador. Jasmine, acompanhe a nossa visita até a saída.}
+{185}{LOX_27}{Oh, que bom ver você de novo. Tem algo para mim?}
+{186}{}{Minha demissão. Decidi não fazer o seu teste idiota.}
+{187}{}{Ainda não consegui.}
+{188}{}{Aqui está o colar...}
+{189}{LOX_29}{Ha! Ha! Muito bem! Parabéns. Você agora é membro do mundialmente famoso Círculo dos Ladrões. Vamos chamar a Jasmine e brindar, certo?}
+{190}{LOX_30}{Oh, que engraçado. Preciso lhe dizer, porém, que não aprecio muito esse tipo de brincadeira. Uma risadinha. Uma tentativa de passar a perna no velho Loxley, é isso? Vou lhe dizer uma coisa. Mais uma chance. Traga o colar aqui.}
+{191}{LOX_31}{Você é mesmo um completo estorvo, não é?}
+{192}{LOX_32}{Que estupidez! Oh. Estou tão decepcionado que se sinta assim. Ah, bem, o nosso pequeno Círculo terá de prosseguir sem a sua presença cintilante. Que triste. Jasmine, a porta para a nossa visita. E sem direito a retorno, hein?}
+{193}{LOX_33}{Então o que diabos, diabos você está fazendo aqui? Xô! Vá embora. Só que desta vez volte com o colar.}
+{194}{}{Acontece algo interessante por aqui?}
+{195}{}{Fale-me do Hub.}
+{196}{}{Ouviu algum boato bom ultimamente?}
+{197}{}{Conte-me mais sobre o Círculo.}
+{198}{}{Estou procurando as caravanas desaparecidas. Alguma sugestão?}
+{199}{LOX_35}{Bem, a cidade inteira está em polvorosa, com as caravanas desaparecidas e tudo. Um tanto incômodo. Prejudica os negócios do Círculo, sabe como é?}
+{200}{}{Sabe quem pode ser o responsável?}
+{201}{}{Valeu. Posso fazer mais algumas perguntas?}
+{202}{LOX_36}{Não sei, mas espero que descubram logo. O povo está inquieto e isso torna o nosso ofício um pouco mais espinhoso, não acha? Sem falar em toda essa bobagem supersticiosa que anda circulando.}
+{203}{}{Que tipo de bobagem?}
+{204}{}{Valeu. Posso fazer mais algumas perguntas?}
+{205}{LOX_37}{Ora, uma besteira de que o Destroçador levou as caravanas e as carregou para o covil dele, para um chá da tarde.}
+{206}{}{Parece delicioso. Posso fazer mais algumas perguntas?}
+{207}{LOX_38A}{Oh, certamente. Somos todos amigos aqui.}
+{208}{lox_38b}{[Suspiro] Por que não?}
+{209}{LOX_38C}{Pergunte, pergunte.}
+{210}{LOX_39}{Não, na verdade. Você teve uma. Considere-se com sorte. Adeus, tchauzinho.}
+{211}{lox_40}{Nada que lhe interesse.}
+{212}{}{Tente a sorte.}
+{213}{}{Certo, valeu. Posso fazer mais algumas perguntas?}
+{214}{LOX_41}{Oh, nada. Só que a cidade inteira está de cabelo em pé com as caravanas desaparecidas. Só isso.}
+{215}{}{Nossa, valeu. Posso fazer mais algumas perguntas?}
+{216}{LOX_42}{Oh, o de sempre. As caravanas de comerciantes engordam à custa dos pobres, enquanto aquele vilão do Decker manipula todo mundo.}
+{217}{LOX_43}{Bem, tem o número de sempre de lojas e afins. Misture uns malucos da Prole da Catedral. Acrescente uma porção de Decker e seu Underground tornando a vida difícil para todos nós. Cubra com uma pitada de comerciantes gananciosos e isso quase resume tudo.}
+{218}{}{Comerciantes são basicamente escória, não é?}
+{219}{}{Parece que você apoia o Decker de verdade.}
+{220}{LOX_43A}{Próxima pergunta, por favor.}
+{221}{LOX_44}{Exatamente! Foi por isso que o Círculo foi fundado, entende? Você tem todos esses ricaços se alimentando dos pobres. E esses pobres estão só esperando por um herói. Por causa da ajuda que damos a eles, quase se curvam aos nossos pés.}
+{222}{}{O que há de errado em ganhar dinheiro?}
+{223}{}{Igualzinho a Robin Hood.}
+{224}{LOX_47}{Qual é o mal?! seu pequeno... bem, eu me enganei a seu respeito, não foi? Jasmine, mostre a porta a quem lambe as botas dos comerciantes!}
+{225}{LOX_48}{Você conhece a história! Eu sabia que havia algo de especial em você. Ah, meu avô contava essa há muito tempo. Aquilo sim era um ladrão! Mas chega disso. Mais alguma pergunta?}
+{226}{LOX_51}{Além das caravanas desaparecidas, não muito. Ah, espere. Um dos meus rapazes voltou ontem todo brilhando, com um toque de envenenamento por radiação. Negócio feio. Provavelmente chegou perto demais do velho Hot Spot.}
+{227}{LOX_53}{Roubamos dos ricos, simples assim. Damos uns, ora, dez a vinte por cento aos pobres de Old Town. O Círculo fica com vinte, e o resto vai para o ladrão. Nada mau para todos.}
+{228}{LOX_54}{Somos um bando de vigaristas! O que pensou que éramos, um bando de cozinheiros?}
+{229}{LOX_55A}{Você pode perguntar aos comerciantes, embora o seu tempo fosse mais bem gasto avaliando-os para um serviço de remoção noturna. Embora eu ache uma absoluta bobagem, pergunte por aí sobre o Destroçador. Ou até siga uma caravana para fora, se perdeu totalmente o juízo.}
+{230}{LOX_55B}{Ora, como diabos eu haveria de saber? Tenho cara de comerciante?}
+{231}{LOX_56}{Duas regras básicas. Um, nunca seja pego; e dois, nunca, jamais, roube do Círculo. Largue isso.}
+{232}{LOX_57}{Você simplesmente não pegou o jeito, não é? Jasmine, a porta para a nossa visita sem juízo, e não deixe que eu veja esse rosto de novo.}
+{233}{LOX_58}{Acho que você não entendeu bem. Guarde isso para os comerciantes, sim?}
+{234}{LOX_59}{O que diabos você está fazendo aqui dentro? Fora!}
+{235}{LOX_60}{Veja bem, é como eu disse...}
+{236}{LOX_61}{Bem, como eu disse...}
+{237}{LOX_62}{Você tem a cabeça oca? Eu já disse...}
+{238}{LOX_63}{Qual é o problema, falta de ouvido ou de miolo? Como eu disse...}
+{239}{LOX_64}{Não é nada divertido me repetir.}
+{240}{LOX_65}{Ugh! Não adianta. Obviamente, nenhuma martelada consegue enfiar essa informação no seu crânio grosso.}
+{241}{LOX_66}{Não. O Decker é esperto. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos comerciantes, enquanto os coloca uns contra os outros. Não é alguém com quem se queira mexer, mas geralmente pode ser encontrado no Maltese Falcon.}
+{242}{LOX_67}{É um vendedor de armas na parte norte de Old Town. Sujeito perigosíssimo, algumas das armas dele são letais demais.}
+{243}{LOX_68}{Na verdade, não gosta muito de nós.}
+{244}{LOX_69}{O Harold? É boa gente, para um necrótico e tudo mais. Mora no lado sul.}
+{245}{LOX_70}{O braço direito do Decker, definitivamente não é alguém com quem se meter. Costuma ser encontrado no Maltese Falcon.}
+{246}{LOX_71}{Eles. Sentados lá, altivos e poderosos, na sua Torre d'Água ao sul de Downtown, cobrando de todos nós, gente decente, por cada gota de água que brota do chão. Deviam levar um tiro, todos eles, deviam.}
+{247}{LOX_72}{Têm uma lojinha geral em Downtown. Não dá para confiar neles, porém. Escondidos no maldito armazém a maior parte do tempo. Vendem uns Narcos e kits de primeiros socorros de primeira, é verdade. Bem mais baratos que os idiotas da Prole da Catedral, posso lhe garantir.}
+{248}{LOX_73}{A coisa mais próxima de decente entre as três caravanas. Errou por poucas milhas.}
+{249}{LOX_74}{Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo.}
+{250}{lox_75}{Fica no meio da cidade.}
+{251}{LOX_76}{Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo.}
+{252}{LOX_77}{Parece que todo dia some mais uma. O povo tem medo de sair da cidade sem proteção. Alguns até culpam o Destroçador.}
+{253}{LOX_78}{Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra.}
+{254}{LOX_79}{A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado.}
+{255}{LOX_80}{Prédios chiques. Comprados com o sangue dos pobres.}
+{256}{LOX_81}{Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto.}
+{257}{LOX_82}{Aquele sim é um grupo assustador. Desfilam o dia todo falando do seu Deus Sombrio, como se ele fosse a melhor coisa desde bolso de comerciante furado. Eles curam por um preço bem baixo, isso eu admito. Você os encontra naquele hospital deles em Downtown.}
+{258}{LOX_83}{Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra.}
+{259}{LOX_84}{É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo.}
+{260}{LOX_85}{São os cabeças-de-lata do Boneyard. Brigam há anos e nem sabem mais por quê. Uma estupidez, é o que é.}
+{261}{LOX_86}{Oh, que mulher! Foi ladra aqui, até decidir se mudar para o sul, para o Boneyard. A última notícia é que se juntou aos Blades. Ah, bem, o cérebro não era o seu forte.}
+{262}{LOX_87}{Hmm, não faço a mais vaga ideia.}
+{263}{LOX_88}{Realmente não sei.}
+{264}{LOX_89}{Hmm. Não tenho pista alguma, na verdade.}
+{265}{LOX_90}{Bem, [Som de desdém], como é que alguém tão completamente idiota passou pelas minhas defesas? Sinto muito, gênios idiotas não são permitidos, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor.}
+{266}{LOX_91}{Fale com a Jasmine e ela lhe dará os detalhes.}
+{267}{}{Loxley parece ocupado demais para conversar.}
+{268}{}{A Jasmine lhe dará a sua recompensa.}
+
+
+# Loxley Tell-Me-Abouts generic responses
+{980}{LOX_87}{Hmm, não faço a mais vaga ideia.}
+{981}{LOX_88}{Realmente não sei.}
+{982}{LOX_89}{Hmm. Não tenho pista alguma, na verdade.}
+{983}{LOX_90}{Bem, [Som de desdém], como é que alguém tão completamente idiota passou pelas minhas defesas? Sinto muito, gênios idiotas não são permitidos, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor.}
+
+
+#
+# Loxley Tell-Me-Abouts
+#
+
+{1000}{}{Decker}
+{1001}{}{Jacob}
+{1002}{}{Polícia}
+{1003}{}{Harold}
+{1004}{}{Kane}
+{1006}{}{Crimson}
+{1007}{}{Traders}
+{1008}{}{Caravanas}
+{1009}{}{Market}
+{1010}{}{Destroçador}
+{1011}{}{Desaparecidos}
+{1012}{}{Hot}
+{1013}{}{Town}
+{1014}{}{Heights}
+{1015}{}{Bob's}
+{1016}{}{Catedral}
+{1017}{}{Irmandade}
+{1018}{}{Angel's}
+{1019}{}{Blades}
+{1020}{}{Razor}
+{1021}{}{Merchants}
+{1022}{}{Spot}
+{1023}{}{Iguana}
+{1024}{}{Bits}
+{1025}{}{Bobs}
+{1026}{}{Aço}
+{1027}{}{Angels}
+{1028}{}{Boneyard}
+{1029}{}{Caravan}
+{1030}{}{Destroçador}
+{1031}{}{Destroçador}
+{1032}{}{Glow}
+{1033}{}{Oldtown}
+{1034}{}{Old}
+
+{1100}{LOX_66}{Não. O Decker é esperto. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos comerciantes, enquanto os coloca uns contra os outros. Não é alguém com quem se queira mexer, mas geralmente pode ser encontrado no Maltese Falcon.}
+{1101}{LOX_67}{É um vendedor de armas na parte norte de Old Town. Sujeito perigosíssimo, algumas das armas dele são letais demais.}
+{1102}{LOX_68}{Na verdade, não gosta muito de nós.}
+{1103}{LOX_69}{O Harold? É boa gente, para um necrótico e tudo mais. Mora no lado sul.}
+{1104}{LOX_70}{O braço direito do Decker, definitivamente não é alguém com quem se meter. Costuma ser encontrado no Maltese Falcon.}
+{1106}{LOX_72}{Têm uma lojinha geral em Downtown. Não dá para confiar neles, porém. Escondidos no maldito armazém a maior parte do tempo. Vendem uns Narcos e kits de primeiros socorros de primeira, é verdade. Bem mais baratos que os idiotas da Prole da Catedral, posso lhe garantir.}
+{1107}{LOX_73}{A coisa mais próxima de decente entre as três caravanas. Errou por poucas milhas.}
+{1108}{LOX_74}{Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo.}
+{1109}{lox_75}{Fica no meio da cidade.}
+{1110}{LOX_76}{Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo.}
+{1111}{LOX_77}{Parece que todo dia some mais uma. O povo tem medo de sair da cidade sem proteção. Alguns até culpam o Destroçador.}
+{1112}{LOX_78}{Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra.}
+{1113}{LOX_79}{A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado.}
+{1114}{LOX_80}{Prédios chiques. Comprados com o sangue dos pobres.}
+{1115}{LOX_81}{Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto.}
+{1116}{LOX_82}{Aquele sim é um grupo assustador. Desfilam o dia todo falando do seu Deus Sombrio, como se ele fosse a melhor coisa desde bolso de comerciante furado. Eles curam por um preço bem baixo, isso eu admito. Você os encontra naquele hospital deles em Downtown.}
+{1117}{LOX_83}{Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra.}
+{1118}{LOX_84}{É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo.}
+{1119}{LOX_85}{São os cabeças-de-lata do Boneyard. Brigam há anos e nem sabem mais por quê. Uma estupidez, é o que é.}
+{1120}{LOX_86}{Oh, que mulher! Foi ladra aqui, até decidir se mudar para o sul, para o Boneyard. A última notícia é que se juntou aos Blades. Ah, bem, o cérebro não era o seu forte.}
+{1121}{LOX_71}{Eles. Sentados lá, altivos e poderosos, na sua Torre d'Água ao sul de Downtown, cobrando de todos nós, gente decente, por cada gota de água que brota do chão. Deviam levar um tiro, todos eles, deviam.}
+{1122}{LOX_78}{Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra.}
+{1123}{LOX_81}{Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto.}
+{1124}{LOX_81}{Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto.}
+{1125}{LOX_81}{Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto.}
+{1126}{LOX_83}{Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra.}
+{1127}{LOX_84}{É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo.}
+{1128}{LOX_84}{É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo.}
+{1129}{LOX_74}{Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo.}
+{1130}{LOX_76}{Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo.}
+{1131}{LOX_76}{Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo.}
+{1132}{LOX_78}{Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra.}
+{1133}{LOX_79}{A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado.}
+{1134}{LOX_79}{A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado.}

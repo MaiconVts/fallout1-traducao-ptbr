@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/CRASHRM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "[You are in your room. Do you want to rest here until tomorrow morning?]",
+   "pt": "[Você está no seu quarto. Quer descansar aqui até amanhã de manhã?]"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "[Yes]",
+   "pt": "[Sim]"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "[No]",
+   "pt": "[Não]"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You awaken refreshed.",
+   "pt": "Você acorda com disposição renovada."
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "arquivo": "DIALOG/SINTHIA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sinthia, the seductive sellbaby.",
+   "pt": "Você vê a Sinthia, a sedutora garota de programa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a pouty, shapely woman.",
+   "pt": "Você vê uma mulher de curvas bonitas e beicinho."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey, darling, how you doing?",
+   "pt": "Oi, meu bem, como vai?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Tudo bem. Tchau."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Just fine, but I could be better.",
+   "pt": "Vou bem, mas poderia estar melhor."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uhh.",
+   "pt": "Uhh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Oh, baby, I understand. You gotta run home to momma.\r\n Well, come back here when you need some luvin'!",
+   "pt": "Ah, benzinho, entendo. Você precisa correr para a mamãe. Bom, volte aqui quando precisar de um carinho!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, sweets, same to you.",
+   "pt": "É, meu bem, o mesmo para você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You'll find whatever, or whoever, you're looking for,\r\n honey, and that'll make you all better, I'm sure.",
+   "pt": "Você vai encontrar o que, ou quem, estiver procurando, meu bem, e isso vai te deixar bem melhor, tenho certeza."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Maybe I can help you with that.",
+   "pt": "Talvez eu possa ajudar com isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Maybe you can. How much to you charge?",
+   "pt": "Talvez você possa. Quanto você cobra?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I wouldn't let my dog touch you.",
+   "pt": "Eu não deixaria nem meu cachorro encostar em você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Oh, baby, if you got to ask . . . more than you can afford.\r\n Maybe next time, sugar. See you around.",
+   "pt": "Ah, benzinho, se precisa perguntar... é mais do que você pode pagar. Quem sabe da próxima vez, docinho. A gente se vê."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, sugar, that's just plain disgusting.",
+   "pt": "Ah, docinho, isso é simplesmente nojento."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Oh, gawd, please help me.",
+   "pt": "Ai, meu Deus, me ajudem."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Please don't let him kill me.",
+   "pt": "Por favor, não deixem ele me matar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm too young to die.",
+   "pt": "Sou jovem demais para morrer."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Oh, gawd, I'm too pretty to die.",
+   "pt": "Ai, meu Deus, sou bonita demais para morrer."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Thank you for what you did. No one ever took care of me like\r\n that before.",
+   "pt": "Obrigada pelo que você fez. Ninguém nunca cuidou de mim assim."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I can really take care of you later.",
+   "pt": "Depois eu posso cuidar muito bem de você."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Unh.",
+   "pt": "Unh."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Obrigada de novo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Is that all you can think about? Geez. Some people.",
+   "pt": "É só nisso que você consegue pensar? Nossa. Tem cada um."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I mean, my boss didn't even send some of his goons to help.\r\n You'd think for all the cash I make for that loser, he\r\n would at least live up to his part of the bargain.",
+   "pt": "Quer dizer, meu chefe nem mandou um dos capangas dele para ajudar. Com todo o dinheiro que eu rendo para aquele fracassado, ele podia pelo menos cumprir a parte dele no trato."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Who's your boss?",
+   "pt": "Quem é o seu chefe?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What bargain?",
+   "pt": "Que trato?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Gizmo, of course. He runs all the sin in this town.\r\n Killian sure as hell wouldn't put up with me or my kind.\r\n If it wasn't for the fact that I make Giz a whole hell of\r\n a lot of money, I'd have to do other things to him.",
+   "pt": "O Gizmo, claro. Ele comanda todo o pecado desta cidade. O Killian com certeza não toleraria gente como eu. Se eu não rendesse uma baita grana para o Giz, teria que fazer outras coisas com ele."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "And, honey, those thoughts just don't do my stomach a whole\r\n lot of good.",
+   "pt": "E, benzinho, esses pensamentos não fazem muito bem para o meu estômago."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What else does Gizmo control?",
+   "pt": "O que mais o Gizmo controla?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You should just hang it up and move on with your life.",
+   "pt": "Você devia largar isso e seguir com a sua vida."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You're telling me. But what else can I do? It seems like\r\n my life has been designed by someone else. Oh, well. A\r\n girl has to make a living.",
+   "pt": "Nem me fale. Mas o que mais eu posso fazer? Parece que a minha vida foi planejada por outra pessoa. Fazer o quê. Uma garota tem que ganhar a vida."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "But sugar, this one's for free.",
+   "pt": "Mas, docinho, esta aqui é por conta da casa."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Thanks again, honey. We women gotta stick together.",
+   "pt": "Obrigada de novo, benzinho. Nós, mulheres, temos que ficar unidas."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Just about every bad thing a person could do in this town.\r\n He owns the Casino. He runs me and some of the other\r\n gals, even some little kids. I hear he is trying to take\r\n over the bar.",
+   "pt": "Quase tudo de ruim que alguém poderia fazer nesta cidade. Ele é dono do Casino. Ele manda em mim e em algumas outras garotas, até em umas criancinhas. Ouvi dizer que está tentando tomar o bar."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You stay away from him, okay? Take it from me, he is not\r\n the kind of patron he wants to make you think he is.\r\n Stay away.",
+   "pt": "Fique longe dele, tá? Pode acreditar, ele não é o tipo de cliente que quer te fazer pensar que é. Fique longe."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Giz wants to take care of Killian, if you get my meaning.",
+   "pt": "O Giz quer dar um jeito no Killian, se é que me entende."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Why, honey, I take care of men, and they take care of me in\r\n return. Gizmo gets 25% and I supposedly get his protection.\r\n You saw how well that went, huh?\"",
+   "pt": "Ora, benzinho, eu cuido dos homens, e eles cuidam de mim em troca. O Gizmo fica com 25% e eu supostamente tenho a proteção dele. Você viu como isso funcionou bem, hein?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What else does Gizmo control?",
+   "pt": "O que mais o Gizmo controla?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You feel like paying another visit to Sinthia.",
+   "pt": "Você sente vontade de fazer outra visita à Sinthia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Maybe Sinthia would like some company . . .",
+   "pt": "Talvez a Sinthia queira companhia..."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You shit! You killed him! Why did you have to kill him?\r\n You bastard! I can't believe you killed him. All he wanted was someone to\r\n talk to. You don't care about human life, do you?",
+   "pt": "Seu merda! Você o matou! Por que teve que matar ele? Seu desgraçado! Não acredito que você o matou. Tudo que ele queria era alguém para conversar. Você não liga para a vida humana, né?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You shit! You killed him! Why did you have to kill him?\r\n You bitch! I can't believe you killed him. All he wanted was someone to\r\n talk to. You don't care about human life, do you?",
+   "pt": "Sua merda! Você o matou! Por que teve que matar ele? Sua desgraçada! Não acredito que você o matou. Tudo que ele queria era alguém para conversar. Você não liga para a vida humana, né?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Just get the hell out of my room!",
+   "pt": "Dê o fora do meu quarto!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You killed him! I can't believe you killed him. All he\r\n wanted was someone to talk to . . .",
+   "pt": "Você o matou! Não acredito que você o matou. Tudo que ele queria era alguém para conversar..."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "He ain't dead. He's just gonna have a hurt head when he\r\n wakes up.",
+   "pt": "Ele não morreu. Só vai acordar com a cabeça doendo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yeah, whatever. Get the hell out of my room!",
+   "pt": "Sei, tanto faz. Dê o fora do meu quarto!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Oh, sorry. I though he was dead. I though you killed him.\r\n He's not such a bad guy, after all. Just a little lonely.",
+   "pt": "Ah, desculpe. Achei que ele tinha morrido. Achei que você tinha matado ele. Ele não é um cara tão ruim, afinal. Só um pouco solitário."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You again. What can I help you with this time?",
+   "pt": "Você de novo. Em que posso ajudar desta vez?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Just stopping by to see how you are doing.",
+   "pt": "Só passei para ver como você está."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I've got $40, if you got ten minutes.",
+   "pt": "Tenho $40, se você tiver dez minutos."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I need some more info on your boss.",
+   "pt": "Preciso de mais informações sobre o seu chefe."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Ah, honey, I don't think so. Imagine how the children\r\n would turn out.",
+   "pt": "Ah, benzinho, acho que não. Imagine como os filhos ficariam."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Doing fine, thanks to you, sugar.",
+   "pt": "Vou bem, graças a você, docinho."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What do you want to know, but make it short, honey, I'm on\r\n the clock.",
+   "pt": "O que você quer saber? Mas seja rápido, benzinho, tenho hora marcada com o próximo."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "How many guards does he have?",
+   "pt": "Quantos guardas ele tem?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Where does he stash the money?",
+   "pt": "Onde ele guarda o dinheiro?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Does he have any weaknesses?",
+   "pt": "Ele tem algum ponto fraco?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thanks, doll, but I don't need to know anything else.",
+   "pt": "Valeu, boneca, mas não preciso saber mais nada."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Hmm. I know about eight, personally, if you get my meaning.\r\n I think he has another ten or so.",
+   "pt": "Hmm. Eu conheço uns oito, pessoalmente, se é que me entende. Acho que ele tem mais uns dez."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Money? How would I know? He only takes my money, he doesn't\r\n show me his. I would guess that it's in his bedroom,\r\n but for all I know, he could keep it where the sun doesn't\r\n shine. And for Giz, that's a big place.",
+   "pt": "Dinheiro? Como eu ia saber? Ele só pega o meu dinheiro, não me mostra o dele. Imagino que esteja no quarto dele, mas, pelo que sei, ele pode guardar onde o sol não bate. E para o Giz, isso é um lugar enorme."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Only that he thinks he doesn't have any. Well, that and\r\n he's a fat slob, who can't move for a damn. He's got to\r\n have his guards help him move around. Even then, they gotta\r\n use a little tricycle. Heh heh.",
+   "pt": "Só que ele acha que não tem nenhum. Bom, isso e o fato de ser um gordo desleixado que não consegue se mexer. Os guardas precisam ajudar ele a se locomover. Mesmo assim, têm que usar um triciclinho. Hehe."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Sugar, you got a date.",
+   "pt": "Docinho, você tem um encontro."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Sure, honey, for you.",
+   "pt": "Claro, benzinho, para você."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'll show you a good time.",
+   "pt": "Vou te mostrar como é que se diverte."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Honey, you need some more money. I like you and all,\r\n but a girl has to make a living.",
+   "pt": "Benzinho, você precisa de mais dinheiro. Gosto de você e tudo, mas uma garota tem que ganhar a vida."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I reserve the right to refuse admittance, and honey,\r\n you ain't getting nowhere near me!",
+   "pt": "Eu me reservo o direito de recusar a entrada, e, benzinho, você não chega nem perto de mim!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Sinthia is asleep.",
+   "pt": "Sinthia está dormindo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Sinthia is busy.",
+   "pt": "Sinthia está ocupada."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Sinthia refuses to speak with you.",
+   "pt": "Sinthia se recusa a falar com você."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Sorry, honey, I don't do freaks.",
+   "pt": "Desculpe, benzinho, não atendo aberrações."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Take your cash, your attitude, and your small prick somewhere else!",
+   "pt": "Pegue o seu dinheiro, a sua atitude e o seu pau pequeno e leve para outro lugar!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Oh, gawd, somebody help me!",
+   "pt": "Ai, meu Deus, alguém me ajude!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": " experience for successfully rescuing Sinthia.",
+   "pt": " pontos de experiência por resgatar a Sinthia com sucesso."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "The guards remove the raider while he is unconscious.",
+   "pt": "Os guardas retiram o invasor enquanto ele está inconsciente."
+  }
+ ]
+}

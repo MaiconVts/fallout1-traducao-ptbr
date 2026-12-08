@@ -1,0 +1,180 @@
+{
+ "arquivo": "DIALOG/PEASANTC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Get out of here!",
+   "pt": "Saia daqui!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I've heard bad things about you, are they true?",
+   "pt": "Ouvi coisas ruins sobre você, são verdade?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This is my place, wanna hang out for a while?",
+   "pt": "Este é o meu lugar, quer ficar um pouco?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hmm, you look juicy . . .",
+   "pt": "Hmm, você me parece uma delícia..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I hope you're not going to kick me out of here.",
+   "pt": "Espero que você não vá me expulsar daqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That's a strange way to start a conversation.",
+   "pt": "Que jeito estranho de começar uma conversa."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Oh, well, if you want to stay a while, go right ahead. I think we are\r\n safe here.",
+   "pt": "Ah, bem, se quiser ficar um pouco, fique à vontade. Acho que estamos seguros aqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, you gotta be careful these days. I hope you're having a better life\r\n than I am.",
+   "pt": "Bem, é preciso ter cuidado hoje em dia. Espero que a sua vida esteja melhor do que a minha."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, it's true. After what happened to my friends, I gotta protect my\r\n turf. I just hope you're not gonna kill me.",
+   "pt": "Bem, é verdade. Depois do que aconteceu com os meus amigos, preciso proteger o meu território. Só espero que você não vá me matar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No, I won't hurt you. Much.",
+   "pt": "Não, não vou machucar você. Só um pouquinho."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que diz isso?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Gack!",
+   "pt": "Gack!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No reason. Really.",
+   "pt": "Sem motivo. De verdade."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Those 'helpful' healing guys wanted my friend's place, so they took it.\r\n I don't know what happened to my friends.",
+   "pt": "Aqueles curandeiros \"prestativos\" queriam o lugar do meu amigo, então tomaram. Não sei o que aconteceu com os meus amigos."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": " And Killian is too busy to help me.",
+   "pt": " E o Killian está ocupado demais pra me ajudar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": " Killian is too busy cleaning up Gizmo's mess to help.",
+   "pt": " O Killian está ocupado demais limpando a bagunça do Gizmo pra ajudar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": " Gizmo laughed at me when I asked for his help.",
+   "pt": " O Gizmo riu de mim quando pedi a ajuda dele."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": " There's nobody around to help me.",
+   "pt": " Não há ninguém por aí pra me ajudar."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Are you safe?",
+   "pt": "Você está em segurança?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That's a shame.",
+   "pt": "Que pena."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I hope so, I really hope so.",
+   "pt": "Espero que sim, espero mesmo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Please leave me alone!",
+   "pt": "Por favor, me deixe em paz!"
+  }
+ ]
+}

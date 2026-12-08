@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/DIANA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Diana, a desert raider.",
+   "pt": "Você vê Diana, uma invasora do deserto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I am Diana. How might I help you today?",
+   "pt": "Eu sou Diana. Como posso ajudar hoje?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm looking for a woman named Tandi. Have you seen her?",
+   "pt": "Estou procurando uma mulher chamada Tandi. Você a viu?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Never mind, thanks.",
+   "pt": "Deixa pra lá, valeu."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "How about a date?",
+   "pt": "Que tal um encontro?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What can you tell me about this camp?",
+   "pt": "O que pode me dizer sobre este acampamento?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Eurrreh?",
+   "pt": "Eurrreh?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "If she is one of those women from Shady Sands, maybe you should look there.\r\n I just work here.",
+   "pt": "Se ela é uma daquelas mulheres de Shady Sands, talvez deva procurar lá. Eu só trabalho aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Oh. Well, thank you anyway.",
+   "pt": "Ah. Bem, valeu mesmo assim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Can you fix my equipment for me?",
+   "pt": "Pode consertar o meu equipamento?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "As you can see, I am much too busy at the moment to grant you your\r\n request.",
+   "pt": "Como pode ver, estou ocupada demais no momento para atender o seu pedido."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Garl has me fixing the camp equipment at the moment. I do not have time to\r\n fix our gear and that of every stranger who walks in. Sorry.",
+   "pt": "Garl me pôs para consertar o equipamento do acampamento agora. Não tenho tempo de consertar o nosso e o de todo estranho que aparece. Desculpe."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I am the armorer for this encampment. I am the only one with the\r\n necessary skills to repair and maintain the weapons and\r\n equipment of Garl's men.",
+   "pt": "Sou a armeira deste acampamento. Sou a única com as habilidades necessárias para consertar e manter as armas e o equipamento dos homens de Garl."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can you fix my equipment for me?",
+   "pt": "Pode consertar o meu equipamento?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What can you tell me about this camp?",
+   "pt": "O que pode me dizer sobre este acampamento?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It is run by Garl Death-Hand. He is a fearsome and remorseless\r\n leader. He makes sure that we all survive the harsh reality of\r\n the desert.",
+   "pt": "É comandado por Garl Death-Hand. É um líder temível e impiedoso. Ele garante que todos nós sobrevivamos à dura realidade do deserto."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm looking for a woman named Tandi. Have you seen her?",
+   "pt": "Estou procurando uma mulher chamada Tandi. Você a viu?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Can you fix my equipment for me?",
+   "pt": "Pode consertar o meu equipamento?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I am busy now. Please go elsewhere.",
+   "pt": "Estou ocupada agora. Por favor, vá para outro lugar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You are that new friend of Garl's, are you not? What do you want?",
+   "pt": "Garl fez amizade com você há pouco, não foi? O que quer?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hmm. Your equipment seems to be functional. I have more important tasks.",
+   "pt": "Hum. O seu equipamento parece funcionar. Tenho tarefas mais importantes."
+  }
+ ]
+}

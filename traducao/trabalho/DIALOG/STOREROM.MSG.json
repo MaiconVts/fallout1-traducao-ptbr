@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/STOREROM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This room looks particularly ransacked.",
+   "pt": "Este cômodo parece ter sido especialmente saqueado."
+  }
+ ]
+}

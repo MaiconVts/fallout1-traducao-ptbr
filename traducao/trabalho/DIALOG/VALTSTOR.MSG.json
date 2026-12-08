@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTSTOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the storage room. It looks emptier than you\r\n remember it. The Vault must be running out\r\n of supplies at a greater rate than you could have imagined.",
+   "pt": "Esta é a sala de estoque. Parece mais vazia do que você se lembra. O Refúgio deve estar ficando sem suprimentos num ritmo maior do que você poderia imaginar."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/COOKTABL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The table appears to be full of items the cooks are\r\n using to make a meal.",
+   "pt": "A mesa parece cheia de itens que os cozinheiros estão usando para preparar uma refeição."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The food is not cooked yet. It will poison you if you eat it raw.",
+   "pt": "A comida ainda não está cozida. Vai envenenar você se for comida crua."
+  }
+ ]
+}

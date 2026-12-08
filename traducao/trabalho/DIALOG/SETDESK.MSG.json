@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/SETDESK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You find nothing of importance.",
+   "pt": "Você não encontra nada de importante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You find a note from someone called the Lieutenant to Set.\r\n It orders him to watch for pure-strain humans.",
+   "pt": "Você encontra um bilhete de alguém chamado Tenente para Set.\r\n Ele ordena que fique atento a humanos de linhagem pura."
+  }
+ ]
+}

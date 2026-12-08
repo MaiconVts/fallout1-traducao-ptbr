@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/DEMOCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is a badly worn-out desk with a dusty, cracked computer\r seated precariously atop it.",
+   "pt": "É uma mesa muito gasta, com um computador empoeirado e rachado equilibrado precariamente em cima."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You plug a loose chip back in and surprisingly the monitor lights up.",
+   "pt": "Você encaixa de novo um chip solto e, para sua surpresa, o monitor acende."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Many circuits are fried from an EMP burst.",
+   "pt": "Muitos circuitos estão queimados por um pulso eletromagnético."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It doesn't work.",
+   "pt": "Não funciona."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You slice your hands on the case.",
+   "pt": "Você corta as mãos na carcaça."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Wyndoze 99 booting up.\r                                          U:\\ > ",
+   "pt": "Wyndoze 99 iniciando.\r                                          U:\\ > "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "dir",
+   "pt": "dir"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "exit",
+   "pt": "exit"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "FALLOUT    <DIR>          10-20-99   1:04p\r                            0 bytes in 1 file     0 bytes allocated\r                            4,379,255 bytes free",
+   "pt": "FALLOUT    <DIR>          10-20-99   1:04p\r                            0 bytes em 1 arquivo     0 bytes alocados\r                            4,379,255 bytes livres"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "cd fallout",
+   "pt": "cd fallout"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "exit",
+   "pt": "exit"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "U:\\ > ",
+   "pt": "U:\\ > "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "dir",
+   "pt": "dir"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "fallout.exe",
+   "pt": "fallout.exe"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "exit",
+   "pt": "exit"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": ".          <DIR>               10-20-99   1:04p\r                            ..         <DIR>               10-20-99   1:04p\r                            fallout.exe     1384432   10-20-99   1:04p\r                            1,384,432 bytes in 3 files 1,384,482 bytes allocated",
+   "pt": ".          <DIR>               10-20-99   1:04p\r                            ..         <DIR>               10-20-99   1:04p\r                            fallout.exe     1384432   10-20-99   1:04p\r                            1,384,432 bytes em 3 arquivos 1,384,482 bytes alocados"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hmm. This is a great game!",
+   "pt": "Hmm. Que jogo ótimo!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You gain 100 experience points for playing Fallout.",
+   "pt": "Você ganha 100 pontos de experiência por jogar Fallout."
+  }
+ ]
+}

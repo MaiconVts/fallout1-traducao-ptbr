@@ -1,0 +1,292 @@
+{
+ "arquivo": "DIALOG/THOMAS2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Brother Thomas.",
+   "pt": "Você vê o Irmão Thomas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Why, hello there. You must be the new Initiate Talus told me about.\r\n It's awfully late for a social call, what can I do for you?",
+   "pt": "Ora, olá. Você deve ser a pessoa de quem o Talus me falou, a que acabou de entrar como Iniciante. É muito tarde para uma visita social, o que posso fazer por você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I need some supplies.",
+   "pt": "Preciso de suprimentos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I need training.",
+   "pt": "Preciso de treinamento."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I wanted some medical help.",
+   "pt": "Queria ajuda médica."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing, sorry to bother you.",
+   "pt": "Nada, desculpe incomodar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yuk Yuk?",
+   "pt": "Iuc iuc?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ruh.",
+   "pt": "Ruh."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What could you possibly want at this hour?",
+   "pt": "O que você poderia querer a esta hora?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I don't have time for this.",
+   "pt": "Não tenho tempo para isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What? Do I look like requisition man? If you don't even know who I\r\n am, why are you bothering me? Please leave!",
+   "pt": "O quê? Eu pareço o encarregado de requisições? Se você nem sabe quem eu sou, por que está me incomodando? Por favor, vá embora!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Damn it ",
+   "pt": "Droga, "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": ", I'm a trainer not a doctor. She's on level two.",
+   "pt": ", eu sou treinador, não médico. Ela fica no segundo andar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well, why are you bothering me about it? Michael's probably asleep\r\n right now, unless Talus has him on sentry duty. Check at the supply room\r\n in the morning.",
+   "pt": "Bom, por que está me incomodando com isso? O Michael provavelmente está dormindo agora, a menos que o Talus o tenha colocado de sentinela. Passe no almoxarifado de manhã."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, the Elders said no new initiate training but...sure. You\r\n seem like a nice young lad. I'd hate for something to happen to you out\r\n there, when I might have been able to help. What are you looking to\r\n train in?",
+   "pt": "Bem, os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... claro. Você parece um bom rapaz. Eu odiaria que algo acontecesse com você lá fora, quando eu poderia ter ajudado. Em que você quer treinar?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, the Elders said no new initiate training but...sure. You\r\n seem like a nice young lady. I'd hate for something to happen to you out\r\n there, when I might have been able to help. What are you looking to\r\n train in?",
+   "pt": "Bem, os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... claro. Você parece uma boa moça. Eu odiaria que algo acontecesse com você lá fora, quando eu poderia ter ajudado. Em que você quer treinar?"
+  },
+  {
+   "i": 16,
+   "n": 118,
+   "som": "",
+   "en": "Small guns.",
+   "pt": "Armas Pequenas."
+  },
+  {
+   "i": 17,
+   "n": 119,
+   "som": "",
+   "en": "Big guns.",
+   "pt": "Armas Pesadas."
+  },
+  {
+   "i": 18,
+   "n": 120,
+   "som": "",
+   "en": "Energy weapons.",
+   "pt": "Armas de Energia."
+  },
+  {
+   "i": 19,
+   "n": 121,
+   "som": "",
+   "en": "Unarmed combat.",
+   "pt": "Combate desarmado."
+  },
+  {
+   "i": 20,
+   "n": 122,
+   "som": "",
+   "en": "Melee weapons.",
+   "pt": "Armas Brancas."
+  },
+  {
+   "i": 21,
+   "n": 123,
+   "som": "",
+   "en": "Throwing.",
+   "pt": "Arremesso."
+  },
+  {
+   "i": 22,
+   "n": 124,
+   "som": "",
+   "en": "Nothing, sorry.",
+   "pt": "Nada, desculpe."
+  },
+  {
+   "i": 23,
+   "n": 125,
+   "som": "",
+   "en": "Why I ought to throw you right out of my room, but I'm a nice old\r\n man. The Elders said no new initiate training but...I might be able to\r\n help. They probably didn't have you in mind when they said that. What are\r\n you looking to train in?",
+   "pt": "Eu deveria expulsar você do meu quarto agora mesmo, mas sou um velho bonzinho. Os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... talvez eu possa ajudar. Provavelmente não pensavam em você quando disseram isso. Em que você quer treinar?"
+  },
+  {
+   "i": 24,
+   "n": 126,
+   "som": "",
+   "en": "Why hello again. Nice to see you. Don't be shy, I don't sleep very\r\n much anymore. Are you looking for some more training? What shall it be\r\n today...I mean tonight.",
+   "pt": "Ora, olá de novo. Bom ver você. Não precisa ter vergonha, eu quase não durmo mais. Quer mais algum treinamento? O que vai ser hoje... quer dizer, esta noite?"
+  },
+  {
+   "i": 25,
+   "n": 127,
+   "som": "",
+   "en": "I knew you would be back! What're you in the mood for tonight?",
+   "pt": "Eu sabia que você voltaria! Do que você está a fim esta noite?"
+  },
+  {
+   "i": 26,
+   "n": 128,
+   "som": "",
+   "en": "Are you going to ask me dumb questions again? I really don't have\r\n the time.",
+   "pt": "Você vai me fazer perguntas bobas de novo? Eu realmente não tenho tempo."
+  },
+  {
+   "i": 27,
+   "n": 129,
+   "som": "",
+   "en": "Well, you see, different caliber weapons have...",
+   "pt": "Bem, veja você, armas de calibres diferentes têm..."
+  },
+  {
+   "i": 28,
+   "n": 130,
+   "som": "",
+   "en": "After a day of intense training you feel more skilled with small guns.",
+   "pt": "Depois de um dia de treinamento intenso, você sente que melhorou com armas pequenas."
+  },
+  {
+   "i": 29,
+   "n": 131,
+   "som": "",
+   "en": "The...",
+   "pt": "Os..."
+  },
+  {
+   "i": 30,
+   "n": 132,
+   "som": "",
+   "en": "After two days of intense training you feel more skilled with big guns.",
+   "pt": "Depois de dois dias de treinamento intenso, você sente que melhorou com armas pesadas."
+  },
+  {
+   "i": 31,
+   "n": 134,
+   "som": "",
+   "en": "After a few days of intense training you feel more skilled with energy\r\n weapons.",
+   "pt": "Depois de alguns dias de treinamento intenso, você sente que melhorou com armas de energia."
+  },
+  {
+   "i": 32,
+   "n": 135,
+   "som": "",
+   "en": "After a day of intense training you feel more skilled in unarmed combat.",
+   "pt": "Depois de um dia de treinamento intenso, você sente que melhorou em combate desarmado."
+  },
+  {
+   "i": 33,
+   "n": 136,
+   "som": "",
+   "en": "After two days of intense training you feel more skilled with melee\r\n weapons.",
+   "pt": "Depois de dois dias de treinamento intenso, você sente que melhorou com armas brancas."
+  },
+  {
+   "i": 34,
+   "n": 137,
+   "som": "",
+   "en": "After a day of intense training you feel more skilled at throwing\r\n objects.",
+   "pt": "Depois de um dia de treinamento intenso, você sente que melhorou em arremessar objetos."
+  },
+  {
+   "i": 35,
+   "n": 138,
+   "som": "",
+   "en": "No problem. Let me know if you change your mind.",
+   "pt": "Sem problema. Avise se mudar de ideia."
+  },
+  {
+   "i": 36,
+   "n": 139,
+   "som": "",
+   "en": "I don't know why I'm wasting my time with you.",
+   "pt": "Não sei por que estou perdendo tempo com você."
+  },
+  {
+   "i": 37,
+   "n": 140,
+   "som": "",
+   "en": "Yes? Oh, I suppose you're looking for more training. Well, I don't\r\n sleep much anymore anyhow, why not. What shall it be?",
+   "pt": "Sim? Ah, suponho que esteja atrás de mais treinamento. Bem, eu quase não durmo mais mesmo, por que não? O que vai ser?"
+  },
+  {
+   "i": 38,
+   "n": 141,
+   "som": "",
+   "en": "Now what? More stupid questions?",
+   "pt": "E agora? Mais perguntas idiotas?"
+  },
+  {
+   "i": 39,
+   "n": 142,
+   "som": "",
+   "en": "Oh, that's all right. As I said, I hardly ever sleep. Come back\r\n anytime.",
+   "pt": "Ah, tudo bem. Como eu disse, eu quase nunca durmo. Volte quando quiser."
+  },
+  {
+   "i": 40,
+   "n": 143,
+   "som": "",
+   "en": "Well, stop pestering me then. I'm an old man and I need my beauty\r\n sleep.",
+   "pt": "Bem, então pare de me importunar. Sou um velho e preciso do meu sono de beleza."
+  }
+ ]
+}

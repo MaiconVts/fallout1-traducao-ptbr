@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/LIBCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This computer contains a great amount of information\r\n preserved from before the Great War.",
+   "pt": "Este computador contém uma grande quantidade de informação preservada de antes da Grande Guerra."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You use the Vault computer teaching system.",
+   "pt": "Você usa o sistema de ensino por computador do Refúgio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You spend some time on the Vault computer teaching\r\n system but learn nothing of importance.\r\n The outside world is your teacher now.",
+   "pt": "Você passa um tempo no sistema de ensino por computador do Refúgio, mas não aprende nada importante. O mundo lá fora é o seu professor agora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You spend some time researching some important information.",
+   "pt": "Você passa um tempo pesquisando algumas informações importantes."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You spend some time on the interweb doing nothing of importance.",
+   "pt": "Você passa um tempo na internet sem fazer nada de importante."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fiddle with the computer a bit, but it takes some scientific\r\n skill to actually get anything useful out of the terminal.",
+   "pt": "Você mexe um pouco no computador, mas é preciso alguma habilidade científica para conseguir tirar algo de útil do terminal."
+  }
+ ]
+}

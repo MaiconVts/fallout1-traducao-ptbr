@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/RADIOCOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The computer says: RADIO CONTROL.",
+   "pt": "O computador diz: CONTROLE DE RÁDIO."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " It looks like the radio channels have been shut down.",
+   "pt": " Parece que os canais de rádio foram desligados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " Radio channel control seems to be on.",
+   "pt": " O controle dos canais de rádio parece estar ligado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You switch the radio channels on.",
+   "pt": "Você liga os canais de rádio."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You switch the radio channels off.",
+   "pt": "Você desliga os canais de rádio."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You flip some switches but can't get the radio channel selectors to change.",
+   "pt": "Você mexe em alguns interruptores, mas não consegue mudar os seletores de canal do rádio."
+  }
+ ]
+}

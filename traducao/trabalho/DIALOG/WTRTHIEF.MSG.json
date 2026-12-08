@@ -1,0 +1,222 @@
+{
+ "arquivo": "DIALOG/WTRTHIEF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sleepy vault dweller.",
+   "pt": "Você vê um habitante do Refúgio sonolento."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a vault dweller acting suspiciously.",
+   "pt": "Você vê um habitante do Refúgio agindo de modo suspeito."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He seems to be avoiding your gaze.",
+   "pt": "Ele parece evitar o seu olhar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You spot the water thief!",
+   "pt": "Você avista o ladrão de água!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You gain 500 experience points for ending the threat to the Vault's water\r\n rations by killing the thief.",
+   "pt": "Você ganha 500 pontos de experiência por acabar com a ameaça às rações de água do Refúgio ao matar o ladrão."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Thanks for solving that case. This will help morale quite a bit.",
+   "pt": "Obrigado por resolver esse caso. Isso vai ajudar bastante o moral."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You gain 1,000 experience points for successfully capturing the water thief.",
+   "pt": "Você ganha 1.000 pontos de experiência por capturar com sucesso o ladrão de água."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hello. What are you doing here at this time?",
+   "pt": "Olá. O que você está fazendo aqui a esta hora?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Eaah!",
+   "pt": "Eaah!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I was worried about the vault and had a nightmare. I couldn't get back\r\n to sleep so I thought I'd take a walk to relax.",
+   "pt": "Fiquei preocupado com o Refúgio e tive um pesadelo. Não consegui voltar a dormir, então pensei em dar uma volta para relaxar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Have you seen anyone else around here?",
+   "pt": "Você viu mais alguém por aqui?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm sorry, but I'm looking for the water thief and I need\r\n to see what you're carrying.",
+   "pt": "Desculpe, mas estou atrás do ladrão de água e preciso ver o que você está carregando."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeah, some guy was acting suspicious back near the\r\n water ration room. He scared me. I hope he didn't see me.",
+   "pt": "Vi, um sujeito estava agindo de modo suspeito lá perto da sala de rações de água. Ele me assustou. Espero que não tenha me visto."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What did he look like?",
+   "pt": "Como ele era?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm sorry, but I still need to see what you're carrying.",
+   "pt": "Desculpe, mas eu ainda preciso ver o que você está carregando."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I didn't get a good look at him because I ran.",
+   "pt": "Não vi direito, porque saí correndo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Okay. Thanks anyway.",
+   "pt": "Ok. Valeu mesmo assim."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Sure. I've got nothing to hide.",
+   "pt": "Claro. Não tenho nada a esconder."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "[Search him]",
+   "pt": "[Revistá-lo]"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Don't touch me! I don't have anything. Now leave me alone!",
+   "pt": "Não me toque! Não tenho nada. Agora me deixe em paz!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Okay. Sorry.",
+   "pt": "Ok. Desculpe."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Would you rather have a bullet in your head?",
+   "pt": "Você prefere uma bala na cabeça?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I stole the water. I'm sorry. Please don't hurt me!",
+   "pt": "Fui eu que roubei a água. Desculpe! Por favor, não me machuque!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm taking you to the officer.",
+   "pt": "Vou levar você ao oficial."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay, okay. I've got nothing to hide. Look for yourself.",
+   "pt": "Tá, tá. Não tenho nada a esconder. Pode olhar à vontade."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Well, good night.",
+   "pt": "Bem, boa noite."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Good night.",
+   "pt": "Boa noite."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You find nothing.",
+   "pt": "Você não encontra nada."
+  }
+ ]
+}

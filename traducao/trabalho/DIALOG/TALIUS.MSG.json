@@ -1,0 +1,936 @@
+{
+ "arquivo": "DIALOG/TALIUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you Talius, a member of the Followers.",
+   "pt": "Você vê Talius, um membro dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Please depart. I am attempting to retire here. Come back during the day.",
+   "pt": "Por favor, retire-se. Estou tentando me recolher. Volte durante o dia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Greetings sister. My name is Talius. How might I assist you today?",
+   "pt": "Saudações, irmã. Meu nome é Talius. Como posso auxiliá-la hoje?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Greetings brother. My name is Talius. How might I assist you today?",
+   "pt": "Saudações, irmão. Meu nome é Talius. Como posso auxiliá-lo hoje?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ". Me ",
+   "pt": ". Eu "
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": ". What are you doing here?",
+   "pt": ". O que você está fazendo aqui?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You can die!",
+   "pt": "Você pode morrer!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Don't worry about me Mutie! How did you get in here?",
+   "pt": "Não se preocupe comigo, mutante! Como você entrou aqui?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Greetings to you as well. I am called ",
+   "pt": "Saudações a você também. Sou chamado de "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": ". How is it that you came into the realm of the Followers?",
+   "pt": ". Como é que veio parar no reino dos Seguidores?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can you tell me how one, of your alterations, entered the Followers?",
+   "pt": "Pode me dizer como alguém com as suas alterações entrou para os Seguidores?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I see that you are a little slow. I, too, was once of your intelligence.\r\n But, through the teachings of the Followers, I have been able to transcend\r\n my shortcomings.",
+   "pt": "Vejo que você é um pouco lento. Eu também já tive a sua inteligência. Mas, pelos ensinamentos dos Seguidores, consegui transcender as minhas limitações."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No know.",
+   "pt": "Não saber."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Too smart. Die now.",
+   "pt": "Esperto demais. Morrer agora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I apologize. I forget myself at times. Would you like some brain help?",
+   "pt": "Peço desculpas. Às vezes me esqueço de mim. Gostaria de uma ajuda para o cérebro?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yeah. You's!",
+   "pt": "É. Você!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You hep. You hep!",
+   "pt": "Você ajudar. Você ajudar!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Here. Take these pretty pills. Make you smarter.",
+   "pt": "Tome estas pílulas bonitas. Fazem você ficar mais inteligente."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yes, ",
+   "pt": "Sim, "
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": ". I am enthusiastic that you acknowledge your given\r\n nomenclature. How might I assist you this fine morrow?",
+   "pt": ". Fico entusiasmado por você reconhecer a sua nomenclatura. Como posso auxiliar neste belo amanhecer?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Wha?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Brain hurt. Me kill you. Take brain.",
+   "pt": "Cérebro doer. Eu matar você. Pegar cérebro."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I am here to assist these good people in understanding the workings\r\n of the Children of the Cathedral.",
+   "pt": "Estou aqui para ajudar estas boas pessoas a compreender o funcionamento da Prole da Catedral."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "So you are a spy for the Children?",
+   "pt": "Então você é um espião da Prole?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "How can you know anything about the Children?",
+   "pt": "Como você pode saber alguma coisa sobre a Prole?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What can you do? You are a mutant.",
+   "pt": "O que você pode fazer? Você é mutante."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Nay, I am no spy. Though many think as such. There is a spy within\r\n our humble abode. Yet, we are unable to ferret the spy out.",
+   "pt": "Não, não sou espião. Embora muitos pensem assim. Há um espião dentro da nossa humilde morada. Mas não conseguimos descobri-lo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Then how do you help the Followers?",
+   "pt": "Então como você ajuda os Seguidores?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Tell me what you know about this spy. Maybe I can help.",
+   "pt": "Conte-me o que sabe sobre esse espião. Talvez eu possa ajudar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Tough luck, Mutie!",
+   "pt": "Azar o seu, mutante!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I think I found the spy. Now I will remove the problem.",
+   "pt": "Acho que achei o espião. Agora vou eliminar o problema."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Once, I was as you are. But, through the interaction of the Nightkin\r\n in Necropolis, I was thrust into this state.",
+   "pt": "Um dia fui como você é. Mas, pela interação com os Nightkin de Necropolis, fui lançado neste estado."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "That's awful. But, tough luck. See you around.",
+   "pt": "Que horror. Mas, azar o seu. A gente se vê por aí."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Why were you in Necropolis?",
+   "pt": "Por que você estava em Necropolis?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Where were you from originally?",
+   "pt": "De onde você veio originalmente?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "And now I will transform you once more. Rest in pieces.",
+   "pt": "E agora vou transformar você mais uma vez. Descanse em pedaços."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Some time ago, I lived in a place far to the north of here. They were having\r\n a problem with the water supply and sought out people to find a way to fix it.",
+   "pt": "Há algum tempo, vivi num lugar bem ao norte daqui. Estavam com um problema no abastecimento de água e procuravam pessoas para encontrar um jeito de consertá-lo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So you volunteered.",
+   "pt": "Então você se ofereceu."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Where was this place?",
+   "pt": "Onde ficava esse lugar?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Did you find a way to fix this problem?",
+   "pt": "Você achou um jeito de resolver o problema?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "But why Necropolis?",
+   "pt": "Mas por que Necropolis?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes. The overseer of the community gave me a shotgun and some shells.\r\n However, those were lost many years passed. Since I have never found anything,\r\n I could not return.",
+   "pt": "Sim. O Supervisor da comunidade me deu uma escopeta e alguns cartuchos. Porém, foram perdidos há muitos anos. Como nunca encontrei nada, não pude voltar."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That's really awful. I wish there was something I could do.",
+   "pt": "Que horror mesmo. Queria poder fazer alguma coisa."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Too bad. Gotta head out.",
+   "pt": "Que pena. Preciso ir."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Where was this place?",
+   "pt": "Onde ficava esse lugar?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Did you ever find a way to fix the water problem?",
+   "pt": "Você chegou a achar um jeito de resolver o problema da água?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Why did you go to Necropolis?",
+   "pt": "Por que você foi para Necropolis?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "There is a way in which you can help. The one who did this to me must\r\n be stopped.",
+   "pt": "Há um jeito de ajudar. Aquele que fez isto comigo precisa ser detido."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Who is it?",
+   "pt": "Quem é?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Their leader is the head of a mutant army. What he does is take\r\n pure humans and transform them. I'm not quite sure, because I was knocked\r\n unconscious before the process.",
+   "pt": "O líder deles comanda um exército de mutantes. O que ele faz é pegar humanos puros e transformá-los. Não tenho muita certeza, porque fui nocauteado antes do processo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I will go kill them for you then.",
+   "pt": "Então vou matá-los por você."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Sounds too risky for me. I'm out of here.",
+   "pt": "Parece arriscado demais para mim. Estou fora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I thank you for your kindness. You do me a great service. Please,\r\n accept this as a token of good will. I purloined it from the body of a\r\n deceased renegade.",
+   "pt": "Agradeço a sua bondade. Você me presta um grande serviço. Por favor, aceite isto como sinal de boa vontade. Surrupiei do corpo de um renegado morto."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Be at peace then. I can understand your unease. Mayhaps another will\r\n come to help remove this threat. Good day to you.",
+   "pt": "Fique em paz, então. Compreendo o seu receio. Quem sabe outra pessoa venha ajudar a eliminar essa ameaça. Bom dia para você."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "The place from whence I came was in the mountains far to the north.\r\n It was a small vault in which many people lived.",
+   "pt": "O lugar de onde vim ficava nas montanhas, bem ao norte. Era um pequeno Refúgio onde vivia muita gente."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Did you ever find a way to fix the water problem?",
+   "pt": "Você chegou a achar um jeito de resolver o problema da água?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Why did you go to Necropolis?",
+   "pt": "Por que você foi para Necropolis?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What was the name of this Vault?",
+   "pt": "Qual era o nome desse Refúgio?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sounds nice. I've gotta run.",
+   "pt": "Parece legal. Preciso correr."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Unfortunately, I did not. I have heard that others were sent from the\r\n vault to search for a way to fix the water pump.",
+   "pt": "Infelizmente, não. Soube que outros foram enviados do Refúgio para procurar um jeito de consertar a bomba de água."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I have heard nothing more of them.",
+   "pt": "Nunca mais ouvi falar deles."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Why did you go to Necropolis?",
+   "pt": "Por que você foi para Necropolis?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "What was the name of this Vault?",
+   "pt": "Qual era o nome desse Refúgio?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Sounds nice. I've gotta run.",
+   "pt": "Parece legal. Preciso correr."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I heard from some of the other travelers that Necropolis had a way in\r\n which to produce water without much difficulty.",
+   "pt": "Ouvi de outros viajantes que Necropolis tinha um jeito de produzir água sem muita dificuldade."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "So, I went there to see what they were doing.",
+   "pt": "Então fui lá ver o que estavam fazendo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "What did you find?",
+   "pt": "O que você encontrou?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Did you kill them off?",
+   "pt": "Você acabou com eles?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Feel at home there?",
+   "pt": "Sentiu-se em casa lá?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I found a great deal of those Mutant things there. It was they who\r\n entrapped me and transformed me into my current form.",
+   "pt": "Encontrei muitas daquelas criaturas mutantes. Foram eles que me aprisionaram e me transformaram na minha forma atual."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Apparently, they messed up, because I took on a different evolutionary\r\n course, rather than the enhanced ones.",
+   "pt": "Pelo visto, erraram, porque segui um curso evolutivo diferente, em vez do dos aprimorados."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Rough deal. See you around.",
+   "pt": "Que azar. A gente se vê por aí."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I'll be sure to watch out for them. Thanks for the info.",
+   "pt": "Vou tomar cuidado com eles. Valeu pela informação."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Who lead them?",
+   "pt": "Quem os liderava?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No. I killed only some of the mutants. There was another mutant,\r\n a ghoul, named Set, who helped me take out most of them.",
+   "pt": "Não. Matei só alguns dos mutantes. Havia outro necrótico, chamado Set, que me ajudou a eliminar a maioria."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Last I knew there were only half a dozen mutants left.",
+   "pt": "Pelo que sei, restavam só meia dúzia de mutantes."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "That sounds great. Well, I will see you around.",
+   "pt": "Parece ótimo. Bem, a gente se vê por aí."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "The rest of them are gone now. Set is doing fine.",
+   "pt": "O resto deles se foi. O Set está muito bem."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "That is good news indeed to hear. I am overjoyed to hear the destruction\r\n of one evil and a town set free. Please, take this.",
+   "pt": "Que boa notícia! Fico exultante em saber da destruição de um mal e de uma cidade libertada. Por favor, aceite isto."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Sarcasm and slights shall not deter me my benevolent disposition.\r\n The time has come for you to depart. Good day.",
+   "pt": "Sarcasmo e desprezo não abalarão a minha disposição benevolente. Chegou a hora de você partir. Bom dia."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "My vault had no name. It was merely numbered 13.",
+   "pt": "Meu Refúgio não tinha nome. Era apenas numerado: 13."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "That is where I am from.",
+   "pt": "É de lá que venho."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Never heard of the place.",
+   "pt": "Nunca ouvi falar desse lugar."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks for the info. Now I'm going to tell those Mutants about it.",
+   "pt": "Valeu pela informação. Agora vou contar a esses mutantes sobre ele."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Really? Has the Overseer finally seen his way through to allow people\r\n to travel outside the Vault?",
+   "pt": "Sério? O Supervisor finalmente se convenceu a deixar as pessoas saírem do Refúgio?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "No, he is still scared of the outside world.",
+   "pt": "Não, ele ainda tem medo do mundo lá fora."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "No, he fears for the safety of the dwellers.",
+   "pt": "Não, ele teme pela segurança dos habitantes."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Yes, he thinks everything is safe.",
+   "pt": "Sim, ele acha que está tudo seguro."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I believed as such. He always was a cautious man. I pity him his\r\n responsibility. May you fare better than myself on this fool's quest.",
+   "pt": "Foi o que imaginei. Ele sempre foi um homem cauteloso. Tenho pena da responsabilidade dele. Que você se saia melhor do que eu nesta busca tola."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "I am glad to hear that he has come to his senses to allow the people out.\r\n While it is far from safe out here, it will do good to restore the earth\r\n once more. Farewell, my friend.",
+   "pt": "Fico feliz em saber que ele recobrou o juízo e deixou o povo sair. Embora aqui fora esteja longe de ser seguro, fará bem restaurar a Terra mais uma vez. Adeus, meu amigo."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I doubt you would have, coming from the outside world. Now, I must retire.\r\n Please be careful out there with those creatures who see to destroy.",
+   "pt": "Duvido que você tivesse, vindo do mundo lá fora. Agora preciso me recolher. Por favor, tome cuidado lá fora com aquelas criaturas que desejam destruir."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Nay, I doubt you would be able to do as such.",
+   "pt": "Não, duvido que você consiga fazer isso."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Try and stop me.",
+   "pt": "Tente me impedir."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que você diz isso?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Because I will stop you.",
+   "pt": "Porque eu vou impedir você."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I know very little. The only things I know are that our scouts are the\r\n only ones who ever go over to the Children to spy on them. No one else\r\n is allowed because of the danger.",
+   "pt": "Sei muito pouco. Só sei que nossos batedores são os únicos que vão até a Prole para espioná-los. Mais ninguém pode ir, por causa do perigo."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Then it might be a scout. I will look into that.",
+   "pt": "Então pode ser um batedor. Vou investigar isso."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I think that it is you. Now die!",
+   "pt": "Acho que é você. Agora morra!"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I wish you would have been of greater intellect. No matter, I shall\r\n dispense with you shortly.",
+   "pt": "Eu gostaria que você tivesse mais intelecto. Não importa, logo me livrarei de você."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "All I know of the Children is that they are in league with these\r\n Nightkin, super mutants.",
+   "pt": "Tudo o que sei da Prole é que eles estão aliados a esses Nightkin, supermutantes."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "It is they who transformed me from my original state of being in Necropolis.",
+   "pt": "Foram eles que me transformaram do meu estado original, em Necropolis."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "That's awful. But, tough luck. See you around.",
+   "pt": "Que horror. Mas, azar o seu. A gente se vê por aí."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Why were you in Necropolis?",
+   "pt": "Por que você estava em Necropolis?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Where were you from originally?",
+   "pt": "De onde você veio originalmente?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "And now I will transform you once more. Rest in pieces.",
+   "pt": "E agora vou transformar você mais uma vez. Descanse em pedaços."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Though I am different in appearance, I have much knowledge to impart\r\n upon those who will listen.",
+   "pt": "Embora eu seja diferente na aparência, tenho muito conhecimento a transmitir a quem quiser ouvir."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "I have no time for this, I'm leaving.",
+   "pt": "Não tenho tempo para isso, estou indo embora."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "What can you tell me?",
+   "pt": "O que você pode me contar?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Those whom the Followers and Children call Nightkin are not what they\r\n seem. They have been created by one called the Lieutenant. I believe he may\r\n follow another.",
+   "pt": "Aqueles que os Seguidores e a Prole chamam de Nightkin não são o que parecem. Foram criados por alguém chamado Tenente. Creio que ele possa seguir outra pessoa."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Some information. Well, I will be off.",
+   "pt": "Alguma informação. Bem, estou indo."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "What can you tell me about this Lieutenant?",
+   "pt": "O que você pode me contar sobre esse Tenente?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "There isn't much that I know about him. Last I saw him, before my\r\n untimely transformation, he was searching for pure humans.",
+   "pt": "Não sei muito sobre ele. A última vez que o vi, antes da minha transformação precoce, ele estava procurando humanos puros."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "I will think on this for a while. Thank you.",
+   "pt": "Vou pensar nisso por um tempo. Agradeço."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Can you hazard a hypothesis as to why this may be so?",
+   "pt": "Pode arriscar uma hipótese do motivo disso?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "As yet, I am uncertain. Perhaps another group which seeks to disrupt\r\n their ways would know.",
+   "pt": "Por ora, não sei dizer. Talvez outro grupo que busque atrapalhar os planos deles saiba."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Thank you. Good day.",
+   "pt": "Agradeço. Bom dia."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "I regret that I cannot tolerate insolence. Be gone.",
+   "pt": "Lamento, mas não tolero insolência. Retire-se."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "My entrance into the Followers was quite simple really. It was the\r\n Followers who rescued me from the full effects of the transformation into\r\n a heinous beast.",
+   "pt": "Minha entrada nos Seguidores foi bem simples, na verdade. Foram os Seguidores que me resgataram dos efeitos plenos da transformação numa besta hedionda."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I do not fully understand. Please, go on.",
+   "pt": "Não entendo totalmente. Por favor, continue."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Once, I was as you are now - a pure human. But, through the intervention\r\n of Nightkin, I was taken to some place far removed from here.",
+   "pt": "Um dia fui como você é agora: um humano puro. Mas, pela intervenção dos Nightkin, fui levado a um lugar muito distante daqui."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Please, continue.",
+   "pt": "Por favor, continue."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "I was not of a state in which to observe what transpired. All I\r\n had known was that I awoke here and was tended by the good doctor.",
+   "pt": "Eu não estava em condições de observar o que aconteceu. Só sei que acordei aqui, cuidado pelo bom médico."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "I am truly sorry to hear of your predicament. I will find those\r\n who did this to you and remedy the situation.",
+   "pt": "Sinto muito por sua situação. Vou encontrar quem fez isso com você e remediar a situação."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "I am sorry to hear of that. Alas, I am quite busy attempting to\r\n survive. Farewell.",
+   "pt": "Sinto muito por isso. Infelizmente, estou ocupado demais tentando sobreviver. Adeus."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Please, dispense justice upon the defouler who seeks to undermine\r\n the trust of the Followers.",
+   "pt": "Por favor, faça justiça com o traidor que busca minar a confiança dos Seguidores."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Excellent job on removing from our midst that dissembler, Heather.",
+   "pt": "Excelente trabalho ao remover do nosso meio aquela dissimulada, a Heather."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "You see a hideous ghoul.",
+   "pt": "Você vê um necrótico hediondo."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Somehow, he reminds you of someone.",
+   "pt": "De alguma forma, ele lembra você de alguém."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Alas, I have no more time to spare on you. Good day.",
+   "pt": "Ai de mim, não tenho mais tempo a gastar com você. Bom dia."
+  }
+ ]
+}

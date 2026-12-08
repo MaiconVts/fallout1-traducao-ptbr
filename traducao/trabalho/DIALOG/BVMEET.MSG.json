@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/BVMEET.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "In the corner of the room is a rat-sized tunnel. They must be\r\n burrowing their way into the Vault through here.",
+   "pt": "No canto da sala há um túnel do tamanho de um rato. Eles devem estar cavando caminho para dentro do Refúgio por aqui."
+  }
+ ]
+}

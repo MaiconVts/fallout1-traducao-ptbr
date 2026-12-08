@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/HOTSPOT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You sustain ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " points of radiation damage.",
+   "pt": " pontos de dano de radiação."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You sustain ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " points of radiation damage.",
+   "pt": " pontos de dano de radiação."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There is a high concentration of radiation nearby.",
+   "pt": "Há uma alta concentração de radiação por perto."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You sustain ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": " points of radiation damage.",
+   "pt": " pontos de dano de radiação."
+  }
+ ]
+}

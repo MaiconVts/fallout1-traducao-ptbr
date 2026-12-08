@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/VATWARN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You hear a female voice over a loudspeaker.",
+   "pt": "Você ouve uma voz feminina em um alto-falante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Warning! You have entered a secured area! Do not enter!\r\n Lethal force authorized! Warning!",
+   "pt": "Atenção! Você entrou em uma área restrita! Não entre! Força letal autorizada! Atenção!"
+  }
+ ]
+}

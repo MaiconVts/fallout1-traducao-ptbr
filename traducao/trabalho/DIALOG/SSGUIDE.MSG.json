@@ -1,0 +1,369 @@
+{
+ "arquivo": "DIALOG/SSGUIDE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Katrina. She has a very pretty smile.",
+   "pt": "Você vê Katrina. Ela tem um sorriso muito bonito."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I am unarmed, please put your weapon away.",
+   "pt": "Estou desarmada, por favor guarde a sua arma."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Why should I? This looks like a dangerous world.",
+   "pt": "Por que eu faria isso? Este mundo parece perigoso."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why's that?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Maybe I will, maybe I won't.",
+   "pt": "Talvez eu guarde, talvez não."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'll assume that means yes.",
+   "pt": "Vou entender isso como um sim."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Normally, I would agree with you.  It is very dangerous to travel\r\n unarmed.  But this is Shady Sands, and we are a peaceful people.  There is\r\n no need for weapons here.",
+   "pt": "Normalmente eu concordaria com você. É muito perigoso viajar sem armas. Mas aqui é Shady Sands, e somos um povo pacífico. Não há necessidade de armas aqui."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ok.  Thanks.",
+   "pt": "Ok. Valeu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "If you don't put your weapon away, I will not talk with you.  There\r\n are many people like me.  You should only use force if the situation calls\r\n for it.",
+   "pt": "Se você não guardar a sua arma, não vou conversar com você. Há muita gente como eu. Você só deve usar a força se a situação exigir."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hmm, ok.",
+   "pt": "Hmm, ok."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Welcome to Shady Sands, traveler.  My name is Katrina.  My job is to\r\n greet strangers and help them understand our village.  We find that\r\n there are fewer problems if you listen to what I have to say.",
+   "pt": "Boas-vindas a Shady Sands, viajante. Meu nome é Katrina. O meu trabalho é receber os estranhos e ajudá-los a entender a nossa vila. Percebemos que há menos problemas quando você escuta o que tenho a dizer."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Wubba!",
+   "pt": "Uuba!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Tell me more about yourself.",
+   "pt": "Fale mais sobre você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please help me...",
+   "pt": "Por favor, me ajude..."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm looking for a water-chip.  Seen one?",
+   "pt": "Estou procurando um chip de água. Viu algum?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I need help finding Tandi.",
+   "pt": "Preciso de ajuda para encontrar Tandi."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm dealing with your radscorpion problem.  Any clues?",
+   "pt": "Estou lidando com o problema de vocês com os Escorpiões Radioativos. Alguma pista?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Thanks, maybe later.",
+   "pt": "Valeu, talvez mais tarde."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "It is a pity that you are dimwitted.  We will have difficultly\r\n understanding each other.  I hope the others in your Vault are not like you.",
+   "pt": "É uma pena que o seu raciocínio seja tão lento. Teremos dificuldade para nos entender. Espero que os outros do seu Refúgio não sejam como você."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Wubba-val?",
+   "pt": "Uuba-refúgio?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yes, I can tell you are from a Vault.  You have that look about you.\r\n I came from Vault-15, to the east.  But I had to leave my home and now\r\n I live here.  Hopefully you will find what you are looking for, even\r\n if it is just another place to live.  I hope that your Vault did not\r\n kick you out due to your wits.  I do hope there is another reason.",
+   "pt": "Sim, dá para ver que você é de um Refúgio. Tem esse jeito. Eu vim do Refúgio 15, a leste. Mas tive que deixar a minha casa e agora moro aqui. Que você encontre o que procura, mesmo que seja só outro lugar para viver. Espero que o seu Refúgio não tenha expulsado você por causa da sua inteligência. Espero que haja outro motivo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You will need to find another way to get your answers, as you cannot\r\n communicate well enough.  I hope that you do not hurt too many people\r\n in your journey.  Please be nice to the people here, we mean you no harm.",
+   "pt": "Você vai precisar encontrar outro jeito de obter as suas respostas, já que não consegue se comunicar bem o bastante. Espero que não machuque muita gente na sua jornada. Por favor, seja gentil com o povo daqui, não queremos mal a você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Ahhh.",
+   "pt": "Ahhh."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I would be happy to help you.  I myself was once like you.  Hopefully,\r\n my knowledge will be useful.",
+   "pt": "Ficarei feliz em ajudar você. Eu mesma já fui como você. Espero que o meu conhecimento seja útil."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What should I do if I get hurt?",
+   "pt": "O que eu faço se eu me ferir?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Where can I get some better equipment?",
+   "pt": "Onde posso arranjar equipamento melhor?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Tell me about this place.",
+   "pt": "Fale sobre este lugar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tell me about the rest of the world.",
+   "pt": "Fale sobre o resto do mundo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That's all for now, thanks.",
+   "pt": "Por enquanto é só, valeu."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, if you can't get to a doctor, you will need to heal yourself.  Stimpaks\r\n are a common healing item.  Use them on yourself to heal minor wounds.\r\n First Aid is a slower method, but it is always available.  For major\r\n wounds, like a broken leg, you will need to use Doctor skill.",
+   "pt": "Bom, se você não puder chegar a um médico, vai precisar se curar por conta própria. Stimpaks são um item de cura comum. Use-os em você para curar ferimentos leves. A perícia Primeiros Socorros é um método mais lento, mas sempre está disponível. Para ferimentos graves, como uma perna quebrada, você vai precisar da perícia Médico."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You will have to do like we do.  Scavenge it, or trade for it.  And if\r\n you are attacked, your foes might provide equipment, if you live long\r\n enough to loot them.  We are a peaceful community, so we mostly barter\r\n or trade for the items we cannot produce.",
+   "pt": "Vai ter que fazer como nós. Recolher o que achar por aí ou trocar. E, se atacarem você, os seus inimigos podem fornecer equipamento, desde que você sobreviva tempo suficiente para saqueá-los. Somos uma comunidade pacífica, então, na maior parte das vezes, negociamos ou trocamos pelos itens que não conseguimos produzir."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Tell me more about bartering.",
+   "pt": "Fale mais sobre negociação."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You are standing in Shady Sands.  We are but a small town in a large\r\n world.  We just want to be left alone.  Besides some mutated animals\r\n and other creatures of the desert, only the Raiders give us trouble.\r\n Aradesh is our leader.  He is in the large central house, speak to him.",
+   "pt": "Você está em Shady Sands. Somos só uma cidadezinha num mundo enorme. Só queremos ser deixados em paz. Além de alguns animais mutantes e outras criaturas do deserto, só os Invasores nos causam problemas. Aradesh é o nosso líder. Ele está na casa grande do centro, fale com ele."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I know very little of the outside world.  I escaped from a Vault when\r\n it was attacked.  Unfortunately, I was very hurt and do not remember\r\n much of what happened.  But Dharma was watching over me, and I was\r\n found by the people of Shady Sands.  I live here now.  Have you\r\n spoken with Ian, yet?  He is a merchant guard who was hurt.  He is\r\n recovering in the guardhouse over there. [She points to the east]\r\n He is more widely travelled than I.",
+   "pt": "Sei muito pouco do mundo lá fora. Escapei de um Refúgio quando ele foi atacado. Infelizmente, fiquei muito ferida e não me lembro de muita coisa do que aconteceu. Mas Dharma estava cuidando de mim, e fui encontrada pelo povo de Shady Sands. Agora moro aqui. Já falou com Ian? Ele é um guarda de mercadores que se feriu. Está se recuperando no Posto da Guarda ali [Ela aponta para o leste]. Ele já viajou bem mais do que eu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "My life was very boring.  I was raised in a Vault.  I lived there for\r\n many years.  Unfortunately, we were crowded and life was very bad.\r\n There was a schism, and many people left, taking with them the best\r\n equipment.  Still, some of us tried to stay in the Vault.  But then we\r\n were attacked.  I was hurt, and I ended up here.  Now I try\r\n to help people . . .",
+   "pt": "A minha vida era muito chata. Fui criada num Refúgio. Vivi lá por muitos anos. Infelizmente, éramos gente demais e a vida era muito ruim. Houve um cisma, e muita gente foi embora, levando o melhor equipamento. Mesmo assim, alguns de nós tentaram ficar no Refúgio. Mas então fomos atacados. Fiquei ferida e acabei aqui. Agora tento ajudar as pessoas..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Where was this Vault of yours?",
+   "pt": "Onde ficava esse seu Refúgio?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Bartering is the exchange of goods. You give me some items,\r\n and I give you items in trade. Since you initiated the barter,\r\n I will let you pick and choose what you want. But the deal must be one that\r\n I think I will like, so you will probably want to give me more valuable\r\n goods that you don't need in exchange for less expensive things that you want.\r\n And if you don't have enough items to trade, there are always caps.\r\n Bottle caps are the only common money found out here. The caps are backed\r\n by the merchants of the Hub, so you can trade them anywhere.",
+   "pt": "Negociação é a troca de mercadorias. Você me dá alguns itens e eu dou itens em troca. Como foi você quem iniciou a negociação, deixo você escolher o que quer. Mas o acordo precisa ser um que eu ache bom, então talvez você queira me dar bens mais valiosos de que não precise em troca de coisas mais baratas que você queira. E, se você não tiver itens suficientes para trocar, sempre há as Tampas. As Tampas de garrafa são a única moeda comum por aqui. Elas são garantidas pelos mercadores do Hub, então dá para trocá-las em qualquer lugar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "It was Vault-15.  It is due east of here.  We tried to make contact\r\n with some other Vaults, but we always failed.  I think it was the\r\n raiders who attacked my fellow dwellers.  Be careful!",
+   "pt": "Era o Refúgio 15. Fica a leste daqui. Tentamos contato com outros Refúgios, mas sempre falhamos. Acho que foram os invasores que atacaram os meus companheiros de Refúgio. Cuidado!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I hope you find her.  She is like a little sister to me.  I think it\r\n was one of the raider groups who took her.  Find out as much information\r\n about them as you can and equip yourself before you go after them. But don't\r\n be so quick to fight, even they will sometimes listen to reason...",
+   "pt": "Espero que você a encontre. Ela é como uma irmãzinha para mim. Acho que foi um dos grupos de invasores que a levou. Descubra o máximo que puder sobre eles e se equipe antes de ir atrás deles. Mas não se apresse em lutar, até eles às vezes escutam a razão..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Seth has been trying to follow the radscorpions.  He claims that he\r\n even knows the way to their lair, but I think he is a little scared\r\n of going out there.  His brother was seriously injured by one of\r\n the mutants, and Seth doesn't quite know what to do.",
+   "pt": "Seth tem tentado seguir os Escorpiões Radioativos. Diz até que sabe o caminho para o covil deles, mas acho que está com um pouco de medo de ir até lá. O irmão dele foi gravemente ferido por um dos mutantes, e Seth não sabe bem o que fazer."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "As a matter of fact, yes.  My old home, Vault-15, had one.  I\r\n haven't been there since I was hurt, but you might find what you\r\n are looking for there.  Someone said that they tried to go to the\r\n Vault to have a look around, but it was dark and the elevator was\r\n broken.  I hope you're better prepared.",
+   "pt": "Na verdade, sim. A minha antiga casa, o Refúgio 15, tinha um. Não vou lá desde que me feri, mas talvez você encontre lá o que procura. Alguém disse que tentou ir até o Refúgio para dar uma olhada, mas estava escuro e o elevador estava quebrado. Espero que você vá com mais preparo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hello again.  I hope you are doing well.  Is there anything I can help you with?",
+   "pt": "Olá de novo. Espero que esteja tudo bem com você. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Don't you ever go to sleep?",
+   "pt": "Você nunca vai dormir?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, I take catnaps when you are not around.  Besides, I find the desert\r\n air very invigorating and healthy.  And I never tire of looking at the\r\n stars.  Can you imagine never seeing the night sky for your entire life?\r\n [She pauses and looks at you] Oh, I guess you can.",
+   "pt": "Bom, tiro cochilos quando você não está por perto. Além disso, acho o ar do deserto muito revigorante e saudável. E nunca me canso de olhar as estrelas. Imagine nunca ver o céu da noite a vida inteira. [Ela faz uma pausa e olha para você] Ah, acho que você consegue."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Ah, yeah.  Thanks.",
+   "pt": "Ah, é. Valeu."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Is there a doctor around here?",
+   "pt": "Tem algum médico por aqui?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Small places like Shady Sands would not be able to survive without the\r\n help of a healer.  Our doctor, Razlo, lives in southern most house.  If you\r\n are seriously hurt, see him.  Try not to bother him at night.  He's a pretty\r\n cranky person without his sleep.",
+   "pt": "Lugares pequenos como Shady Sands não sobreviveriam sem a ajuda de um curandeiro. Nosso médico, Razlo, mora na casa mais ao sul. Em caso de ferimento grave, procure por ele. Tente não incomodá-lo à noite. Ele fica bem ranzinza sem o sono dele."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You gain 250 experience points for the knowledge you have gained from\r\n Katrina.",
+   "pt": "Você ganha 250 pontos de experiência pelo conhecimento que obteve com Katrina."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "They usually hang thieves around here.  Be good.",
+   "pt": "Por aqui costumam enforcar ladrões. Comporte-se."
+  }
+ ]
+}

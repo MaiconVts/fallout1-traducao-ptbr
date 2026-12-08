@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/FGTRTNVN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a merchant from the Far Go Traders' caravan train.",
+   "pt": "Você vê um comerciante do comboio de caravanas dos Far Go Traders."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a merchant from the Crimson Caravans' caravan train.",
+   "pt": "Você vê um comerciante do comboio de caravanas das Crimson Caravans."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a merchant from the Water Merchants' caravan train.",
+   "pt": "Você vê um comerciante do comboio de caravanas dos Water Merchants."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Did you want to return to the Hub? I'll pay you an another 400 scripts.",
+   "pt": "Quer voltar para o Hub? Eu pago mais 400 Hub Scripts."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Did you want to return to the Hub? I'll pay you an another 600 scripts.",
+   "pt": "Quer voltar para o Hub? Eu pago mais 600 Hub Scripts."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Did you want to return to the Hub? I'll pay you an another 200 scripts.",
+   "pt": "Quer voltar para o Hub? Eu pago mais 200 Hub Scripts."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  }
+ ]
+}

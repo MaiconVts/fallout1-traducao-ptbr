@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/GLOWGEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a generator.",
+   "pt": "Você vê um gerador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The generators are on.",
+   "pt": "Os geradores estão ligados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "These generators seem to be off-line. You wonder if you can\r\n start them back up.",
+   "pt": "Estes geradores parecem estar offline. Você se pergunta se consegue reiniciá-los."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The generators are already on.",
+   "pt": "Os geradores já estão ligados."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You start up the generators, and all systems seem to\r\n be coming back on-line.",
+   "pt": "Você liga os geradores e todos os sistemas parecem voltar a ficar online."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fail to start up the generators.",
+   "pt": "Você não conseguiu ligar os geradores."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You lack the knowledge to repair this system.",
+   "pt": "Você não tem o conhecimento necessário para consertar este sistema."
+  }
+ ]
+}

@@ -1,0 +1,635 @@
+{
+ "arquivo": "DIALOG/THERESA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Theresa.",
+   "pt": "Você vê Theresa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": ". How fares your journey?",
+   "pt": ". Como vai a sua jornada?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It's going pretty well, thanks.",
+   "pt": "Está indo bem, valeu."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Not very well.",
+   "pt": "Não muito bem."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hoogh!",
+   "pt": "Hoogh!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "It's good to hear that. I knew that the outside world couldn't\r\n be as bad as everyone says. I mean, our ancestors lived outside,\r\n right? But that paranoid Overseer won't let us leave.",
+   "pt": "Fico feliz em saber. Eu sabia que o mundo lá fora não podia ser tão ruim quanto todo mundo diz. Quer dizer, os nossos ancestrais viviam lá fora, certo? Mas aquele Supervisor paranoico não deixa a gente sair."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The Overseer probably has his reasons.",
+   "pt": "O Supervisor deve ter os motivos dele."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Actually, it's pretty bad out there.",
+   "pt": "Na verdade, lá fora é bem ruim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You're right; the outside world isn't all that bad.",
+   "pt": "Você tem razão, o mundo lá fora não é tão ruim assim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The Overseer is simply trying to protect us. The outside world\r\n is dangerous to the unprepared.",
+   "pt": "O Supervisor só está tentando nos proteger. O mundo lá fora é perigoso para quem não está preparado."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oh, I'm sorry to hear that. I hope that you're able to find the\r\n chip soon.",
+   "pt": "Ah, sinto muito por isso. Espero que você encontre o chip logo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Shouldn't be a problem.",
+   "pt": "Não deve ser problema."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "With all of the hazards I've been running in to, it may take\r\n some time.",
+   "pt": "Com todos os perigos que estou enfrentando, pode demorar um pouco."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hmm. I suppose it was too much to hope that the outside\r\n world had taught you to communicate. Oh well.",
+   "pt": "Hmm. Acho que foi esperar demais que o mundo lá fora tivesse te ensinado a se comunicar. Ah, deixa pra lá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "And I suppose he chose you to go outside because he knew that\r\n you were under his thumb! He really just doesn't want to give\r\n up his control over us.",
+   "pt": "E aposto que ele escolheu você para ir lá fora porque sabia que você está na mão dele! Ele só não quer abrir mão do controle que tem sobre nós!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I resent that remark!",
+   "pt": "Eu me ofendo com esse comentário!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Actually, I think he believes that there's no reason to risk\r\n survival outside while it's still safe in here.",
+   "pt": "Na verdade, acho que ele acredita que não há motivo para arriscar a sobrevivência lá fora enquanto ainda é seguro aqui dentro."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hmm. From what I've read, the outside isn't really all that\r\n dangerous. But I suppose that you would know better than I,\r\n wouldn't you?",
+   "pt": "Hmm. Pelo que li, lá fora não é tão perigoso assim. Mas imagino que você saiba melhor do que eu, não é?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I knew that the outside couldn't be too bad. That's why I've been\r\n trying to convince some people to come outside with me. I think\r\n that we have a better chance of survival out there.",
+   "pt": "Eu sabia que lá fora não podia ser tão ruim. Por isso venho tentando convencer algumas pessoas a sair comigo. Acho que temos mais chance de sobreviver lá."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What are you smoking!?",
+   "pt": "O que você anda fumando?!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "That's probably a good idea.",
+   "pt": "Provavelmente é uma boa ideia."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I suppose. I always figured that he just had some sort of power\r\n trip. But I guess that he wouldn't be the Overseer if he wasn't\r\n really concerned about our welfare, would he? I guess we should\r\n just wait and see if you can find the chip.",
+   "pt": "Pode ser. Eu sempre achei que ele só gostava de mandar. Mas acho que ele não seria o Supervisor se não se preocupasse de verdade com o nosso bem-estar, não é? Acho que devemos esperar e ver se você consegue achar o chip."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Don't worry, I'll take care of it.",
+   "pt": "Fica tranquila, eu cuido disso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Oh, come on! Wake up! If he thinks the outside is so dangerous,\r\n then how come he sent you out there? The man just has a control\r\n complex. You're a stupid tool and you don't even know it!",
+   "pt": "Ah, fala sério! Acorda! Se ele acha o mundo lá fora tão perigoso, por que mandou você para lá? Esse homem tem mania de controle. Você é uma ferramenta idiota e nem percebe!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Honestly, if he thought that the outside was that dangerous,\r\n he'd have sent a whole team with weapons and equipment, not\r\n just you. But you're his pawn, since he doesn't want anyone\r\n to realize what they're missing.",
+   "pt": "Sinceramente, se ele achasse mesmo que lá fora é tão perigoso, teria mandado uma equipe inteira com armas e equipamento, e não só você. Mas você é o peão dele, já que ele não quer que ninguém perceba o que está perdendo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Oh, get real! Do you really think that we can live in this Vault\r\n generation after generation? Maybe you can find a new chip,\r\n but what happens when the next thing breaks down? And the next?",
+   "pt": "Ah, fala sério! Você acha mesmo que dá para viver neste Refúgio geração após geração? Talvez você ache um chip novo, mas o que acontece quando a próxima coisa quebrar? E a seguinte?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Huh. I guess you're right.",
+   "pt": "Hum. Acho que você tem razão."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Maybe we can't stay here forever. But rushing out into the world\r\n without preparation and without the consent of the group isn't\r\n the answer.",
+   "pt": "Talvez a gente não possa ficar aqui para sempre. Mas sair para o mundo sem preparação e sem o consentimento do grupo não é a resposta."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "A lot of us think so. That's why we're planning to take some\r\n supplies and head out in a few days. Say, do you have any\r\n advice for us?",
+   "pt": "Muitos de nós pensam assim. Por isso estamos planejando levar alguns suprimentos e partir daqui a alguns dias. Ei, você tem algum conselho para nós?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sorry, I haven't really found much out there.",
+   "pt": "Desculpe, não encontrei muita coisa lá fora."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You could head to this little village called Shady Sands,\r\n a few days east. They might help.",
+   "pt": "Vocês poderiam ir a uma vilinha chamada Shady Sands, a alguns dias a leste. Talvez eles ajudem."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Okay. Well, thanks.",
+   "pt": "Certo. Bem, valeu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, just go away! We don't need the help of one of the\r\n Overseer's pawns!",
+   "pt": "Ah, vai embora! Não precisamos da ajuda de um dos peões do Supervisor!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Welcome to our meeting! As you have been picked by the Overseer\r\n to go outside, perhaps you can give us some advice before our\r\n move to the outdoors as well.",
+   "pt": "Boas-vindas à nossa reunião! Como o Supervisor escolheu você para sair, talvez possa nos dar alguns conselhos antes de também partirmos para o mundo lá fora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Don't drink glowing water.",
+   "pt": "Não beba água brilhante."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah . . . don't go.",
+   "pt": "É... não vão."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I think that your plans to leave are ill-advised.",
+   "pt": "Acho que os seus planos de partir são imprudentes."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Hoooot!",
+   "pt": "Hoooot!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Thank you so much. I can see you're going to be a big help. Why don't\r\n you just leave?",
+   "pt": "Muito obrigada. Dá para ver que você vai ser uma grande ajuda. Por que você não vai embora logo?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Sorry, I'm here to hear all of this.",
+   "pt": "Desculpe, estou aqui para ouvir tudo isso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Fine then.",
+   "pt": "Tudo bem, então."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Really? Considering our position, our lack of water, and the\r\n original purpose of this Vault, why do you think that we should stay?",
+   "pt": "Sério? Considerando a nossa situação, a falta de água e o propósito original deste Refúgio, por que você acha que devemos ficar?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "It's just a bad idea, is all.",
+   "pt": "É só uma má ideia, só isso."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "The outside world is too dangerous to the unprepared. It's best\r\n to have time to make proper preparations before going. The\r\n Overseer is trying to give the Vault that needed time.",
+   "pt": "O mundo lá fora é perigoso demais para quem não está preparado. O melhor é ter tempo para fazer os preparativos certos antes de partir. O Supervisor está tentando dar ao Refúgio esse tempo de que ele precisa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Well, considering that you have some experience with the\r\n outside, perhaps you have some valuable points to make.",
+   "pt": "Bem, considerando que você tem alguma experiência lá fora, talvez tenha pontos valiosos a apresentar."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "The outside is too dangerous and hostile. You wouldn't last long.",
+   "pt": "Lá fora é perigoso e hostil demais. Vocês não durariam muito."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I just need a little more time to find the water chip.",
+   "pt": "Só preciso de um pouco mais de tempo para achar o chip de água."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "If you can't give us good reasons why we shouldn't leave, then\r\n we're not going to wait here and die of water poisoning. Please\r\n don't get in our way.",
+   "pt": "Se você não nos der bons motivos para não partirmos, não vamos ficar aqui esperando para morrer envenenados pela água. Por favor, não fique no nosso caminho."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sorry, folks, I can't let you do this.",
+   "pt": "Desculpem, pessoal, mas não posso deixar vocês fazerem isso."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Very well. It's your choice.",
+   "pt": "Muito bem. A escolha é de vocês."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "It's only a matter of time before we run out of water here.\r\n But the Vault was never meant to keep people inside forever!\r\n We have the people and the supplies to move outside now.\r\n We have a better chance.",
+   "pt": "É só questão de tempo até a água acabar aqui. Mas o Refúgio nunca foi feito para manter as pessoas aqui dentro para sempre! Temos gente e suprimentos para sair agora. Temos mais chance lá fora."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Outside is too dangerous.",
+   "pt": "Lá fora é perigoso demais."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "The Vault was made to release its inhabitants together as a group,\r\n not as a small band that will be quickly overwhelmed.",
+   "pt": "O Refúgio foi feito para soltar os seus habitantes todos juntos, como um grupo, e não como um bando pequeno que seria rapidamente dominado."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Hmm. Perhaps you're right. There are probably other survivors\r\n out there, and they could be hostile, too. I guess we will\r\n need to wait for everyone else to be ready.",
+   "pt": "Hmm. Talvez você tenha razão. Provavelmente há outros sobreviventes lá fora, e eles também podem ser hostis. Acho que vamos precisar esperar que todos estejam prontos."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "We're well-prepared now. We have equipment and simulator training.\r\n A few hazards outside are better than dying slowly of thirst!",
+   "pt": "Agora estamos bem preparados. Temos equipamento e treinamento nos simuladores. Alguns perigos lá fora são melhores do que morrer devagar de sede!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Sorry, I can't let you leave now.",
+   "pt": "Desculpe, não posso deixar vocês partirem agora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well, good luck then.",
+   "pt": "Bem, boa sorte então."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I don't like it, but I suppose we will wait until everyone is\r\n ready to leave together.",
+   "pt": "Não gosto disso, mas acho que vamos esperar até que todos estejam prontos para partir juntos."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "It's for the best. Trust me,\r\n I know what I'm talking about.",
+   "pt": "É o melhor. Confie em mim, eu sei o que estou dizendo."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thank you all for coming again.",
+   "pt": "Obrigada a todos por virem de novo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Our plans are moving forward still.",
+   "pt": "Os nossos planos continuam avançando."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "We are gathering more converts every week.",
+   "pt": "Estamos ganhando mais adeptos a cada semana."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Soon, we will have access to the gear we need.",
+   "pt": "Logo teremos acesso ao equipamento de que precisamos."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "The water chip still has not been found. We must move soon.",
+   "pt": "O chip de água ainda não foi encontrado. Precisamos partir logo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "The Overseer cannot oppose such a large group.",
+   "pt": "O Supervisor não pode se opor a um grupo tão grande."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Be patient. We will only need to wait a few more weeks.",
+   "pt": "Tenham paciência. Só precisaremos esperar mais algumas semanas."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Then, we will at last be free of the Vault and the Overseer.",
+   "pt": "Então, finalmente estaremos livres do Refúgio e do Supervisor."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Remember to practice your outdoor skills in the simulators!",
+   "pt": "Lembrem-se de praticar as suas habilidades de vida ao ar livre nos simuladores!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Be well, everyone.",
+   "pt": "Fiquem bem, pessoal."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Please hurry and find the water chip. We cannot wait much longer.",
+   "pt": "Por favor, corra e encontre o chip de água. Não podemos esperar muito mais."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Don't worry, I will.",
+   "pt": "Podem deixar, eu vou."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I didn't think you would succeed, but you did a good job. Thank you\r\n for saving us all.",
+   "pt": "Eu não achei que você conseguiria, mas fez um bom trabalho. Obrigada por nos salvar a todos."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You gain 750 experience points for peacefully calming the Vault's\r\n revolutionary faction.",
+   "pt": "Você ganhou 750 pontos de experiência por acalmar pacificamente a facção revolucionária do Refúgio."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Traitor! Why did you ever come back here? Now everybody will die!",
+   "pt": "Traição! Por que você voltou aqui? Agora todo mundo vai morrer!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "We've been over this before. Leave us alone.",
+   "pt": "Já falamos sobre isso antes. Deixe-nos em paz."
+  },
+  {
+   "i": 76,
+   "n": 1000,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 77,
+   "n": 1001,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 78,
+   "n": 1002,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 79,
+   "n": 1003,
+   "som": "",
+   "en": "Outside",
+   "pt": "Lá fora"
+  },
+  {
+   "i": 80,
+   "n": 1004,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 81,
+   "n": 1005,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 82,
+   "n": 1006,
+   "som": "",
+   "en": "Waterchip",
+   "pt": "Chip de água"
+  },
+  {
+   "i": 83,
+   "n": 1100,
+   "som": "",
+   "en": "Without it, we won't have drinking water. We need to end our dependency\r\n upon such equipment and become self-sufficient instead.",
+   "pt": "Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes."
+  },
+  {
+   "i": 84,
+   "n": 1101,
+   "som": "",
+   "en": "The Vault has been home for a long time, but it's time for us to make\r\n our way outside now.",
+   "pt": "O Refúgio foi nosso lar por muito tempo, mas agora é hora de seguirmos o nosso caminho lá fora."
+  },
+  {
+   "i": 85,
+   "n": 1102,
+   "som": "",
+   "en": "I think that we have learned our lesson. It's time to build a new world,\r\n not worry about the old one.",
+   "pt": "Acho que aprendemos a lição. É hora de construir um mundo novo, e não de nos preocuparmos com o antigo."
+  },
+  {
+   "i": 86,
+   "n": 1103,
+   "som": "",
+   "en": "Outside is where we should be! It's the great adventure, to\r\n start anew and to live by our own skills and wits!",
+   "pt": "É lá fora que devemos estar! É a grande aventura, recomeçar e viver com as nossas próprias habilidades e inteligência!"
+  },
+  {
+   "i": 87,
+   "n": 1104,
+   "som": "",
+   "en": "He's lost in the past. He won't accept that it's time for us to make our\r\n own future.",
+   "pt": "Ele está preso ao passado. Não aceita que é hora de construirmos o nosso próprio futuro."
+  },
+  {
+   "i": 88,
+   "n": 1105,
+   "som": "",
+   "en": "Without it, we won't have drinking water. We need to end our dependency\r\n upon such equipment and become self-sufficient instead.",
+   "pt": "Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes."
+  },
+  {
+   "i": 89,
+   "n": 1106,
+   "som": "",
+   "en": "Without it, we won't have drinking water. We need to end our dependency\r\n upon such equipment and become self-sufficient instead.",
+   "pt": "Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes."
+  }
+ ]
+}

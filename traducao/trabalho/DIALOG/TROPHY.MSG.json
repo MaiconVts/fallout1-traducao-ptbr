@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/TROPHY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It looks like a small gold trophy, with a clasp and a bronze plaque.",
+   "pt": "Parece um pequeno troféu dourado, com um fecho e uma placa de bronze."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You successfully steal the urn from the countertop.",
+   "pt": "Você rouba a urna do balcão com sucesso."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You swipe the urn, and hope that nobody saw your clumsy attempt.",
+   "pt": "Você surrupia a urna e espera que ninguém tenha visto a sua tentativa desajeitada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "That looks pretty valuable. If you're going to pick up the urn, you\r\n should be more surreptitious about it.",
+   "pt": "Isso parece bem valioso. Se você vai pegar a urna, deveria agir com mais discrição."
+  }
+ ]
+}

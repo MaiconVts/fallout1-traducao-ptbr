@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/SAMMY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sammy.",
+   "pt": "Você vê Sammy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "caves.map",
+   "pt": "caves.map"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Speak to the Elder.  He has something important to tell you first.",
+   "pt": "Fale com o Ancião. Ele tem uma coisa importante para te dizer primeiro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Follow me.  I know the way to the lair.",
+   "pt": "Siga-me. Eu conheço o caminho até o covil."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Boy, I wish you had the guts to help us out.",
+   "pt": "Puxa, queria que você tivesse coragem de nos ajudar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "All ready to go? Once we get to the lair, there is no\r\n coming back until the job is done.",
+   "pt": "Tudo pronto? Quando chegarmos ao covil, não há volta até o trabalho estar feito."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "caves.map",
+   "pt": "caves.map"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Boy, I wish you had the guts to help us out.",
+   "pt": "Puxa, queria que você tivesse coragem de nos ajudar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Follow me. I know the way to the lair.",
+   "pt": "Siga-me. Eu conheço o caminho até o covil."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "All ready to go? Once we get to the lair, there is no\r\n coming back until the job is done.",
+   "pt": "Tudo pronto? Quando chegarmos ao covil, não há volta até o trabalho estar feito."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "OK, I'll wait for here. Let me know when you're\r\n ready to go.",
+   "pt": "Tá bom, eu espero aqui. Avise quando for hora de ir."
+  }
+ ]
+}

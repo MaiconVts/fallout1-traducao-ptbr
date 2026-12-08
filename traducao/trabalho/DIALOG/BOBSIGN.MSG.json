@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/BOBSIGN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Closed by order of Sheriff Justin Greene.",
+   "pt": "Fechado por ordem do Xerife Justin Greene."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There is a small sign on the booth.",
+   "pt": "Há uma pequena placa na barraca."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Wanted: Iguana Bob Frazier, dead or alive. If you have seen any information on his\r\n present location or the persons responsible for his escape, please inform the Sheriff\r\n immediately.",
+   "pt": "Procurado: Iguana Bob Frazier, vivo ou morto. Se você tiver alguma informação sobre o paradeiro atual dele ou sobre os responsáveis pela fuga, informe o Xerife imediatamente."
+  }
+ ]
+}

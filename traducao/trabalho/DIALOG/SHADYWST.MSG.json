@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/SHADYWST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You gain 400 experience points for returning Tandi.",
+   "pt": "Você ganha 400 pontos de experiência por devolver Tandi."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "To the south, you see an adobe wall surrounding a peaceful-\r\nlooking village.",
+   "pt": "Ao sul, você vê um muro de adobe cercando uma vila de aparência pacífica."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A small shack is all that remains of this area. Fortunately, your\r\n records indicate a secondary entrance to Vault-15 there.",
+   "pt": "Um pequeno barraco é tudo o que resta desta área. Felizmente, os seus registros indicam uma entrada secundária para o Refúgio 15 ali."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a small building, with a series of tents nearby. The\r\n inhabitants look dirty and mean.",
+   "pt": "Você vê um pequeno prédio, com uma série de tendas por perto. Os moradores parecem sujos e malvados."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You come across a medium-sized town. A wall of junked cars blocks\r\n easy entrance. A hazy smoke lies low over the town.",
+   "pt": "Você chega a uma cidade de tamanho médio. Uma muralha de carros destruídos bloqueia a entrada fácil. Uma fumaça turva paira baixa sobre a cidade."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "To the south you see a large city. Outlying farms surround the town.\r\n There is much life in this desert oasis.",
+   "pt": "Ao sul você vê uma grande cidade. Fazendas distantes cercam a cidade. Há muita vida neste oásis do deserto."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You approach a dark and broken city. Little life can be seen. A stench\r\n of death surrounds the area.",
+   "pt": "Você se aproxima de uma cidade escura e arruinada. Pouca vida é visível. Um fedor de morte cerca a área."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "A small building surrounded by a chainlink fence is to the north. Menacing\r\n guards in heavy armor patrol the area.",
+   "pt": "Um pequeno prédio cercado por uma cerca de arame fica ao norte. Guardas ameaçadores em armaduras pesadas patrulham a área."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "A large crater sprawls to the north.",
+   "pt": "Uma grande cratera se estende ao norte."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Mutant guards can be seen to the northeast in front of a fortified\r\n location built into the side of the mountain.",
+   "pt": "Guardas mutantes podem ser vistos a nordeste, diante de um local fortificado construído na encosta da montanha."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "A large, ornate building rises into the sky. A crowd of people walks\r\n aimlessly before it.",
+   "pt": "Um grande prédio ornamentado se ergue em direção ao céu. Uma multidão caminha sem rumo diante dele."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You can see a warehouse to the north, with a moat of glowing goo around it.",
+   "pt": "Você vê um armazém ao norte, cercado por um fosso de gosma brilhante."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "A large, fortified factory, with graffiti-painted walls and threatening\r\n gun ports, looms ahead.",
+   "pt": "Uma grande fábrica fortificada, com paredes pichadas e canhoneiras ameaçadoras, surge à frente."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "The signs of gang activity are evident in the partially-rebuilt nightclub\r\n and tiny outposts here.",
+   "pt": "Sinais de atividade de gangues são evidentes na casa noturna parcialmente reconstruída e nos minúsculos postos avançados daqui."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "In the heart of the city, a great library, fortified and restored, rises\r\n with forbidding yet graceful presence. You feel a sense of peace.",
+   "pt": "No coração da cidade, uma grande biblioteca, fortificada e restaurada, se ergue com uma presença ameaçadora e ao mesmo tempo graciosa. Você sente uma sensação de paz."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "A fenced village, patrolled by guards, waits defiantly to the south.",
+   "pt": "Uma vila cercada, patrulhada por guardas, aguarda desafiadora ao sul."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You see a giant footprint in the ground. You search but find no other\r\n tracks in the area.",
+   "pt": "Você vê uma pegada gigante no chão. Procura, mas não encontra outros rastros na área."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Scorch marks and ashes cover the area.",
+   "pt": "Marcas de queimadura e cinzas cobrem a área."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "This area looks like it was hit by a high-pressure firebomb.",
+   "pt": "Esta área parece ter sido atingida por uma bomba incendiária de alta pressão."
+  }
+ ]
+}

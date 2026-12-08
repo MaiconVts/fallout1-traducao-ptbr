@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_10.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The  death of the Master was the first major step towards ending his mad dream of conquest and enforced peace, but it is the destruction of the Vats that neutralizes the mutant threat.",
+   "pt": "A morte do Mestre foi o primeiro grande passo para acabar com o seu sonho insano de conquista e de paz imposta, mas é a destruição dos Tanques que neutraliza a ameaça mutante."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Without the ability to create more mutants and enforce their harsh brand of justice, the mutant armies flee to the east, beyond the no-man's land.",
+   "pt": "Sem poder criar mais mutantes nem impor a sua justiça cruel, os exércitos mutantes fogem para o leste, além da terra de ninguém."
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "arquivo": "DIALOG/UTHERN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you Uthern, leader of the Super Mutants.",
+   "pt": "Você vê Uthern, líder dos Supermutantes."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Normie! How dare you enter the confines of your betters?",
+   "pt": "Normal! Como ousa entrar nos domínios dos seus superiores?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Scum like you could never be better than humans!",
+   "pt": "Escória como você jamais poderia ser melhor que os humanos!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Die Mutie!!",
+   "pt": "Morra, mutante!!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Really? You claim yourself better, but what proof do you have?",
+   "pt": "Sério? Você se diz melhor, mas que prova tem disso?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "If you consider yourself one better than the rest, you run into the fallacy of over generalization.",
+   "pt": "Se você se considera um passo à frente dos demais, cai na falácia da generalização excessiva."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "It's a wonder your race survived as long as it has. I will start with you in the cleansing.",
+   "pt": "É um milagre a sua raça ter sobrevivido tanto tempo. Começarei a limpeza por você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You only prove my point by using inane comments as such. I personally would not wish you in my sight,\r\n but my master would have words with you.",
+   "pt": "Comentários tolos como esse só provam o meu argumento. Eu mesmo não gostaria de ver você diante dos meus olhos, mas o meu mestre gostaria de trocar umas palavras com você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Show me your master.",
+   "pt": "Mostre-me o seu mestre."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Try these words -- Drop dead!",
+   "pt": "Experimente estas palavras: morra!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Surely one of your intellect can see that such things will solve nothing.",
+   "pt": "Com certeza alguém com o seu intelecto percebe que isso não resolve nada."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "With pleasure.",
+   "pt": "Com prazer."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Are you claiming that talk will solve nothing? You are more foolish than I thought.",
+   "pt": "Está dizendo que conversar não resolve nada? Sua tolice é maior do que eu pensava."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Though you are foolish, I was referring to your manner of delivering words.",
+   "pt": "Embora tenha dito tolices, eu me referia ao seu modo de usar as palavras."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Ah, the fool finally realizes something.",
+   "pt": "Ah, finalmente essa cabeça tola percebeu algo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Words will only do so much. This will solve more.",
+   "pt": "Palavras só resolvem até certo ponto. Isto resolve mais."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I begin to think you may have a bit of superior blood in you yet. Let me find out for certain.",
+   "pt": "Começo a achar que você talvez tenha um pouco de sangue superior. Deixe-me descobrir com certeza."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "He does indeed, for death shall be your saving grace.",
+   "pt": "Tem, de fato, pois a morte será a sua salvação."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "The simplest of proofs for you. I am smarter, stronger, and quicker than you are. Would you care\r\n for a test of my skills?",
+   "pt": "A prova mais simples para você: sou mais inteligente, mais forte e mais rápido que você. Gostaria de testar as minhas habilidades?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No, thanks. I believe you.",
+   "pt": "Não, valeu. Eu acredito em você."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You forgot arrogant, stupid and ugly.",
+   "pt": "Você esqueceu arrogante, burro e feio."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Sure. Let's see what you can do.",
+   "pt": "Claro. Vamos ver o que você sabe fazer."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Good. Would you like a chance at gaining greater powers?",
+   "pt": "Ótimo. Gostaria de ter a chance de obter poderes maiores?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You bet!",
+   "pt": "Pode apostar!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No way!",
+   "pt": "De jeito nenhum!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm not sure about this.",
+   "pt": "Não tenho certeza disso."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morra!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Then i will take you to my master.",
+   "pt": "Então levarei você ao meu mestre."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "It almost seems a pity. No matter, this won't take long.",
+   "pt": "Quase dá pena. Mas tanto faz, isto não vai demorar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Offered all the power in the world and still frightened. I will help you with your decision.",
+   "pt": "Oferecem-lhe todo o poder do mundo e você ainda tem medo. Eu ajudarei você com a sua decisão."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Comments such as those only prove how much more intelligent i am than you. Now, you shall pay for your insolence!",
+   "pt": "Comentários como esses só provam o quanto sou mais inteligente que você. Agora pagará pela sua insolência!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Do you accept credit cards, or only caps?",
+   "pt": "Você aceita cartão de crédito, ou só Tampas?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Never!!",
+   "pt": "Nunca!!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Sorry, I'm a little low on caps right now. Can I get a raincheck?",
+   "pt": "Desculpe, estou meio sem Tampas agora. Posso pagar outra hora?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What? I think I can generalize this much -- you are coming with me now.",
+   "pt": "O quê? Posso generalizar até aqui: você vem comigo agora."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "How nice to see you again. I was told that you were roaming around here. I have orders to bring you in.",
+   "pt": "Que bom ver você outra vez. Disseram-me que você andava por aqui. Tenho ordens de trazer você."
+  }
+ ]
+}

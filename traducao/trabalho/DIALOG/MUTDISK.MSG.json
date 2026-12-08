@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/MUTDISK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a disk with some strange marking on it.",
+   "pt": "Você vê um disco com algumas marcas estranhas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "PIPBoy displays: Information already stored.",
+   "pt": "O Pip-Boy exibe: Informações já armazenadas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "PIPBoy displays: Downloading data.",
+   "pt": "O Pip-Boy exibe: Baixando dados."
+  }
+ ]
+}

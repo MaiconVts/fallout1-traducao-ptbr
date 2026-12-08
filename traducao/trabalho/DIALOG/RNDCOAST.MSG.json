@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/RNDCOAST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see several odd floating creatures...",
+   "pt": "Você vê várias criaturas flutuantes estranhas..."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a small swarm of rats rapidly approaching.",
+   "pt": "Você vê um pequeno enxame de ratos se aproximando rapidamente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a group of peasants being attacked by raiders!",
+   "pt": "Você vê um grupo de camponeses sendo atacado por Invasores!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a couple of people out fishing.",
+   "pt": "Você vê algumas pessoas pescando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There is a grisly dead corpse near by that's been partially eaten.",
+   "pt": "Há um cadáver macabro por perto, parcialmente devorado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You stumble upon some water pools..",
+   "pt": "Você tropeça em algumas poças de água..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Out of dire thirst, you drink some water.. It doesn't taste so good.",
+   "pt": "Morrendo de sede, você bebe um pouco de água... O gosto não é nada bom."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The water looks highly radioactive and foul.",
+   "pt": "A água parece altamente radioativa e podre."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ahhh..",
+   "pt": "Ahhh..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Arrgg..",
+   "pt": "Arrgg..."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yuck!",
+   "pt": "Que nojo!"
+  }
+ ]
+}

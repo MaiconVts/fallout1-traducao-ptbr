@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/DOCLOCKR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The locker is locked.",
+   "pt": "O armário está trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You spot a trap on the locker, and disarm it.",
+   "pt": "Você percebe uma armadilha no armário e a desarma."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You spot a trap on the locker, but fail to disarm it.",
+   "pt": "Você percebe uma armadilha no armário, mas não consegue desarmá-la."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You spot a trap on the locker, and accidentally set it off!",
+   "pt": "Você percebe uma armadilha no armário e a aciona sem querer!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You disarm the trap.",
+   "pt": "Você desarma a armadilha."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fail to disarm the trap.",
+   "pt": "Você não consegue desarmar a armadilha."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You accidentally set off the trap!",
+   "pt": "Você aciona a armadilha sem querer!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You unlock the locker.",
+   "pt": "Você destranca o armário."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You fail to bypass the lock on the locker.",
+   "pt": "Você não consegue burlar a tranca do armário."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The locker's already unlocked.",
+   "pt": "O armário já está destrancado."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "While tampering with the lock, you trip up the tumblers. There's no\r\n bypassing this lock now.",
+   "pt": "Ao mexer na tranca, você atrapalha os pinos. Agora não há como burlar esta tranca."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You notice that there is a crude explosive device on the locker.",
+   "pt": "Você nota que há um explosivo rudimentar no armário."
+  }
+ ]
+}

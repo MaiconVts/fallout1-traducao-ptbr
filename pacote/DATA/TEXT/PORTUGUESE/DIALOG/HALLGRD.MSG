@@ -1,0 +1,15 @@
+{100}{}{Você vê um Guarda da Irmandade.}
+{101}{}{Fique atento, Iniciante!}
+{102}{}{Está indo bem. Continue com o bom trabalho.}
+{103}{}{Olá, Iniciante, está tudo seguro.}
+{104}{}{Desculpe, não devo conversar com ninguém. Você sabe como é.}
+{105}{}{Fale com o Talus ou com o Maxson se tiver alguma dúvida.}
+{106}{}{A Vree fica na biblioteca durante o dia, se você tiver dúvidas técnicas.}
+{107}{}{O Rhombus é o meu ídolo.}
+{108}{}{Queria estar treinando agora, este turno de guarda é uma perda de tempo.}
+{109}{}{A Vree é o meu ídolo.}
+{110}{}{Olá, Irmão }
+{111}{}{.}
+{200}{}{Só Escribas e Paladinos podem entrar nesta sala.}
+{201}{}{Você já recebeu o aviso. Agora vai ser tratado como merece.}
+{202}{}{Desculpe, só membros da Irmandade podem entrar aqui.}

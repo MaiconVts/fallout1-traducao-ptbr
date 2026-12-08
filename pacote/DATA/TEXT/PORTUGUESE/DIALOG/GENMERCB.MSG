@@ -1,0 +1,15 @@
+{101}{}{Não preciso dos seus serviços agora. Talvez mais tarde.}
+{102}{}{Socorro! Salve-me!}
+{103}{}{Você deve morrer pelo que fez!}
+{104}{}{Poupe-me! Por favor!}
+{105}{}{Eles já morreram? Talvez haja mais deles!}
+
+#
+# TRANSLATION NOTE: The following three sets of lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{106}{}{A sua chegada foi providencial. Permita-me presentear você com uma pequena lembrança da minha gratidão.}
+{107}{}{A sua chegada foi providencial. Permita-me presentear você com uma pequena lembrança da minha gratidão.}

@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/BYMIKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an intense young man.",
+   "pt": "Você vê um jovem de olhar intenso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Michael.",
+   "pt": "Você vê Michael."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello, I don't think I've seen you around here before.  Can I help you with anything?",
+   "pt": "Olá, acho que não vi você por aqui antes. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi again, what can I do for you?",
+   "pt": "Oi de novo, o que posso fazer por você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Can you tell me a little bit about the Boneyard?",
+   "pt": "Pode me contar um pouco sobre o Boneyard?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Why do you all live here?",
+   "pt": "Por que vocês todos moram aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sure.  To the south is Adytum, over to the north-east you'll find the Gun Runners, but you'll have to get through the Deathclaws to get to them.  To the west is the Followers of the Apocalypse, and to the Far South I've heard there is some kind of church.",
+   "pt": "Claro. Ao sul fica Adytum; a nordeste ficam os Gun Runners, mas é preciso passar pelos Destroçadores para chegar até eles. A oeste ficam os Seguidores do Apocalipse, e ouvi dizer que no extremo sul há algum tipo de igreja."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm Michael.  My wife, Christine, and I live here as Blades and help with what we can.",
+   "pt": "Sou o Michael. Minha esposa, Christine, e eu moramos aqui como Blades e ajudamos no que podemos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "It is not as bad as it seems.  The Regulators and the Deathclaws can cause problems, but our leader, Razor, has helped us a great deal over the past months.  And more recently, MacRae has been showing us how to protect ourselves better.",
+   "pt": "Não é tão ruim quanto parece. Os Regulators e os Destroçadores podem causar problemas, mas a nossa líder, a Razor, nos ajudou muito nos últimos meses. E, mais recentemente, o MacRae tem nos ensinado a nos proteger melhor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Thank you for helping us clean out the Regulators from Adytum.  Here are is what we can spare to help you further on your travels.",
+   "pt": "Obrigado por nos ajudar a expulsar os Regulators de Adytum. Aqui está o que podemos dispensar para ajudar você ao longo da viagem."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "It wasn't a problem. Thanks for the supplies.",
+   "pt": "Não foi nada. Valeu pelos suprimentos."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You are welcome, and keep the supplies for yourself.",
+   "pt": "De nada, e fique com os suprimentos para você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I insist.",
+   "pt": "Eu insisto."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "[Michael hands you some Stimpacks and some caps]",
+   "pt": "[Michael entrega a você alguns Stimpaks e algumas Tampas]"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hello again.  Good luck in your travels.",
+   "pt": "Olá de novo. Boa sorte na viagem."
+  }
+ ]
+}

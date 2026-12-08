@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/DOLGAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Snake.",
+   "pt": "Você vê Snake."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Dolgan.",
+   "pt": "Você vê Dolgan."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You think that might be Books.",
+   "pt": "Você acha que pode ser o Books."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think that might be Scars.",
+   "pt": "Você acha que pode ser o Scars."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You think that might be Gunner.",
+   "pt": "Você acha que pode ser o Gunner."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You think that might be Twitch.",
+   "pt": "Você acha que pode ser o Twitch."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You think that might be Hammer.",
+   "pt": "Você acha que pode ser o Hammer."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You think that might be Razor.",
+   "pt": "Você acha que pode ser a Razor."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Get lost! This is only for real fighters.",
+   "pt": "Suma! Isto aqui é só para lutadores de verdade."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "So, you think you can take on Tangler and his wimps?\r\n Here, I'll teach you to use that blade.",
+   "pt": "Então você acha que pode enfrentar o Tangler e os seus fracotes? Tome, vou ensinar você a usar essa lâmina."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Now you are a little better at that. Go kick Tangler's\r\n butt into next year for me.",
+   "pt": "Agora você está um pouco melhor nisso. Vá chutar o traseiro do Tangler até o ano que vem por mim."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Great job on hacking those Rippers. What can I do for you?",
+   "pt": "Ótimo serviço, retalhando aqueles Rippers. O que posso fazer por você?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Can you teach me some more blade skills?",
+   "pt": "Pode me ensinar mais algumas técnicas de lâmina?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How can I get into the Gun Runners?",
+   "pt": "Como posso entrar nos Gun Runners?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sure thing. But it will take most of the day for a little\r\n improvement. You still want that?",
+   "pt": "Claro. Mas vai levar quase o dia todo para uma melhora pequena. Ainda quer?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "There you go. You've shown a little improvement. Good luck\r\n to you.",
+   "pt": "Pronto. Você mostrou uma pequena melhora. Boa sorte."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sure thing. Come back when you want more training.",
+   "pt": "Claro. Volte quando quiser mais treino."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Seems like we let in a fool. Well, if you want to get into\r\n their place, there is a slight break in their moat. Look for\r\n it and run like mad. You may even make it across.",
+   "pt": "Parece que deixamos entrar alguém sem noção. Bom, se quer entrar no lugar deles, há uma pequena abertura no fosso. Procure e corra feito louco. Talvez você até consiga atravessar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "arquivo": "CUTS/OVRINTRO.SVE",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 30,
+   "som": "30",
+   "en": "Ahh, you're here.  Good.",
+   "pt": "Ah, você chegou. Que bom."
+  },
+  {
+   "i": 1,
+   "n": 80,
+   "som": "80",
+   "en": "We've got a problem.  A big one.",
+   "pt": "Temos um problema. E dos grandes."
+  },
+  {
+   "i": 2,
+   "n": 117,
+   "som": "117",
+   "en": "The controller chip for our water purification system",
+   "pt": "O chip controlador do nosso sistema de purificação de água"
+  },
+  {
+   "i": 3,
+   "n": 165,
+   "som": "165",
+   "en": "has given up the ghost.",
+   "pt": "pifou de vez."
+  },
+  {
+   "i": 4,
+   "n": 205,
+   "som": "205",
+   "en": "Can't make another one and the process is too complicated",
+   "pt": "Não dá para fazer outro, e o processo é complicado demais"
+  },
+  {
+   "i": 5,
+   "n": 250,
+   "som": "250",
+   "en": "for a work around system.",
+   "pt": "para improvisar um sistema provisório."
+  },
+  {
+   "i": 6,
+   "n": 290,
+   "som": "290",
+   "en": "Simply put, we're running out of drinking water.",
+   "pt": "Resumindo: estamos ficando sem água potável."
+  },
+  {
+   "i": 7,
+   "n": 355,
+   "som": "355",
+   "en": "No water, no Vault.",
+   "pt": "Sem água, sem Refúgio."
+  },
+  {
+   "i": 8,
+   "n": 399,
+   "som": "399",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 9,
+   "n": 410,
+   "som": "410",
+   "en": "This is crucial to our survival.",
+   "pt": "Isso é vital para a nossa sobrevivência."
+  },
+  {
+   "i": 10,
+   "n": 470,
+   "som": "470",
+   "en": "And frankly, I... I think you're the only hope we have.",
+   "pt": "E, francamente, eu... eu acho que você é a única esperança que temos."
+  },
+  {
+   "i": 11,
+   "n": 560,
+   "som": "560",
+   "en": "You need to go find us another controller chip.",
+   "pt": "Você precisa encontrar outro chip controlador para nós."
+  },
+  {
+   "i": 12,
+   "n": 615,
+   "som": "615",
+   "en": "We estimate we have four to five months",
+   "pt": "Estimamos que temos de quatro a cinco meses"
+  },
+  {
+   "i": 13,
+   "n": 650,
+   "som": "650",
+   "en": "before the Vault runs out of water.",
+   "pt": "antes que a água do Refúgio acabe."
+  },
+  {
+   "i": 14,
+   "n": 695,
+   "som": "695",
+   "en": "We need that chip.",
+   "pt": "Precisamos desse chip."
+  },
+  {
+   "i": 15,
+   "n": 735,
+   "som": "735",
+   "en": "We marked your map with the location of another Vault.",
+   "pt": "Marcamos no seu mapa a localização de outro Refúgio."
+  },
+  {
+   "i": 16,
+   "n": 785,
+   "som": "785",
+   "en": "Not a bad place to start I think.",
+   "pt": "Não é um mau lugar para começar, acho eu."
+  },
+  {
+   "i": 17,
+   "n": 818,
+   "som": "818",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 855,
+   "som": "855",
+   "en": "Look, just be safe, OK?",
+   "pt": "Olha... só se cuida, tá bom?"
+  },
+  {
+   "i": 19,
+   "n": 910,
+   "som": "910",
+   "en": "",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/LIBRARY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Vault library. Learning machines are connected to the\r\n central core. They teach the inhabitants knowledge and skills.",
+   "pt": "Esta é a biblioteca do Refúgio. Máquinas de ensino estão ligadas ao núcleo central. Elas ensinam conhecimentos e habilidades aos habitantes."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/DOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You broke your lockpicks!",
+   "pt": "Você quebrou as suas gazuas!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You cannot open this lock.",
+   "pt": "Você não consegue abrir esta fechadura."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You were not able to pick the lock.",
+   "pt": "Você não conseguiu arrombar a fechadura."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is open.",
+   "pt": "A porta está aberta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The door is closed but unlocked.",
+   "pt": "A porta está fechada, mas destrancada."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The door creaks loudly.",
+   "pt": "A porta range alto."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The door is already unlocked.",
+   "pt": "A porta já está destrancada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The lock is beyond your ability to pick.",
+   "pt": "A fechadura está além da sua habilidade de arrombamento."
+  },
+  {
+   "i": 11,
+   "n": 200,
+   "som": "",
+   "en": "There is no lock on this door to pick.",
+   "pt": "Esta porta não tem fechadura para arrombar."
+  },
+  {
+   "i": 12,
+   "n": 201,
+   "som": "",
+   "en": "You notice some irregularities in the wall.",
+   "pt": "Você nota algumas irregularidades na parede."
+  }
+ ]
+}

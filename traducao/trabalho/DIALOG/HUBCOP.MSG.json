@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/HUBCOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a police officer.",
+   "pt": "Você vê um policial."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings! You should watch your… uh, I mean, watch… (the officer gives a strange look to the other\r\n officers and tilts his head in your direction.)",
+   "pt": "Saudações! Você devia cuidar do seu... hã, quer dizer, cuidar... (o policial lança um olhar estranho aos outros policiais e inclina a cabeça na sua direção.)"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi there stranger… Wait!  I know you!  You're wanted for theft!  Don't move!",
+   "pt": "Olá, viajante... Espere! Eu conheço você! Você é procurado por roubo! Não se mexa!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Okay I give up.",
+   "pt": "Está bem, eu me rendo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Eat lead!",
+   "pt": "Coma chumbo!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Kor Rok!",
+   "pt": "Kor Rok!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "(Give yourself up.)",
+   "pt": "(Entregar-se.)"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Watch your back, this isn't a safe place.",
+   "pt": "Cuidado com as costas, este lugar não é seguro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Watch your scripts, ",
+   "pt": "Cuidado com os seus Hub Scripts, "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "guy.",
+   "pt": "cara."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "lady.",
+   "pt": "moça."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You shouldn't be here, it's not safe.",
+   "pt": "Você não devia estar aqui, não é seguro."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Old Town's really fallen apart.",
+   "pt": "A Old Town está caindo aos pedaços."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "This place smells.",
+   "pt": "Este lugar fede."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "We should tear this whole area down.",
+   "pt": "Deviam derrubar essa área inteira."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I know that damn Thieves Circle is around here, somewhere.",
+   "pt": "Eu sei que esse maldito Círculo dos Ladrões está por aqui em algum lugar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Poor Harold, he's had a rough life.",
+   "pt": "Pobre Harold, teve uma vida dura."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Keep your nose clean.",
+   "pt": "Mantenha o seu comportamento em ordem."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hey.  I know you.  No more fighting okay?",
+   "pt": "Ei. Eu conheço você. Chega de briga, certo?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You better not be thinking of starting another fight!",
+   "pt": "É bom nem pensar em começar outra briga!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "If we catch you fighting again, you're going in!",
+   "pt": "Se pegarmos você brigando de novo, vai preso!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Did you hear? The Far Go Trader's got whipped out.",
+   "pt": "Soube? Os Far Go Traders foram varridos do mapa."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "The Water Merchants are history, that's a blessing.",
+   "pt": "Os Water Merchants são história, e isso é uma bênção."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Someone killed off the Crimson Caravan.",
+   "pt": "Alguém acabou com a Crimson Caravan."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Did you hear!  The Underground has finally been wiped out!",
+   "pt": "Soube? O Underground finalmente foi eliminado!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Decker's Dead!",
+   "pt": "O Decker morreu!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "This town would be safer with Decker out of the picture.",
+   "pt": "Esta cidade seria mais segura sem o Decker."
+  }
+ ]
+}

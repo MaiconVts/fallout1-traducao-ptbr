@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/CCVAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a clerk from the Crimson Caravans.",
+   "pt": "Você vê um atendente da Crimson Caravans."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a clerk from the Water Merchants.",
+   "pt": "Você vê um atendente dos Water Merchants."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a clerk from the Far Go Traders.",
+   "pt": "Você vê um atendente dos Far Go Traders."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello. Are you looking for a job?",
+   "pt": "Olá. Está procurando emprego?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Great. We have space for another guard. Are you interested?",
+   "pt": "Ótimo. Temos vaga para mais um guarda. Tem interesse?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "OK. If you need work, just stop by and well will set you up.",
+   "pt": "Certo. Se precisar de trabalho, passe aqui e a gente arruma algo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry to hear that. Bye.",
+   "pt": "Que pena. Tchau."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Excellent. We have caravans leaving for: the Boneyard, Junktown, Necropolis and the Brotherhood of Steel. Which would you\r like to work on?",
+   "pt": "Excelente. Temos caravanas saindo para: o Boneyard, Junktown, Necropolis e a Irmandade do Aço. Em qual você quer trabalhar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Excellent. We have caravans leaving for: the Boneyard, Junktown and the Brotherhood of Steel. Which would you\r like to work on?",
+   "pt": "Excelente. Temos caravanas saindo para: o Boneyard, Junktown e a Irmandade do Aço. Em qual você quer trabalhar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Excellent. We have caravans leaving for: the Boneyard and Junktown. Which would you\r like to work on?",
+   "pt": "Excelente. Temos caravanas saindo para: o Boneyard e Junktown. Em qual você quer trabalhar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Boneyard.",
+   "pt": "Boneyard."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Junktown.",
+   "pt": "Junktown."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Brotherhood of Steel.",
+   "pt": "Irmandade do Aço."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Necropolis.",
+   "pt": "Necropolis."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "None.",
+   "pt": "Nenhuma."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Great. We leave now.",
+   "pt": "Ótimo. Estamos partindo agora."
+  }
+ ]
+}

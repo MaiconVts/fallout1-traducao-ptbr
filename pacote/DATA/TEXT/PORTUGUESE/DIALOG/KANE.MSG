@@ -1,0 +1,364 @@
+{100}{}{Você vê Kane.}
+{101}{}{Qual é o trabalho e quanto paga?}
+{102}{}{Trabalhar para este lixão? Só pode ser piada.}
+{103}{}{Pode apostar, e parece que vou ter que encher você de porrada, só por prazer.}
+{104}{}{Desculpe, talvez mais tarde.}
+{105}{}{Não, valeu.}
+{106}{}{Tuk?}
+{107}{}{Acho que os relatórios estavam errados, suma daqui. Não contratamos skags.}
+{108}{}{Não é serviço de skag. Você vai precisar fazer 'aquilo' rápido e limpo. O chefe dá os detalhes, mas é mais dinheiro do que você ganharia num mês trabalhando para as caravanas, só que apenas se for bom o bastante. A gente não tolera fracassos, se é que você me entende.}
+{109}{}{Parece bom.}
+{110}{}{Agora não posso. Deixe eu voltar a falar com você depois.}
+{111}{}{Quem eu tenho que matar?}
+{112}{}{Não, valeu. Não preciso do dinheiro.}
+{113}{}{Tenho certeza de que você conhece o nosso tipo de negócio, então vou só dizer que seria do seu interesse guardar isso para você. Vamos?}
+{114}{}{Espero, pelo seu bem, que isso tenha sido uma tentativa de humor. Não nos desafie, você vai se arrepender.}
+{115}{}{Claro. E o que esse 'trabalho' envolve?}
+{116}{}{Sei, sei. Que medo de você.}
+{117}{}{Acho que você não me entendeu. Vou esclarecer. Se você não cuidar dos seus modos, vai acabar morto, valentão.}
+{118}{}{Acho que você não me entendeu. Vou esclarecer. Se você não cuidar dos seus modos, vai acabar morta, valentona.}
+{119}{}{Não, deixa eu esclarecer: se você não se cuidar, vou usar o seu traseiro como sapato.}
+{120}{}{Tá bom. Entendi o recado. Agora, o que você quer que eu faça?}
+{121}{}{Falo com você depois. Preciso ir.}
+{123}{}{Ah, por favor, faça isso. Vamos prender a respiração esperando.}
+{124}{}{Mas é claro, bom dia.}
+{125}{}{Não precisa do dinheiro? Certamente está brincando, mas pelo que ouvi falar de você, talvez goste do trabalho que tenho em mente.}
+{126}{}{Sério? Pode ser que me interesse. Mostre o caminho.}
+{127}{}{Não, valeu.}
+{128}{}{Volto a falar com você.}
+{129}{}{É... Quer me acompanhar lá embaixo? Tem ouvidos demais por aqui.}
+{130}{}{Claro.}
+{131}{}{Não tenho interesse.}
+{132}{}{Agora não, depois volto a falar com você.}
+{133}{}{Vá embora, não tenho paciência.}
+{134}{}{Você dá valor à sua vida?}
+{135}{}{Você já teve a sua chance, agora some.}
+{136}{}{Está procurando encrenca?}
+{137}{}{Você simplesmente não aprende, não é? Logo vai aprender a respeitar.}
+{138}{}{Ouvi falar de você. Dizem que você é um filho da puta dos brabos. Se está procurando trabalho, talvez eu possa arranjar alguém para você. Tem interesse?}
+{139}{}{Ouvi falar de você. Dizem que você é uma filha da puta das brabas. Se está procurando trabalho, talvez eu possa arranjar alguém para você. Tem interesse?}
+{140}{}{Ouvi falar de você. Foi você que acabou com o Killian em Junktown, belo trabalho. O Gizmo deve ter pago bem por essa. O que traz você ao Hub, está atrás de trabalho?}
+{141}{}{Ouvi falar de você. Foi você que acabou com o Gizmo lá em Junktown. O Killian deve ter pagado uma boa quantia por esse serviço. Veio atrás de trabalho, talvez?}
+{142}{}{Ouvi falar de você. Você é a desgraçada que acabou com o Killian e o Gizmo. Essa, sim, é a forma de resolver um problema... Então, o que traz você ao Maltese Falcon? Procurando trabalho?}
+{143}{}{Ouvi falar de você. Você é o desgraçado que acabou com o Killian e o Gizmo. Essa, sim, é a forma de resolver um problema... Então, o que traz você ao Maltese Falcon? Procurando trabalho?}
+{144}{}{Ouvi falar de você. Está fazendo um nome e tanto. O que traz você ao Hub?}
+{145}{}{Estou procurando um chip de água.}
+{146}{}{Preciso falar com o Decker.}
+{147}{}{Você manda neste lugar? }
+{148}{}{Vim aqui para encher você de porrada.}
+{149}{}{Acho que agora vou ter que machucar você.}
+{150}{}{Você não vai precisar se preocupar com a sua saúde depois que eu acabar com você.}
+{151}{}{Estou limpando o mundo de tudo que é mau!}
+{152}{}{Preciso ir, tchau.}
+{153}{}{É isso, tchau.}
+{154}{}{Tuk?}
+{155}{}{Barooka!}
+{156}{}{Um chip de água? Nunca ouvi falar, a gente só vende bebidas. Vá ao Bob's Iguana Bits, se estiver com fome.}
+{157}{}{É um dispositivo eletrônico que regula o sistema de filtragem de um purificador de água e monitora a saída para detectar qualquer contaminação. O meu quebrou e estou procurando um substituto.}
+{158}{}{Não, é uma pequena peça de maquinário que faz funcionar um purificador de água.}
+{159}{}{Mais uma pergunta... }
+{160}{}{Tá bom, valeu. Tchau.}
+{161}{}{Eu pareço um comerciante? Pare de me fazer perder tempo.}
+{162}{}{É melhor procurar os Water Merchants. Ficam ao sul do Merchant Market. Não tem como errar. Eles cercam uma grande torre d'água.}
+{163}{}{Você? Essa é a coisa mais engraçada que já ouvi.}
+{164}{}{Vai parecer muito engraçado para você quando eu acabar de rearranjar a sua cara!}
+{165}{}{Vamos ver quem ri quando o sangue assentar.}
+{166}{}{Acha que consegue me vencer? Você pode ser forte, mas isso não vai ajudar a desviar de uma bala.}
+{167}{}{Você tem razão, sinto muito. Por favor, não atire em mim.}
+{168}{}{Entendi. Você precisa se esconder atrás de uma arma, é?}
+{169}{}{Você é patético. Talvez eu devesse enfiar uma bala na sua cabeça agora mesmo e acabar com o seu sofrimento. O que me diz, quer um buraco novo nessa cabeça oca?}
+{170}{}{Sinto muito. Eu não falei sério. Por favor, não atire em mim.}
+{171}{}{Só consegue me vencer com uma arma? Está com medo de que eu acabe com você sem ela?}
+{172}{}{O quê? Está com medo de uma garotinha como eu, que precisa usar arma? }
+{173}{}{Claro.}
+{174}{}{Chega! Se você acha que sabe o que é dor e sofrimento, espere até eu acabar com você. }
+{175}{}{Controle esse vira-lata ou ele morre. }
+{176}{}{Mantenha o seu amigo fora disso. }
+{177}{}{Mantenha os seus amigos fora disso ou eles morrem. }
+{178}{}{Para trás, rapazes, ele é meu.}
+{179}{}{Para trás, rapazes, ela é minha.}
+{180}{}{Você me decepcionou, achei que tivesse mais fibra do que isso.}
+{181}{}{Me esconder? Não preciso me esconder atrás de nada e NÃO preciso de arma para lidar com você. }
+{182}{}{Controle esse vira-lata ou ele morre. }
+{183}{}{Mantenha o seu amigo fora disso. }
+{184}{}{Mantenha os seus amigos fora disso ou eles morrem. }
+{185}{}{(por cima do ombro) Para trás, rapazes, ele é meu.}
+{186}{}{(por cima do ombro) Para trás, rapazes, ela é minha.}
+{187}{}{Palavras duras, rapazinho. Quer saber? Vou guardar os meus brinquedos e a gente vê quem fica de pé.}
+{188}{}{Palavras duras, garotinha. Quer saber? Vou guardar os meus brinquedos e a gente vê quem fica de pé.}
+{189}{}{Sinto muito. Eu não falei sério. Por favor, não me machuque.}
+{190}{}{Venha pegar.}
+{191}{}{Tudo bem, mas eu odiaria fazer você chorar.}
+{192}{}{Não, valeu. Não tenho tempo, tchau.}
+{193}{}{Seria sensato não dar as costas depois do que você andou dizendo. Deveria agradecer por eu ser uma pessoa tão compreensiva... desta vez. Até a próxima.}
+{194}{}{Vou gostar disto. }
+{195}{}{Só mantenha esse vira-lata sob controle ou ele morre.}
+{196}{}{Só mantenha o seu amigo fora disso.}
+{197}{}{Só mantenha os seus amigos fora disso ou eles morrem. }
+{198}{}{(por cima do ombro) Para trás, rapazes. Ela é minha.}
+{199}{}{(por cima do ombro) Para trás, rapazes. Ele é meu.}
+{200}{}{Limpando? Isso é muito gentil da sua parte, mas 'mal' é algo muito subjetivo. O que ou quem você considera mau pode muito bem ser o oposto para outra pessoa.}
+{201}{}{Concordo, mas isso quer dizer que a gente deve ficar sentado sem fazer nada só porque não tem certeza?}
+{202}{}{Que ridículo. O que é mau é mau. Quem diz o contrário é simplesmente burro.}
+{203}{}{Tanto faz. Eu só estava brincando.}
+{204}{}{Espero mesmo que sim. Já temos problemas demais no mundo sem um fanático cego correndo por aí matando todo mundo.}
+{205}{}{Que pena. Um fanático cego é de fato uma pessoa perigosa. Espero que a sua estadia aqui no Hub não seja longa. A gente não vê com bons olhos assassinatos que não são autor... assassinatos de qualquer tipo. Bom dia.}
+{206}{}{Não.}
+{207}{}{Bela resposta, imbecil. Quem está no comando?}
+{208}{}{Quem?}
+{209}{}{Imbecil? Você faz ideia de com quem está falando? Pelo seu bem, espero que não. Eu não 'administro' o Maltese Falcon, mas SOU eu quem está no comando. O que você quer, antes que eu perca a paciência?}
+{210}{}{Sei quem você é e acredite, você 'é' um imbecil.}
+{211}{}{Ah, desculpe. Quem administra este lugar?}
+{212}{}{Veremos. Tenha um 'bom' dia.}
+{213}{}{Se você não sabe, não deveria perguntar. Pode fazer mal à sua saúde.}
+{214}{}{A respeito de quê?}
+{215}{}{Um trabalho.}
+{216}{}{É segredo.}
+{217}{}{Isso não é da sua conta. Agora me leve até ele.}
+{218}{}{Não abuse da sorte, amigo, ou vai conhecer o Decker dentro de um saco. Por aqui, e cuidado com o que faz. Estarei de olho.}
+{219}{}{Não abuse da sorte, dona, ou vai conhecer o Decker dentro de um saco. Por aqui, e cuidado com o que faz. Estarei de olho.}
+{220}{}{Acho que 'é' da minha conta e acho que não vou levar você a lugar nenhum... isso se você tiver sorte. Agora suma.}
+{221}{}{Desculpe, mas tudo o que você tiver para dizer ao Decker pode ser dito a mim. Sou o braço direito dele e nada acontece aqui que nós dois não saibamos por inteiro.}
+{222}{}{É sobre um trabalho.}
+{223}{}{Desculpe, jurei segredo. Só posso contar ao Decker.}
+{224}{}{Bem, então você não vai vê-lo.}
+{225}{}{Quem mandou você?}
+{226}{}{A Beth me mandou.}
+{227}{}{O Lorenzo me mandou.}
+{228}{}{O Loxley me mandou.}
+{229}{}{O Xerife me mandou.}
+{230}{}{Ninguém.}
+{231}{}{Beth quem?}
+{232}{}{Você sabe.}
+{233}{}{Ela não disse. Ela cuida da loja de armas.}
+{234}{}{Saia da minha frente. Não tenho tempo para os seus joguinhos.}
+{235}{}{Então você não vai ver ninguém.}
+{236}{}{Diga ao nosso simpático Xerife Greene que a agenda do Decker está meio cheia e que ele deveria tentar de novo daqui a alguns meses. Sinto muito, mas acho que você deve ir embora... para sempre.}
+{237}{}{Não acredito que ela tenha mandado você aqui. Por favor, vá embora.}
+{238}{}{Mandou, é? Eles estão prontos para se colocar sob a nossa proteção? Você é um deles?}
+{239}{}{Não sei do que você está falando. Ele só mencionou que o Decker talvez tivesse algum trabalho para mim.}
+{240}{}{Eu? Trabalhar para aqueles ladrões, jamais. Prefiro vigiar as minhas costas a vigiar a minha carteira.}
+{241}{}{Vocês nos protegem? JAMAIS!}
+{242}{}{Olhe, amigo. Só estou procurando um trabalho bom, limpo e honesto.}
+{243}{}{É mesmo? Então veio ao lugar errado, o Hub é tudo, menos honesto. Volte para o buraco de onde saiu. Você vai ser mais feliz lá.}
+{244}{}{Concordo. Bem, então me siga e veremos o quanto você nos é útil. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito.}
+{245}{}{Pode ser. Você é membro do 'Círculo dos Ladrões'?}
+{246}{}{Sim.}
+{247}{}{Não.}
+{248}{}{Bem, sinto muito, mas a gente não trabalha com os seus amiguinhos. Mal toleramos a existência deles e jamais trabalharíamos com eles.}
+{249}{}{Bem, então. Talvez você possa ser útil, afinal. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito.}
+{250}{}{Pode ser que sim. Que tipo de trabalho você procurava?}
+{251}{}{Vocês precisam de mais um guarda?}
+{252}{}{Ah, nada em particular. Só fiquei pensando.}
+{253}{}{Qualquer um. Se pagar bem, eu faço.}
+{254}{}{Qualquer coisa que não me meta em encrenca com a lei.}
+{255}{}{Por que não tenta os comerciantes? Ouvi dizer que pagam razoavelmente bem.}
+{256}{}{Não, acho que estamos bem. Tenha um bom dia.}
+{257}{}{Assim é que eu gosto de ouvir. Acho que podemos ser amigos, afinal. Deixe eu levar você lá embaixo. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito.}
+{258}{}{Ótimo. Siga-me, mas lembre que seria do seu interesse guardar para você tudo o que lhe for dito.}
+{259}{}{Claro que mandou, adeus... Ah, e a propósito. Nunca mais minta para mim, não gosto quando mentem para mim. Poucos vivem para ouvir este conselho.}
+{260}{}{Um homem de ação. Gosto disso, mesmo que você tenha parafuso solto.}
+{261}{}{Uma mulher de ação. Gosto disso, mesmo que você tenha parafuso solto.}
+{262}{}{Fala, o que você quer? É melhor que seja bom.}
+{263}{}{Se quer falar comigo, é melhor guardar a sua arma.}
+{264}{}{Tem problema de memória? Guarde a arma se vai falar comigo.}
+{265}{}{A minha arma?}
+{266}{}{Nada mal, nada mal mesmo, você me surpreendeu. Não achei que seria tão difícil vencer você. Normalmente sou bom juiz de caráter, talvez você seja o que procuramos. Tem interesse em um trabalho?}
+{267}{}{Droga! Foi uma boa luta! Há muito tempo não tenho uma luta boa e não lembro quando alguém me venceu pela última vez. Bom trabalho! Que tal um emprego?}
+{268}{}{Claro, qual é o trabalho?}
+{269}{}{Não, valeu.}
+{270}{}{Agora não posso. Deixe eu voltar a falar com você depois.}
+{271}{}{Não é serviço de skag. Você vai precisar fazer 'aquilo' rápido e limpo. O chefe dá os detalhes, mas é mais dinheiro do que você ganharia num mês trabalhando para as caravanas. Acho que você vai se sair muito bem.}
+{272}{}{Parece bom, pode ir na frente.}
+{273}{}{Hm, posso pensar? Tenho muita coisa acontecendo.}
+{274}{}{ Não, acho que não.}
+{275}{}{Claro, mas me avise o quanto antes. Quanto mais cedo o trabalho for feito, melhor.}
+{276}{}{Bem, avise se mudar de ideia. Eu odiaria ver tanto talento desperdiçado guardando caravanas.}
+{277}{}{Ótimo, acho que vai dar tudo certo. Só lembre que o que você ouvir lá embaixo não sai de lá. Certo, vamos.}
+{278}{}{Soube que você é responsável pela morte de um comerciante e da esposa dele. Não sei que desavenças você teve com eles e não me importo.}
+{279}{}{Quem contou a você?}
+{280}{}{Não sei do que você está falando.}
+{281}{}{Wak?}
+{282}{}{Não é com isso que você deve se preocupar. Ninguém faz um serviço contra ninguém sem o nosso aval. Acho que seria melhor você deixar a nossa cidade enquanto ainda pode.}
+{283}{}{Receio que saiba, e se sabe o que é bom para você, deveria deixar esta cidade enquanto ainda pode.}
+{284}{}{Achei que você não queria o trabalho. Espero que tenha sido só um mal-entendido. Vou pagar a metade, e agradeça por eu estar dando alguma coisa. [Kane entrega 1500 Hub Bucks a você]}
+{285}{}{Valeu.}
+{286}{}{Ah, desculpe, achei que tinha o trabalho. Há chance de eu ainda trabalhar para você?}
+{287}{}{Me dê o resto do dinheiro agora ou você vai se arrepender!}
+{288}{}{Ghu?}
+{289}{}{Veremos. Lá embaixo, o Decker quer falar com você.}
+{290}{}{Você não vai receber nada.}
+{291}{}{Não sei que jogo você está jogando, mas se sabe o que é bom para você, deveria deixar esta cidade enquanto ainda pode.}
+{292}{}{Você disse que não queria o trabalho. Estou surpreso por você ter voltado aqui. Foi um grande erro fazer isso por conta própria. Sugiro que saia da cidade enquanto ainda pode.}
+{293}{}{Soube que você é responsável pela morte de Jain, a Suma Sacerdotisa. Não sei que desavenças você teve com ela e não me importo, mas mesmo assim somos muito gratos. (Kane entrega 1000 Hub Bucks a você)}
+{294}{}{Quem contou a você?}
+{295}{}{Não sei do que você está falando.}
+{296}{}{Wah?}
+{297}{}{Isso não é da sua conta e receio que não possamos negociar com você. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora.}
+{298}{}{Receio que saiba, mentir pode ser um hábito muito prejudicial à saúde. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora.}
+{299}{}{Não sei que jogo você está jogando, mas não estou achando graça. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora.}
+{300}{}{Não toque nessa porta, se quiser viver. Eu sou o único que pode abri-la.}
+{301}{}{O comerciante e a esposa moram a oeste daqui. Ficam na esquina da Barter Street com a Thunder Ave., nos Heights, e ele provavelmente tem guardas. Tente fazer isso em silêncio e não se deixe ver, mas, se alguém por acaso vir você, não deixe que viva para contar a ninguém. Quando terminar o seu servicinho, volte aqui. Mais uma coisa. Nem pense em ir à polícia, esse seria o pior erro da sua vida. Se puder, tente não chamar a atenção deles enquanto trabalha, às vezes são um verdadeiro incômodo. [Kane entrega 500 Tampas a você]}
+{302}{}{Bom trabalho. Aqui está o seu pagamento pela conclusão do primeiro trabalho. [Kane entrega 2500 Hub Bucks a você].}
+{303}{}{Belo trabalho com o comerciante. Espero o mesmo resultado no seu próximo serviço. Aqui está o último pagamento do primeiro trabalho e o primeiro pagamento do segundo. (Kane entrega 3500 Hub Bucks a você). Tenho certeza de que você já sabe, mas a Prole da Catedral fica ao sul, logo ao norte dos Water Merchants. De novo, nada de testemunhas 'vivas'.}
+{304}{}{Estava com pressa de sair daqui? Você não pegou o seu pagamento. Aqui está o dinheiro, o pagamento inicial e o bônus de conclusão do primeiro trabalho. (Kane entrega 3000 Hub Bucks a você)}
+{305}{}{Ei, bom trabalho! Você esqueceu de pegar o pagamento inicial do serviço, então aqui está ele, com a taxa de conclusão. Você provou ser bastante útil. }
+{306}{}{ (Kane entrega 5000 Hub Bucks a você)}
+{307}{}{E isso é tudo que você vai receber. Agora suma antes que se arrependa.}
+{308}{}{Aqui está o seu pagamento inicial. (Kane entrega 1000 Hub Bucks a você) Tenho certeza de que você já sabe, mas a Prole da Catedral fica ao sul, logo ao norte dos Water Merchants. De novo, nada de testemunhas 'vivas'.}
+{309}{}{Nossa, é muito dinheiro. O Decker queria muito aquela vadia morta, aqui está o seu pagamento. (Kane entrega 4000 Hub Bucks a você) Você provou ser bastante útil.}
+{310}{}{Que diabos você quer? Achei que não quisesse se encontrar com o Decker.}
+{311}{}{Não queria, mas você pode levar um recado meu a ele?}
+{312}{}{É, quero me encontrar com ele, para abrir um buraco na cabeça dele!}
+{313}{}{Desculpe, entendi mal.}
+{314}{}{Pode apostar, por que eu ia querer me encontrar com um idiota como ele!}
+{315}{}{Grug.}
+{316}{}{Taa?}
+{317}{}{Não contratamos skags. Agora saia antes que eu me irrite com você.}
+{318}{}{Depende do recado.}
+{319}{}{Diga a ele que é um covarde miserável por se esconder na cavernazinha dele. Se quer ser homem, deveria tentar sair para o mundo real.}
+{320}{}{Diga a ele para começar a rezar por um milagre, porque vai precisar de um quando eu acabar com ele.}
+{321}{}{Esqueci.}
+{322}{}{Diga a ele que é o meu ídolo e que admiro o trabalho dele.}
+{323}{}{Diga a ele que vou fazer com ele o que ele fez com o último que comandava este lugar!}
+{324}{}{É mesmo? Isso deve ser bem divertido.}
+{325}{}{Você é um idiota.}
+{326}{}{O que é você, algum tipo de aberração? Dê o fora daqui!}
+{327}{}{Ah, com certeza vou contar a ele. Tenho certeza de que vai ficar muito interessado em ouvir isso... rezar, você disse? Tem a minha 'palavra', ele vai receber o recado.}
+{328}{}{Eu não disse para sumir? A minha paciência está acabando! Vai me dizer por que queria ver o Decker ou não?}
+{330}{}{Não tenho que dizer nada a você.}
+{331}{}{Desculpe, eu só queria um trabalho.}
+{332}{}{Já disse, é segredo!}
+{333}{}{Não!}
+{334}{}{Ru?}
+{335}{}{Quando você largar os Narcos, venha falar comigo.}
+{336}{}{Vou deixar você vê-lo, mas é bom cuidar do que diz... depois de você.}
+{337}{}{Não tem, não. Adeus.}
+{338}{}{Esse é um segredo que você vai levar para o túmulo. O Decker nunca vai falar com um skag como você.}
+{339}{}{Então sugiro que vá embora.}
+{340}{}{Sim?}
+{341}{}{O Lorenzo me mandou atrás de um trabalho.}
+{342}{}{Oi!}
+{343}{}{Quero um trabalho.}
+{344}{}{Nada, tchau.}
+{345}{}{Kru.}
+{346}{}{Oi.}
+{347}{}{Como vai?}
+{348}{}{Tchau.}
+{349}{}{Bem.}
+{350}{}{Como vão as crianças?}
+{351}{}{Dia bonito, não é?}
+{352}{}{Você está muito bonito hoje.}
+{353}{}{Tchau... (Kane estreita os olhos para você, como se tentasse descobrir o que você está tramando.)}
+{354}{}{Acho que sim. (Kane começa a lançar um olhar estranho para você)}
+{355}{}{Tem horas?}
+{356}{}{Sapato de Brahmin é muito gostoso.}
+{357}{}{Não... Queria alguma coisa? (Kane parece estar ficando irritado com você)}
+{358}{}{Sim.}
+{359}{}{Não.}
+{360}{}{Acho que você precisa de outra bebida aí, amigo.}
+{361}{}{Acho que você precisa de outra bebida aí, moça.}
+{362}{}{(Kane espera alguns segundos) Bem... o que é? (Kane parece muito irritado)}
+{363}{}{O que é o quê?}
+{364}{}{Esqueci.}
+{365}{}{Ah, nada.}
+{366}{}{(Parece que está saindo vapor das orelhas do Kane e as veias do pescoço dele pulsam visivelmente.) SAIA! (Alguns segundos depois você volta a ouvir.) ... OUVIU?! SEU IDIOTA!}
+{367}{}{(Kane range os dentes e ignora você.)}
+{368}{}{Esqueceu? (suspiro) Por que isso não me surpreende? (Balançando a cabeça, incrédulo.) Agora... SAIA!}
+{369}{}{(Kane olha para um dos guardas e gira o dedo ao lado da orelha.)}
+{370}{}{Do que diabos você está falando?}
+{371}{}{Essa NÃO é a resposta certa!}
+{372}{}{Entendo... Você não é um deles.}
+{373}{}{Resposta... a QUÊ? (Kane parece confuso e um pouco irritado.)}
+{374}{}{À senha secreta!}
+{375}{}{Sinto muito, mas não tenho permissão para falar sobre isso. Adeus.}
+{376}{}{(Kane parece furioso, você não sabe por quê.) Saia daqui, seu louco filho da puta.}
+{377}{}{(Kane parece furioso. Você não sabe por quê.) Saia daqui, sua louca desgraçada.}
+{378}{}{Mandei você sair daqui, seu louco filho da puta.}
+{379}{}{Mandei você sair daqui, sua louca desgraçada.}
+{380}{}{Não, acho que não. Agora SAIA. (Ele não parece achar graça.)}
+{381}{}{Eu não 'tenho' filhos!}
+{382}{}{Você parece meio chateado com isso. Quer conversar sobre o assunto?}
+{383}{}{Pois deveria, dão bons servos.}
+{384}{}{Não foi isso que a Mary disse.}
+{385}{}{ Sério? Que estranho... Muito estranho.}
+{386}{}{O QUÊ? VOCÊ... EU... NÃO! Eu 'não' quero falar sobre isso. Quem diabos você pensa que é? Saia da minha frente.}
+{387}{}{EU DISSE, eu 'não' quero falar sobre isso.}
+{388}{}{Ah, é. Claro, amigão. O que você quiser.}
+{389}{}{Ah, é. Claro, moça. O que você quiser.}
+{390}{}{Então tem algum à venda?}
+{391}{}{Tudo bem então. Tchau!}
+{392}{}{(Kane olha para um dos bandidos e dá de ombros)}
+{393}{}{Não, NÃO tenho! Agora, saia.}
+{394}{}{Mary? Não conheço nenhuma Mary... Não tenho 'tempo' para isso! Nem sei de quem você está falando. Se ela quer dinheiro, diga para vir falar comigo pessoalmente!}
+{395}{}{(Você ganha 100 pontos de experiência por tirar Kane completamente do sério.)}
+{396}{}{(Por uma fração de segundo, você acha que viu Kane corar) Isso é... (ele olha para os lados) simpático. Agora, o que você queria?}
+{397}{}{Que tal um encontro? }
+{398}{}{Ah, nada. Tchau.}
+{399}{}{Sim, quer dizer, não. Quer dizer, eu não... eu não posso. Eu... (Kane de repente dá um soco no queixo de um dos guardas.) Está sorrindo de quê! (Depois volta a olhar para você.) O que ainda está fazendo aqui!}
+{400}{}{(Kane ignora você) O que você quer?}
+{401}{}{Como vão as crianças?}
+{402}{}{Dia bonito, não é?}
+{403}{}{Por aqui.}
+{404}{}{Você conhece o caminho, vamos.}
+{405}{}{Abram, rapazes.}
+{406}{}{Tudo bem.}
+{407}{}{Certo.}
+{408}{}{Pode querer quanto quiser, agora dê o fora.}
+{409}{}{Tem mais algum trabalho?}
+{410}{}{Oi!}
+{411}{}{Nada, tchau.}
+{412}{}{Acru!}
+{413}{}{Olá de novo.}
+{414}{}{O quê? Você não teve coragem, certo? (Ele sussurra para você) Não se preocupe, a gente se acostuma. Se ele tem guardas, tente esperar até eles saírem. Eles precisam comer em algum momento, não é? Se puder, distraia-os. Faça o que for preciso, não aceitamos fracassos. Faça e você recebe o seu dinheiro e depois pode sumir daqui. Agora... você precisava mesmo de alguma coisa?}
+{415}{}{Por que 'isso' ainda não foi feito? É melhor fazer. Não quero ver você de novo até ter boas notícias, senão vamos ter um problema. É melhor não nos decepcionar.}
+{416}{}{Chega. Você cometeu o seu último erro. É melhor sair da cidade agora, se não quiser ficar aqui... a sete palmos.}
+{417}{}{Bem... vai fazer o trabalho ou não? Eles estão logo ali (Kane aponta de novo para o mapa da cidade no seu Pip-Boy). É melhor se apressar, o chefe espera que isso seja feito logo.}
+{418}{}{QUE DIABOS... (Kane olha em volta e depois sussurra.) O que você está fazendo aqui? É melhor acabar com o outro, e é bom que não haja 'nenhuma' testemunha.}
+{419}{}{Chega. Você estragou tudo. Agora vai ter que pagar pelos seus erros. Espero que não esteja pensando em passar a noite aqui.}
+{420}{}{Você não terminou o seu servicinho. (sussurrando) Você sabe o que está em jogo. Faça e fique rico e todo mundo fica feliz. Fracasse e ninguém vai ficar feliz.}
+{421}{}{Se está tendo problemas com o seu trabalho, tente esperar até que ela esteja sozinha.}
+{422}{}{O seu tempo está acabando e a minha paciência também.}
+{423}{}{Eu não vou fazer.}
+{424}{}{Ela vai estar morta muito em breve.}
+{425}{}{Hã.}
+{426}{}{Não vai? Que pena. Não podemos ter gente dando a palavra e depois quebrando. Sinto muito que não tenhamos conseguido trabalhar juntos. Tenha um 'bom' dia.}
+{427}{}{Tá bom! Eu faço o maldito trabalho. Mas é bom você ter o dinheiro quando eu terminar.}
+{428}{}{Valeu.}
+{429}{}{Ah, vou ter. Não se preocupe.}
+{430}{}{Ainda está por aqui, pelo visto! Bem, você não deve ter feito amigos novos ultimamente. Espero que fique de olho neles.}
+{431}{}{(Kane parece bem convencido. Fica ali parado com um sorriso maligno.)}
+{432}{}{Bem! Estou muito surpreso de ver que você sobreviveu, é muito impressionante. Acho que vou deixar você viver, você merece pelo menos isso. Agora ponha o pé na estrada.}
+{433}{}{Nem pense nisso.}
+{434}{}{Eu nunca erro.}
+{435}{}{Estou deixando você viver, agradeça por isso.}
+{436}{}{Acho que você não quer me testar.}
+{437}{}{"Espero que não esteja pensando em usar isso, pelo seu bem.}
+{438}{}{Você deveria ir embora.}
+{439}{}{Não seja burro.}
+{440}{}{Você vai se arrepender.}
+{441}{}{Ou você é corajoso ou 'muito' burro de aparecer por aqui, mas não se preocupe, a gente vai passar por aí um dia desses para dizer 'olá'.}
+{442}{}{(Kane só encara você com raiva.)}
+{443}{}{Você sobreviveu à minha festa de despedida... Não sei como conseguiu, devo ter subestimado você. Vá embora e talvez continue vivo.}
+{444}{}{(Kane ignora você, mas está com a arma pronta para atirar.)}
+{445}{}{Certo! Rua!}
+{446}{}{Não vou dizer de novo. Dê o fora.}
+{447}{}{Eu avisei. Muito bem, rapazes, deem a ele o que merece!}
+{448}{}{Eu avisei. Muito bem, rapazes, deem a ela o que merece!}
+{449}{}{Não me incomode, vá trabalhar. Você tem um serviço a fazer, e é melhor fazer.}
+{450}{}{Quer andar logo com isso? Já disse o que fazer. Simplesmente faça.}
+{451}{}{Sei que você terminou o maldito trabalho. Não precisa me contar. É com o Decker que você precisa falar.}
+{452}{}{Eu disse para falar com o Decker!}
+{453}{}{(Kane lança um olhar mortal.) Pois bem... Vou tentar levar você até ele em breve. Vou mostrar você a ele 'pedaço' por 'pedaço'.}
+{454}{}{Sinto muito que se sinta assim. Espero que 'goste' do resto da sua estadia em nossa maravilhosa cidade. }
+{455}{}{(Kane ignora você.)}
+{456}{}{(Kane encara você por alguns segundos) Tudo bem. Vou dar a você uma última chance de vê-lo. Siga-me.}
+{457}{}{(Kane encara você por alguns segundos) Você perdeu a sua chance. Suma.}
+{458}{}{O que diabos você está fazendo de volta aqui?!?! Você deve ser ainda mais idiota do que eu pensava. Eu sabia que o Decker não devia ter contratado um desconhecido.}
+{459}{}{Do que você está falando?}
+{460}{}{Hã?}
+{461}{}{[Kane baixa a voz] Você estragou a missão, seu imbecil! Era para matar os dois Hightowers, não ferir, pelo amor de Deus! No instante em que você saiu dos Heights, eles fugiram com os guardas. Acredite, também não perderam tempo fazendo as malas! Só Deus sabe onde estão agora!}
+{462}{}{Bem, o que posso dizer? Sinto muito.}
+{463}{}{Ug. DEsculpa.}
+{464}{}{Desculpa não resolve. Você colocou o Decker em um risco inaceitável. Considere-se inimigo do Underground a partir de agora. Nunca mais quero ver a sua cara aqui.}
+{465}{}{Você não consegue passar pela porta com o Kane aqui.}

@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/BOSDOCTR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Doctor's assistant.",
+   "pt": "Você vê a assistente da Médica."
+  },
+  {
+   "i": 1,
+   "n": 179,
+   "som": "",
+   "en": "You should see the Doctor.",
+   "pt": "Você deveria falar com a Médica."
+  },
+  {
+   "i": 2,
+   "n": 180,
+   "som": "",
+   "en": "She's the Doctor, not me.",
+   "pt": "Ela é a Médica, não eu."
+  },
+  {
+   "i": 3,
+   "n": 181,
+   "som": "",
+   "en": "I'm only in training.",
+   "pt": "Estou apenas em treinamento."
+  },
+  {
+   "i": 4,
+   "n": 182,
+   "som": "",
+   "en": "I can't help you, officially.",
+   "pt": "Não posso ajudar você, oficialmente."
+  },
+  {
+   "i": 5,
+   "n": 183,
+   "som": "",
+   "en": "Lori's the Doctor.",
+   "pt": "A Lori é a Médica."
+  },
+  {
+   "i": 6,
+   "n": 184,
+   "som": "",
+   "en": "You have to ask the Doctor.",
+   "pt": "Você precisa perguntar à Médica."
+  },
+  {
+   "i": 7,
+   "n": 185,
+   "som": "",
+   "en": "Don't worry, she's just a kidder.",
+   "pt": "Não se preocupe, ela é só uma brincalhona."
+  },
+  {
+   "i": 8,
+   "n": 186,
+   "som": "",
+   "en": "She just likes to tease, don't worry.",
+   "pt": "Ela só gosta de provocar, não se preocupe."
+  }
+ ]
+}

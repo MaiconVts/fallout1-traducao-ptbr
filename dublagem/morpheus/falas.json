@@ -1,0 +1,325 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/MORPH.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "MORP02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não me lembro de ter convidado ninguém para o meu quarto? E, no entanto, tenho uma visita. Por quê?"
+  },
+  {
+   "som": "MORP02A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não. Sou o Padre Morte..."
+  },
+  {
+   "som": "MORP03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, minha criança, é bastante perigoso explorar lugares aos quais você não pertence. Para onde você ia, que acabou nos meus aposentos particulares?"
+  },
+  {
+   "som": "MORP04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahh... Hê, hê, hê. Isso seria obra do Lasher. Ele adora meter os fiéis em encrenca. Este é o seu dia de sorte, pequena criatura ignorante. Você pode ir embora agora sem incidentes."
+  },
+  {
+   "som": "MORP04A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu avisei. Guardas!"
+  },
+  {
+   "som": "MORP05A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você mente de forma patética. Diga-me agora o verdadeiro motivo de estar aqui... antes que eu mande esfolar você vivo."
+  },
+  {
+   "som": "MORP06",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Suspeito que você tenha vindo espionar a mando dos Seguidores. Posso estar enganado, mas não corro riscos. Preciso eliminar você."
+  },
+  {
+   "som": "MORP07",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você poderia me oferecer?"
+  },
+  {
+   "som": "morp08",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Prossiga."
+  },
+  {
+   "som": "MORP09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não tenho mestre, seu imbecil!"
+  },
+  {
+   "som": "MORP10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ninguém me controla. Ele e eu somos... parceiros."
+  },
+  {
+   "som": "MORP11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tolero insultos. Guardas!"
+  },
+  {
+   "som": "MORP12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem. Levarei você ao Mestre. Mas, se estiver mentindo, ele saberá."
+  },
+  {
+   "som": "MORP13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso não é da sua conta. Mas, se você realmente vem de um Refúgio, o Mestre descobrirá. Guardas! Venham."
+  },
+  {
+   "som": "MORP14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você pode ficar com a sua vida. Agora, diga-me o que sabe."
+  },
+  {
+   "som": "MORP15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não? Então eu arranco a informação de você. Guardas!"
+  },
+  {
+   "som": "MORP16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E quem seriam os meus inimigos?"
+  },
+  {
+   "som": "MORP17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Diga-me o que você sabe."
+  },
+  {
+   "som": "MORP18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Dê-me a informação ou morra uma morte lenta... e demorada..."
+  },
+  {
+   "som": "MORP19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahh... Então é você quem vem do Refúgio de que ando ouvindo falar. Isso é novidade? Tenho as minhas fontes. Agora, levarei você como um presente ao Mestre. Ele ficará muito satisfeito."
+  },
+  {
+   "som": "MORP20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Espionagem? Muita tolice a sua. Vai ser difícil reportar a ele depois que você morrer, não é?"
+  },
+  {
+   "som": "MORP21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você mente muito mal. Agora, diga-me o que quer."
+  },
+  {
+   "som": "MORP23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que surpresa. Agora diga-me por que está aqui."
+  },
+  {
+   "som": "MORP24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é mesmo? E como pretende fazer isso? Com o seu espírito brilhante e a sua língua afiada?"
+  },
+  {
+   "som": "MORP26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eis o seu trato. Diga-me o que sabe e você poderá sair daqui com as duas pernas."
+  },
+  {
+   "som": "MORP27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu faço as perguntas, não você. Agora, diga-me o que está fazendo aqui."
+  },
+  {
+   "som": "morp28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim?"
+  },
+  {
+   "som": "morp29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro, minha criança."
+  },
+  {
+   "som": "MORP31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os nossos planos? Somos os mensageiros da evolução, minha criança. Seguimos o Mestre na sua busca sem fim para curar a terra e as pessoas."
+  },
+  {
+   "som": "MORP32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sabemos que existe um nível superior, um lugar glorioso que a humanidade deve se esforçar para alcançar. Nossa meta é encontrar uma vida melhor, mais plena do que a presente, marcada por dificuldades e conflitos."
+  },
+  {
+   "som": "MORP33",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Com raiva; Calmamente",
+   "texto": "Seu...! Eu perdoo você. Nem todos são capazes de ver a luz. Mas diga-me, minha criança, por que se juntou a nós?"
+  },
+  {
+   "som": "morp34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não sabe de nada."
+  },
+  {
+   "som": "MORP35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim, passou, mas eu perdoo você. Agora, se não há mais perguntas, tenho trabalho a fazer."
+  },
+  {
+   "som": "MORP36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro. Por favor. Continue."
+  },
+  {
+   "som": "MORP37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim, mas eu... perdoo você. Vá em paz, minha criança."
+  },
+  {
+   "som": "MORP38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não, mas com fé e esperança, temos certeza de que vamos encontrá-lo. Mas tudo isso você já deveria saber, minha criança."
+  },
+  {
+   "som": "MORP39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Primeiro, curamos o corpo físico. Você certamente já viu os nossos hospitais. Depois oferecemos esperança e cura para o espírito."
+  },
+  {
+   "som": "MORP40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O nosso glorioso esforço acaba de chegar a Adytum e, claro, o Hub brilha com os nossos esforços lá. Mas tenho a impressão de que você quer perguntar mais."
+  },
+  {
+   "som": "MORP41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São dias maravilhosos. Junktown agora se junta a Adytum e ao Hub na nossa busca para salvar o corpo e a alma. Há mais alguma coisa que você deseja saber, minha criança?"
+  },
+  {
+   "som": "MORP42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A visão da Prole agora se estende de Adytum ao Hub, a Junktown, e agora acaricia suavemente Shady Sands. Por que pergunta?"
+  },
+  {
+   "som": "MORP42A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é o quê?"
+  },
+  {
+   "som": "MORP42B",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, sim. Bem. Por favor, siga-me."
+  },
+  {
+   "som": "MORP42C",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, minha criança, o que você diz não faz o menor sentido. Por favor, procure um dos nossos médicos e peça ajuda."
+  },
+  {
+   "som": "MORP45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Minha criança, fale com o Lasher. Ele ajudará você com isso."
+  },
+  {
+   "som": "MORP46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu disse..."
+  },
+  {
+   "som": "MORP47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não ouviu? Eu disse..."
+  },
+  {
+   "som": "MORP48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou repetir de novo!"
+  },
+  {
+   "som": "MORP49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou dizer outra vez!"
+  },
+  {
+   "som": "MORP50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Nightkin vieram até nós há algum tempo. Podem ser mutantes hediondos, mas são extremamente leais à Prole. Como todos nós."
+  },
+  {
+   "som": "MORP51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Foi ele quem me trouxe a visão da Unidade e é ele quem trará a paz a esta terra conturbada."
+  },
+  {
+   "som": "MORP52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Minha criança, você deveria conhecer o Auditório. É lá que faço os meus sermões."
+  },
+  {
+   "som": "MORP53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não se preocupe com isso. Somente os Sumos Sacerdotes podem entrar."
+  },
+  {
+   "som": "MORP54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sou apenas um humilde servo da Unidade."
+  },
+  {
+   "som": "MORP55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Somos os sumos sacerdotes do grande Deus Sombrio. Treze de nós têm a bênção de transmitir as suas palavras poderosas ao restante da Prole."
+  },
+  {
+   "som": "MORP56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não faço ideia do que você está falando."
+  },
+  {
+   "som": "MORP57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os hospitais da Prole da Catedral oferecem o melhor atendimento de toda esta terra arrasada e dilacerada. Esse atendimento é vital para a Unidade."
+  },
+  {
+   "som": "MORP58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Unidade é a nossa busca por um nível mais elevado de vida e pela união com os nossos semelhantes."
+  },
+  {
+   "som": "MORP59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é outro Sumo Sacerdote. Passa grande parte do tempo nos estudos."
+  },
+  {
+   "som": "MORP60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meu coração sangra por eles. Conduzidos por um falso caminho. Não sabem que os seus esforços trarão apenas dor e sofrimento aos seus semelhantes."
+  },
+  {
+   "som": "MORP61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nicole é a infeliz e confusa líder dos Seguidores do Apocalipse."
+  },
+  {
+   "som": "MORP62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Adytum é a cidade a nordeste daqui."
+  },
+  {
+   "som": "MORP63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso não é importante."
+  },
+  {
+   "som": "MORP64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso não é nada. Você pode perguntar outra coisa."
+  },
+  {
+   "som": "morp65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nada com que se preocupar."
+  }
+ ]
+}

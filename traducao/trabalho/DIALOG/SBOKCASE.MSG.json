@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/SBOKCASE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The bookcase is full of tattered novels.",
+   "pt": "A estante está cheia de romances esfarrapados."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The bookcase is full of tattered novels.",
+   "pt": "A estante está cheia de romances esfarrapados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Unfortunately, you are much too pressed for time to read one of these novels.",
+   "pt": "Infelizmente, você tem pressa demais para ler um desses romances."
+  }
+ ]
+}

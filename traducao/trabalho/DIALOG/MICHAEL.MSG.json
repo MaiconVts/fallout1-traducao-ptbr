@@ -1,0 +1,1174 @@
+{
+ "arquivo": "DIALOG/MICHAEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Michael.",
+   "pt": "Você vê Michael."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Well, I guess that's what the problem was. You should see the Doctor, she's on level two.",
+   "pt": "Bem, acho que era esse o problema. Você devia procurar a médica, ela está no segundo andar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're fine as far as I can tell.",
+   "pt": "Você está bem, até onde posso ver."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The supply room is off limits my son. Only myself and two others have access to that room. If you need \r\nsomething, you need to talk to me about it.",
+   "pt": "O almoxarifado é área restrita, meu filho. Só eu e mais duas pessoas temos acesso àquela sala. Se precisar de alguma coisa, fale comigo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The supply room is off limits ma'am. Only myself and two others have access to that room. If you need \r\nsomething, you need to talk to me about it.",
+   "pt": "O almoxarifado é área restrita, senhora. Só eu e mais duas pessoas temos acesso àquela sala. Se precisar de alguma coisa, fale comigo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Didn't you hear me? I said that the rooms are off limits.",
+   "pt": "Não me ouviu? Eu disse que as salas são área restrita."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hello, Brother. How can I help you?",
+   "pt": "Olá, Irmão. Em que posso ajudar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Please excuse me for asking, but what do you do for our Brotherhood.",
+   "pt": "Perdoe a pergunta, mas qual é a sua função na nossa Irmandade?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you do around here?",
+   "pt": "O que você faz por aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I've been injured. Can you heal me?",
+   "pt": "Eu me machuquei. Pode me curar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Urak Chufar!",
+   "pt": "Urak Chufar!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm sorry, but I don't understand what you want. If you need supplies, you need to have authorization.",
+   "pt": "Sinto muito, mas não entendo o que você quer. Se precisa de suprimentos, precisa ter autorização."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Taga ma.",
+   "pt": "Taga ma."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Caroo!",
+   "pt": "Caroo!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I still don't understand you. Maybe you need to see the Doctor\r\n   She's on level two.",
+   "pt": "Ainda não entendo você. Talvez precise procurar a médica. Ela está no segundo andar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You should see the Doctor. She's on level two.",
+   "pt": "Você devia procurar a médica. Ela está no segundo andar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh, nothing quite as glorious as our Paladins. I just run the supply room, checking equipment and other supplies out to people.",
+   "pt": "Ah, nada tão glorioso quanto os nossos Paladinos. Eu só cuido do almoxarifado, entregando equipamentos e outros suprimentos às pessoas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I was sent here by ... Bob. He wanted me to get him ... that new high tech weapon-thingy. He said to bring it right away.",
+   "pt": "Quem me mandou aqui foi... o Bob. Ele quis que eu trouxesse aquela arma nova de alta tecnologia, aquela... coisinha. Disse para trazer logo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'd like to check out something. How do I do that?",
+   "pt": "Gostaria de retirar uma coisa. Como faço?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Oh, that's nice. Bye.",
+   "pt": "Ah, que bom. Tchau."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[Failed Lie] Bob? Bob who? What are you talking about? What new high tech weapon-thingy? I need \r\nmore specifics than that, and you must have the who ever it is get me the proper authorization. \r\nI cannot give anything without authorization.",
+   "pt": "[Mentira Mal-Sucedida] Bob? Que Bob? Do que você está falando? Que arma nova de alta tecnologia? Preciso de mais detalhes do que isso, e quem quer que seja precisa me conseguir a autorização adequada. Não posso entregar nada sem autorização."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "[Successful Lie] Oh, you mean the laser pistol? Okay, hold on a second please. I don't have any \r\nauthorization from a Bob to give anyone a laser. Oh, wait a second. I get it. Those girls downstairs \r\nthink they are really funny don't they. I wish they would stop bothering me.",
+   "pt": "[Mentira Bem-Sucedida] Ah, você quer dizer a pistola laser? Certo, espere um instante. Não tenho nenhuma autorização de um Bob para entregar laser a ninguém. Ah, espere. Já entendi. Aquelas garotas lá embaixo acham que são muito engraçadas, não é? Queria que parassem de me importunar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, you know. They told me not to tell you, but it's just because they like you so much. I think one of them \r\nhas a crush on you.",
+   "pt": "Bem, sabe como é. Pediram para eu não contar, mas é só porque gostam muito de você. Acho que uma delas tem uma queda por você."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry, I had no idea what they were up to. They told me to come up here and tell you this, and that you would get a big kick out of it.",
+   "pt": "Desculpe, eu não fazia ideia do que elas estavam tramando. Mandaram eu vir aqui dizer isso, e disseram que você ia achar o máximo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm sorry. It was a bad joke. I was just kidding around with you.",
+   "pt": "Sinto muito. Foi uma péssima piada. Eu só estava brincando com você."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "[Failed Lie] You're doing it again! Stop tormenting me! They are so cruel! I can't believe you would stoop to their \r\nlevel. Us guys are supposed to stick together.",
+   "pt": "[Mentira Mal-Sucedida] Está fazendo de novo! Pare de me atormentar! Elas são tão cruéis! Não acredito que você desceria ao nível delas. Nós, homens, devemos ficar unidos."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You're lying! You're in cahoots with them. How could you be so cruel?",
+   "pt": "Você está mentindo! Está de conluio com elas. Como pode ser tão cruel?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "[Successful Lie]  Really? You wouldn't be pulling my leg again would you? No, you seem like a good lad. They \r\nprobably forced you to do this. You know, I've caught Lara looking at me during Training. I bet it was her, right?",
+   "pt": "[Mentira Bem-Sucedida] Sério? Você não estaria me enganando de novo, estaria? Não, você parece um bom rapaz. Provavelmente forçaram você a fazer isso. Sabe, já flagrei Lara me olhando durante o Treinamento. Aposto que foi ela, certo?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yep, you got it. She's the one. Don't tell her I told you. She would kill me.",
+   "pt": "É isso aí, acertou. Foi ela. Não diga que eu contei. Ela me mataria."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No, I'm sorry. I was just messing with you. No one sent me here.",
+   "pt": "Não, desculpe. Eu só estava brincando com você. Ninguém me mandou aqui."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You're doing it again! Stop tormenting me! You women are so cruel!",
+   "pt": "Está fazendo de novo! Pare de me atormentar! Vocês, mulheres, são tão cruéis!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "[Successful Lie]  Really? You wouldn't be pulling my leg again would you? No, you seem like a good lass. They \r\nprobably forced you to do this. You know, I've caught Lara looking at me during Training. I bet it was her, right?",
+   "pt": "[Mentira Bem-Sucedida] Sério? Você não estaria me enganando de novo, estaria? Não, você parece uma boa moça. Provavelmente forçaram você a fazer isso. Sabe, já flagrei Lara me olhando durante o Treinamento. Aposto que foi ela, certo?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yep, you got it. She's the one. Don't tell her I told you. She would kill me.",
+   "pt": "É isso aí, acertou. Foi ela. Não diga que eu contei. Ela me mataria."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "No, I'm sorry. I was just messing with you. No one sent me here.",
+   "pt": "Não, desculpe. Eu só estava brincando com você. Ninguém me mandou aqui."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, I don't know what to say. I've always sorta had a crush on here, but I didn't want to act, \r\nbecause I didn't know if she felt the same way or not. Next time I see her, I think I'll ask her out. \r\nMaybe I'll try and get on the same patrol as here and surprise her with a nice romantic dinner. Thanks \r\na lot. You have really made my day. Here, take these. You should be able to find some use for them. They're \r\npulse grenades. Very useful against robots. Hopefully, you'll never have to use them. Bye.",
+   "pt": "Bem, não sei o que dizer. Sempre tive uma queda por ela, mas não quis tomar a iniciativa, porque não sabia se ela sentia o mesmo. Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um jantar romântico. Muito obrigado. Você realmente alegrou o meu dia. Tome, leve isto. Deve achar alguma utilidade para elas. São granadas de pulso. Muito úteis contra robôs. Espero que nunca precise usá-las. Tchau."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "That's not very nice of you. Why would you say something like that if it wasn't true? Some people!",
+   "pt": "Que feio da sua parte. Por que diria uma coisa dessas se não fosse verdade? Que gente!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh. You've got a strange sense of humor. Well, don't bother me unless you have something to checkout.",
+   "pt": "Ah. Você tem um senso de humor estranho. Bem, não me incomode a menos que tenha algo para retirar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Oh, those girls are always giving me a hard time. I don't know why they keep doing it. That Lara sure is \r\ncute though. I've liked her for quite some time. I knew her when she was younger. She was such a darling. \r\nNow she's older, and she treats me so terribly. I've never done anything to deserve this.",
+   "pt": "Ah, aquelas garotas vivem pegando no meu pé. Não sei por que continuam com isso. Mas aquela Lara é mesmo bonitinha. Gosto dela há bastante tempo. Eu a conheci quando era mais nova. Era um doce de menina. Agora ela cresceu e me trata terrivelmente. Nunca fiz nada para merecer isso."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, maybe she likes you. Did you ever think about that? She just might not know how to approach you. You should ask her. \r\nIf you really do like her, what do you have to lose?",
+   "pt": "Bem, talvez ela goste de você. Já pensou nisso? Talvez ela só não saiba como se aproximar. Você devia convidá-la. Se você gosta mesmo dela, o que tem a perder?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Maybe she likes you.",
+   "pt": "Talvez ela goste de você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Uh, yeah. Okay. Bye.",
+   "pt": "Hã, é. Certo. Tchau."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You know, you're right. What have I got to lose? The next time I see her, I think I will ask her out.\r\nMaybe I'll try and get on the same patrol as here and surprise her with a nice romantice dinner. Thanks \r\na lot. You have really made my day. Here, take these. You should be able to find a use for them. \r\nThey are dexterity boosters. Be careful with them, as they can cause cravings. Bye.",
+   "pt": "Sabe de uma coisa, você tem razão. O que tenho a perder? Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um jantar romântico. Muito obrigado. Você realmente alegrou o meu dia. Tome, leve isto. Deve achar alguma utilidade para eles. São estimulantes de destreza. Cuidado, porque podem causar vício. Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No, that's not likely. Women sure do confuse me sometimes. I can read and understand any new \r\nschematic they put in front of me; but when it comes to women, I'm at a total loss. Thanks anyways.",
+   "pt": "Não, é improvável. As mulheres realmente me confundem às vezes. Consigo ler e entender qualquer esquema novo que ponham na minha frente, mas, quando o assunto é mulher, estou completamente perdido. Mesmo assim, obrigado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No, that's not likely. You women sure do confuse me sometimes. I can read and understand any new \r\nschematic they put in front of me; but when it comes to women, I'm at a total loss. Thanks anyways.",
+   "pt": "Não, é improvável. Vocês, mulheres, realmente me confundem às vezes. Consigo ler e entender qualquer esquema novo que ponham na minha frente, mas, quando o assunto é mulher, estou completamente perdido. Mesmo assim, obrigado."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You need to have the proper authorization. only specific people can give authorization to check out items from the supply room.",
+   "pt": "Você precisa ter a autorização adequada. Só algumas pessoas específicas podem autorizar a retirada de itens do almoxarifado."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Oh. Okay, thanks. Who do I need to talk to then?",
+   "pt": "Ah. Certo, valeu. Com quem eu preciso falar, então?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I have been given authorization to check something out. Could you check the terminal to see if it went through yet?",
+   "pt": "Recebi autorização para retirar uma coisa. Poderia conferir no terminal se já foi aprovada?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Who can give me authorization?",
+   "pt": "Quem pode me dar autorização?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Well, there are quite a few people actually; but Talus is the person you should probably talk to. You \r\nmight also want to check with Mathia, she might be able to help you, too.",
+   "pt": "Bem, há várias pessoas, na verdade, mas Talus é com quem você provavelmente deve falar. Talvez também queira procurar Mathia, que também pode ajudar."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Where can I find Mathia?",
+   "pt": "Onde posso encontrar Mathia?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Where's Talus?",
+   "pt": "Onde está Talus?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Mathia is Maxon's assistant. She is technically the High Elder's assistant, but she works with all the\r\n other Elders. She is normally in the Elders' Rooms. That's located on the fourth floor.",
+   "pt": "Mathia é assistente de Maxson. Tecnicamente, é assistente do Alto Ancião, mas trabalha com todos os outros Anciões. Ela costuma ficar nos Aposentos dos Anciões, no quarto andar."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Okay. Where's Talus?",
+   "pt": "Certo. Onde está Talus?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Okay. Thanks. Bye.",
+   "pt": "Certo. Valeu. Tchau."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Why, he's in the training room to my left.",
+   "pt": "Ora, ele está na sala de treinamento, à minha esquerda."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Great. Now, could you also direct me to where I can find Mathia?",
+   "pt": "Ótimo. Agora, poderia também me dizer onde encontro Mathia?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "How about Mathia.",
+   "pt": "E Mathia?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Thanks. Talk to you later.",
+   "pt": "Valeu. Falo com você mais tarde."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Yes, during the day she is normally in the Elders' Rooms. That's located on the fourth floor.",
+   "pt": "Sim, durante o dia ela costuma ficar nos Aposentos dos Anciões, no quarto andar."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thank you. You have been very helpful.",
+   "pt": "Agradeço. Você foi muito prestativo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Well, here's the chem you had authorization for. Be careful with that. They can cause cravings if you use \r\nthem too often. Detoxing and downtime is not much fun, but I guess they're pretty much the same thing. \r\nUse at your own risk. Is there anything else I can do for you?",
+   "pt": "Bem, aqui está o Narco para o qual você tinha autorização. Cuidado com ele. Pode causar vício se for usado com frequência demais. Desintoxicação e tempo de recuperação não são nada divertidos, mas acho que no fundo é tudo a mesma coisa. Use por sua conta e risco. Posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Well, here's the chem you wanted. That's some handy stuff. I'm sure it will be useful. Did you need \r\nsomething else?",
+   "pt": "Bem, aqui está o Narco que você queria. É coisa útil. Tenho certeza de que vai servir. Precisa de mais alguma coisa?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Okay, I've got some of that. You never can have enough ammo right? Well, there you are. Anything else?",
+   "pt": "Certo, tenho um pouco disso. Munição nunca é demais, não é? Pronto, aqui está. Mais alguma coisa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Oh, these can really be dangerous. Just be sure you are far enough away when they go off. There \r\nyou are. Anything else?",
+   "pt": "Ah, essas podem ser realmente perigosas. Só se certifique de estar bem longe quando explodirem. Aqui está. Mais alguma coisa?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "\"No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Ah, nothing like a good weapon by your side. Anything else?",
+   "pt": "Ah, nada como uma boa arma ao seu lado. Mais alguma coisa?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "A good defense is the best offense. Or was it the other way around? Well, it doesn't matter. Here's \r\nyour armor. Be sure to take care of it. I can't give out more than one set. Was there another item you needed?\"",
+   "pt": "A melhor defesa é o ataque. Ou era o contrário? Bem, não importa. Aqui está a sua armadura. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Well, this can be useful in the right hands. Here you go. Anything else?",
+   "pt": "Bem, isto pode ser útil nas mãos certas. Aqui está. Mais alguma coisa?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Oh, something else? Sorry, I must have missed it. Let me see.",
+   "pt": "Ah, mais uma coisa? Desculpe, devo ter deixado passar. Deixe-me ver."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hello, again. How are you doing today? How can I help you?",
+   "pt": "Olá de novo. Como vai hoje? Em que posso ajudar?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Is there anything I can help you with? You seem to be awfully busy.",
+   "pt": "Posso ajudar em alguma coisa? Você parece ter muito o que fazer."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I have something to pick up.",
+   "pt": "Tenho uma coisa para retirar."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Nothing, bye.",
+   "pt": "Nada, tchau."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Could you ever possibly help me? I don't think so. Get out of my way.",
+   "pt": "Será que você poderia me ajudar? Acho que não. Saia da minha frente."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Okay, let me see here.",
+   "pt": "Certo, deixe-me ver aqui."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Ah, yes. You do have authorization to check something out.",
+   "pt": "Ah, sim. Você tem autorização para retirar uma coisa."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Well actually. Sophia has been in need of some Pulse grenades but I haven't had a chance to run them down to her yet.\r\n Do you think you could run them down for me?",
+   "pt": "Bem, na verdade, Sophia está precisando de umas granadas de pulso, mas ainda não tive chance de levá-las até ela. Acha que poderia levá-las para mim?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Sure. Hand them over.",
+   "pt": "Claro. Pode entregar."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Sorry, I don't have time. Hope you can find someone else.",
+   "pt": "Desculpe, não tenho tempo. Espero que você ache outra pessoa."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "What do I look like, your lackey?",
+   "pt": "Está me achando com cara de quê, o seu criado?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Okay, there you go. Sophia is one of the two Assistant Master Scribes for Vree.\r\n She is normally in the library on the third floor.",
+   "pt": "Certo, aqui estão. Sophia é uma das duas assistentes de Mestre Escriba de Vree. Ela costuma ficar na biblioteca, no terceiro andar."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Why haven't you delivered the items I gave you? Sophia is expecting them.",
+   "pt": "Por que ainda não entregou os itens que lhe dei? Sophia está esperando por eles."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I'm sorry. Could you tell me where she is again.",
+   "pt": "Desculpe. Poderia me dizer onde ela está de novo?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I lost them. Can I have some more?",
+   "pt": "Eu perdi. Pode me dar mais?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I'm sorry, I lost track of time.",
+   "pt": "Desculpe, perdi a noção do tempo."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Ha! You thought I would actually deliver it? You're dumber than you look!",
+   "pt": "Ha! Achou mesmo que eu ia entregar? Você é mais burro do que parece!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "She is normally in the library on the third floor.",
+   "pt": "Ela costuma ficar na biblioteca, no terceiro andar."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Guards! We have a thief! Show him what we do to those that betray the Brotherhood.",
+   "pt": "Guardas! Temos um ladrão! Mostrem a ele o que fazemos com quem trai a Irmandade."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Guards! We have a thief! Show her what we do to those that betray the Brotherhood.",
+   "pt": "Guardas! Temos uma ladra! Mostrem a ela o que fazemos com quem trai a Irmandade."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Sorry, I'm not talking to the likes of you.",
+   "pt": "Desculpe, não converso com gente como você."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Likely story. I knew I shouldn't have trusted someone like you.",
+   "pt": "Conversa fiada. Eu sabia que não devia ter confiado em alguém como você."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I can't believe you'd show your face around here again.\r\n I hope the grenades were useful, you're never getting anything from me again.\r\n I don't care who supposedly gives you authorization.",
+   "pt": "Não acredito que ainda tenha coragem de aparecer por aqui. Espero que as granadas tenham sido úteis, porque você nunca mais vai receber nada de mim. Não me importa quem supostamente dá autorização a você."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Why hello again. Sophia says you delivered the grenades.\r\n That was very kind of you. She is working on a better version and needed to\r\n see if the circuitry was compatible.",
+   "pt": "Ora, olá de novo. Sophia disse que você entregou as granadas. Foi muito gentil da sua parte. Ela está trabalhando numa versão melhor e precisava ver se os circuitos eram compatíveis."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "What do you want.",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Just give me what I have to pick up and I'll be out or your way.",
+   "pt": "Só me dê o que tenho para retirar e saio do seu caminho."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Well fine. Let me just check and see if I have an order.",
+   "pt": "Pois bem. Deixe-me conferir se há algum pedido."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Okay, you need some ammunition do you. Well what kind did you need.",
+   "pt": "Certo, você precisa de munição, é isso? Bem, de que tipo?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "10mm Jacketed Hollow Point.",
+   "pt": "10mm JHP (ponta oca)."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "10mm Armor Piercing.",
+   "pt": "10mm AP (perfurante)."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "44 magnum Jacketed Hollow Point.",
+   "pt": "Magnum .44 JHP (ponta oca)."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "44 magnum Full Metal Jacket.",
+   "pt": "Magnum .44 FMJ (encamisada)."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "14mm Armor Piercing",
+   "pt": "14mm AP (perfurante)."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": ".223 Full Metal Jacket.",
+   "pt": ".223 FMJ (encamisada)."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "5mm Jacketed Hollow Point.",
+   "pt": "5mm JHP (ponta oca)."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "5mm Armor Piercing.",
+   "pt": "5mm AP (perfurante)."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Shotgun shells.",
+   "pt": "Cartuchos de Escopeta."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Well you need to find out what type of ammunition you need before\r\n I can give it to you. Just examine the weapon that you requested ammunition for.\r\n When you figure it out, just give me a holler.",
+   "pt": "Bem, você precisa descobrir que tipo de munição precisa antes que eu possa entregá-la. Basta examinar a arma para a qual pediu a munição. Quando descobrir, é só me chamar."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Ah a rocket launcher...nothing like a good weapon by your side. So, will that be it?",
+   "pt": "Ah, um lança-foguetes... nada como uma boa arma ao seu lado. Então, é só isso?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Ah yes, here is the fine pistol you're looking for. So, will that be it?",
+   "pt": "Ah, sim, aqui está a bela pistola que você procura. Então, é só isso?"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "A good defense is the best offense. Or was it the other way around? Well, it doesn't matter. Here's \r\nyour armor. Be sure to take care of it. I can't give out more than one set. Was there another item you needed?",
+   "pt": "A melhor defesa é o ataque. Ou era o contrário? Bem, não importa. Aqui está a sua armadura. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Hmmm...Powered Armor. Be sure to take care of it. I can't give\r\n out more than one set. Was there another item you needed?",
+   "pt": "Hmmm... Armadura Potente. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Well, this can be useful in the right hands. Here you go. Anything else?",
+   "pt": "Bem, isto pode ser útil nas mãos certas. Aqui está. Mais alguma coisa?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "No, that's it. Thanks.",
+   "pt": "Não, é só isso. Valeu."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Yes, I have something else to pick up.",
+   "pt": "Sim, tenho mais uma coisa para retirar."
+  },
+  {
+   "i": 138,
+   "n": 240,
+   "som": "",
+   "en": "I'm looking for a Systolic Motivator.",
+   "pt": "Estou procurando um Motivador Sistólico."
+  },
+  {
+   "i": 139,
+   "n": 241,
+   "som": "",
+   "en": "Do you have the proper authorization?",
+   "pt": "Você tem a autorização adequada?"
+  },
+  {
+   "i": 140,
+   "n": 242,
+   "som": "",
+   "en": "Yes. I was sent up here to get a Systolic Motivator.",
+   "pt": "Me mandaram aqui para buscar um Motivador Sistólico."
+  },
+  {
+   "i": 141,
+   "n": 243,
+   "som": "",
+   "en": "No I don't, but it is imperative that I get that part.",
+   "pt": "Não tenho, mas é imprescindível que eu consiga essa peça."
+  },
+  {
+   "i": 142,
+   "n": 244,
+   "som": "",
+   "en": "Kyle sent me up to get the part.",
+   "pt": "Kyle me mandou buscar a peça."
+  },
+  {
+   "i": 143,
+   "n": 245,
+   "som": "",
+   "en": "No. How do I get authorization?",
+   "pt": "Não. Como consigo autorização?"
+  },
+  {
+   "i": 144,
+   "n": 246,
+   "som": "",
+   "en": "Let me look here. (he checks his terminal) Well I don't see\r\n a Request for a Systolic Motivator? You'll need to get the proper\r\n authorization.",
+   "pt": "Deixe-me ver aqui. (ele confere o terminal) Bem, não vejo nenhum pedido de Motivador Sistólico. Você precisa conseguir a autorização adequada."
+  },
+  {
+   "i": 145,
+   "n": 247,
+   "som": "",
+   "en": "Now look! I don't want any trouble. Just give me the damn part.",
+   "pt": "Olhe só! Não quero confusão. Apenas me dê a maldita peça."
+  },
+  {
+   "i": 146,
+   "n": 248,
+   "som": "",
+   "en": "Come on? Please. I really need this part.",
+   "pt": "Vamos lá? Por favor. Eu preciso mesmo dessa peça."
+  },
+  {
+   "i": 147,
+   "n": 249,
+   "som": "",
+   "en": "OK. Sorry to bother you.",
+   "pt": "Certo. Desculpe incomodar."
+  },
+  {
+   "i": 148,
+   "n": 250,
+   "som": "",
+   "en": "You don't? Ordinance was suppose to send one down yesterday.\r\n Look, can you help me out? If I don't get this part it's gonna be\r\n my ass. I'm sure the form will be here later today.",
+   "pt": "Não tem? O Armamento devia ter mandado uma ontem. Olhe, pode me ajudar? Se eu não conseguir essa peça, vou me dar mal. Tenho certeza de que o formulário chega ainda hoje."
+  },
+  {
+   "i": 149,
+   "n": 251,
+   "som": "",
+   "en": "OK. Here you go. Just don't tell anyone that I gave this to you.\r\n Rhombus would have my head if he knew I had given the parts out without\r\n proper authorization.",
+   "pt": "Certo. Aqui está. Só não conte a ninguém que eu entreguei. Rhombus me mataria se soubesse que entreguei peças sem a autorização adequada."
+  },
+  {
+   "i": 150,
+   "n": 252,
+   "som": "",
+   "en": "Thank you. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 151,
+   "n": 253,
+   "som": "",
+   "en": "I would give it to you if I could. But I can't. Not without\r\n proper authorization.",
+   "pt": "Eu daria a você se pudesse. Mas não posso. Não sem a autorização adequada."
+  },
+  {
+   "i": 152,
+   "n": 254,
+   "som": "",
+   "en": "You know Michael, you're probably one of the brightest guys\r\n I've talked to here. But I don't understand why you're giving me\r\n such a hard time. I really need that part.",
+   "pt": "Sabe, Michael, você é provavelmente um dos caras mais inteligentes com quem falei aqui. Mas não entendo por que está me dando tanto trabalho. Eu preciso mesmo dessa peça."
+  },
+  {
+   "i": 153,
+   "n": 255,
+   "som": "",
+   "en": "Oh.. Well. I guess I understand. I don't know what I'm going\r\n to do, though.",
+   "pt": "Ah... Bem. Acho que entendo. Mas não sei o que vou fazer."
+  },
+  {
+   "i": 154,
+   "n": 256,
+   "som": "",
+   "en": "Just give it to me.",
+   "pt": "Apenas me dê isso."
+  },
+  {
+   "i": 155,
+   "n": 257,
+   "som": "",
+   "en": "If you don't have authorization you can not get\r\n replacement parts.",
+   "pt": "Sem autorização, não é possível obter peças de reposição."
+  },
+  {
+   "i": 156,
+   "n": 258,
+   "som": "",
+   "en": "Come on? Please. I really need this part.",
+   "pt": "Vamos lá? Por favor. Eu preciso mesmo dessa peça."
+  },
+  {
+   "i": 157,
+   "n": 259,
+   "som": "",
+   "en": "OK. Sorry to bother you. Bye.",
+   "pt": "Certo. Desculpe incomodar. Tchau."
+  },
+  {
+   "i": 158,
+   "n": 260,
+   "som": "",
+   "en": "Kyle? Is this about that old junked Power Armor?",
+   "pt": "Kyle? É por causa daquela Armadura Potente velha e sucateada?"
+  },
+  {
+   "i": 159,
+   "n": 261,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 160,
+   "n": 262,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 161,
+   "n": 263,
+   "som": "",
+   "en": "You can tell him that when he gets that unit back to its\r\n original glory, then and only then will he get the authorization\r\n he needs. Good Bye.",
+   "pt": "Pode dizer a ele que, quando devolver aquela unidade à sua glória original, só então ele terá a autorização de que precisa. Adeus."
+  },
+  {
+   "i": 162,
+   "n": 264,
+   "som": "",
+   "en": "You don't. First Kyle needs to see the Unit in need of repair.\r\n If he feels the repair is warranted he then puts in a parts request.\r\n Rhombus reviews the requests and determines which ones are viable.\r\n Go talk to Kyle. Bye.",
+   "pt": "Você não consegue. Primeiro Kyle precisa ver a Unidade que precisa de reparo. Se ele achar que o reparo se justifica, faz um pedido de peças. Rhombus analisa os pedidos e decide quais são viáveis. Vá falar com Kyle. Tchau."
+  },
+  {
+   "i": 163,
+   "n": 265,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 164,
+   "n": 266,
+   "som": "",
+   "en": "Oh...yeah, well Kyle sent me. Could you check your terminal\r\n one more time.",
+   "pt": "Ah... é, bem, Kyle me mandou. Poderia conferir o terminal mais uma vez?"
+  },
+  {
+   "i": 165,
+   "n": 267,
+   "som": "",
+   "en": "But Rhombus sent me.",
+   "pt": "Mas Rhombus me mandou."
+  },
+  {
+   "i": 166,
+   "n": 268,
+   "som": "",
+   "en": "Your not getting the part and that's final. I told you what\r\n you need to do and I'm not going to repeat myself.",
+   "pt": "Você não vai levar a peça e ponto final. Já disse o que você precisa fazer e não vou repetir."
+  }
+ ]
+}

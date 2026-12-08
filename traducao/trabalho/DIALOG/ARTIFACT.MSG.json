@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/ARTIFACT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This seems strange. You think it may be what the Brotherhood\r\n sent you to retrieve.",
+   "pt": "Isto parece estranho. Você acha que pode ser o que a Irmandade mandou você recuperar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pip Boy displays: File Found on System. Aborting download.",
+   "pt": "O Pip-Boy exibe: Arquivo encontrado no sistema. Download cancelado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Pip Boy displays: Downloading data from Disk.",
+   "pt": "O Pip-Boy exibe: Baixando dados do disco."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a disk Sophia gave you.",
+   "pt": "Você vê um disco que a Sophia deu a você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a disk Maxson gave you.",
+   "pt": "Você vê um disco que o Maxson deu a você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a strange disk from the Military Base.",
+   "pt": "Você vê um disco estranho da Base Militar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see a strange holodisk.",
+   "pt": "Você vê um Holodisco estranho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see a Vault Location Disk.",
+   "pt": "Você vê um Disco de Localização de Refúgio."
+  }
+ ]
+}

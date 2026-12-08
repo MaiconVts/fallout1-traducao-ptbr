@@ -1,0 +1,1716 @@
+{100}{}{Barril de Metal em Chamas}
+{101}{}{O barril está cheio de papel e outros restos em chamas.}
+{200}{}{Porta de Madeira}
+{201}{}{Uma porta de madeira.}
+{300}{}{Mesa de Madeira}
+{301}{}{Uma mesa de madeira.}
+{400}{}{Mesa de Madeira}
+{401}{}{Uma mesa de madeira.}
+{500}{}{Barril de Metal}
+{501}{}{Um barril velho, de aço.}
+{600}{}{Barril de Metal}
+{601}{}{Um barril velho, de aço.}
+{700}{}{Pilha de Pneus}
+{701}{}{Uma pilha de pneus de borracha antigos. Estão vulcanizados e endurecidos, provavelmente por causa do calor.}
+{800}{}{Porta de Segurança}
+{801}{}{Esta porta parece muito segura. Protege contra os elementos do mundo lá fora e contra criaturas perigosas.}
+{900}{}{Computador}
+{901}{}{Um terminal do Refúgio, ligado ao computador principal do Refúgio.}
+{1000}{}{Coluna}
+{1001}{}{Uma coluna de sustentação, que alivia a tensão estrutural de todo o complexo.}
+{1100}{}{Computador}
+{1101}{}{Um terminal do Refúgio, ligado ao computador principal do Refúgio.}
+{1200}{}{Computador}
+{1201}{}{Um terminal do Refúgio, ligado ao computador principal do Refúgio.}
+{1300}{}{Monitor}
+{1301}{}{Um monitor de tela verde, exibindo diversos dados. Um byte ou outro aparece de vez em quando.}
+{1400}{}{Monitor}
+{1401}{}{Um monitor de tela verde, exibindo diversos dados.}
+{1500}{}{Gerador de Holograma}
+{1501}{}{Um grande reprodutor de fitas de entretenimento THT. Não se faz um filme novo há 80 anos.}
+{1600}{}{Telas}
+{1601}{}{Uma fileira de três monitores, exibindo diversos dados.}
+{1700}{}{Telas}
+{1701}{}{Um conjunto de três monitores, exibindo dados de várias partes do Refúgio.}
+{1800}{}{Porta}
+{1801}{}{Mesmo olhando de perto, continua sendo uma porta.}
+{1900}{}{Porta}
+{1901}{}{Mesmo olhando de perto, continua sendo uma porta.}
+{2000}{}{Duto de Ventilação}
+{2001}{}{Um duto de ar, que leva ar tratado e limpo a todo o complexo do Refúgio.}
+{2100}{}{Duto de Ventilação}
+{2101}{}{Um duto de ar, que leva ar tratado e limpo a todo o complexo do Refúgio.}
+{2200}{}{Porta do Refúgio 13}
+{2201}{}{Uma porta pesada, construída para resistir a todo tipo de dano e impacto.}
+{2300}{}{Porta do Refúgio 13}
+{2301}{}{Uma porta pesada, construída para resistir a todo tipo de dano e impacto.}
+{2400}{}{Pedestal}
+{2401}{}{Um elevador hidráulico, que leva sustentação, energia e linhas de comunicação à plataforma do Supervisor.}
+{2500}{}{Monitor}
+{2501}{}{Quem viu um monitor viu todos.}
+{2600}{}{Monitor}
+{2601}{}{Um monitor de computador, exibindo diversos dados.}
+{2700}{}{Grade}
+{2701}{}{Grade padrão da Vault-Tec, que serve de base para o pedestal do Supervisor.}
+{2800}{}{Canos}
+{2801}{}{Uns canos. Olhando de perto, continuam sendo canos.}
+{2900}{}{Duto de Ventilação}
+{2901}{}{Sistema de ventilação padrão da Vault-Tec.}
+{3000}{}{Coluna}
+{3001}{}{Sistema de colunas de sustentação padrão da Vault-Tec.}
+{3100}{}{Coluna}
+{3101}{}{Sistema de colunas de sustentação padrão da Vault-Tec.}
+{3200}{}{Duto de Ventilação}
+{3201}{}{Sistema de ventilação padrão da Vault-Tec.}
+{3300}{}{Duto de Ventilação}
+{3301}{}{Sistema de ventilação padrão da Vault-Tec.}
+{3400}{}{Cama}
+{3401}{}{Uma cama. Parece bem confortável perto do que você anda usando para dormir.}
+{3500}{}{Cama}
+{3501}{}{Uma cama comum. Parece confortável.}
+{3600}{}{Cama}
+{3601}{}{Uma cama comum. Parece confortável.}
+{3700}{}{Cama}
+{3701}{}{Uma cama comum. Parece confortável.}
+{3800}{}{Elevador do Refúgio}
+{3801}{}{Um elevador. Sobe e desce pelos níveis do complexo do Refúgio.}
+{3900}{}{Cadeira}
+{3901}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{4000}{}{Cadeira}
+{4001}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{4100}{}{Cadeira}
+{4101}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{4200}{}{Cadeira}
+{4201}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{4300}{}{Monitor}
+{4301}{}{Um monitor de computador, exibindo diversos dados.}
+{4400}{}{Monitor}
+{4401}{}{Um monitor de computador, exibindo diversos dados.}
+{4500}{}{Monitor}
+{4501}{}{Um monitor de computador, exibindo diversos dados.}
+{4600}{}{Monitor}
+{4601}{}{Um monitor de computador, exibindo diversos dados.}
+{4700}{}{Monitor}
+{4701}{}{Um monitor de computador, exibindo diversos dados.}
+{4800}{}{Monitor}
+{4801}{}{Um monitor de computador, exibindo diversos dados.}
+{4900}{}{Marcador de Mapa de Saída}
+{4901}{}{Marcador de Mapa de Saída}
+{5000}{}{Unidade de Processamento de Ar}
+{5001}{}{Uma UPA limpa o ar velho para fornecer ar novo ao complexo. Esta está quebrada.}
+{5100}{}{Cadeira}
+{5101}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{5200}{}{Cadeira}
+{5201}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{5300}{}{Cadeira}
+{5301}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{5400}{}{Cadeira}
+{5401}{}{É uma cadeira. Pena que você não tem tempo de sentar e relaxar.}
+{5500}{}{UEV}
+{5501}{}{Esta Unidade de Exibição de Vídeo tem vários monitores de computador e outras telas. Parece muito, muito ocupada.}
+{5600}{}{UEV}
+{5601}{}{Esta Unidade de Exibição de Vídeo tem vários monitores de computador e outras telas. Parece muito, muito ocupada.}
+{5700}{}{Cadeira}
+{5701}{}{É uma cadeira. Parece muito confortável.}
+{5800}{}{Cadeira}
+{5801}{}{É uma cadeira. Parece muito confortável.}
+{5900}{}{Cadeira}
+{5901}{}{É uma cadeira. Parece muito confortável.}
+{6000}{}{Cadeira}
+{6001}{}{É uma cadeira. Parece muito confortável.}
+{6100}{}{Mesa}
+{6101}{}{É uma mesa. Antes das mesas, o povo tinha que deixar as coisas no chão.}
+{6200}{}{Mesa}
+{6201}{}{Com certeza é uma mesa.}
+{6300}{}{Bola de Feno}
+{6301}{}{É uma bola de feno. Claro que você nunca tinha visto uma de verdade, rolando por aí. Melhor ficar de olho nela.}
+{6400}{}{Cacto}
+{6401}{}{Você não vê nada de especial neste cacto.}
+{6500}{}{Cacto}
+{6501}{}{Você não vê nada importante neste cacto.}
+{6600}{}{Árvore}
+{6601}{}{Uma árvore morta. Aqui nada cresce direito.}
+{6700}{}{Hex de Bloqueio Secreto}
+{6701}{}{Se você está vendo isto, a culpa é do designer técnico.}
+{6800}{}{Escada do Refúgio}
+{6801}{}{Uma escada.}
+{6900}{}{Estalagmite}
+{6901}{}{Um prolongamento natural do piso de rocha.}
+{7000}{}{Estalagmite}
+{7001}{}{Um prolongamento natural do piso de rocha.}
+{7100}{}{Mancha de Sangue}
+{7101}{}{Não há nada de incomum nesta mancha de sangue. Fora o fato, claro, de que alguém ou alguma coisa morreu aqui.}
+{7200}{}{Coluna de Rocha}
+{7201}{}{Esta grossa coluna de rocha vai do chão ao teto.}
+{7300}{}{Coluna de Rocha}
+{7301}{}{Esta fina coluna de rocha vai do chão ao teto.}
+{7400}{}{Pedras}
+{7401}{}{Você estuda as pedras por um tempo, mas elas não se mexem.}
+{7500}{}{Pedras}
+{7501}{}{Você fica de olho nestas pedras, caso elas se mexam para atacar.}
+{7600}{}{Piso de Parede de Carro}
+{7601}{}{REMOVIDO}
+{7700}{}{Telhado de Parede de Carro}
+{7701}{}{REMOVIDO}
+{7800}{}{Pedras}
+{7801}{}{Um grande monte de pedras. Parecem nativas desta região.}
+{7900}{}{Pedras}
+{7901}{}{Um pequeno monte de pedras.}
+{8000}{}{Pedras}
+{8001}{}{Um pequeno monte de pedras.}
+{8100}{}{Pedras}
+{8101}{}{Um grande monte de pedras.}
+{8200}{}{Ossos}
+{8201}{}{Um grande monte de ossos de animais branqueados. Pelo menos você acha que todos são de animais...}
+{8300}{}{Ossos}
+{8301}{}{Um grande monte de ossos de animais branqueados. Pelo menos você acha que todos são de animais...}
+{8400}{}{Ossos}
+{8401}{}{Um monte enorme de ossos branqueados. Você não consegue determinar a espécie dos bichos mortos.}
+{8500}{}{Ossos}
+{8501}{}{Você acha que podem ser ossos de Canguru Chifrudo, mas não tem certeza. Estão castigados demais pelo tempo para dizer.}
+{8600}{}{Ossos}
+{8601}{}{Você vê os ossos de uma vaca grande, de duas cabeças.}
+{8700}{}{Portão}
+{8701}{}{Um portão de madeira. Abre, fecha, abre, fecha, e...}
+{8800}{}{Caixa de Gelo de Metal}
+{8801}{}{REMOVIDO}
+{8900}{}{Caixa de Gelo de Metal}
+{8901}{}{REMOVIDO}
+{9000}{}{Pedras}
+{9001}{}{Um monte enorme de pedras. Parecem perigosas só de ficarem ali paradas.}
+{9100}{}{Pedras}
+{9101}{}{Um grande monte de pedras. Olhando de perto, dá para ver rostos de velhinhos nas laterais das rochas.}
+{9200}{}{Pedras}
+{9201}{}{Pedras, pedras, pedras! Para onde você olha, pedras!}
+{9300}{}{Pedras}
+{9301}{}{Um pequeno monte de pedras.}
+{9400}{}{Balcão}
+{9401}{}{Este alambique moderno, com boa vontade, poderia ser chamado de microcervejaria.}
+{9500}{}{Cadeira}
+{9501}{}{Uma cadeira velha e podre, feita de um banco de carro antigo.}
+{9600}{}{Cadeira}
+{9601}{}{Uma cadeira velha e fedida que já foi banco de carro. As molas perderam a mola.}
+{9700}{}{Cadeira}
+{9701}{}{Uma cadeira velha, podre e fedida, apoiada em tijolos. Parece bem desconfortável.}
+{9800}{}{Sofá}
+{9801}{}{Uma cadeira velha, podre e fedida, apoiada em tijolos. Parece bem desconfortável.}
+{9900}{}{Sofá}
+{9901}{}{Um aparelho de sentar de aparência muito desconfortável, também conhecido como sofá.}
+{10000}{}{Sofá}
+{10001}{}{Um aparelho de sentar de aparência muito desconfortável, também conhecido como sofá.}
+{10100}{}{Pneu}
+{10101}{}{Um pneu de borracha velho, largado no meio do mato.}
+{10200}{}{Arbusto}
+{10201}{}{Algum tipo de mato do deserto.}
+{10300}{}{Arbusto}
+{10301}{}{Algum tipo de mato do deserto.}
+{10400}{}{Arbusto}
+{10401}{}{Algum tipo de mato do deserto.}
+{10500}{}{Arbusto}
+{10501}{}{Algum tipo de mato do deserto.}
+{10600}{}{Sucata}
+{10601}{}{Uma porta de carro enferrujada encostada num barril de metal enferrujado. Tem muita ferrugem rolando aqui.}
+{10700}{}{Sucata}
+{10701}{}{Um vaso sanitário quebrado, meio enterrado na areia. A vida é uma merda, e depois você morre.}
+{10800}{}{Mato}
+{10801}{}{Algum tipo de arbusto do deserto. Se cresceu em algum momento recente, agora não cresce mais.}
+{10900}{}{Sucata}
+{10901}{}{Um pneu de carro enterrado na areia. Há uns pedaços de madeira empilhados em volta.}
+{11000}{}{Pedras}
+{11001}{}{Olhando de perto, você acha que podem ser pedaços de madeira petrificada.}
+{11100}{}{Terra}
+{11101}{}{Um montinho de terra com um mato morto espetado.}
+{11200}{}{Terra}
+{11201}{}{Um montinho de terra.}
+{11300}{}{Terra}
+{11301}{}{Um montinho de terra.}
+{11400}{}{Terra}
+{11401}{}{Um montinho de terra.}
+{11500}{}{Mato}
+{11501}{}{Um montinho de terra com um mato seco espetado.}
+{11600}{}{Sucata}
+{11601}{}{Um pedaço retorcido de metal enferrujado.}
+{11700}{}{Sucata}
+{11701}{}{Uns pedaços de madeira quebrados.}
+{11800}{}{Sucata}
+{11801}{}{Um montinho de tralha qualquer.}
+{11900}{}{Terra}
+{11901}{}{Um montinho de terra.}
+{12000}{}{Terra}
+{12001}{}{Um montinho de terra.}
+{12100}{}{Terra}
+{12101}{}{Um montinho de terra.}
+{12200}{}{Terra}
+{12201}{}{Um montinho de terra.}
+{12300}{}{Terra}
+{12301}{}{Um montinho de terra.}
+{12400}{}{Terra}
+{12401}{}{Um montinho de terra.}
+{12500}{}{Mato}
+{12501}{}{Um mato de deserto qualquer.}
+{12600}{}{Mato}
+{12601}{}{Um mato de deserto qualquer.}
+{12700}{}{Mato}
+{12701}{}{Um mato de deserto qualquer.}
+{12800}{}{}
+{12900}{}{Parede}
+{13000}{}{Parede}
+{13100}{}{Parede}
+{13200}{}{Parede}
+{13300}{}{Parede}
+{13400}{}{Parede}
+{13500}{}{Ralo}
+{13501}{}{Um cheiro forte e nojento sai deste ralo do esgoto. Depois de alguns instantes, já não parece tão ruim.}
+{13600}{}{Ralo}
+{13601}{}{Você mal percebe um movimento atrás da grade que cobre este ralo. Dá para ver olhinhos vermelhos olhando de volta. Olhos de rato.}
+{13700}{}{Ralo}
+{13701}{}{Um gorgolejar de água vem deste ralo. Junto com um fedor horrível.}
+{13800}{}{Ralo}
+{13801}{}{Um gorgolejar de água vem do outro lado deste ralo. Junto com um cheiro horrível.}
+{13900}{}{Escada de Mão}
+{13901}{}{Uma escada de mão velha e bem bamba. Parece que mal vai aguentar o seu peso.}
+{14000}{}{Buraco do Esgoto}
+{14001}{}{Parece uma entrada de acesso ao sistema de esgoto.}
+{14100}{}{Fonte de Luz}
+{14200}{}{Porta}
+{14201}{}{Parece uma porta padrão de Refúgio que foi danificada, talvez queimada. Mesmo assim, ainda funciona.}
+{14300}{}{Porta}
+{14301}{}{Parece uma porta padrão de Refúgio que foi danificada, talvez queimada. Mesmo assim, ainda funciona.}
+{14400}{}{Tampa}
+{14401}{}{Uma pesada tampa de bueiro. Parece em bom estado e foi mexida há pouco tempo.}
+{14500}{}{Buraco}
+{14501}{}{Um grande buraco foi aberto à força nesta porta.}
+{14600}{}{Buraco}
+{14601}{}{Um grande buraco foi aberto à força nesta porta.}
+{14700}{}{Vidro Blindado}
+{14701}{}{Vidro completamente inquebrável. Nem tente.}
+{14800}{}{Vidro Blindado}
+{14801}{}{Vidro completamente inquebrável. Nem tente.}
+{14900}{}{Vidro Blindado}
+{14901}{}{Vidro completamente inquebrável. Nem tente.}
+{15000}{}{Vidro Blindado}
+{15001}{}{Vidro completamente inquebrável. Nem tente.}
+{15100}{}{Porta}
+{15101}{}{Esta porta é uma obra de alta tecnologia. Ela abre dilatando, girando as três peças que a formam.}
+{15200}{}{Porta}
+{15201}{}{Esta porta é uma obra de alta tecnologia. Ela abre dilatando, girando as três peças que a formam.}
+{15300}{}{Porta}
+{15301}{}{Esta porta ostenta o símbolo da Irmandade do Aço.}
+{15400}{}{Porta}
+{15401}{}{Esta porta ostenta o símbolo da Irmandade do Aço.}
+{15500}{}{Elevador}
+{15501}{}{O interior de um elevador da Irmandade. Está um brinco!}
+{15600}{}{Elevador}
+{15601}{}{O interior de um elevador da Irmandade. Está um brinco!}
+{15700}{}{Marcador}
+{15701}{}{O símbolo da Irmandade do Aço. Este marcador diz aos Ermos que esta é a área deles e que é para sair já.}
+{15800}{}{Monitor}
+{15801}{}{Você vê um monitor de computador. É de tecnologia da Irmandade.}
+{15900}{}{Monitor}
+{15901}{}{Você vê um monitor de computador. É de tecnologia da Irmandade.}
+{16000}{}{Computador}
+{16001}{}{Um banco de memória de computador. Claramente é tecnologia da Irmandade.}
+{16100}{}{Computador}
+{16101}{}{Um banco de memória de computador. Claramente é tecnologia da Irmandade.}
+{16200}{}{Computador}
+{16201}{}{Um computador de alta tecnologia, que usa modernos armazenadores de fita em rolo no lugar dos antiquados cartões perfurados.}
+{16300}{}{Computador}
+{16301}{}{Um computador de alta tecnologia, que usa modernos armazenadores de fita em rolo no lugar dos antiquados cartões perfurados.}
+{16400}{}{Monitor}
+{16401}{}{Você vê um monitor de computador. É de tecnologia da Irmandade.}
+{16500}{}{Monitor}
+{16501}{}{Você vê um monitor de computador. É de tecnologia da Irmandade.}
+{16600}{}{Fio}
+{16601}{}{Algum tipo de fiação de computador.}
+{16700}{}{Fio}
+{16701}{}{Algum tipo de fiação de computador.}
+{16800}{}{Fio}
+{16801}{}{Algum tipo de fiação de computador.}
+{16900}{}{Coluna}
+{16901}{}{Uma coluna de sustentação.}
+{17000}{}{Coluna}
+{17001}{}{Uma coluna de sustentação.}
+{17100}{}{Computador de Entrada da Porta}
+{17101}{}{Este computador controla a grande porta do Refúgio. É preciso digitar um código de acesso específico para ele funcionar.}
+{17200}{}{Letreiro do Cassino}
+{17201}{}{Parece um anúncio do Gizmo's Casino.}
+{17300}{}{Porta Externa do Refúgio 13}
+{17301}{}{Esta enorme porta liga o Refúgio ao mundo lá fora.}
+{17400}{}{Porta Externa do Refúgio 13}
+{17401}{}{Esta enorme porta liga o Refúgio ao mundo lá fora.}
+{17500}{}{Letreiro do Cassino}
+{17501}{}{Esta parte do letreiro tem um motor elétrico que gira devagar o letreiro de neon preso a ele.}
+{17600}{}{Seta para Baixo}
+{17700}{}{Seta para Cima}
+{17800}{}{Caixote}
+{17900}{}{Caixote}
+{18000}{}{Caixote}
+{18100}{}{Topo do Elevador}
+{18101}{}{Você olha para uma parte de um elevador.}
+{18200}{}{Console de Computador}
+{18201}{}{Um terminal burro, ligado por cabo a um grande computador. É tecnologia da Irmandade.}
+{18300}{}{Console de Computador}
+{18301}{}{Um terminal burro, ligado por cabo a um grande computador. É tecnologia da Irmandade.}
+{18400}{}{Emblema}
+{18401}{}{O símbolo da Irmandade. As engrenagens representam seu conhecimento de engenharia, a espada é a vontade de se defender e as asas são a esperança que eleva.}
+{18500}{}{Emblema}
+{18501}{}{O símbolo da Irmandade. As engrenagens representam seu conhecimento de engenharia, a espada é a vontade de se defender e as asas são a esperança que eleva.}
+{18600}{}{Placa do Nível 'Um'}
+{18601}{}{Você acha que isto pode significar que está no nível um da Irmandade.}
+{18700}{}{Placa do Nível 'Dois'}
+{18701}{}{Você está no nível dois da Irmandade.}
+{18800}{}{Placa do Nível 'Três'}
+{18801}{}{Isto deve significar que você está no nível três da Irmandade.}
+{18900}{}{Placa do Nível 'Quatro'}
+{18901}{}{Você deve estar no nível quatro da Irmandade.}
+{19000}{}{Beliche}
+{19001}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{19100}{}{Beliche}
+{19101}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{19200}{}{Beliche}
+{19201}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{19300}{}{Caixote}
+{19400}{}{Máquina de Nuka-Cola}
+{19401}{}{A propaganda na lateral da máquina divulga o refrigerante mais popular da marca.}
+{19500}{}{Parede}
+{19600}{}{Alçapão}
+{19601}{}{Parece um alçapão em perfeito estado.}
+{19700}{}{Bueiro}
+{19701}{}{A escada deste bueiro desce para a escuridão lá embaixo. Uuuh, que medo.}
+{19800}{}{Altar}
+{19801}{}{Isto é um altar.}
+{19900}{}{Púlpito}
+{19901}{}{As pessoas ficam atrás disto para falar. Tem um cantinho para apoiar um discurso preparado.}
+{20000}{}{Banco de Igreja}
+{20001}{}{É exatamente como você imaginava. Nada de especial neste banco.}
+{20100}{}{Placa}
+{20101}{}{A placa neste poste parece meio enferrujada.}
+{20200}{}{Placa}
+{20201}{}{A placa neste poste parece meio enferrujada.}
+{20300}{}{Placa}
+{20301}{}{A placa neste poste parece meio enferrujada.}
+{20400}{}{Placa}
+{20401}{}{A placa neste poste parece meio enferrujada.}
+{20500}{}{Placa}
+{20501}{}{A placa neste poste parece meio enferrujada.}
+{20600}{}{Colchão Velho}
+{20601}{}{Um colchão velho e surrado. Parece que algum bichinho com jeito de inseto infesta o lugar.}
+{20700}{}{Colchão Velho}
+{20701}{}{Mesmo dormindo nisto sem ninguém por perto, você não estaria dormindo só.}
+{20800}{}{Cama}
+{20801}{}{Uma cama improvisada. O material foi catado de outras fontes.}
+{20900}{}{Cama}
+{20901}{}{Uma cama improvisada. O material foi catado de outras fontes.}
+{21000}{}{Cama}
+{21001}{}{Esta cama já viu dias melhores (e provavelmente noites melhores também).}
+{21100}{}{Cama}
+{21101}{}{Olhando de perto, você conclui que os lençóis não são trocados há muito, muito tempo.}
+{21200}{}{Cama}
+{21201}{}{Há umas manchas de origem duvidosa neste aparelho de dormir tão gasto.}
+{21300}{}{Cama}
+{21301}{}{Esta cama viu muito uso e desgaste. Algo deve ter se enfiado entre os colchões e morrido ali.}
+{21400}{}{Estante de Livros}
+{21500}{}{Estante de Livros}
+{21600}{}{Estante de Livros}
+{21700}{}{Estante de Livros}
+{21800}{}{Estante de Livros}
+{21900}{}{Estante de Livros}
+{22000}{}{Caixas}
+{22001}{}{Estas caixas de madeira estão se desfazendo com o tempo.}
+{22100}{}{Caixas}
+{22101}{}{Você não acha nenhum detalhe que valha a pena mencionar nestas caixas de madeira.}
+{22200}{}{Caixas}
+{22201}{}{Você tem tempo de sobra para ficar olhando de perto esta tralha podre.}
+{22300}{}{Caixas}
+{22301}{}{Estas caixas de madeira estão se desfazendo com o tempo.}
+{22400}{}{Carro}
+{22401}{}{Este automóvel está num estado terrível. Você não imagina como restaurá-lo.}
+{22500}{}{Carro}
+{22501}{}{Esta sucata enferrujada não tem conserto.}
+{22600}{}{Carro}
+{22601}{}{Você conclui que este veículo nunca mais vai andar. Sério mesmo.}
+{22700}{}{Carro}
+{22701}{}{Não tem como este aspirante a ferro-velho voltar a andar.}
+{22800}{}{Carro}
+{22801}{}{Se o Mecânico do Ano aparecesse do seu lado, vocês dois juntos não consertariam este monte de ferrugem.}
+{22900}{}{Cadeira}
+{22901}{}{Uma cadeira confortável.}
+{23000}{}{Cadeira}
+{23001}{}{Esta cadeira parece ter visto dias melhores.}
+{23100}{}{Cadeira}
+{23101}{}{Esta cadeira está mofada e nojenta. Como dá para imaginar, também fede.}
+{23200}{}{Cadeira}
+{23201}{}{Esta cadeira está se desmanchando. Rápido.}
+{23300}{}{Cadeira}
+{23301}{}{Se alguém pagasse uma boa grana em tampas e você tivesse uma calça de aço, talvez considerasse sentar nesta cadeira.}
+{23400}{}{Cadeira}
+{23401}{}{Parece uma velha cadeira de escritório, ainda em bom estado depois de todos esses anos.}
+{23500}{}{Cadeira}
+{23501}{}{Uma velha cadeira de escritório. Talvez até aguente o peso de uma pessoa.}
+{23600}{}{Cadeira}
+{23601}{}{Esta cadeira de escritório já viu dias melhores. Agora é praticamente lixo.}
+{23700}{}{Cadeira}
+{23701}{}{Parece uma cadeira de agência funerária: morta.}
+{23800}{}{Mesa}
+{23900}{}{Mesa}
+{24000}{}{Cômoda}
+{24100}{}{Cômoda}
+{24200}{}{Cômoda}
+{24300}{}{Hidrante}
+{24301}{}{Um hidrante. Sem os aspersores do teto do Refúgio, talvez você precisasse de um destes para apagar incêndios.}
+{24400}{}{Poste de Luz}
+{24401}{}{Este poste de luz parece ainda funcionar. Imagine só, algo que funciona por aqui.}
+{24500}{}{Poste de Luz}
+{24501}{}{Este poste de luz nunca mais vai funcionar.}
+{24600}{}{Poste de Luz}
+{24601}{}{Um poste de luz funcionando. À noite, ele projeta uma luz pálida e suave que não lembra nada em especial.}
+{24700}{}{Poste de Luz}
+{24701}{}{Um poste de luz quebrado. Não tem conserto.}
+{24800}{}{Poste de Luz}
+{24801}{}{Esta luminária está funcionando.}
+{24900}{}{Poste de Luz}
+{24901}{}{A lâmpada deste poste está estilhaçada, sem conserto.}
+{25000}{}{Poste de Luz}
+{25001}{}{Um poste de luz em funcionamento.}
+{25100}{}{Portão}
+{25101}{}{A tranca deste portão está emperrada e as barras parecem bem firmes.}
+{25200}{}{Sucata}
+{25201}{}{Sucata inútil, sem dúvida nenhuma.}
+{25300}{}{Sucata}
+{25301}{}{Sucata inútil, sem dúvida nenhuma.}
+{25400}{}{Sucata}
+{25401}{}{Sucata inútil, sem dúvida nenhuma.}
+{25500}{}{Sucata}
+{25501}{}{Sucata inútil, sem dúvida nenhuma.}
+{25600}{}{Sucata}
+{25601}{}{Sucata inútil, sem dúvida nenhuma.}
+{25700}{}{Caixa de Correspondência}
+{25701}{}{A caixa de correspondência está vazia. Dá a impressão de que está assim há um bom tempo.}
+{25800}{}{Porta}
+{25801}{}{Uma porta de madeira bem trabalhada, em bom estado.}
+{25900}{}{Porta}
+{25901}{}{Uma porta de madeira bem trabalhada, em bom estado.}
+{26000}{}{Porta}
+{26001}{}{Uma porta de madeira bem trabalhada, em bom estado.}
+{26100}{}{Porta}
+{26101}{}{Uma porta de madeira bem trabalhada, em bom estado.}
+{26200}{}{Banco de Igreja}
+{26201}{}{Este banco de madeira está se desfazendo aos poucos.}
+{26300}{}{Banco de Igreja}
+{26301}{}{Este banco foi abandonado e mostra sinais de desgaste.}
+{26400}{}{Banco de Igreja}
+{26401}{}{Um banco de madeira que sucumbiu aos efeitos do tempo e dos maus-tratos.}
+{26500}{}{Máquina de Jornais}
+{26501}{}{A máquina de jornais está vazia.}
+{26600}{}{Máquina de Jornais}
+{26601}{}{A máquina de jornais está vazia.}
+{26700}{}{Máquina de Jornais}
+{26701}{}{A máquina de jornais está vazia.}
+{26800}{}{Máquina de Jornais}
+{26801}{}{A máquina de jornais está vazia.}
+{26900}{}{Máquina de Jornais}
+{26901}{}{A máquina de jornais está vazia.}
+{27000}{}{Máquina de Jornais}
+{27001}{}{A máquina de jornais está vazia. Parece que já guardou revistas adultas.}
+{27100}{}{Sucata}
+{27101}{}{Um colchão em estado terrível. Nem os ratos dormiriam nele ou em cima dele.}
+{27200}{}{Sucata}
+{27201}{}{Um colchão de solteiro que já viu dias bem melhores que este.}
+{27300}{}{Sucata}
+{27301}{}{Um monte de madeira podre e castigada pelo tempo. Não vale o peso em, bem, nada.}
+{27400}{}{Sucata}
+{27401}{}{Um monte de madeira com uns pregos enferrujados e inúteis cravados bem fundo.}
+{27500}{}{Caixas}
+{27501}{}{Um monte de caixas de papelão velhas. Você não acredita que sobreviveram por tanto tempo.}
+{27600}{}{Caixas}
+{27601}{}{Um monte de caixas de papelão velhas.}
+{27700}{}{Sucata}
+{27701}{}{Uma tralha que talvez tenha sido um colchão antes de o ambiente acabar com ela.}
+{27800}{}{Pedras}
+{27900}{}{Pedras}
+{28000}{}{Pedras}
+{28100}{}{Entulho}
+{28101}{}{Um montinho de pedras e escombros. Cuidado onde pisa!}
+{28200}{}{Pia}
+{28201}{}{Uma pia de porcelana que perdeu há muito tempo a capacidade de funcionar.}
+{28300}{}{Pia}
+{28301}{}{Uma pia de porcelana quebrada. Há uma poça de água marrom na bacia, com um rato morto boiando.}
+{28400}{}{Pia}
+{28401}{}{Esta pia não funciona. Dá para ver pela grande rachadura no meio.}
+{28500}{}{Pia}
+{28501}{}{Uma pia de porcelana quebrada. Há uma poça de água marrom na bacia, com um rato morto boiando.}
+{28600}{}{Placa de Pare}
+{28601}{}{Uma placa vermelha com a palavra STOP em letras grandes de forma.}
+{28700}{}{Placa de Pare}
+{28701}{}{Uma placa vermelha com a palavra STOP em letras grandes de forma. O grande furo de bala foi feito depois da fabricação.}
+{28800}{}{Semáforo}
+{28801}{}{Um antigo aparelho de controle do tráfego de automóveis.}
+{28900}{}{Semáforo}
+{28901}{}{Um antigo aparelho de controle do tráfego de automóveis.}
+{29000}{}{Semáforo}
+{29001}{}{Um antigo aparelho de controle do tráfego de automóveis.}
+{29100}{}{Poste de Rua}
+{29101}{}{Este poste ilumina depois que anoitece, ou em áreas escuras.}
+{29200}{}{Poste de Rua}
+{29201}{}{Este poste ilumina depois que anoitece, ou em áreas escuras.}
+{29300}{}{Poste de Rua}
+{29301}{}{Este poste ilumina depois que anoitece, ou em áreas escuras.}
+{29400}{}{Poste de Rua}
+{29401}{}{Este poste ilumina depois que anoitece, ou em áreas escuras.}
+{29500}{}{Poste de Rua}
+{29501}{}{Este poste poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
+{29600}{}{Poste de Rua}
+{29601}{}{Este poste poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
+{29700}{}{Poste de Rua}
+{29701}{}{Este poste poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
+{29800}{}{Placa}
+{29801}{}{Esta placa deveria indicar em que rua você está, mas as letras desbotaram até sumir.}
+{29900}{}{Placa}
+{29901}{}{Esta placa deveria indicar em que rua você está, mas as letras desbotaram até sumir.}
+{30000}{}{Mesa}
+{30001}{}{Uma mesa de madeira, em estado de razoável para mais ou menos.}
+{30100}{}{Mesa}
+{30101}{}{Uma mesa de madeira, em estado de razoável para mais ou menos.}
+{30200}{}{Mesa}
+{30201}{}{Uma mesa de madeira, em estado de mais ou menos para ruim.}
+{30300}{}{Mesa}
+{30301}{}{Uma mesa de madeira com tampo de plástico, quebrada há um bom tempo.}
+{30400}{}{Mesa}
+{30401}{}{Uma mesa de madeira, pintada de verde-vômito, sem conserto.}
+{30500}{}{Mesa}
+{30501}{}{Parece uma velha mesinha de centro, baixinha para os mutantes bem baixos.}
+{30600}{}{Mesa}
+{30601}{}{Parece uma velha mesinha de centro, baixinha para os mutantes bem baixos.}
+{30700}{}{Vaso Sanitário}
+{30701}{}{As bordas afiadas em volta do assento fazem disto um lugar muito desconfortável para sentar.}
+{30800}{}{Vaso Sanitário}
+{30801}{}{Este vaso sanitário está quebrado.}
+{30900}{}{Vaso Sanitário}
+{30901}{}{Eca! Quem usou por último não deu descarga!}
+{31000}{}{Vaso Sanitário}
+{31001}{}{Este vaso sanitário está quebrado e, se você for mulher, definitivamente não dá para usar.}
+{31100}{}{Lixo}
+{31101}{}{Uns canos arrebentados meio enterrados na terra. Nada importante para ver aqui. Circulando.}
+{31200}{}{Lixo}
+{31201}{}{Uns cacos de vidro e outras peças de sucata arruinadas.}
+{31300}{}{Lixo}
+{31301}{}{Uns cacos de vidro e outras peças de sucata arruinadas.}
+{31400}{}{Lixo}
+{31401}{}{Um cano partido ao meio. Parece que enferrujou até desabar sob o próprio peso.}
+{31500}{}{Lata de Lixo}
+{31501}{}{Uma lata de lixo. Dá para ler a duras penas o rótulo: Mantenha as ruas da sua cidade limpas!}
+{31600}{}{Árvore}
+{31601}{}{É uma árvore morta.}
+{31700}{}{Árvore}
+{31701}{}{Um toco. Nada empolgante. Na verdade, talvez seja a coisa menos empolgante que você já viu na vida.}
+{31800}{}{Árvore}
+{31801}{}{É uma árvore morta.}
+{31900}{}{Árvore}
+{32000}{}{Árvore}
+{32100}{}{Árvore}
+{32200}{}{Caminhão}
+{32300}{}{Caminhão}
+{32301}{}{Os restos arruinados de um caminhão a diesel. Este pedaço de metal nunca mais vai se mexer.}
+{32400}{}{Caminhão}
+{32401}{}{Este caminhão a diesel não tem salvação. Nenhuma mesmo.}
+{32500}{}{Banheira}
+{32501}{}{Esta banheira está quebrada e rachada.}
+{32600}{}{Banheira}
+{32601}{}{Olhando de perto, você percebe que, afinal, não vai tomar banho nesta banheira.}
+{32700}{}{Mictório}
+{32701}{}{É só um mictório.}
+{32800}{}{Mictório}
+{32801}{}{É só um mictório.}
+{32900}{}{Mictório}
+{32901}{}{É só um mictório. Nada de especial.}
+{33000}{}{Mictório}
+{33001}{}{É só um mictório. Nada de especial.}
+{33100}{}{Tanque de Água}
+{33101}{}{Um grande tanque que guarda líquidos. Neste caso, você acha que foi feito para guardar água.}
+{33200}{}{Porta}
+{33201}{}{Uma porta de madeira. Nada muito interessante nela.}
+{33300}{}{Porta}
+{33301}{}{Uma porta de madeira. Serve de entrada e saída deste prédio.}
+{33400}{}{Luminária de Parede}
+{33401}{}{Esta luminária parece estar funcionando bem.}
+{33500}{}{Luminária de Parede}
+{33501}{}{Uma luminária quebrada. Não surpreende que não funcione.}
+{33600}{}{Luminária de Parede}
+{33601}{}{Esta luminária parece estar funcionando bem.}
+{33700}{}{Luminária de Parede}
+{33701}{}{Uma luminária quebrada. Não surpreende que não funcione.}
+{33800}{}{Luminária de Parede}
+{33801}{}{Esta luminária parece estar funcionando bem.}
+{33900}{}{Luminária de Parede}
+{33901}{}{Uma luminária quebrada. Não surpreende que não funcione.}
+{34000}{}{Luminária de Parede}
+{34001}{}{Esta luminária parece estar funcionando bem.}
+{34100}{}{Luminária de Parede}
+{34101}{}{Uma luminária quebrada. Não surpreende que não funcione.}
+{34200}{}{Placa de Preferência}
+{34201}{}{Era uma placa para controlar o fluxo do tráfego.}
+{34300}{}{Placa de Preferência}
+{34301}{}{A placa está desbotada, mas dá para ler a palavra YIELD.}
+{34400}{}{Hex de Bloqueio Auto Invisível}
+{34401}{}{Se você está vendo isto, a culpa é do designer técnico.}
+{34500}{}{Piso}
+{34600}{}{Porta}
+{34601}{}{Uma porta de madeira ornamentada. Obviamente é um trabalho refinado.}
+{34700}{}{Banco de Igreja}
+{34701}{}{Este assento se apoia em grandes blocos de concreto. Não é importante, mas foi você quem foi olhar.}
+{34800}{}{Escadaria}
+{34801}{}{Esta escadaria leva para cima.}
+{34900}{}{Escadaria}
+{34901}{}{Esta escadaria leva para cima.}
+{35000}{}{Escadaria}
+{35001}{}{Esta escadaria leva para cima.}
+{35100}{}{Escadaria}
+{35101}{}{Esta escadaria leva para cima.}
+{35200}{}{Escadaria}
+{35201}{}{Esta escadaria leva para cima.}
+{35300}{}{Escadaria}
+{35301}{}{Esta escadaria leva para cima.}
+{35400}{}{Escadaria}
+{35401}{}{Esta escadaria leva para cima.}
+{35500}{}{Escadaria}
+{35501}{}{Esta escadaria leva para cima.}
+{35600}{}{Escadaria}
+{35601}{}{Esta escadaria leva para baixo.}
+{35700}{}{Parede}
+{35701}{}{Você olha para o lado de fora da Catedral.}
+{35800}{}{Parede}
+{35801}{}{Você olha para o lado de fora da Catedral.}
+{35900}{}{Parede}
+{35901}{}{Você olha para o lado de fora da Catedral.}
+{36000}{}{Parede}
+{36001}{}{Você olha para o lado de fora da Catedral.}
+{36100}{}{Cortina}
+{36101}{}{Esta cortina parece feita por meios primitivos, mas é bem funcional.}
+{36200}{}{Cortina}
+{36201}{}{Esta cortina parece feita por meios primitivos, mas é bem funcional.}
+{36300}{}{Tigela}
+{36301}{}{Uma tigela de madeira finamente trabalhada. Parece feita para triturar e separar grãos.}
+{36400}{}{Tigela}
+{36401}{}{Uma tigela de madeira finamente trabalhada.}
+{36500}{}{Pote}
+{36501}{}{Um pote finamente trabalhado.}
+{36600}{}{Planta}
+{36601}{}{Para você, parece um repolho mutante. Está se dando muito bem no clima quente.}
+{36700}{}{Planta}
+{36701}{}{Para você, parece um repolho mutante. Está se dando muito bem no clima quente.}
+{36800}{}{Carroça}
+{36801}{}{Uma carroça agrícola tosca, mas eficiente.}
+{36900}{}{Planta}
+{36901}{}{Um pé de milho mutante. Parece prosperar nestas condições.}
+{37000}{}{Planta}
+{37001}{}{Um pé de milho mutante. Parece prosperar nestas condições.}
+{37100}{}{Planta}
+{37101}{}{Um pé de milho mutante. Parece prosperar nestas condições.}
+{37200}{}{Pote}
+{37201}{}{Um pote de barro finamente trabalhado.}
+{37300}{}{Rastelo}
+{37301}{}{Este rastelo é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{37400}{}{Rastelo}
+{37401}{}{Este rastelo é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{37500}{}{Rastelo}
+{37501}{}{Este rastelo é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{37600}{}{Tapete}
+{37601}{}{Um tapete simples. O tecelão era claramente muito talentoso.}
+{37700}{}{Tapete}
+{37701}{}{Um tapete simples. O tecelão era claramente muito talentoso.}
+{37800}{}{Tapete}
+{37801}{}{Um tapete simples. O tecelão era claramente muito talentoso.}
+{37900}{}{Pá}
+{37901}{}{Esta pá é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{38000}{}{Pá}
+{38001}{}{Esta pá é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{38100}{}{Pá}
+{38101}{}{Esta pá é propriedade dos donos. Você nem consegue imaginar para que serve.}
+{38200}{}{Vaso}
+{38201}{}{Um lindo vaso de barro.}
+{38300}{}{Poço}
+{38301}{}{Por mais que tente, você não consegue pensar num jeito de levar este poço para o Refúgio.}
+{38400}{}{Mastro}
+{38401}{}{Este mastro ajuda a sustentar a iurta.}
+{38500}{}{Mastro}
+{38501}{}{Este mastro ajuda a sustentar a iurta.}
+{38600}{}{Mastro}
+{38601}{}{Este mastro ajuda a sustentar a iurta.}
+{38700}{}{Mastro}
+{38701}{}{Este mastro ajuda a sustentar a iurta.}
+{38800}{}{Mastro}
+{38801}{}{Este mastro ajuda a sustentar a iurta.}
+{38900}{}{Mastro}
+{38901}{}{Este mastro ajuda a sustentar a iurta.}
+{39000}{}{Porta do Refúgio}
+{39001}{}{Esta porta de Refúgio agora é só um pesado pedaço de sucata.}
+{39100}{}{Parede}
+{39101}{}{O mecanismo que abre e fecha a pesada porta do Refúgio foi danificado sem conserto.}
+{39200}{}{Escora}
+{39201}{}{Esta escora ajuda a sustentar a muralha de defesa.}
+{39300}{}{Escora}
+{39301}{}{Esta escora ajuda a sustentar a muralha de defesa.}
+{39400}{}{Escora}
+{39401}{}{Esta escora ajuda a sustentar a muralha de defesa.}
+{39500}{}{Escora}
+{39501}{}{Esta escora ajuda a sustentar a muralha de defesa.}
+{39600}{}{Barril de Metal}
+{39601}{}{Um barril de metal enferrujado. Está vazio.}
+{39700}{}{Barril de Metal}
+{39701}{}{Pelo som oco, este barril provavelmente está vazio.}
+{39800}{}{Barris de Metal}
+{39801}{}{Pelo som oco, estes barris provavelmente estão vazios.}
+{39900}{}{Barris de Metal}
+{39901}{}{Pelo som oco, estes barris provavelmente estão vazios.}
+{40000}{}{Cúpula}
+{40001}{}{Você acha uma etiqueta pequena que diz: "Propriedade da Área 51. Devolver se encontrado."}
+{40100}{}{Caixote}
+{40101}{}{Um caixote de madeira. Não parece em tão mau estado.}
+{40200}{}{Caixote}
+{40201}{}{Um caixote de madeira simples. Em condição bastante boa.}
+{40300}{}{Caixote}
+{40301}{}{Este caixote de madeira simples desabou sob o próprio peso.}
+{40400}{}{Mesa}
+{40401}{}{Uma mesa simples com um computador.}
+{40500}{}{Mesa}
+{40501}{}{Uma mesa simples com um computador.}
+{40600}{}{Porta}
+{40601}{}{Uma porta de madeira, em estado razoável.}
+{40700}{}{Desabamento}
+{40701}{}{Uma enorme quantidade de rocha, bem mais do que alguém conseguiria remover com facilidade.}
+{40800}{}{Carro}
+{40801}{}{Este carro submerso não tem conserto.}
+{40900}{}{Carro}
+{40901}{}{Este carro está meio molhado e não tem conserto.}
+{41000}{}{Carro}
+{41001}{}{Este carro foi mal estacionado. Infelizmente, não tem conserto.}
+{41100}{}{Sucata}
+{41101}{}{Esta tralha foi arruinada pela água contaminada do mar.}
+{41200}{}{Sucata}
+{41201}{}{Esta tralha quase foi levada pela água.}
+{41300}{}{Sucata}
+{41301}{}{Uma seleta coleção de tralha inútil.}
+{41400}{}{Canos}
+{41401}{}{Estes canos levavam combustível de um tanque subterrâneo até a garagem. Não são usados há muito tempo.}
+{41500}{}{Cano}
+{41501}{}{Estes canos levavam combustível de um tanque subterrâneo até a garagem. Não são usados há muito tempo.}
+{41600}{}{Canos}
+{41601}{}{Estes canos levavam combustível de um tanque subterrâneo até a garagem. Não são usados há muito tempo.}
+{41700}{}{Poço do Elevador}
+{41701}{}{Parte de um sistema de elevador.}
+{41800}{}{Poço do Elevador}
+{41801}{}{Um poço de elevador que desce fundo no chão. Está danificado.}
+{41900}{}{Elevador}
+{41901}{}{Um elevador. Use-o para subir e descer entre os níveis.}
+{42000}{}{Poço do Elevador}
+{42001}{}{Um poço de elevador que desce fundo no chão. Está danificado.}
+{42100}{}{Porta do Elevador}
+{42101}{}{Esta porta dá para a cabine do elevador. Para usar o elevador, primeiro é preciso abrir esta porta.}
+{42200}{}{Cano}
+{42201}{}{Um cano de metal. Mais detalhes não importam.}
+{42300}{}{Terra}
+{42400}{}{Caixa}
+{42500}{}{Caixa}
+{42600}{}{Caixa}
+{42700}{}{Caixa}
+{42800}{}{Pedras}
+{42801}{}{Um monte de pedras. Nada interessante.}
+{42900}{}{Pedras}
+{42901}{}{Um monte de pedras. Nada interessante.}
+{43000}{}{Pedras}
+{43001}{}{Um pequeno monte de pedras. Nem um pouco interessante para você.}
+{43100}{}{Pedras}
+{43101}{}{Um montinho minúsculo de pedras.}
+{43200}{}{Pedras}
+{43201}{}{Um montinho minúsculo de pedras.}
+{43300}{}{Pedras}
+{43301}{}{Um montinho minúsculo de pedras.}
+{43400}{}{Pedras}
+{43401}{}{Um montinho minúsculo de pedras.}
+{43500}{}{Pedras}
+{43501}{}{Um montinho minúsculo de pedras.}
+{43600}{}{Porta do Refúgio}
+{43601}{}{Esta porta de Refúgio é muito parecida com a do Refúgio 13. O mecanismo da porta foi desativado.}
+{43700}{}{Porta}
+{43701}{}{Uma porta de madeira finamente construída, reforçada com ornamentadas escoras de metal de desenho quase hipnótico.}
+{43800}{}{Porta}
+{43801}{}{Uma porta de madeira finamente construída, reforçada com ornamentadas escoras de metal de desenho quase hipnótico.}
+{43900}{}{Tanques}
+{43901}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44000}{}{Tanques}
+{44001}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44100}{}{Tanques}
+{44101}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44200}{}{Tanques}
+{44201}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44300}{}{Tanques}
+{44301}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44400}{}{Tanques}
+{44401}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44500}{}{Tanques}
+{44501}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44600}{}{Tanques}
+{44601}{}{Algum tipo de complexo. Você não tem certeza, mas vê grandes tanques de uma gosma esverdeada que parece vagamente importante.}
+{44700}{}{Parede}
+{44800}{}{Porta}
+{44801}{}{Uma porta de segurança. Parece fortemente blindada.}
+{44900}{}{Ogiva Nuclear}
+{45000}{}{Poço}
+{45001}{}{Por mais que tente, você não consegue pensar num jeito de levar este poço para o Refúgio.}
+{45100}{}{Mesa de Dados}
+{45101}{}{Uma mesa de jogos de azar.}
+{45200}{}{Mesa de Dados}
+{45201}{}{Uma mesa de jogos de azar.}
+{45300}{}{Mesa de Dados}
+{45301}{}{Uma mesa de jogos de azar.}
+{45400}{}{Mesa de Dados}
+{45401}{}{Uma mesa de jogos de azar.}
+{45500}{}{Mesa de Dados}
+{45501}{}{Uma mesa de jogos de azar.}
+{45600}{}{Mesa de Dados}
+{45601}{}{Uma mesa de jogos de azar.}
+{45700}{}{Mesa de Dados}
+{45701}{}{Uma mesa de jogos de azar.}
+{45800}{}{Mesa de Dados}
+{45801}{}{Uma mesa de jogos de azar.}
+{45900}{}{Mesa de Dados}
+{45901}{}{Uma mesa de jogos de azar.}
+{46000}{}{Mesa de Dados}
+{46001}{}{Uma mesa de jogos de azar.}
+{46100}{}{Pedra}
+{46101}{}{Uma pedrinha, completamente desinteressante no contexto desta história.}
+{46200}{}{Pedra}
+{46300}{}{Pedra}
+{46400}{}{Pedra}
+{46500}{}{Caça-Níquel}
+{46501}{}{Uma máquina de jogos de azar.}
+{46600}{}{Caça-Níquel}
+{46601}{}{Uma máquina de jogos de azar.}
+{46700}{}{Vão de Porta}
+{46800}{}{Elevador}
+{46900}{}{Elevador}
+{47000}{}{Porta do Elevador}
+{47100}{}{Janela}
+{47101}{}{Em vez de vidro, esta janela usa papel encerado.}
+{47200}{}{Janela}
+{47201}{}{Em vez de vidro, esta janela usa papel encerado.}
+{47300}{}{Janela}
+{47301}{}{Em vez de vidro, esta janela usa papel encerado.}
+{47400}{}{Janela}
+{47401}{}{Em vez de vidro, esta janela usa papel encerado.}
+{47500}{}{Porta}
+{47501}{}{Esta grande porta de enrolar de metal foi travada por dentro.}
+{47600}{}{Porta}
+{47601}{}{Esta grande porta de enrolar de metal foi travada por dentro.}
+{47700}{}{Porta}
+{47701}{}{Esta grande porta de enrolar de metal foi travada por dentro. Está escrito: SOMENTE CARGA.}
+{47800}{}{Porta}
+{47801}{}{Esta grande porta de enrolar de metal foi travada por dentro.}
+{47900}{}{Porta}
+{47901}{}{Esta grande porta de enrolar de metal foi travada por dentro.}
+{48000}{}{Porta}
+{48001}{}{Esta grande porta de enrolar de metal foi travada por dentro. Está escrito: SOMENTE CARGA.}
+{48100}{}{Porta}
+{48101}{}{Esta porta é suspeitamente parecida com as de armazém.}
+{48200}{}{Porta}
+{48201}{}{Esta porta é suspeitamente parecida com as de armazém.}
+{48300}{}{Cata-vento}
+{48301}{}{Este cata-vento simples ajuda o povo de Shady Sands a estudar o tempo.}
+{48400}{}{Altar}
+{48401}{}{Um altar simples, de madeira pintada.}
+{48500}{}{Palanque}
+{48501}{}{Este palanque é normal, exceto pelo símbolo da Prole da Catedral entalhado na frente.}
+{48600}{}{Altar}
+{48700}{}{Monitor}
+{48701}{}{Um grande monitor, só preto e branco. A recepção está bem boa para um lugar fechado e sem antena.}
+{48800}{}{Monitor}
+{48801}{}{Um grande monitor, só preto e branco. A figura de manto recita dogmas religiosos num ritmo febril.}
+{48900}{}{Campo de Força}
+{48901}{}{Um poderoso campo de energia.}
+{49000}{}{Campo de Força}
+{49001}{}{Um poderoso campo de energia.}
+{49100}{}{Campo de Força}
+{49101}{}{Um poderoso campo de energia.}
+{49200}{}{Campo de Força}
+{49201}{}{Um poderoso campo de energia.}
+{49300}{}{Mesa}
+{49301}{}{Uma mesa de madeira bem comum.}
+{49400}{}{Mesa}
+{49401}{}{Uma mesa de madeira bem comum.}
+{49500}{}{Mesa}
+{49501}{}{Uma mesa de madeira bem comum.}
+{49600}{}{Mesa}
+{49601}{}{Uma mesa de madeira bem comum.}
+{49700}{}{Mesa}
+{49701}{}{Uma mesa de madeira bem comum.}
+{49800}{}{Mesa}
+{49801}{}{Uma mesa de madeira bem comum.}
+{49900}{}{Prateleira}
+{50000}{}{Prateleira}
+{50100}{}{Prateleira}
+{50200}{}{Prateleira}
+{50300}{}{Prateleira}
+{50400}{}{Prateleira}
+{50500}{}{Altar}
+{50501}{}{Um altar simples, de madeira pintada.}
+{50600}{}{Altar}
+{50601}{}{Um altar simples, de madeira pintada.}
+{50700}{}{Altar}
+{50701}{}{Um altar simples, de madeira pintada.}
+{50800}{}{Altar}
+{50801}{}{Um altar simples, de madeira pintada.}
+{50900}{}{Entulho}
+{50901}{}{Um trecho do teto desabou e formou este monte de entulho. Sua corda leva de volta à superfície.}
+{51000}{}{Estante de Livros}
+{51100}{}{Estante de Livros}
+{51200}{}{Estante de Livros}
+{51300}{}{Estante de Livros}
+{51400}{}{Estante de Livros}
+{51500}{}{Estante de Livros}
+{51600}{}{Mesa}
+{51601}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{51700}{}{Mesa}
+{51701}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{51800}{}{Mesa}
+{51801}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{51900}{}{Mesa}
+{51901}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{52000}{}{Mesa}
+{52001}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{52100}{}{Mesa}
+{52101}{}{Esta mesa grande parece importante. Será que fazem reuniões aqui?}
+{52200}{}{Altar}
+{52201}{}{Um altar projetado e usado pela Irmandade do Aço. O símbolo deles aparece com todo o orgulho.}
+{52300}{}{Altar}
+{52301}{}{Um altar projetado e usado pela Irmandade do Aço. O símbolo deles aparece com todo o orgulho.}
+{52400}{}{Altar}
+{52401}{}{Um altar projetado e usado pela Irmandade do Aço. O símbolo deles aparece com todo o orgulho.}
+{52500}{}{Banco de Igreja}
+{52501}{}{Um banco bem-feito e de aparência muito desconfortável.}
+{52600}{}{Palanque}
+{52601}{}{Um belo palanque de madeira. Tem uma tela de teleprompter embutida, virada para quem fala.}
+{52700}{}{Carroça}
+{52701}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{52800}{}{Carroça}
+{52801}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{52900}{}{Carroça}
+{52901}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{53000}{}{Carroça}
+{53001}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{53100}{}{Carroça}
+{53101}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{53200}{}{Carroça}
+{53201}{}{Uma carroça de caravana feita com os restos destruídos de um automóvel antigo.}
+{53300}{}{Tatame}
+{53301}{}{Um tatame de treino.}
+{53400}{}{Tatame}
+{53401}{}{Um tatame de treino.}
+{53500}{}{Tatame}
+{53501}{}{Um tatame de treino.}
+{53600}{}{Tatame}
+{53601}{}{Um tatame de treino.}
+{53700}{}{Saco de Pancada}
+{53701}{}{Um saco de pancada StrongMan(tm).}
+{53800}{}{Simulador de Escada}
+{53801}{}{Uma máquina de exercício.}
+{53900}{}{Simulador de Escada}
+{54000}{}{Esteira}
+{54001}{}{Uma máquina de exercício.}
+{54100}{}{Esteira}
+{54101}{}{Uma máquina de exercício.}
+{54200}{}{Supino}
+{54201}{}{Uma máquina de exercício.}
+{54300}{}{Supino}
+{54301}{}{Uma máquina de exercício.}
+{54400}{}{Ponte}
+{54401}{}{Uma ponte de madeira feita às pressas permite atravessar o fosso de gosma verde brilhante.}
+{54500}{}{Ponte}
+{54501}{}{Uma ponte de madeira feita às pressas permite atravessar o fosso de gosma verde brilhante.}
+{54600}{}{Mesa de Roleta}
+{54601}{}{Uma mesa de jogos de azar.}
+{54700}{}{Mesa de Roleta}
+{54701}{}{Uma mesa de jogos de azar.}
+{54800}{}{Mesa de Roleta}
+{54801}{}{Uma mesa de jogos de azar.}
+{54900}{}{Mesa de Roleta}
+{54901}{}{Uma mesa de jogos de azar.}
+{55000}{}{Mesa de Roleta}
+{55001}{}{Uma mesa de jogos de azar.}
+{55100}{}{Barril}
+{55101}{}{Este barril de metal vazio tem o símbolo nuclear do trifólio pintado na lateral, em amarelo vivo.}
+{55200}{}{Barril}
+{55201}{}{Este barril contém uma gosma verde brilhante. O símbolo nuclear do trifólio dá uma pista do que a gosma pode ser.}
+{55300}{}{Computador}
+{55301}{}{Um computador de aparência bem moderna.}
+{55400}{}{Computador}
+{55401}{}{Um computador de aparência bem moderna.}
+{55500}{}{Tanque de Suspensão}
+{55501}{}{Algum tipo de aparelho médico ou experimental. Parece que comporta um corpo humano ou maior.}
+{55600}{}{Tanque de Suspensão Quebrado}
+{55601}{}{Um equipamento quebrado. Não tem conserto.}
+{55700}{}{Mainframe}
+{55701}{}{Um grande supercomputador. Provavelmente o computador de aparência mais veloz que você já viu.}
+{55800}{}{Plataforma de Apoio}
+{55801}{}{Esta plataforma sustenta o grande supercomputador sobre os tanques de refrigeração.}
+{55900}{}{Não usar}
+{56000}{}{Não usar}
+{56100}{}{Cama}
+{56101}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{56200}{}{Cama}
+{56201}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{56300}{}{Cama}
+{56301}{}{Um beliche de estilo militar. Parece muito desconfortável. Os lençóis estão tão esticados que dava para quicar uma moeda neles.}
+{56400}{}{Fio}
+{56401}{}{Parece algum tipo de cabo serial.}
+{56500}{}{Fio}
+{56501}{}{Parece algum tipo de cabo serial.}
+{56600}{}{Placa}
+{56601}{}{A placa diz BAR. Isso devia ser bem autoexplicativo.}
+{56700}{}{Viga}
+{56701}{}{Esta viga resistente está posicionada sobre o buraco da cratera.}
+{56800}{}{Viga}
+{56801}{}{Há uma corda bem presa à viga. Parece que agora dá para descer na cratera.}
+{56900}{}{Prateleiras}
+{56901}{}{Você vê umas prateleiras de metal muito vazias.}
+{57000}{}{Prateleiras}
+{57001}{}{Você vê umas prateleiras de metal muito vazias.}
+{57100}{}{Prateleiras}
+{57101}{}{Você vê umas prateleiras de metal muito vazias.}
+{57200}{}{Prateleiras}
+{57201}{}{Você vê umas prateleiras de metal muito vazias.}
+{57300}{}{Moita}
+{57301}{}{Algum tipo de mato do deserto. Sem importância para esta história.}
+{57400}{}{Moita}
+{57401}{}{Algum tipo de mato do deserto.}
+{57500}{}{Moita}
+{57501}{}{Algum tipo de mato do deserto.}
+{57600}{}{Chão}
+{57601}{}{Uma bela vista do Boneyard deste nível da torre. Dá para ter uma boa ideia de como você está alto no céu.}
+{57700}{}{Chão}
+{57701}{}{Uma bela vista do Boneyard deste nível da torre.}
+{57800}{}{Parede}
+{57801}{}{Uma boa vista do lado de fora da Catedral.}
+{57900}{}{Parede}
+{57901}{}{Uma boa vista do lado de fora da Catedral.}
+{58000}{}{Parede}
+{58001}{}{Uma boa vista do lado de fora da Catedral.}
+{58100}{}{Porta}
+{58101}{}{Uma porta que combina perfeitamente com uma cela.}
+{58200}{}{Placa}
+{58201}{}{A placa diz que esta loja se chama Darkwater's.}
+{58300}{}{Escada de Mão}
+{58301}{}{Esta escada de mão desce para a escuridão lá embaixo.}
+{58400}{}{Escada de Mão}
+{58401}{}{Esta escada de mão desce para a escuridão lá embaixo.}
+{58500}{}{Maquinário}
+{58501}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{58600}{}{Maquinário}
+{58601}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{58700}{}{Maquinário}
+{58701}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{58800}{}{Maquinário}
+{58801}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{58900}{}{Maquinário}
+{58901}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{59000}{}{Maquinário}
+{59001}{}{Parece uma velha prensa de impressão ou algum engenho de fabricação.}
+{59100}{}{Mesa}
+{59101}{}{Esta mesa de metal parece em bom estado. Tem um ralo no centro.}
+{59200}{}{Mesa}
+{59201}{}{Esta mesa de metal parece em bom estado. Tem um ralo no centro.}
+{59300}{}{Mesa}
+{59301}{}{A mesa de metal está coberta por algum tipo de biomassa.}
+{59400}{}{Mesa}
+{59401}{}{A mesa de metal está coberta por algum tipo de biomassa.}
+{59500}{}{Mesa}
+{59501}{}{A mesa de metal está coberta por algum tipo de biomassa.}
+{59600}{}{Quadro de Avisos}
+{59601}{}{Anúncios de emprego estão grampeados no quadro. Parece bem usado.}
+{59700}{}{Guarita}
+{59701}{}{Esta guarita tem mais de cem anos, mas ainda está em excelente estado.}
+{59800}{}{Placa}
+{59801}{}{A placa diz: Loja Geral.}
+{59900}{}{Placa}
+{59901}{}{A placa diz: Loja Geral.}
+{60000}{}{Placa}
+{60001}{}{A placa diz: Mercado}
+{60100}{}{Poço de Gosma}
+{60101}{}{Parece muito pouco saudável. Melhor vestir uma sunga blindada antes de dar um mergulho.}
+{60200}{}{Poço de Gosma}
+{60201}{}{Parece muito pouco saudável. Melhor vestir uma sunga blindada antes de dar um mergulho.}
+{60300}{}{Poço de Gosma}
+{60301}{}{Parece muito pouco saudável. Melhor vestir uma sunga blindada antes de dar um mergulho.}
+{60400}{}{Mesa}
+{60401}{}{Uma mesa de metal de boa aparência.}
+{60500}{}{Mesa}
+{60501}{}{Uma mesa de metal de boa aparência.}
+{60600}{}{Mesa}
+{60601}{}{Uma mesa de metal de boa aparência.}
+{60700}{}{Mesa}
+{60701}{}{Uma mesa de metal de boa aparência.}
+{60800}{}{Mesa}
+{60801}{}{Esta mesa de metal não foi bem tratada. A ferrugem está por todo lado.}
+{60900}{}{Mesa}
+{60901}{}{Uma mesa de metal de boa aparência, fora a ferrugem.}
+{61000}{}{Mesa}
+{61001}{}{Uma mesa de metal de boa aparência, fora a ferrugem.}
+{61100}{}{Mesa}
+{61101}{}{Uma mesa de metal de boa aparência, fora a ferrugem.}
+{61200}{}{Fogueira}
+{61201}{}{O fogo está aceso.}
+{61300}{}{Espelho}
+{61301}{}{Você fica um tempo se olhando.}
+{61400}{}{Espelho}
+{61401}{}{Você fica um tempo encarando sua imagem no espelho.}
+{61500}{}{Pia}
+{61501}{}{Uma pia funcionando perfeitamente. E ainda por cima limpa.}
+{61600}{}{Vaso Sanitário}
+{61601}{}{Este vaso sanitário está muito limpo. E funciona.}
+{61700}{}{Mictório}
+{61701}{}{Este mictório funciona.}
+{61800}{}{Vaso Sanitário}
+{61801}{}{Se você tivesse fetiche por vaso sanitário, este seria um belo vaso.}
+{61900}{}{Pia}
+{61901}{}{Esta pia está em perfeito estado.}
+{62000}{}{Mictório}
+{62001}{}{Este mictório está em perfeito estado.}
+{62100}{}{Chuveiro}
+{62101}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62200}{}{Chuveiro}
+{62201}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62300}{}{Chuveiro}
+{62301}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62400}{}{Chuveiro}
+{62401}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62500}{}{Chuveiro}
+{62501}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62600}{}{Chuveiro}
+{62601}{}{Um chuveiro de estilo militar. Não é para gente tímida.}
+{62700}{}{Cama}
+{62701}{}{Uma cama de aparência muito confortável.}
+{62800}{}{Cama}
+{62801}{}{Uma cama de aparência muito confortável.}
+{62900}{}{Cama}
+{62901}{}{Um beliche com reforço estrutural.}
+{63000}{}{Cama}
+{63001}{}{Um beliche com reforço estrutural.}
+{63100}{}{Cama}
+{63101}{}{Um beliche com reforço estrutural.}
+{63200}{}{Terminal}
+{63300}{}{Terminal}
+{63400}{}{Bandeira}
+{63401}{}{Esta bandeira é o símbolo da Prole da Catedral.}
+{63500}{}{Bandeira}
+{63501}{}{Esta bandeira é o símbolo da Prole da Catedral.}
+{63600}{}{Bandeira}
+{63601}{}{Esta bandeira é o símbolo da Prole da Catedral.}
+{63700}{}{Computador}
+{63701}{}{Um grande computador.}
+{63800}{}{Computador}
+{63801}{}{Um grande computador.}
+{63900}{}{Computador}
+{63901}{}{Um grande computador.}
+{64000}{}{Terminal}
+{64001}{}{O terminal de um grande computador.}
+{64100}{}{Cadáver}
+{64101}{}{Parece que esta pessoa morreu de forma muito dolorosa.}
+{64200}{}{Cadáver}
+{64201}{}{Parece que esta pessoa morreu de forma muito dolorosa.}
+{64300}{}{Cadáver}
+{64301}{}{Parece que esta pessoa morreu de forma muito dolorosa.}
+{64400}{}{Cadáver}
+{64401}{}{Parece que esta pessoa morreu de forma muito dolorosa.}
+{64500}{}{Porta}
+{64501}{}{Esta porta gradeada serve muito bem como porta de cela.}
+{64600}{}{Terminal}
+{64700}{}{Terminal}
+{64800}{}{Empilhadeira}
+{64801}{}{A empilhadeira não funciona.}
+{64900}{}{Empilhadeira}
+{64901}{}{A empilhadeira não funciona.}
+{65000}{}{Equipamento}
+{65100}{}{Mesa Médica}
+{65101}{}{Esta mesa está muito enferrujada. O ralo no centro está entupido.}
+{65200}{}{Mesa Médica}
+{65201}{}{Esta mesa está muito enferrujada.}
+{65300}{}{Portão}
+{65301}{}{Este portão tem uma barra que sobe e desce.}
+{65400}{}{Cano}
+{65500}{}{Cano}
+{65600}{}{Gerador de Energia}
+{65601}{}{Um gerador de energia Wattz ElectroBox. Bem comum como gerador reserva antes da guerra.}
+{65700}{}{Tanque}
+{65701}{}{Um grande tanque de água. Parece bem conservado, o que provavelmente é bom.}
+{65800}{}{Cabine de Polícia}
+{65801}{}{Uma cabine de polícia do Reino Unido, por volta de 1960.}
+{65900}{}{Mesa}
+{65901}{}{Uma mesa bem-feita. Artesanal, mas parece bem mais bonita que qualquer mesa que você já viu.}
+{66000}{}{Mesa}
+{66001}{}{Uma mesa bem-feita. Artesanal, mas parece bem mais bonita que qualquer mesa que você já viu.}
+{66100}{}{Mesa}
+{66101}{}{Uma mesa bem-feita. Artesanal, mas parece bem mais bonita que qualquer mesa que você já viu.}
+{66200}{}{Cadeira}
+{66201}{}{Uma cadeira de aparência muito boa.}
+{66300}{}{Cadeira}
+{66301}{}{Uma cadeira de aparência muito boa.}
+{66400}{}{Cadeira}
+{66401}{}{Uma cadeira de aparência muito boa.}
+{66500}{}{Cadeira}
+{66501}{}{Uma cadeira de aparência muito boa.}
+{66600}{}{Cadeira}
+{66601}{}{Uma cadeira de aparência muito boa.}
+{66700}{}{Cadeira}
+{66701}{}{Uma cadeira de aparência muito boa.}
+{66800}{}{Cadeira}
+{66801}{}{Uma cadeira de aparência muito boa.}
+{66900}{}{Cadeira}
+{66901}{}{Uma cadeira de aparência muito boa.}
+{67000}{}{Cadeira}
+{67001}{}{Uma cadeira de aparência muito boa.}
+{67100}{}{Cadeira}
+{67101}{}{Uma cadeira de aparência muito boa.}
+{67200}{}{Cadeira}
+{67201}{}{Uma cadeira de aparência muito boa.}
+{67300}{}{Cadeira}
+{67301}{}{Uma cadeira de aparência muito boa.}
+{67400}{}{Cadeira}
+{67401}{}{Uma cadeira de aparência muito boa.}
+{67500}{}{Cadeira}
+{67501}{}{Uma cadeira de aparência muito boa.}
+{67600}{}{Cadeira}
+{67601}{}{Uma cadeira de aparência muito boa.}
+{67700}{}{Cadeira}
+{67701}{}{Uma cadeira de aparência muito boa.}
+{67800}{}{Cama}
+{67801}{}{Uma cama de aparência muito boa.}
+{67900}{}{Cama}
+{67901}{}{Uma cama de aparência muito boa.}
+{68000}{}{Cama}
+{68001}{}{Uma cama de aparência muito boa.}
+{68100}{}{Cama}
+{68101}{}{Uma cama de aparência muito boa.}
+{68200}{}{Fogão}
+{68201}{}{Um fogão a lenha em funcionamento.}
+{68300}{}{Fogão}
+{68301}{}{Um fogão a lenha em funcionamento.}
+{68400}{}{Fogão}
+{68401}{}{Um fogão a lenha em funcionamento.}
+{68500}{}{Fogão}
+{68501}{}{Um fogão a lenha em funcionamento.}
+{68600}{}{Poste Quebrado}
+{68700}{}{Entrada Destruída}
+{68800}{}{Pedras}
+{68801}{}{Uma grande formação de rochas. Não foi algo natural.}
+{68900}{}{Pedras}
+{68901}{}{Uma grande formação de rochas. Não foi algo natural.}
+{69000}{}{Vaso Sanitário}
+{69001}{}{Um vaso tosco, mas eficiente. Jogaram umas folhas no buraco para controlar o cheiro.}
+{69100}{}{Montanha}
+{69101}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69200}{}{Montanha}
+{69201}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69300}{}{Montanha}
+{69301}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69400}{}{Montanha}
+{69401}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69500}{}{Montanha}
+{69501}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69600}{}{Montanha}
+{69601}{}{Estas paredes de montanha parecem muito inacessíveis.}
+{69700}{}{Gosma}
+{69701}{}{Você vê uma estranha gosma biológica nociva.}
+{69800}{}{Gosma}
+{69801}{}{Você vê uma estranha gosma biológica nociva.}
+{69900}{}{Gosma}
+{69901}{}{Você vê uma estranha gosma biológica nociva.}
+{70000}{}{Gosma}
+{70001}{}{Você vê uma estranha gosma biológica nociva.}
+{70100}{}{Gosma}
+{70101}{}{Você vê uma estranha gosma biológica nociva.}
+{70200}{}{Gosma}
+{70201}{}{Você vê uma estranha gosma biológica nociva.}
+{70300}{}{Gosma}
+{70301}{}{Você vê uma estranha gosma biológica nociva.}
+{70400}{}{Gosma}
+{70401}{}{Você vê uma estranha gosma biológica nociva.}
+{70500}{}{Gosma}
+{70501}{}{Você vê uma estranha gosma biológica nociva.}
+{70600}{}{Gosma}
+{70601}{}{Você vê uma estranha gosma biológica nociva.}
+{70700}{}{Gosma}
+{70701}{}{Você vê uma estranha gosma biológica nociva.}
+{70800}{}{Gosma}
+{70801}{}{Você vê uma estranha gosma biológica nociva.}
+{70900}{}{Gosma}
+{70901}{}{Você vê uma estranha gosma biológica nociva.}
+{71000}{}{Gosma}
+{71001}{}{Você vê uma estranha gosma biológica nociva.}
+{71100}{}{Gosma}
+{71101}{}{Você vê uma estranha gosma biológica nociva.}
+{71200}{}{Gosma}
+{71201}{}{Você vê uma estranha gosma biológica nociva.}
+{71300}{}{Gosma}
+{71301}{}{Você vê uma estranha gosma biológica nociva.}
+{71400}{}{Gosma}
+{71401}{}{Você vê uma estranha gosma biológica nociva.}
+{71500}{}{Gosma}
+{71501}{}{Você vê uma estranha gosma biológica nociva.}
+{71600}{}{Gosma}
+{71601}{}{Você vê uma estranha gosma biológica nociva.}
+{71700}{}{Gosma}
+{71701}{}{Você vê uma estranha gosma biológica nociva.}
+{71800}{}{Gosma}
+{71801}{}{Você vê uma estranha gosma biológica nociva.}
+{71900}{}{Gosma}
+{71901}{}{Você vê uma estranha gosma biológica nociva.}
+{72000}{}{Gosma}
+{72001}{}{Você vê uma estranha gosma biológica nociva.}
+{72100}{}{Gosma}
+{72101}{}{Você vê uma estranha gosma biológica nociva.}
+{72200}{}{Gosma}
+{72201}{}{Você vê uma estranha gosma biológica nociva.}
+{72300}{}{Gosma}
+{72301}{}{Você vê uma estranha gosma biológica nociva.}
+{72400}{}{Gosma}
+{72401}{}{Você vê uma estranha gosma biológica nociva.}
+{72500}{}{Gosma}
+{72501}{}{Você vê uma estranha gosma biológica nociva.}
+{72600}{}{Gosma}
+{72601}{}{Você vê uma estranha gosma biológica nociva.}
+{72700}{}{Gosma}
+{72701}{}{Você vê uma estranha gosma biológica nociva.}
+{72800}{}{Gosma}
+{72801}{}{Você vê uma estranha gosma biológica nociva.}
+{72900}{}{Gosma}
+{72901}{}{Você vê uma estranha gosma biológica nociva.}
+{73000}{}{Gosma}
+{73001}{}{Você vê uma estranha gosma biológica nociva.}
+{73100}{}{Gosma}
+{73101}{}{Você vê uma estranha gosma biológica nociva.}
+{73200}{}{Gosma}
+{73201}{}{Você vê uma estranha gosma biológica nociva.}
+{73300}{}{Gosma}
+{73301}{}{Você vê uma estranha gosma biológica nociva.}
+{73400}{}{Gosma}
+{73401}{}{Você vê uma estranha gosma biológica nociva.}
+{73500}{}{Gosma}
+{73501}{}{Você vê uma estranha gosma biológica nociva.}
+{73600}{}{Gosma}
+{73601}{}{Você vê uma estranha gosma biológica nociva.}
+{73700}{}{Gosma}
+{73701}{}{Você vê uma estranha gosma biológica nociva.}
+{73800}{}{Gosma}
+{73801}{}{Você vê uma estranha gosma biológica nociva.}
+{73900}{}{Gosma}
+{73901}{}{Você vê uma estranha gosma biológica nociva.}
+{74000}{}{Gosma}
+{74001}{}{Você vê uma estranha gosma biológica nociva.}
+{74100}{}{Gosma}
+{74101}{}{Você vê uma estranha gosma biológica nociva.}
+{74200}{}{Gosma}
+{74201}{}{Você vê uma estranha gosma biológica nociva.}
+{74300}{}{Gosma}
+{74301}{}{Você vê uma estranha gosma biológica nociva.}
+{74400}{}{Gosma}
+{74401}{}{Você vê uma estranha gosma biológica nociva.}
+{74500}{}{Gosma}
+{74501}{}{Você vê uma estranha gosma biológica nociva.}
+{74600}{}{Gosma}
+{74601}{}{Você vê uma estranha gosma biológica nociva.}
+{74700}{}{Gosma}
+{74701}{}{Você vê uma estranha gosma biológica nociva.}
+{74800}{}{Gosma}
+{74801}{}{Você vê uma estranha gosma biológica nociva.}
+{74900}{}{Computador}
+{74901}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75000}{}{Computador}
+{75001}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75100}{}{Computador}
+{75101}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75200}{}{Computador}
+{75201}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75300}{}{Computador}
+{75301}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75400}{}{Computador}
+{75401}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75500}{}{Computador}
+{75501}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75600}{}{Computador}
+{75601}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75700}{}{Computador}
+{75701}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75800}{}{Computador}
+{75801}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{75900}{}{Computador}
+{75901}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{76000}{}{Computador}
+{76001}{}{A quantidade de gosma neste computador dificulta muito o acesso.}
+{76100}{}{Monitores}
+{76101}{}{Não dá para ler nada no monitor por causa da gosma espirrada nas telas.}
+{76200}{}{Monitores}
+{76201}{}{Não dá para ler nada no monitor por causa da gosma espirrada nas telas.}
+{76300}{}{Monitores}
+{76301}{}{Não dá para ler nada no monitor por causa da gosma espirrada nas telas.}
+{76400}{}{Monitores}
+{76401}{}{Não dá para ler nada no monitor por causa da gosma espirrada nas telas.}
+{76500}{}{Piso}
+{76501}{}{Você juraria que tem algo se mexendo no chão.}
+{76600}{}{Pedestal}
+{76601}{}{O pedestal parece respirar devagar, para dentro e para fora.}
+{76700}{}{Piso}
+{76800}{}{Bomba}
+{76801}{}{Uma bomba nuclear. Parece muito perigosa só de ficar ali parada.}
+{76900}{}{Base de Apoio}
+{76901}{}{Esta base sustenta a bomba nuclear apoiada nela.}
+{77000}{}{Console de Computador}
+{77001}{}{Um computador de acesso nuclear. Parece muito seguro. Tem uma fenda para uma chave de formato estranho.}
+{77100}{}{Fios}
+{77101}{}{Estes fios ligam a bomba ao computador.}
+{77200}{}{Cadeira}
+{77201}{}{Não há nada de incomum nesta cadeira.}
+{77300}{}{Cadeira}
+{77301}{}{Não há nada de incomum nesta cadeira.}
+{77400}{}{Cadeira}
+{77401}{}{Não há nada de incomum nesta cadeira.}
+{77500}{}{Cadeira}
+{77501}{}{Não há nada de incomum nesta cadeira.}
+{77600}{}{Cadeira}
+{77601}{}{Não há nada de incomum nesta cadeira.}
+{77700}{}{Cadeira}
+{77701}{}{Não há nada de incomum nesta cadeira.}
+{77800}{}{Cadeira}
+{77801}{}{Não há nada de incomum nesta cadeira.}
+{77900}{}{Cadeira}
+{77901}{}{Não há nada de incomum nesta cadeira.}
+{78000}{}{Pilar}
+{78001}{}{Um pilar de sustentação.}
+{78100}{}{Pilar}
+{78101}{}{Um pilar de sustentação.}
+{78200}{}{Pilar}
+{78201}{}{Um pilar de sustentação.}
+{78300}{}{Pilar}
+{78301}{}{Um pilar de sustentação.}
+{78400}{}{Cama}
+{78401}{}{Esta cama está em péssimo estado.}
+{78500}{}{Cama}
+{78501}{}{Esta cama está em estado muito ruim.}
+{78600}{}{Cama}
+{78601}{}{Esta cama está em estado ruim.}
+{78700}{}{Cama}
+{78701}{}{Esta cama está em bastante mau estado.}
+{78800}{}{Monitores}
+{78801}{}{Estes monitores estão quebrados e não funcionam.}
+{78900}{}{Monitores}
+{78901}{}{Estes monitores estão quebrados e não funcionam.}
+{79000}{}{Monitores}
+{79001}{}{Estes monitores estão quebrados e não funcionam.}
+{79100}{}{Monitores}
+{79101}{}{Estes monitores estão quebrados e não funcionam.}
+{79200}{}{Duto de Ventilação}
+{79201}{}{Muito pouco ar fresco sai deste duto.}
+{79300}{}{Duto de Ventilação}
+{79301}{}{Quase nenhum ar fresco sai deste duto.}
+{79400}{}{Duto de Ventilação}
+{79401}{}{Nenhum ar fresco sai deste duto.}
+{79500}{}{Duto de Ventilação}
+{79501}{}{Só um tiquinho de ar fresco sai deste duto.}
+{79600}{}{Mesa}
+{79601}{}{Não há nada de incomum nesta mesa, a não ser que está quase destruída.}
+{79700}{}{Mesa}
+{79701}{}{Esta mesa foi muito danificada.}
+{79800}{}{Mesa}
+{79801}{}{Esta mesa está em estado muito ruim.}
+{79900}{}{Mesa}
+{79901}{}{Não há motivo para revistar esta mesa.}
+{80000}{}{Monitores}
+{80001}{}{As telas deste painel de monitores foram destruídas.}
+{80100}{}{Monitores}
+{80101}{}{As telas deste painel de monitores foram danificadas sem conserto.}
+{80200}{}{Monitor}
+{80201}{}{A tela do monitor está rachada e destruída.}
+{80300}{}{Monitor}
+{80301}{}{Este monitor não serve para nada com a tela quebrada.}
+{80400}{}{Computador}
+{80401}{}{Este computador está quebrado.}
+{80500}{}{Computador}
+{80501}{}{Este computador está quebrado.}
+{80600}{}{Computador}
+{80601}{}{Este computador está quebrado.}
+{80700}{}{Cadeira}
+{80701}{}{Esta cadeira está arruinada.}
+{80800}{}{Cadeira}
+{80801}{}{Esta cadeira está arruinada.}
+{80900}{}{Cadeira}
+{80901}{}{Esta cadeira está arruinada.}
+{81000}{}{Cadeira}
+{81001}{}{Esta cadeira está arruinada.}
+{81100}{}{Duto de Ventilação}
+{81101}{}{Este duto foi danificado sem conserto.}
+{81200}{}{Duto de Ventilação}
+{81201}{}{Este duto está muito danificado e não tem conserto.}
+{81300}{}{Duto de Ventilação}
+{81301}{}{Este duto não funciona de jeito nenhum.}
+{81400}{}{Computador}
+{81401}{}{Este computador parece funcionar por um fio.}
+{81500}{}{Computador}
+{81501}{}{Este computador parece funcionar por um fio.}
+{81600}{}{Monitor}
+{81601}{}{O monitor mal funciona.}
+{81700}{}{Monitor}
+{81701}{}{O monitor mal funciona.}
+{81800}{}{Computador}
+{81801}{}{O computador não funciona.}
+{81900}{}{Computador}
+{81901}{}{O computador não funciona.}
+{82000}{}{Monitor}
+{82001}{}{O monitor não funciona.}
+{82100}{}{Monitor}
+{82101}{}{O monitor não funciona.}
+{82200}{}{Vão de Porta}
+{82201}{}{Parece um vão de porta muito bonito. Segura muito bem uma porta.}
+{82300}{}{Monitores}
+{82301}{}{Os monitores estão em bom estado.}
+{82400}{}{Monitores}
+{82401}{}{Os monitores estão em bom estado.}
+{82500}{}{Parede}
+{82600}{}{Porta do Banco}
+{82601}{}{Uma porta de cofre de banco muito robusta. Parece muito segura.}
+{82700}{}{Luz}
+{82701}{}{Uma luz de segurança.}
+{82800}{}{Luz}
+{82801}{}{Uma luz de segurança.}
+{82900}{}{Pilar}
+{82901}{}{Este pilar é a peça de destaque da praça de Shady Sands. Conta histórias para lembrar o povo da esperança e da paz.}
+{83000}{}{Base de Robô}
+{83001}{}{Uma baia de recarga de robôs. Fora de serviço, os robôs se encaixam aqui para desligar e recarregar.}
+{83100}{}{Base de Robô}
+{83101}{}{Uma baia de recarga de robôs. Fora de serviço, os robôs se encaixam aqui para desligar e recarregar.}
+{83200}{}{Base de Robô}
+{83201}{}{Uma baia de recarga de robôs. Fora de serviço, os robôs se encaixam aqui para desligar e recarregar.}
+{83300}{}{Base de Robô}
+{83301}{}{Uma baia de recarga de robôs. Fora de serviço, os robôs se encaixam aqui para desligar e recarregar.}
+{83400}{}{Base de Robô}
+{83401}{}{Uma baia de recarga de robôs. Fora de serviço, os robôs se encaixam aqui para desligar e recarregar.}
+{83500}{}{Máquina}
+{83501}{}{Esta máquina tem algo a ver com as baias de serviço dos robôs. Não parece particularmente interessante.}
+{83600}{}{Máquina}
+{83601}{}{Esta máquina tem algo a ver com as baias de serviço dos robôs. Não parece muito interessante.}
+{83700}{}{Faixa}
+{83800}{}{Faixa}
+{83900}{}{Faixa}
+{84000}{}{Faixa}
+{84100}{}{Faixa}
+{84200}{}{Faixa}
+{84300}{}{Faixa}
+{84400}{}{Faixa}
+{84500}{}{Faixa}
+{84600}{}{Faixa}
+{84700}{}{Faixa}
+{84800}{}{Porta}
+{84801}{}{Uma porta de madeira bem normal.}
+{84900}{}{Porta}
+{84901}{}{Uma porta de madeira bem normal.}
+{85000}{}{Porta}
+{85001}{}{Uma porta de madeira bem normal.}
+{85100}{}{Placa}
+{85101}{}{Esta placa é da Friendly Lending Company.}
+{85200}{}{Emblema}
+{85201}{}{Este emblema é usado pelos Seguidores do Apocalipse.}
+{85300}{}{Mesa Médica}
+{85301}{}{Parece uma mesa de exame médico.}
+{85400}{}{Placa}
+{85401}{}{Maltese Falcon}
+{85401}{}{Um letreiro de neon do Maltese Falcon.}
+{85500}{}{Grafite}
+{85600}{}{Grafite}
+{85700}{}{Grafite}
+{85800}{}{Grafite}
+{85900}{}{Grafite}
+{86000}{}{Grafite}
+{86100}{}{Grafite}
+{86200}{}{Grafite}
+{86300}{}{Grafite}
+{86400}{}{Grafite}
+{86500}{}{Grafite}
+{86600}{}{Grafite}
+{86700}{}{Grafite}
+{86800}{}{Grafite}
+{86900}{}{Placa}
+{86901}{}{Diz: GUNS. Talvez vendam armas ali.}
+{87000}{}{Placa}
+{87001}{}{A placa diz: Polícia.}
+{87100}{}{Placa}
+{87101}{}{A placa dos Far Go Traders.}
+{87200}{}{Placa}
+{87201}{}{A placa diz: Gun Runners.}
+{87300}{}{Placa}
+{87301}{}{A placa da empresa comercial Crimson Caravan.}
+{87400}{}{Placa}
+{87401}{}{A placa diz: Hospital. Isso pode ser bom.}
+{87500}{}{Placa}
+{87501}{}{A placa do Crash House.}
+{87600}{}{Placa}
+{87601}{}{Esta placa improvável diz: Bob's Pre-Owned Car Mart.}
+{87700}{}{Placa}
+{87701}{}{A placa dos Water Merchants, uma empresa comercial do Hub.}
+{87800}{}{Casca de Ovo}
+{87801}{}{Pedaços de uma casca de ovo quebrada.}
+{87900}{}{Casca de Ovo}
+{87901}{}{Pedaços de uma casca de ovo quebrada.}
+{88000}{}{Casca de Ovo}
+{88001}{}{Pedaços de uma casca de ovo quebrada.}
+{88100}{}{Casca de Ovo}
+{88101}{}{Pedaços de uma casca de ovo quebrada.}
+{88200}{}{Casca de Ovo}
+{88201}{}{Pedaços de uma casca de ovo quebrada.}
+{88300}{}{Casca de Ovo}
+{88301}{}{Pedaços de uma casca de ovo quebrada.}
+{88400}{}{Casca de Ovo}
+{88401}{}{Pedaços de uma casca de ovo quebrada.}
+{88500}{}{Casca de Ovo}
+{88501}{}{Pedaços de uma casca de ovo quebrada.}
+{88600}{}{Poste de Luz}
+{88601}{}{Um poste de luz. Parece estar em bom funcionamento.}
+{88700}{}{Placa}
+{88701}{}{A placa diz: Motel.}
+{88800}{}{Cogumelos}
+{88801}{}{Este vaso de mesa foi enchido de esterco, e cogumelos crescem felizes nele.}
+{88900}{}{Cogumelos}
+{88901}{}{Este vaso de mesa foi enchido de esterco, e cogumelos crescem felizes nele.}
+{89000}{}{Esqueleto}
+{89100}{}{Placa}
+{89101}{}{A placa diz: Cadeia.}
+{89200}{}{Placa}
+{89201}{}{A placa do bar e hospício Skum Pitt.}
+{89300}{}{Placa}
+{89301}{}{Um anúncio de lâminas de barbear da marca Blades.}
+{89400}{}{Chuveiro}
+{89401}{}{Um boxe de chuveiro bem normal.}
+{89500}{}{Chuveiro}
+{89501}{}{Um boxe de chuveiro bem normal.}
+{89600}{}{Placa}
+{89601}{}{A placa da Friendly Lending Company.}
+{89700}{}{Placa}
+{89701}{}{A placa da Friendly Lending Company.}
+{89800}{}{Cartaz}
+{89801}{}{Um cartaz de um filme de terror dos tempos de antes da Guerra.}
+{89900}{}{Cartaz}
+{89901}{}{Um cartaz de um filme de terror dos tempos de antes da Guerra.}
+{90000}{}{Balcão}
+{90001}{}{Há uma urna sobre este balcão. Parece meio surrada, mas pode ser valiosa.}
+{90100}{}{Poço do Elevador}
+{90101}{}{O poço tem uma corda pendurada lá de cima.}
+{90200}{}{Poço do Elevador}
+{90201}{}{O poço tem uma corda pendurada na borda.}
+{90300}{}{Leito Médico}
+{90301}{}{Esta cama tem um visor embutido para acompanhar a evolução do paciente.}
+{90400}{}{Bomba de Água}
+{90401}{}{Uma máquina que bombeia água lá de baixo.}
+{90500}{}{Leito Médico}
+{90501}{}{Esta cama tem um visor embutido para acompanhar a evolução do paciente.}
+{90600}{}{Peças de Armadura Potente}
+{90601}{}{Peças de uma Armadura Potente.}
+{90700}{}{Luz}
+{90701}{}{Esta luz de segurança está pulsando num vermelho vivo.}
+{90800}{}{Luz}
+{90801}{}{Esta luz de segurança está pulsando num vermelho vivo.}

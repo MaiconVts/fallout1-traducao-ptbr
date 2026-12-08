@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/LYLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Lyle.",
+   "pt": "Você vê Lyle."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "So you're the water thief! You traitor!",
+   "pt": "Então foi você quem roubou a água! Que traição!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm so glad that the ordeal is over. Thank you.",
+   "pt": "Fico tão aliviado que essa provação acabou. Obrigado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hello, Lyle. How are you holding up?",
+   "pt": "Olá, Lyle. Como você está aguentando?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "We're doing all right here. But I hope that you find the water chip soon.\r\n Everybody's on edge and we don't have much time.",
+   "pt": "Estamos indo bem por aqui. Mas espero que você encontre o chip de água logo. Todo mundo está nervoso e não temos muito tempo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Wahnnnngh!",
+   "pt": "Wahnnnngh!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Not so good. Ever since I had one of my water rations stolen the other day,\r\n things have been going downhill. Everybody is getting scared and nobody knows\r\n what to do.",
+   "pt": "Nada bem. Desde que roubaram uma das minhas rações de água outro dia, as coisas só pioraram. Todo mundo está com medo e ninguém sabe o que fazer."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "That's too bad. I hope things get better.",
+   "pt": "Que pena. Espero que as coisas melhorem."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'll take a look and see what I can do.",
+   "pt": "Vou dar uma olhada e ver o que posso fazer."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yeah, I hope so too.",
+   "pt": "É, eu também espero."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thanks. I sure hope you can get to the bottom of this. And please hurry and\r\n find a new water chip. This craziness wouldn't have happened at all if we had\r\n a working chip!",
+   "pt": "Valeu. Espero mesmo que você consiga chegar ao fundo disso. E por favor, corra e encontre um chip de água novo. Essa loucura nem teria acontecido se tivéssemos um chip funcionando!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks for catching that thief. You're doing a good job. But please\r\n hurry and find the chip, or it won't matter!",
+   "pt": "Valeu por pegar aquele ladrão. Você está fazendo um bom trabalho. Mas, por favor, corra e encontre o chip, ou nada disso vai importar!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How could you betray us like this? Leave me alone!",
+   "pt": "Como você pôde nos trair assim? Me deixe em paz!"
+  }
+ ]
+}

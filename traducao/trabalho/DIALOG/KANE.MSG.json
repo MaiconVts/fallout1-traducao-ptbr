@@ -1,0 +1,2553 @@
+{
+ "arquivo": "DIALOG/KANE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Kane.",
+   "pt": "Você vê Kane."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What's the job and what's it pay?",
+   "pt": "Qual é o trabalho e quanto paga?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Work for this dump?  You've got to be joking.",
+   "pt": "Trabalhar para este lixão? Só pode ser piada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Damn straight, and it looks like I'm going to have to kick your ass, just because.",
+   "pt": "Pode apostar, e parece que vou ter que encher você de porrada, só por prazer."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, maybe later.",
+   "pt": "Desculpe, talvez mais tarde."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Tuk?",
+   "pt": "Tuk?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I guess the reports must have been wrong, beat it.  We don't hire skags.",
+   "pt": "Acho que os relatórios estavam errados, suma daqui. Não contratamos skags."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "It's not skag work. You'll need to do 'it' quick and clean.  The boss'll give you details, but it's\r\n more money than you'll make in a month working for the caravans, but only if you're good enough. We don't\r\n take kindly to failures, if you know what I mean.",
+   "pt": "Não é serviço de skag. Você vai precisar fazer 'aquilo' rápido e limpo. O chefe dá os detalhes, mas é mais dinheiro do que você ganharia num mês trabalhando para as caravanas, só que apenas se for bom o bastante. A gente não tolera fracassos, se é que você me entende."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Sounds good.",
+   "pt": "Parece bom."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I can't right now.  Let me get back to you.",
+   "pt": "Agora não posso. Deixe eu voltar a falar com você depois."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Who do I have to kill?",
+   "pt": "Quem eu tenho que matar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No thanks.  I don't need the money.",
+   "pt": "Não, valeu. Não preciso do dinheiro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm sure you're familiar with our sort of business, so let me just say it would be in your best\r\n interest to keep this to yourself.  Shall we?",
+   "pt": "Tenho certeza de que você conhece o nosso tipo de negócio, então vou só dizer que seria do seu interesse guardar isso para você. Vamos?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I hope for your sake that that was an attempt at humor.  Do not cross us, you will regret it.",
+   "pt": "Espero, pelo seu bem, que isso tenha sido uma tentativa de humor. Não nos desafie, você vai se arrepender."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure.  Now what does this 'work' involve?",
+   "pt": "Claro. E o que esse 'trabalho' envolve?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yeah, whatever, tough guy.",
+   "pt": "Sei, sei. Que medo de você."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I don't think you understood me. Let me clarify.  If you don't watch your manners, you will find yourself\r\n dead, tough guy.",
+   "pt": "Acho que você não me entendeu. Vou esclarecer. Se você não cuidar dos seus modos, vai acabar morto, valentão."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I don't think you understood me. Let me clarify. If you don't watch your manners, you will find yourself\r\n dead, tough gal.",
+   "pt": "Acho que você não me entendeu. Vou esclarecer. Se você não cuidar dos seus modos, vai acabar morta, valentona."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No, let me clarify--if you don't watch it, I'll be wearing your ass for a shoe.",
+   "pt": "Não, deixa eu esclarecer: se você não se cuidar, vou usar o seu traseiro como sapato."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Okay.  I get the picture.  Now what is it you want me to do?",
+   "pt": "Tá bom. Entendi o recado. Agora, o que você quer que eu faça?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll talk to you later. I've got to go.",
+   "pt": "Falo com você depois. Preciso ir."
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Oh, please do.  We'll be holding our breath.",
+   "pt": "Ah, por favor, faça isso. Vamos prender a respiração esperando."
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "But of course, good day.",
+   "pt": "Mas é claro, bom dia."
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "Don't need the money?  Surely you're jesting, but from what I've heard about you, you might enjoy the\r\n work I had in mind for you.",
+   "pt": "Não precisa do dinheiro? Certamente está brincando, mas pelo que ouvi falar de você, talvez goste do trabalho que tenho em mente."
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "Really?  I might be interested, lead on.",
+   "pt": "Sério? Pode ser que me interesse. Mostre o caminho."
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "I'll get back to you.",
+   "pt": "Volto a falar com você."
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "It's... Would you like to accompany me down stairs?  There are too many ears around.",
+   "pt": "É... Quer me acompanhar lá embaixo? Tem ouvidos demais por aqui."
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "Not interested.",
+   "pt": "Não tenho interesse."
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "Not right now, I'll get back to you.",
+   "pt": "Agora não, depois volto a falar com você."
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "Leave, I don't have the patience.",
+   "pt": "Vá embora, não tenho paciência."
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "Do you value your life?",
+   "pt": "Você dá valor à sua vida?"
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "You've had your chance, now beat it.",
+   "pt": "Você já teve a sua chance, agora some."
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Are you looking for trouble?",
+   "pt": "Está procurando encrenca?"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "You just don't learn do you?  You'll soon learn some respect.",
+   "pt": "Você simplesmente não aprende, não é? Logo vai aprender a respeitar."
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "I've heard of you.  They say you're one mean son of a bitch.  If you're\r\n looking for some work, I might be able to set you up with someone.  Are you interested?",
+   "pt": "Ouvi falar de você. Dizem que você é um filho da puta dos brabos. Se está procurando trabalho, talvez eu possa arranjar alguém para você. Tem interesse?"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "I've heard of you.  They say you're one mean bitch.  If you're\r\n looking for some work, I might be able to set you up with someone.  Are you interested?",
+   "pt": "Ouvi falar de você. Dizem que você é uma filha da puta das brabas. Se está procurando trabalho, talvez eu possa arranjar alguém para você. Tem interesse?"
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "I've heard of you.  You're the one that took out Killian in Junktown, nice going.  Gizmo must have\r\n paid you well for that one. What brings you to the Hub, looking for some work?",
+   "pt": "Ouvi falar de você. Foi você que acabou com o Killian em Junktown, belo trabalho. O Gizmo deve ter pago bem por essa. O que traz você ao Hub, está atrás de trabalho?"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "I've heard of you.  You're the one that took out Gizmo over in Junktown.  Killian must have paid you\r\n a good sum for that job.  Are you here for some work, maybe?",
+   "pt": "Ouvi falar de você. Foi você que acabou com o Gizmo lá em Junktown. O Killian deve ter pagado uma boa quantia por esse serviço. Veio atrás de trabalho, talvez?"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "I've heard of you.  You're the bitch that took out Killian and Gizmo.  Now that's the way to\r\n solve a problem... So, what brings you to the Maltese Falcon?  Looking for some work?",
+   "pt": "Ouvi falar de você. Você é a desgraçada que acabou com o Killian e o Gizmo. Essa, sim, é a forma de resolver um problema... Então, o que traz você ao Maltese Falcon? Procurando trabalho?"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "I've heard of you.  You're the bastard that took out Killian and Gizmo.  Now that's the way to\r\n solve a problem... So, what brings you to the Maltese Falcon?  Looking for some work?",
+   "pt": "Ouvi falar de você. Você é o desgraçado que acabou com o Killian e o Gizmo. Essa, sim, é a forma de resolver um problema... Então, o que traz você ao Maltese Falcon? Procurando trabalho?"
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "I've heard of you.  You're making quite a name for yourself. What brings you to the Hub?",
+   "pt": "Ouvi falar de você. Está fazendo um nome e tanto. O que traz você ao Hub?"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "I'm looking for a water chip.",
+   "pt": "Estou procurando um chip de água."
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "I need to talk to Decker.",
+   "pt": "Preciso falar com o Decker."
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Do you run this joint? ",
+   "pt": "Você manda neste lugar? "
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "I'm here to kick your ass.",
+   "pt": "Vim aqui para encher você de porrada."
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "I think I'm going to have to hurt you now.",
+   "pt": "Acho que agora vou ter que machucar você."
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "You won't have to worry about your health when I get through with you.",
+   "pt": "Você não vai precisar se preocupar com a sua saúde depois que eu acabar com você."
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "I'm cleansing the world of all that is evil!",
+   "pt": "Estou limpando o mundo de tudo que é mau!"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "I've got to go, bye.",
+   "pt": "Preciso ir, tchau."
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "That's it, bye.",
+   "pt": "É isso, tchau."
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Tuk?",
+   "pt": "Tuk?"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "Barooka!",
+   "pt": "Barooka!"
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "A water chip?  Never heard of it, we only sell drinks.  Go see Bob's Iguana Bits, if you're hungry.",
+   "pt": "Um chip de água? Nunca ouvi falar, a gente só vende bebidas. Vá ao Bob's Iguana Bits, se estiver com fome."
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "It's an electronic device that regulates the filtering system of a water purifier and monitors the\r\n output for any contamination.  Mine's broken and I'm looking for a replacement.",
+   "pt": "É um dispositivo eletrônico que regula o sistema de filtragem de um purificador de água e monitora a saída para detectar qualquer contaminação. O meu quebrou e estou procurando um substituto."
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "No, it's a small piece of machinery that runs a water purifier.",
+   "pt": "Não, é uma pequena peça de maquinário que faz funcionar um purificador de água."
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Another question for you... ",
+   "pt": "Mais uma pergunta... "
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Okay thanks. Bye.",
+   "pt": "Tá bom, valeu. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Do I look like a merchant? Stop wasting my time.",
+   "pt": "Eu pareço um comerciante? Pare de me fazer perder tempo."
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "You might want to check with the Water Merchants.  They're south of the Merchant Market.  You can't\r\n miss them.  They surround a big water tower.",
+   "pt": "É melhor procurar os Water Merchants. Ficam ao sul do Merchant Market. Não tem como errar. Eles cercam uma grande torre d'água."
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "You?  That's the funniest thing I've ever heard.",
+   "pt": "Você? Essa é a coisa mais engraçada que já ouvi."
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Things will look really funny to you when I get through rearranging your face!",
+   "pt": "Vai parecer muito engraçado para você quando eu acabar de rearranjar a sua cara!"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "We'll see who's laughing when the blood settles.",
+   "pt": "Vamos ver quem ri quando o sangue assentar."
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "You think you can take me? You may be a strong one, but that won't help you dodge a bullet.",
+   "pt": "Acha que consegue me vencer? Você pode ser forte, mas isso não vai ajudar a desviar de uma bala."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "You're right, I'm so sorry.  Please don't shoot me.",
+   "pt": "Você tem razão, sinto muito. Por favor, não atire em mim."
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "I see. You have to hide behind a gun do you?",
+   "pt": "Entendi. Você precisa se esconder atrás de uma arma, é?"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "You're pitiful. Maybe I should just put a bullet through your head right now and end your misery.\r\n What do you say, would you like a new hole through that brainless head of yours?",
+   "pt": "Você é patético. Talvez eu devesse enfiar uma bala na sua cabeça agora mesmo e acabar com o seu sofrimento. O que me diz, quer um buraco novo nessa cabeça oca?"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "I'm sorry.  I really didn't mean it. Please don't shoot me.",
+   "pt": "Sinto muito. Eu não falei sério. Por favor, não atire em mim."
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "You can only take me with a gun? Are you afraid I'll kick your ass without it?",
+   "pt": "Só consegue me vencer com uma arma? Está com medo de que eu acabe com você sem ela?"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "What?  Are ya afraid of a little girl like me, ya have to use a gun? ",
+   "pt": "O quê? Está com medo de uma garotinha como eu, que precisa usar arma? "
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "That's it!  If you think you know what pain and suffering is, wait until I get through with you. ",
+   "pt": "Chega! Se você acha que sabe o que é dor e sofrimento, espere até eu acabar com você. "
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Keep that mutt under control or it's dead. ",
+   "pt": "Controle esse vira-lata ou ele morre. "
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Keep you friend out of this. ",
+   "pt": "Mantenha o seu amigo fora disso. "
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Keep you buddies out of this or their dead. ",
+   "pt": "Mantenha os seus amigos fora disso ou eles morrem. "
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Back off boys, he's mine.",
+   "pt": "Para trás, rapazes, ele é meu."
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Back off boys, she's mine.",
+   "pt": "Para trás, rapazes, ela é minha."
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "You've disappointed me, I thought you where tougher than that.",
+   "pt": "Você me decepcionou, achei que tivesse mais fibra do que isso."
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "Hide?  I don't need to hide behind anything and I do NOT need a gun to deal with you. ",
+   "pt": "Me esconder? Não preciso me esconder atrás de nada e NÃO preciso de arma para lidar com você. "
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Keep that mutt under control or it's dead. ",
+   "pt": "Controle esse vira-lata ou ele morre. "
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Keep you friend out of this. ",
+   "pt": "Mantenha o seu amigo fora disso. "
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Keep you buddies out of this or their dead. ",
+   "pt": "Mantenha os seus amigos fora disso ou eles morrem. "
+  },
+  {
+   "i": 84,
+   "n": 185,
+   "som": "",
+   "en": "(over his shoulder) Back off boys, he's mine.",
+   "pt": "(por cima do ombro) Para trás, rapazes, ele é meu."
+  },
+  {
+   "i": 85,
+   "n": 186,
+   "som": "",
+   "en": "(over his shoulder) Back off boys, she's mine.",
+   "pt": "(por cima do ombro) Para trás, rapazes, ela é minha."
+  },
+  {
+   "i": 86,
+   "n": 187,
+   "som": "",
+   "en": "Tough words, little man.  Tell you what, I'll put my toys away and\r\n we'll see who's left standing.",
+   "pt": "Palavras duras, rapazinho. Quer saber? Vou guardar os meus brinquedos e a gente vê quem fica de pé."
+  },
+  {
+   "i": 87,
+   "n": 188,
+   "som": "",
+   "en": "Though words, little girl. Tell you what, I'll put my toys away and we'll see who's left standing.",
+   "pt": "Palavras duras, garotinha. Quer saber? Vou guardar os meus brinquedos e a gente vê quem fica de pé."
+  },
+  {
+   "i": 88,
+   "n": 189,
+   "som": "",
+   "en": "I'm sorry.  I really didn't mean it. Please don't hurt me.",
+   "pt": "Sinto muito. Eu não falei sério. Por favor, não me machuque."
+  },
+  {
+   "i": 89,
+   "n": 190,
+   "som": "",
+   "en": "Come and get it.",
+   "pt": "Venha pegar."
+  },
+  {
+   "i": 90,
+   "n": 191,
+   "som": "",
+   "en": "Okay, but I'd hate to make you cry.",
+   "pt": "Tudo bem, mas eu odiaria fazer você chorar."
+  },
+  {
+   "i": 91,
+   "n": 192,
+   "som": "",
+   "en": "No, thanks.  I don't have the time, bye.",
+   "pt": "Não, valeu. Não tenho tempo, tchau."
+  },
+  {
+   "i": 92,
+   "n": 193,
+   "som": "",
+   "en": "You'd be wise not to turn your back after what you've been saying.  You should be thankful that I am\r\n such a forgiving person... this time. Until we meet again.",
+   "pt": "Seria sensato não dar as costas depois do que você andou dizendo. Deveria agradecer por eu ser uma pessoa tão compreensiva... desta vez. Até a próxima."
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "I'm going to enjoy this. ",
+   "pt": "Vou gostar disto. "
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Just keep that mutt under control or it's dead.",
+   "pt": "Só mantenha esse vira-lata sob controle ou ele morre."
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "Just keep you friend out of this.",
+   "pt": "Só mantenha o seu amigo fora disso."
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "Just keep you buddies out of this or they're dead. ",
+   "pt": "Só mantenha os seus amigos fora disso ou eles morrem. "
+  },
+  {
+   "i": 97,
+   "n": 198,
+   "som": "",
+   "en": "(over his shoulder) Back off, boys. She's mine.",
+   "pt": "(por cima do ombro) Para trás, rapazes. Ela é minha."
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "(over his shoulder) Back off, boys. He's mine.",
+   "pt": "(por cima do ombro) Para trás, rapazes. Ele é meu."
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "Cleansing? That's quite nice of you, but 'evil' is very subjective. What or who you might consider to\r\n be evil could very well be the opposite to someone else.",
+   "pt": "Limpando? Isso é muito gentil da sua parte, mas 'mal' é algo muito subjetivo. O que ou quem você considera mau pode muito bem ser o oposto para outra pessoa."
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Yes I agree, but does that mean that we sit around and do nothing just because we aren't sure?",
+   "pt": "Concordo, mas isso quer dizer que a gente deve ficar sentado sem fazer nada só porque não tem certeza?"
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "That's ridiculous. What's evil is evil.  Anyone who says otherwise is just stupid.",
+   "pt": "Que ridículo. O que é mau é mau. Quem diz o contrário é simplesmente burro."
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "Whatever. I was just joking.",
+   "pt": "Tanto faz. Eu só estava brincando."
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "I certainly hope so.  We have enough problems in the world without having a blind fanatic running\r\n around killing everyone.",
+   "pt": "Espero mesmo que sim. Já temos problemas demais no mundo sem um fanático cego correndo por aí matando todo mundo."
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "A pity.  A blind fanatic is a dangerous person indeed.  I hope your stay here in the Hub is not long.\r\n We don't take kindly to murders that aren't auth... to murders of any sort.  Good day.",
+   "pt": "Que pena. Um fanático cego é de fato uma pessoa perigosa. Espero que a sua estadia aqui no Hub não seja longa. A gente não vê com bons olhos assassinatos que não são autor... assassinatos de qualquer tipo. Bom dia."
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Nice answer moron.  Who's in charge?",
+   "pt": "Bela resposta, imbecil. Quem está no comando?"
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Who does?",
+   "pt": "Quem?"
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Moron? Do you have any idea who you are talking to? For your sake I hope not. I don't 'run' the Maltese\r\n Falcon but I AM the one in charge. What do you want before I lose my temper.",
+   "pt": "Imbecil? Você faz ideia de com quem está falando? Pelo seu bem, espero que não. Eu não 'administro' o Maltese Falcon, mas SOU eu quem está no comando. O que você quer, antes que eu perca a paciência?"
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "I know who you are and trust me, you 'are' a moron.",
+   "pt": "Sei quem você é e acredite, você 'é' um imbecil."
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "Oh, I'm sorry.  Who runs this place?",
+   "pt": "Ah, desculpe. Quem administra este lugar?"
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "We'll see. Have 'nice' day.",
+   "pt": "Veremos. Tenha um 'bom' dia."
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "If you don't know, you shouldn't ask.  It can be bad for your health.",
+   "pt": "Se você não sabe, não deveria perguntar. Pode fazer mal à sua saúde."
+  },
+  {
+   "i": 113,
+   "n": 214,
+   "som": "",
+   "en": "In regards to what?",
+   "pt": "A respeito de quê?"
+  },
+  {
+   "i": 114,
+   "n": 215,
+   "som": "",
+   "en": "A job.",
+   "pt": "Um trabalho."
+  },
+  {
+   "i": 115,
+   "n": 216,
+   "som": "",
+   "en": "It's a secret.",
+   "pt": "É segredo."
+  },
+  {
+   "i": 116,
+   "n": 217,
+   "som": "",
+   "en": "That doesn't concern you.  Now show me to him.",
+   "pt": "Isso não é da sua conta. Agora me leve até ele."
+  },
+  {
+   "i": 117,
+   "n": 218,
+   "som": "",
+   "en": "Don't push your luck, buddy, or you'll meet Decker in a bag.  This way,\r\n and watch yourself.  I'll be watching.",
+   "pt": "Não abuse da sorte, amigo, ou vai conhecer o Decker dentro de um saco. Por aqui, e cuidado com o que faz. Estarei de olho."
+  },
+  {
+   "i": 118,
+   "n": 219,
+   "som": "",
+   "en": "Don't push your luck, lady, or you'll meet Decker in a bag. This way, and watch yourself. I'll be\r\n watching",
+   "pt": "Não abuse da sorte, dona, ou vai conhecer o Decker dentro de um saco. Por aqui, e cuidado com o que faz. Estarei de olho."
+  },
+  {
+   "i": 119,
+   "n": 220,
+   "som": "",
+   "en": "I think it 'does' concern me and I don't think I'll be showing you anything... that's if you're lucky.\r\n Now get lost.",
+   "pt": "Acho que 'é' da minha conta e acho que não vou levar você a lugar nenhum... isso se você tiver sorte. Agora suma."
+  },
+  {
+   "i": 120,
+   "n": 221,
+   "som": "",
+   "en": "Sorry, but anything you have to tell Decker can be told to me.  I'm his right hand man and there's\r\n nothing that goes on here that we both aren't fully aware of.",
+   "pt": "Desculpe, mas tudo o que você tiver para dizer ao Decker pode ser dito a mim. Sou o braço direito dele e nada acontece aqui que nós dois não saibamos por inteiro."
+  },
+  {
+   "i": 121,
+   "n": 222,
+   "som": "",
+   "en": "It's about a job.",
+   "pt": "É sobre um trabalho."
+  },
+  {
+   "i": 122,
+   "n": 223,
+   "som": "",
+   "en": "Sorry, I was sworn to secrecy.  I can only tell Decker.",
+   "pt": "Desculpe, jurei segredo. Só posso contar ao Decker."
+  },
+  {
+   "i": 123,
+   "n": 224,
+   "som": "",
+   "en": "Well, then you're not going to see him.",
+   "pt": "Bem, então você não vai vê-lo."
+  },
+  {
+   "i": 124,
+   "n": 225,
+   "som": "",
+   "en": "Who sent you?",
+   "pt": "Quem mandou você?"
+  },
+  {
+   "i": 125,
+   "n": 226,
+   "som": "",
+   "en": "Beth sent me.",
+   "pt": "A Beth me mandou."
+  },
+  {
+   "i": 126,
+   "n": 227,
+   "som": "",
+   "en": "Lorenzo sent me.",
+   "pt": "O Lorenzo me mandou."
+  },
+  {
+   "i": 127,
+   "n": 228,
+   "som": "",
+   "en": "Loxley sent me.",
+   "pt": "O Loxley me mandou."
+  },
+  {
+   "i": 128,
+   "n": 229,
+   "som": "",
+   "en": "The Sheriff sent me.",
+   "pt": "O Xerife me mandou."
+  },
+  {
+   "i": 129,
+   "n": 230,
+   "som": "",
+   "en": "No one.",
+   "pt": "Ninguém."
+  },
+  {
+   "i": 130,
+   "n": 231,
+   "som": "",
+   "en": "Beth who?",
+   "pt": "Beth quem?"
+  },
+  {
+   "i": 131,
+   "n": 232,
+   "som": "",
+   "en": "You know.",
+   "pt": "Você sabe."
+  },
+  {
+   "i": 132,
+   "n": 233,
+   "som": "",
+   "en": "She didn't say.  She runs the weapon shop.",
+   "pt": "Ela não disse. Ela cuida da loja de armas."
+  },
+  {
+   "i": 133,
+   "n": 234,
+   "som": "",
+   "en": "Get out of my face.  I don't have time for your games.",
+   "pt": "Saia da minha frente. Não tenho tempo para os seus joguinhos."
+  },
+  {
+   "i": 134,
+   "n": 235,
+   "som": "",
+   "en": "Then you'll see no one.",
+   "pt": "Então você não vai ver ninguém."
+  },
+  {
+   "i": 135,
+   "n": 236,
+   "som": "",
+   "en": "Tell our friendly Sheriff Greene that Decker's schedule is looking a bit busy and that he should try\r\n back in a few months.  I'm sorry, but I think you should leave... for good.",
+   "pt": "Diga ao nosso simpático Xerife Greene que a agenda do Decker está meio cheia e que ele deveria tentar de novo daqui a alguns meses. Sinto muito, mas acho que você deve ir embora... para sempre."
+  },
+  {
+   "i": 136,
+   "n": 237,
+   "som": "",
+   "en": "I don't think she sent you here.  Please leave.",
+   "pt": "Não acredito que ela tenha mandado você aqui. Por favor, vá embora."
+  },
+  {
+   "i": 137,
+   "n": 238,
+   "som": "",
+   "en": "Did he now?  Are they ready to come under our protection?  Are you one of them?",
+   "pt": "Mandou, é? Eles estão prontos para se colocar sob a nossa proteção? Você é um deles?"
+  },
+  {
+   "i": 138,
+   "n": 239,
+   "som": "",
+   "en": "I don't know what you're talking about.  He just mentioned that Decker might have some work for me.",
+   "pt": "Não sei do que você está falando. Ele só mencionou que o Decker talvez tivesse algum trabalho para mim."
+  },
+  {
+   "i": 139,
+   "n": 240,
+   "som": "",
+   "en": "Me? Work for those thieves, never.  I'd rather have to watch my back than my purse.",
+   "pt": "Eu? Trabalhar para aqueles ladrões, jamais. Prefiro vigiar as minhas costas a vigiar a minha carteira."
+  },
+  {
+   "i": 140,
+   "n": 241,
+   "som": "",
+   "en": "You protect us? NEVER!",
+   "pt": "Vocês nos protegem? JAMAIS!"
+  },
+  {
+   "i": 141,
+   "n": 242,
+   "som": "",
+   "en": "Look, buddy. I'm just looking for some good, clean, honest, work.",
+   "pt": "Olhe, amigo. Só estou procurando um trabalho bom, limpo e honesto."
+  },
+  {
+   "i": 142,
+   "n": 243,
+   "som": "",
+   "en": "Are you?  Well you came to the wrong place then, the Hub is anything but honest.  Go back to whatever\r\n hole you crawled out of.  You'll be happier there.",
+   "pt": "É mesmo? Então veio ao lugar errado, o Hub é tudo, menos honesto. Volte para o buraco de onde saiu. Você vai ser mais feliz lá."
+  },
+  {
+   "i": 143,
+   "n": 244,
+   "som": "",
+   "en": "I agree.  Well then, follow me and we'll see how useful you are to us.  Just keep in mind that it would\r\n be in your best interest to keep anything that is said to you to yourself.",
+   "pt": "Concordo. Bem, então me siga e veremos o quanto você nos é útil. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito."
+  },
+  {
+   "i": 144,
+   "n": 245,
+   "som": "",
+   "en": "That might be.  Are you a member of their 'Thieves Circle?'",
+   "pt": "Pode ser. Você é membro do 'Círculo dos Ladrões'?"
+  },
+  {
+   "i": 145,
+   "n": 246,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 146,
+   "n": 247,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 147,
+   "n": 248,
+   "som": "",
+   "en": "Well, I'm sorry, but we don't work with your little friends.  We barely tolerate their existence and\r\n we would never work with them.",
+   "pt": "Bem, sinto muito, mas a gente não trabalha com os seus amiguinhos. Mal toleramos a existência deles e jamais trabalharíamos com eles."
+  },
+  {
+   "i": 148,
+   "n": 249,
+   "som": "",
+   "en": "Well then.  You might be useful after all.  Just keep in mind that it would be in your best interest\r\n to keep anything that is said to you, to yourself",
+   "pt": "Bem, então. Talvez você possa ser útil, afinal. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito."
+  },
+  {
+   "i": 149,
+   "n": 250,
+   "som": "",
+   "en": "He might. What kind of work were you looking for?",
+   "pt": "Pode ser que sim. Que tipo de trabalho você procurava?"
+  },
+  {
+   "i": 150,
+   "n": 251,
+   "som": "",
+   "en": "Do you need another guard?",
+   "pt": "Vocês precisam de mais um guarda?"
+  },
+  {
+   "i": 151,
+   "n": 252,
+   "som": "",
+   "en": "Oh, nothing in particular.  I was just wondering.",
+   "pt": "Ah, nada em particular. Só fiquei pensando."
+  },
+  {
+   "i": 152,
+   "n": 253,
+   "som": "",
+   "en": "Anything.  If it pays well, I'll do it.",
+   "pt": "Qualquer um. Se pagar bem, eu faço."
+  },
+  {
+   "i": 153,
+   "n": 254,
+   "som": "",
+   "en": "Anything that won't get me in trouble with the law.",
+   "pt": "Qualquer coisa que não me meta em encrenca com a lei."
+  },
+  {
+   "i": 154,
+   "n": 255,
+   "som": "",
+   "en": "Why don't you try the merchants.  I hear they pay reasonably well.",
+   "pt": "Por que não tenta os comerciantes? Ouvi dizer que pagam razoavelmente bem."
+  },
+  {
+   "i": 155,
+   "n": 256,
+   "som": "",
+   "en": "No, I think we're fine.  Have a nice day.",
+   "pt": "Não, acho que estamos bem. Tenha um bom dia."
+  },
+  {
+   "i": 156,
+   "n": 257,
+   "som": "",
+   "en": "Now, that's what I like to hear.  I think we might be friends after all.  Let me show you down. Just\r\n keep in mind that it would be in your best interest to keep anything that is said to you, to yourself",
+   "pt": "Assim é que eu gosto de ouvir. Acho que podemos ser amigos, afinal. Deixe eu levar você lá embaixo. Só lembre que seria do seu interesse guardar para você tudo o que lhe for dito."
+  },
+  {
+   "i": 157,
+   "n": 258,
+   "som": "",
+   "en": "Good.  Follow me, but keep in mind that it would be in your best interest to keep anything that is said\r\n to you, to yourself.",
+   "pt": "Ótimo. Siga-me, mas lembre que seria do seu interesse guardar para você tudo o que lhe for dito."
+  },
+  {
+   "i": 158,
+   "n": 259,
+   "som": "",
+   "en": "Sure he did, goodbye... Oh, and by the way.  Don't ever lie to me again, I don't like it when people lie\r\n to me. Not many people live to hear this advise.",
+   "pt": "Claro que mandou, adeus... Ah, e a propósito. Nunca mais minta para mim, não gosto quando mentem para mim. Poucos vivem para ouvir este conselho."
+  },
+  {
+   "i": 159,
+   "n": 260,
+   "som": "",
+   "en": "A man of action. I like that, even if you are screwed up in the head.",
+   "pt": "Um homem de ação. Gosto disso, mesmo que você tenha parafuso solto."
+  },
+  {
+   "i": 160,
+   "n": 261,
+   "som": "",
+   "en": "A woman of action. I like that. Even if you are screwed up in the head.",
+   "pt": "Uma mulher de ação. Gosto disso, mesmo que você tenha parafuso solto."
+  },
+  {
+   "i": 161,
+   "n": 262,
+   "som": "",
+   "en": "Yeah, what do you want?  It better be good.",
+   "pt": "Fala, o que você quer? É melhor que seja bom."
+  },
+  {
+   "i": 162,
+   "n": 263,
+   "som": "",
+   "en": "If you want to talk to me you better put your weapon away.",
+   "pt": "Se quer falar comigo, é melhor guardar a sua arma."
+  },
+  {
+   "i": 163,
+   "n": 264,
+   "som": "",
+   "en": "Do you have a memory problem?  Put your weapon up if you're going to talk to me.",
+   "pt": "Tem problema de memória? Guarde a arma se vai falar comigo."
+  },
+  {
+   "i": 164,
+   "n": 265,
+   "som": "",
+   "en": "Your weapon?",
+   "pt": "A minha arma?"
+  },
+  {
+   "i": 165,
+   "n": 266,
+   "som": "",
+   "en": "Not bad, not bad at all, you surprised me.  I didn't think you'd be that tough to beat. I'm normally a\r\n good judge in character, maybe you are what we're looking for.  Are you interested in a job?",
+   "pt": "Nada mal, nada mal mesmo, você me surpreendeu. Não achei que seria tão difícil vencer você. Normalmente sou bom juiz de caráter, talvez você seja o que procuramos. Tem interesse em um trabalho?"
+  },
+  {
+   "i": 166,
+   "n": 267,
+   "som": "",
+   "en": "Damn!  That was a good fight!  I haven't had a good match in a long time, and I don't remember when\r\n I was last bested by someone.  Good job!  How would you like a job?",
+   "pt": "Droga! Foi uma boa luta! Há muito tempo não tenho uma luta boa e não lembro quando alguém me venceu pela última vez. Bom trabalho! Que tal um emprego?"
+  },
+  {
+   "i": 167,
+   "n": 268,
+   "som": "",
+   "en": "Sure what's the job?",
+   "pt": "Claro, qual é o trabalho?"
+  },
+  {
+   "i": 168,
+   "n": 269,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 169,
+   "n": 270,
+   "som": "",
+   "en": "I can't right now.  Let me get back to you.",
+   "pt": "Agora não posso. Deixe eu voltar a falar com você depois."
+  },
+  {
+   "i": 170,
+   "n": 271,
+   "som": "",
+   "en": "It's not skag work. You'll need to do 'it' quick and clean.  The boss'll give you details, but it's\r\n more money than you'll make in a month working for the caravans.  I think you'll do just fine.",
+   "pt": "Não é serviço de skag. Você vai precisar fazer 'aquilo' rápido e limpo. O chefe dá os detalhes, mas é mais dinheiro do que você ganharia num mês trabalhando para as caravanas. Acho que você vai se sair muito bem."
+  },
+  {
+   "i": 171,
+   "n": 272,
+   "som": "",
+   "en": "Sounds good, lead on.",
+   "pt": "Parece bom, pode ir na frente."
+  },
+  {
+   "i": 172,
+   "n": 273,
+   "som": "",
+   "en": "Hm, can I think about it?  I have a lot of other things going on.",
+   "pt": "Hm, posso pensar? Tenho muita coisa acontecendo."
+  },
+  {
+   "i": 173,
+   "n": 274,
+   "som": "",
+   "en": " No, I don't think so.",
+   "pt": " Não, acho que não."
+  },
+  {
+   "i": 174,
+   "n": 275,
+   "som": "",
+   "en": "Sure, but let me know as soon as you can.  The sooner the job's done, the better.",
+   "pt": "Claro, mas me avise o quanto antes. Quanto mais cedo o trabalho for feito, melhor."
+  },
+  {
+   "i": 175,
+   "n": 276,
+   "som": "",
+   "en": "Well let me know if you change your mind.  I'd hate to see such talent wasted guarding caravans.",
+   "pt": "Bem, avise se mudar de ideia. Eu odiaria ver tanto talento desperdiçado guardando caravanas."
+  },
+  {
+   "i": 176,
+   "n": 277,
+   "som": "",
+   "en": "Great, I think things will work out just fine.  Just remember what ever you hear down stairs doesn't\r\n surface.  Okay let's go.",
+   "pt": "Ótimo, acho que vai dar tudo certo. Só lembre que o que você ouvir lá embaixo não sai de lá. Certo, vamos."
+  },
+  {
+   "i": 177,
+   "n": 278,
+   "som": "",
+   "en": "I understand that you are responsible for the death of a merchant and his wife. I don't know what\r\n quarrels you had with them and I don't care.",
+   "pt": "Soube que você é responsável pela morte de um comerciante e da esposa dele. Não sei que desavenças você teve com eles e não me importo."
+  },
+  {
+   "i": 178,
+   "n": 279,
+   "som": "",
+   "en": "Who told you?",
+   "pt": "Quem contou a você?"
+  },
+  {
+   "i": 179,
+   "n": 280,
+   "som": "",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 180,
+   "n": 281,
+   "som": "",
+   "en": "Wak?",
+   "pt": "Wak?"
+  },
+  {
+   "i": 181,
+   "n": 282,
+   "som": "",
+   "en": "That is not what you should be concerned about. No one makes a hit one anyone without our okay.\r\n I think it would be best if you left our city, while you still can.",
+   "pt": "Não é com isso que você deve se preocupar. Ninguém faz um serviço contra ninguém sem o nosso aval. Acho que seria melhor você deixar a nossa cidade enquanto ainda pode."
+  },
+  {
+   "i": 182,
+   "n": 283,
+   "som": "",
+   "en": "I'm afraid you do and if you know what's best for you, you should leave this city while you still can.",
+   "pt": "Receio que saiba, e se sabe o que é bom para você, deveria deixar esta cidade enquanto ainda pode."
+  },
+  {
+   "i": 183,
+   "n": 284,
+   "som": "",
+   "en": "I didn't think you wanted the job.  I hope it was just a misunderstanding. I'll pay you half, and be\r\n grateful that I'm giving you anything. [Kane gives you 1500 hubbucks]",
+   "pt": "Achei que você não queria o trabalho. Espero que tenha sido só um mal-entendido. Vou pagar a metade, e agradeça por eu estar dando alguma coisa. [Kane entrega 1500 Hub Bucks a você]"
+  },
+  {
+   "i": 184,
+   "n": 285,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 185,
+   "n": 286,
+   "som": "",
+   "en": "Oh sorry, I thought I had the job. Is there chance I can still work for you?",
+   "pt": "Ah, desculpe, achei que tinha o trabalho. Há chance de eu ainda trabalhar para você?"
+  },
+  {
+   "i": 186,
+   "n": 287,
+   "som": "",
+   "en": "Give me the rest of the money now or you'll regret it!",
+   "pt": "Me dê o resto do dinheiro agora ou você vai se arrepender!"
+  },
+  {
+   "i": 187,
+   "n": 288,
+   "som": "",
+   "en": "Ghu?",
+   "pt": "Ghu?"
+  },
+  {
+   "i": 188,
+   "n": 289,
+   "som": "",
+   "en": "We'll see.  Downstairs, Decker wants to talk to you.",
+   "pt": "Veremos. Lá embaixo, o Decker quer falar com você."
+  },
+  {
+   "i": 189,
+   "n": 290,
+   "som": "",
+   "en": "You will get nothing.",
+   "pt": "Você não vai receber nada."
+  },
+  {
+   "i": 190,
+   "n": 291,
+   "som": "",
+   "en": "I don't know what game you're playing but if you know what's best for you, you should leave this city\r\n while you still can.",
+   "pt": "Não sei que jogo você está jogando, mas se sabe o que é bom para você, deveria deixar esta cidade enquanto ainda pode."
+  },
+  {
+   "i": 191,
+   "n": 292,
+   "som": "",
+   "en": "You said you didn't want the job.  I'm surprised you came back here.  You made a bad mistake to do it\r\n on your own.  I suggest you get out of town while you still can.",
+   "pt": "Você disse que não queria o trabalho. Estou surpreso por você ter voltado aqui. Foi um grande erro fazer isso por conta própria. Sugiro que saia da cidade enquanto ainda pode."
+  },
+  {
+   "i": 192,
+   "n": 293,
+   "som": "",
+   "en": "I understand that you are responsible for the death of Jain, the High Priestess. I don't know what\r\n quarrels you had with her and I don't care, but we're very grateful nevertheless.\r\n (Kane gives you 1000 hubbucks)",
+   "pt": "Soube que você é responsável pela morte de Jain, a Suma Sacerdotisa. Não sei que desavenças você teve com ela e não me importo, mas mesmo assim somos muito gratos. (Kane entrega 1000 Hub Bucks a você)"
+  },
+  {
+   "i": 193,
+   "n": 294,
+   "som": "",
+   "en": "Who told you?",
+   "pt": "Quem contou a você?"
+  },
+  {
+   "i": 194,
+   "n": 295,
+   "som": "",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 195,
+   "n": 296,
+   "som": "",
+   "en": "Wah?",
+   "pt": "Wah?"
+  },
+  {
+   "i": 196,
+   "n": 297,
+   "som": "",
+   "en": "That is none of your concern and I'm afraid we can not deal with you.  You've violated our laws but\r\n because of the problem you eliminated for us we will not kill you, but I think you should leave.",
+   "pt": "Isso não é da sua conta e receio que não possamos negociar com você. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora."
+  },
+  {
+   "i": 197,
+   "n": 298,
+   "som": "",
+   "en": "I'm afraid you do, lying can be a very unhealthy habit.  You've violated our laws but because of the\r\n problem you eliminated for us we will not kill you, but I think you should leave.",
+   "pt": "Receio que saiba, mentir pode ser um hábito muito prejudicial à saúde. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora."
+  },
+  {
+   "i": 198,
+   "n": 299,
+   "som": "",
+   "en": "I don't know what game you're playing, but I'm not amused. You've violated our laws but because of the\r\n problem you eliminated for us we will not kill you, but I think you should leave.",
+   "pt": "Não sei que jogo você está jogando, mas não estou achando graça. Você violou as nossas leis, mas, por causa do problema que eliminou para nós, não vamos matar você. Mesmo assim, acho que deveria ir embora."
+  },
+  {
+   "i": 199,
+   "n": 300,
+   "som": "",
+   "en": "Don't touch that door, if you want to live.  I'm the only one that can open that door.",
+   "pt": "Não toque nessa porta, se quiser viver. Eu sou o único que pode abri-la."
+  },
+  {
+   "i": 200,
+   "n": 301,
+   "som": "",
+   "en": "The merchant and his wife live over to the west from here.  They're on the\r\n corner of Barter Street and Thunder Ave. in the Heights, he'll probably have guards. Try to be quiet about\r\n it and be sure you aren't seen, but if anyone does happen to see you make sure they don't live to tell\r\n anyone about it.  Once you've finished your little errand come back here. One more thing.  Don't even think\r\n about going to the police, that's the worst mistake you could ever make. If you can, try not attract their\r\n attention when doing your work, they can be quite a pain sometimes. [Kane gives you 500 caps]",
+   "pt": "O comerciante e a esposa moram a oeste daqui. Ficam na esquina da Barter Street com a Thunder Ave., nos Heights, e ele provavelmente tem guardas. Tente fazer isso em silêncio e não se deixe ver, mas, se alguém por acaso vir você, não deixe que viva para contar a ninguém. Quando terminar o seu servicinho, volte aqui. Mais uma coisa. Nem pense em ir à polícia, esse seria o pior erro da sua vida. Se puder, tente não chamar a atenção deles enquanto trabalha, às vezes são um verdadeiro incômodo. [Kane entrega 500 Tampas a você]"
+  },
+  {
+   "i": 201,
+   "n": 302,
+   "som": "",
+   "en": "Good work.  Here're your scripts for the completion of the first job. [Kane hands you 2500 hubbucks].",
+   "pt": "Bom trabalho. Aqui está o seu pagamento pela conclusão do primeiro trabalho. [Kane entrega 2500 Hub Bucks a você]."
+  },
+  {
+   "i": 202,
+   "n": 303,
+   "som": "",
+   "en": "Nice work on the merchant.  I'm expecting the same results on your next job.  Here's your last payment\r\n for the first job and the first payment for the second. (Kane hands you 3500 Hubbucks). I'm sure you\r\n already know, but the Children of the Cathedral are down south just north of the water merchants.\r\n Again, no 'live' witnesses.",
+   "pt": "Belo trabalho com o comerciante. Espero o mesmo resultado no seu próximo serviço. Aqui está o último pagamento do primeiro trabalho e o primeiro pagamento do segundo. (Kane entrega 3500 Hub Bucks a você). Tenho certeza de que você já sabe, mas a Prole da Catedral fica ao sul, logo ao norte dos Water Merchants. De novo, nada de testemunhas 'vivas'."
+  },
+  {
+   "i": 203,
+   "n": 304,
+   "som": "",
+   "en": "Were you in a hurry to get out of here?  You didn't get your scripts.  Here's your money, initial\r\n payment and the completion bonus for the first job. (Kane hands you 3000 Hubbucks)",
+   "pt": "Estava com pressa de sair daqui? Você não pegou o seu pagamento. Aqui está o dinheiro, o pagamento inicial e o bônus de conclusão do primeiro trabalho. (Kane entrega 3000 Hub Bucks a você)"
+  },
+  {
+   "i": 204,
+   "n": 305,
+   "som": "",
+   "en": "Hey, good work!  You forgot to pick up your initial payment for the job, so here it is with the\r\n completion fee.  You've proven yourself to be quite useful. ",
+   "pt": "Ei, bom trabalho! Você esqueceu de pegar o pagamento inicial do serviço, então aqui está ele, com a taxa de conclusão. Você provou ser bastante útil. "
+  },
+  {
+   "i": 205,
+   "n": 306,
+   "som": "",
+   "en": " (Kane hands you 5000 hubbucks)",
+   "pt": " (Kane entrega 5000 Hub Bucks a você)"
+  },
+  {
+   "i": 206,
+   "n": 307,
+   "som": "",
+   "en": "And that's all you're going to get.  Now take off before you regret it.",
+   "pt": "E isso é tudo que você vai receber. Agora suma antes que se arrependa."
+  },
+  {
+   "i": 207,
+   "n": 308,
+   "som": "",
+   "en": "Here's your starting pay. (Kane hands you 1000 Hubbucks) I'm sure you already know, but the Children\r\n of the Cathedral are south, just north of the water merchants.  Again, no 'live' witnesses.",
+   "pt": "Aqui está o seu pagamento inicial. (Kane entrega 1000 Hub Bucks a você) Tenho certeza de que você já sabe, mas a Prole da Catedral fica ao sul, logo ao norte dos Water Merchants. De novo, nada de testemunhas 'vivas'."
+  },
+  {
+   "i": 208,
+   "n": 309,
+   "som": "",
+   "en": "Damn, this is a lot of cash.  Decker really wanted that bitch dead, here're your scripts. (Kane gives\r\n you 4000 Hubbucks) You've proven yourself to be quite useful.",
+   "pt": "Nossa, é muito dinheiro. O Decker queria muito aquela vadia morta, aqui está o seu pagamento. (Kane entrega 4000 Hub Bucks a você) Você provou ser bastante útil."
+  },
+  {
+   "i": 209,
+   "n": 310,
+   "som": "",
+   "en": "What the hell do you want?  I thought you didn't want to meet with Decker.",
+   "pt": "Que diabos você quer? Achei que não quisesse se encontrar com o Decker."
+  },
+  {
+   "i": 210,
+   "n": 311,
+   "som": "",
+   "en": "No I didn't, but can you give him a message for me?",
+   "pt": "Não queria, mas você pode levar um recado meu a ele?"
+  },
+  {
+   "i": 211,
+   "n": 312,
+   "som": "",
+   "en": "Yeah, I want to meet him, so I can blow a hole through his head!",
+   "pt": "É, quero me encontrar com ele, para abrir um buraco na cabeça dele!"
+  },
+  {
+   "i": 212,
+   "n": 313,
+   "som": "",
+   "en": "I'm sorry, I misunderstood you.",
+   "pt": "Desculpe, entendi mal."
+  },
+  {
+   "i": 213,
+   "n": 314,
+   "som": "",
+   "en": "Damn straight, why would I ever want to meet with an idiot like him!",
+   "pt": "Pode apostar, por que eu ia querer me encontrar com um idiota como ele!"
+  },
+  {
+   "i": 214,
+   "n": 315,
+   "som": "",
+   "en": "Grug.",
+   "pt": "Grug."
+  },
+  {
+   "i": 215,
+   "n": 316,
+   "som": "",
+   "en": "Taa?",
+   "pt": "Taa?"
+  },
+  {
+   "i": 216,
+   "n": 317,
+   "som": "",
+   "en": "We don't hire skags.  Now leave before I become annoyed with you.",
+   "pt": "Não contratamos skags. Agora saia antes que eu me irrite com você."
+  },
+  {
+   "i": 217,
+   "n": 318,
+   "som": "",
+   "en": "That depends on the message.",
+   "pt": "Depende do recado."
+  },
+  {
+   "i": 218,
+   "n": 319,
+   "som": "",
+   "en": "Tell him that he's a cowardly bastard for hiding in his little cave. If he wants to be a man he should\r\n try coming out into the real world.",
+   "pt": "Diga a ele que é um covarde miserável por se esconder na cavernazinha dele. Se quer ser homem, deveria tentar sair para o mundo real."
+  },
+  {
+   "i": 219,
+   "n": 320,
+   "som": "",
+   "en": "Tell him to start praying for a miracle, because he's going to need it when I get through with him.",
+   "pt": "Diga a ele para começar a rezar por um milagre, porque vai precisar de um quando eu acabar com ele."
+  },
+  {
+   "i": 220,
+   "n": 321,
+   "som": "",
+   "en": "I forgot.",
+   "pt": "Esqueci."
+  },
+  {
+   "i": 221,
+   "n": 322,
+   "som": "",
+   "en": "Tell him that he's my idol, and I admire his work.",
+   "pt": "Diga a ele que é o meu ídolo e que admiro o trabalho dele."
+  },
+  {
+   "i": 222,
+   "n": 323,
+   "som": "",
+   "en": "Tell him that I'm going to do to him what he did to the last guy who ran this place!",
+   "pt": "Diga a ele que vou fazer com ele o que ele fez com o último que comandava este lugar!"
+  },
+  {
+   "i": 223,
+   "n": 324,
+   "som": "",
+   "en": "Are you now?  That should prove to be quite amusing.",
+   "pt": "É mesmo? Isso deve ser bem divertido."
+  },
+  {
+   "i": 224,
+   "n": 325,
+   "som": "",
+   "en": "You're an idiot.",
+   "pt": "Você é um idiota."
+  },
+  {
+   "i": 225,
+   "n": 326,
+   "som": "",
+   "en": "What are you some kind of freak?  Get the hell out of here!",
+   "pt": "O que é você, algum tipo de aberração? Dê o fora daqui!"
+  },
+  {
+   "i": 226,
+   "n": 327,
+   "som": "",
+   "en": "Oh, I'll be sure to tell him.  I'm sure he will be very interested to hear that...  praying did you\r\n say? You have my 'word', he'll get the message.",
+   "pt": "Ah, com certeza vou contar a ele. Tenho certeza de que vai ficar muito interessado em ouvir isso... rezar, você disse? Tem a minha 'palavra', ele vai receber o recado."
+  },
+  {
+   "i": 227,
+   "n": 328,
+   "som": "",
+   "en": "I thought I told you to get lost! My patience is wearing thin!  Are you going to tell me why you\r\n wanted to see Decker or not?",
+   "pt": "Eu não disse para sumir? A minha paciência está acabando! Vai me dizer por que queria ver o Decker ou não?"
+  },
+  {
+   "i": 228,
+   "n": 330,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que dizer nada a você."
+  },
+  {
+   "i": 229,
+   "n": 331,
+   "som": "",
+   "en": "I'm sorry, I just wanted a job.",
+   "pt": "Desculpe, eu só queria um trabalho."
+  },
+  {
+   "i": 230,
+   "n": 332,
+   "som": "",
+   "en": "I told you, it's a secret!",
+   "pt": "Já disse, é segredo!"
+  },
+  {
+   "i": 231,
+   "n": 333,
+   "som": "",
+   "en": "Nope!",
+   "pt": "Não!"
+  },
+  {
+   "i": 232,
+   "n": 334,
+   "som": "",
+   "en": "Ru?",
+   "pt": "Ru?"
+  },
+  {
+   "i": 233,
+   "n": 335,
+   "som": "",
+   "en": "When you're off the chems come and see me.",
+   "pt": "Quando você largar os Narcos, venha falar comigo."
+  },
+  {
+   "i": 234,
+   "n": 336,
+   "som": "",
+   "en": "I'll let you see him, but you better watch your mouth... after you?",
+   "pt": "Vou deixar você vê-lo, mas é bom cuidar do que diz... depois de você."
+  },
+  {
+   "i": 235,
+   "n": 337,
+   "som": "",
+   "en": "No you don't.  Goodbye.",
+   "pt": "Não tem, não. Adeus."
+  },
+  {
+   "i": 236,
+   "n": 338,
+   "som": "",
+   "en": "That's a secret you'll be taking to the grave.  Decker will never talk to a skag like you.",
+   "pt": "Esse é um segredo que você vai levar para o túmulo. O Decker nunca vai falar com um skag como você."
+  },
+  {
+   "i": 237,
+   "n": 339,
+   "som": "",
+   "en": "Then I suggest you leave.",
+   "pt": "Então sugiro que vá embora."
+  },
+  {
+   "i": 238,
+   "n": 340,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 239,
+   "n": 341,
+   "som": "",
+   "en": "Lorenzo sent me for a job.",
+   "pt": "O Lorenzo me mandou atrás de um trabalho."
+  },
+  {
+   "i": 240,
+   "n": 342,
+   "som": "",
+   "en": "Hi!",
+   "pt": "Oi!"
+  },
+  {
+   "i": 241,
+   "n": 343,
+   "som": "",
+   "en": "I want a job.",
+   "pt": "Quero um trabalho."
+  },
+  {
+   "i": 242,
+   "n": 344,
+   "som": "",
+   "en": "Nothing, bye.",
+   "pt": "Nada, tchau."
+  },
+  {
+   "i": 243,
+   "n": 345,
+   "som": "",
+   "en": "Kru.",
+   "pt": "Kru."
+  },
+  {
+   "i": 244,
+   "n": 346,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 245,
+   "n": 347,
+   "som": "",
+   "en": "How are you?",
+   "pt": "Como vai?"
+  },
+  {
+   "i": 246,
+   "n": 348,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 247,
+   "n": 349,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Bem."
+  },
+  {
+   "i": 248,
+   "n": 350,
+   "som": "",
+   "en": "How are the kids?",
+   "pt": "Como vão as crianças?"
+  },
+  {
+   "i": 249,
+   "n": 351,
+   "som": "",
+   "en": "Nice day isn't it?",
+   "pt": "Dia bonito, não é?"
+  },
+  {
+   "i": 250,
+   "n": 352,
+   "som": "",
+   "en": "You're looking very handsome today.",
+   "pt": "Você está muito bonito hoje."
+  },
+  {
+   "i": 251,
+   "n": 353,
+   "som": "",
+   "en": "Bye... (Kane Squints at you, as if he's trying to figure out what you're up to.)",
+   "pt": "Tchau... (Kane estreita os olhos para você, como se tentasse descobrir o que você está tramando.)"
+  },
+  {
+   "i": 252,
+   "n": 354,
+   "som": "",
+   "en": "I suppose. (Kane starts to give you a strange look)",
+   "pt": "Acho que sim. (Kane começa a lançar um olhar estranho para você)"
+  },
+  {
+   "i": 253,
+   "n": 355,
+   "som": "",
+   "en": "Do you have the time?",
+   "pt": "Tem horas?"
+  },
+  {
+   "i": 254,
+   "n": 356,
+   "som": "",
+   "en": "Brahmin Shoe's Are Very Tasty.",
+   "pt": "Sapato de Brahmin é muito gostoso."
+  },
+  {
+   "i": 255,
+   "n": 357,
+   "som": "",
+   "en": "No... Did you want something? (Kane seems to be getting annoyed with you)",
+   "pt": "Não... Queria alguma coisa? (Kane parece estar ficando irritado com você)"
+  },
+  {
+   "i": 256,
+   "n": 358,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 257,
+   "n": 359,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 258,
+   "n": 360,
+   "som": "",
+   "en": "I think you need another drink there, buddy.",
+   "pt": "Acho que você precisa de outra bebida aí, amigo."
+  },
+  {
+   "i": 259,
+   "n": 361,
+   "som": "",
+   "en": "I think you need another drink there, lady.",
+   "pt": "Acho que você precisa de outra bebida aí, moça."
+  },
+  {
+   "i": 260,
+   "n": 362,
+   "som": "",
+   "en": "(Kane waits for a few seconds) Well... what is it? (Kane looks very annoyed)",
+   "pt": "(Kane espera alguns segundos) Bem... o que é? (Kane parece muito irritado)"
+  },
+  {
+   "i": 261,
+   "n": 363,
+   "som": "",
+   "en": "What is what?",
+   "pt": "O que é o quê?"
+  },
+  {
+   "i": 262,
+   "n": 364,
+   "som": "",
+   "en": "I forgot.",
+   "pt": "Esqueci."
+  },
+  {
+   "i": 263,
+   "n": 365,
+   "som": "",
+   "en": "Oh, nothing.",
+   "pt": "Ah, nada."
+  },
+  {
+   "i": 264,
+   "n": 366,
+   "som": "",
+   "en": "(It almost seems like steam is coming out of Kane's ears and the vanes in his neck seem to visibly\r\n pulsate.) GET OUT! (A few seconds later you can hear again.) ... HERE!  YOU IDIOT!",
+   "pt": "(Parece que está saindo vapor das orelhas do Kane e as veias do pescoço dele pulsam visivelmente.) SAIA! (Alguns segundos depois você volta a ouvir.) ... OUVIU?! SEU IDIOTA!"
+  },
+  {
+   "i": 265,
+   "n": 367,
+   "som": "",
+   "en": "(Kane Grinds his teeth and ignores you.)",
+   "pt": "(Kane range os dentes e ignora você.)"
+  },
+  {
+   "i": 266,
+   "n": 368,
+   "som": "",
+   "en": "You forgot? (sigh) Why doesn't that surprise me? (Shaking his head in disbelief.) Now... get OUT!",
+   "pt": "Esqueceu? (suspiro) Por que isso não me surpreende? (Balançando a cabeça, incrédulo.) Agora... SAIA!"
+  },
+  {
+   "i": 267,
+   "n": 369,
+   "som": "",
+   "en": "(Kane looks at one of the guards and spins a finger around one ear.)",
+   "pt": "(Kane olha para um dos guardas e gira o dedo ao lado da orelha.)"
+  },
+  {
+   "i": 268,
+   "n": 370,
+   "som": "",
+   "en": "What the hell are you talking about?",
+   "pt": "Do que diabos você está falando?"
+  },
+  {
+   "i": 269,
+   "n": 371,
+   "som": "",
+   "en": "That's NOT the proper response!",
+   "pt": "Essa NÃO é a resposta certa!"
+  },
+  {
+   "i": 270,
+   "n": 372,
+   "som": "",
+   "en": "I see...  You are not one of them.",
+   "pt": "Entendo... Você não é um deles."
+  },
+  {
+   "i": 271,
+   "n": 373,
+   "som": "",
+   "en": "Response... to WHAT? (Kane looks confused and slightly annoyed.)",
+   "pt": "Resposta... a QUÊ? (Kane parece confuso e um pouco irritado.)"
+  },
+  {
+   "i": 272,
+   "n": 374,
+   "som": "",
+   "en": "To the secret password!",
+   "pt": "À senha secreta!"
+  },
+  {
+   "i": 273,
+   "n": 375,
+   "som": "",
+   "en": "I'm sorry, but I'm not allowed to talk about it.  Good bye.",
+   "pt": "Sinto muito, mas não tenho permissão para falar sobre isso. Adeus."
+  },
+  {
+   "i": 274,
+   "n": 376,
+   "som": "",
+   "en": "(Kane looks angry, you don't know why.) Get out of here, you crazy son of a bitch.",
+   "pt": "(Kane parece furioso, você não sabe por quê.) Saia daqui, seu louco filho da puta."
+  },
+  {
+   "i": 275,
+   "n": 377,
+   "som": "",
+   "en": "(Kane looks angry. You don't know why.) Get out of here, you crazy bitch.",
+   "pt": "(Kane parece furioso. Você não sabe por quê.) Saia daqui, sua louca desgraçada."
+  },
+  {
+   "i": 276,
+   "n": 378,
+   "som": "",
+   "en": "I told you to get out of here, you crazy son of a bitch.",
+   "pt": "Mandei você sair daqui, seu louco filho da puta."
+  },
+  {
+   "i": 277,
+   "n": 379,
+   "som": "",
+   "en": "I told you to get out of here, you crazy bitch.",
+   "pt": "Mandei você sair daqui, sua louca desgraçada."
+  },
+  {
+   "i": 278,
+   "n": 380,
+   "som": "",
+   "en": "No, I guess not.  Now LEAVE. (He does not look amused.)",
+   "pt": "Não, acho que não. Agora SAIA. (Ele não parece achar graça.)"
+  },
+  {
+   "i": 279,
+   "n": 381,
+   "som": "",
+   "en": "I don't 'have' any kids!",
+   "pt": "Eu não 'tenho' filhos!"
+  },
+  {
+   "i": 280,
+   "n": 382,
+   "som": "",
+   "en": "You seem to be a bit upset about that. Do you want to talk about it?",
+   "pt": "Você parece meio chateado com isso. Quer conversar sobre o assunto?"
+  },
+  {
+   "i": 281,
+   "n": 383,
+   "som": "",
+   "en": "Well you should, they make good servants.",
+   "pt": "Pois deveria, dão bons servos."
+  },
+  {
+   "i": 282,
+   "n": 384,
+   "som": "",
+   "en": "That's not what Mary said.",
+   "pt": "Não foi isso que a Mary disse."
+  },
+  {
+   "i": 283,
+   "n": 385,
+   "som": "",
+   "en": " Really? That's strange...  Very strange...",
+   "pt": " Sério? Que estranho... Muito estranho."
+  },
+  {
+   "i": 284,
+   "n": 386,
+   "som": "",
+   "en": "WHAT? YOU... I... NO!  I do 'not' want to talk about it.  Who the hell do you think you are?  Get the hell\r\n out of my sight.",
+   "pt": "O QUÊ? VOCÊ... EU... NÃO! Eu 'não' quero falar sobre isso. Quem diabos você pensa que é? Saia da minha frente."
+  },
+  {
+   "i": 285,
+   "n": 387,
+   "som": "",
+   "en": "I SAID, I do 'not' want to talk about.",
+   "pt": "EU DISSE, eu 'não' quero falar sobre isso."
+  },
+  {
+   "i": 286,
+   "n": 388,
+   "som": "",
+   "en": "Uh, yeah. Sure, buddy. What ever you say.",
+   "pt": "Ah, é. Claro, amigão. O que você quiser."
+  },
+  {
+   "i": 287,
+   "n": 389,
+   "som": "",
+   "en": "Uh, yeah. Sure, lady. What ever you say.",
+   "pt": "Ah, é. Claro, moça. O que você quiser."
+  },
+  {
+   "i": 288,
+   "n": 390,
+   "som": "",
+   "en": "Do you have any to sell then?",
+   "pt": "Então tem algum à venda?"
+  },
+  {
+   "i": 289,
+   "n": 391,
+   "som": "",
+   "en": "All right then.  Bye!",
+   "pt": "Tudo bem então. Tchau!"
+  },
+  {
+   "i": 290,
+   "n": 392,
+   "som": "",
+   "en": "(Kane looks at one of his thugs and shrugs his shoulders)",
+   "pt": "(Kane olha para um dos bandidos e dá de ombros)"
+  },
+  {
+   "i": 291,
+   "n": 393,
+   "som": "",
+   "en": "No I DON'T!  Now, leave.",
+   "pt": "Não, NÃO tenho! Agora, saia."
+  },
+  {
+   "i": 292,
+   "n": 394,
+   "som": "",
+   "en": "Mary? I don't know a Mary... I don't have 'time' for this! I don't even know who you're talking about.\r\n If she want's money tell her to come talk to me herself!",
+   "pt": "Mary? Não conheço nenhuma Mary... Não tenho 'tempo' para isso! Nem sei de quem você está falando. Se ela quer dinheiro, diga para vir falar comigo pessoalmente!"
+  },
+  {
+   "i": 293,
+   "n": 395,
+   "som": "",
+   "en": "(You gain 100 experience for thoroughly pissing Kane off.)",
+   "pt": "(Você ganha 100 pontos de experiência por tirar Kane completamente do sério.)"
+  },
+  {
+   "i": 294,
+   "n": 396,
+   "som": "",
+   "en": "(For a split second you think you see Kane Blush) That's... (he looks side to side) nice.  Now what did\r\n you want.",
+   "pt": "(Por uma fração de segundo, você acha que viu Kane corar) Isso é... (ele olha para os lados) simpático. Agora, o que você queria?"
+  },
+  {
+   "i": 295,
+   "n": 397,
+   "som": "",
+   "en": "How about a date? ",
+   "pt": "Que tal um encontro? "
+  },
+  {
+   "i": 296,
+   "n": 398,
+   "som": "",
+   "en": "Oh, nothing.  Bye.",
+   "pt": "Ah, nada. Tchau."
+  },
+  {
+   "i": 297,
+   "n": 399,
+   "som": "",
+   "en": "Yes, I mean no.  I mean I don't... I can't.  I... (Kane suddenly punches one of his guards across the jaw.)\r\n What are you grinning at! (Then he looks back at you.)  What are you still doing here!",
+   "pt": "Sim, quer dizer, não. Quer dizer, eu não... eu não posso. Eu... (Kane de repente dá um soco no queixo de um dos guardas.) Está sorrindo de quê! (Depois volta a olhar para você.) O que ainda está fazendo aqui!"
+  },
+  {
+   "i": 298,
+   "n": 400,
+   "som": "",
+   "en": "(Kane ignores you) What do you want?",
+   "pt": "(Kane ignora você) O que você quer?"
+  },
+  {
+   "i": 299,
+   "n": 401,
+   "som": "",
+   "en": "How are the kids?",
+   "pt": "Como vão as crianças?"
+  },
+  {
+   "i": 300,
+   "n": 402,
+   "som": "",
+   "en": "Nice day isn't it?",
+   "pt": "Dia bonito, não é?"
+  },
+  {
+   "i": 301,
+   "n": 403,
+   "som": "",
+   "en": "This way.",
+   "pt": "Por aqui."
+  },
+  {
+   "i": 302,
+   "n": 404,
+   "som": "",
+   "en": "You know the way, let's go.",
+   "pt": "Você conhece o caminho, vamos."
+  },
+  {
+   "i": 303,
+   "n": 405,
+   "som": "",
+   "en": "Open it up boys.",
+   "pt": "Abram, rapazes."
+  },
+  {
+   "i": 304,
+   "n": 406,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 305,
+   "n": 407,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 306,
+   "n": 408,
+   "som": "",
+   "en": "You can want all you like, now take a hike.",
+   "pt": "Pode querer quanto quiser, agora dê o fora."
+  },
+  {
+   "i": 307,
+   "n": 409,
+   "som": "",
+   "en": "Do you have any more jobs?",
+   "pt": "Tem mais algum trabalho?"
+  },
+  {
+   "i": 308,
+   "n": 410,
+   "som": "",
+   "en": "Hi!",
+   "pt": "Oi!"
+  },
+  {
+   "i": 309,
+   "n": 411,
+   "som": "",
+   "en": "Nothing, bye.",
+   "pt": "Nada, tchau."
+  },
+  {
+   "i": 310,
+   "n": 412,
+   "som": "",
+   "en": "Acru!",
+   "pt": "Acru!"
+  },
+  {
+   "i": 311,
+   "n": 413,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 312,
+   "n": 414,
+   "som": "",
+   "en": "What?  You didn't have the nerve, right? (He whispers to you) Don't worry, you get used to it.  If\r\n he has guards, try waiting until they leave.  They have to eat some time right? If you can, distract them.\r\n Do what ever it takes, we don't accept failures.  Just do it and you'll get your money and then you can\r\n high tail it out of here.  Now... did you really need anything?",
+   "pt": "O quê? Você não teve coragem, certo? (Ele sussurra para você) Não se preocupe, a gente se acostuma. Se ele tem guardas, tente esperar até eles saírem. Eles precisam comer em algum momento, não é? Se puder, distraia-os. Faça o que for preciso, não aceitamos fracassos. Faça e você recebe o seu dinheiro e depois pode sumir daqui. Agora... você precisava mesmo de alguma coisa?"
+  },
+  {
+   "i": 313,
+   "n": 415,
+   "som": "",
+   "en": "Why isn't 'it' done yet.  You better get it done.  I don't want to see you again until you have some\r\n good news, otherwise we'll have a problem.  You better not disappoint us.",
+   "pt": "Por que 'isso' ainda não foi feito? É melhor fazer. Não quero ver você de novo até ter boas notícias, senão vamos ter um problema. É melhor não nos decepcionar."
+  },
+  {
+   "i": 314,
+   "n": 416,
+   "som": "",
+   "en": "That's it.  You've made your last mistake.  You better leave town now, if you don't want to stay here...\r\n six feet under.",
+   "pt": "Chega. Você cometeu o seu último erro. É melhor sair da cidade agora, se não quiser ficar aqui... a sete palmos."
+  },
+  {
+   "i": 315,
+   "n": 417,
+   "som": "",
+   "en": "Well... are you going to do the job or not?  They're right over here (Kane points again at your PIPBoy\r\n town map display.)  You better hurry up, the boss is expecting this to be done soon.",
+   "pt": "Bem... vai fazer o trabalho ou não? Eles estão logo ali (Kane aponta de novo para o mapa da cidade no seu Pip-Boy). É melhor se apressar, o chefe espera que isso seja feito logo."
+  },
+  {
+   "i": 316,
+   "n": 418,
+   "som": "",
+   "en": "WHAT THE HELL... (Kane looks around then whispers.)  What the hell are you doing here?  You better\r\n finish the other one off, and there better not be 'any' witnesses.",
+   "pt": "QUE DIABOS... (Kane olha em volta e depois sussurra.) O que você está fazendo aqui? É melhor acabar com o outro, e é bom que não haja 'nenhuma' testemunha."
+  },
+  {
+   "i": 317,
+   "n": 419,
+   "som": "",
+   "en": "That's it.  You blew it.  Now you're going to have to pay for your mistakes.  I hope you aren't\r\n planing on spending the night here.",
+   "pt": "Chega. Você estragou tudo. Agora vai ter que pagar pelos seus erros. Espero que não esteja pensando em passar a noite aqui."
+  },
+  {
+   "i": 318,
+   "n": 420,
+   "som": "",
+   "en": "You haven't finished your little job. (whispering) You know what's at stake here. You do it and\r\n you get rich and we're all happy.  Fail and no one's going to be happy.",
+   "pt": "Você não terminou o seu servicinho. (sussurrando) Você sabe o que está em jogo. Faça e fique rico e todo mundo fica feliz. Fracasse e ninguém vai ficar feliz."
+  },
+  {
+   "i": 319,
+   "n": 421,
+   "som": "",
+   "en": "If you're having trouble with your job, try and wait until she's alone.",
+   "pt": "Se está tendo problemas com o seu trabalho, tente esperar até que ela esteja sozinha."
+  },
+  {
+   "i": 320,
+   "n": 422,
+   "som": "",
+   "en": "You're running out of time and I'm running out of patience.",
+   "pt": "O seu tempo está acabando e a minha paciência também."
+  },
+  {
+   "i": 321,
+   "n": 423,
+   "som": "",
+   "en": "I won't do it.",
+   "pt": "Eu não vou fazer."
+  },
+  {
+   "i": 322,
+   "n": 424,
+   "som": "",
+   "en": "She'll be dead very soon.",
+   "pt": "Ela vai estar morta muito em breve."
+  },
+  {
+   "i": 323,
+   "n": 425,
+   "som": "",
+   "en": "Huh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 324,
+   "n": 426,
+   "som": "",
+   "en": "You won't? Now that's a shame.  We can't have people giving their word and then breaking it. I'm sorry\r\n we couldn't work together.  Have a 'nice' day.",
+   "pt": "Não vai? Que pena. Não podemos ter gente dando a palavra e depois quebrando. Sinto muito que não tenhamos conseguido trabalhar juntos. Tenha um 'bom' dia."
+  },
+  {
+   "i": 325,
+   "n": 427,
+   "som": "",
+   "en": "Okay!  I'll do the damn job.  But you better have the money when I'm done with it.",
+   "pt": "Tá bom! Eu faço o maldito trabalho. Mas é bom você ter o dinheiro quando eu terminar."
+  },
+  {
+   "i": 326,
+   "n": 428,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 327,
+   "n": 429,
+   "som": "",
+   "en": "Oh, I'll have it.  Don't worry.",
+   "pt": "Ah, vou ter. Não se preocupe."
+  },
+  {
+   "i": 328,
+   "n": 430,
+   "som": "",
+   "en": "Still alive I see!  Well, you must not have made any new friends recently.  I hope you keep an eye out\r\n for them.",
+   "pt": "Ainda está por aqui, pelo visto! Bem, você não deve ter feito amigos novos ultimamente. Espero que fique de olho neles."
+  },
+  {
+   "i": 329,
+   "n": 431,
+   "som": "",
+   "en": "(Kane looks quite smug.  He just stands there with and evil grin.)",
+   "pt": "(Kane parece bem convencido. Fica ali parado com um sorriso maligno.)"
+  },
+  {
+   "i": 330,
+   "n": 432,
+   "som": "",
+   "en": "Well!  I am very surprised to see you alive. You survived, that's very impressive.  I guess I'll let\r\n you live, you are worth of that much.  Now hit the road.",
+   "pt": "Bem! Estou muito surpreso de ver que você sobreviveu, é muito impressionante. Acho que vou deixar você viver, você merece pelo menos isso. Agora ponha o pé na estrada."
+  },
+  {
+   "i": 331,
+   "n": 433,
+   "som": "",
+   "en": "Don't even think of it.",
+   "pt": "Nem pense nisso."
+  },
+  {
+   "i": 332,
+   "n": 434,
+   "som": "",
+   "en": "I never miss.",
+   "pt": "Eu nunca erro."
+  },
+  {
+   "i": 333,
+   "n": 435,
+   "som": "",
+   "en": "I'm allowing you to live, be grateful.",
+   "pt": "Estou deixando você viver, agradeça por isso."
+  },
+  {
+   "i": 334,
+   "n": 436,
+   "som": "",
+   "en": "I don't think you want to test me.",
+   "pt": "Acho que você não quer me testar."
+  },
+  {
+   "i": 335,
+   "n": 437,
+   "som": "",
+   "en": "\"I hope you aren't planning on using that, for your sake.",
+   "pt": "\"Espero que não esteja pensando em usar isso, pelo seu bem."
+  },
+  {
+   "i": 336,
+   "n": 438,
+   "som": "",
+   "en": "You should leave.",
+   "pt": "Você deveria ir embora."
+  },
+  {
+   "i": 337,
+   "n": 439,
+   "som": "",
+   "en": "Don't be stupid.",
+   "pt": "Não seja burro."
+  },
+  {
+   "i": 338,
+   "n": 440,
+   "som": "",
+   "en": "You'll regret it.",
+   "pt": "Você vai se arrepender."
+  },
+  {
+   "i": 339,
+   "n": 441,
+   "som": "",
+   "en": "You're either brave or 'very' stupid to show your face here but don't worry, we'll stop in sometime and\r\n say 'hello'.",
+   "pt": "Ou você é corajoso ou 'muito' burro de aparecer por aqui, mas não se preocupe, a gente vai passar por aí um dia desses para dizer 'olá'."
+  },
+  {
+   "i": 340,
+   "n": 442,
+   "som": "",
+   "en": "(Kane just glares at you.)",
+   "pt": "(Kane só encara você com raiva.)"
+  },
+  {
+   "i": 341,
+   "n": 443,
+   "som": "",
+   "en": "You survived my good bye party... I don't know how you did it, I must have underestimated you.  Leave\r\n and you might live.",
+   "pt": "Você sobreviveu à minha festa de despedida... Não sei como conseguiu, devo ter subestimado você. Vá embora e talvez continue vivo."
+  },
+  {
+   "i": 342,
+   "n": 444,
+   "som": "",
+   "en": "(Kane ignores you, but has his weapon ready to shoot.)",
+   "pt": "(Kane ignora você, mas está com a arma pronta para atirar.)"
+  },
+  {
+   "i": 343,
+   "n": 445,
+   "som": "",
+   "en": "All right!  Out you go!",
+   "pt": "Certo! Rua!"
+  },
+  {
+   "i": 344,
+   "n": 446,
+   "som": "",
+   "en": "I won't tell you again.  Get the hell out.",
+   "pt": "Não vou dizer de novo. Dê o fora."
+  },
+  {
+   "i": 345,
+   "n": 447,
+   "som": "",
+   "en": "I warned you. Okay guys, let 'em have it!",
+   "pt": "Eu avisei. Muito bem, rapazes, deem a ele o que merece!"
+  },
+  {
+   "i": 346,
+   "n": 448,
+   "som": "",
+   "en": "I warned you. Okay guys, let 'er have it!",
+   "pt": "Eu avisei. Muito bem, rapazes, deem a ela o que merece!"
+  },
+  {
+   "i": 347,
+   "n": 449,
+   "som": "",
+   "en": "Don't bother me, get to work.  You've got a job to do, and you better do it.",
+   "pt": "Não me incomode, vá trabalhar. Você tem um serviço a fazer, e é melhor fazer."
+  },
+  {
+   "i": 348,
+   "n": 450,
+   "som": "",
+   "en": "Would you get on with it.  I already told you what to do.  Just do it.",
+   "pt": "Quer andar logo com isso? Já disse o que fazer. Simplesmente faça."
+  },
+  {
+   "i": 349,
+   "n": 451,
+   "som": "",
+   "en": "I know you finished the damn job.  You don't have to tell me.  Decker's the one you need to talk to.",
+   "pt": "Sei que você terminou o maldito trabalho. Não precisa me contar. É com o Decker que você precisa falar."
+  },
+  {
+   "i": 350,
+   "n": 452,
+   "som": "",
+   "en": "I told you to talk to Decker!",
+   "pt": "Eu disse para falar com o Decker!"
+  },
+  {
+   "i": 351,
+   "n": 453,
+   "som": "",
+   "en": "(Kane gives you a deadly look.) Well then... I'll try to get you in to see him sometime soon.  I'll be\r\n sure to show you to him 'piece' by 'piece'.",
+   "pt": "(Kane lança um olhar mortal.) Pois bem... Vou tentar levar você até ele em breve. Vou mostrar você a ele 'pedaço' por 'pedaço'."
+  },
+  {
+   "i": 352,
+   "n": 454,
+   "som": "",
+   "en": "I'm sorry you feel that way.  I hope you 'enjoy' the rest of your stay here in our wonderful city. ",
+   "pt": "Sinto muito que se sinta assim. Espero que 'goste' do resto da sua estadia em nossa maravilhosa cidade. "
+  },
+  {
+   "i": 353,
+   "n": 455,
+   "som": "",
+   "en": "(Kane ignores you.)",
+   "pt": "(Kane ignora você.)"
+  },
+  {
+   "i": 354,
+   "n": 456,
+   "som": "",
+   "en": "(Kane stares at you for a few seconds) All right.  I'll give you one last chance to see him.  Follow me.",
+   "pt": "(Kane encara você por alguns segundos) Tudo bem. Vou dar a você uma última chance de vê-lo. Siga-me."
+  },
+  {
+   "i": 355,
+   "n": 457,
+   "som": "",
+   "en": "(Kane stares at you for a few seconds) You missed your chance.  Beat it.",
+   "pt": "(Kane encara você por alguns segundos) Você perdeu a sua chance. Suma."
+  },
+  {
+   "i": 356,
+   "n": 458,
+   "som": "",
+   "en": "What the hell are you doing back here?!?!  You must be an even bigger idiot than I thought.  I knew Decker\r\n shouldn't have hired an unknown.",
+   "pt": "O que diabos você está fazendo de volta aqui?!?! Você deve ser ainda mais idiota do que eu pensava. Eu sabia que o Decker não devia ter contratado um desconhecido."
+  },
+  {
+   "i": 357,
+   "n": 459,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 358,
+   "n": 460,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 359,
+   "n": 461,
+   "som": "",
+   "en": "[Kane lowers his voice]  You cocked up the mission, you moron!  You were supposed to kill both of the Hightowers, not wound them for\r\n Christ sake!  The second you left the Heights they ran off with their guards.  Believe me, they didn't waste time packing either.\r\n  God knows where they are now!",
+   "pt": "[Kane baixa a voz] Você estragou a missão, seu imbecil! Era para matar os dois Hightowers, não ferir, pelo amor de Deus! No instante em que você saiu dos Heights, eles fugiram com os guardas. Acredite, também não perderam tempo fazendo as malas! Só Deus sabe onde estão agora!"
+  },
+  {
+   "i": 360,
+   "n": 462,
+   "som": "",
+   "en": "Well, what can I say?  I'm sorry.",
+   "pt": "Bem, o que posso dizer? Sinto muito."
+  },
+  {
+   "i": 361,
+   "n": 463,
+   "som": "",
+   "en": "Ug.  SOrrY.",
+   "pt": "Ug. DEsculpa."
+  },
+  {
+   "i": 362,
+   "n": 464,
+   "som": "",
+   "en": "Sorry doesn't cut it.  You've put Decker at an unacceptable risk.  You can consider yourself an enemy of the Underground\r\n from now on.  I don't ever want to see your face in here again.",
+   "pt": "Desculpa não resolve. Você colocou o Decker em um risco inaceitável. Considere-se inimigo do Underground a partir de agora. Nunca mais quero ver a sua cara aqui."
+  },
+  {
+   "i": 363,
+   "n": 465,
+   "som": "",
+   "en": "You cannot get through the door with Kane here.",
+   "pt": "Você não consegue passar pela porta com o Kane aqui."
+  }
+ ]
+}

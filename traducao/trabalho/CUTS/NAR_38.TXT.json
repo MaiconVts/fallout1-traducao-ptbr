@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_38.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "Your mission beneath the Mutant Stronghold is successful.",
+   "pt": "A sua missão sob a Fortaleza Mutante foi um sucesso."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Your actions today will influence the outside world for years to come.",
+   "pt": "As suas ações de hoje vão influenciar o mundo lá fora por muitos anos."
+  }
+ ]
+}

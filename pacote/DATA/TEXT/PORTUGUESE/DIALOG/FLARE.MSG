@@ -1,0 +1,6 @@
+{100}{}{Você acende a cápsula sinalizadora.}
+{101}{}{Esta cápsula sinalizadora está esgotada.}
+{102}{}{A cápsula sinalizadora fica sem combustível e se apaga.}
+{103}{}{Você vê uma cápsula sinalizadora acesa.}
+{104}{}{Você vê uma cápsula sinalizadora gasta.}
+{105}{}{Você vê uma cápsula sinalizadora.}

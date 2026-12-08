@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/ELECTRAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The section of the floor adjacent to you is electrified.",
+   "pt": "A seção do piso ao seu lado está eletrificada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "A section of the electrified floor has been disabled.",
+   "pt": "Uma seção do piso eletrificado foi desativada."
+  }
+ ]
+}

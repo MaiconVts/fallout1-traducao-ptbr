@@ -1,0 +1,26 @@
+{
+ "arquivo": "CUTS/NAR_22.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "With Aradesh dead, and Tandi missing or killed, Shady Sands needs a new leader.",
+   "pt": "Com Aradesh morto, e Tandi desaparecida ou morta, Shady Sands precisa de um novo líder."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "After several elections, they find they cannot be governed by a single person and create a guiding council.",
+   "pt": "Depois de várias eleições, percebem que não conseguem ser governados por uma só pessoa e criam um conselho."
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "3",
+   "en": "Shortly afterwards, the Raiders regroup and attack Shady Sands, burning the small community to the ground.",
+   "pt": "Pouco depois, os Invasores se reagrupam, atacam Shady Sands e queimam a pequena comunidade até o chão."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{100}{}{Desculpe, hoje não tem luta.}
+{101}{}{Hnn.}
+{102}{}{Uk, tá.}
+{103}{}{Quando é a próxima luta?}
+{104}{}{Você poderia tentar se inscrever com o Gizmo. Ouvi dizer que ele está sempre atrás de carne nova para jogar no ringue.}
+{105}{}{Volte amanhã. O Saul vai lutar então.}
+{106}{}{Você perdeu por pouco. Volte daqui a uns dois dias. O Saul luta de três em três dias.}
+{107}{}{Valeu.}
+{108}{}{Quem é o Saul?}
+{109}{}{O Saul é o campeão local. O Saul é o favorito atual do Gizmo.}
+{110}{}{Olá. Hoje não tem luta.}
+{111}{}{ Volte amanhã.}
+{112}{}{ Volte depois de amanhã.}
+{113}{}{Então! Quer apostar na luta?}
+{114}{}{Tenho coisa melhor para fazer com o meu dinheiro. Tchau.}
+{115}{}{Quais são as chances?}
+{116}{}{Não, valeu. Posso fazer algumas perguntas, mesmo assim?}
+{117}{}{}
+{118}{}{Desculpe, mas a luta de hoje já acabou.}
+{119}{}{Ah. Bem, então esqueça.}
+{120}{}{Em quem você quer apostar, no Saul ou no desafiante? As chances favorecem a vitória do Saul. A aposta custa 25 Tampas; você recebe 50 se ganhar apostando no Saul, 100 se ganhar apostando no desafiante!}
+{121}{}{Vou apostar no Saul.}
+{122}{}{Vou apostar no desafiante.}
+{123}{}{Tudo bem, acho que sim.}
+{124}{}{Quem é o lutador?}
+{125}{}{Quem organiza essas lutas?}
+{126}{}{Hã, deixa pra lá.}
+{127}{}{Desculpe, não tenho tempo. Talvez mais tarde.}
+{128}{}{Saul, o punho mais veloz de Junktown! Uma maravilha de musculatura máscula! Um socador de potência pulsante!}
+{129}{}{Ele também é um cara legal.}
+{130}{}{Hã, sei. Então, quem organiza essas lutas?}
+{131}{}{Valeu. Até mais.}
+{132}{}{O Gizmo, o dono do cassino, emprega o Saul. Às vezes gosta de assistir a uma ou duas lutas, mas na maior parte é dinheiro bom: o povo aposta muito numa luta. E ninguém precisa morrer, ao contrário daquelas lutas até a morte que supostamente têm no Hub.}
+{133}{}{Lutas até a morte?}
+{134}{}{Valeu.}
+{135}{}{Bem, é só um boato. Mas dizem que lá tem um ringue clandestino onde se paga para ver gente lutar até a morte. Não é o meu tipo de luta.}
+{136}{}{Hmm. Valeu.}
+{137}{}{Ei, o que você está fazendo?}
+{138}{}{Hã, nada.}
+{139}{}{Quer começar alguma coisa, zero à esquerda?}
+{140}{}{Por favor, pare com isso.}
+{141}{}{Hã, não. Deixa pra lá. Esqueça o que eu disse.}
+{142}{}{Bem, bem, parece que você venceu! Aqui estão as suas Tampas.}
+{143}{}{Volte quando tiver Tampas suficientes para apostar!}
+{144}{}{Quer esperar aqui até a luta começar às 2:00?}
+{145}{}{Claro, por que não.}
+{146}{}{Não, tenho coisas a fazer. Volto mais tarde.}
+{147}{}{Tudo bem, mas se você perder a luta, perde a aposta!}
+{148}{}{Que comece a luta!}
+{149}{}{Por favor, não me perturbe enquanto a luta está em andamento.}
+
+#
+# TRANSLATION NOTE: The following two lines are identical in English, but they
+# differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{150}{}{Bem, ninguém ganha todas. Mais sorte da próxima vez.}
+{151}{}{Bem, ninguém ganha todas. Mais sorte da próxima vez.}
+
+{152}{}{Desculpe, uma aposta por luta.}

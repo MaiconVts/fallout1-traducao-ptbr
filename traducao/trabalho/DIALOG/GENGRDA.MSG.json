@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/GENGRDA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Boy, it sure is hot.",
+   "pt": "Nossa, como está quente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I could use a drink.",
+   "pt": "Uma bebida cairia bem."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "These trips sure are long.",
+   "pt": "Essas viagens são mesmo longas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hope we don't run into any raiders.",
+   "pt": "Espero que a gente não dê de cara com nenhum Invasor."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I really need the money from this job.",
+   "pt": "Eu preciso mesmo do dinheiro deste trabalho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I hate this job.",
+   "pt": "Eu odeio este trabalho."
+  }
+ ]
+}

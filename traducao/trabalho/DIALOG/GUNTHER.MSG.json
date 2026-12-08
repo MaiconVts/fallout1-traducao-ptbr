@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/GUNTHER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Gunther.",
+   "pt": "Você vê Gunther."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a stern man in his thirties.",
+   "pt": "Você vê um homem sério, na casa dos trinta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Welcome to my humble house.  What can I do for you?",
+   "pt": "Boas-vindas à minha humilde casa. O que posso fazer por você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Could you tell me a little about the Hub?",
+   "pt": "Pode me contar um pouco sobre o Hub?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Where can I find some ammo and weapons around here?",
+   "pt": "Onde posso encontrar munição e armas por aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What do you do around here?",
+   "pt": "O que você faz por aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Who's the law around here?",
+   "pt": "Quem é a lei por aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sure, what else would you like to know?",
+   "pt": "Claro, o que mais quer saber?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "It is a sprawling city, the largest I have seen in my life.  The center\r\n of the town lies to the south, with the other areas branching off in each direction\r\n from there.",
+   "pt": "É uma cidade extensa, a maior que já vi na vida. O centro fica ao sul, e as outras áreas se ramificam em todas as direções a partir dali."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Where can I find supplies?",
+   "pt": "Onde posso encontrar suprimentos?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "If I was looking for a job, where would be a good place to start?",
+   "pt": "Se eu quisesse um emprego, por onde seria bom começar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thanks for the info.  Goodbye.",
+   "pt": "Valeu pelas informações. Adeus."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I get everything that I need from Mitch down by the Maltese Falcon.  Just head\r\n on south from here.",
+   "pt": "Eu pego tudo o que preciso com o Mitch, lá perto do Maltese Falcon. É só seguir para o sul daqui."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I occasionaly do a stint on one of the caravans that head out from here.  If\r\n you're looking for that kind of work, just talk to one of the trading houses.  I'm\r\n partial to the Far Go Traders, but I've worked with all of them.",
+   "pt": "De vez em quando faço um serviço em uma das caravanas que partem daqui. Se está procurando esse tipo de trabalho, fale com uma das casas comerciais. Eu tenho preferência pelos Far Go Traders, mas já trabalhei com todas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, I buy most of my stuff from Beth over in the Weapon Store.  Got a pretty\r\n good selection.",
+   "pt": "Bem, compro quase tudo da Beth, na Loja de Armas. Ela tem uma seleção bem boa."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What would I do if I was looking for something a little more 'exotic'.",
+   "pt": "E se eu procurasse algo um pouco mais \"exótico\"?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Will mentioning your name help with the price?",
+   "pt": "Mencionar o seu nome ajuda no preço?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I've heard there is some guy over in Old Town that deals in stuff with a little\r\n more punch.",
+   "pt": "Ouvi dizer que tem um cara na Old Town que negocia coisas com um pouco mais de potência."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Probably not, she's sweet on her bodyguard Sid.  But, you might want to try\r\n Butch, he runs the Far Go Traders - which owns her store.",
+   "pt": "Provavelmente não, ela é caidinha pelo guarda-costas, o Sid. Mas talvez valha a pena tentar o Butch, que comanda os Far Go Traders, donos da loja dela."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I get by.  I hire on with the caravans when I'm a little short on cash, and\r\n work for the farmers down south a bit.",
+   "pt": "Eu me viro. Contrato com as caravanas quando estou meio sem dinheiro e trabalho um pouco para os fazendeiros ao sul."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well, you probably passed Deputy Fry on your way down here.  His boss is\r\n Sheriff Greene, and you'll find him in the Police Station most of the time.",
+   "pt": "Bem, você provavelmente passou pelo Agente Fry no caminho até aqui. O chefe dele é o Xerife Greene, que você encontra na Delegacia quase sempre."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Coookkiieee!",
+   "pt": "Coookkiieee!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm sorry, but you're not making any sense.  Maybe Dr. Thorndyke with the Children can help you.",
+   "pt": "Sinto muito, mas o que você diz não faz sentido. Talvez o Dr. Thorndyke, da Prole, possa ajudar."
+  }
+ ]
+}

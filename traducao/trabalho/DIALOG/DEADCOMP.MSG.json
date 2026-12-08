@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/DEADCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This equipment is non-functional.",
+   "pt": "Este equipamento não está funcionando."
+  }
+ ]
+}

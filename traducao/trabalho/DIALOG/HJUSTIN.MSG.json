@@ -1,0 +1,495 @@
+{
+ "arquivo": "DIALOG/HJUSTIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sheriff Justin Greene.",
+   "pt": "Você vê o xerife Justin Greene."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Awe, it's the slayer of the innocents. I've heard of you, and you're lucky I have a badge stopping me\r\n from blowing you away on the spot. I suggest you leave our town--Right now. And stay away from our children.",
+   "pt": "Ora, se não é quem massacra inocentes. Eu já ouvi falar de você, e você tem sorte de eu ter um distintivo me impedindo de acabar com você aqui mesmo. Sugiro que saia da nossa cidade - agora. E fique longe das nossas crianças."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello sir! The name's Justin Greene. I'm the sheriff of this fine city. It there something I can\r\n do for you this fine day?",
+   "pt": "Olá, senhor! Meu nome é Justin Greene. Sou o xerife desta bela cidade. Posso fazer alguma coisa por você neste lindo dia?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello ma'am! The name's Justin Greene. I'm the sheriff of this fine city. It there something I can\r\n do for you this fine day?",
+   "pt": "Olá, senhora! Meu nome é Justin Greene. Sou o xerife desta bela cidade. Posso fazer alguma coisa por você neste lindo dia?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Well, spit it out!",
+   "pt": "Vamos, desembuche!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Decker hired me to kill some merchant and his wife.",
+   "pt": "O Decker me contratou para matar um comerciante e a esposa dele."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Decker tried to hire me to kill someone named Jain.",
+   "pt": "O Decker tentou me contratar para matar alguém chamada Jain."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing, sorry.",
+   "pt": "Nada, desculpe."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, I can't tell you. I'd be dead.",
+   "pt": "Desculpe, não posso contar. Seria o meu fim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, thank you. We try our best. It's really tough in a city this size, but we do the best we can with\r\n what we've got. It's hard when the thugs have better firepower than you do.",
+   "pt": "Bem, obrigado. A gente faz o melhor que pode. É muito difícil numa cidade deste tamanho, mas fazemos o que dá com o que temos. É complicado quando os bandidos têm mais poder de fogo que você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Valeu de novo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's time for you to leave, child killer.",
+   "pt": "Está na hora de você ir embora, infanticida."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "We couldn't have that. But, if you ever change your mind, please let me know. It's a dangerous\r\n place out there and someone has to stand up for what's right.",
+   "pt": "Não podemos deixar isso acontecer. Mas se mudar de ideia, me avise. É perigoso lá fora, e alguém precisa defender o que é certo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Excellent! I has already heard from other sources about his plan. You're the final confirmation I needed\r\n to take action against him. This is going to be rough, and I can use any help I can get. I can pay you 1000\r\n scripts. 200 now, and the rest when we're all done. What do you say?",
+   "pt": "Excelente! Eu já tinha ouvido de outras fontes sobre o plano dele. Você é a confirmação final de que eu precisava para agir contra ele. Vai ser difícil, e qualquer ajuda é bem-vinda. Posso pagar 1000 Hub Scripts. 200 agora e o resto quando tudo acabar. O que me diz?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You're too late...Damn! I knew he was responsible, I only wish I knew in time to stop him. In any case,\r\n you're the final witness I needed to act. We'll have to \"take him out.\" This is going to be rough, and I can\r\n use any help I can get. I can pay you 1000 scripts. 200 now, and the rest when we're all done. What do you say?",
+   "pt": "Você chegou tarde demais... Droga! Eu sabia que ele era o responsável, só queria ter descoberto a tempo de impedir. De qualquer modo, você é a testemunha final de que eu precisava para agir. Vamos ter que \"tirá-lo de cena\". Vai ser difícil, e qualquer ajuda é bem-vinda. Posso pagar 1000 Hub Scripts. 200 agora e o resto quando tudo acabar. O que me diz?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You're too late...How do I know you're not responsible? Decker's not likely to let someone know about his\r\n plans and live.",
+   "pt": "Você chegou tarde demais... Como sei que não é você o responsável? O Decker dificilmente deixaria alguém saber dos planos dele e continuar vivo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I just got word that she's already dead...wait a minute. How do I know that you're not the one responsible?\r\n Decker's not likely to let someone know about his plans and live.",
+   "pt": "Acabei de saber que ela já está morta... espere um minuto. Como sei que não é você o responsável? O Decker dificilmente deixaria alguém saber dos planos dele e continuar vivo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "It'll be a pleasure.",
+   "pt": "Será um prazer."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry, I want it all up front.",
+   "pt": "Desculpe, quero tudo adiantado."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No way! You're on your own.",
+   "pt": "De jeito nenhum! Você está sozinho nessa."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No way. You seem trustworthy, but I can't be sure that you won't leave us when it gets hot. This way,\r\n one of us has to survive to be sure you get paid. This way, it might add a 'little' bit of insurance.",
+   "pt": "De jeito nenhum. Você parece confiável, mas não tenho certeza de que não vai nos abandonar quando a coisa esquentar. Assim, um de nós precisa sobreviver para garantir que você receba. Isso pode dar um 'pouquinho' de seguro."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Let's do it.",
+   "pt": "Vamos nessa."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You're on your own, Sheriff.",
+   "pt": "Você está por conta própria, xerife."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Great! We can leave as soon as you're ready.",
+   "pt": "Ótimo! Podemos sair assim que você puder."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm ready.",
+   "pt": "Podemos ir."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Okay, Bye.",
+   "pt": "Certo, tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm really sorry to hear that. If you change your mind, let me know, but I can't wait very long.",
+   "pt": "Sinto muito ouvir isso. Se mudar de ideia, me avise, mas não posso esperar muito tempo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay, I'll do it. Just wait for me to get some supplies.",
+   "pt": "Certo, eu faço. Só espere eu pegar alguns suprimentos."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You're mad.",
+   "pt": "Você é louco."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Great! Let me know when you're ready. We'll wait for you, but don't take too long.",
+   "pt": "Ótimo! Avise quando puder ir. Vamos esperar por você, mas não demore."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What? Do you expect me to stand around and let him kill innocent people? I've a responsibility to this\r\n city, which I don't expect you to understand.",
+   "pt": "O quê? Espera que eu fique parado deixando ele matar gente inocente? Tenho uma responsabilidade com esta cidade, que não espero que você entenda."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You're right. Now's it's your turn.",
+   "pt": "Você tem razão. Agora é a sua vez."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "How dare you accuse me!",
+   "pt": "Como ousa me acusar!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I don't care what you think.",
+   "pt": "Não me importo com o que você pensa."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, he didn't try anything.",
+   "pt": "Bem, ele não tentou nada."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "We were in the Falcon, and there were a lot of people around",
+   "pt": "Estávamos no Falcon, e havia muita gente por perto"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm sorry. Decker's been playing us all against each other for years. I don't know who to trust any more.\r\n I really could use your help though. it'll be rough, but I'll pay you 1000 scripts. 200 now and 800 when\r\n we're done.",
+   "pt": "Desculpe. O Decker anda nos jogando uns contra os outros há anos. Não sei mais em quem confiar. Eu realmente poderia usar sua ajuda. Vai ser difícil, mas pago 1000 Hub Scripts. 200 agora e 800 quando terminarmos."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I know a rat when I smell one! You're lucky I don't have any proof, and I suggest you leave town before I find some.",
+   "pt": "Eu reconheço um rato quando sinto o cheiro! Você tem sorte de eu não ter provas, e sugiro que deixe a cidade antes que eu consiga alguma."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's very strange. I've never heard of Decker coming out of his office. He must be getting braver. That\r\n damn, murdering...argh! I'll get him yet! I'll tell you what, you help us out, and I'll pay you 1000 scripts--\r\n 200 now and 800 when we're all done. What do you say?",
+   "pt": "Que estranho. Nunca soube de o Decker sair do escritório. Ele deve estar ficando mais corajoso. Aquele maldito assassino... argh! Ainda vou pegá-lo! Vou te dizer uma coisa: você nos ajuda e eu pago 1000 Hub Scripts - 200 agora e 800 quando acabar. O que me diz?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "That's the biggest pile of Brahmin shit I've ever heard. Decker never leaves his office. I knew there was\r\n something not right about you. You're lucky I don't have any proof, and I suggest you leave town before I find\r\n some!",
+   "pt": "Essa é a maior bosta de Brahmin que já ouvi. O Decker nunca sai do escritório. Eu sabia que tinha algo errado com você. Você tem sorte de eu não ter provas, e sugiro que deixe a cidade antes que eu consiga alguma!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Okay, let's go...",
+   "pt": "Certo, vamos..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "So, you came to turn yourself in? I'm impressed.",
+   "pt": "Então você veio se entregar? Estou impressionado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Yes, I'm sorry.",
+   "pt": "Sim, desculpe."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Turn myself in? Don't make me laugh.",
+   "pt": "Me entregar? Não me faça rir."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Get him!",
+   "pt": "Peguem ele!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Get her!",
+   "pt": "Peguem ela!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Alright, into your cell you go.",
+   "pt": "Certo, para dentro da cela."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Just sit tight. You're not going anywhere for a while.",
+   "pt": "Fique aí e espere. Você não vai a lugar nenhum por um bom tempo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Fugitive! Get him!",
+   "pt": "Fugitivo! Peguem ele!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fugitive! Get her!",
+   "pt": "Fugitiva! Peguem ela!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Ready to go?",
+   "pt": "Podemos ir?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I can't believe Decker's finally dead. I never thought I'd see the day.",
+   "pt": "Não acredito que o Decker finalmente morreu. Nunca pensei que veria esse dia."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Have you changed your mind? We could still use you to get rid of that disease we talked about.",
+   "pt": "Mudou de ideia? Ainda poderíamos usar você para eliminar aquela doença de que falamos."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'll go.",
+   "pt": "Eu vou."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, desculpe."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Fah?",
+   "pt": "Fá?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "We're watching you.",
+   "pt": "Estamos de olho em você."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I have a crime to report!",
+   "pt": "Tenho um crime para denunciar!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You're doing a fine job.",
+   "pt": "Você está fazendo um ótimo trabalho."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Just stopping by. See ya.",
+   "pt": "Só passei por aqui. Até mais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Oula.",
+   "pt": "Oiá."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Hello again, sir. What can I do for you today?",
+   "pt": "Olá de novo, senhor. O que posso fazer por você hoje?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Hello again, ma'am. What can I do for you today?",
+   "pt": "Olá de novo, senhora. O que posso fazer por você hoje?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Hello. How can I help you?",
+   "pt": "Olá. Como posso ajudar?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Just sleep if off, okay?",
+   "pt": "Vá dormir pra isso passar, tá bem?"
+  }
+ ]
+}

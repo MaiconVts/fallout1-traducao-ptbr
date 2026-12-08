@@ -1,0 +1,341 @@
+{
+ "arquivo": "DIALOG/REBEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see: Vault Dweller.",
+   "pt": "Você vê: Habitante do Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see: Upset Vault Dweller.",
+   "pt": "Você vê: Habitante do Refúgio, aborrecido."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Thank you for saving us.",
+   "pt": "Obrigado por nos salvar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I was a little unsure that you could do it,\r\n but I trust you now.",
+   "pt": "Eu estava meio inseguro se você conseguiria, mas agora confio em você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Thank you! Thank you!",
+   "pt": "Obrigado! Obrigado!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You are a hero.  My little Bobby wants to be\r\n just like you when he grows up. I don't know if I like that.",
+   "pt": "Você é um herói. O meu pequeno Bobby quer ser igualzinho a você quando crescer. Não sei se gosto disso."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You are a heroine.  My little Bobby wants to be\r\n just like you when he grows up. I don't know if I like that.",
+   "pt": "Você é uma heroína. O meu pequeno Bobby quer ser igualzinho a você quando crescer. Não sei se gosto disso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You are a swell guy!",
+   "pt": "Você é um cara e tanto!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You are a swell gal!",
+   "pt": "Você é uma moça e tanto!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Are you sure you need that in here?",
+   "pt": "Tem certeza de que precisa disso aqui dentro?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "That's a weapon!",
+   "pt": "Isso é uma arma!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Have you actually used that against someone?",
+   "pt": "Você já usou isso contra alguém de verdade?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Why do you think it is necessary to carry a\r\n weapon in here?",
+   "pt": "Por que você acha necessário carregar uma arma aqui dentro?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hello! How goes the search?",
+   "pt": "Olá! Como vai a busca?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Pretty well.",
+   "pt": "Até que bem."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Not so good.",
+   "pt": "Não muito bem."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Ugh.",
+   "pt": "Ugh."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, that's good to hear. Keep up the good work, I guess.",
+   "pt": "Bem, é bom ouvir isso. Continue o bom trabalho, eu acho."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "We knew that there was no hope. I don't think we'll get a\r\n new chip in time. I think that some of us should move\r\n outside before it's too late.",
+   "pt": "Sabíamos que não havia esperança. Acho que não vamos conseguir um chip novo a tempo. Acho que alguns de nós deveriam sair antes que seja tarde demais."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I don't think that's a good idea.",
+   "pt": "Não acho que seja uma boa ideia."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hmm. That might be best.",
+   "pt": "Hmm. Talvez seja o melhor."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Please hurry.",
+   "pt": "Por favor, apresse-se."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Don't worry, I'll find the chip.",
+   "pt": "Não se preocupe, eu vou achar o chip."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Maybe you should come to one of our meetings. Theresa has some\r\n good ideas. We meet in her room on the second level, at five\r\n o'clock each evening.",
+   "pt": "Talvez você devesse vir a uma das nossas reuniões. A Theresa tem boas ideias. Nos reunimos no quarto dela, no segundo nível, às cinco horas de cada tarde."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'll think about it.",
+   "pt": "Vou pensar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No thanks. I have work to do.",
+   "pt": "Não, valeu. Tenho trabalho a fazer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That's what Theresa thinks. She's got it all worked out.\r\n We're thinking of leaving the Vault soon.",
+   "pt": "É o que a Theresa pensa. Ela tem tudo planejado. Estamos pensando em deixar o Refúgio em breve."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Good luck.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't think you should leave just yet.",
+   "pt": "Acho que você não deveria ir embora ainda."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Why did the Overseer pick you? It's obvious you couldn't find your\r\n shoelaces, much less a new water chip. Oh well.",
+   "pt": "Por que o Supervisor escolheu você? É óbvio que você não acharia nem os próprios cadarços, quanto mais um chip de água novo. Enfim."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Urgh.",
+   "pt": "Urgh."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Don't you have a job to do? Hurry and find the chip!",
+   "pt": "Você não tem um trabalho a fazer? Corra e ache o chip!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Don't tell me what to do, loser boy!",
+   "pt": "Não me diga o que fazer, seu perdedor!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Fine! Some people.",
+   "pt": "Tudo bem! Tem gente que..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Gdorf!",
+   "pt": "Gdorf!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You've sealed the fate of everyone in this Vault, traitor. I hope you are\r\n satisfied with yourself.",
+   "pt": "Você selou o destino de todos neste Refúgio, e isso é traição. Espero que esteja feliz com isso."
+  },
+  {
+   "i": 40,
+   "n": 1000,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 41,
+   "n": 1001,
+   "som": "",
+   "en": "Vault13",
+   "pt": "Refúgio13"
+  },
+  {
+   "i": 42,
+   "n": 1002,
+   "som": "",
+   "en": "Vault-13",
+   "pt": "Refúgio-13"
+  },
+  {
+   "i": 43,
+   "n": 1003,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 44,
+   "n": 1100,
+   "som": "",
+   "en": "The Overseer just wants to keep everyone under his control in here. We\r\n need to go out into the world for ourselves.",
+   "pt": "O Supervisor só quer manter todo mundo aqui dentro sob o seu controle. Precisamos sair pelo mundo por conta própria."
+  },
+  {
+   "i": 45,
+   "n": 1101,
+   "som": "",
+   "en": "The Vault has been our home, but it just won't last any longer. It's time\r\n to make a new home.",
+   "pt": "O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar."
+  },
+  {
+   "i": 46,
+   "n": 1102,
+   "som": "",
+   "en": "The Vault has been our home, but it just won't last any longer. It's time\r\n to make a new home.",
+   "pt": "O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar."
+  },
+  {
+   "i": 47,
+   "n": 1103,
+   "som": "",
+   "en": "The Vault has been our home, but it just won't last any longer. It's time\r\n to make a new home.",
+   "pt": "O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar."
+  }
+ ]
+}

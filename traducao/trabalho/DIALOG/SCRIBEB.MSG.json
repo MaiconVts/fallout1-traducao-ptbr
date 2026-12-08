@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/SCRIBEB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Scribe",
+   "pt": "Escriba"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Vree's my idol.",
+   "pt": "A Vree é o meu ídolo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Vree is so pretty.",
+   "pt": "A Vree é tão bonita."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sophia sure is nice.",
+   "pt": "A Sophia é muito gentil."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Derek is the bee's knees.",
+   "pt": "O Derek é o máximo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Will the universe continue to expand, or will it eventually\r\n collapse back in on itself?",
+   "pt": "O universo vai continuar se expandindo ou vai acabar colapsando sobre si mesmo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I love those old books and magazines, but they are so hard\r\n to come by.",
+   "pt": "Adoro aqueles livros e revistas antigos, mas são tão difíceis de achar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Knowledge is power.",
+   "pt": "Conhecimento é poder."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The pen is mightier than the sword.",
+   "pt": "A pena é mais poderosa que a espada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Technology must be preserved.",
+   "pt": "A tecnologia precisa ser preservada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Science is so much fun.",
+   "pt": "A ciência é tão divertida."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've seen an alien space ship before.",
+   "pt": "Eu já vi uma nave alienígena."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Did you know that the sun is actually a big nuclear reaction?\r\n Similar to what ended the old world, except it's fission,\r\n no fusion.",
+   "pt": "Sabia que o sol é, na verdade, uma enorme reação nuclear? Parecida com a que acabou com o mundo antigo, só que é fissão, não fusão."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Did you know that a black hole is actually an opening to another\r\n universe? I have it all worked out on paper. Too bad\r\n there won't be any more space travel until long after I'm dead.",
+   "pt": "Sabia que um buraco negro é, na verdade, uma abertura para outro universo? Eu tenho tudo calculado no papel. Pena que não vai haver viagem espacial até muito depois de eu morrer."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Did you know that the hydrogen atom is 99.9843425% empty space?",
+   "pt": "Sabia que o átomo de hidrogênio é 99,9843425% espaço vazio?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Time travel will one day be possible and we might be able to\r\n prevent the disaster that ruined our world in the past. But\r\n wouldn't that . . . stop us from going back if it was fixed . . .\r\n oh, my head hurts.",
+   "pt": "Um dia a viagem no tempo será possível, e talvez a gente consiga evitar o desastre que arruinou o nosso mundo no passado. Mas isso não... nos impediria de voltar, se já estivesse consertado... ai, minha cabeça dói."
+  }
+ ]
+}

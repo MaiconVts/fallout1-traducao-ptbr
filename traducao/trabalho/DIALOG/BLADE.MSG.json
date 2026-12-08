@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/BLADE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Have a nice day.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nice weather we are having today.",
+   "pt": "Que belo tempo estamos tendo hoje."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I wonder if it will rain.",
+   "pt": "Será que vai chover?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Have you ever seen the rain glow?",
+   "pt": "Você já viu a chuva brilhar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Gotta get back to work.",
+   "pt": "Preciso voltar ao trabalho."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We don't get many outsiders here.",
+   "pt": "A gente não recebe muitos forasteiros aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Gotta go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "See ya.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "We won't forget you.",
+   "pt": "Não vamos esquecer você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nice to have you on our side.",
+   "pt": "É bom ter você do nosso lado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Things are going to be better now.",
+   "pt": "As coisas vão melhorar agora."
+  }
+ ]
+}

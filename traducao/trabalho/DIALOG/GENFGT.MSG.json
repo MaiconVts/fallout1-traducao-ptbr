@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GENFGT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Far Go Trader Merchant.",
+   "pt": "Você vê um comerciante dos Far Go Traders."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Get the hell out.",
+   "pt": "Dê o fora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Take off or you won't live to regret it.",
+   "pt": "Suma ou você não vai viver para se arrepender."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Skag!",
+   "pt": "Skag!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Do you want some of this, punk?",
+   "pt": "Quer um pouco disto, figura?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ready for some more punishment?",
+   "pt": "Quer mais castigo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Don't make me hurt you again!",
+   "pt": "Não me obrigue a machucar você de novo!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Do you have a death wish or something? Get lost.",
+   "pt": "Você tem desejo de morte ou o quê? Suma."
+  }
+ ]
+}

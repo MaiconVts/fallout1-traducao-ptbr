@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/GUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Not scared.",
+   "pt": "Sem medo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm scared.",
+   "pt": "Estou com medo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm on duty. Go away.",
+   "pt": "Estou de serviço. Vá embora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Be good in this town or you'll answer to me.",
+   "pt": "Comporte-se nesta cidade ou vai se ver comigo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Got any donuts?",
+   "pt": "Tem rosquinha aí?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ever get the feeling you're being watched? Like you're being controlled\r\n by some distant being? I do.",
+   "pt": "Já teve a sensação de que estão te vigiando? Como se algum ser distante controlasse você? Eu tenho."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Did you hear what the Rad Scorpion did to Bill?  They're still trying to\r\n locate his legs.",
+   "pt": "Soube o que o Escorpião Radioativo fez com o Bill? Ainda estão tentando achar as pernas dele."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "So you think you can handle a Rad Scorpion, huh?",
+   "pt": "Então você acha que dá conta de um Escorpião Radioativo, é?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You don't look very tough to me.",
+   "pt": "Você não me parece ter muita fibra."
+  }
+ ]
+}

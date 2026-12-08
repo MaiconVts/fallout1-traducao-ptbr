@@ -1,0 +1,6088 @@
+{
+ "arquivo": "DIALOG/OBJ_DUDE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 500,
+   "som": "",
+   "en": "After destroying the Master and his lab which he was creating his army of Super Mutants, you\r\n return home, only to discover that you are thrown out of your vault for being too destructive. Thank you\r\n for playing Fallout. ",
+   "pt": "Depois de destruir o Mestre e o laboratório onde ele criava o seu exército de Supermutantes, você volta para casa e descobre que o Refúgio expulsou você por causa de tanta destruição. Agradecemos por jogar Fallout."
+  },
+  {
+   "i": 1,
+   "n": 970,
+   "som": "",
+   "en": "That is my name.",
+   "pt": "Esse é o meu nome."
+  },
+  {
+   "i": 2,
+   "n": 971,
+   "som": "",
+   "en": "You are talking to me.",
+   "pt": "Você está falando comigo."
+  },
+  {
+   "i": 3,
+   "n": 972,
+   "som": "",
+   "en": "Why do you ask silly questions. I am that person.",
+   "pt": "Por que fazer perguntas bobas? Eu sou essa pessoa."
+  },
+  {
+   "i": 4,
+   "n": 980,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 5,
+   "n": 981,
+   "som": "",
+   "en": "Sorry. No clue.",
+   "pt": "Desculpe. Nenhuma ideia."
+  },
+  {
+   "i": 6,
+   "n": 982,
+   "som": "",
+   "en": "Never heard of it.",
+   "pt": "Nunca ouvi falar."
+  },
+  {
+   "i": 7,
+   "n": 2800,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 8,
+   "n": 2801,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 9,
+   "n": 2802,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 10,
+   "n": 2803,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 11,
+   "n": 2804,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 12,
+   "n": 2805,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 13,
+   "n": 2900,
+   "som": "",
+   "en": "Isn't he some big important guy?",
+   "pt": "Ele não é algum figurão importante?"
+  },
+  {
+   "i": 14,
+   "n": 2901,
+   "som": "",
+   "en": "I dunno, but the watershed might have one.",
+   "pt": "Sei lá, mas o galpão de água deve ter um."
+  },
+  {
+   "i": 15,
+   "n": 2902,
+   "som": "",
+   "en": "Yer standing in it.  All that's left of it, at least.  This\r\n place is dying, slowly but surely.",
+   "pt": "Cê tá dentro dele. O que sobrou dele, pelo menos. Este lugar está morrendo, devagar mas com certeza."
+  },
+  {
+   "i": 16,
+   "n": 2903,
+   "som": "",
+   "en": "Oh, I like him, I do.  You can find him at the Hall.",
+   "pt": "Ah, eu gosto dele, gosto mesmo. Cê acha ele no Salão."
+  },
+  {
+   "i": 17,
+   "n": 2904,
+   "som": "",
+   "en": "It's to the north.  Watch out for the guards.  They take their\r\n job real serious like.",
+   "pt": "Fica ao norte. Cuidado com os guardas. Eles levam o trabalho bem a sério."
+  },
+  {
+   "i": 18,
+   "n": 2905,
+   "som": "",
+   "en": "The Hall of the Dead.  Where Set does his business.  It's smack\r\n right in the center of Necropolis.",
+   "pt": "O Salão dos Mortos. Onde o Set faz os negócios dele. Fica bem no centro de Necropolis."
+  },
+  {
+   "i": 19,
+   "n": 3400,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 20,
+   "n": 3401,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 21,
+   "n": 3402,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 22,
+   "n": 3403,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 23,
+   "n": 3404,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 24,
+   "n": 3405,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 25,
+   "n": 3500,
+   "som": "",
+   "en": "Isn't he some big important guy?",
+   "pt": "Ele não é algum figurão importante?"
+  },
+  {
+   "i": 26,
+   "n": 3501,
+   "som": "",
+   "en": "I dunno, but the watershed might have one.",
+   "pt": "Sei lá, mas o galpão de água deve ter um."
+  },
+  {
+   "i": 27,
+   "n": 3502,
+   "som": "",
+   "en": "Yer standing in it.  All that's left of it, at least.  This\r\n place is dying, slowly but surely.",
+   "pt": "Cê tá dentro dele. O que sobrou dele, pelo menos. Este lugar está morrendo, devagar mas com certeza."
+  },
+  {
+   "i": 28,
+   "n": 3503,
+   "som": "",
+   "en": "Oh, I like him, I do.  You can find him at the Hall.",
+   "pt": "Ah, eu gosto dele, gosto mesmo. Cê acha ele no Salão."
+  },
+  {
+   "i": 29,
+   "n": 3504,
+   "som": "",
+   "en": "It's to the north.  Watch out for the guards.  They take their\r\n job real serious like.",
+   "pt": "Fica ao norte. Cuidado com os guardas. Eles levam o trabalho bem a sério."
+  },
+  {
+   "i": 30,
+   "n": 3505,
+   "som": "",
+   "en": "The Hall of the Dead.  Where Set does his business.  It's smack\r\n right in the center of Necropolis.",
+   "pt": "O Salão dos Mortos. Onde o Set faz os negócios dele. Fica bem no centro de Necropolis."
+  },
+  {
+   "i": 31,
+   "n": 4000,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 32,
+   "n": 4001,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 33,
+   "n": 4002,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 34,
+   "n": 4003,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 35,
+   "n": 4004,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 36,
+   "n": 4005,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 37,
+   "n": 4100,
+   "som": "",
+   "en": "Isn't he some big important guy?",
+   "pt": "Ele não é algum figurão importante?"
+  },
+  {
+   "i": 38,
+   "n": 4101,
+   "som": "",
+   "en": "I dunno, but the watershed might have one.",
+   "pt": "Sei lá, mas o galpão de água deve ter um."
+  },
+  {
+   "i": 39,
+   "n": 4102,
+   "som": "",
+   "en": "Yer standing in it.  All that's left of it, at least.  This\r\n place is dying, slowly but surely.",
+   "pt": "Cê tá dentro dele. O que sobrou dele, pelo menos. Este lugar está morrendo, devagar mas com certeza."
+  },
+  {
+   "i": 40,
+   "n": 4103,
+   "som": "",
+   "en": "Oh, I like him, I do.  You can find him at the Hall.",
+   "pt": "Ah, eu gosto dele, gosto mesmo. Cê acha ele no Salão."
+  },
+  {
+   "i": 41,
+   "n": 4104,
+   "som": "",
+   "en": "Watch out for the guards.  They take their job real\r\n serious like.",
+   "pt": "Cuidado com os guardas. Eles levam o trabalho bem a sério."
+  },
+  {
+   "i": 42,
+   "n": 4105,
+   "som": "",
+   "en": "The Hall of the Dead.  Where Set does his business.  It's smack\r\n right in the center of Necropolis.",
+   "pt": "O Salão dos Mortos. Onde o Set faz os negócios dele. Fica bem no centro de Necropolis."
+  },
+  {
+   "i": 43,
+   "n": 4600,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 44,
+   "n": 4601,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 45,
+   "n": 4602,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 46,
+   "n": 4603,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 47,
+   "n": 4604,
+   "som": "",
+   "en": "Waterchip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 48,
+   "n": 4605,
+   "som": "",
+   "en": "Vault-13",
+   "pt": "Refúgio-13"
+  },
+  {
+   "i": 49,
+   "n": 4606,
+   "som": "",
+   "en": "Vault13",
+   "pt": "Refúgio13"
+  },
+  {
+   "i": 50,
+   "n": 4607,
+   "som": "",
+   "en": "Medic",
+   "pt": "Médico"
+  },
+  {
+   "i": 51,
+   "n": 4608,
+   "som": "",
+   "en": "Healing",
+   "pt": "Cura"
+  },
+  {
+   "i": 52,
+   "n": 4609,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 53,
+   "n": 4700,
+   "som": "",
+   "en": "This is where we live. You should understand that.",
+   "pt": "É aqui que nós vivemos. Você deveria entender isso."
+  },
+  {
+   "i": 54,
+   "n": 4701,
+   "som": "",
+   "en": "The chip controls the level of purity in the underground water\r\n supply. It is a critical piece of equipment that cannot be repaired.",
+   "pt": "O chip controla o nível de pureza do abastecimento de água subterrâneo. É um equipamento essencial, que não pode ser consertado."
+  },
+  {
+   "i": 55,
+   "n": 4702,
+   "som": "",
+   "en": "A good man doing a difficult job.",
+   "pt": "Um bom homem fazendo um trabalho difícil."
+  },
+  {
+   "i": 56,
+   "n": 4703,
+   "som": "",
+   "en": "The chip controls the level of purity in the underground water\r\n supply. It is a critical piece of equipment that cannot be repaired.",
+   "pt": "O chip controla o nível de pureza do abastecimento de água subterrâneo. É um equipamento essencial, que não pode ser consertado."
+  },
+  {
+   "i": 57,
+   "n": 4704,
+   "som": "",
+   "en": "The chip controls the level of purity in the underground water\r\n supply. It is a critical piece of equipment that cannot be repaired.",
+   "pt": "O chip controla o nível de pureza do abastecimento de água subterrâneo. É um equipamento essencial, que não pode ser consertado."
+  },
+  {
+   "i": 58,
+   "n": 4705,
+   "som": "",
+   "en": "This is where we live. You should understand that.",
+   "pt": "É aqui que nós vivemos. Você deveria entender isso."
+  },
+  {
+   "i": 59,
+   "n": 4706,
+   "som": "",
+   "en": "This is where we live. You should understand that.",
+   "pt": "É aqui que nós vivemos. Você deveria entender isso."
+  },
+  {
+   "i": 60,
+   "n": 4607,
+   "som": "",
+   "en": "The medic is on the first floor, in the medlab. Go there if you are\r\n hurt.",
+   "pt": "O médico fica no primeiro andar, no laboratório médico. Vá até lá se tiver se machucado."
+  },
+  {
+   "i": 61,
+   "n": 4608,
+   "som": "",
+   "en": "The medic is on the first floor, in the medlab. Go there if you are\r\n hurt.",
+   "pt": "O médico fica no primeiro andar, no laboratório médico. Vá até lá se tiver se machucado."
+  },
+  {
+   "i": 62,
+   "n": 4609,
+   "som": "",
+   "en": "The library is on the west wing of the third floor. That's where the\r\n research computers are located.",
+   "pt": "A biblioteca fica na ala oeste do terceiro andar. É onde estão os computadores de pesquisa."
+  },
+  {
+   "i": 63,
+   "n": 7000,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 64,
+   "n": 7001,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 65,
+   "n": 7002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 66,
+   "n": 7003,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 67,
+   "n": 7004,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 68,
+   "n": 7005,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 69,
+   "n": 7006,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 70,
+   "n": 7007,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 71,
+   "n": 7008,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 72,
+   "n": 7100,
+   "som": "",
+   "en": "Killian is the mayor. He runs a store.",
+   "pt": "Killian é o prefeito. Ele tem uma loja."
+  },
+  {
+   "i": 73,
+   "n": 7101,
+   "som": "",
+   "en": "Gizmo runs a casino. He seems okay.",
+   "pt": "Gizmo tem um cassino. Parece gente boa."
+  },
+  {
+   "i": 74,
+   "n": 7102,
+   "som": "",
+   "en": "This is Junktown.",
+   "pt": "Isto é Junktown."
+  },
+  {
+   "i": 75,
+   "n": 7103,
+   "som": "",
+   "en": "Umm, I think it is a real small place. I've never been there.",
+   "pt": "Hum, acho que é um lugar bem pequeno. Nunca estive lá."
+  },
+  {
+   "i": 76,
+   "n": 7104,
+   "som": "",
+   "en": "It's a larger city somewhere to the south.",
+   "pt": "É uma cidade maior em algum lugar ao sul."
+  },
+  {
+   "i": 77,
+   "n": 7105,
+   "som": "",
+   "en": "What? I'm sorry.",
+   "pt": "O quê? Desculpe."
+  },
+  {
+   "i": 78,
+   "n": 7106,
+   "som": "",
+   "en": "It's a large building in the northwest part of town.",
+   "pt": "É um prédio grande na parte noroeste da cidade."
+  },
+  {
+   "i": 79,
+   "n": 7107,
+   "som": "",
+   "en": "Killian's store? It's in the center of town.",
+   "pt": "A loja do Killian? Fica no centro da cidade."
+  },
+  {
+   "i": 80,
+   "n": 7108,
+   "som": "",
+   "en": "I dunno, but the name scares me.",
+   "pt": "Não sei, mas só o nome já me dá medo."
+  },
+  {
+   "i": 81,
+   "n": 7600,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 82,
+   "n": 7601,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 83,
+   "n": 7602,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 84,
+   "n": 7603,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 85,
+   "n": 7604,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 86,
+   "n": 7605,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 87,
+   "n": 7606,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 88,
+   "n": 7607,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 89,
+   "n": 7608,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 90,
+   "n": 7700,
+   "som": "",
+   "en": "Killian is the mayor.  He took over when his dad died.",
+   "pt": "Killian é o prefeito. Ele assumiu quando o pai dele morreu."
+  },
+  {
+   "i": 91,
+   "n": 7701,
+   "som": "",
+   "en": "Gizmo is a big man in Junktown.  He runs the casino, and the\r\n boxing ring.  He makes a lot of money, and buys a lot of stuff from the\r\n Hub.",
+   "pt": "Gizmo é um figurão em Junktown. Ele toca o cassino e o ringue de boxe. Ganha muito dinheiro e compra muita coisa do Hub."
+  },
+  {
+   "i": 92,
+   "n": 7702,
+   "som": "",
+   "en": "This is Junktown.",
+   "pt": "Isto é Junktown."
+  },
+  {
+   "i": 93,
+   "n": 7703,
+   "som": "",
+   "en": "Well, it's a really small community to the north.  The people who\r\n live there are mostly farmers.  We occasionally trade with them, but they\r\n mostly want to be left alone.",
+   "pt": "Bem, é uma comunidade bem pequena ao norte. Quem mora lá é, na maioria, fazendeiro. De vez em quando negociamos com eles, mas eles só querem ficar sossegados."
+  },
+  {
+   "i": 94,
+   "n": 7704,
+   "som": "",
+   "en": "The Hub is the center of commerce around here.  Almost all of the\r\n traders come from the Hub.  They have some companies there that still\r\n make things.  If you want, you can go with one of their trading parties\r\n back to the Hub.",
+   "pt": "O Hub é o centro do comércio por aqui. Quase todos os comerciantes vêm do Hub. Lá ainda existem algumas empresas que fabricam coisas. Se quiser, você pode voltar para o Hub com uma das caravanas deles."
+  },
+  {
+   "i": 95,
+   "n": 7705,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 96,
+   "n": 7706,
+   "som": "",
+   "en": "Gizmo runs it.  Watch out for the slot machines, you can lose a\r\n lot of money if you play them.",
+   "pt": "Quem toca é o Gizmo. Cuidado com os caça-níqueis, dá para perder muito dinheiro neles."
+  },
+  {
+   "i": 97,
+   "n": 7707,
+   "som": "",
+   "en": "Darkwaters?  It's in the center of town.  You can barter with\r\n him, or pay cash.",
+   "pt": "Darkwater? Fica no centro da cidade. Dá para negociar com ele ou pagar à vista."
+  },
+  {
+   "i": 98,
+   "n": 7708,
+   "som": "",
+   "en": "I hear people talking about it, but I've never seen it.  They\r\n say it roams the desert, striking mostly at night.",
+   "pt": "Ouço o povo falar dele, mas nunca vi. Dizem que ele vaga pelo deserto, atacando principalmente à noite."
+  },
+  {
+   "i": 99,
+   "n": 8200,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 100,
+   "n": 8201,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 101,
+   "n": 8202,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 102,
+   "n": 8203,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 103,
+   "n": 8204,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 104,
+   "n": 8205,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 105,
+   "n": 8206,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 106,
+   "n": 8207,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 107,
+   "n": 8208,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 108,
+   "n": 8300,
+   "som": "",
+   "en": "Killian is the mayor.  He took over when his dad died.",
+   "pt": "Killian é o prefeito. Ele assumiu quando o pai dele morreu."
+  },
+  {
+   "i": 109,
+   "n": 8301,
+   "som": "",
+   "en": "Gizmo is a big man in Junktown.  He runs the casino, and the\r\n boxing ring.  He makes a lot of money, and buys a lot of stuff from the\r\n Hub.",
+   "pt": "Gizmo é um figurão em Junktown. Ele toca o cassino e o ringue de boxe. Ganha muito dinheiro e compra muita coisa do Hub."
+  },
+  {
+   "i": 110,
+   "n": 8302,
+   "som": "",
+   "en": "This is Junktown.",
+   "pt": "Isto é Junktown."
+  },
+  {
+   "i": 111,
+   "n": 8303,
+   "som": "",
+   "en": "Well, it's a really small community to the north.  The people who\r\n live there are mostly farmers.  We occasionally trade with them, but they\r\n mostly want to be left alone.",
+   "pt": "Bem, é uma comunidade bem pequena ao norte. Quem mora lá é, na maioria, fazendeiro. De vez em quando negociamos com eles, mas eles só querem ficar sossegados."
+  },
+  {
+   "i": 112,
+   "n": 8304,
+   "som": "",
+   "en": "The Hub is the center of commerce around here.  Almost all of the\r\n traders come from the Hub.  They have some companies there that still\r\n make things.  If you want, you can go with one of their trading parties\r\n back to the Hub.",
+   "pt": "O Hub é o centro do comércio por aqui. Quase todos os comerciantes vêm do Hub. Lá ainda existem algumas empresas que fabricam coisas. Se quiser, você pode voltar para o Hub com uma das caravanas deles."
+  },
+  {
+   "i": 113,
+   "n": 8305,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 114,
+   "n": 8306,
+   "som": "",
+   "en": "Gizmo runs it.  Watch out for the slot machines, you can lose a\r\n lot of money if you play them.",
+   "pt": "Quem toca é o Gizmo. Cuidado com os caça-níqueis, dá para perder muito dinheiro neles."
+  },
+  {
+   "i": 115,
+   "n": 8307,
+   "som": "",
+   "en": "Darkwaters?  It's in the center of town.  You can barter with\r\n him, or pay cash.",
+   "pt": "Darkwater? Fica no centro da cidade. Dá para negociar com ele ou pagar à vista."
+  },
+  {
+   "i": 116,
+   "n": 8308,
+   "som": "",
+   "en": "I hear people talking about it, but I've never seen it.  They\r\n say it roams the desert, striking mostly at night.",
+   "pt": "Ouço o povo falar dele, mas nunca vi. Dizem que ele vaga pelo deserto, atacando principalmente à noite."
+  },
+  {
+   "i": 117,
+   "n": 8800,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 118,
+   "n": 8801,
+   "som": "",
+   "en": "The War",
+   "pt": "A Guerra"
+  },
+  {
+   "i": 119,
+   "n": 8802,
+   "som": "",
+   "en": "The Exodus",
+   "pt": "O Êxodo"
+  },
+  {
+   "i": 120,
+   "n": 8803,
+   "som": "",
+   "en": "The Strange Army",
+   "pt": "O Exército Estranho"
+  },
+  {
+   "i": 121,
+   "n": 8804,
+   "som": "",
+   "en": "The Brotherhood",
+   "pt": "A Irmandade"
+  },
+  {
+   "i": 122,
+   "n": 8805,
+   "som": "",
+   "en": "The Merchants",
+   "pt": "Os Comerciantes"
+  },
+  {
+   "i": 123,
+   "n": 8806,
+   "som": "",
+   "en": "The Missing Caravans",
+   "pt": "As Caravanas Desaparecidas"
+  },
+  {
+   "i": 124,
+   "n": 8807,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 125,
+   "n": 8808,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 126,
+   "n": 8809,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 127,
+   "n": 8810,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 128,
+   "n": 8811,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 129,
+   "n": 8812,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 130,
+   "n": 8813,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 131,
+   "n": 8900,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 132,
+   "n": 8901,
+   "som": "",
+   "en": "A terribly low point in the human history which formed our present world. We preserve the knowledge\r\n from the War to prevent another holocaust.",
+   "pt": "Um ponto terrivelmente baixo na história da humanidade, que formou o nosso mundo atual. Preservamos o conhecimento da Guerra para impedir outro holocausto."
+  },
+  {
+   "i": 133,
+   "n": 8902,
+   "som": "",
+   "en": "A difficult and sorrowful decision. We lost a great many people who chose to go off on their own\r\n rather than traveling with the main force searching for a safe haven to live.",
+   "pt": "Uma decisão difícil e dolorosa. Perdemos muita gente que preferiu seguir por conta própria, em vez de viajar com o grupo principal em busca de um abrigo seguro para viver."
+  },
+  {
+   "i": 134,
+   "n": 8903,
+   "som": "",
+   "en": "I don't know much about it. The reports I've hear is that they are amassing somewhere to the north of us.",
+   "pt": "Não sei muito a respeito. Os relatórios que ouvi dizem que eles estão se reunindo em algum lugar ao norte de nós."
+  },
+  {
+   "i": 135,
+   "n": 8904,
+   "som": "",
+   "en": "That is where we stand.",
+   "pt": "É aqui que estamos."
+  },
+  {
+   "i": 136,
+   "n": 8905,
+   "som": "",
+   "en": "Those Water Merchants are thieving bastards, but of the other groups, I have no opinion.",
+   "pt": "Aqueles Water Merchants são uns canalhas ladrões, mas, quanto aos outros grupos, não tenho opinião."
+  },
+  {
+   "i": 137,
+   "n": 8906,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 138,
+   "n": 8907,
+   "som": "",
+   "en": "A slime pit for those vile merchants. Though, occasionally, we will let one of the more civil trading companies\r\n exchange goods with us.",
+   "pt": "Um poço de lodo para aqueles comerciantes vis. Embora, de vez em quando, deixemos uma das companhias de comércio mais civilizadas trocar mercadorias conosco."
+  },
+  {
+   "i": 139,
+   "n": 8908,
+   "som": "",
+   "en": "They are a cult.",
+   "pt": "São um culto."
+  },
+  {
+   "i": 140,
+   "n": 8909,
+   "som": "",
+   "en": "They are the future of the Brotherhood.",
+   "pt": "São o futuro da Irmandade."
+  },
+  {
+   "i": 141,
+   "n": 8910,
+   "som": "",
+   "en": "They are the keepers of the knowledge.",
+   "pt": "São os guardiões do conhecimento."
+  },
+  {
+   "i": 142,
+   "n": 8911,
+   "som": "",
+   "en": "They are the ones who make the weapons for the Brotherhood.",
+   "pt": "São quem fabrica as armas da Irmandade."
+  },
+  {
+   "i": 143,
+   "n": 8912,
+   "som": "",
+   "en": "They are the protectors of the Brotherhood.",
+   "pt": "São os protetores da Irmandade."
+  },
+  {
+   "i": 144,
+   "n": 8913,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 145,
+   "n": 9400,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 146,
+   "n": 9401,
+   "som": "",
+   "en": "The War",
+   "pt": "A Guerra"
+  },
+  {
+   "i": 147,
+   "n": 9402,
+   "som": "",
+   "en": "The Exodus",
+   "pt": "O Êxodo"
+  },
+  {
+   "i": 148,
+   "n": 9403,
+   "som": "",
+   "en": "The Strange Army",
+   "pt": "O Exército Estranho"
+  },
+  {
+   "i": 149,
+   "n": 9404,
+   "som": "",
+   "en": "The Brotherhood",
+   "pt": "A Irmandade"
+  },
+  {
+   "i": 150,
+   "n": 9405,
+   "som": "",
+   "en": "The Merchants",
+   "pt": "Os Comerciantes"
+  },
+  {
+   "i": 151,
+   "n": 9406,
+   "som": "",
+   "en": "The Missing Caravans",
+   "pt": "As Caravanas Desaparecidas"
+  },
+  {
+   "i": 152,
+   "n": 9407,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 153,
+   "n": 9408,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 154,
+   "n": 9409,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 155,
+   "n": 9410,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 156,
+   "n": 9411,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 157,
+   "n": 9412,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 158,
+   "n": 9413,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 159,
+   "n": 9500,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 160,
+   "n": 9501,
+   "som": "",
+   "en": "A terribly low point in the human history which formed our present world. We preserve the knowledge\r\n from the War to prevent another holocaust.",
+   "pt": "Um ponto terrivelmente baixo na história da humanidade, que formou o nosso mundo atual. Preservamos o conhecimento da Guerra para impedir outro holocausto."
+  },
+  {
+   "i": 161,
+   "n": 9502,
+   "som": "",
+   "en": "A difficult and sorrowful decision. We lost a great many people who chose to go off on their own\r\n rather than traveling with the main force searching for a safe haven to live.",
+   "pt": "Uma decisão difícil e dolorosa. Perdemos muita gente que preferiu seguir por conta própria, em vez de viajar com o grupo principal em busca de um abrigo seguro para viver."
+  },
+  {
+   "i": 162,
+   "n": 9503,
+   "som": "",
+   "en": "I don't know much about it. The reports I've hear is that they are amassing somewhere to the north of us.",
+   "pt": "Não sei muito a respeito. Os relatórios que ouvi dizem que eles estão se reunindo em algum lugar ao norte de nós."
+  },
+  {
+   "i": 163,
+   "n": 9504,
+   "som": "",
+   "en": "That is where we stand.",
+   "pt": "É aqui que estamos."
+  },
+  {
+   "i": 164,
+   "n": 9505,
+   "som": "",
+   "en": "Those Water Merchants are thieving bastards, but of the other groups, I have no opinion.",
+   "pt": "Aqueles Water Merchants são uns canalhas ladrões, mas, quanto aos outros grupos, não tenho opinião."
+  },
+  {
+   "i": 165,
+   "n": 9506,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 166,
+   "n": 9507,
+   "som": "",
+   "en": "A slime pit for those vile merchants. Though, occasionally, we will let one of the more civil trading companies\r\n exchange goods with us.",
+   "pt": "Um poço de lodo para aqueles comerciantes vis. Embora, de vez em quando, deixemos uma das companhias de comércio mais civilizadas trocar mercadorias conosco."
+  },
+  {
+   "i": 167,
+   "n": 9508,
+   "som": "",
+   "en": "They are a cult.",
+   "pt": "São um culto."
+  },
+  {
+   "i": 168,
+   "n": 9509,
+   "som": "",
+   "en": "They are the future of the Brotherhood.",
+   "pt": "São o futuro da Irmandade."
+  },
+  {
+   "i": 169,
+   "n": 9510,
+   "som": "",
+   "en": "They are the keepers of the knowledge.",
+   "pt": "São os guardiões do conhecimento."
+  },
+  {
+   "i": 170,
+   "n": 9511,
+   "som": "",
+   "en": "They are the ones who make the weapons for the Brotherhood.",
+   "pt": "São quem fabrica as armas da Irmandade."
+  },
+  {
+   "i": 171,
+   "n": 9512,
+   "som": "",
+   "en": "They are the protectors of the Brotherhood.",
+   "pt": "São os protetores da Irmandade."
+  },
+  {
+   "i": 172,
+   "n": 9513,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 173,
+   "n": 10000,
+   "som": "",
+   "en": "The Master",
+   "pt": "O Mestre"
+  },
+  {
+   "i": 174,
+   "n": 10001,
+   "som": "",
+   "en": "The War",
+   "pt": "A Guerra"
+  },
+  {
+   "i": 175,
+   "n": 10002,
+   "som": "",
+   "en": "The Exodus",
+   "pt": "O Êxodo"
+  },
+  {
+   "i": 176,
+   "n": 10003,
+   "som": "",
+   "en": "The Strange Army",
+   "pt": "O Exército Estranho"
+  },
+  {
+   "i": 177,
+   "n": 10004,
+   "som": "",
+   "en": "The Brotherhood",
+   "pt": "A Irmandade"
+  },
+  {
+   "i": 178,
+   "n": 10005,
+   "som": "",
+   "en": "The Merchants",
+   "pt": "Os Comerciantes"
+  },
+  {
+   "i": 179,
+   "n": 10006,
+   "som": "",
+   "en": "The Missing Caravans",
+   "pt": "As Caravanas Desaparecidas"
+  },
+  {
+   "i": 180,
+   "n": 10007,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 181,
+   "n": 10008,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 182,
+   "n": 10009,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 183,
+   "n": 10010,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 184,
+   "n": 10011,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 185,
+   "n": 10012,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 186,
+   "n": 10013,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 187,
+   "n": 10000,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 188,
+   "n": 10101,
+   "som": "",
+   "en": "A terribly low point in the human history which formed our present world. We preserve the knowledge\r\n from the War to prevent another holocaust.",
+   "pt": "Um ponto terrivelmente baixo na história da humanidade, que formou o nosso mundo atual. Preservamos o conhecimento da Guerra para impedir outro holocausto."
+  },
+  {
+   "i": 189,
+   "n": 10102,
+   "som": "",
+   "en": "A difficult and sorrowful decision. We lost a great many people who chose to go off on their own\r\n rather than traveling with the main force searching for a safe haven to live.",
+   "pt": "Uma decisão difícil e dolorosa. Perdemos muita gente que preferiu seguir por conta própria, em vez de viajar com o grupo principal em busca de um abrigo seguro para viver."
+  },
+  {
+   "i": 190,
+   "n": 10103,
+   "som": "",
+   "en": "I don't know much about it. The reports I've hear is that they are amassing somewhere to the north of us.",
+   "pt": "Não sei muito a respeito. Os relatórios que ouvi dizem que eles estão se reunindo em algum lugar ao norte de nós."
+  },
+  {
+   "i": 191,
+   "n": 10104,
+   "som": "",
+   "en": "That is where we stand.",
+   "pt": "É aqui que estamos."
+  },
+  {
+   "i": 192,
+   "n": 10105,
+   "som": "",
+   "en": "Those Water Merchants are thieving bastards, but of the other groups, I have no opinion.",
+   "pt": "Aqueles Water Merchants são uns canalhas ladrões, mas, quanto aos outros grupos, não tenho opinião."
+  },
+  {
+   "i": 193,
+   "n": 10106,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 194,
+   "n": 10107,
+   "som": "",
+   "en": "A slime pit for those vile merchants. Though, occasionally, we will let one of the more civil trading companies\r\n exchange goods with us.",
+   "pt": "Um poço de lodo para aqueles comerciantes vis. Embora, de vez em quando, deixemos uma das companhias de comércio mais civilizadas trocar mercadorias conosco."
+  },
+  {
+   "i": 195,
+   "n": 10108,
+   "som": "",
+   "en": "They are a cult.",
+   "pt": "São um culto."
+  },
+  {
+   "i": 196,
+   "n": 10109,
+   "som": "",
+   "en": "They are the future of the Brotherhood.",
+   "pt": "São o futuro da Irmandade."
+  },
+  {
+   "i": 197,
+   "n": 10110,
+   "som": "",
+   "en": "They are the keepers of the knowledge.",
+   "pt": "São os guardiões do conhecimento."
+  },
+  {
+   "i": 198,
+   "n": 10111,
+   "som": "",
+   "en": "They are the ones who make the weapons for the Brotherhood.",
+   "pt": "São quem fabrica as armas da Irmandade."
+  },
+  {
+   "i": 199,
+   "n": 10112,
+   "som": "",
+   "en": "They are the protectors of the Brotherhood.",
+   "pt": "São os protetores da Irmandade."
+  },
+  {
+   "i": 200,
+   "n": 10113,
+   "som": "",
+   "en": "I have no idea what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 201,
+   "n": 11200,
+   "som": "",
+   "en": "Holy Flame",
+   "pt": "Chama Sagrada"
+  },
+  {
+   "i": 202,
+   "n": 11201,
+   "som": "",
+   "en": "The Unity",
+   "pt": "A Unidade"
+  },
+  {
+   "i": 203,
+   "n": 11202,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 204,
+   "n": 11203,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 205,
+   "n": 11204,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 206,
+   "n": 11205,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 207,
+   "n": 11206,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 208,
+   "n": 11207,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 209,
+   "n": 11208,
+   "som": "",
+   "en": "The Vats",
+   "pt": "Os Tanques"
+  },
+  {
+   "i": 210,
+   "n": 11209,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 211,
+   "n": 11300,
+   "som": "",
+   "en": "The Holy Flame is the one who will\r\n lead us into a brave new world which doesn’t have hatred or war.",
+   "pt": "A Chama Sagrada é quem nos guiará a um novo e corajoso mundo, sem ódio nem guerra."
+  },
+  {
+   "i": 212,
+   "n": 11301,
+   "som": "",
+   "en": "We are all part of the Unity. It is the love and\r\n peace which we pass on to our fellow people – human and mutant.",
+   "pt": "Todos nós fazemos parte da Unidade. É o amor e a paz que transmitimos aos nossos semelhantes, humanos e mutantes."
+  },
+  {
+   "i": 213,
+   "n": 11302,
+   "som": "",
+   "en": "That is us.",
+   "pt": "Somos nós."
+  },
+  {
+   "i": 214,
+   "n": 11303,
+   "som": "",
+   "en": "Morpheus is the High Priest of the Children.\r\n Typically, he is in his rooms when he is not preaching to us.",
+   "pt": "Morpheus é o Sumo Sacerdote da Prole. Em geral, ele fica nos aposentos dele quando não está pregando para nós."
+  },
+  {
+   "i": 215,
+   "n": 11304,
+   "som": "",
+   "en": "They are people who got mutated from the nuclear\r\n fallout. But they are still good people.",
+   "pt": "São pessoas que sofreram mutação com a precipitação nuclear. Mas ainda são boas pessoas."
+  },
+  {
+   "i": 216,
+   "n": 11305,
+   "som": "",
+   "en": "We all have masters, don’t we?",
+   "pt": "Todos nós temos mestres, não temos?"
+  },
+  {
+   "i": 217,
+   "n": 11306,
+   "som": "",
+   "en": "They are people who seek to destroy the peace which\r\n the Master is trying to set forth.",
+   "pt": "São pessoas que procuram destruir a paz que o Mestre está tentando estabelecer."
+  },
+  {
+   "i": 218,
+   "n": 11307,
+   "som": "",
+   "en": "Sorry, never have heard of that.",
+   "pt": "Desculpe, nunca ouvi falar disso."
+  },
+  {
+   "i": 219,
+   "n": 11308,
+   "som": "",
+   "en": "Sorry, I don’t know what you are talking about.",
+   "pt": "Desculpe, não sei do que você está falando."
+  },
+  {
+   "i": 220,
+   "n": 11309,
+   "som": "",
+   "en": "I have no clue as to what you are talking about.",
+   "pt": "Não faço a mínima ideia do que você está falando."
+  },
+  {
+   "i": 221,
+   "n": 11800,
+   "som": "",
+   "en": "Holy Flame",
+   "pt": "Chama Sagrada"
+  },
+  {
+   "i": 222,
+   "n": 11801,
+   "som": "",
+   "en": "The Unity",
+   "pt": "A Unidade"
+  },
+  {
+   "i": 223,
+   "n": 11802,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 224,
+   "n": 11803,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 225,
+   "n": 11804,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 226,
+   "n": 11805,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 227,
+   "n": 11806,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 228,
+   "n": 11807,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 229,
+   "n": 11808,
+   "som": "",
+   "en": "The Vats",
+   "pt": "Os Tanques"
+  },
+  {
+   "i": 230,
+   "n": 11809,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 231,
+   "n": 11900,
+   "som": "",
+   "en": "The Holy Flame is the one who will\r\n lead us into a brave new world which doesn’t have hatred or war.",
+   "pt": "A Chama Sagrada é quem nos guiará a um novo e corajoso mundo, sem ódio nem guerra."
+  },
+  {
+   "i": 232,
+   "n": 11901,
+   "som": "",
+   "en": "We are all part of the Unity. It is the love and\r\n peace which we pass on to our fellow people – human and mutant.",
+   "pt": "Todos nós fazemos parte da Unidade. É o amor e a paz que transmitimos aos nossos semelhantes, humanos e mutantes."
+  },
+  {
+   "i": 233,
+   "n": 11902,
+   "som": "",
+   "en": "That is us.",
+   "pt": "Somos nós."
+  },
+  {
+   "i": 234,
+   "n": 11903,
+   "som": "",
+   "en": "Morpheus is the High Priest of the Children.\r\n Typically, he is in his rooms when he is not preaching to us.",
+   "pt": "Morpheus é o Sumo Sacerdote da Prole. Em geral, ele fica nos aposentos dele quando não está pregando para nós."
+  },
+  {
+   "i": 235,
+   "n": 11904,
+   "som": "",
+   "en": "They are people who got mutated from the nuclear\r\n fallout. But they are still good people.",
+   "pt": "São pessoas que sofreram mutação com a precipitação nuclear. Mas ainda são boas pessoas."
+  },
+  {
+   "i": 236,
+   "n": 11905,
+   "som": "",
+   "en": "We all have masters, don’t we?",
+   "pt": "Todos nós temos mestres, não temos?"
+  },
+  {
+   "i": 237,
+   "n": 11906,
+   "som": "",
+   "en": "They are people who seek to destroy the peace which\r\n the Master is trying to set forth.",
+   "pt": "São pessoas que procuram destruir a paz que o Mestre está tentando estabelecer."
+  },
+  {
+   "i": 238,
+   "n": 11907,
+   "som": "",
+   "en": "Sorry, never have heard of that.",
+   "pt": "Desculpe, nunca ouvi falar disso."
+  },
+  {
+   "i": 239,
+   "n": 11908,
+   "som": "",
+   "en": "Sorry, I don’t know what you are talking about.",
+   "pt": "Desculpe, não sei do que você está falando."
+  },
+  {
+   "i": 240,
+   "n": 11909,
+   "som": "",
+   "en": "I have no clue as to what you are talking about.",
+   "pt": "Não faço a mínima ideia do que você está falando."
+  },
+  {
+   "i": 241,
+   "n": 15400,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 242,
+   "n": 15401,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 243,
+   "n": 15402,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 244,
+   "n": 15403,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 245,
+   "n": 15404,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 246,
+   "n": 15405,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 247,
+   "n": 15406,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 248,
+   "n": 15407,
+   "som": "",
+   "en": "Alya",
+   "pt": "Alya"
+  },
+  {
+   "i": 249,
+   "n": 15408,
+   "som": "",
+   "en": "Diana",
+   "pt": "Diana"
+  },
+  {
+   "i": 250,
+   "n": 15409,
+   "som": "",
+   "en": "Gwen",
+   "pt": "Gwen"
+  },
+  {
+   "i": 251,
+   "n": 15410,
+   "som": "",
+   "en": "Petrox",
+   "pt": "Petrox"
+  },
+  {
+   "i": 252,
+   "n": 15411,
+   "som": "",
+   "en": "Tolya",
+   "pt": "Tolya"
+  },
+  {
+   "i": 253,
+   "n": 15412,
+   "som": "",
+   "en": "Booze",
+   "pt": "Bebida"
+  },
+  {
+   "i": 254,
+   "n": 15413,
+   "som": "",
+   "en": "chems",
+   "pt": "Narcos"
+  },
+  {
+   "i": 255,
+   "n": 15500,
+   "som": "",
+   "en": "That's us, you lackey.",
+   "pt": "Somos nós, seu capacho."
+  },
+  {
+   "i": 256,
+   "n": 15501,
+   "som": "",
+   "en": "He's the leader of the Khans.  He is the most feared man in the\r\n wasteland.",
+   "pt": "Ele é o líder dos Khans. É o homem mais temido dos Ermos."
+  },
+  {
+   "i": 257,
+   "n": 15502,
+   "som": "",
+   "en": "They are to the southwest.  We sometimes go there to relax after\r\n a hard day pillaging.",
+   "pt": "Ficam a sudoeste. Às vezes a gente vai lá relaxar depois de um dia duro de pilhagem."
+  },
+  {
+   "i": 258,
+   "n": 15503,
+   "som": "",
+   "en": "Why we don't crush them completely is beyond me.",
+   "pt": "Por que a gente não os esmaga de vez, eu não entendo."
+  },
+  {
+   "i": 259,
+   "n": 15504,
+   "som": "",
+   "en": "They are to the south.  We will trade with them.  Mostly for\r\n water and ammo, but sometimes they get better weapons, too.",
+   "pt": "Ficam ao sul. A gente negocia com eles. Mais por água e munição, mas às vezes eles conseguem armas melhores também."
+  },
+  {
+   "i": 260,
+   "n": 15505,
+   "som": "",
+   "en": "Why should I care?",
+   "pt": "Por que eu ia me importar?"
+  },
+  {
+   "i": 261,
+   "n": 15506,
+   "som": "",
+   "en": "I don't know anyone by that name.",
+   "pt": "Não conheço ninguém com esse nome."
+  },
+  {
+   "i": 262,
+   "n": 15507,
+   "som": "",
+   "en": "She is an advisor. She plans the raids.",
+   "pt": "Ela é conselheira. Planeja os ataques."
+  },
+  {
+   "i": 263,
+   "n": 15508,
+   "som": "",
+   "en": "She is the armorer. She repairs our equipment.",
+   "pt": "Ela é a armeira. Conserta o nosso equipamento."
+  },
+  {
+   "i": 264,
+   "n": 15509,
+   "som": "",
+   "en": "She is second in command.",
+   "pt": "Ela é a segunda no comando."
+  },
+  {
+   "i": 265,
+   "n": 15510,
+   "som": "",
+   "en": "He collects our supplies.",
+   "pt": "Ele recolhe os nossos suprimentos."
+  },
+  {
+   "i": 266,
+   "n": 15511,
+   "som": "",
+   "en": "He is the cook.",
+   "pt": "Ele é o cozinheiro."
+  },
+  {
+   "i": 267,
+   "n": 15512,
+   "som": "",
+   "en": "Do you have any?",
+   "pt": "Você tem algum?"
+  },
+  {
+   "i": 268,
+   "n": 15513,
+   "som": "",
+   "en": "Do you have any?",
+   "pt": "Você tem algum?"
+  },
+  {
+   "i": 269,
+   "n": 16000,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 270,
+   "n": 16001,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 271,
+   "n": 16002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 272,
+   "n": 16003,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 273,
+   "n": 16004,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 274,
+   "n": 16005,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 275,
+   "n": 16006,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 276,
+   "n": 16007,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 277,
+   "n": 16008,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 278,
+   "n": 16009,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 279,
+   "n": 16100,
+   "som": "",
+   "en": "They are a lawless group who pretend to be some people from the\r\n far past.",
+   "pt": "São um bando sem lei que finge ser gente de um passado distante."
+  },
+  {
+   "i": 280,
+   "n": 16101,
+   "som": "",
+   "en": "He leads the Khans.  He is one of the most dangerous men that\r\n has ever set eyes on Shady Sands.  He leads the raider clans with a\r\n heavy fist.",
+   "pt": "Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Comanda os clãs de invasores com mão de ferro."
+  },
+  {
+   "i": 281,
+   "n": 16102,
+   "som": "",
+   "en": "It's 4-6 days to the southwest.  Good trading occasionally, but\r\n more often than not, they try to stiff us.",
+   "pt": "Fica de 4 a 6 dias a sudoeste. Às vezes dá para fazer bons negócios, mas na maioria das vezes eles tentam nos passar a perna."
+  },
+  {
+   "i": 282,
+   "n": 16103,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está dentro dela."
+  },
+  {
+   "i": 283,
+   "n": 16104,
+   "som": "",
+   "en": "Much farther to the south than Junktown.  The Hub is the largest\r\n city I've heard about.  Must be a thousand people there, at least.",
+   "pt": "Bem mais ao sul do que Junktown. O Hub é a maior cidade de que já ouvi falar. Deve ter mil pessoas lá, pelo menos."
+  },
+  {
+   "i": 284,
+   "n": 16105,
+   "som": "",
+   "en": "Sorry, I can't help you.",
+   "pt": "Desculpe, não posso ajudar."
+  },
+  {
+   "i": 285,
+   "n": 16106,
+   "som": "",
+   "en": "She is the daughter of Aradesh.  Some day she could lead us, but\r\n she must learn to temper her ways.",
+   "pt": "Ela é a filha do Aradesh. Um dia poderá nos liderar, mas precisa aprender a moderar o jeito dela."
+  },
+  {
+   "i": 286,
+   "n": 16107,
+   "som": "",
+   "en": "He is the leader of our community, and a true hero.  You can always\r\n find him at work in the communal hall.",
+   "pt": "Ele é o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunitário."
+  },
+  {
+   "i": 287,
+   "n": 16108,
+   "som": "",
+   "en": "He works with Aradesh to make sure we are safe.",
+   "pt": "Ele trabalha com o Aradesh para garantir a nossa segurança."
+  },
+  {
+   "i": 288,
+   "n": 16109,
+   "som": "",
+   "en": "Our Doctor.  See him if you are hurt.",
+   "pt": "O nosso médico. Procure por ele se tiver se machucado."
+  },
+  {
+   "i": 289,
+   "n": 16600,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 290,
+   "n": 16601,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 291,
+   "n": 16602,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 292,
+   "n": 16603,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 293,
+   "n": 16604,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 294,
+   "n": 16605,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 295,
+   "n": 16606,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 296,
+   "n": 16607,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 297,
+   "n": 16608,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 298,
+   "n": 16609,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 299,
+   "n": 16700,
+   "som": "",
+   "en": "They are a lawless group who pretend to be some people from the\r\n far past.",
+   "pt": "São um bando sem lei que finge ser gente de um passado distante."
+  },
+  {
+   "i": 300,
+   "n": 16701,
+   "som": "",
+   "en": "He leads the Khans.  He is one of the most dangerous men that\r\n has ever set eyes on Shady Sands.  He leads the raider clans with a\r\n heavy fist.",
+   "pt": "Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Comanda os clãs de invasores com mão de ferro."
+  },
+  {
+   "i": 301,
+   "n": 16702,
+   "som": "",
+   "en": "It's 4-6 days to the southwest.  Good trading occasionally, but\r\n more often than not, they try to stiff us.",
+   "pt": "Fica de 4 a 6 dias a sudoeste. Às vezes dá para fazer bons negócios, mas na maioria das vezes eles tentam nos passar a perna."
+  },
+  {
+   "i": 302,
+   "n": 16703,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está dentro dela."
+  },
+  {
+   "i": 303,
+   "n": 16704,
+   "som": "",
+   "en": "Much farther to the south than Junktown.  The Hub is the largest\r\n city I've heard about.  Must be a thousand people there, at least.",
+   "pt": "Bem mais ao sul do que Junktown. O Hub é a maior cidade de que já ouvi falar. Deve ter mil pessoas lá, pelo menos."
+  },
+  {
+   "i": 304,
+   "n": 16705,
+   "som": "",
+   "en": "Sorry, I can't help you.",
+   "pt": "Desculpe, não posso ajudar."
+  },
+  {
+   "i": 305,
+   "n": 16706,
+   "som": "",
+   "en": "She is the daughter of Aradesh.  Some day she could lead us, but\r\n she must learn to temper her ways.",
+   "pt": "Ela é a filha do Aradesh. Um dia poderá nos liderar, mas precisa aprender a moderar o jeito dela."
+  },
+  {
+   "i": 306,
+   "n": 16707,
+   "som": "",
+   "en": "He is the leader of our community, and a true hero.  You can always\r\n find him at work in the communal hall.",
+   "pt": "Ele é o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunitário."
+  },
+  {
+   "i": 307,
+   "n": 16708,
+   "som": "",
+   "en": "He works with Aradesh to make sure we are safe.",
+   "pt": "Ele trabalha com o Aradesh para garantir a nossa segurança."
+  },
+  {
+   "i": 308,
+   "n": 16709,
+   "som": "",
+   "en": "Our Doctor.  See him if you are hurt.",
+   "pt": "O nosso médico. Procure por ele se tiver se machucado."
+  },
+  {
+   "i": 309,
+   "n": 17800,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 310,
+   "n": 17801,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 311,
+   "n": 17802,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 312,
+   "n": 17803,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 313,
+   "n": 17804,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 314,
+   "n": 17805,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 315,
+   "n": 17806,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 316,
+   "n": 17807,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 317,
+   "n": 17808,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 318,
+   "n": 17809,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 319,
+   "n": 17810,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 320,
+   "n": 17811,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 321,
+   "n": 17812,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 322,
+   "n": 17813,
+   "som": "",
+   "en": "The Regulators",
+   "pt": "Os Regulators"
+  },
+  {
+   "i": 323,
+   "n": 17814,
+   "som": "",
+   "en": "The Scavs",
+   "pt": "Os Saqueadores"
+  },
+  {
+   "i": 324,
+   "n": 17815,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 325,
+   "n": 17900,
+   "som": "",
+   "en": "That's here.",
+   "pt": "É aqui."
+  },
+  {
+   "i": 326,
+   "n": 17901,
+   "som": "",
+   "en": "They live north of here.",
+   "pt": "Moram ao norte daqui."
+  },
+  {
+   "i": 327,
+   "n": 17902,
+   "som": "",
+   "en": "It's a ways south of us.",
+   "pt": "Fica um pouco ao sul de nós."
+  },
+  {
+   "i": 328,
+   "n": 17903,
+   "som": "",
+   "en": "They're on the west side.",
+   "pt": "Ficam no lado oeste."
+  },
+  {
+   "i": 329,
+   "n": 17904,
+   "som": "",
+   "en": "They're on the east side.",
+   "pt": "Ficam no lado leste."
+  },
+  {
+   "i": 330,
+   "n": 17905,
+   "som": "",
+   "en": "They're past the Followers to the north.",
+   "pt": "Ficam depois dos Seguidores, ao norte."
+  },
+  {
+   "i": 331,
+   "n": 17906,
+   "som": "",
+   "en": "We trade with them.",
+   "pt": "Nós negociamos com eles."
+  },
+  {
+   "i": 332,
+   "n": 17907,
+   "som": "",
+   "en": "Isn't that a city north of here?",
+   "pt": "Não é uma cidade ao norte daqui?"
+  },
+  {
+   "i": 333,
+   "n": 17908,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 334,
+   "n": 17909,
+   "som": "",
+   "en": "Tine's store is underground near the gate.",
+   "pt": "A loja do Tine fica no subsolo, perto do portão."
+  },
+  {
+   "i": 335,
+   "n": 17910,
+   "som": "",
+   "en": "He's the mayor.",
+   "pt": "É o prefeito."
+  },
+  {
+   "i": 336,
+   "n": 17911,
+   "som": "",
+   "en": "I hear it's out east.",
+   "pt": "Ouvi dizer que fica no leste."
+  },
+  {
+   "i": 337,
+   "n": 17912,
+   "som": "",
+   "en": "That's a myth.",
+   "pt": "Isso é lenda."
+  },
+  {
+   "i": 338,
+   "n": 17913,
+   "som": "",
+   "en": "They protect us.",
+   "pt": "Eles nos protegem."
+  },
+  {
+   "i": 339,
+   "n": 17914,
+   "som": "",
+   "en": "They go outside to get things.",
+   "pt": "Eles saem para buscar coisas."
+  },
+  {
+   "i": 340,
+   "n": 17915,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 341,
+   "n": 18000,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 342,
+   "n": 18001,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 343,
+   "n": 18002,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 344,
+   "n": 18003,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 345,
+   "n": 18004,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 346,
+   "n": 18005,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 347,
+   "n": 18006,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 348,
+   "n": 18007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 349,
+   "n": 18008,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 350,
+   "n": 18009,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 351,
+   "n": 18010,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 352,
+   "n": 18011,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 353,
+   "n": 18012,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 354,
+   "n": 18013,
+   "som": "",
+   "en": "The Regulators",
+   "pt": "Os Regulators"
+  },
+  {
+   "i": 355,
+   "n": 18014,
+   "som": "",
+   "en": "The Scavs",
+   "pt": "Os Saqueadores"
+  },
+  {
+   "i": 356,
+   "n": 18015,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 357,
+   "n": 18100,
+   "som": "",
+   "en": "You're in Adytum, outsider.",
+   "pt": "Você está em Adytum e não é daqui."
+  },
+  {
+   "i": 358,
+   "n": 18101,
+   "som": "",
+   "en": "The Followers live in an old library just to the north. They preach\r\n tolerance and peace.",
+   "pt": "Os Seguidores moram numa biblioteca antiga logo ao norte. Eles pregam tolerância e paz."
+  },
+  {
+   "i": 359,
+   "n": 18102,
+   "som": "",
+   "en": "The Cathedral is a ways to the south, by the bay. The Children are a\r\n peaceful religion.",
+   "pt": "A Catedral fica um pouco ao sul, perto da baía. A Prole é uma religião pacífica."
+  },
+  {
+   "i": 360,
+   "n": 18103,
+   "som": "",
+   "en": "They're on the west side. They are very vicious and have lots of traps.",
+   "pt": "Ficam no lado oeste. São muito cruéis e têm um monte de armadilhas."
+  },
+  {
+   "i": 361,
+   "n": 18104,
+   "som": "",
+   "en": "They're on the east side. They use some sort of high-tech knives.",
+   "pt": "Ficam no lado leste. Usam algum tipo de faca de alta tecnologia."
+  },
+  {
+   "i": 362,
+   "n": 18105,
+   "som": "",
+   "en": "They're past the Followers to the north. They sell weapons to the gangs.",
+   "pt": "Ficam depois dos Seguidores, ao norte. Vendem armas para as gangues."
+  },
+  {
+   "i": 363,
+   "n": 18106,
+   "som": "",
+   "en": "We trade with them. They're the largest city I know of.",
+   "pt": "Nós negociamos com eles. É a maior cidade que eu conheço."
+  },
+  {
+   "i": 364,
+   "n": 18107,
+   "som": "",
+   "en": "They're a small city northeast of us.",
+   "pt": "É uma cidade pequena a nordeste de nós."
+  },
+  {
+   "i": 365,
+   "n": 18108,
+   "som": "",
+   "en": "Never heard of it.",
+   "pt": "Nunca ouvi falar."
+  },
+  {
+   "i": 366,
+   "n": 18109,
+   "som": "",
+   "en": "Tine's store is underground near the gate. He can sell you many supplies.",
+   "pt": "A loja do Tine fica no subsolo, perto do portão. Ele pode vender muitos suprimentos para você."
+  },
+  {
+   "i": 367,
+   "n": 18110,
+   "som": "",
+   "en": "He's the mayor. He does a good job.",
+   "pt": "É o prefeito. Faz um bom trabalho."
+  },
+  {
+   "i": 368,
+   "n": 18111,
+   "som": "",
+   "en": "It's a city of the dead, several days to the east.",
+   "pt": "É uma cidade dos mortos, a vários dias a leste."
+  },
+  {
+   "i": 369,
+   "n": 18112,
+   "som": "",
+   "en": "I hear it's way, way south.",
+   "pt": "Ouvi dizer que fica muito, muito ao sul."
+  },
+  {
+   "i": 370,
+   "n": 18113,
+   "som": "",
+   "en": "They protect us from the gangs and keep the peace.",
+   "pt": "Eles nos protegem das gangues e mantêm a paz."
+  },
+  {
+   "i": 371,
+   "n": 18114,
+   "som": "",
+   "en": "They go outside to search for stuff.",
+   "pt": "Eles saem para procurar coisas."
+  },
+  {
+   "i": 372,
+   "n": 18115,
+   "som": "",
+   "en": "We're in the Boneyard.",
+   "pt": "Estamos no Boneyard."
+  },
+  {
+   "i": 373,
+   "n": 18200,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 374,
+   "n": 18201,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 375,
+   "n": 18202,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 376,
+   "n": 18203,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 377,
+   "n": 18204,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 378,
+   "n": 18205,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 379,
+   "n": 18206,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 380,
+   "n": 18207,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 381,
+   "n": 18208,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 382,
+   "n": 18209,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 383,
+   "n": 18210,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 384,
+   "n": 18211,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 385,
+   "n": 18212,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 386,
+   "n": 18213,
+   "som": "",
+   "en": "The Regulators",
+   "pt": "Os Regulators"
+  },
+  {
+   "i": 387,
+   "n": 18214,
+   "som": "",
+   "en": "The Scavs",
+   "pt": "Os Saqueadores"
+  },
+  {
+   "i": 388,
+   "n": 18215,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 389,
+   "n": 18300,
+   "som": "",
+   "en": "We're the descendants of an old Vault that used to be under the south\r\n side of this city.",
+   "pt": "Somos descendentes de um antigo Refúgio que ficava embaixo do lado sul desta cidade."
+  },
+  {
+   "i": 390,
+   "n": 18301,
+   "som": "",
+   "en": "The Followers are a learned and peaceful people. They live in an old\r\n library north of here.",
+   "pt": "Os Seguidores são um povo instruído e pacífico. Vivem numa biblioteca antiga ao norte daqui."
+  },
+  {
+   "i": 391,
+   "n": 18302,
+   "som": "",
+   "en": "The Children worship a mysterious Dark God. They seem harmless, but\r\n there is something strange about their religion. The Cathedral is\r\n south of here.",
+   "pt": "A Prole adora um misterioso Deus Sombrio. Parecem inofensivos, mas há algo estranho na religião deles. A Catedral fica ao sul daqui."
+  },
+  {
+   "i": 392,
+   "n": 18303,
+   "som": "",
+   "en": "The Rippers are all inbred. They have a fortified building with traps\r\n around it where they take prisoners to be tortured and killed.",
+   "pt": "Os Rippers são todos consanguíneos. Têm um prédio fortificado, cercado de armadilhas, onde levam prisioneiros para torturar e matar."
+  },
+  {
+   "i": 393,
+   "n": 18304,
+   "som": "",
+   "en": "The Blades are notorious for their vibro-knives. They are the\r\n arch-enemies of the Rippers. Their leader is a woman named Razor.",
+   "pt": "Os Blades são famosos pelas facas vibratórias. São os arqui-inimigos dos Rippers. A líder deles é uma mulher chamada Razor."
+  },
+  {
+   "i": 394,
+   "n": 18305,
+   "som": "",
+   "en": "They used to be a gang, but they set up in a warehouse on the north\r\n side and started trading weapons and guns to people.",
+   "pt": "Eles já foram uma gangue, mas se instalaram num armazém no lado norte e começaram a vender armas para o povo."
+  },
+  {
+   "i": 395,
+   "n": 18306,
+   "som": "",
+   "en": "The Hub is a center of trade and commerce. They have companies that\r\n actually produce things. They're east of us.",
+   "pt": "O Hub é um centro de comércio e negócios. Lá existem empresas que de fato produzem coisas. Fica a leste de nós."
+  },
+  {
+   "i": 396,
+   "n": 18307,
+   "som": "",
+   "en": "Junktown is a moderate-sized city east of here and just north of the\r\n Hub.",
+   "pt": "Junktown é uma cidade de tamanho médio a leste daqui, logo ao norte do Hub."
+  },
+  {
+   "i": 397,
+   "n": 18308,
+   "som": "",
+   "en": "Sorry, can't help you with that.",
+   "pt": "Desculpe, não posso ajudar com isso."
+  },
+  {
+   "i": 398,
+   "n": 18309,
+   "som": "",
+   "en": "Tine runs the general store near the front gate. He can sell you\r\n weapons and traveling supplies.",
+   "pt": "O Tine toca a loja geral perto do portão da frente. Ele pode vender armas e suprimentos de viagem para você."
+  },
+  {
+   "i": 399,
+   "n": 18310,
+   "som": "",
+   "en": "Jon is our mayor. He makes trade agreements, dictates policy, and\r\n delegates responsibility to the Regulators and the Scavs.",
+   "pt": "O Jon é o nosso prefeito. Ele faz acordos comerciais, define a política e delega responsabilidades aos Regulators e aos Saqueadores."
+  },
+  {
+   "i": 400,
+   "n": 18311,
+   "som": "",
+   "en": "The city of the dead? It's supposedly a place inhabited by strange\r\n cannibals far to the east. I wouldn't visit there if I were you.",
+   "pt": "A cidade dos mortos? Dizem que é um lugar habitado por canibais estranhos, bem longe a leste. Eu não iria lá se fosse você."
+  },
+  {
+   "i": 401,
+   "n": 18312,
+   "som": "",
+   "en": "It's a big radioactive place far, far to the south, or so I'm told.",
+   "pt": "É um lugar grande e radioativo muito, muito ao sul, pelo menos é o que me contaram."
+  },
+  {
+   "i": 402,
+   "n": 18313,
+   "som": "",
+   "en": "They're the police force of Adytum. They protect us from the gangs.\r\n  Caleb is the leader.",
+   "pt": "Eles são a força policial de Adytum. Nos protegem das gangues. O Caleb é o líder."
+  },
+  {
+   "i": 403,
+   "n": 18314,
+   "som": "",
+   "en": "The Scavs have the job of searching the Boneyard for valuable\r\n equipment. They are led by Sammael.",
+   "pt": "Os Saqueadores têm a função de vasculhar o Boneyard atrás de equipamentos valiosos. O líder deles é o Sammael."
+  },
+  {
+   "i": 404,
+   "n": 18315,
+   "som": "",
+   "en": "The Angel's Boneyard is the remains of the old city of Los Angeles.\r\n  We're in the middle of the Boneyard.",
+   "pt": "O Angel's Boneyard é o que restou da antiga cidade de Los Angeles. Estamos no meio do Boneyard."
+  },
+  {
+   "i": 405,
+   "n": 18400,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 406,
+   "n": 18401,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 407,
+   "n": 18402,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 408,
+   "n": 18403,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 409,
+   "n": 18404,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 410,
+   "n": 18405,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 411,
+   "n": 18406,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 412,
+   "n": 18407,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 413,
+   "n": 18408,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 414,
+   "n": 18409,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 415,
+   "n": 18410,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 416,
+   "n": 18500,
+   "som": "",
+   "en": "It's a village south of here.",
+   "pt": "É um vilarejo ao sul daqui."
+  },
+  {
+   "i": 417,
+   "n": 18501,
+   "som": "",
+   "en": "We are the Followers of the Apocalypse.",
+   "pt": "Somos os Seguidores do Apocalipse."
+  },
+  {
+   "i": 418,
+   "n": 18502,
+   "som": "",
+   "en": "A cult to the south, past Adytum.",
+   "pt": "Um culto ao sul, depois de Adytum."
+  },
+  {
+   "i": 419,
+   "n": 18503,
+   "som": "",
+   "en": "A gang to the west.",
+   "pt": "Uma gangue a oeste."
+  },
+  {
+   "i": 420,
+   "n": 18504,
+   "som": "",
+   "en": "A gang to the east.",
+   "pt": "Uma gangue a leste."
+  },
+  {
+   "i": 421,
+   "n": 18505,
+   "som": "",
+   "en": "A gang to the north.",
+   "pt": "Uma gangue ao norte."
+  },
+  {
+   "i": 422,
+   "n": 18506,
+   "som": "",
+   "en": "A big trading city to the northeast.",
+   "pt": "Uma grande cidade comercial a nordeste."
+  },
+  {
+   "i": 423,
+   "n": 18507,
+   "som": "",
+   "en": "A medium-sized city north of the Hub.",
+   "pt": "Uma cidade de tamanho médio ao norte do Hub."
+  },
+  {
+   "i": 424,
+   "n": 18508,
+   "som": "",
+   "en": "Can't help you, sorry.",
+   "pt": "Não posso ajudar, desculpe."
+  },
+  {
+   "i": 425,
+   "n": 18509,
+   "som": "",
+   "en": "She's our leader.",
+   "pt": "Ela é a nossa líder."
+  },
+  {
+   "i": 426,
+   "n": 18510,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 427,
+   "n": 18600,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 428,
+   "n": 18601,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 429,
+   "n": 18602,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 430,
+   "n": 18603,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 431,
+   "n": 18604,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 432,
+   "n": 18605,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 433,
+   "n": 18606,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 434,
+   "n": 18607,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 435,
+   "n": 18608,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 436,
+   "n": 18609,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 437,
+   "n": 18610,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 438,
+   "n": 18700,
+   "som": "",
+   "en": "A small town to the south. Occasionally some of them visit.",
+   "pt": "Uma cidade pequena ao sul. De vez em quando alguns deles nos visitam."
+  },
+  {
+   "i": 439,
+   "n": 18701,
+   "som": "",
+   "en": "We are the Followers of the Apocalypse. We take this name because we\r\n come after the storm of war, to bring the balm of peace.",
+   "pt": "Somos os Seguidores do Apocalipse. Adotamos esse nome porque chegamos depois da tempestade da guerra, para trazer o bálsamo da paz."
+  },
+  {
+   "i": 440,
+   "n": 18702,
+   "som": "",
+   "en": "A strange cult south of Adytum and the rest of the Boneyard. Nicole\r\n says that they are up to something.",
+   "pt": "Um culto estranho ao sul de Adytum e do resto do Boneyard. A Nicole diz que eles estão tramando alguma coisa."
+  },
+  {
+   "i": 441,
+   "n": 18703,
+   "som": "",
+   "en": "An ultra-violent gang to our west.",
+   "pt": "Uma gangue ultraviolenta a oeste de nós."
+  },
+  {
+   "i": 442,
+   "n": 18704,
+   "som": "",
+   "en": "A gang to the east. They use vibro-knives.",
+   "pt": "Uma gangue a leste. Usam facas vibratórias."
+  },
+  {
+   "i": 443,
+   "n": 18705,
+   "som": "",
+   "en": "A gang that came from the Hub, and sells guns. They are north of here.",
+   "pt": "Uma gangue que veio do Hub e vende armas. Ficam ao norte daqui."
+  },
+  {
+   "i": 444,
+   "n": 18706,
+   "som": "",
+   "en": "The Hub is a large city of traders and businesses, to the east.",
+   "pt": "O Hub é uma grande cidade de comerciantes e empresas, a leste."
+  },
+  {
+   "i": 445,
+   "n": 18707,
+   "som": "",
+   "en": "Junktown is a small city just north of the Hub.",
+   "pt": "Junktown é uma cidade pequena logo ao norte do Hub."
+  },
+  {
+   "i": 446,
+   "n": 18708,
+   "som": "",
+   "en": "I can't help you with that.",
+   "pt": "Não posso ajudar com isso."
+  },
+  {
+   "i": 447,
+   "n": 18709,
+   "som": "",
+   "en": "She is our leader. She has a vision to restore peace to a factionalized world.",
+   "pt": "Ela é a nossa líder. Tem a visão de restaurar a paz num mundo dividido em facções."
+  },
+  {
+   "i": 448,
+   "n": 18710,
+   "som": "",
+   "en": "This place is the Angel's Boneyard, the remnants of the old city of\r\n Los Angeles.",
+   "pt": "Este lugar é o Angel's Boneyard, o que restou da antiga cidade de Los Angeles."
+  },
+  {
+   "i": 449,
+   "n": 18800,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 450,
+   "n": 18801,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 451,
+   "n": 18802,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 452,
+   "n": 18803,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 453,
+   "n": 18804,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 454,
+   "n": 18805,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 455,
+   "n": 18806,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 456,
+   "n": 18807,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 457,
+   "n": 18808,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 458,
+   "n": 18809,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 459,
+   "n": 18810,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 460,
+   "n": 18900,
+   "som": "",
+   "en": "A small town to the south. They are good people, if a trifle\r\n paranoid. Some of them work with us from time to time.",
+   "pt": "Uma cidade pequena ao sul. São boa gente, embora um pouco paranoicos. Alguns deles trabalham conosco de vez em quando."
+  },
+  {
+   "i": 461,
+   "n": 18901,
+   "som": "",
+   "en": "We are the Followers of the Apocalypse. It is our duty to bring peace\r\n and learning once again to the world, and to make sure that the\r\n weapons of war never again scar the earth.",
+   "pt": "Somos os Seguidores do Apocalipse. É nosso dever trazer de novo paz e conhecimento ao mundo e garantir que as armas de guerra nunca mais marquem a terra."
+  },
+  {
+   "i": 462,
+   "n": 18902,
+   "som": "",
+   "en": "The Cathedral is a great building south of the Boneyard. The Children\r\n are a cult worshipping a dark and evil god. They must be stopped\r\n before they spread their religion through violence.",
+   "pt": "A Catedral é um grande edifício ao sul do Boneyard. A Prole é um culto que adora um deus sombrio e maligno. Precisam ser detidos antes que espalhem a religião deles pela violência."
+  },
+  {
+   "i": 463,
+   "n": 18903,
+   "som": "",
+   "en": "Inbreds and jackals. They attack anything in sight that isn't related\r\n to them. They live west of here in a fortress surrounded by traps.",
+   "pt": "Consanguíneos e chacais. Atacam tudo que veem pela frente que não seja parente deles. Moram a oeste daqui, numa fortaleza cercada de armadilhas."
+  },
+  {
+   "i": 464,
+   "n": 18904,
+   "som": "",
+   "en": "A singularly dangerous group living to the east, who fight with\r\n vibro-knives. Their leader, Razor, came from the Hub and molded them\r\n into a fierce family.",
+   "pt": "Um grupo singularmente perigoso que vive a leste e luta com facas vibratórias. A líder deles, Razor, veio do Hub e os moldou numa família feroz."
+  },
+  {
+   "i": 465,
+   "n": 18905,
+   "som": "",
+   "en": "They are a gang living in a warehouse to the north, inside a moat of\r\n radioactive sludge. They sell guns to the other gangs.",
+   "pt": "São uma gangue que vive num armazém ao norte, dentro de um fosso de lodo radioativo. Vendem armas para as outras gangues."
+  },
+  {
+   "i": 466,
+   "n": 18906,
+   "som": "",
+   "en": "The Hub is a vast mercantile city far to the east of us. They send\r\n caravans to many places, including Adytum.",
+   "pt": "O Hub é uma vasta cidade mercantil bem a leste de nós. Mandam caravanas para muitos lugares, inclusive Adytum."
+  },
+  {
+   "i": 467,
+   "n": 18907,
+   "som": "",
+   "en": "It's a small city north of the Hub. I'm told it's a good place to\r\n stop for the weary traveler.",
+   "pt": "É uma cidade pequena ao norte do Hub. Dizem que é um bom lugar de parada para quem viaja e está cansado."
+  },
+  {
+   "i": 468,
+   "n": 18908,
+   "som": "",
+   "en": "Although I've read about Vault technology, it's a little beyond me.",
+   "pt": "Embora eu tenha lido sobre a tecnologia dos Refúgios, ela está um pouco além de mim."
+  },
+  {
+   "i": 469,
+   "n": 18909,
+   "som": "",
+   "en": "Nicole is our leader. She's compelled by insight and spirituality to\r\n bring peace to a world broken by war.",
+   "pt": "A Nicole é a nossa líder. Movida pela intuição e pela espiritualidade, ela quer levar a paz a um mundo destruído pela guerra."
+  },
+  {
+   "i": 470,
+   "n": 18910,
+   "som": "",
+   "en": "This is the heart of the Angel's Boneyard, named for the old city of\r\n Los Angeles, and for the skeletons of the dead that littered the place\r\n after the Bomb.",
+   "pt": "Este é o coração do Angel's Boneyard, que recebeu esse nome da antiga cidade de Los Angeles e dos esqueletos dos mortos que cobriram o lugar depois da Bomba."
+  },
+  {
+   "i": 471,
+   "n": 19000,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 472,
+   "n": 19001,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 473,
+   "n": 19002,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 474,
+   "n": 19003,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 475,
+   "n": 19004,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 476,
+   "n": 19005,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 477,
+   "n": 19006,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 478,
+   "n": 19007,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 479,
+   "n": 19008,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 480,
+   "n": 19100,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que lhe dizer nada."
+  },
+  {
+   "i": 481,
+   "n": 19101,
+   "som": "",
+   "en": "Such knowledge does not belong with lesser beings.",
+   "pt": "Tal conhecimento não pertence a seres inferiores."
+  },
+  {
+   "i": 482,
+   "n": 19102,
+   "som": "",
+   "en": "You need not concern yourself with them.",
+   "pt": "Você não precisa se preocupar com eles."
+  },
+  {
+   "i": 483,
+   "n": 19103,
+   "som": "",
+   "en": "You are too lowly to question me.",
+   "pt": "Você é inferior demais para me questionar."
+  },
+  {
+   "i": 484,
+   "n": 19104,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 485,
+   "n": 19105,
+   "som": "",
+   "en": "That is not your concern.",
+   "pt": "Isso não lhe diz respeito."
+  },
+  {
+   "i": 486,
+   "n": 19106,
+   "som": "",
+   "en": "You are too foolish to know of them.",
+   "pt": "Você é tolo demais para saber deles."
+  },
+  {
+   "i": 487,
+   "n": 19107,
+   "som": "",
+   "en": "You are not authorized to know of them.",
+   "pt": "Você não tem autorização para saber deles."
+  },
+  {
+   "i": 488,
+   "n": 19108,
+   "som": "",
+   "en": "Do not bother me about toys.",
+   "pt": "Não me incomode com brinquedos."
+  },
+  {
+   "i": 489,
+   "n": 19600,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 490,
+   "n": 19601,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 491,
+   "n": 19602,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 492,
+   "n": 19603,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 493,
+   "n": 19604,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 494,
+   "n": 19605,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 495,
+   "n": 19606,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 496,
+   "n": 19607,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 497,
+   "n": 19608,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 498,
+   "n": 19700,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que lhe dizer nada."
+  },
+  {
+   "i": 499,
+   "n": 19701,
+   "som": "",
+   "en": "Such knowledge does not belong with lesser beings.",
+   "pt": "Tal conhecimento não pertence a seres inferiores."
+  },
+  {
+   "i": 500,
+   "n": 19702,
+   "som": "",
+   "en": "You need not concern yourself with them.",
+   "pt": "Você não precisa se preocupar com eles."
+  },
+  {
+   "i": 501,
+   "n": 19703,
+   "som": "",
+   "en": "You are too lowly to question me.",
+   "pt": "Você é inferior demais para me questionar."
+  },
+  {
+   "i": 502,
+   "n": 19704,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 503,
+   "n": 19705,
+   "som": "",
+   "en": "That is not your concern.",
+   "pt": "Isso não lhe diz respeito."
+  },
+  {
+   "i": 504,
+   "n": 19706,
+   "som": "",
+   "en": "You are too foolish to know of them.",
+   "pt": "Você é tolo demais para saber deles."
+  },
+  {
+   "i": 505,
+   "n": 19707,
+   "som": "",
+   "en": "You are not authorized to know of them.",
+   "pt": "Você não tem autorização para saber deles."
+  },
+  {
+   "i": 506,
+   "n": 19708,
+   "som": "",
+   "en": "Do not bother me about toys.",
+   "pt": "Não me incomode com brinquedos."
+  },
+  {
+   "i": 507,
+   "n": 20200,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 508,
+   "n": 20201,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 509,
+   "n": 20202,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 510,
+   "n": 20203,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 511,
+   "n": 20204,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 512,
+   "n": 20205,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 513,
+   "n": 20206,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 514,
+   "n": 20207,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 515,
+   "n": 20208,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 516,
+   "n": 20300,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que lhe dizer nada."
+  },
+  {
+   "i": 517,
+   "n": 20301,
+   "som": "",
+   "en": "Such knowledge does not belong with lesser beings.",
+   "pt": "Tal conhecimento não pertence a seres inferiores."
+  },
+  {
+   "i": 518,
+   "n": 20302,
+   "som": "",
+   "en": "You need not concern yourself with them.",
+   "pt": "Você não precisa se preocupar com eles."
+  },
+  {
+   "i": 519,
+   "n": 20303,
+   "som": "",
+   "en": "You are too lowly to question me.",
+   "pt": "Você é inferior demais para me questionar."
+  },
+  {
+   "i": 520,
+   "n": 20304,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 521,
+   "n": 20305,
+   "som": "",
+   "en": "That is not your concern.",
+   "pt": "Isso não lhe diz respeito."
+  },
+  {
+   "i": 522,
+   "n": 20306,
+   "som": "",
+   "en": "You are too foolish to know of them.",
+   "pt": "Você é tolo demais para saber deles."
+  },
+  {
+   "i": 523,
+   "n": 20307,
+   "som": "",
+   "en": "You are not authorized to know of them.",
+   "pt": "Você não tem autorização para saber deles."
+  },
+  {
+   "i": 524,
+   "n": 20308,
+   "som": "",
+   "en": "Do not bother me about toys.",
+   "pt": "Não me incomode com brinquedos."
+  },
+  {
+   "i": 525,
+   "n": 20800,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 526,
+   "n": 20801,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 527,
+   "n": 20802,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 528,
+   "n": 20803,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 529,
+   "n": 20804,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 530,
+   "n": 20805,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 531,
+   "n": 20806,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 532,
+   "n": 20807,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 533,
+   "n": 20808,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 534,
+   "n": 20900,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que lhe dizer nada."
+  },
+  {
+   "i": 535,
+   "n": 20901,
+   "som": "",
+   "en": "Such knowledge does not belong with lesser beings.",
+   "pt": "Tal conhecimento não pertence a seres inferiores."
+  },
+  {
+   "i": 536,
+   "n": 20902,
+   "som": "",
+   "en": "You need not concern yourself with them.",
+   "pt": "Você não precisa se preocupar com eles."
+  },
+  {
+   "i": 537,
+   "n": 20903,
+   "som": "",
+   "en": "You are too lowly to question me.",
+   "pt": "Você é inferior demais para me questionar."
+  },
+  {
+   "i": 538,
+   "n": 20904,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 539,
+   "n": 20905,
+   "som": "",
+   "en": "That is not your concern.",
+   "pt": "Isso não lhe diz respeito."
+  },
+  {
+   "i": 540,
+   "n": 20906,
+   "som": "",
+   "en": "You are too foolish to know of them.",
+   "pt": "Você é tolo demais para saber deles."
+  },
+  {
+   "i": 541,
+   "n": 20907,
+   "som": "",
+   "en": "You are not authorized to know of them.",
+   "pt": "Você não tem autorização para saber deles."
+  },
+  {
+   "i": 542,
+   "n": 20908,
+   "som": "",
+   "en": "Do not bother me about toys.",
+   "pt": "Não me incomode com brinquedos."
+  },
+  {
+   "i": 543,
+   "n": 21400,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 544,
+   "n": 21401,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 545,
+   "n": 21402,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 546,
+   "n": 21403,
+   "som": "",
+   "en": "Followers of the Apocalypse",
+   "pt": "Seguidores do Apocalipse"
+  },
+  {
+   "i": 547,
+   "n": 21404,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 548,
+   "n": 21405,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 549,
+   "n": 21406,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 550,
+   "n": 21407,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 551,
+   "n": 21408,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 552,
+   "n": 21500,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que lhe dizer nada."
+  },
+  {
+   "i": 553,
+   "n": 21501,
+   "som": "",
+   "en": "Such knowledge does not belong with lesser beings.",
+   "pt": "Tal conhecimento não pertence a seres inferiores."
+  },
+  {
+   "i": 554,
+   "n": 21502,
+   "som": "",
+   "en": "You need not concern yourself with them.",
+   "pt": "Você não precisa se preocupar com eles."
+  },
+  {
+   "i": 555,
+   "n": 21503,
+   "som": "",
+   "en": "You are too lowly to question me.",
+   "pt": "Você é inferior demais para me questionar."
+  },
+  {
+   "i": 556,
+   "n": 21504,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 557,
+   "n": 21505,
+   "som": "",
+   "en": "That is not your concern.",
+   "pt": "Isso não lhe diz respeito."
+  },
+  {
+   "i": 558,
+   "n": 21506,
+   "som": "",
+   "en": "You are too foolish to know of them.",
+   "pt": "Você é tolo demais para saber deles."
+  },
+  {
+   "i": 559,
+   "n": 21507,
+   "som": "",
+   "en": "You are not authorized to know of them.",
+   "pt": "Você não tem autorização para saber deles."
+  },
+  {
+   "i": 560,
+   "n": 21508,
+   "som": "",
+   "en": "Do not bother me about toys.",
+   "pt": "Não me incomode com brinquedos."
+  },
+  {
+   "i": 561,
+   "n": 22600,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 562,
+   "n": 22601,
+   "som": "",
+   "en": "Water Merchants",
+   "pt": "Water Merchants"
+  },
+  {
+   "i": 563,
+   "n": 22602,
+   "som": "",
+   "en": "Crimson Caravans",
+   "pt": "Crimson Caravans"
+  },
+  {
+   "i": 564,
+   "n": 22603,
+   "som": "",
+   "en": "Far Go Traders",
+   "pt": "Far Go Traders"
+  },
+  {
+   "i": 565,
+   "n": 22604,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 566,
+   "n": 22605,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 567,
+   "n": 22606,
+   "som": "",
+   "en": "Hot Spot",
+   "pt": "Hot Spot"
+  },
+  {
+   "i": 568,
+   "n": 22607,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 569,
+   "n": 22608,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 570,
+   "n": 22609,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 571,
+   "n": 22610,
+   "som": "",
+   "en": "LA Boneyard",
+   "pt": "LA Boneyard"
+  },
+  {
+   "i": 572,
+   "n": 22611,
+   "som": "",
+   "en": "Water Towers",
+   "pt": "Torres de Água"
+  },
+  {
+   "i": 573,
+   "n": 22612,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 574,
+   "n": 22613,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 575,
+   "n": 22614,
+   "som": "",
+   "en": "The Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 576,
+   "n": 22615,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 577,
+   "n": 22616,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 578,
+   "n": 22700,
+   "som": "",
+   "en": "The police are run by Sheriff Greene to keep law and order in the Hub. There are\r\n some who believe them to be more of a hindrance than help.",
+   "pt": "A polícia é comandada pelo Xerife Greene para manter a lei e a ordem no Hub. Alguns acreditam que ela atrapalha mais do que ajuda."
+  },
+  {
+   "i": 579,
+   "n": 22701,
+   "som": "",
+   "en": "They control all of the water in the Hub. They seized control of the water towers, and now\r\n people have to pay them to get water.",
+   "pt": "Eles controlam toda a água do Hub. Tomaram o controle das torres de água, e agora as pessoas precisam pagar a eles para ter água."
+  },
+  {
+   "i": 580,
+   "n": 22702,
+   "som": "",
+   "en": "A crazed group of traders who take great risks in order to get to the top.",
+   "pt": "Um grupo de comerciantes loucos que correm grandes riscos para chegar ao topo."
+  },
+  {
+   "i": 581,
+   "n": 22703,
+   "som": "",
+   "en": "A medium tempered group of traders who offer fair prices without having to seek out danger to themselves.",
+   "pt": "Um grupo de comerciantes de temperamento moderado, que oferece preços justos sem precisar se expor ao perigo."
+  },
+  {
+   "i": 582,
+   "n": 22704,
+   "som": "",
+   "en": "A religious cult who worships something called the Master. They run a hospital on the southeast side of town\r\n by the Water Merchants.",
+   "pt": "Um culto religioso que adora algo chamado Mestre. Eles mantêm um hospital no lado sudeste da cidade, perto dos Water Merchants."
+  },
+  {
+   "i": 583,
+   "n": 22705,
+   "som": "",
+   "en": "Creepy place. Some same that it is haunted by mutated humans who eat normal people's brains for food. It is\r\n somewhere to the east of the Hub.",
+   "pt": "Lugar sinistro. Alguns dizem que é assombrado por humanos mutantes que comem o cérebro de gente normal. Fica em algum lugar a leste do Hub."
+  },
+  {
+   "i": 584,
+   "n": 22706,
+   "som": "",
+   "en": "There are some stories which say there is a place to the southeast of here which got hit by a nuclear warhead.",
+   "pt": "Contam algumas histórias que existe um lugar a sudeste daqui que foi atingido por uma ogiva nuclear."
+  },
+  {
+   "i": 585,
+   "n": 22707,
+   "som": "",
+   "en": "That's to the north of us. There is a fair amount of trading between us and them. From rumors, Killian and\r\n Gizmo are at each other's throats.",
+   "pt": "Fica ao norte de nós. Há bastante comércio entre nós e eles. Pelos boatos, Killian e Gizmo estão em pé de guerra."
+  },
+  {
+   "i": 586,
+   "n": 22708,
+   "som": "",
+   "en": "That place is the northwest of here. They are a bunch of techno freaks who worship technology. Very spooky people.",
+   "pt": "Esse lugar fica a noroeste daqui. É um bando de fanáticos por tecnologia, que a veneram. Gente muito assustadora."
+  },
+  {
+   "i": 587,
+   "n": 22709,
+   "som": "",
+   "en": "A primitive town that is far to the north of here. Not much is known about them, because they don't have enough money\r\n to trade with us.",
+   "pt": "Uma cidade primitiva bem ao norte daqui. Não se sabe muito sobre eles, porque não têm dinheiro suficiente para negociar conosco."
+  },
+  {
+   "i": 588,
+   "n": 22710,
+   "som": "",
+   "en": "That rat infested place is riddled with gang warfare. Were it not for the great trading with Adytum and the Gunrunners, I\r\n doubt any trader would venture there.",
+   "pt": "Esse lugar infestado de ratos vive em guerra de gangues. Se não fosse pelo ótimo comércio com Adytum e os Gun Runners, duvido que algum comerciante se arriscasse a ir lá."
+  },
+  {
+   "i": 589,
+   "n": 22711,
+   "som": "",
+   "en": "Those store the water for the Hub. The Water Merchants control the towers.",
+   "pt": "Elas guardam a água do Hub. Os Water Merchants controlam as torres."
+  },
+  {
+   "i": 590,
+   "n": 22712,
+   "som": "",
+   "en": "Old town is on the northeastern side of town. Only people that hang out there are skags and muties. I've heard that\r\n there is a thieve's den somewhere in there.",
+   "pt": "A Old Town fica no lado nordeste da cidade. Só quem anda por lá são skags e mutantes. Ouvi dizer que existe um covil de ladrões em algum ponto dela."
+  },
+  {
+   "i": 591,
+   "n": 22713,
+   "som": "",
+   "en": "That's where all the merchants sell things. The Weapon Shop, The Armory, Friendly Lending Company and Maltese Falcon are\r\n all in that area.",
+   "pt": "É onde todos os comerciantes vendem as coisas. A Loja de Armas, o Arsenal, a Friendly Lending Company e o Maltese Falcon ficam todos nessa área."
+  },
+  {
+   "i": 592,
+   "n": 22714,
+   "som": "",
+   "en": "That is where all the rich merchants live. The Water Merchants' leader, Daren Hightower has a huge place there.",
+   "pt": "É onde moram todos os comerciantes ricos. O líder dos Water Merchants, Daren Hightower, tem uma casa enorme lá."
+  },
+  {
+   "i": 593,
+   "n": 22715,
+   "som": "",
+   "en": "A myth to scare little children into behaving.",
+   "pt": "Uma lenda para assustar criancinhas e fazê-las se comportar."
+  },
+  {
+   "i": 594,
+   "n": 22716,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 595,
+   "n": 23800,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 596,
+   "n": 23801,
+   "som": "",
+   "en": "Water Merchants",
+   "pt": "Water Merchants"
+  },
+  {
+   "i": 597,
+   "n": 23802,
+   "som": "",
+   "en": "Crimson Caravans",
+   "pt": "Crimson Caravans"
+  },
+  {
+   "i": 598,
+   "n": 23803,
+   "som": "",
+   "en": "Far Go Traders",
+   "pt": "Far Go Traders"
+  },
+  {
+   "i": 599,
+   "n": 23804,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 600,
+   "n": 23805,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 601,
+   "n": 23806,
+   "som": "",
+   "en": "Hot Spot",
+   "pt": "Hot Spot"
+  },
+  {
+   "i": 602,
+   "n": 23807,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 603,
+   "n": 23808,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 604,
+   "n": 23809,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 605,
+   "n": 23810,
+   "som": "",
+   "en": "LA Boneyard",
+   "pt": "LA Boneyard"
+  },
+  {
+   "i": 606,
+   "n": 23811,
+   "som": "",
+   "en": "Water Towers",
+   "pt": "Torres de Água"
+  },
+  {
+   "i": 607,
+   "n": 23812,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 608,
+   "n": 23813,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 609,
+   "n": 23814,
+   "som": "",
+   "en": "The Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 610,
+   "n": 23815,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 611,
+   "n": 23816,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 612,
+   "n": 23900,
+   "som": "",
+   "en": "The police are run by Sheriff Greene to keep law and order in the Hub. There are\r\n some who believe them to be more of a hindrance than help.",
+   "pt": "A polícia é comandada pelo Xerife Greene para manter a lei e a ordem no Hub. Alguns acreditam que ela atrapalha mais do que ajuda."
+  },
+  {
+   "i": 613,
+   "n": 23901,
+   "som": "",
+   "en": "They control all of the water in the Hub. They seized control of the water towers, and now\r\n people have to pay them to get water.",
+   "pt": "Eles controlam toda a água do Hub. Tomaram o controle das torres de água, e agora as pessoas precisam pagar a eles para ter água."
+  },
+  {
+   "i": 614,
+   "n": 23902,
+   "som": "",
+   "en": "A crazed group of traders who take great risks in order to get to the top.",
+   "pt": "Um grupo de comerciantes loucos que correm grandes riscos para chegar ao topo."
+  },
+  {
+   "i": 615,
+   "n": 23903,
+   "som": "",
+   "en": "A medium tempered group of traders who offer fair prices without having to seek out danger to themselves.",
+   "pt": "Um grupo de comerciantes de temperamento moderado, que oferece preços justos sem precisar se expor ao perigo."
+  },
+  {
+   "i": 616,
+   "n": 23904,
+   "som": "",
+   "en": "A religious cult who worships something called the Master. They run a hospital on the southeast side of town\r\n by the Water Merchants.",
+   "pt": "Um culto religioso que adora algo chamado Mestre. Eles mantêm um hospital no lado sudeste da cidade, perto dos Water Merchants."
+  },
+  {
+   "i": 617,
+   "n": 23905,
+   "som": "",
+   "en": "Creepy place. Some say that it is haunted by mutated humans who eat normal people's brains for food. It is\r\n somewhere to the east of the Hub.",
+   "pt": "Lugar sinistro. Alguns dizem que é assombrado por humanos mutantes que comem o cérebro de gente normal. Fica em algum lugar a leste do Hub."
+  },
+  {
+   "i": 618,
+   "n": 23906,
+   "som": "",
+   "en": "There are some stories which say there is a place to the southeast of here which got hit by a nuclear warhead.",
+   "pt": "Contam algumas histórias que existe um lugar a sudeste daqui que foi atingido por uma ogiva nuclear."
+  },
+  {
+   "i": 619,
+   "n": 23907,
+   "som": "",
+   "en": "That's to the north of us. There is a fair amount of trading between us and them. From rumors, Killian and\r\n Gizmo are at each other's throats.",
+   "pt": "Fica ao norte de nós. Há bastante comércio entre nós e eles. Pelos boatos, Killian e Gizmo estão em pé de guerra."
+  },
+  {
+   "i": 620,
+   "n": 23908,
+   "som": "",
+   "en": "That place is to the northwest of here. They are a bunch of techno freaks who worship technology. Very spooky people.",
+   "pt": "Esse lugar fica a noroeste daqui. É um bando de fanáticos por tecnologia, que a veneram. Gente muito assustadora."
+  },
+  {
+   "i": 621,
+   "n": 23909,
+   "som": "",
+   "en": "A primitive town that is far to the north of here. Not much is known about them, because they don't have enough money\r\n to trade with us.",
+   "pt": "Uma cidade primitiva bem ao norte daqui. Não se sabe muito sobre eles, porque não têm dinheiro suficiente para negociar conosco."
+  },
+  {
+   "i": 622,
+   "n": 23910,
+   "som": "",
+   "en": "That rat infested place is riddled with gang warfare. Were it not for the great trading with Adytum and the Gunrunners, I\r\n doubt any trader would venture there.",
+   "pt": "Esse lugar infestado de ratos vive em guerra de gangues. Se não fosse pelo ótimo comércio com Adytum e os Gun Runners, duvido que algum comerciante se arriscasse a ir lá."
+  },
+  {
+   "i": 623,
+   "n": 23911,
+   "som": "",
+   "en": "Those store the water for the Hub. The Water Merchants control the towers.",
+   "pt": "Elas guardam a água do Hub. Os Water Merchants controlam as torres."
+  },
+  {
+   "i": 624,
+   "n": 23912,
+   "som": "",
+   "en": "Old town is on the northeastern side of town. Only people that hang out there are skags and muties. I've heard that\r\n there is a thieve's den somewhere in there.",
+   "pt": "A Old Town fica no lado nordeste da cidade. Só quem anda por lá são skags e mutantes. Ouvi dizer que existe um covil de ladrões em algum ponto dela."
+  },
+  {
+   "i": 625,
+   "n": 23913,
+   "som": "",
+   "en": "That's where all the merchants sell things. The Weapon Shop, The Armory, Friendly Lending Company and Maltese Falcon are\r\n all in that area.",
+   "pt": "É onde todos os comerciantes vendem as coisas. A Loja de Armas, o Arsenal, a Friendly Lending Company e o Maltese Falcon ficam todos nessa área."
+  },
+  {
+   "i": 626,
+   "n": 23914,
+   "som": "",
+   "en": "That is where all the rich merchants live. The Water Merchants' leader, Daren Hightower has a huge place there.",
+   "pt": "É onde moram todos os comerciantes ricos. O líder dos Water Merchants, Daren Hightower, tem uma casa enorme lá."
+  },
+  {
+   "i": 627,
+   "n": 23915,
+   "som": "",
+   "en": "A myth to scare little children into behaving.",
+   "pt": "Uma lenda para assustar criancinhas e fazê-las se comportar."
+  },
+  {
+   "i": 628,
+   "n": 23916,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 629,
+   "n": 24400,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 630,
+   "n": 24401,
+   "som": "",
+   "en": "Water Merchants",
+   "pt": "Water Merchants"
+  },
+  {
+   "i": 631,
+   "n": 24402,
+   "som": "",
+   "en": "Crimson Caravans",
+   "pt": "Crimson Caravans"
+  },
+  {
+   "i": 632,
+   "n": 24403,
+   "som": "",
+   "en": "Far Go Traders",
+   "pt": "Far Go Traders"
+  },
+  {
+   "i": 633,
+   "n": 24404,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 634,
+   "n": 24405,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 635,
+   "n": 24406,
+   "som": "",
+   "en": "Hot Spot",
+   "pt": "Hot Spot"
+  },
+  {
+   "i": 636,
+   "n": 24407,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 637,
+   "n": 24408,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 638,
+   "n": 24409,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 639,
+   "n": 24410,
+   "som": "",
+   "en": "LA Boneyard",
+   "pt": "LA Boneyard"
+  },
+  {
+   "i": 640,
+   "n": 24411,
+   "som": "",
+   "en": "Water Towers",
+   "pt": "Torres de Água"
+  },
+  {
+   "i": 641,
+   "n": 24412,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 642,
+   "n": 24413,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 643,
+   "n": 24414,
+   "som": "",
+   "en": "The Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 644,
+   "n": 24415,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 645,
+   "n": 24416,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 646,
+   "n": 24500,
+   "som": "",
+   "en": "The police are run by Sheriff Greene to keep law and order in the Hub. There are\r\n some who believe them to be more of a hindrance than help.",
+   "pt": "A polícia é comandada pelo Xerife Greene para manter a lei e a ordem no Hub. Alguns acreditam que ela atrapalha mais do que ajuda."
+  },
+  {
+   "i": 647,
+   "n": 24501,
+   "som": "",
+   "en": "They control all of the water in the Hub. They seized control of the water towers, and now\r\n people have to pay them to get water.",
+   "pt": "Eles controlam toda a água do Hub. Tomaram o controle das torres de água, e agora as pessoas precisam pagar a eles para ter água."
+  },
+  {
+   "i": 648,
+   "n": 24502,
+   "som": "",
+   "en": "A crazed group of traders who take great risks in order to get to the top.",
+   "pt": "Um grupo de comerciantes loucos que correm grandes riscos para chegar ao topo."
+  },
+  {
+   "i": 649,
+   "n": 24503,
+   "som": "",
+   "en": "A medium tempered group of traders who offer fair prices without having to seek out danger to themselves.",
+   "pt": "Um grupo de comerciantes de temperamento moderado, que oferece preços justos sem precisar se expor ao perigo."
+  },
+  {
+   "i": 650,
+   "n": 24504,
+   "som": "",
+   "en": "A religious cult who worships something called the Master. They run a hospital on the southeast side of town\r\n by the Water Merchants.",
+   "pt": "Um culto religioso que adora algo chamado Mestre. Eles mantêm um hospital no lado sudeste da cidade, perto dos Water Merchants."
+  },
+  {
+   "i": 651,
+   "n": 24505,
+   "som": "",
+   "en": "Creepy place. Some say that it is haunted by mutated humans who eat normal people's brains for food. It is\r\n somewhere to the east of the Hub.",
+   "pt": "Lugar sinistro. Alguns dizem que é assombrado por humanos mutantes que comem o cérebro de gente normal. Fica em algum lugar a leste do Hub."
+  },
+  {
+   "i": 652,
+   "n": 24506,
+   "som": "",
+   "en": "There are some stories which say there is a place to the southeast of here which got hit by a nuclear warhead.",
+   "pt": "Contam algumas histórias que existe um lugar a sudeste daqui que foi atingido por uma ogiva nuclear."
+  },
+  {
+   "i": 653,
+   "n": 24507,
+   "som": "",
+   "en": "That's to the north of us. There is a fair amount of trading between us and them. From rumors, Killian and\r\n Gizmo are at each other's throats.",
+   "pt": "Fica ao norte de nós. Há bastante comércio entre nós e eles. Pelos boatos, Killian e Gizmo estão em pé de guerra."
+  },
+  {
+   "i": 654,
+   "n": 24508,
+   "som": "",
+   "en": "That place is to the northwest of here. They are a bunch of techno freaks who worship technology. Very spooky people.",
+   "pt": "Esse lugar fica a noroeste daqui. É um bando de fanáticos por tecnologia, que a veneram. Gente muito assustadora."
+  },
+  {
+   "i": 655,
+   "n": 24509,
+   "som": "",
+   "en": "A primitive town that is far to the north of here. Not much is known about them, because they don't have enough money\r\n to trade with us.",
+   "pt": "Uma cidade primitiva bem ao norte daqui. Não se sabe muito sobre eles, porque não têm dinheiro suficiente para negociar conosco."
+  },
+  {
+   "i": 656,
+   "n": 24510,
+   "som": "",
+   "en": "That rat infested place is riddled with gang warfare. Were it not for the great trading with Adytum and the Gunrunners, I\r\n doubt any trader would venture there.",
+   "pt": "Esse lugar infestado de ratos vive em guerra de gangues. Se não fosse pelo ótimo comércio com Adytum e os Gun Runners, duvido que algum comerciante se arriscasse a ir lá."
+  },
+  {
+   "i": 657,
+   "n": 24511,
+   "som": "",
+   "en": "Those store the water for the Hub. The Water Merchants control the towers.",
+   "pt": "Elas guardam a água do Hub. Os Water Merchants controlam as torres."
+  },
+  {
+   "i": 658,
+   "n": 24512,
+   "som": "",
+   "en": "Old town is on the northeastern side of town. Only people that hang out there are skags and muties. I've heard that\r\n there is a thieve's den somewhere in there.",
+   "pt": "A Old Town fica no lado nordeste da cidade. Só quem anda por lá são skags e mutantes. Ouvi dizer que existe um covil de ladrões em algum ponto dela."
+  },
+  {
+   "i": 659,
+   "n": 24513,
+   "som": "",
+   "en": "That's where all the merchants sell things. The Weapon Shop, The Armory, Friendly Lending Company and Maltese Falcon are\r\n all in that area.",
+   "pt": "É onde todos os comerciantes vendem as coisas. A Loja de Armas, o Arsenal, a Friendly Lending Company e o Maltese Falcon ficam todos nessa área."
+  },
+  {
+   "i": 660,
+   "n": 24514,
+   "som": "",
+   "en": "That is where all the rich merchants live. The Water Merchants' leader, Daren Hightower has a huge place there.",
+   "pt": "É onde moram todos os comerciantes ricos. O líder dos Water Merchants, Daren Hightower, tem uma casa enorme lá."
+  },
+  {
+   "i": 661,
+   "n": 24515,
+   "som": "",
+   "en": "A myth to scare little children into behaving.",
+   "pt": "Uma lenda para assustar criancinhas e fazê-las se comportar."
+  },
+  {
+   "i": 662,
+   "n": 24516,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 663,
+   "n": 25000,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 664,
+   "n": 25001,
+   "som": "",
+   "en": "Water Merchants",
+   "pt": "Water Merchants"
+  },
+  {
+   "i": 665,
+   "n": 25002,
+   "som": "",
+   "en": "Crimson Caravans",
+   "pt": "Crimson Caravans"
+  },
+  {
+   "i": 666,
+   "n": 25003,
+   "som": "",
+   "en": "Far Go Traders",
+   "pt": "Far Go Traders"
+  },
+  {
+   "i": 667,
+   "n": 25004,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 668,
+   "n": 25005,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 669,
+   "n": 25006,
+   "som": "",
+   "en": "Hot Spot",
+   "pt": "Hot Spot"
+  },
+  {
+   "i": 670,
+   "n": 25007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 671,
+   "n": 25008,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 672,
+   "n": 25009,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 673,
+   "n": 25010,
+   "som": "",
+   "en": "LA Boneyard",
+   "pt": "LA Boneyard"
+  },
+  {
+   "i": 674,
+   "n": 25011,
+   "som": "",
+   "en": "Water Towers",
+   "pt": "Torres de Água"
+  },
+  {
+   "i": 675,
+   "n": 25012,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 676,
+   "n": 25013,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 677,
+   "n": 25014,
+   "som": "",
+   "en": "The Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 678,
+   "n": 25015,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 679,
+   "n": 25016,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 680,
+   "n": 25100,
+   "som": "",
+   "en": "The police are run by Sheriff Greene to keep law and order in the Hub. There are\r\n some who believe them to be more of a hindrance than help.",
+   "pt": "A polícia é comandada pelo Xerife Greene para manter a lei e a ordem no Hub. Alguns acreditam que ela atrapalha mais do que ajuda."
+  },
+  {
+   "i": 681,
+   "n": 25101,
+   "som": "",
+   "en": "They control all of the water in the Hub. They seized control of the water towers, and now\r\n people have to pay them to get water.",
+   "pt": "Eles controlam toda a água do Hub. Tomaram o controle das torres de água, e agora as pessoas precisam pagar a eles para ter água."
+  },
+  {
+   "i": 682,
+   "n": 25102,
+   "som": "",
+   "en": "A crazed group of traders who take great risks in order to get to the top.",
+   "pt": "Um grupo de comerciantes loucos que correm grandes riscos para chegar ao topo."
+  },
+  {
+   "i": 683,
+   "n": 25103,
+   "som": "",
+   "en": "A medium tempered group of traders who offer fair prices without having to seek out danger to themselves.",
+   "pt": "Um grupo de comerciantes de temperamento moderado, que oferece preços justos sem precisar se expor ao perigo."
+  },
+  {
+   "i": 684,
+   "n": 25104,
+   "som": "",
+   "en": "A religious cult who worships something called the Master. They run a hospital on the southeast side of town\r\n by the Water Merchants.",
+   "pt": "Um culto religioso que adora algo chamado Mestre. Eles mantêm um hospital no lado sudeste da cidade, perto dos Water Merchants."
+  },
+  {
+   "i": 685,
+   "n": 25105,
+   "som": "",
+   "en": "Creepy place. Some say that it is haunted by mutated humans who eat normal people's brains for food. It is\r\n somewhere to the east of the Hub.",
+   "pt": "Lugar sinistro. Alguns dizem que é assombrado por humanos mutantes que comem o cérebro de gente normal. Fica em algum lugar a leste do Hub."
+  },
+  {
+   "i": 686,
+   "n": 25106,
+   "som": "",
+   "en": "There are some stories which say there is a place to the southeast of here which got hit by a nuclear warhead.",
+   "pt": "Contam algumas histórias que existe um lugar a sudeste daqui que foi atingido por uma ogiva nuclear."
+  },
+  {
+   "i": 687,
+   "n": 25107,
+   "som": "",
+   "en": "That's to the north of us. There is a fair amount of trading between us and them. From rumors, Killian and\r\n Gizmo are at each other's throats.",
+   "pt": "Fica ao norte de nós. Há bastante comércio entre nós e eles. Pelos boatos, Killian e Gizmo estão em pé de guerra."
+  },
+  {
+   "i": 688,
+   "n": 25108,
+   "som": "",
+   "en": "That place is to the northwest of here. They are a bunch of techno freaks who worship technology. Very spooky people.",
+   "pt": "Esse lugar fica a noroeste daqui. É um bando de fanáticos por tecnologia, que a veneram. Gente muito assustadora."
+  },
+  {
+   "i": 689,
+   "n": 25109,
+   "som": "",
+   "en": "A primitive town that is far to the north of here. Not much is known about them, because they don't have enough money\r\n to trade with us.",
+   "pt": "Uma cidade primitiva bem ao norte daqui. Não se sabe muito sobre eles, porque não têm dinheiro suficiente para negociar conosco."
+  },
+  {
+   "i": 690,
+   "n": 25110,
+   "som": "",
+   "en": "That rat infested place is riddled with gang warfare. Were it not for the great trading with Adytum and the Gunrunners, I\r\n doubt any trader would venture there.",
+   "pt": "Esse lugar infestado de ratos vive em guerra de gangues. Se não fosse pelo ótimo comércio com Adytum e os Gun Runners, duvido que algum comerciante se arriscasse a ir lá."
+  },
+  {
+   "i": 691,
+   "n": 25111,
+   "som": "",
+   "en": "Those store the water for the Hub. The Water Merchants control the towers.",
+   "pt": "Elas guardam a água do Hub. Os Water Merchants controlam as torres."
+  },
+  {
+   "i": 692,
+   "n": 25112,
+   "som": "",
+   "en": "Old town is on the northeastern side of town. Only people that hang out there are skags and muties. I've heard that\r\n there is a thieve's den somewhere in there.",
+   "pt": "A Old Town fica no lado nordeste da cidade. Só quem anda por lá são skags e mutantes. Ouvi dizer que existe um covil de ladrões em algum ponto dela."
+  },
+  {
+   "i": 693,
+   "n": 25113,
+   "som": "",
+   "en": "That's where all the merchants sell things. The Weapon Shop, The Armory, Friendly Lending Company and Maltese Falcon are\r\n all in that area.",
+   "pt": "É onde todos os comerciantes vendem as coisas. A Loja de Armas, o Arsenal, a Friendly Lending Company e o Maltese Falcon ficam todos nessa área."
+  },
+  {
+   "i": 694,
+   "n": 25114,
+   "som": "",
+   "en": "That is where all the rich merchants live. The Water Merchants' leader, Daren Hightower has a huge place there.",
+   "pt": "É onde moram todos os comerciantes ricos. O líder dos Water Merchants, Daren Hightower, tem uma casa enorme lá."
+  },
+  {
+   "i": 695,
+   "n": 25115,
+   "som": "",
+   "en": "A myth to scare little children into behaving.",
+   "pt": "Uma lenda para assustar criancinhas e fazê-las se comportar."
+  },
+  {
+   "i": 696,
+   "n": 25116,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 697,
+   "n": 25600,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 698,
+   "n": 25601,
+   "som": "",
+   "en": "Water Merchants",
+   "pt": "Water Merchants"
+  },
+  {
+   "i": 699,
+   "n": 25602,
+   "som": "",
+   "en": "Crimson Caravans",
+   "pt": "Crimson Caravans"
+  },
+  {
+   "i": 700,
+   "n": 25603,
+   "som": "",
+   "en": "Far Go Traders",
+   "pt": "Far Go Traders"
+  },
+  {
+   "i": 701,
+   "n": 25604,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 702,
+   "n": 25605,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 703,
+   "n": 25606,
+   "som": "",
+   "en": "Hot Spot",
+   "pt": "Hot Spot"
+  },
+  {
+   "i": 704,
+   "n": 25607,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 705,
+   "n": 25608,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 706,
+   "n": 25609,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 707,
+   "n": 25610,
+   "som": "",
+   "en": "LA Boneyard",
+   "pt": "LA Boneyard"
+  },
+  {
+   "i": 708,
+   "n": 25611,
+   "som": "",
+   "en": "Water Towers",
+   "pt": "Torres de Água"
+  },
+  {
+   "i": 709,
+   "n": 25612,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 710,
+   "n": 25613,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 711,
+   "n": 25614,
+   "som": "",
+   "en": "The Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 712,
+   "n": 25615,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 713,
+   "n": 25616,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 714,
+   "n": 25700,
+   "som": "",
+   "en": "The police are run by Sheriff Greene to keep law and order in the Hub. There are\r\n some who believe them to be more of a hindrance than help.",
+   "pt": "A polícia é comandada pelo Xerife Greene para manter a lei e a ordem no Hub. Alguns acreditam que ela atrapalha mais do que ajuda."
+  },
+  {
+   "i": 715,
+   "n": 25701,
+   "som": "",
+   "en": "They control all of the water in the Hub. They seized control of the water towers, and now\r\n people have to pay them to get water.",
+   "pt": "Eles controlam toda a água do Hub. Tomaram o controle das torres de água, e agora as pessoas precisam pagar a eles para ter água."
+  },
+  {
+   "i": 716,
+   "n": 25702,
+   "som": "",
+   "en": "A crazed group of traders who take great risks in order to get to the top.",
+   "pt": "Um grupo de comerciantes loucos que correm grandes riscos para chegar ao topo."
+  },
+  {
+   "i": 717,
+   "n": 25703,
+   "som": "",
+   "en": "A medium tempered group of traders who offer fair prices without having to seek out danger to themselves.",
+   "pt": "Um grupo de comerciantes de temperamento moderado, que oferece preços justos sem precisar se expor ao perigo."
+  },
+  {
+   "i": 718,
+   "n": 25704,
+   "som": "",
+   "en": "A religious cult who worships something called the Master. They run a hospital on the southeast side of town\r\n by the Water Merchants.",
+   "pt": "Um culto religioso que adora algo chamado Mestre. Eles mantêm um hospital no lado sudeste da cidade, perto dos Water Merchants."
+  },
+  {
+   "i": 719,
+   "n": 25705,
+   "som": "",
+   "en": "Creepy place. Some say that it is haunted by mutated humans who eat normal people's brains for food. It is\r\n somewhere to the east of the Hub.",
+   "pt": "Lugar sinistro. Alguns dizem que é assombrado por humanos mutantes que comem o cérebro de gente normal. Fica em algum lugar a leste do Hub."
+  },
+  {
+   "i": 720,
+   "n": 25706,
+   "som": "",
+   "en": "There are some stories which say there is a place to the southeast of here which got hit by a nuclear warhead.",
+   "pt": "Contam algumas histórias que existe um lugar a sudeste daqui que foi atingido por uma ogiva nuclear."
+  },
+  {
+   "i": 721,
+   "n": 25707,
+   "som": "",
+   "en": "That's to the north of us. There is a fair amount of trading between us and them. From rumors, Killian and\r\n Gizmo are at each other's throats.",
+   "pt": "Fica ao norte de nós. Há bastante comércio entre nós e eles. Pelos boatos, Killian e Gizmo estão em pé de guerra."
+  },
+  {
+   "i": 722,
+   "n": 25708,
+   "som": "",
+   "en": "That place is to the northwest of here. They are a bunch of techno freaks who worship technology. Very spooky people.",
+   "pt": "Esse lugar fica a noroeste daqui. É um bando de fanáticos por tecnologia, que a veneram. Gente muito assustadora."
+  },
+  {
+   "i": 723,
+   "n": 25709,
+   "som": "",
+   "en": "A primitive town that is far to the north of here. Not much is known about them, because they don't have enough money\r\n to trade with us.",
+   "pt": "Uma cidade primitiva bem ao norte daqui. Não se sabe muito sobre eles, porque não têm dinheiro suficiente para negociar conosco."
+  },
+  {
+   "i": 724,
+   "n": 25710,
+   "som": "",
+   "en": "That rat infested place is riddled with gang warfare. Were it not for the great trading with Adytum and the Gunrunners, I\r\n doubt any trader would venture there.",
+   "pt": "Esse lugar infestado de ratos vive em guerra de gangues. Se não fosse pelo ótimo comércio com Adytum e os Gun Runners, duvido que algum comerciante se arriscasse a ir lá."
+  },
+  {
+   "i": 725,
+   "n": 25711,
+   "som": "",
+   "en": "Those store the water for the Hub. The Water Merchants control the towers.",
+   "pt": "Elas guardam a água do Hub. Os Water Merchants controlam as torres."
+  },
+  {
+   "i": 726,
+   "n": 25712,
+   "som": "",
+   "en": "Old town is on the northeastern side of town. Only people that hang out there are skags and muties. I've heard that\r\n there is a thieve's den somewhere in there.",
+   "pt": "A Old Town fica no lado nordeste da cidade. Só quem anda por lá são skags e mutantes. Ouvi dizer que existe um covil de ladrões em algum ponto dela."
+  },
+  {
+   "i": 727,
+   "n": 25713,
+   "som": "",
+   "en": "That's where all the merchants sell things. The Weapon Shop, The Armory, Friendly Lending Company and Maltese Falcon are\r\n all in that area.",
+   "pt": "É onde todos os comerciantes vendem as coisas. A Loja de Armas, o Arsenal, a Friendly Lending Company e o Maltese Falcon ficam todos nessa área."
+  },
+  {
+   "i": 728,
+   "n": 25714,
+   "som": "",
+   "en": "That is where all the rich merchants live. The Water Merchants' leader, Daren Hightower has a huge place there.",
+   "pt": "É onde moram todos os comerciantes ricos. O líder dos Water Merchants, Daren Hightower, tem uma casa enorme lá."
+  },
+  {
+   "i": 729,
+   "n": 25715,
+   "som": "",
+   "en": "A myth to scare little children into behaving.",
+   "pt": "Uma lenda para assustar criancinhas e fazê-las se comportar."
+  },
+  {
+   "i": 730,
+   "n": 25716,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 731,
+   "n": 27400,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 732,
+   "n": 27401,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 733,
+   "n": 27402,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 734,
+   "n": 27403,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 735,
+   "n": 27404,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 736,
+   "n": 27405,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 737,
+   "n": 27406,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 738,
+   "n": 27407,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 739,
+   "n": 27408,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 740,
+   "n": 27409,
+   "som": "",
+   "en": "Razor",
+   "pt": "Razor"
+  },
+  {
+   "i": 741,
+   "n": 27410,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 742,
+   "n": 27411,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 743,
+   "n": 27412,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 744,
+   "n": 27500,
+   "som": "",
+   "en": "They're a town to the west.",
+   "pt": "É uma cidade a oeste."
+  },
+  {
+   "i": 745,
+   "n": 27501,
+   "som": "",
+   "en": "A bunch of wimps.",
+   "pt": "Um bando de fracotes."
+  },
+  {
+   "i": 746,
+   "n": 27502,
+   "som": "",
+   "en": "Religious nuts.",
+   "pt": "Fanáticos religiosos."
+  },
+  {
+   "i": 747,
+   "n": 27503,
+   "som": "",
+   "en": "Our sworn enemies!",
+   "pt": "Nossos inimigos jurados!"
+  },
+  {
+   "i": 748,
+   "n": 27504,
+   "som": "",
+   "en": "That's us!",
+   "pt": "Somos nós!"
+  },
+  {
+   "i": 749,
+   "n": 27505,
+   "som": "",
+   "en": "They sell guns to us sometimes.",
+   "pt": "Às vezes eles vendem armas para nós."
+  },
+  {
+   "i": 750,
+   "n": 27506,
+   "som": "",
+   "en": "I think it's a trading place.",
+   "pt": "Acho que é um lugar de comércio."
+  },
+  {
+   "i": 751,
+   "n": 27507,
+   "som": "",
+   "en": "Never heard of it.",
+   "pt": "Nunca ouvi falar."
+  },
+  {
+   "i": 752,
+   "n": 27508,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 753,
+   "n": 27509,
+   "som": "",
+   "en": "She's our leader, the most bad-ass bitch in town!",
+   "pt": "Ela é a nossa líder, a mina mais foda da cidade!"
+  },
+  {
+   "i": 754,
+   "n": 27510,
+   "som": "",
+   "en": "Necro- what? That's sick.",
+   "pt": "Necro- o quê? Isso é nojento."
+  },
+  {
+   "i": 755,
+   "n": 27511,
+   "som": "",
+   "en": "You're kidding, right?",
+   "pt": "Tá de brincadeira, né?"
+  },
+  {
+   "i": 756,
+   "n": 27512,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 757,
+   "n": 27600,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 758,
+   "n": 27601,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 759,
+   "n": 27602,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 760,
+   "n": 27603,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 761,
+   "n": 27604,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 762,
+   "n": 27605,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 763,
+   "n": 27606,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 764,
+   "n": 27607,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 765,
+   "n": 27608,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 766,
+   "n": 27609,
+   "som": "",
+   "en": "Razor",
+   "pt": "Razor"
+  },
+  {
+   "i": 767,
+   "n": 27610,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 768,
+   "n": 27611,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 769,
+   "n": 27612,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 770,
+   "n": 27700,
+   "som": "",
+   "en": "They are a village of weaklings to the southwest.",
+   "pt": "São um vilarejo de fracos a sudoeste."
+  },
+  {
+   "i": 771,
+   "n": 27701,
+   "som": "",
+   "en": "Pathetic peace-preachers to the west. We'd crush them if we weren't\r\n busy fighting the Rippers.",
+   "pt": "Pregadores de paz patéticos a oeste. A gente os esmagava se não estivesse ocupado lutando contra os Rippers."
+  },
+  {
+   "i": 772,
+   "n": 27702,
+   "som": "",
+   "en": "Religious freaks. Harmless and useless.",
+   "pt": "Fanáticos religiosos. Inofensivos e inúteis."
+  },
+  {
+   "i": 773,
+   "n": 27703,
+   "som": "",
+   "en": "Our arch-enemies to the west will be crushed soon!",
+   "pt": "Nossos arqui-inimigos a oeste logo serão esmagados!"
+  },
+  {
+   "i": 774,
+   "n": 27704,
+   "som": "",
+   "en": "We are the Blades! Never forget it!",
+   "pt": "Nós somos os Blades! Nunca esqueça!"
+  },
+  {
+   "i": 775,
+   "n": 27705,
+   "som": "",
+   "en": "They were once a gang, but they became soft. They do sell good guns,\r\n though.",
+   "pt": "Já foram uma gangue, mas amoleceram. Mesmo assim, vendem boas armas."
+  },
+  {
+   "i": 776,
+   "n": 27706,
+   "som": "",
+   "en": "Traders and merchants.",
+   "pt": "Comerciantes e vendedores."
+  },
+  {
+   "i": 777,
+   "n": 27707,
+   "som": "",
+   "en": "I've heard of that place, but not anything about it.",
+   "pt": "Já ouvi falar desse lugar, mas não sei nada sobre ele."
+  },
+  {
+   "i": 778,
+   "n": 27708,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 779,
+   "n": 27709,
+   "som": "",
+   "en": "Razor is the most accomplished fighter of us all. She will lead us to\r\n victory.",
+   "pt": "A Razor é a lutadora mais habilidosa de todos nós. Ela nos levará à vitória."
+  },
+  {
+   "i": 780,
+   "n": 27710,
+   "som": "",
+   "en": "That's some story about a city of cannibals, used to frighten children.",
+   "pt": "É uma história sobre uma cidade de canibais, usada para assustar crianças."
+  },
+  {
+   "i": 781,
+   "n": 27711,
+   "som": "",
+   "en": "Must be where a nuke hit.",
+   "pt": "Deve ser onde caiu uma bomba atômica."
+  },
+  {
+   "i": 782,
+   "n": 27712,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 783,
+   "n": 27800,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 784,
+   "n": 27801,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 785,
+   "n": 27802,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 786,
+   "n": 27803,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 787,
+   "n": 27804,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 788,
+   "n": 27805,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 789,
+   "n": 27806,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 790,
+   "n": 27807,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 791,
+   "n": 27808,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 792,
+   "n": 27809,
+   "som": "",
+   "en": "Razor",
+   "pt": "Razor"
+  },
+  {
+   "i": 793,
+   "n": 27810,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 794,
+   "n": 27811,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 795,
+   "n": 27812,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 796,
+   "n": 27900,
+   "som": "",
+   "en": "Don't be fooled. Adytum looks like a little village, but their\r\n Regulators are tough.",
+   "pt": "Não se deixe enganar. Adytum parece um vilarejo, mas os Regulators de lá são durões."
+  },
+  {
+   "i": 797,
+   "n": 27901,
+   "som": "",
+   "en": "Hmph. Don't get me started. They don't have the stomach or courage to\r\n fight.",
+   "pt": "Hunf. Nem me fale deles. Eles não têm estômago nem coragem para lutar."
+  },
+  {
+   "i": 798,
+   "n": 27902,
+   "som": "",
+   "en": "They're cultists in a big church to the south. They seem harmless but\r\n something weird is going on there.",
+   "pt": "São cultistas numa igreja grande ao sul. Parecem inofensivos, mas tem alguma coisa esquisita rolando por lá."
+  },
+  {
+   "i": 799,
+   "n": 27903,
+   "som": "",
+   "en": "The Rippers are like mangy dogs - vicious, inbred, and stupid.",
+   "pt": "Os Rippers são como cachorros sarnentos: cruéis, consanguíneos e burros."
+  },
+  {
+   "i": 800,
+   "n": 27904,
+   "som": "",
+   "en": "See my blade? We make these ourselves. Every one of use makes his\r\n own. Hence our name.",
+   "pt": "Viu a minha lâmina? Nós mesmos as fazemos. Cada um de nós faz a sua. Daí o nosso nome."
+  },
+  {
+   "i": 801,
+   "n": 27905,
+   "som": "",
+   "en": "They came down from the Hub looking for turf, but they decided to\r\n become salesmen instead of warriors.",
+   "pt": "Vieram do Hub atrás de território, mas decidiram virar vendedores em vez de guerreiros."
+  },
+  {
+   "i": 802,
+   "n": 27906,
+   "som": "",
+   "en": "That's a trading city to the east. Merchants from there come here\r\n sometimes to trade with Adytum and the Gun Runners.",
+   "pt": "É uma cidade comercial a leste. Comerciantes de lá vêm aqui às vezes negociar com Adytum e os Gun Runners."
+  },
+  {
+   "i": 803,
+   "n": 27907,
+   "som": "",
+   "en": "I think it's north-east of here. It's a small city.",
+   "pt": "Acho que fica a nordeste daqui. É uma cidade pequena."
+  },
+  {
+   "i": 804,
+   "n": 27908,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 805,
+   "n": 27909,
+   "som": "",
+   "en": "Razor is our leader and champion. I have no doubt that her experience\r\n will grant us victory at last over those Rippers.",
+   "pt": "A Razor é a nossa líder e campeã. Não tenho dúvida de que a experiência dela nos dará, enfim, a vitória sobre aqueles Rippers."
+  },
+  {
+   "i": 806,
+   "n": 27910,
+   "som": "",
+   "en": "Far east of here. Supposedly, ghouls that eat human flesh live there.\r\n I wouldn't want to fight the ghouls.",
+   "pt": "Bem a leste daqui. Dizem que lá vivem necróticos que comem carne humana. Eu não gostaria de lutar contra os necróticos."
+  },
+  {
+   "i": 807,
+   "n": 27911,
+   "som": "",
+   "en": "That's supposed to be the ruins of some place that got hit\r\n straight-on by a nuke. I think it's way to the south.",
+   "pt": "Dizem que são as ruínas de um lugar atingido em cheio por uma bomba atômica. Acho que fica muito ao sul."
+  },
+  {
+   "i": 808,
+   "n": 27912,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 809,
+   "n": 28600,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 810,
+   "n": 28601,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 811,
+   "n": 28602,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 812,
+   "n": 28603,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 813,
+   "n": 28604,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 814,
+   "n": 28605,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 815,
+   "n": 28606,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 816,
+   "n": 28607,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 817,
+   "n": 28608,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 818,
+   "n": 28609,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 819,
+   "n": 28700,
+   "som": "",
+   "en": "A small village south of here.",
+   "pt": "Um vilarejo pequeno ao sul daqui."
+  },
+  {
+   "i": 820,
+   "n": 28701,
+   "som": "",
+   "en": "A group of hippies to the south.",
+   "pt": "Um grupo de hippies ao sul."
+  },
+  {
+   "i": 821,
+   "n": 28702,
+   "som": "",
+   "en": "Do you mean those guys in the brown robes?",
+   "pt": "Está falando daqueles caras de manto marrom?"
+  },
+  {
+   "i": 822,
+   "n": 28703,
+   "som": "",
+   "en": "Hair-trigger gang to the west.",
+   "pt": "Gangue de gatilho nervoso a oeste."
+  },
+  {
+   "i": 823,
+   "n": 28704,
+   "som": "",
+   "en": "Sneaky gang to the east.",
+   "pt": "Gangue sorrateira a leste."
+  },
+  {
+   "i": 824,
+   "n": 28705,
+   "som": "",
+   "en": "Yeah? What?",
+   "pt": "É? O quê?"
+  },
+  {
+   "i": 825,
+   "n": 28706,
+   "som": "",
+   "en": "We buy guns from them and sell 'em direct to you!",
+   "pt": "Compramos armas deles e vendemos direto para você!"
+  },
+  {
+   "i": 826,
+   "n": 28707,
+   "som": "",
+   "en": "Yeah, small city north of the Hub.",
+   "pt": "É, cidade pequena ao norte do Hub."
+  },
+  {
+   "i": 827,
+   "n": 28708,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 828,
+   "n": 28709,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Este é o Boneyard."
+  },
+  {
+   "i": 829,
+   "n": 28800,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 830,
+   "n": 28801,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 831,
+   "n": 28802,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 832,
+   "n": 28803,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 833,
+   "n": 28804,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 834,
+   "n": 28805,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 835,
+   "n": 28806,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 836,
+   "n": 28807,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 837,
+   "n": 28808,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 838,
+   "n": 28809,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 839,
+   "n": 28900,
+   "som": "",
+   "en": "That's a small village to the south. They're pretty well fortified.",
+   "pt": "É um vilarejo pequeno ao sul. Eles são bem fortificados."
+  },
+  {
+   "i": 840,
+   "n": 28901,
+   "som": "",
+   "en": "A group of peace-lovers hiding out south of here. We should just get\r\n rid of them.",
+   "pt": "Um grupo de amantes da paz escondido ao sul daqui. A gente devia se livrar deles."
+  },
+  {
+   "i": 841,
+   "n": 28902,
+   "som": "",
+   "en": "Oh yeah, those crazy old monks. They're nuts. Their big church is\r\n south of the Boneyard.",
+   "pt": "Ah, sim, aqueles monges velhos e malucos. São doidos. A igreja grande deles fica ao sul do Boneyard."
+  },
+  {
+   "i": 842,
+   "n": 28903,
+   "som": "",
+   "en": "Hey, they may be stupid, but they sure buy a lot of guns!",
+   "pt": "Ei, podem ser burros, mas compram um monte de armas!"
+  },
+  {
+   "i": 843,
+   "n": 28904,
+   "som": "",
+   "en": "They always use those weird vibro-knives that they make. I'd like to\r\n get my hands on one. But at least they buy some guns, too.",
+   "pt": "Eles sempre usam aquelas facas vibratórias esquisitas que eles mesmos fazem. Eu queria pôr as mãos numa. Mas pelo menos eles também compram algumas armas."
+  },
+  {
+   "i": 844,
+   "n": 28905,
+   "som": "",
+   "en": "You're talking to us.",
+   "pt": "Você está falando com a gente."
+  },
+  {
+   "i": 845,
+   "n": 28906,
+   "som": "",
+   "en": "It's a big trading center back east. We trade with Hub merchants to\r\n buy and sell weapons and armor.",
+   "pt": "É um grande centro comercial lá no leste. Negociamos com os comerciantes do Hub para comprar e vender armas e armaduras."
+  },
+  {
+   "i": 846,
+   "n": 28907,
+   "som": "",
+   "en": "A small town north of the Hub. Kinda strict.",
+   "pt": "Uma cidade pequena ao norte do Hub. Meio rígida."
+  },
+  {
+   "i": 847,
+   "n": 28908,
+   "som": "",
+   "en": "Never heard of that.",
+   "pt": "Nunca ouvi falar disso."
+  },
+  {
+   "i": 848,
+   "n": 28909,
+   "som": "",
+   "en": "We're in the north side of the Boneyard.",
+   "pt": "Estamos no lado norte do Boneyard."
+  },
+  {
+   "i": 849,
+   "n": 29000,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 850,
+   "n": 29001,
+   "som": "",
+   "en": "The Followers",
+   "pt": "Os Seguidores"
+  },
+  {
+   "i": 851,
+   "n": 29002,
+   "som": "",
+   "en": "The Cathedral",
+   "pt": "A Catedral"
+  },
+  {
+   "i": 852,
+   "n": 29003,
+   "som": "",
+   "en": "The Rippers",
+   "pt": "Os Rippers"
+  },
+  {
+   "i": 853,
+   "n": 29004,
+   "som": "",
+   "en": "The Blades",
+   "pt": "Os Blades"
+  },
+  {
+   "i": 854,
+   "n": 29005,
+   "som": "",
+   "en": "The Gun Runners",
+   "pt": "Os Gun Runners"
+  },
+  {
+   "i": 855,
+   "n": 29006,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 856,
+   "n": 29007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 857,
+   "n": 29008,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 858,
+   "n": 29009,
+   "som": "",
+   "en": "The Boneyard",
+   "pt": "O Boneyard"
+  },
+  {
+   "i": 859,
+   "n": 29100,
+   "som": "",
+   "en": "They are a small town to the south. They don't deal with us. I\r\n couldn't care less about them.",
+   "pt": "É uma cidade pequena ao sul. Não negocia com a gente. Eu estou pouco me lixando para eles."
+  },
+  {
+   "i": 860,
+   "n": 29101,
+   "som": "",
+   "en": "They try to convert everyone to their ways of peace while they hide\r\n in their library to the south. They don't help business any!",
+   "pt": "Tentam converter todo mundo ao jeito de paz deles enquanto se escondem na biblioteca ao sul. Não ajudam em nada os negócios!"
+  },
+  {
+   "i": 861,
+   "n": 29102,
+   "som": "",
+   "en": "The Cathedral's this big church south of the Boneyard, where some\r\n strange cult worships a Dark God. I think they're freaky.",
+   "pt": "A Catedral é essa igreja grande ao sul do Boneyard, onde um culto estranho adora um Deus Sombrio. Acho eles esquisitos."
+  },
+  {
+   "i": 862,
+   "n": 29103,
+   "som": "",
+   "en": "The Rippers are all one big family, literally. They're impossible to\r\n deal with if they don't know you, so don't even try. They are in a big\r\n booby-trapped fortress southwest of us. Watch out for land mines if\r\n you're stupid enough to visit.",
+   "pt": "Os Rippers são todos uma grande família, literalmente. É impossível negociar com eles se não conhecem você, então nem tente. Ficam numa fortaleza enorme cheia de armadilhas a sudoeste de nós. Cuidado com as minas terrestres, se for burro o bastante para ir lá."
+  },
+  {
+   "i": 863,
+   "n": 29104,
+   "som": "",
+   "en": "They've converted several small buildings to the southeast into their\r\n home. They are pretty well organized and smarter than the Rippers.\r\n They sometimes let outsiders join, too. Their leader, Razor, is one\r\n tough woman.",
+   "pt": "Eles transformaram vários prédios pequenos a sudeste na casa deles. São bem organizados e mais espertos que os Rippers. Às vezes deixam forasteiros entrarem também. A líder deles, a Razor, é uma mulher durona."
+  },
+  {
+   "i": 864,
+   "n": 29105,
+   "som": "",
+   "en": "That's us. Good money in selling guns to the Blades and the Rippers here.",
+   "pt": "Somos nós. Dá um bom dinheiro vender armas para os Blades e os Rippers aqui."
+  },
+  {
+   "i": 865,
+   "n": 29106,
+   "som": "",
+   "en": "That's the trading city east of here where we get our guns and do\r\n trading. They send out caravans all over the place. You could probably\r\n travel with a caravan when one shows up in Adytum.",
+   "pt": "É a cidade comercial a leste daqui, de onde tiramos as nossas armas e fazemos negócio. Mandam caravanas para todo lado. Dá para viajar com uma caravana quando uma aparecer em Adytum."
+  },
+  {
+   "i": 866,
+   "n": 29107,
+   "som": "",
+   "en": "It's a small frontier town just north of the Hub. There's a great\r\n casino there, but the town's sheriff is just a little too\r\n overbearing.",
+   "pt": "É uma cidadezinha de fronteira logo ao norte do Hub. Tem um cassino ótimo, mas o xerife da cidade é um pouquinho autoritário demais."
+  },
+  {
+   "i": 867,
+   "n": 29108,
+   "som": "",
+   "en": "I have no idea what that is.",
+   "pt": "Não faço ideia do que seja isso."
+  },
+  {
+   "i": 868,
+   "n": 29109,
+   "som": "",
+   "en": "This is the north side of the Boneyard. It's funny, people from\r\n outside use it as a curse - if something's bad, they say it 'Bites the\r\n Bone'. But it's not too bad once you get used to it.",
+   "pt": "Este é o lado norte do Boneyard. É engraçado: o povo de fora usa isso como xingamento - se algo é ruim, dizem que \"Mordeu o Osso\". Mas não é tão ruim quando a gente se acostuma."
+  }
+ ]
+}

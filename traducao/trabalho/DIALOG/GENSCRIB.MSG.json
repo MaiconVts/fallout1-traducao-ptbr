@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/GENSCRIB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Scribe.",
+   "pt": "Você vê um Escriba."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Vree's my idol.",
+   "pt": "A Vree é o meu ídolo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Vree is so pretty.",
+   "pt": "A Vree é tão bonita."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sophia sure is nice.",
+   "pt": "A Sophia é muito gentil."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Derek is cool.",
+   "pt": "O Derek é muito legal."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Will the universe continue to expand or will it eventually collapse\r\n back in on itself?",
+   "pt": "O universo vai continuar se expandindo ou vai acabar colapsando sobre si mesmo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I love those old books and magazines, but they are so hard to come\r\n by.",
+   "pt": "Adoro aqueles livros e revistas antigos, mas são tão difíceis de achar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Knowledge is power.",
+   "pt": "Conhecimento é poder."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The pen is mightier than the sword.",
+   "pt": "A pena é mais poderosa que a espada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Technology must be preserved.",
+   "pt": "A tecnologia precisa ser preservada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Science is so much fun.",
+   "pt": "A ciência é tão divertida."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've seen an alien space ship before.",
+   "pt": "Eu já vi uma nave alienígena."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Did you know the sun is actually a big nuclear reaction?",
+   "pt": "Sabia que o sol é, na verdade, uma enorme reação nuclear?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Did you know a black hole is actually an opening to another universe?",
+   "pt": "Sabia que um buraco negro é, na verdade, uma abertura para outro universo?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Did you know that the hydrogen atom is 99.9843425% empty space?",
+   "pt": "Sabia que o átomo de hidrogênio é 99,9843425% espaço vazio?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Time travel will one day be possible and we might be able to prevent\r\n the disaster that ruined our world in the past.",
+   "pt": "Um dia a viagem no tempo será possível, e talvez a gente consiga evitar o desastre que arruinou o nosso mundo no passado."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Research is one of my favorite things to do. I feel like I'm trying\r\n to solve a mystery.",
+   "pt": "Pesquisar é uma das coisas que mais gosto de fazer. Parece que estou tentando resolver um mistério."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Being a scribe is the best. You get to study all the old technologies\r\n and try to develop new ones.",
+   "pt": "Ser Escriba é o melhor. A gente estuda todas as tecnologias antigas e tenta desenvolver novas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "These terminals could use enhancement. Maybe we should put the display\r\n over here.",
+   "pt": "Estes terminais poderiam ser melhorados. Talvez devêssemos colocar o monitor aqui."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sorry, I'm right in the middle of a possible breakthrough. I can't talk\r\n right now.",
+   "pt": "Desculpe, estou no meio de uma possível descoberta. Não posso conversar agora."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hey Initiate. You should train to be a Scribe, if you haven't decided\r\n yet.",
+   "pt": "Ei, Iniciante. Você deveria treinar para ser Escriba, se ainda não decidiu."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Us Scribes design all the equipment, weapons, and supplies. It's quite\r\n exciting.",
+   "pt": "Nós, os Escribas, projetamos todo o equipamento, as armas e os suprimentos. É bem empolgante."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Please don't disturb me, I'm trying to finish my research.",
+   "pt": "Por favor, não me perturbe, estou tentando terminar a minha pesquisa."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "That's Vree right there, she's also a Scribe.",
+   "pt": "Aquela ali é a Vree, ela também é Escriba."
+  }
+ ]
+}

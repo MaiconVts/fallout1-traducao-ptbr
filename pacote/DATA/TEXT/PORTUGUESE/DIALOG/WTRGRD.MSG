@@ -1,0 +1,40 @@
+{100}{}{Você vê o guarda da água.}
+{101}{}{Olá, }
+{102}{}{. }
+{103}{}{Olá. Como vai você?}
+{104}{}{Gahh!}
+{105}{}{Pois Gahh! para você também... Que pena que você nunca aprendeu a falar. Poderíamos ter sido bons amigos.}
+{106}{}{Ouph.}
+{107}{}{Não estou me sentindo muito bem. Alguém me acertou a cabeça com um cano grande. Fui ao médico, mas a minha cabeça ainda dói. Espero que alguém pegue o desgraçado que me bateu.}
+{108}{}{Por que fizeram isso?}
+{109}{}{Guck.}
+{110}{}{Bem, me atacaram quando eu ainda estava aqui, bem tarde numa noite. Normalmente vou para casa por volta das oito, mas fiquei até mais tarde porque tinham roubado a água de alguém e eu estava conferindo os nossos suprimentos. Quando dei por mim, acordei no laboratório médico com um galo enorme na cabeça. As coisas estão ficando loucas por aqui. Logo alguém vai ser morto por causa de água, e não sei o que podemos fazer.}
+{111}{}{Vou ver o que posso fazer.}
+{112}{}{Sinto muito. Espero que você melhore logo.}
+{113}{}{Aqui está a sua água.}
+{114}{}{Aqui está a sua ração de hoje.}
+{115}{}{Ei! O que você pensa que está fazendo?!?}
+{116}{}{Por favor, não pegue tantos suprimentos. Precisamos deles.}
+{117}{}{Você registra os seus relatórios no sistema de computador da biblioteca. Volte ao Supervisor para finalizar o seu progresso.}
+# TRANSLATION NOTE
+# The player-character's name is inserted by code between lines 118 and 119.
+{118}{}{Bom dia, }
+{119}{}{.}
+{120}{}{Oi. Como andam as coisas ultimamente?}
+{121}{}{Ei, o que você está fazendo aqui?}
+{122}{}{Bem, todo mundo está bem nervoso, claro, mas não tivemos muitos problemas. Espero que você encontre logo um chip novo.}
+{123}{}{Eu distribuo as rações de água, claro. E garanto que ninguém tente pegar mais água do que a sua parte, embora eu ache que não teremos problema.}
+{124}{}{Hmm. Bem, continue com o bom trabalho.}
+{125}{}{Você também. Espero que encontre logo aquele chip para que todos possamos voltar a uma vida normal.}
+{126}{}{Você pode pegar suprimentos se precisar, já que o seu trabalho é tão importante, mas por favor não pegue demais. Não temos muito sobrando.}
+{127}{}{Posso pegar alguns suprimentos?}
+
+{1000}{}{Ração}
+{1001}{}{Rações}
+{1002}{}{Suprimentos}
+{1003}{}{Água}
+
+{1100}{}{Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora.}
+{1101}{}{Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora.}
+{1102}{}{Só restam alguns suprimentos. Você pode pegar alguns se precisar para a sua missão, mas por favor não pegue demais.}
+{1103}{}{Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora.}

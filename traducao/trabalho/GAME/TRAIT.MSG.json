@@ -1,0 +1,229 @@
+{
+ "arquivo": "GAME/TRAIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Fast Metabolism",
+   "pt": "Metabolismo Acelerado"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Bruiser",
+   "pt": "Bruiser"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Small Frame",
+   "pt": "Porte Pequeno"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "One Hander",
+   "pt": "Mão Dominante"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Finesse",
+   "pt": "Sutileza"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Kamikaze",
+   "pt": "Kamikaze"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Heavy Handed",
+   "pt": "Mão Pesada"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Fast Shot",
+   "pt": "Tiro Rápido"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Bloody Mess",
+   "pt": "Caos Sangrento"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Jinxed",
+   "pt": "Azarado"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good Natured",
+   "pt": "Bom Coração"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Chem Reliant",
+   "pt": "Depend. de Narcos"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Chem Resistant",
+   "pt": "Resistente a Narcos"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Night Person",
+   "pt": "Notívago"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Skilled",
+   "pt": "Habilidoso"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Gifted",
+   "pt": "Superdotado"
+  },
+  {
+   "i": 16,
+   "n": 200,
+   "som": "",
+   "en": "Your metabolic rate is twice normal.  This means that you are much less resistant to radiation and poison, but your body heals faster.",
+   "pt": "Seu metabolismo é o dobro do normal.  Isso significa que você resiste bem menos à radiação e a venenos, mas o seu corpo cura mais rápido."
+  },
+  {
+   "i": 17,
+   "n": 201,
+   "som": "",
+   "en": "A little slower, but a little bigger.  You may not hit as often, but they will feel it when you do!  Your total action points are lowered, but your Strength is increased.",
+   "pt": "Mais devagar, mas com mais corpo.  Você pode acertar menos, mas quem apanhar vai sentir!  Seus pontos de ação totais diminuem, mas a sua Força aumenta."
+  },
+  {
+   "i": 18,
+   "n": 202,
+   "som": "",
+   "en": "You are not quite as big as the other Vault-Dwellers, but that never slowed you down.  You can't carry as much, but you are more agile.",
+   "pt": "Você não é tão grande quanto os outros habitantes do Refúgio, mas isso nunca atrasou você.  Você carrega menos peso, mas é mais ágil."
+  },
+  {
+   "i": 19,
+   "n": 203,
+   "som": "",
+   "en": "One of your hands is very dominant.  You excel with single-handed weapons, but two-handed weapons cause a problem.",
+   "pt": "Uma das suas mãos é muito dominante.  Você se sai muito bem com armas de uma mão, mas armas de duas mãos viram um problema."
+  },
+  {
+   "i": 20,
+   "n": 204,
+   "som": "",
+   "en": "Your attacks show a lot of finesse.  You don't do as much damage, but you cause more critical hits.",
+   "pt": "Os seus ataques têm muita sutileza.  Você causa menos dano, mas provoca mais acertos críticos."
+  },
+  {
+   "i": 21,
+   "n": 205,
+   "som": "",
+   "en": "By not paying attention to any threats, you can act a lot faster in a turn.  This lowers your armor class to just what you are wearing, but you sequence much faster in a combat turn.",
+   "pt": "Sem prestar atenção em nenhuma ameaça, você age bem mais rápido no turno.  Isso reduz a sua classe de armadura ao que você está vestindo, mas a sua sequência no turno de combate fica muito mais rápida."
+  },
+  {
+   "i": 22,
+   "n": 206,
+   "som": "",
+   "en": "You swing harder, not better.  Your attacks are very brutal, but lack finesse.  You rarely cause a good critical, but you always do more melee damage.",
+   "pt": "Você bate mais forte, não melhor.  Seus ataques são muito brutais, mas sem sutileza.  Você raramente causa um bom crítico, mas sempre causa mais dano corpo a corpo."
+  },
+  {
+   "i": 23,
+   "n": 207,
+   "som": "",
+   "en": "You don't have time to aim for a targeted attack, because you attack faster than normal people.  It costs you one less action point to use a weapon.",
+   "pt": "Você não tem tempo para mirar um ataque direcionado, porque ataca mais rápido que as pessoas normais.  Usar uma arma custa um ponto de ação a menos."
+  },
+  {
+   "i": 24,
+   "n": 208,
+   "som": "",
+   "en": "By some strange twist of fate, people around you die violently.  You always see the worst way a person can die.",
+   "pt": "Por algum capricho do destino, as pessoas à sua volta morrem de forma violenta.  Você sempre vê o pior jeito de uma pessoa morrer."
+  },
+  {
+   "i": 25,
+   "n": 209,
+   "som": "",
+   "en": "The good thing is that everyone around you has more critical failures in combat, the bad thing is so do you!",
+   "pt": "A parte boa é que todos à sua volta têm mais falhas críticas em combate; a parte ruim é que você também!"
+  },
+  {
+   "i": 26,
+   "n": 210,
+   "som": "",
+   "en": "You studied less-combative skills as you were growing up.  Your combat skills start at a lower level, but First Aid, Doctor, Speech and Barter are substantially improved.",
+   "pt": "Você estudou perícias menos combativas enquanto crescia.  Suas perícias de combate começam em um nível mais baixo, mas Primeiros Socorros, Médico, Oratória e Negociação melhoram bastante."
+  },
+  {
+   "i": 27,
+   "n": 211,
+   "som": "",
+   "en": "You crave chems more easily.  Your chance to crave chems is twice normal, but you recover faster from their ill effects.",
+   "pt": "Você sente desejo por Narcos com mais facilidade.  Sua chance de desejá-los é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins."
+  },
+  {
+   "i": 28,
+   "n": 212,
+   "som": "",
+   "en": "Chems only affect you half as long as normal, but your chance to crave them is also only 50% of normal.",
+   "pt": "Os Narcos afetam você só pela metade do tempo normal, mas a sua chance de desejá-los também é só 50% do normal."
+  },
+  {
+   "i": 29,
+   "n": 213,
+   "som": "",
+   "en": "As a night-time person, you are more awake when the sun goes down.  Your Intelligence and Perception are improved at night, but dulled during the day.",
+   "pt": "Como Notívago, você fica mais alerta quando o sol se põe.  Sua Inteligência e sua Percepção melhoram à noite, mas ficam embotadas durante o dia."
+  },
+  {
+   "i": 30,
+   "n": 214,
+   "som": "",
+   "en": "Since you spent more time improving your skills than a normal person, you start with better skill levels.  The tradeoff is that you do not gain as many extra abilities.  You will gain a perk every four levels.",
+   "pt": "Como você passou mais tempo aprimorando suas perícias do que uma pessoa normal, começa com níveis de perícia melhores.  Em troca, você ganha menos habilidades extras.  Você ganha uma vantagem a cada quatro níveis."
+  },
+  {
+   "i": 31,
+   "n": 215,
+   "som": "",
+   "en": "You have more innate abilities than most, so you have not spent as much time honing your skills.  Your primary statistics are each +1, but you lose -10% on all skills to start, and receive 5 less skill points per level.",
+   "pt": "Você tem mais habilidades inatas que a maioria, então não passou tanto tempo aprimorando suas perícias.  Cada um dos seus atributos principais ganha +1, mas você começa com -10% em todas as perícias e recebe 5 pontos de perícia a menos por nível."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{100}{}{Você vê um homem de pele escura, enfeitado com lenços coloridos e berloques.}
+{101}{}{Você vê Chuck, o cigano vidente.}
+{102}{}{Olá, visitante. Posso ser útil?}
+{103}{}{Uugh!}
+{104}{}{Só estou dando uma olhada, valeu.}
+{105}{}{Estou conhecendo o povo de Adytum.}
+{106}{}{Por que você presume que preciso de alguma coisa?}
+{107}{}{Hmm. Não se preocupe, alma simples, grandes coisas aguardam você.}
+{108}{}{E o que você acha da nossa cidade?}
+{109}{}{É legal.}
+{110}{}{Não gosto muito. Não é muito simpática.}
+{111}{}{Você se saiu notavelmente bem, considerando as circunstâncias hostis.}
+{112}{}{Sou chamado de Chuck. Boas-vindas a Adytum. Receio que a maioria das pessoas aqui não seja muito aberta com forasteiros.}
+{113}{}{É, percebi.}
+{114}{}{E então, qual é o seu trabalho, Chuck?}
+{115}{}{A gente se vê, Chuck.}
+{116}{}{Boas jornadas, viajante.}
+{117}{}{Todos precisamos de algo, não é? E você não teria falado comigo se não quisesse alguma coisa, seja informação, conversa ou talvez orientação. Percebo que você já passou por muita coisa. De que você precisa?}
+{118}{}{Hã, não preciso de nada, valeu.}
+{119}{}{Agora que você mencionou, talvez possa me dar um conselho.}
+{120}{}{[Chuck tira um baralho de Tarô.] Deixe-me consultar as cartas. [Chuck embaralha as cartas.]}
+{121}{}{[Chuck tira uma carta com a imagem de um homem de jaleco com um computador numa das mãos, e uma carta com um homem em Armadura Potente.] O Hierofante e o Príncipe de Paus ao sul... grande sabedoria e nobreza aguardam num lugar ao sul.}
+{122}{}{[Chuck tira uma carta com a imagem de um homem com uma lâmina vibratória e uma bandeira.] O Príncipe de Espadas ao norte... você deve enfrentar um inimigo poderoso bem ao norte.}
+{123}{}{[Chuck tira uma carta com a imagem de uma torre de rádio e outra com um homem de terno com um cetro.] A Torre e o Imperador... uma grande mudança aguarda, pelas mãos de um líder poderoso. Se essa mudança é a morte, não sei dizer.}
+{124}{}{[Chuck tira uma carta com a imagem de um homem dançando sobre uma ogiva nuclear.] O Louco. Não posso ajudar você; você deve fazer o seu próprio caminho no mundo.}
+{125}{}{[Mais]}
+{126}{}{Hmm. Valeu pelo conselho.}
+{127}{}{Você acredita mesmo nisso?!}
+{128}{}{Funciona para mim. Se você não quer acreditar, não é para você.}
+{129}{}{Sem querer ofender, mas isso parece um monte de superstição.}
+{130}{}{Bem, acho que cada um tem as suas crenças.}
+{131}{}{Se é assim que você se sente, suponho que não tenhamos mais nada a discutir.}
+{132}{}{De fato, temos. E o seu universo é moldado pelas suas crenças, enquanto o meu é moldado pelos meus pensamentos. Podemos não compartilhar crenças, mas desejo tudo de bom a você no seu universo.}
+{133}{}{É um lar.}
+{134}{}{Hã, é. A gente se vê.}
+{135}{}{As coisas parecem um pouco quietas por aqui.}
+{136}{}{Sei o que quer dizer. Já vi muito sofrimento.}
+{137}{}{Os Regulators fazem questão disso. O povo de Adytum às vezes sofre por causa das regras rígidas deles.}
+{138}{}{Acho que sim. Bem, a gente se vê.}
+{139}{}{E você está de acordo com isso?}
+{140}{}{Como desejo permanecer aqui, aceito os Regulators como parte do que é Adytum. No entanto, faço o que posso para tornar a vida das pessoas mais leve.}
+{141}{}{Parece que você não concorda com o que eles fazem.}
+{142}{}{Há mais alguma coisa que você poderia fazer?}
+{143}{}{Os Regulators protegem os próprios interesses, e devo respeitar isso.}
+{144}{}{É, tanto faz.}
+{145}{}{Não concordo necessariamente com esse ponto de vista, mas consigo entendê-lo.}
+{146}{}{Foi bom conversar. A gente se vê.}
+{147}{}{Bem, sou só uma pessoa, mas ajudo no que posso. Aconselho você a lutar pelo que acredita, mas, acima de tudo, a escolher as lutas que valem a pena e a reconhecer os momentos em que o compromisso e a esperança conquistarão vitórias maiores.}
+{148}{}{Você tem algum outro conselho?}
+{149}{}{O povo de Adytum tem muito a fazer num dia normal. Eles não querem que o seu trabalho seja considerado insuficiente ao fim do dia.}
+{150}{}{É, bem, tanto faz.}
+{151}{}{As coisas parecem um pouco quietas por aqui.}
+{152}{}{Obrigado. Tem sido difícil. Perdemos gente para os Destroçadores às vezes, e os invernos podem ser duros, principalmente quando os comerciantes do Hub não vêm. Mas estamos sobrevivendo.}
+{153}{}{Boa sorte.}
+{154}{}{O que está acontecendo com os Destroçadores?}
+{155}{}{Eles infestam uma área a nordeste daqui e muitas vezes tiram a vida de quem recebe a tarefa de negociar com os Gun Runners.}
+{156}{}{Tomara que você encontre uma solução.}
+{157}{}{É. Tanto faz.}
+{158}{}{Talvez. Acho que Adytum continuará aqui. Em vez de irmos ao mundo, o mundo deve vir a nós, como você veio.}
+{159}{}{Hmm. Acho que sim.}
+{160}{}{Sou fazendeiro. Também gosto de fazer uns trabalhos nos prédios, restaurando-os e mantendo-os de pé, e às vezes dou conselhos.}
+{161}{}{Que tipo de conselho?}
+{162}{}{Sim, infelizmente. Acho que... é uma espécie de prova de fogo: ao sobreviver a estes tempos difíceis, passamos a depender uns dos outros e a aprender as habilidades de que precisamos para sobreviver. Acho que, no fim, a humanidade sairá melhor disso.}
+{163}{}{Não concordo. Cruzei com muitas gangues e invasores nas minhas viagens. Eles se tornaram assassinos e ladrões mesquinhos. Acho que todos corremos esse risco, no fim.}
+{164}{}{Talvez você tenha razão. Com certeza quem sobreviver será mais forte.}
+{165}{}{No fim, eles se destruirão. E as pessoas que restarão serão as que trabalham juntas para sobreviver, como nós.}
+{166}{}{Fico feliz que alguns forasteiros, como você, pensem assim. Precisamos encontrar jeitos de trabalhar juntos para construir algo novo. Não começará aqui, somos regulados demais, mas tem que começar em algum lugar.}
+{167}{}{Olá. O que posso fazer por você?}
+{168}{}{Posso ajudar?}
+{169}{}{Sim?}
+{170}{}{Só passei para dizer olá.}
+{171}{}{Estou procurando um conselho.}
+{172}{}{Posso perguntar o que você faz por aqui?}
+{173}{}{Olá, então. Espero que você esteja bem.}

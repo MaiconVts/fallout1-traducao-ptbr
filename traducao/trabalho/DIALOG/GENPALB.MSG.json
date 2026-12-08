@@ -1,0 +1,369 @@
+{
+ "arquivo": "DIALOG/GENPALB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Die, you dog!",
+   "pt": "Morra, cachorro!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "My defeat shall be avenged!",
+   "pt": "A minha derrota será vingada!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hold, initiate! What do you have to report?",
+   "pt": "Alto, Iniciante! O que você tem a relatar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "All quiet on the western front.",
+   "pt": "Sem novidades na frente oeste."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Rad Scorpions and intolerable heat. Uh . . . sir.",
+   "pt": "Escorpiões Radioativos e um calor insuportável. Hã... senhor."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Actually, I wanted to know if you had heard anything.",
+   "pt": "Na verdade, eu queria saber se você ouviu alguma coisa."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nothing to report, sir!",
+   "pt": "Nada a relatar, senhor!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ruh?",
+   "pt": "Ruh?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hold! I recognize you -- you've visited the Brotherhood. Some may trust you,\r\n but I do not. State your business!",
+   "pt": "Alto! Eu reconheço você, você já visitou a Irmandade. Alguns podem confiar em você, mas eu não. Diga o que veio fazer!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "My business is my own, just as yours belongs to you.",
+   "pt": "Os meus assuntos são meus, assim como os seus pertencem a você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I wanted to see a friendly face.",
+   "pt": "Eu queria ver um rosto amigo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Wandering the wastes, trying to survive.",
+   "pt": "Vagando pelos Ermos, tentando sobreviver."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm killing desert vermin. Do you disapprove?",
+   "pt": "Estou matando pragas do deserto. Você desaprova?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I will only state it to the head of your order. Take me to the Brotherhood.",
+   "pt": "Só vou dizer isso ao líder da sua ordem. Leve-me à Irmandade."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Biz?",
+   "pt": "Biz?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hold! I recognize you and I do not trust you. I give you fair warning:\r\n if you make trouble for us, you will be shot dead. Now move!",
+   "pt": "Alto! Eu reconheço você e não confio em você. Aviso justo: se causar problemas para nós, vai levar um tiro fatal. Agora circule!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hold! Who goes there! State your name and your business!",
+   "pt": "Alto! Quem vem lá! Diga o seu nome e o que veio fazer!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou  "
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": " and I seek a water chip for my Vault. Can you help me?",
+   "pt": " e procuro um chip de água para o meu Refúgio. Pode me ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": " and I'm trying to find the source of mutant attacks.",
+   "pt": " e estou tentando encontrar a origem dos ataques dos mutantes."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": " and that's none of your business!",
+   "pt": " e isso não é da sua conta!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": " and I'm looking for adventure.",
+   "pt": " e estou em busca de aventura."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Up yours, soldier boy.",
+   "pt": "Vá se ferrar, soldadinho."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Runk!",
+   "pt": "Runk!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Halt! These lands belong to the Brotherhood of Steel. Leave now, or we\r\n will shoot you as a trespasser.",
+   "pt": "Alto! Estas terras pertencem à Irmandade do Aço. Saia agora, ou atiraremos em você por invadir o nosso território."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Very good. Carry on, Initiate.",
+   "pt": "Muito bem. Continue, Iniciante."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I see. Carry on, Initiate.",
+   "pt": "Entendo. Continue, Iniciante."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "There are reports of large mutant humans attacking travelers, so we're\r\n increasing our vigilance. Keep a close eye on the area and retreat to the\r\n compound if necessary. Initiate, dismissed!",
+   "pt": "Há relatos de humanos mutantes enormes atacando viajantes, então estamos redobrando a vigilância. Fique de olho na área e recue para o complexo se for necessário. Iniciante, dispensado!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "These are troubled times, Initiate! Mutants are on the march, attacking\r\n caravans! We need information, and we need it now! Nothing to report is not\r\n good enough!",
+   "pt": "Os tempos são difíceis, Iniciante! Os mutantes estão em marcha, atacando caravanas! Precisamos de informações, e precisamos agora! Nada a relatar não é bom o bastante!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Get your sorry ass out of here, and bring us back some useful intelligence!\r\n Initiate, dismissed!",
+   "pt": "Tire a sua carcaça daqui e traga para nós informações úteis! Iniciante, dispensado!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Oh yes, I heard about you. Not much of an IQ, but a helluva fighter.\r\n Too bad.",
+   "pt": "Ah, sim, ouvi falar de você. Pouco QI, mas luta muito bem. Que pena."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "This is our land, and here, your business is our business. I repeat,\r\n state your business.",
+   "pt": "Esta terra é nossa, e aqui os seus assuntos são assuntos nossos. Repito, diga o que veio fazer."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I seek a water chip for my Vault. Can you help me?",
+   "pt": "Procuro um chip de água para o meu Refúgio. Pode me ajudar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I am trying to find the source of mutant attacks.",
+   "pt": "Estou tentando encontrar a origem dos ataques dos mutantes."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "This may be your land, but I am not your slave.",
+   "pt": "Esta pode ser a sua terra, mas eu não obedeço a você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I've been wandering the wastes for a long time. I wanted to know if\r\n you have news.",
+   "pt": "Estou vagando pelos Ermos há muito tempo. Queria saber se você tem notícias."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "A friendly face? It won't be mine. I would recommend leaving.",
+   "pt": "Um rosto amigo? Não será o meu. Recomendo que vá embora."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "As are we all. As long as you do not act against the Brotherhood, you\r\n will not be harmed, but tread carefully.",
+   "pt": "Assim como todos nós. Enquanto você não agir contra a Irmandade, não sofrerá nenhum mal, mas ande com cuidado."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "It depends on whether or not you consider us vermin. If you attack our\r\n enemies, you will be permitted to travel in our territory. If you offend us,\r\n you will die. Consider yourself warned.",
+   "pt": "Depende de você nos considerar ou não pragas. Se atacar os nossos inimigos, terá permissão para viajar pelo nosso território. Se nos ofender, morrerá. Considere isto um aviso."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's a reasonable request. Fall in.",
+   "pt": "É um pedido razoável. Alinhe-se."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Water chip? I hope you're not serious! You'd be better off struggling\r\n on the surface than enslaving yourself to a single piece of machinery.",
+   "pt": "Chip de água? Espero que não esteja falando sério! Seria melhor lutar na superfície do que se escravizar a um único pedaço de máquina."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "As are we. The most common theory is that they come from the Glow, but\r\n I doubt even mutants could survive there for long. If you find out\r\n something, let us know.",
+   "pt": "Nós também. A teoria mais comum é que eles vêm do Glow, mas duvido que até mutantes sobrevivam lá por muito tempo. Se descobrir algo, avise-nos."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "How dare you accuse me of such a thing! The Brotherhood of Steel has\r\n never forced anyuone to serve us against their will. That goes against everything\r\n we believe in. Get out of my sight!",
+   "pt": "Como ousa me acusar de uma coisa dessas! A Irmandade do Aço nunca obrigou ninguém a nos servir contra a vontade. Isso vai contra tudo em que acreditamos. Saia da minha frente!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "We found a wrecked caravan about a day's journey to the west. We found\r\n one survivor - poor girl. She claimed they were attacked by mutant humans\r\n with incredible strength.",
+   "pt": "Encontramos uma caravana destruída a cerca de um dia de viagem a oeste. Encontramos uma sobrevivente, pobre moça. Ela afirmou que foram atacados por humanos mutantes com uma força incrível."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "We've heard enough reports that we're . . . concerned. I would walk\r\n cautiously, if I were you.",
+   "pt": "Já ouvimos relatos suficientes para ficarmos... preocupados. Eu andaria com cautela, se fosse você."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I'm going to have to teach you some manners, boy. This should make\r\n for some light entertainment.",
+   "pt": "Vou ter que lhe ensinar uns modos, garoto. Isto vai ser um bom divertimento."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'm going to have to teach you some manners, girl. This should make\r\n for some light entertainment.",
+   "pt": "Vou ter que lhe ensinar uns modos, garota. Isto vai ser um bom divertimento."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Your mind is completely gone. Poor creature.",
+   "pt": "A sua mente se foi por completo. Pobre criatura."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Stop wasting my time, fool!",
+   "pt": "Pare de perder o meu tempo, cabeça-oca!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Then I suggest you leave.",
+   "pt": "Então sugiro que vá embora."
+  }
+ ]
+}

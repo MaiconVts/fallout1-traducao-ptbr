@@ -1,0 +1,460 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/LOXLEY.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "LOX_0",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É um presentinho dos meus pais. Aliás, de umas gerações antes deles. Gostou?"
+  },
+  {
+   "som": "LOX_0A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, obrigado. Dá um certo trabalho mantê-lo, com tão pouco refinamento por aqui, sabe como é. Mas chega disso. Loxley é o nome. E o seu?"
+  },
+  {
+   "som": "LOX_1F",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que façanha admirável atravessar as defesas assim! Qual é o seu nome, querida?"
+  },
+  {
+   "som": "LOX_1M",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que belo feito atravessar as defesas, meu caro! Estou deveras impressionado. Diga-me o seu nome!"
+  },
+  {
+   "som": "LOX_2F",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um prazer conhecer você, na verdade... por ora. Vamos despachar logo a outra cortesia, sim? Que diabos, diabos, diabos você faz aqui?!"
+  },
+  {
+   "som": "LOX_3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, que gentil. Alguém querendo entrar. Pois bem, você trabalhou o bastante para merecer uma espiada. Mas se quer mesmo entrar, terá de fazer o Segundo Teste."
+  },
+  {
+   "som": "LOX_4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bastante simples, na verdade. Você prova que leva jeito para o roubo. Se conseguir, o mundo é seu! Se não, nunca mais nos verá. A menos que venha nos procurar. E se não entendeu, essa última parte é uma ameaça."
+  },
+  {
+   "som": "LOX_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É tão, tão simples. Em Heights você encontra a casa de Daren Hightower, gorda e madura, pronta para a colheita. Vai encarar a vida?! Aceita o desafio?"
+  },
+  {
+   "som": "LOX_6F",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Esse é o espírito, querida!"
+  },
+  {
+   "som": "LOX_6M",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Esse é o espírito, meu caro!"
+  },
+  {
+   "som": "LOX_6B",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com a Jasmine, na sala aqui fora. Ela dará os detalhes, um mapa e umas lembrancinhas para ajudar no caminho. Mas lembre-se: se pensar sequer em nos entregar à polícia, seremos uma lembrança antes de eles chegarem. Mas chega de tristeza. Até logo, boa sorte e tchauzinho!"
+  },
+  {
+   "som": "LOX_7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pois então, por que diabos você está aqui? Turismo? O ambiente? Meu belo rosto?"
+  },
+  {
+   "som": "LOX_8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só isso? Algumas perguntas! Pois bem, ou você tem uma coragem incrível ou é de uma burrice sem tamanho. Pergunte, pergunte!... e depois lhe mostraremos a porta, certo?"
+  },
+  {
+   "som": "LOX_9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só pode estar brincando! Acha que eu cairia numa conversa dessas! Fora, ralé!"
+  },
+  {
+   "som": "LOX_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, que atitudezinha! Mas aqui somos todos amigos, não somos?"
+  },
+  {
+   "som": "LOX_11",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "Ohhh, coração partido. Perdemos a chance de camaradagem. Jasmine, acompanhe esta criaturinha até a porta."
+  },
+  {
+   "som": "LOX_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ooh, uma troca de farpas. Gosto de quem joga no limite. Creio que você será uma ótima adição ao nosso alegre grupinho. O que me diz?"
+  },
+  {
+   "som": "lox_12b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo!"
+  },
+  {
+   "som": "LOX_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, que besteira. Lamento ouvir isso, na verdade. Você teria se dado muito bem no ramo. Mas o Círculo não é para os terminalmente estúpidos. Então, Jasmine, mostre a porta à nossa visita, por favor."
+  },
+  {
+   "som": "LOX_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, o que pensa que eu sou? Se quer assassinato a sangue-frio, fale com Decker e seu bando. Se você falhar, o que parece muito mais provável a esta altura, simplesmente desapareceremos. Agora, então, quer tentar ou não?"
+  },
+  {
+   "som": "LOX_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, não. Estou tão assustado. A vida é tão difícil. Loxley, prefiro ser covarde a vida inteira a ter um único momento de triunfo. Ah, é só mais gente sem coragem, não é? Fora!"
+  },
+  {
+   "som": "LOX_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ainda não percebeu, não é? O Primeiro Teste era só chegar até aqui! É a única razão pela qual estou considerando você."
+  },
+  {
+   "som": "LOX_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ha ha ha. Ooh, isso é bastante divertido. Nos levar para a cadeia, é? E como, posso perguntar, você pretende realizar tal proeza?"
+  },
+  {
+   "som": "LOX_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que tenho a ver com isso? É simples, na verdade. Diga-me o seu nome, ou lhe mostramos a porta."
+  },
+  {
+   "som": "LOX_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Este é o famoso Círculo dos Ladrões! Pensei que soubesse, já que atravessou todas as defesas e afins. Mas não importa. Você tem bastante potencial, e o Círculo bem que precisa de alguém como você."
+  },
+  {
+   "som": "LOX_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pois bem, você atravessou as minhas defesas, então certamente tem talento. Qual é o seu nome?"
+  },
+  {
+   "som": "LOX_24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que diabos você quer?"
+  },
+  {
+   "som": "LOX_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não gosto de você. Não sei por quê, e não me importo."
+  },
+  {
+   "som": "LOX_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Obrigado por um momento tão encantador. Jasmine, acompanhe a nossa visita até a saída."
+  },
+  {
+   "som": "LOX_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, que bom ver você de novo. Tem algo para mim?"
+  },
+  {
+   "som": "LOX_29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ha! Ha! Muito bem! Parabéns. Você agora é membro do mundialmente famoso Círculo dos Ladrões. Vamos chamar a Jasmine e brindar, certo?"
+  },
+  {
+   "som": "LOX_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, que engraçado. Preciso lhe dizer, porém, que não aprecio muito esse tipo de brincadeira. Uma risadinha. Uma tentativa de passar a perna no velho Loxley, é isso? Vou lhe dizer uma coisa. Mais uma chance. Traga o colar aqui."
+  },
+  {
+   "som": "LOX_31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é mesmo um completo estorvo, não é?"
+  },
+  {
+   "som": "LOX_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que estupidez! Oh. Estou tão decepcionado que se sinta assim. Ah, bem, o nosso pequeno Círculo terá de prosseguir sem a sua presença cintilante. Que triste. Jasmine, a porta para a nossa visita. E sem direito a retorno, hein?"
+  },
+  {
+   "som": "LOX_33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então o que diabos, diabos você está fazendo aqui? Xô! Vá embora. Só que desta vez volte com o colar."
+  },
+  {
+   "som": "LOX_35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, a cidade inteira está em polvorosa, com as caravanas desaparecidas e tudo. Um tanto incômodo. Prejudica os negócios do Círculo, sabe como é?"
+  },
+  {
+   "som": "LOX_36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei, mas espero que descubram logo. O povo está inquieto e isso torna o nosso ofício um pouco mais espinhoso, não acha? Sem falar em toda essa bobagem supersticiosa que anda circulando."
+  },
+  {
+   "som": "LOX_37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, uma besteira de que o Destroçador levou as caravanas e as carregou para o covil dele, para um chá da tarde."
+  },
+  {
+   "som": "LOX_38A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, certamente. Somos todos amigos aqui."
+  },
+  {
+   "som": "lox_38b",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "Por que não?"
+  },
+  {
+   "som": "LOX_38C",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pergunte, pergunte."
+  },
+  {
+   "som": "LOX_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não, na verdade. Você teve uma. Considere-se com sorte. Adeus, tchauzinho."
+  },
+  {
+   "som": "lox_40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nada que lhe interesse."
+  },
+  {
+   "som": "LOX_41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, nada. Só que a cidade inteira está de cabelo em pé com as caravanas desaparecidas. Só isso."
+  },
+  {
+   "som": "LOX_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, o de sempre. As caravanas de comerciantes engordam à custa dos pobres, enquanto aquele vilão do Decker manipula todo mundo."
+  },
+  {
+   "som": "LOX_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, tem o número de sempre de lojas e afins. Misture uns malucos da Prole da Catedral. Acrescente uma porção de Decker e seu Underground tornando a vida difícil para todos nós. Cubra com uma pitada de comerciantes gananciosos e isso quase resume tudo."
+  },
+  {
+   "som": "LOX_43A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Próxima pergunta, por favor."
+  },
+  {
+   "som": "LOX_44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Exatamente! Foi por isso que o Círculo foi fundado, entende? Você tem todos esses ricaços se alimentando dos pobres. E esses pobres estão só esperando por um herói. Por causa da ajuda que damos a eles, quase se curvam aos nossos pés."
+  },
+  {
+   "som": "LOX_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Qual é o mal?! seu pequeno... bem, eu me enganei a seu respeito, não foi? Jasmine, mostre a porta a quem lambe as botas dos comerciantes!"
+  },
+  {
+   "som": "LOX_48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você conhece a história! Eu sabia que havia algo de especial em você. Ah, meu avô contava essa há muito tempo. Aquilo sim era um ladrão! Mas chega disso. Mais alguma pergunta?"
+  },
+  {
+   "som": "LOX_51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Além das caravanas desaparecidas, não muito. Ah, espere. Um dos meus rapazes voltou ontem todo brilhando, com um toque de envenenamento por radiação. Negócio feio. Provavelmente chegou perto demais do velho Hot Spot."
+  },
+  {
+   "som": "LOX_53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Roubamos dos ricos, simples assim. Damos uns, ora, dez a vinte por cento aos pobres de Old Town. O Círculo fica com vinte, e o resto vai para o ladrão. Nada mau para todos."
+  },
+  {
+   "som": "LOX_54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Somos um bando de vigaristas! O que pensou que éramos, um bando de cozinheiros?"
+  },
+  {
+   "som": "LOX_55A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você pode perguntar aos comerciantes, embora o seu tempo fosse mais bem gasto avaliando-os para um serviço de remoção noturna. Embora eu ache uma absoluta bobagem, pergunte por aí sobre o Destroçador. Ou até siga uma caravana para fora, se perdeu totalmente o juízo."
+  },
+  {
+   "som": "LOX_55B",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, como diabos eu haveria de saber? Tenho cara de comerciante?"
+  },
+  {
+   "som": "LOX_56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Duas regras básicas. Um, nunca seja pego; e dois, nunca, jamais, roube do Círculo. Largue isso."
+  },
+  {
+   "som": "LOX_57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você simplesmente não pegou o jeito, não é? Jasmine, a porta para a nossa visita sem juízo, e não deixe que eu veja esse rosto de novo."
+  },
+  {
+   "som": "LOX_58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que você não entendeu bem. Guarde isso para os comerciantes, sim?"
+  },
+  {
+   "som": "LOX_59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que diabos você está fazendo aqui dentro? Fora!"
+  },
+  {
+   "som": "LOX_60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Veja bem, é como eu disse..."
+  },
+  {
+   "som": "LOX_61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, como eu disse..."
+  },
+  {
+   "som": "LOX_62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você tem a cabeça oca? Eu já disse..."
+  },
+  {
+   "som": "LOX_63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Qual é o problema, falta de ouvido ou de miolo? Como eu disse..."
+  },
+  {
+   "som": "LOX_64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não é nada divertido me repetir."
+  },
+  {
+   "som": "LOX_65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ugh! Não adianta. Obviamente, nenhuma martelada consegue enfiar essa informação no seu crânio grosso."
+  },
+  {
+   "som": "LOX_66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não. O Decker é esperto. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos comerciantes, enquanto os coloca uns contra os outros. Não é alguém com quem se queira mexer, mas geralmente pode ser encontrado no Maltese Falcon."
+  },
+  {
+   "som": "LOX_67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É um vendedor de armas na parte norte de Old Town. Sujeito perigosíssimo, algumas das armas dele são letais demais."
+  },
+  {
+   "som": "LOX_68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Na verdade, não gosta muito de nós."
+  },
+  {
+   "som": "LOX_69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Harold? É boa gente, para um necrótico e tudo mais. Mora no lado sul."
+  },
+  {
+   "som": "LOX_70",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O braço direito do Decker, definitivamente não é alguém com quem se meter. Costuma ser encontrado no Maltese Falcon."
+  },
+  {
+   "som": "LOX_71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles. Sentados lá, altivos e poderosos, na sua Torre d'Água ao sul de Downtown, cobrando de todos nós, gente decente, por cada gota de água que brota do chão. Deviam levar um tiro, todos eles, deviam."
+  },
+  {
+   "som": "LOX_72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Têm uma lojinha geral em Downtown. Não dá para confiar neles, porém. Escondidos no maldito armazém a maior parte do tempo. Vendem uns Narcos e kits de primeiros socorros de primeira, é verdade. Bem mais baratos que os idiotas da Prole da Catedral, posso lhe garantir."
+  },
+  {
+   "som": "LOX_73",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A coisa mais próxima de decente entre as três caravanas. Errou por poucas milhas."
+  },
+  {
+   "som": "LOX_74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo."
+  },
+  {
+   "som": "lox_75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fica no meio da cidade."
+  },
+  {
+   "som": "LOX_76",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo."
+  },
+  {
+   "som": "LOX_77",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Parece que todo dia some mais uma. O povo tem medo de sair da cidade sem proteção. Alguns até culpam o Destroçador."
+  },
+  {
+   "som": "LOX_78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra."
+  },
+  {
+   "som": "LOX_79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado."
+  },
+  {
+   "som": "LOX_80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Prédios chiques. Comprados com o sangue dos pobres."
+  },
+  {
+   "som": "LOX_81",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "som": "LOX_82",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aquele sim é um grupo assustador. Desfilam o dia todo falando do seu Deus Sombrio, como se ele fosse a melhor coisa desde bolso de comerciante furado. Eles curam por um preço bem baixo, isso eu admito. Você os encontra naquele hospital deles em Downtown."
+  },
+  {
+   "som": "LOX_83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra."
+  },
+  {
+   "som": "LOX_84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo."
+  },
+  {
+   "som": "LOX_85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São os cabeças-de-lata do Boneyard. Brigam há anos e nem sabem mais por quê. Uma estupidez, é o que é."
+  },
+  {
+   "som": "LOX_86",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh, que mulher! Foi ladra aqui, até decidir se mudar para o sul, para o Boneyard. A última notícia é que se juntou aos Blades. Ah, bem, o cérebro não era o seu forte."
+  },
+  {
+   "som": "LOX_87",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm, não faço a mais vaga ideia."
+  },
+  {
+   "som": "LOX_88",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Realmente não sei."
+  },
+  {
+   "som": "LOX_89",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm. Não tenho pista alguma, na verdade."
+  },
+  {
+   "som": "LOX_90",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Som de desdém",
+   "texto": "Bem, , como é que alguém tão completamente idiota passou pelas minhas defesas? Sinto muito, gênios idiotas não são permitidos, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor."
+  },
+  {
+   "som": "LOX_91",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com a Jasmine e ela lhe dará os detalhes."
+  }
+ ]
+}

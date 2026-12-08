@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/LAZRTRAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Oh no.",
+   "pt": "Ah, não."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You tripped a laser wire setting off some type of defense mechanism.\r\n You take a point of damage.",
+   "pt": "Você tropeçou num fio laser e ativou algum tipo de mecanismo de defesa. Você sofre 1 ponto de dano."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You tripped a laser wire setting off some type of defense mechanism.\r\n You take ",
+   "pt": "Você tropeçou num fio laser e ativou algum tipo de mecanismo de defesa. Você sofre "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/HGENGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard.",
+   "pt": "Você vê um guarda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey! You don't work here.",
+   "pt": "Ei! Você não trabalha aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Can't you see I'm trying to rest.",
+   "pt": "Não está vendo que estou tentando descansar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Time for some rest and relaxation.",
+   "pt": "Hora de um pouco de descanso e relaxamento."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We're not hiring, talk to the merchants.",
+   "pt": "Não estamos contratando, fale com os comerciantes."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Guard duty has been pretty calm lately.",
+   "pt": "O serviço de guarda tem estado bem calmo ultimamente."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "These are the guard quarters!  No skags.",
+   "pt": "Estes são os alojamentos da guarda! Nada de skags."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You new?",
+   "pt": "Chegou agora?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Leave me alone I'm tired.",
+   "pt": "Me deixe em paz, estou cansado."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Anyone for a game of cards?",
+   "pt": "Alguém quer jogar cartas?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who wants my night shift?",
+   "pt": "Quem quer o meu turno da noite?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Tomorrow let's go to the Falcon.",
+   "pt": "Amanhã vamos ao Falcon."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Who wants to go scorpion hunting this week?",
+   "pt": "Quem quer ir caçar escorpiões esta semana?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "My feet hurt.",
+   "pt": "Os meus pés doem."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I should probably get some sleep.",
+   "pt": "Eu provavelmente devia dormir um pouco."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Is it pay day yet?",
+   "pt": "Já é dia de pagamento?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I miss caravan duty.",
+   "pt": "Sinto falta do serviço nas caravanas."
+  }
+ ]
+}

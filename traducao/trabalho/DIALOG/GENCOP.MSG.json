@@ -1,0 +1,453 @@
+{
+ "arquivo": "DIALOG/GENCOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a police officer of the Hub.",
+   "pt": "Você vê um policial do Hub."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I wish I was stationed closer to my home.",
+   "pt": "Queria ter sido designado para um posto mais perto de casa."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I wonder what happened to those caravans.",
+   "pt": "Eu me pergunto o que aconteceu com aquelas caravanas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Move along.",
+   "pt": "Circulando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You'd better keep your weapons holstered, stranger.",
+   "pt": "É melhor manter as armas guardadas, viajante."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Keep your nose clean.",
+   "pt": "Mantenha o seu comportamento em ordem."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Do you have any commodities to declare?",
+   "pt": "Tem alguma mercadoria a declarar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Don't be waving your weapon in my face.",
+   "pt": "Não fique balançando essa arma na minha cara."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Put that away unless you want some jail time.",
+   "pt": "Guarde isso, a não ser que queira uns dias na cadeia."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Are you aiming that at me?",
+   "pt": "Está apontando isso para mim?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I've heard of you. Watch it.",
+   "pt": "Já ouvi falar de você. Cuidado."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "We'll be keeping an eye on you.",
+   "pt": "Vamos ficar de olho em você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No fighting in our town, tough guy.",
+   "pt": "Nada de briga na nossa cidade, figura."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "We don't like baby killers!",
+   "pt": "Não gostamos de quem mata criança!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Lay a hand on a kid and we'll hunt you down.",
+   "pt": "Encoste a mão numa criança e a gente vai atrás de você."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I hate people like you.",
+   "pt": "Eu detesto gente como você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Don't call for help if you're in trouble.",
+   "pt": "Não peça ajuda se estiver em apuros."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hey, thanks for doing our work for us.",
+   "pt": "Ei, obrigado por fazer o nosso trabalho."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "We don't allow kill'n here, even if it is justified.",
+   "pt": "Não permitimos matança aqui, mesmo quando é justificada."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "If you're the one that killed the Deathclaw . . . thank you.",
+   "pt": "Se foi você que matou o Destroçador... obrigado."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Keep your nose clean while you're in our city.",
+   "pt": "Mantenha o seu comportamento em ordem enquanto estiver na nossa cidade."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I would keep clear of Decker if I was you.",
+   "pt": "Eu ficaria longe do Decker, se fosse você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Enjoy your stay.",
+   "pt": "Aproveite a estadia."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Welcome to the Hub!",
+   "pt": "Boas-vindas ao Hub!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Greetings, stranger.",
+   "pt": "Saudações, viajante."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Visit the Maltese Falcon for refreshing drinks.",
+   "pt": "Visite o Maltese Falcon para tomar uma bebida refrescante."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Follow the main road if you're looking for the market.",
+   "pt": "Siga a estrada principal se estiver procurando o mercado."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Keep moving.",
+   "pt": "Continue andando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Move along. Move along.",
+   "pt": "Circulando. Circulando."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "We're here to Prevent and Survey.",
+   "pt": "Estamos aqui para Prevenir e Vigiar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Keep that weapon under control while you're in our city.",
+   "pt": "Mantenha essa arma sob controle enquanto estiver na nossa cidade."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Don't you get into any fights with that.",
+   "pt": "Nem pense em entrar em briga com isso aí."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'd recommend putting your weapon away.",
+   "pt": "Eu recomendaria guardar a sua arma."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You should put that away . . . your weapon, that is.",
+   "pt": "É melhor guardar isso... a sua arma, claro."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Welcome Paladin, it's been a while.",
+   "pt": "Boas-vindas, Paladino, faz tempo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You're that rowdy one. No more fighting okay?",
+   "pt": "Você é aquela pessoa encrenqueira. Chega de briga, certo?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You better not start another fight!",
+   "pt": "É bom você não começar outra briga!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "It's you . . . keep that temper of yours under control.",
+   "pt": "É você... mantenha esse seu temperamento sob controle."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "The Far Go Traders got wiped out. I can't believe it.",
+   "pt": "Os Far Go Traders foram varridos do mapa. Não acredito."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "The Water Merchants are gone. What a relief.",
+   "pt": "Os Water Merchants se foram. Que alívio."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "The Crimson Caravan has been destroyed.",
+   "pt": "A Crimson Caravan foi destruída."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Did you hear? The Underground has finally been wiped out!",
+   "pt": "Soube? O Underground finalmente foi eliminado!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Decker's dead!",
+   "pt": "O Decker morreu!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Decker problem has finally been solved.",
+   "pt": "O problema do Decker finalmente foi resolvido."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Watch your back -- this isn't a safe place.",
+   "pt": "Cuidado com as costas. Este lugar não é seguro."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Watch your scripts, guy.",
+   "pt": "Cuidado com os seus Hub Scripts, cara."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Watch your scripts, lady.",
+   "pt": "Cuidado com os seus Hub Scripts, moça."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Old Harold's good for telling tales.",
+   "pt": "O velho Harold é bom de papo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You shouldn't be here, it's not safe.",
+   "pt": "Você não devia estar aqui, não é seguro."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Old Town's really fallen apart.",
+   "pt": "A Old Town está caindo aos pedaços."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "This place smells.",
+   "pt": "Este lugar fede."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "We should tear this whole area down.",
+   "pt": "Deviam derrubar essa área inteira."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I know that damn thieves circle is around here somewhere.",
+   "pt": "Eu sei que esse maldito Círculo dos Ladrões está por aqui em algum lugar."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Poor Harold -- he's had a rough life.",
+   "pt": "Pobre Harold, teve uma vida dura."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Keep your nose clean.",
+   "pt": "Mantenha o seu comportamento em ordem."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hey.  I know you.  No more fighting, okay?",
+   "pt": "Ei. Eu conheço você. Chega de briga, certo?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You'd better not be thinking of starting another fight!",
+   "pt": "É bom nem pensar em começar outra briga!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "If we catch you fighting again, you're going in!",
+   "pt": "Se pegarmos você brigando de novo, vai preso!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Did you hear? The Far Go Traders got wiped out.",
+   "pt": "Soube? Os Far Go Traders foram varridos do mapa."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "The Water Merchants are history. That's a blessing.",
+   "pt": "Os Water Merchants são história. Foi uma bênção."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Someone killed off the Crimson Caravan.",
+   "pt": "Alguém acabou com a Crimson Caravan."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Did you hear? The Underground has finally been wiped out!",
+   "pt": "Soube? O Underground finalmente foi eliminado!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Decker's dead!",
+   "pt": "O Decker morreu!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "This town would be safer with Decker out of the picture.",
+   "pt": "Esta cidade seria mais segura sem o Decker."
+  }
+ ]
+}

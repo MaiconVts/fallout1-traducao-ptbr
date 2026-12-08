@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/ENEMY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "I don't want to talk to you.",
+   "pt": "Não quero falar com você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Someone should do something about you.",
+   "pt": "Alguém devia dar um jeito em você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Get out of here, you asshole.",
+   "pt": "Sai daqui, seu babaca."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I want nothing to do with you.",
+   "pt": "Não quero nada com você."
+  }
+ ]
+}

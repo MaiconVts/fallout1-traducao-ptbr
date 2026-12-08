@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GLOCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This terminal seems to have been destroyed by the blast.",
+   "pt": "Este terminal parece ter sido destruído pela explosão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This computer looks like it could have stored megabytes of data.",
+   "pt": "Este computador parece capaz de ter armazenado megabytes de dados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You wonder what data could have been on this computer.",
+   "pt": "Você se pergunta que dados poderiam estar neste computador."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It looks like this computer was once connected to a mainframe.",
+   "pt": "Parece que este computador já esteve conectado a um mainframe."
+  }
+ ]
+}

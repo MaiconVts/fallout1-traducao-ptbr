@@ -1,0 +1,208 @@
+{
+ "arquivo": "DIALOG/TYLIER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Security Station",
+   "pt": "Posto de Segurança"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This terminal, 'Tylier', controls Special Forces Operations. Please\r\n present voice authorization.",
+   "pt": "Este terminal, 'Tylier', controla as Operações das Forças Especiais. Apresente a autorização de voz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Nuna!",
+   "pt": "Nuna!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Help me. Me got owwie.",
+   "pt": "Ajuda eu. Eu tá com dodói."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Let me in.",
+   "pt": "Deixa eu entrar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ". Let me pass.",
+   "pt": ". Deixa eu passar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Voice not recognized. Security systems status: armed.",
+   "pt": "Voz não reconhecida. Situação dos sistemas de segurança: armados."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I am the security system for Blue Level. All systems armed.",
+   "pt": "Sou o sistema de segurança do Nível Azul. Todos os sistemas armados."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Can you disarm the systems?",
+   "pt": "Você pode desarmar os sistemas?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Why are the systems armed when the war has ended?",
+   "pt": "Por que os sistemas estão armados se a guerra acabou?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I have been programmed to keep the systems armed until\r\n authorized personnel have entered the correct voice code.",
+   "pt": "Fui programado para manter os sistemas armados até que pessoal autorizado insira o código de voz correto."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Will you disarm the systems for me?",
+   "pt": "Você desarma os sistemas para mim?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Voice override: Gamma Delta Delta. Disarm all systems.",
+   "pt": "Substituição de voz: Gama Delta Delta. Desarmar todos os sistemas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You are not authorized. Access denied.",
+   "pt": "Você não tem autorização. Acesso negado."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Invalid code. Access denied.",
+   "pt": "Código inválido. Acesso negado."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Voice override: Gamma Omicron Delta. Disarm systems.",
+   "pt": "Substituição de voz: Gama Ômicron Delta. Desarmar sistemas."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Voice override: Omicron Delta Delta. Disarm systems.",
+   "pt": "Substituição de voz: Ômicron Delta Delta. Desarmar sistemas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Voice override: Alpha Delta Delta. Disarm systems.",
+   "pt": "Substituição de voz: Alfa Delta Delta. Desarmar sistemas."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Voice override: Delta Omicron Gamma. Disarm systems.",
+   "pt": "Substituição de voz: Delta Ômicron Gama. Desarmar sistemas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Voice override confirmed. Disarming security systems.",
+   "pt": "Substituição de voz confirmada. Desarmando os sistemas de segurança."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I have not received orders to do otherwise. Network access is\r\n unavailable; central processor ZAX has apparently been destroyed.",
+   "pt": "Não recebi ordens em contrário. O acesso à rede está indisponível; o processador central ZAX aparentemente foi destruído."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Fine. Voice override: Sigma Alpha Delta. Disarm systems.",
+   "pt": "Tá bom. Substituição de voz: Sigma Alfa Delta. Desarmar sistemas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Security systems are currently disarmed.",
+   "pt": "Os sistemas de segurança estão desarmados no momento."
+  }
+ ]
+}

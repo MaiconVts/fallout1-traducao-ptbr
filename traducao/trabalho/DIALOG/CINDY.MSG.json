@@ -1,0 +1,208 @@
+{
+ "arquivo": "DIALOG/CINDY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Cindy.",
+   "pt": "Você vê Cindy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "She is crying.",
+   "pt": "Ela está chorando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ". Have you found the water chip yet?",
+   "pt": ". Você já encontrou o chip de água?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Not yet. I haven't had much luck.",
+   "pt": "Ainda não. Não tive muita sorte."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No luck yet, but I know I'll find it. By the way, how are you doing?",
+   "pt": "Ainda sem sorte, mas sei que vou encontrar. A propósito, como você está?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Urug!",
+   "pt": "Urug!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Oh . . . you don't understand me. I guess we really don't have much hope\r\n after all. Excuse me while I cry.",
+   "pt": "Ah... você não me entende. Acho que realmente não temos muita esperança, afinal. Com licença, vou chorar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ugg!",
+   "pt": "Ugg!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Please find it before we die of thirst.",
+   "pt": "Por favor, encontre antes que a gente morra de sede."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You've got to find it! Don't let us die like this!",
+   "pt": "Você tem que encontrar! Não deixe a gente morrer assim!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Keep trying. I believe in you. I know you will do everything you can\r\n to save us.",
+   "pt": "Continue tentando. Eu acredito em você. Sei que você fará tudo o que puder para nos salvar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Who do you think might be involved?",
+   "pt": "Quem você acha que pode estar envolvido?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I am afraid of what is happening. Someone has been stealing water and now\r\n everyone is on edge.",
+   "pt": "Tenho medo do que está acontecendo. Alguém anda roubando água e agora todo mundo está com os nervos à flor da pele."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Who would do such a thing?",
+   "pt": "Quem faria uma coisa dessas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What happened?",
+   "pt": "O que aconteceu?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Some people have been accused and fights have broken out over it, but\r\n nobody really knows.",
+   "pt": "Algumas pessoas foram acusadas e brigas começaram por causa disso, mas ninguém sabe de fato."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Okay. Thanks.",
+   "pt": "Ok. Valeu."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Some people reported that their water had been stolen. They weren't given\r\n more water but some friends shared with them. After this everybody got very\r\n paranoid and started guarding their water. A few days later someone knocked the\r\n guard out in the ration supply area and stole water.",
+   "pt": "Algumas pessoas disseram que a água delas tinha sido roubada. Não receberam mais água, mas alguns amigos dividiram a deles. Depois disso, todo mundo ficou muito paranoico e começou a vigiar a própria água. Poucos dias depois, alguém nocauteou o guarda na área de estoque das rações e roubou água."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That's terrible! What can I do?",
+   "pt": "Isso é terrível! O que posso fazer?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Maybe you can stop whoever is doing this.",
+   "pt": "Talvez você possa deter quem estiver fazendo isso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll take a look around.",
+   "pt": "Vou dar uma olhada por aí."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You're the water thief?! How could you?",
+   "pt": "Foi você que roubou a água?! Como pôde?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Thank you so much for saving us all.",
+   "pt": "Muito obrigada por nos salvar a todos."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You did a good job catching the thief. Please hurry and find the water\r\n chip.",
+   "pt": "Você fez um ótimo trabalho pegando o ladrão. Por favor, apresse-se e encontre o chip de água."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "How could you betray us? Now everyone here will die! But you don't care,\r\n do you?",
+   "pt": "Como pôde nos trair? Agora todos aqui vão morrer! Mas você não se importa, não é?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm scared. I don't know what will happen to us all. Please, don't let us\r\n down.",
+   "pt": "Estou com medo. Não sei o que vai acontecer com todos nós. Por favor, não nos decepcione."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Don't worry, I'll do my best. You'll be all right.",
+   "pt": "Não se preocupe, vou fazer o meu melhor. Vai ficar tudo bem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yeah, whatever.",
+   "pt": "É, tanto faz."
+  }
+ ]
+}

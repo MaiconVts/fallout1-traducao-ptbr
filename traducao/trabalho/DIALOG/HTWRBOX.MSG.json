@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/HTWRBOX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a locked strongbox.",
+   "pt": "Você vê um cofre trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see an unlocked stronbox.",
+   "pt": "Você vê um cofre destrancado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The strongbox is locked.",
+   "pt": "O cofre está trancado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "While opening the strongbox, you detected and disarmed a trap.",
+   "pt": "Ao abrir o cofre, você detectou e desarmou uma armadilha."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "While opening the strongbox, you detected a trap, but accidentally set it off.",
+   "pt": "Ao abrir o cofre, você detectou uma armadilha, mas a disparou sem querer."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "While opening the strongbox, you detected a trap, but failed to disarm it.",
+   "pt": "Ao abrir o cofre, você detectou uma armadilha, mas não conseguiu desarmá-la."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The strongbox is already unlocked.",
+   "pt": "O cofre já está destrancado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You successfully unlocked the strongbox.",
+   "pt": "Você destrancou o cofre com sucesso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Your multiple attempts to unlock the strongbox have set off a trap.",
+   "pt": "As suas várias tentativas de destrancar o cofre dispararam uma armadilha."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You were unable to unlock the strongbox, and the lock has become jammed.",
+   "pt": "Você não conseguiu destrancar o cofre, e a fechadura travou."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You were unable to unlock the strongbox.",
+   "pt": "Você não conseguiu destrancar o cofre."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You find a trap on the strongbox and successfully disarm it.",
+   "pt": "Você encontra uma armadilha no cofre e a desarma com sucesso."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You find a trap on the strongbox.",
+   "pt": "Você encontra uma armadilha no cofre."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "While searching the strongbox for traps, you accidentally set one off.",
+   "pt": "Ao procurar armadilhas no cofre, você disparou uma sem querer."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You find nothing while searching the strongbox for traps.",
+   "pt": "Você não encontra nada ao procurar armadilhas no cofre."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You successfully disarmed the trap.",
+   "pt": "Você desarmou a armadilha com sucesso."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You accidentally set off the trap.",
+   "pt": "Você disparou a armadilha sem querer."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You failed to disarm the trap.",
+   "pt": "Você não conseguiu desarmar a armadilha."
+  }
+ ]
+}

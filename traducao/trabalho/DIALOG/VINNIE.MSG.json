@@ -1,0 +1,509 @@
+{
+ "arquivo": "DIALOG/VINNIE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Vinnie from the Skulz gang.",
+   "pt": "Você vê o Vinnie, da gangue dos Skulz."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a young man with a tattoo and a bad attitude.",
+   "pt": "Você vê um rapaz com tatuagem e cara de poucos amigos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'd like to join you guys.",
+   "pt": "Quero entrar para a turma de vocês."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You're on Skulz turf, stranger. You'd better talk quick.",
+   "pt": "Você está no território dos Skulz, viajante. É melhor falar rápido."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, wrong room.",
+   "pt": "Desculpe, quarto errado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Skulz? Who are you guys?",
+   "pt": "Skulz? Quem são vocês?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Urgh?",
+   "pt": "Urgh?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, you bet this is the wrong room!",
+   "pt": "É, pode apostar que é o quarto errado!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We are the one and only Junktown gang. We have the run of the streets,\r\n and we rule the city at night.",
+   "pt": "Somos a única e inigualável gangue de Junktown. As ruas são nossas, e mandamos na cidade à noite."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Oh. Sorry. Bye.",
+   "pt": "Ah. Desculpe. Tchau."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You couldn't run the schoolyard, Chromo.",
+   "pt": "Você não mandaria nem no pátio da escola, pateta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I thought this city was run by Gizmo after hours.",
+   "pt": "Achei que esta cidade fosse comandada pelo Gizmo depois do expediente."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Get out of here, you moron!",
+   "pt": "Saia daqui, idiota!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "That slob can't even stand up by himself. We're the muscle in this town.\r\n We take what we want.",
+   "pt": "Aquele banha nem consegue ficar de pé sozinho. Nós somos os músculos desta cidade. A gente pega o que quer."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You have some sort of deal with Killian?",
+   "pt": "Vocês têm algum tipo de acordo com o Killian?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What?! You'll pay for that remark!",
+   "pt": "O quê?! Você vai pagar por essa piada!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We don't bother Killian and he doesn't bother us as long as we keep it\r\n low-key. You get me?",
+   "pt": "Não incomodamos o Killian e ele não nos incomoda, desde que a gente mantenha a discrição. Entendeu?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yeah. Bye.",
+   "pt": "É. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I get it, all right. You have to hide out from him.",
+   "pt": "Entendi, sim. Vocês têm que se esconder dele."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "We don't take that from anybody, least of all Killian! Just because\r\n he thinks he's a glorified sheriff doesn't mean that he controls the Skulz!",
+   "pt": "Nós não aceitamos isso de ninguém, muito menos do Killian! Só porque ele se acha um xerife de araque não quer dizer que controla os Skulz!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Sorry, didn't mean to get you all riled up.",
+   "pt": "Desculpe, não quis te irritar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "So, he cramps your style, eh? Mine, too. In fact, I'm thinking of\r\n whacking him. You want in?",
+   "pt": "Então ele atrapalha o seu estilo, é? O meu também. Aliás, estou pensando em apagar ele. Quer entrar nessa?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You want to whack Killian? Man, you're crazy. Man, I don't know . . .\r\n all right, I'm in.",
+   "pt": "Quer apagar o Killian? Cara, você é maluco. Cara, não sei... tá bom, estou dentro."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You loser, you said we were going to whack Killian. Get out of here.",
+   "pt": "Que fracasso, você disse que íamos apagar o Killian. Saia daqui."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "C'mon, let's dust Killian.",
+   "pt": "Vamos lá, vamos apagar o Killian."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Nothing. Sorry.",
+   "pt": "Nada. Desculpe."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm looking for someone to help me take out Killian. The Skulz seemed like\r\n a good prospect.",
+   "pt": "Estou procurando alguém que me ajude a eliminar o Killian. Os Skulz pareciam uma boa opção."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Damn, I didn't think you'd do it! The Skulz rule this town now! Woo!",
+   "pt": "Droga, não achei que você fosse conseguir! Os Skulz mandam nesta cidade agora! Uhul!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "We've been down this road before. You didn't have the balls then, so get\r\n the hell out of here!",
+   "pt": "Já passamos por isso antes. Você não teve culhão naquela hora, então dê o fora daqui!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You want to join us, huh? How do we know you're tough enough to be a\r\n Skul?",
+   "pt": "Quer entrar para a nossa turma, é? Como a gente vai saber se você tem casca grossa o bastante para ser um Skul?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'll show you tough enough, you son of a bitch!",
+   "pt": "Eu mostro o quanto aguento, seu filho da puta!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Let me prove myself to you.",
+   "pt": "Deixe-me provar a vocês o meu valor."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Trust me, I'm tough enough.",
+   "pt": "Confie em mim, aguento o tranco."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "[Vinnie looks at you and laughs.] I don't think so.",
+   "pt": "[Vinnie olha para você e ri.] Acho que não."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I'll prove it to you.",
+   "pt": "Eu vou provar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That's it. Time for you to die.",
+   "pt": "Chega. Hora de você morrer."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You're right, I'll be leaving now.",
+   "pt": "Você tem razão, já estou indo."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What makes the Skulz so tough?",
+   "pt": "O que torna os Skulz tão durões?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "[Vinnie thinks for a second.] If you want to prove you belong in the Skulz,\r\n I want you to steal that old bastard's wife's ashes. Heh. [Vinnie mumbles]\r\n Let's make Neal suffer for his last couple of hours . . .",
+   "pt": "[Vinnie pensa por um segundo.] Se quer provar que merece estar nos Skulz, quero que roube as cinzas da mulher daquele velho desgraçado. Heh. [Vinnie murmura] Vamos fazer o Neal sofrer nas últimas horas dele..."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "All right, I'll do it.",
+   "pt": "Tá bom, eu faço isso."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No way.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Uh, I don't think I could do that.",
+   "pt": "Hã, acho que não consigo fazer isso."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I already stole it.",
+   "pt": "Eu já roubei."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "That won't be as tough as you might think. I already killed the bastard.",
+   "pt": "Não vai ser tão difícil quanto você pensa. Eu já matei o desgraçado."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "If you're hard enough to do that, mebbe you'd make a Skul after all.\r\n Bring it here once you've got it.",
+   "pt": "Se você tem coragem para isso, talvez sirva para ser um Skul no fim das contas. Traga aqui quando pegar."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I knew you weren't Skulz material. Get the hell out of here.",
+   "pt": "Eu sabia que você não tinha cara de Skul. Dê o fora daqui."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You got it?",
+   "pt": "Pegou?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yep.",
+   "pt": "Peguei."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I had to kill Neal to get it. He cried like a little girl.",
+   "pt": "Tive que matar o Neal para pegar. Ele chorou feito uma menininha."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Ha ha! Let that old cock suffer until we off him tonight - are you in?",
+   "pt": "Ha ha! Deixe aquele velho babaca sofrer até a gente acabar com ele hoje à noite - está dentro?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I decided I'd rather not have anything to do with scabs like you.",
+   "pt": "Decidi que prefiro não ter nada a ver com vermes como você."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Let's crush him.",
+   "pt": "Vamos esmagar ele."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I've got some other shit to do before then - I'll meet you there.",
+   "pt": "Tenho outras merdas para resolver antes disso - encontro vocês lá."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What are you wasting my time for?",
+   "pt": "Por que está me fazendo perder tempo?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That'll show that old fuck. Thanks for taking care of him for us.\r\n [Vinnie gets a tear in his eye.] You're a Skul, now.",
+   "pt": "Isso vai ensinar aquele velho de merda. Valeu por cuidar dele para a gente. [Vinnie fica com uma lágrima no olho.] Agora você é um Skul."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Uh, all right . . . meet us later, but don't take too long.",
+   "pt": "Hã, tá bom... encontre a gente mais tarde, mas não demore muito."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Soon, Neal gets his, huh?",
+   "pt": "Logo o Neal vai receber o que merece, hein?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "We said we'd be back, you old fuck!",
+   "pt": "Dissemos que voltaríamos, seu velho de merda!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "There's a large collection of people arriving at the bar . . .",
+   "pt": "Um grande grupo de pessoas está chegando ao bar..."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Fuck you, cop!",
+   "pt": "Vá se foder, tira!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You gain 400 experience points for stealing Neal's urn. The dead shall\r\n never rest in peace.",
+   "pt": "Você ganha 400 pontos de experiência por roubar a urna do Neal. Os mortos nunca descansarão em paz."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You gain 300 experience points for puttin' a cap in Neal's ass, you Skul.",
+   "pt": "Você ganha 300 pontos de experiência por enfiar uma bala na bunda do Neal, Skul."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You ready to take out Neal?",
+   "pt": "Vamos acabar com o Neal agora?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yeah, let's ice the bastard.",
+   "pt": "É, vamos dar um fim no desgraçado."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Nah, I got some more stuff to do.",
+   "pt": "Nah, tenho mais coisa para fazer."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "No way. I want out.",
+   "pt": "De jeito nenhum. Quero sair."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "It's too late for that, slick. When you're out, you're way out.",
+   "pt": "É tarde demais para isso. Quem sai, sai de vez."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "We rule this town.",
+   "pt": "Nós mandamos nesta cidade."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hey, bro, we rule this town!",
+   "pt": "Ei, a gente manda nesta cidade!"
+  }
+ ]
+}

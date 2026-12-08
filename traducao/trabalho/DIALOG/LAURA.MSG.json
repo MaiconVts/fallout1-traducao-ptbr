@@ -1,0 +1,1524 @@
+{
+ "arquivo": "DIALOG/LAURA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Laura.",
+   "pt": "Você vê Laura."
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "laura0m",
+   "en": "Hello, my brother. May I be of service this glorious day?",
+   "pt": "Olá, meu irmão. Posso ajudar neste dia glorioso?"
+  },
+  {
+   "i": 2,
+   "n": 104,
+   "som": "laura0f",
+   "en": "Hello, my sister. May I be of service this glorious day?",
+   "pt": "Olá, minha irmã. Posso ajudar neste dia glorioso?"
+  },
+  {
+   "i": 3,
+   "n": 105,
+   "som": "",
+   "en": "Are you Laura?",
+   "pt": "Você é a Laura?"
+  },
+  {
+   "i": 4,
+   "n": 106,
+   "som": "",
+   "en": "Can I ask you a few questions about the Children?",
+   "pt": "Posso fazer algumas perguntas sobre a Prole?"
+  },
+  {
+   "i": 5,
+   "n": 107,
+   "som": "",
+   "en": "What kind of \"services\" do you offer?",
+   "pt": "Que tipo de \"serviços\" você oferece?"
+  },
+  {
+   "i": 6,
+   "n": 108,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 7,
+   "n": 110,
+   "som": "laura01a",
+   "en": "That's very sweet of you, but no, I'm not.\r\n I'm sure you can find her somewhere else.",
+   "pt": "Que gentileza a sua, mas não, não sou. Tenho certeza de que você a encontra em outro lugar."
+  },
+  {
+   "i": 8,
+   "n": 112,
+   "som": "laura2",
+   "en": "I most certainly am.  Did you want something?",
+   "pt": "Com certeza sou. Queria alguma coisa?"
+  },
+  {
+   "i": 9,
+   "n": 113,
+   "som": "",
+   "en": "Nicole sent me to talk to you.",
+   "pt": "A Nicole me mandou falar com você."
+  },
+  {
+   "i": 10,
+   "n": 114,
+   "som": "",
+   "en": "Uh . . . no. Never mind.",
+   "pt": "Hã... não. Deixa pra lá."
+  },
+  {
+   "i": 11,
+   "n": 116,
+   "som": "laura3",
+   "en": "Nicole? I'm so sorry. I don't believe I know anyone by that name.",
+   "pt": "Nicole? Sinto muito. Não acho que conheça ninguém com esse nome."
+  },
+  {
+   "i": 12,
+   "n": 117,
+   "som": "",
+   "en": "Well, she told me to tell you 'Red Rider'.",
+   "pt": "Bem, ela me disse para falar \"Red Rider\"."
+  },
+  {
+   "i": 13,
+   "n": 118,
+   "som": "",
+   "en": "Sure you do! She sent me!",
+   "pt": "Conhece, sim! Foi ela que me mandou!"
+  },
+  {
+   "i": 14,
+   "n": 120,
+   "som": "laura4",
+   "en": "I'm sorry. I . . . I just don't know.\r\n Follow me to a place where we can talk.",
+   "pt": "Desculpe. Eu... eu realmente não sei. Venha comigo até um lugar onde a gente possa conversar."
+  },
+  {
+   "i": 15,
+   "n": 122,
+   "som": "laura9",
+   "en": "I'm terribly sorry for your inconvenience. I hope it doesn't upset you.",
+   "pt": "Sinto muito pelo transtorno. Espero que não se aborreça."
+  },
+  {
+   "i": 16,
+   "n": 124,
+   "som": "laura10",
+   "en": "Are you . . . certain? Uh . . . excuse my curiosity,\r\n but you seemed to be looking specifically for me.",
+   "pt": "Tem... certeza? Hã... desculpe a curiosidade, mas parecia que você estava procurando justamente por mim."
+  },
+  {
+   "i": 17,
+   "n": 125,
+   "som": "",
+   "en": "Well, Nicole sent me.",
+   "pt": "Bem, foi a Nicole que me mandou."
+  },
+  {
+   "i": 18,
+   "n": 126,
+   "som": "",
+   "en": "Just heard about you and wanted to see what you looked like.",
+   "pt": "Só ouvi falar de você e quis ver como era."
+  },
+  {
+   "i": 19,
+   "n": 128,
+   "som": "laura11",
+   "en": "I . . . I'm sorry, but that sort of attention\r\n makes me a little nervous. Don't know why,\r\n it's silly of me, I know. Well, enjoy your walk.",
+   "pt": "Eu... eu sinto muito, mas esse tipo de atenção me deixa um pouco nervosa. Não sei por quê, é bobagem minha, eu sei. Bem, aproveite o passeio."
+  },
+  {
+   "i": 20,
+   "n": 130,
+   "som": "laura14",
+   "en": "Oh, I'm hardly an authority. You should see Morpheus,\r\n the High Priest. I'm sure he can help you much more than I.",
+   "pt": "Ah, eu mal sou uma autoridade. Você deveria procurar o Morpheus, o Sumo Sacerdote. Tenho certeza de que ele pode ajudar muito mais do que eu."
+  },
+  {
+   "i": 21,
+   "n": 132,
+   "som": "laura15",
+   "en": "But I only meant . . . oh . . . I have to go now.",
+   "pt": "Mas eu só quis dizer... ah... preciso ir agora."
+  },
+  {
+   "i": 22,
+   "n": 134,
+   "som": "laura16g",
+   "en": "Well, hello again! Are you just walking or may I help?",
+   "pt": "Olá de novo! Está só passeando ou posso ajudar?"
+  },
+  {
+   "i": 23,
+   "n": 136,
+   "som": "laura16b",
+   "en": "Is there . . . something I can help you with?",
+   "pt": "Há... alguma coisa em que eu possa ajudar?"
+  },
+  {
+   "i": 24,
+   "n": 137,
+   "som": "",
+   "en": "Are you Laura?",
+   "pt": "Você é a Laura?"
+  },
+  {
+   "i": 25,
+   "n": 138,
+   "som": "",
+   "en": "Can I ask you a few questions about the Children?",
+   "pt": "Posso fazer algumas perguntas sobre a Prole?"
+  },
+  {
+   "i": 26,
+   "n": 139,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 27,
+   "n": 140,
+   "som": "",
+   "en": "Uh, Mom?",
+   "pt": "Hã, mãe?"
+  },
+  {
+   "i": 28,
+   "n": 142,
+   "som": "laura16a",
+   "en": "No. We already talked about this. You'll have to go\r\n somewhere else my friend.",
+   "pt": "Não. Já conversamos sobre isso. Terá de procurar em outro lugar."
+  },
+  {
+   "i": 29,
+   "n": 144,
+   "som": "laura21",
+   "en": "Oh . . . I'm glad you found me. Nicole sent a list with the\r\n information I was supposed to find.",
+   "pt": "Ah... que bom que me encontrou. A Nicole mandou uma lista com as informações que eu deveria descobrir."
+  },
+  {
+   "i": 30,
+   "n": 145,
+   "som": "",
+   "en": "So what did you get?",
+   "pt": "E o que você conseguiu?"
+  },
+  {
+   "i": 31,
+   "n": 147,
+   "som": "laura22",
+   "en": "Um.  There's so much I'm just . . . I'm not sure what\r\n you need or where to start. Is there\r\n something in particular you want to know about?",
+   "pt": "Hum. São tantas coisas que eu... não sei o que você precisa nem por onde começar. Quer saber algo em particular?"
+  },
+  {
+   "i": 32,
+   "n": 148,
+   "som": "",
+   "en": "Is there a secret entrance into the Inner Sanctum of the Church?",
+   "pt": "Existe uma entrada secreta para o Santuário Interno da Igreja?"
+  },
+  {
+   "i": 33,
+   "n": 149,
+   "som": "",
+   "en": "What have you learned about The Master?",
+   "pt": "O que você descobriu sobre o Mestre?"
+  },
+  {
+   "i": 34,
+   "n": 150,
+   "som": "",
+   "en": "What are the Children's plans?",
+   "pt": "Quais são os planos da Prole?"
+  },
+  {
+   "i": 35,
+   "n": 151,
+   "som": "",
+   "en": "What's a nice girl like you doing in a place like this?",
+   "pt": "O que uma moça simpática como você faz num lugar assim?"
+  },
+  {
+   "i": 36,
+   "n": 152,
+   "som": "",
+   "en": "Nothing more, thanks.",
+   "pt": "Mais nada, valeu."
+  },
+  {
+   "i": 37,
+   "n": 154,
+   "som": "laura24",
+   "en": "It's not the Inner Sanctum you want to enter.",
+   "pt": "Não é no Santuário Interno que você quer entrar."
+  },
+  {
+   "i": 38,
+   "n": 155,
+   "som": "",
+   "en": "Then what?",
+   "pt": "Então onde?"
+  },
+  {
+   "i": 39,
+   "n": 157,
+   "som": "laura25",
+   "en": "I followed Morpheus down a back secret staircase.\r\n The guy activates a secret door at the bottom.",
+   "pt": "Eu segui o Morpheus por uma escada secreta nos fundos. No fim dela, o homem abre uma porta secreta."
+  },
+  {
+   "i": 40,
+   "n": 158,
+   "som": "",
+   "en": "Then what?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 41,
+   "n": 159,
+   "som": "",
+   "en": "Can you show me this door?",
+   "pt": "Pode me mostrar essa porta?"
+  },
+  {
+   "i": 42,
+   "n": 161,
+   "som": "laura26",
+   "en": "He uses this strange key to open it and\r\n disappears. I've never tried to follow him.",
+   "pt": "Ele usa uma chave estranha para abrir e some lá dentro. Nunca tentei segui-lo."
+  },
+  {
+   "i": 43,
+   "n": 162,
+   "som": "",
+   "en": "Do you know where this key is?",
+   "pt": "Sabe onde fica essa chave?"
+  },
+  {
+   "i": 44,
+   "n": 163,
+   "som": "",
+   "en": "Why not?",
+   "pt": "Por que não?"
+  },
+  {
+   "i": 45,
+   "n": 165,
+   "som": "laura27",
+   "en": "Well, I'd say he keeps it on him.",
+   "pt": "Bem, eu diria que ele a mantém consigo."
+  },
+  {
+   "i": 46,
+   "n": 166,
+   "som": "",
+   "en": "Will you show me the door now?",
+   "pt": "Vai me mostrar a porta agora?"
+  },
+  {
+   "i": 47,
+   "n": 168,
+   "som": "laura28a",
+   "en": "Well, of course.",
+   "pt": "Bem, claro."
+  },
+  {
+   "i": 48,
+   "n": 169,
+   "som": "",
+   "en": "Great. Let's go.",
+   "pt": "Ótimo. Vamos lá."
+  },
+  {
+   "i": 49,
+   "n": 170,
+   "som": "",
+   "en": "Can I ask you a few more questions first?",
+   "pt": "Posso fazer mais algumas perguntas antes?"
+  },
+  {
+   "i": 50,
+   "n": 172,
+   "som": "laura29",
+   "en": "Follow me.",
+   "pt": "Siga-me."
+  },
+  {
+   "i": 51,
+   "n": 174,
+   "som": "laura30a",
+   "en": "Okay, but we have to hurry.",
+   "pt": "Certo, mas temos que andar logo."
+  },
+  {
+   "i": 52,
+   "n": 176,
+   "som": "laura30b",
+   "en": "Oh, make it quick.",
+   "pt": "Ah, seja breve."
+  },
+  {
+   "i": 53,
+   "n": 178,
+   "som": "laura31",
+   "en": "Believe me, if you've seen the Nightkin,\r\n you'd know why. Unless you're stupid.",
+   "pt": "Acredite, se você já viu os Nightkin, saberia por quê. A não ser que não bata bem da cabeça."
+  },
+  {
+   "i": 54,
+   "n": 179,
+   "som": "",
+   "en": "Maybe I am, but I'm not scared.",
+   "pt": "Talvez eu seja, mas não tenho medo."
+  },
+  {
+   "i": 55,
+   "n": 180,
+   "som": "",
+   "en": "I can understand that. Can we get back to the questions?",
+   "pt": "Posso entender. Podemos voltar às perguntas?"
+  },
+  {
+   "i": 56,
+   "n": 182,
+   "som": "laura32",
+   "en": "Oh, I see that's real funny. Lookit, I'm in the\r\n middle of this day in and day out.\r\n You have a problem with how I do this,\r\n you just keep it to yourself. Ya got it?",
+   "pt": "Ah, entendi, muito engraçado. Olha só, eu estou no meio disso todo santo dia. Se você tem algum problema com o meu jeito de fazer, guarde para si. Entendeu?"
+  },
+  {
+   "i": 57,
+   "n": 183,
+   "som": "",
+   "en": "What are you going to do, whine some more?",
+   "pt": "E o que vai fazer? Choramingar mais um pouco?"
+  },
+  {
+   "i": 58,
+   "n": 184,
+   "som": "",
+   "en": "If that's how you want it.",
+   "pt": "Se é assim que você quer."
+  },
+  {
+   "i": 59,
+   "n": 185,
+   "som": "",
+   "en": "You're right, I'm sorry. How about we get back to business?",
+   "pt": "Você tem razão, desculpe. Que tal voltarmos ao assunto?"
+  },
+  {
+   "i": 60,
+   "n": 187,
+   "som": "laura33",
+   "en": "Uh, not much. The Children worship him, and sometimes\r\n a huge vision of him appears in the main nave of the church.",
+   "pt": "Hã, pouca coisa. A Prole o adora, e às vezes uma visão enorme dele aparece na nave principal da igreja."
+  },
+  {
+   "i": 61,
+   "n": 188,
+   "som": "",
+   "en": "So he's real?",
+   "pt": "Então ele é real?"
+  },
+  {
+   "i": 62,
+   "n": 189,
+   "som": "",
+   "en": "Sounds scary.",
+   "pt": "Parece assustador."
+  },
+  {
+   "i": 63,
+   "n": 191,
+   "som": "laura34",
+   "en": "Yes and no. I snuck up to the front one day\r\n and found a strange mechanical device with a lens under the altar.",
+   "pt": "Sim e não. Um dia eu me esgueirei até a frente e encontrei um aparelho mecânico estranho, com uma lente, debaixo do altar."
+  },
+  {
+   "i": 64,
+   "n": 192,
+   "som": "",
+   "en": "Probably a holo-projector of some kind.",
+   "pt": "Provavelmente algum tipo de holoprojetor."
+  },
+  {
+   "i": 65,
+   "n": 193,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 66,
+   "n": 195,
+   "som": "laura35",
+   "en": "Huh . . . believe me, it was at first, but then I\r\n snuck up and looked at the alter when nobody was\r\n looking. And there's a device underneath with\r\n wires and a big lens.",
+   "pt": "Hum... acredite, no começo foi mesmo, mas depois me esgueirei até o altar quando ninguém estava vendo e olhei. Tem um aparelho embaixo, com fios e uma lente grande."
+  },
+  {
+   "i": 67,
+   "n": 196,
+   "som": "",
+   "en": "Probably a holo-projector of some kind.",
+   "pt": "Provavelmente algum tipo de holoprojetor."
+  },
+  {
+   "i": 68,
+   "n": 197,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 69,
+   "n": 199,
+   "som": "laura36",
+   "en": "So I'm pretty sure this Master is flesh and blood.\r\n And I also think I know where he is.",
+   "pt": "Então tenho quase certeza de que esse Mestre é de carne e osso. E acho que sei onde ele está."
+  },
+  {
+   "i": 70,
+   "n": 200,
+   "som": "",
+   "en": "Where?",
+   "pt": "Onde?"
+  },
+  {
+   "i": 71,
+   "n": 202,
+   "som": "laura37",
+   "en": "Every once in a while, Morpheus will go through a\r\n secret staircase leading below the Church. And he\r\n enters a secret door with some kind of key. I think\r\n the Master is down there.",
+   "pt": "De vez em quando, o Morpheus desce por uma escada secreta que leva ao subsolo da Igreja. E entra por uma porta secreta com algum tipo de chave. Acho que o Mestre está lá embaixo."
+  },
+  {
+   "i": 72,
+   "n": 203,
+   "som": "",
+   "en": "Can you show me this staircase right now?",
+   "pt": "Pode me mostrar essa escada agora mesmo?"
+  },
+  {
+   "i": 73,
+   "n": 204,
+   "som": "",
+   "en": "Do you know where this key is?",
+   "pt": "Sabe onde fica essa chave?"
+  },
+  {
+   "i": 74,
+   "n": 206,
+   "som": "laura38",
+   "en": "Now that's scary. Morpheus is preaching that the\r\n earth should be 'purged of the infidels,' and\r\n other crap like that. I think they're planning\r\n to take over everything!",
+   "pt": "Agora isso é assustador. O Morpheus prega que a terra deve ser \"purgada dos infiéis\" e outras baboseiras do tipo. Acho que eles planejam dominar tudo!"
+  },
+  {
+   "i": 75,
+   "n": 207,
+   "som": "",
+   "en": "Can they do it?",
+   "pt": "Eles conseguem?"
+  },
+  {
+   "i": 76,
+   "n": 208,
+   "som": "",
+   "en": "What's their first target?",
+   "pt": "Qual é o primeiro alvo deles?"
+  },
+  {
+   "i": 77,
+   "n": 210,
+   "som": "laura39",
+   "en": "Now you know, it could be. I mean, they have\r\n enough members, and the different hospitals\r\n in the towns are stocked full of weapons and explosives.",
+   "pt": "Bem, pode ser. Eles têm membros de sobra, e os hospitais das cidades estão abarrotados de armas e explosivos."
+  },
+  {
+   "i": 78,
+   "n": 211,
+   "som": "",
+   "en": "We must tell the Followers.",
+   "pt": "Precisamos avisar os Seguidores."
+  },
+  {
+   "i": 79,
+   "n": 212,
+   "som": "",
+   "en": "What are you going to do?",
+   "pt": "O que você vai fazer?"
+  },
+  {
+   "i": 80,
+   "n": 214,
+   "som": "laura40",
+   "en": "I was planning on it. In fact, after we're done,\r\n I'm heading over there.",
+   "pt": "Era o que eu pretendia. Na verdade, quando terminarmos aqui, vou para lá."
+  },
+  {
+   "i": 81,
+   "n": 215,
+   "som": "",
+   "en": "One quick question?",
+   "pt": "Uma pergunta rápida?"
+  },
+  {
+   "i": 82,
+   "n": 216,
+   "som": "",
+   "en": "I'll let you go then.",
+   "pt": "Então vou deixar você ir."
+  },
+  {
+   "i": 83,
+   "n": 218,
+   "som": "laura41",
+   "en": "Okay. Good luck!",
+   "pt": "Certo. Boa sorte!"
+  },
+  {
+   "i": 84,
+   "n": 220,
+   "som": "laura42",
+   "en": "Well, I'm going to go warn Nicole.\r\n And hopefully, the Followers can send help to the other towns.",
+   "pt": "Bem, vou avisar a Nicole. E, com sorte, os Seguidores podem mandar ajuda para as outras cidades."
+  },
+  {
+   "i": 85,
+   "n": 221,
+   "som": "",
+   "en": "I'd like to ask a few more questions first.",
+   "pt": "Gostaria de fazer mais algumas perguntas antes."
+  },
+  {
+   "i": 86,
+   "n": 222,
+   "som": "",
+   "en": "Okay, I'll let you go then.",
+   "pt": "Certo, deixo você ir, então."
+  },
+  {
+   "i": 87,
+   "n": 224,
+   "som": "laura43",
+   "en": "Adytum, that town doesn't have a chance in hell.",
+   "pt": "Adytum... aquela cidade não tem a menor chance."
+  },
+  {
+   "i": 88,
+   "n": 225,
+   "som": "",
+   "en": "What about the Followers?",
+   "pt": "E os Seguidores?"
+  },
+  {
+   "i": 89,
+   "n": 226,
+   "som": "",
+   "en": "Can I help Adytum?",
+   "pt": "Posso ajudar Adytum?"
+  },
+  {
+   "i": 90,
+   "n": 228,
+   "som": "laura44",
+   "en": "The Children don't think we're enough of a threat.\r\n We'll show 'em.",
+   "pt": "A Prole não acha que somos uma ameaça grande o bastante. Vamos mostrar a eles."
+  },
+  {
+   "i": 91,
+   "n": 229,
+   "som": "",
+   "en": "Good. What do you plan to do?",
+   "pt": "Bom. O que pretende fazer?"
+  },
+  {
+   "i": 92,
+   "n": 230,
+   "som": "",
+   "en": "Can I help Adytum in any way?",
+   "pt": "Posso ajudar Adytum de alguma forma?"
+  },
+  {
+   "i": 93,
+   "n": 232,
+   "som": "laura45",
+   "en": "Yeah, you can help 'em by getting to the Master. 'Bite the\r\n head off the snake and it won't coil around you,' as my grandmother used\r\n to say. She was kind of a handful.",
+   "pt": "Pode, chegando até o Mestre. \"Corte a cabeça da cobra e ela não se enrola em você\", como dizia minha avó. Ela era meio difícil de lidar."
+  },
+  {
+   "i": 94,
+   "n": 233,
+   "som": "",
+   "en": "How do I get to him?",
+   "pt": "Como chego até ele?"
+  },
+  {
+   "i": 95,
+   "n": 234,
+   "som": "",
+   "en": "Sound it. I need some more answers before you go.",
+   "pt": "Certo. Preciso de mais algumas respostas antes de você ir."
+  },
+  {
+   "i": 96,
+   "n": 235,
+   "som": "",
+   "en": "I'm on my way.",
+   "pt": "Estou indo."
+  },
+  {
+   "i": 97,
+   "n": 237,
+   "som": "laura46",
+   "en": "They plan to take over all the towns!",
+   "pt": "Eles planejam dominar todas as cidades!"
+  },
+  {
+   "i": 98,
+   "n": 238,
+   "som": "",
+   "en": "Which ones?",
+   "pt": "Quais?"
+  },
+  {
+   "i": 99,
+   "n": 240,
+   "som": "laura47",
+   "en": "Adytum's already fallen. The Hub is next.",
+   "pt": "Adytum já caiu. O Hub é o próximo."
+  },
+  {
+   "i": 100,
+   "n": 241,
+   "som": "",
+   "en": "What're the Followers doing during this?",
+   "pt": "O que os Seguidores estão fazendo enquanto isso?"
+  },
+  {
+   "i": 101,
+   "n": 242,
+   "som": "",
+   "en": "Damn. What can I do?",
+   "pt": "Droga. O que eu posso fazer?"
+  },
+  {
+   "i": 102,
+   "n": 244,
+   "som": "laura48",
+   "en": "We sent a group to help Adytum,\r\n and they were all wiped out. Nicole sent another\r\n one to the Hub. I just hope they get there in time.",
+   "pt": "Mandamos um grupo para ajudar Adytum, e todos foram aniquilados. A Nicole mandou outro para o Hub. Só espero que cheguem a tempo."
+  },
+  {
+   "i": 103,
+   "n": 245,
+   "som": "",
+   "en": "Damn. What can I do?",
+   "pt": "Droga. O que eu posso fazer?"
+  },
+  {
+   "i": 104,
+   "n": 247,
+   "som": "laura49",
+   "en": "They've already taken out the Hub and Adytum!\r\n I think the Followers are next, so we're preparing our defense.",
+   "pt": "Eles já acabaram com o Hub e Adytum! Acho que os Seguidores são os próximos, então estamos preparando nossa defesa."
+  },
+  {
+   "i": 105,
+   "n": 248,
+   "som": "",
+   "en": "Why are you here then?",
+   "pt": "Então por que você está aqui?"
+  },
+  {
+   "i": 106,
+   "n": 249,
+   "som": "",
+   "en": "What can I do?",
+   "pt": "O que eu posso fazer?"
+  },
+  {
+   "i": 107,
+   "n": 251,
+   "som": "laura50",
+   "en": "I'm here to keep an eye on the Children.",
+   "pt": "Estou aqui para ficar de olho na Prole."
+  },
+  {
+   "i": 108,
+   "n": 252,
+   "som": "",
+   "en": "What can I do?",
+   "pt": "O que eu posso fazer?"
+  },
+  {
+   "i": 109,
+   "n": 254,
+   "som": "laura51",
+   "en": "The Children are setting up hospitals all over the place.\r\n Hmpf. I think they're trying to get people to trust them.",
+   "pt": "A Prole está montando hospitais por todo lado. Hmpf. Acho que estão tentando fazer as pessoas confiarem neles."
+  },
+  {
+   "i": 110,
+   "n": 255,
+   "som": "",
+   "en": "Is it working?",
+   "pt": "Está dando certo?"
+  },
+  {
+   "i": 111,
+   "n": 256,
+   "som": "",
+   "en": "Is there anyway to stop them?",
+   "pt": "Tem como impedi-los?"
+  },
+  {
+   "i": 112,
+   "n": 257,
+   "som": "",
+   "en": "That's the stupidest thing I ever heard!",
+   "pt": "Essa é a maior idiotice que já ouvi!"
+  },
+  {
+   "i": 113,
+   "n": 259,
+   "som": "laura52",
+   "en": "Ah, it sure looks that way. I mean, people are flocking to their\r\n Church. Can't they see it's a fake?",
+   "pt": "Ah, com certeza parece que sim. As pessoas estão correndo para a Igreja deles. Elas não veem que é uma fachada?"
+  },
+  {
+   "i": 114,
+   "n": 260,
+   "som": "",
+   "en": "You sure it is?",
+   "pt": "Tem certeza de que é?"
+  },
+  {
+   "i": 115,
+   "n": 261,
+   "som": "",
+   "en": "How can I stop them?",
+   "pt": "Como posso detê-los?"
+  },
+  {
+   "i": 116,
+   "n": 263,
+   "som": "laura53",
+   "en": "For one thing, people seem to disappear a lot\r\n around here, while the number of Nightkin are slowly growing.",
+   "pt": "Para começar, as pessoas parecem desaparecer muito por aqui, enquanto o número de Nightkin cresce devagar."
+  },
+  {
+   "i": 117,
+   "n": 264,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 118,
+   "n": 265,
+   "som": "",
+   "en": "Doesn't look good. But I need more answers before I act.",
+   "pt": "Não parece bom. Mas preciso de mais respostas antes de agir."
+  },
+  {
+   "i": 119,
+   "n": 267,
+   "som": "laura54",
+   "en": "I don't know. That's what you're here to find out, right?",
+   "pt": "Não sei. É isso que você veio descobrir, não é?"
+  },
+  {
+   "i": 120,
+   "n": 269,
+   "som": "laura55",
+   "en": "Find the Master and stop him!",
+   "pt": "Encontre o Mestre e acabe com ele!"
+  },
+  {
+   "i": 121,
+   "n": 270,
+   "som": "",
+   "en": "What have you found out about this Master?",
+   "pt": "O que você descobriu sobre esse Mestre?"
+  },
+  {
+   "i": 122,
+   "n": 271,
+   "som": "",
+   "en": "I will.",
+   "pt": "Eu vou."
+  },
+  {
+   "i": 123,
+   "n": 273,
+   "som": "laura56",
+   "en": "Huh, I sure as hell hope so. Now, any more questions? ",
+   "pt": "Hum, espero mesmo que sim. Agora, mais alguma pergunta?"
+  },
+  {
+   "i": 124,
+   "n": 275,
+   "som": "laura57",
+   "en": "Actually, it's a good way to manipulate people,\r\n and this Master is damn good at it.",
+   "pt": "Na verdade, é uma boa forma de manipular as pessoas, e esse Mestre é muito bom nisso."
+  },
+  {
+   "i": 125,
+   "n": 276,
+   "som": "",
+   "en": "No, I meant that's the stupidest thing I've heard from you.\r\n You're paranoid, aren't you?",
+   "pt": "Não, quis dizer que essa é a maior idiotice que já ouvi de você. Isso é paranoia sua, não é?"
+  },
+  {
+   "i": 126,
+   "n": 277,
+   "som": "",
+   "en": "Well, I'll stop him.",
+   "pt": "Bem, eu vou detê-lo."
+  },
+  {
+   "i": 127,
+   "n": 278,
+   "som": "",
+   "en": "How can I stop this?",
+   "pt": "Como posso impedir isso?"
+  },
+  {
+   "i": 128,
+   "n": 280,
+   "som": "laura58",
+   "en": "Excuse me?",
+   "pt": "Como é?"
+  },
+  {
+   "i": 129,
+   "n": 281,
+   "som": "",
+   "en": "You heard me.",
+   "pt": "Você ouviu."
+  },
+  {
+   "i": 130,
+   "n": 282,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 131,
+   "n": 284,
+   "som": "laura59",
+   "en": "Okay then. Good luck!",
+   "pt": "Certo, então. Boa sorte!"
+  },
+  {
+   "i": 132,
+   "n": 286,
+   "som": "laura60",
+   "en": "Uh heh . . . Waiting desperately for someone to\r\n use that pathetic line on me.",
+   "pt": "Hã, rá... Esperando desesperadamente que alguém use essa cantada patética comigo."
+  },
+  {
+   "i": 133,
+   "n": 288,
+   "som": "laura61a",
+   "en": "So, what can I do for you now?",
+   "pt": "Então, o que posso fazer por você agora?"
+  },
+  {
+   "i": 134,
+   "n": 290,
+   "som": "laura61b",
+   "en": "Oh, what now?",
+   "pt": "Ah, o que foi agora?"
+  },
+  {
+   "i": 135,
+   "n": 291,
+   "som": "",
+   "en": "I need to ask you a few more questions.",
+   "pt": "Preciso fazer mais algumas perguntas."
+  },
+  {
+   "i": 136,
+   "n": 292,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 137,
+   "n": 294,
+   "som": "laura62",
+   "en": "What are you doing? Put that down!",
+   "pt": "O que está fazendo? Largue isso!"
+  },
+  {
+   "i": 138,
+   "n": 296,
+   "som": "laura63",
+   "en": "Hey! Get out of here!",
+   "pt": "Ei! Saia daqui!"
+  },
+  {
+   "i": 139,
+   "n": 297,
+   "som": "",
+   "en": "Or else what?",
+   "pt": "Ou o quê?"
+  },
+  {
+   "i": 140,
+   "n": 298,
+   "som": "",
+   "en": "Sorry, I'll go now.",
+   "pt": "Desculpe, já vou."
+  },
+  {
+   "i": 141,
+   "n": 300,
+   "som": "laura64",
+   "en": "Stop that!",
+   "pt": "Pare com isso!"
+  },
+  {
+   "i": 142,
+   "n": 302,
+   "som": "laura65",
+   "en": "What . . . what are you doing in here? You need to leave!",
+   "pt": "O que... o que você está fazendo aqui? Precisa sair!"
+  },
+  {
+   "i": 143,
+   "n": 303,
+   "som": "",
+   "en": "No, you get out!",
+   "pt": "Não, saia você!"
+  },
+  {
+   "i": 144,
+   "n": 304,
+   "som": "",
+   "en": "Okay, I'll go.",
+   "pt": "Certo, já vou."
+  },
+  {
+   "i": 145,
+   "n": 306,
+   "som": "laura67",
+   "en": "Uh . . . I'm not sure about that. Go talk to Nicole.",
+   "pt": "Hã... não tenho certeza disso. Vá falar com a Nicole."
+  },
+  {
+   "i": 146,
+   "n": 308,
+   "som": "laura67a",
+   "en": "I'm not sure about that. Go talk to a High Priest.",
+   "pt": "Não tenho certeza disso. Vá falar com um Sumo Sacerdote."
+  },
+  {
+   "i": 147,
+   "n": 309,
+   "som": "",
+   "en": "Well, as I said . . .",
+   "pt": "Bem, como eu disse..."
+  },
+  {
+   "i": 148,
+   "n": 310,
+   "som": "",
+   "en": "I said . . .",
+   "pt": "Eu disse que..."
+  },
+  {
+   "i": 149,
+   "n": 311,
+   "som": "",
+   "en": "Well, as I said before . . .",
+   "pt": "Bem, como eu disse antes..."
+  },
+  {
+   "i": 150,
+   "n": 312,
+   "som": "",
+   "en": "As I said before . . .",
+   "pt": "Como eu disse antes..."
+  },
+  {
+   "i": 151,
+   "n": 313,
+   "som": "",
+   "en": "Well, I'm quite certain I told you this already, but . . .",
+   "pt": "Bem, tenho certeza de que já falei isso, mas..."
+  },
+  {
+   "i": 152,
+   "n": 314,
+   "som": "",
+   "en": "Okay! I already told you this . . .",
+   "pt": "Tá bom! Eu já falei isso..."
+  },
+  {
+   "i": 153,
+   "n": 315,
+   "som": "",
+   "en": "Ah, once more? Well, I said . . .",
+   "pt": "Ah, de novo? Bem, eu disse que..."
+  },
+  {
+   "i": 154,
+   "n": 316,
+   "som": "",
+   "en": "Again? I already said this . . .",
+   "pt": "De novo? Já falei isso..."
+  },
+  {
+   "i": 155,
+   "n": 317,
+   "som": "",
+   "en": "Oh dear, this is most disturbing. I simply will not say it again.",
+   "pt": "Ai, meu Deus, isso é muito perturbador. Simplesmente não vou repetir."
+  },
+  {
+   "i": 156,
+   "n": 318,
+   "som": "",
+   "en": "Are you . . . Okay! Okay! Are you deaf?\r\n Read my lips, I'm not gonna to say this again.",
+   "pt": "Tá bom! Tá bom! Está com problema de audição? Leia meus lábios: não vou repetir isso."
+  },
+  {
+   "i": 157,
+   "n": 319,
+   "som": "",
+   "en": "I believe that's quite enough. I'll not say it again.",
+   "pt": "Acho que já chega. Não vou repetir."
+  },
+  {
+   "i": 158,
+   "n": 320,
+   "som": "",
+   "en": "Not listening, huh?  Too bad, I'm not gonna say it again.",
+   "pt": "Não está ouvindo, é? Que pena, não vou repetir."
+  },
+  {
+   "i": 159,
+   "n": 321,
+   "som": "",
+   "en": "Oh, those are dreadful people. I'm not going to talk about them at all!",
+   "pt": "Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!"
+  },
+  {
+   "i": 160,
+   "n": 322,
+   "som": "",
+   "en": "Nicole probably told you about us.\r\n We're trying to knock some sense into those\r\n thick-skulled, gun-toting, violence-mongering nitwits\r\n . . . Oh, present company excepted, of course.",
+   "pt": "A Nicole provavelmente falou de nós. Estamos tentando colocar algum juízo naqueles idiotas cabeças-duras, armados e violentos... Ah, presentes excluídos, claro."
+  },
+  {
+   "i": 161,
+   "n": 323,
+   "som": "",
+   "en": "Well, I don't know who you're talking about.",
+   "pt": "Bem, não sei de quem você está falando."
+  },
+  {
+   "i": 162,
+   "n": 324,
+   "som": "",
+   "en": "She leads the Followers. Pretty strong-willed. I trust her.",
+   "pt": "Ela lidera os Seguidores. Tem uma vontade forte. Eu confio nela."
+  },
+  {
+   "i": 163,
+   "n": 325,
+   "som": "",
+   "en": "The others are all so nice! It's wonderful here.\r\n We belong, we do good work . . .",
+   "pt": "Os outros são tão simpáticos! É maravilhoso aqui. Pertencemos a este lugar, fazemos um bom trabalho..."
+  },
+  {
+   "i": 164,
+   "n": 326,
+   "som": "",
+   "en": "Oh, they're like a . . . blight on the world. Most\r\n are a waste and a few are just plain evil.",
+   "pt": "Ah, eles são como uma praga no mundo. A maioria é um desperdício, e alguns são simplesmente maus."
+  },
+  {
+   "i": 165,
+   "n": 327,
+   "som": "",
+   "en": "Adytum, isn't that a town west of here?",
+   "pt": "Adytum não é uma cidade a oeste daqui?"
+  },
+  {
+   "i": 166,
+   "n": 328,
+   "som": "",
+   "en": "Adytum's a bit west from here. And the people there\r\n . . . well, they're a little paranoid, so don't\r\n expect a hospitable welcome.",
+   "pt": "Adytum fica um pouco a oeste daqui. E as pessoas de lá... bem, são meio paranoicas, então não espere uma recepção hospitaleira."
+  },
+  {
+   "i": 167,
+   "n": 329,
+   "som": "",
+   "en": "Oh, he's wonderful. He leads us. You should talk to him!",
+   "pt": "Ah, ele é maravilhoso. Ele nos lidera. Você deveria falar com ele!"
+  },
+  {
+   "i": 168,
+   "n": 330,
+   "som": "",
+   "en": "He preaches peace and enlightenment and all that crap,\r\n but he's scum. No two ways about it.",
+   "pt": "Ele prega paz, iluminação e toda essa baboseira, mas é um canalha. Sem dúvida."
+  },
+  {
+   "i": 169,
+   "n": 331,
+   "som": "",
+   "en": "Oh, I can't begin to describe him. Morpheus leads us.\r\n He can do justice to your question.",
+   "pt": "Ah, nem sei como descrevê-lo. O Morpheus nos lidera. Ele pode responder melhor à sua pergunta."
+  },
+  {
+   "i": 170,
+   "n": 332,
+   "som": "",
+   "en": "Ah yes, the Master, he's the god these nuts worship. Personally, I\r\n don't think he's a god, just somebody into manipulating everyone.",
+   "pt": "Ah, sim, o Mestre, o deus que esses malucos adoram. Pessoalmente, não acho que seja um deus, só alguém que gosta de manipular todo mundo."
+  },
+  {
+   "i": 171,
+   "n": 333,
+   "som": "",
+   "en": "Nightkin? I don't know what you're talking about.",
+   "pt": "Nightkin? Não sei do que está falando."
+  },
+  {
+   "i": 172,
+   "n": 334,
+   "som": "",
+   "en": "They're the big, ugly enforcers of the Master\r\n and Morpheus.",
+   "pt": "São os capangas grandes e feios do Mestre e do Morpheus."
+  },
+  {
+   "i": 173,
+   "n": 335,
+   "som": "",
+   "en": "The what?",
+   "pt": "Os quê?"
+  },
+  {
+   "i": 174,
+   "n": 336,
+   "som": "",
+   "en": "What, you couldn't figure out that's the Master?",
+   "pt": "O quê, você não percebeu que é o Mestre?"
+  },
+  {
+   "i": 175,
+   "n": 337,
+   "som": "",
+   "en": "It's the big place at the north end of the church,\r\n where Morpheus does all his ceremonies. I've been there,\r\n it's wonderful!",
+   "pt": "É o lugar grande na ponta norte da igreja, onde o Morpheus faz todas as cerimônias. Eu já estive lá, é maravilhoso!"
+  },
+  {
+   "i": 176,
+   "n": 338,
+   "som": "",
+   "en": "It's at the north end of the church.\r\n I've watched Morpheus perform his little circus act there.",
+   "pt": "Fica na ponta norte da igreja. Já vi o Morpheus fazer o showzinho dele lá."
+  },
+  {
+   "i": 177,
+   "n": 339,
+   "som": "",
+   "en": "Oh, you cannot go there. That's where Morpheus contemplates.",
+   "pt": "Ah, você não pode ir lá. É onde o Morpheus medita."
+  },
+  {
+   "i": 178,
+   "n": 340,
+   "som": "",
+   "en": "That's where Morpheus and his cronies hang out.\r\n No one's allowed up there, though.",
+   "pt": "É onde o Morpheus e seus capangas ficam. Ninguém pode subir lá, porém."
+  },
+  {
+   "i": 179,
+   "n": 341,
+   "som": "",
+   "en": "They have proven themselves to the Church. The rest of us aspire to that.",
+   "pt": "Eles se provaram para a Igreja. O resto de nós aspira a isso."
+  },
+  {
+   "i": 180,
+   "n": 342,
+   "som": "",
+   "en": "Oh yeah, these are the guys who've survived torture and who\r\n knows what else. Totally brainwashed and will do\r\n anything they're told.",
+   "pt": "Ah, sim, esses são os que sobreviveram à tortura e sabe-se lá o que mais. Totalmente de cérebro lavado e fazem tudo o que mandam."
+  },
+  {
+   "i": 181,
+   "n": 343,
+   "som": "",
+   "en": "They are the high priests.",
+   "pt": "São os sumos sacerdotes."
+  },
+  {
+   "i": 182,
+   "n": 344,
+   "som": "",
+   "en": "Ah, those are the high priests. So far I think there's only 13, but I'm not really sure.",
+   "pt": "Ah, esses são os sumos sacerdotes. Até agora acho que só existem 13, mas não tenho certeza."
+  },
+  {
+   "i": 183,
+   "n": 345,
+   "som": "",
+   "en": "That's not important.",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 184,
+   "n": 346,
+   "som": "",
+   "en": "That's not important.",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 185,
+   "n": 347,
+   "som": "",
+   "en": "I'm sorry. I simply don't have time for this.",
+   "pt": "Sinto muito. Simplesmente não tenho tempo para isso."
+  },
+  {
+   "i": 186,
+   "n": 348,
+   "som": "",
+   "en": "We don't have time to talk about that! Just keep to business.",
+   "pt": "Não temos tempo para falar disso! Fique no assunto."
+  },
+  {
+   "i": 187,
+   "n": 349,
+   "som": "",
+   "en": "I'm not sure why you want to talk about that.",
+   "pt": "Não sei por que você quer falar disso."
+  },
+  {
+   "i": 188,
+   "n": 350,
+   "som": "",
+   "en": "Keep to the subject at hand, friend.",
+   "pt": "Fique no assunto em questão."
+  },
+  {
+   "i": 189,
+   "n": 1000,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 190,
+   "n": 1001,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 191,
+   "n": 1002,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 192,
+   "n": 1003,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 193,
+   "n": 1004,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 194,
+   "n": 1005,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 195,
+   "n": 1006,
+   "som": "",
+   "en": "Dark",
+   "pt": "Escuridão"
+  },
+  {
+   "i": 196,
+   "n": 1007,
+   "som": "",
+   "en": "Auditorium",
+   "pt": "Auditório"
+  },
+  {
+   "i": 197,
+   "n": 1008,
+   "som": "",
+   "en": "Sanctum",
+   "pt": "Santuário"
+  },
+  {
+   "i": 198,
+   "n": 1009,
+   "som": "",
+   "en": "Servitors",
+   "pt": "Servitors"
+  },
+  {
+   "i": 199,
+   "n": 1010,
+   "som": "",
+   "en": "Order",
+   "pt": "Ordem"
+  },
+  {
+   "i": 200,
+   "n": 1011,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 201,
+   "n": 1012,
+   "som": "",
+   "en": "God",
+   "pt": "Deus"
+  },
+  {
+   "i": 202,
+   "n": 1013,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 203,
+   "n": 1100,
+   "som": "laura74",
+   "en": "Oh, those are dreadful people. I'm not going to talk about them at all!",
+   "pt": "Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!"
+  },
+  {
+   "i": 204,
+   "n": 1101,
+   "som": "laura75",
+   "en": "Well, I don't know who you're talking about.",
+   "pt": "Bem, não sei de quem você está falando."
+  },
+  {
+   "i": 205,
+   "n": 1102,
+   "som": "laura76a",
+   "en": "The others are all so nice! It's wonderful here.  We belong, we do good work . . .",
+   "pt": "Os outros são tão simpáticos! É maravilhoso aqui. Pertencemos a este lugar, fazemos um bom trabalho..."
+  },
+  {
+   "i": 206,
+   "n": 1103,
+   "som": "laura78",
+   "en": "Oh, he's wonderful. He leads us. You should talk to him!",
+   "pt": "Ah, ele é maravilhoso. Ele nos lidera. Você deveria falar com ele!"
+  },
+  {
+   "i": 207,
+   "n": 1104,
+   "som": "laura79",
+   "en": "Oh, I can't begin to describe him. Morpheus leads us.\r\n He can do justice to your question.",
+   "pt": "Ah, nem sei como descrevê-lo. O Morpheus nos lidera. Ele pode responder melhor à sua pergunta."
+  },
+  {
+   "i": 208,
+   "n": 1105,
+   "som": "laura80",
+   "en": "Nightkin? I don't know what you're talking about.",
+   "pt": "Nightkin? Não sei do que está falando."
+  },
+  {
+   "i": 209,
+   "n": 1106,
+   "som": "laura81",
+   "en": "The what?",
+   "pt": "Os quê?"
+  },
+  {
+   "i": 210,
+   "n": 1107,
+   "som": "laura82",
+   "en": "It's the big place at the north end of the church,\r\n where Morpheus does all his ceremonies. I've been there, it's wonderful!",
+   "pt": "É o lugar grande na ponta norte da igreja, onde o Morpheus faz todas as cerimônias. Eu já estive lá, é maravilhoso!"
+  },
+  {
+   "i": 211,
+   "n": 1108,
+   "som": "laura83",
+   "en": "Oh, you cannot go there. That's where Morpheus contemplates.",
+   "pt": "Ah, você não pode ir lá. É onde o Morpheus medita."
+  },
+  {
+   "i": 212,
+   "n": 1109,
+   "som": "laura84",
+   "en": "They have proven themselves to the Church. The rest of us aspire to that.",
+   "pt": "Eles se provaram para a Igreja. O resto de nós aspira a isso."
+  },
+  {
+   "i": 213,
+   "n": 1110,
+   "som": "laura85",
+   "en": "They are the high priests.",
+   "pt": "São os sumos sacerdotes."
+  },
+  {
+   "i": 214,
+   "n": 1111,
+   "som": "laura74",
+   "en": "Oh, those are dreadful people. I'm not going to talk about them at all!",
+   "pt": "Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!"
+  },
+  {
+   "i": 215,
+   "n": 1112,
+   "som": "laura81",
+   "en": "The what?",
+   "pt": "Os quê?"
+  },
+  {
+   "i": 216,
+   "n": 1113,
+   "som": "laura80",
+   "en": "Nightkin? I don't know what you're talking about.",
+   "pt": "Nightkin? Não sei do que está falando."
+  }
+ ]
+}

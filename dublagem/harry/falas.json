@@ -1,0 +1,240 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/HARRY.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Harry_0",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Você não parecer necrótico. Por quê?"
+  },
+  {
+   "som": "Harry_0a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã?"
+  },
+  {
+   "som": "Harry_0b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quê?"
+  },
+  {
+   "som": "Harry_01",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ooooh... Isso ser elegante, né?"
+  },
+  {
+   "som": "Harry_02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não necrótico! Harry saber, Harry saber! Não enganar Harry!"
+  },
+  {
+   "som": "Harry_03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não necrótico. Ordem dizer não-necrótico não ficar aqui."
+  },
+  {
+   "som": "Harry_04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Tene mandar Harry vigiar lugar. Não deixar ninguém entrar. Normais principalmente não. Levar normal pro Tene. Ei..."
+  },
+  {
+   "som": "Harry_05",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh ho-ho, você descobrir logooo."
+  },
+  {
+   "som": "Harry_06",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é, tá. Ter bom...dia."
+  },
+  {
+   "som": "Harry_07",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Harry achar que agora bater na sua cabeça."
+  },
+  {
+   "som": "Harry_08",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Resmungando",
+   "texto": "Ooo...Harry confuso. Você não necrótico. Você não normal. Hmm, o que você ser?"
+  },
+  {
+   "som": "Harry_09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não! Harry saber que você não. Não gostar de você!"
+  },
+  {
+   "som": "Harry_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, tá. Harry pensar o que fazer."
+  },
+  {
+   "som": "Harry_11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não gostar de você. Machucar você agora. Ruim."
+  },
+  {
+   "som": "Harry_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ãh, olá, moça bonita. Você estar muito bonita."
+  },
+  {
+   "som": "Harry_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Harry ter que vigiar lugar. Ter que ficar bem aqui."
+  },
+  {
+   "som": "Harry_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, você normal! Ter que levar você pro Tene. Agora!"
+  },
+  {
+   "som": "Harry_15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ohhh...Ir embora rápido ou Harry ficar encrencado."
+  },
+  {
+   "som": "Harry_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tá. Ir agora. Ter que ficar de olho em humano. Não ter tempo para você."
+  },
+  {
+   "som": "Harry_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você ter para mim?"
+  },
+  {
+   "som": "Harry_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você machucar amigos do Harry! Eu...machucar...você!"
+  },
+  {
+   "som": "Harry_19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ohhh...Você de novo? O que querer agora?"
+  },
+  {
+   "som": "Harry_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã..Tá. Então circular."
+  },
+  {
+   "som": "Harry_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, você normal! Você vir com Harry!"
+  },
+  {
+   "som": "Harry_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm...Tá. Levar você pro Tene."
+  },
+  {
+   "som": "Harry_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmmm...sim. Você normal primário. O Tene ficar feliz. Levar embora, levar embora."
+  },
+  {
+   "som": "Harry_24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não precisar. Harry seguir ordem. Levar pro Tene."
+  },
+  {
+   "som": "Harry_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Harry não achar, mas você poder tentar. Soltar, pessoal."
+  },
+  {
+   "som": "Harry_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, Harry ouvir falar de você. Você quebrar os Tanques!"
+  },
+  {
+   "som": "Harry_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, eu deixar você ir. Tá? Você não mostrar cara aqui de novo? Por favor?"
+  },
+  {
+   "som": "Harry200",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não precisar contar nada para você!"
+  },
+  {
+   "som": "Harry201",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você matar o Larry!"
+  },
+  {
+   "som": "Harry202",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você matar o Gary!"
+  },
+  {
+   "som": "Harry203",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você matar meu irmão, Barry!"
+  },
+  {
+   "som": "Harry204",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você matar o Terry!"
+  },
+  {
+   "som": "Harry205",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você matar o Sally! Ele ter nome ruim mesmo. Mas não ser motivo para matar ele!"
+  },
+  {
+   "som": "Harry26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não incomodar. Deixar em paz!"
+  },
+  {
+   "som": "Harry207",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uhhh...Não saber."
+  },
+  {
+   "som": "Harry300",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não saber, mas achar que ele ser tipo chefe de gente."
+  },
+  {
+   "som": "Harry301",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "som": "Harry302",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Set ser frouxo. Ele achar que mandar no lugar, mas nós mandar."
+  },
+  {
+   "som": "Harry303",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê?"
+  },
+  {
+   "som": "Harry304",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmph! Fracotes."
+  },
+  {
+   "som": "Harry305",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "som": "Harry306",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "Toma, bobo. Você burro?"
+  },
+  {
+   "som": "Harry307",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A U-U-U-Uni, não saber."
+  },
+  {
+   "som": "Harry308",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Legal para os pequenos. Harry machucar uma vez e eles deixar melhor. Deixar perfeito de novo!"
+  }
+ ]
+}

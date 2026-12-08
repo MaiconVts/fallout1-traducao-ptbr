@@ -1,0 +1,130 @@
+{100}{}{Você vê a Keri.}
+{101}{}{Quem diabos é você? Se quer trabalho, vai ter que falar com o Demetre.}
+{102}{}{Eu disse pra falar com o meu pai se quer trabalho, não comigo.}
+{103}{}{Então aquele velho safado deu o aval pra você trabalhar com a gente, é? Bom, você deve ser uma durona daquelas. Estou impressionada, mas vamos ver como se sai. Saímos só duas vezes por mês, nos dias 3 e 17. Dá conta disso? Vamos a todos os pontos quentes da região: a Irmandade do Aço, Junktown, Necropolis e o Boneyard.}
+{104}{}{Então aquele velho safado deu o aval pra você trabalhar com a gente, é? Bom, você deve ter colhões de aço. Estou impressionada, mas vamos ver como se sai. Saímos só duas vezes por mês, nos dias 3 e 17. Dá conta disso? Vamos a todos os pontos quentes da região: a Irmandade do Aço, Junktown, Necropolis e o Boneyard.}
+{105}{}{E o pagamento?}
+{106}{}{Hã.}
+{107}{}{Nosso pagamento é o melhor: 600 Hub Scripts, e isso é por cada trecho... mas você não precisa fazer os dois. É uma viagem de caravana bem pesada, e é quase certo que você vai dar de cara com invasores... ou coisa pior. Não quero medrosos nas minhas caravanas, e é bom levar bastante munição.}
+{108}{}{ Saímos hoje. Tem interesse?}
+{109}{}{ Saímos }
+{110}{}{Vazio}
+{111}{}{Vazio}
+{112}{}{. Tem interesse?}
+{113}{}{Estamos todos saindo hoje.}
+{114}{}{Vamos sair }
+{115}{}{}
+{116}{}{}
+{117}{}{ Tem interesse?}
+{118}{}{Eu ainda arranjo um trabalho pra essa sua bunda patética, se tiver interesse.}
+{119}{}{Claro.}
+{120}{}{Não.}
+{121}{}{Acho que me interessei por você.}
+{122}{}{Talvez.}
+{123}{}{Ug.}
+{124}{}{Ha, achei que você tinha amarelado! Bom... se criar coragem, passe aqui que ainda posso arranjar um trabalho. Saímos nos dias 3 e 17; pode aparecer nesse dia, se quiser. Sempre dá pra usar mais gente armada.}
+{125}{}{Você adora fazer eu perder tempo, não é?}
+{126}{}{Tanto faz. Se bater a vontade de ação, volte aqui que eu coloco você na próxima caravana.}
+{127}{}{Ei! Eu sei que dá pra arranjar uns narcos bons por aqui, mas não posso contratar ninguém que não esteja sóbrio.}
+{128}{}{Eu disse pra largar os narcos, cara!}
+{129}{}{Eu disse pra largar os narcos, sua vaca!}
+{130}{}{Bem... odeio admitir, mas... eu já ouvi falar de você. Será que essa fama toda vale também na intimidade? Vamos ver... (Ela leva você até a esquina)}
+{131}{}{(No caminho de volta, ela passa algumas coisas para você.)}
+{132}{}{Bom, você aguenta MUITO tempo.}
+{133}{}{Bem, você É interessante e MUITO diferente da maioria das pessoas... mostre o que sabe fazer, durão. (Ela leva você até a esquina)}
+{134}{}{(No caminho de volta, ela passa algumas coisas para você.)}
+{135}{}{Bom, você aguenta MUITO tempo.}
+{136}{}{Ei, Pops, olha só, pegamos alguém roubando! O que tem a dizer em sua defesa, seu lixo?}
+{137}{}{Desculpe. Nunca mais vou fazer isso.}
+{138}{}{Me pega se for capaz...}
+{139}{}{Não curto silêncio! Vem me pegar!}
+{140}{}{(Acena que sim com a cabeça)}
+{141}{}{UGABUGA!!!}
+{142}{}{Ei, Pops, essa idiota não aprendeu a lição da primeira vez. Tentou me roubar de novo. Vamos encher ela de porrada.}
+{143}{}{Ei, Pops, esse idiota não aprendeu a lição da primeira vez. Tentou me roubar de novo. Vamos encher ele de porrada.}
+{144}{}{Bem... sei como é fácil ser tentado a roubar, mas... Droga, vou dar uma chance. Não apareça mais por aqui e eu não chamo a polícia. Agora some.}
+{145}{}{Ah, isso a gente garante, não é, Pops?}
+{146}{}{Vá pro inferno!}
+{147}{}{Acho que sim.}
+{148}{}{Você é carne morta.}
+{149}{}{Eu mandei sair!}
+{150}{}{Polícia!}
+{151}{}{Desculpe, não vamos mais fazer negócio com você.}
+{152}{}{Não tem trabalho aqui, vaza.}
+{153}{}{Não me tire do sério.}
+{154}{}{Idiota.}
+{155}{}{Intrigante, mas você não faz o meu tipo.}
+{156}{}{Ótimo. Como eu disse antes, pagamos 600 Hub Scripts. Qual rota você quer pegar?}
+{157}{}{Beleza. A próxima sai }
+{158}{}{. Volte nesse dia e eu coloco você numa caravana. Como sempre, paga 600 Hub Scripts.}
+{159}{}{Certo.}
+{160}{}{Desculpe, não posso esperar tanto.}
+{161}{}{Eu devia pendurar você pelas pálpebras! Por sua causa perdemos uma caravana inteira! Sai da minha frente! Vou levar o maior esporro por causa dessa.}
+{162}{}{Eu devia pendurar você pelas bolas! Por sua causa perdemos uma caravana inteira! Sai da minha frente! Vou levar o maior esporro por causa dessa.}
+{163}{}{Irmandade do Aço}
+{164}{}{Junktown}
+{165}{}{Necropolis}
+{166}{}{Boneyard}
+{167}{}{Deixa pra lá. Esqueci de fazer uma coisa.}
+{168}{}{Carregar armas! Vamos dar o fora deste muquifo!}
+{169}{}{Me avisa se rolar alguma coisa legal; o meu pai me prendeu aqui no galpão.}
+{170}{}{Ótimo! Os outros psicopatas já estão prontos. Saímos agora mesmo.}
+{171}{}{Beleza, só vai levar uns minutos pra reunir os psicopatas.}
+{172}{}{Irmandade do Aço, aí vamos nós! Bom... eu não vou com você, mas você entendeu.}
+{173}{}{Certo, agora some da minha frente. Aqueles fanáticos da Irmandade estão esperando você.}
+{174}{}{Espero que goste de montanhas! Você vai direto pra dentro delas. Vai ter muita ação por lá.}
+{175}{}{Tudo pronto, e você vai passar direto pelas montanhas! Vai ser demais!}
+{176}{}{Junktown é bem tranquila. Eu prefiro as rotas mais perigosas.}
+{177}{}{Dizem que tem um médico maluco lá; vale a pena conhecer. O nome dele é Doc Morbid.}
+{178}{}{Junktown é uma viagem curta, você deve voltar logo.}
+{179}{}{Cuidado com o traseiro, Necropolis não é um lugar muito amigável.}
+{180}{}{O Set é o líder da cidade. Pelo menos era da última vez que estive lá.}
+{181}{}{Aquela cidade é cheia de skags! Bom, é melhor eu colocar você na estrada.}
+{182}{}{LA é bem legal. Você vai gostar, mas não saia da caravana até ela chegar. Não é muito seguro, pelo menos para as caravanas.}
+{183}{}{Espero que você tenha a chance de ver. Tem também uma igreja legal poucos quilômetros ao sul. O povo de lá é doido, isso sim.}
+{184}{}{Me disseram que o Boneyard antes era um lugar chamado LA. Não sei o que as iniciais desse sujeito querem dizer, mas é um lugar bem legal.}
+{185}{}{Que diabos você quer?}
+{186}{}{Cala a boca e sai da minha frente, não estou de humor!}
+{187}{}{Quero outro trabalho.}
+{188}{}{Nada.}
+{189}{}{Zug.}
+{190}{}{Ug.}
+{191}{}{Ah, claro! Pra poder abandonar outra caravana? Você tem sorte de elas terem chegado inteiras.}
+{192}{}{Eu tenho sorte? Você é que tem sorte de eu não esmagar a sua cara!}
+{193}{}{Ei! Eu tinha lugares pra ir e... coisas pra fazer!}
+{194}{}{Ei! Você não disse que eu não podia sair! Não é como se estivessem no meio de um combate.}
+{195}{}{Fora daqui! Você me dá nojo! Foi por isso que largou a caravana? Aposto que estava sob efeito de narcos!}
+{196}{}{Ah, é? Então por que não vai pra lá agora mesmo! Você está fora da nossa lista pra sempre.}
+{197}{}{O quê? Você nunca trabalhou numa caravana? Não acredito que o meu pai contratou você! Some! Só contratamos gente experiente! É por isso que pagamos bem!}
+{198}{}{Você foi bem no último serviço. Está procurando outro?}
+{199}{}{Claro.}
+{200}{}{Não.}
+{201}{}{Talvez.}
+{202}{}{Ug.}
+{203}{}{Lug.}
+{204}{}{Tudo pronto? Saímos hoje.}
+{205}{}{Sim!}
+{206}{}{Não.}
+{207}{}{Hrurra?}
+{208}{}{Você chegou um dia antes. Volte amanhã se ainda quiser o trabalho. Se não quiser, nem apareça. Eu não ligo a mínima.}
+{209}{}{Ei, você chegou cedo. Eu só vou despachar o pessoal }
+{210}{}{dia 3}
+{211}{}{dia 17}
+{212}{}{. Volte nesse dia se ainda quiser o maldito trabalho. Eu não ligo se você aparecer ou não. Mas se ainda quiser, volte nesse dia.}
+{213}{}{Ainda não.}
+{214}{}{Pai, cala essa boca!}
+{215}{}{Ei, velho, estou com fome! Vou fazer uma pausa!}
+{216}{}{Odeio fazer a contabilidade.}
+{217}{}{em janeiro, }
+{218}{}{em fevereiro, }
+{219}{}{em março, }
+{220}{}{em abril, }
+{221}{}{em maio, }
+{222}{}{em junho, }
+{223}{}{em julho, }
+{224}{}{em agosto, }
+{225}{}{em setembro, }
+{226}{}{em outubro, }
+{227}{}{em novembro, }
+{228}{}{em dezembro, }
+{229}{}{Você ganha 3 pacotes de narcos.}

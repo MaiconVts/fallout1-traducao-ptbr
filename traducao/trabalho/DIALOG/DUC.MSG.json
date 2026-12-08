@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/DUC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wandering merchant of Asian descent.",
+   "pt": "Você vê um mercador itinerante de ascendência asiática."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Duc, the wandering merchant.",
+   "pt": "Você vê Duc, o mercador itinerante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Well hello, wanderer. My name's Duc, and I'm headed into Shady Sands\r\n to do some trading. Perhaps I can interest you in some goods?",
+   "pt": "Ora, olá, viajante. Meu nome é Duc, e estou indo a Shady Sands para negociar. Quem sabe posso interessar você em alguns produtos?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you have for sale?",
+   "pt": "O que você tem à venda?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Do you go to Shady Sands often?",
+   "pt": "Você vai muito a Shady Sands?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Erf!",
+   "pt": "Erf!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Let me show you.",
+   "pt": "Deixe-me mostrar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yes, Shady Sands is part of my normal trade route. You can travel\r\n there with us for safety if you like.",
+   "pt": "Sim, Shady Sands faz parte da minha rota comercial normal. Pode viajar para lá conosco, para maior segurança, se quiser."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sure, sounds good.",
+   "pt": "Claro, parece bom."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, sorry -- didn't realize you were that stupid.",
+   "pt": "Ah, desculpe... não sabia que o seu raciocínio era tão lento."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It should only take a day or so. Let's go!",
+   "pt": "Não deve levar mais que um dia. Vamos lá!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "ShadyW.map",
+   "pt": "ShadyW.map"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Not many people brave the wastes alone. Who are you?",
+   "pt": "Pouca gente enfrenta os Ermos sem companhia. Quem é você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu me chamo "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Erf!",
+   "pt": "Erf!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hello again! What can I do for you?",
+   "pt": "Olá de novo! O que posso fazer por você?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "May I join your group to Shady Sands?",
+   "pt": "Posso me juntar ao seu grupo até Shady Sands?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What do you have for sale?",
+   "pt": "O que você tem à venda?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Nothing, sorry.",
+   "pt": "Nada, desculpe."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What do you have for sale?",
+   "pt": "O que você tem à venda?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Erf!",
+   "pt": "Erf!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You should be careful if you're traveling alone.\r\n Some people went missing from Shady Sands recently.",
+   "pt": "Tome cuidado se estiver viajando sem companhia. Algumas pessoas desapareceram de Shady Sands recentemente."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Hey, I heard about how you saved that woman from\r\n Shady Sands. Good work.",
+   "pt": "Ei, soube que você salvou aquela mulher de Shady Sands. Bom trabalho."
+  }
+ ]
+}

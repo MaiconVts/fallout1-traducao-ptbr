@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/GUARDEMO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A Junktown guard.",
+   "pt": "Um guarda de Junktown."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This is Junktown. Nice place to live, as long\r\n as you stay on our good side",
+   "pt": "Aqui é Junktown. Ótimo lugar para morar, desde que\r\n você fique do nosso lado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Watch out for Gizmo and his cronies.",
+   "pt": "Cuidado com o Gizmo e os capangas dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I like my boss.",
+   "pt": "Eu gosto do meu chefe."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You'd better put that away. Junktown is a friendly place,\r\n friend, and we want to keep it that way.",
+   "pt": "É melhor guardar isso. Junktown é um lugar tranquilo,\n e queremos que continue assim."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Put what away?",
+   "pt": "Guardar o quê?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Don't tell me what to do, loser boy.",
+   "pt": "Não me diga o que fazer, zé-ninguém."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sounds fair. By the way, what is the local law regarding weapons?",
+   "pt": "Justo. A propósito, qual é a lei local sobre armas?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uh oh.",
+   "pt": "Ih."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Your weapon, idiot. Killian won't take your arms away, but you'd\r\n better damn well keep them in your holster.",
+   "pt": "Sua arma, idiota. O Killian não vai tirar suas armas, mas é bom\r\n mantê-las no coldre."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, sorry.",
+   "pt": "Ah, desculpe."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "No way! I'm not putting down my shooters for nobody!",
+   "pt": "Nem pensar! Não vou largar minhas armas por ninguém!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You'd better behave, since it's the law, and I enforce the law.\r\n Put your weapon away, don't draw it unless in self-defense, and\r\n you won't have a problem with us guards.",
+   "pt": "É melhor se comportar, porque é a lei, e eu faço a lei valer.\r\n Guarde a arma, não saque a não ser em legítima defesa, e\r\n você não terá problemas com os guardas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Disobey the law, and we will return you to the lawless\r\n wasteland - dead or alive.",
+   "pt": "Desobedeça à lei, e nós devolvemos você aos Ermos sem lei\r\n - morto ou vivo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure, since you put it that way.",
+   "pt": "Claro, já que você coloca assim."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Bite your laws!",
+   "pt": "Dane-se a sua lei!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, uh, fine with me. But you'd better be careful.",
+   "pt": "Bem, é... tudo bem por mim. Mas é bom tomar cuidado."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Fine, then. Heh.",
+   "pt": "Tudo bem, então. Hehe."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Good you asked. No weapons can be drawn except in self-defense. If\r\n you start a fight, it's your fault. Other than that, it's your right\r\n to go around armed. Just don't pull a knife or gun without just\r\n cause. Have a good day.",
+   "pt": "Boa pergunta. Nenhuma arma pode ser sacada, exceto em legítima defesa.\r\n Se você começar uma briga, a culpa é sua. Fora isso, você tem o direito\r\n de andar armado. Só não puxe faca nem arma sem um bom\r\n motivo. Tenha um bom dia."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks - you, too.",
+   "pt": "Valeu, igualmente."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hey you, no weapons! And I don't care if your momma dropped you on\r\n your head as a kid. No weapons.",
+   "pt": "Ei, você, nada de armas! E não me importa se sua mãe te deixou cair\r\n de cabeça quando era criança. Nada de armas."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Dorf!",
+   "pt": "Idiota!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You earn 150 experience points for killing the guard.",
+   "pt": "Você ganha 150 pontos de experiência por matar o guarda."
+  }
+ ]
+}

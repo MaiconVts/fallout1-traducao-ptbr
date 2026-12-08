@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/WIFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You look distraught. Are you in need of assistance?",
+   "pt": "Algo parece incomodar você. Precisa de ajuda?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Urrr.",
+   "pt": "Urrr."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "My husband Razlo can help you . . . ask him.",
+   "pt": "Meu marido Razlo pode ajudar você... pergunte a ele."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm sorry but I don't understand you.",
+   "pt": "Sinto muito, mas não entendo você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You will have to come back in the morning. Please let us\r\n sleep in peace.",
+   "pt": "Você vai ter que voltar de manhã. Por favor, deixe-nos dormir em paz."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No, I am not in need of healing.",
+   "pt": "Não, não preciso de cura."
+  }
+ ]
+}

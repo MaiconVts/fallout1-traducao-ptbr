@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/GUNLOCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is a REALLY good lock.",
+   "pt": "Esta é uma fechadura MUITO boa."
+  }
+ ]
+}

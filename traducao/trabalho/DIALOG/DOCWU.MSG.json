@@ -1,0 +1,593 @@
+{
+ "arquivo": "DIALOG/DOCWU.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Shithead! You get hurt again, you stupid bastard!",
+   "pt": "Cabeça de merda! Você se machucou de novo, seu bastardo idiota!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Shithead! You get hurt again, you stupid bitch!",
+   "pt": "Cabeça de merda! Você se machucou de novo, sua vadia idiota!"
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "? Asshole! Don't you listen to the messages of peace!",
+   "pt": "? Babaca! Você não escuta as mensagens de paz?"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Hey, I was just trying to help the cause!",
+   "pt": "Ei, eu só estava tentando ajudar a Causa!"
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "I want to ask a few questions.",
+   "pt": "Quero fazer algumas perguntas."
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Just fix me up, okay, doc?",
+   "pt": "Só me remende, tá, doc?"
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "Your bedside manner sucks.",
+   "pt": "O seu jeito de tratar os pacientes é uma droga."
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "Doc, I need a drink, bad! Got any rubbing alcohol?",
+   "pt": "Doc, preciso beber, e muito! Tem álcool de uso externo aí?"
+  },
+  {
+   "i": 10,
+   "n": 111,
+   "som": "",
+   "en": "You keep it up, and you'll need a doctor.",
+   "pt": "Continue assim e você é quem vai precisar de um médico."
+  },
+  {
+   "i": 11,
+   "n": 112,
+   "som": "",
+   "en": "Ow! Oooo! Hnnh!",
+   "pt": "Ai! Ooooh! Hnnh!"
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "What do you want?! Will you assholes never learn? I'm tired of using my\r\n talents on losers. Shoot straight next time! Don't let them shoot you.",
+   "pt": "O que você quer?! Vocês, babacas, nunca aprendem? Estou cansado de gastar o meu talento com perdedores. Atire direito da próxima vez! Não deixe que atirem em você."
+  },
+  {
+   "i": 13,
+   "n": 114,
+   "som": "",
+   "en": "I was outnumbered!",
+   "pt": "Eu estava em desvantagem numérica!"
+  },
+  {
+   "i": 14,
+   "n": 115,
+   "som": "",
+   "en": "What are you, a doctor of assholes?",
+   "pt": "O que você é, médico de babacas?"
+  },
+  {
+   "i": 15,
+   "n": 116,
+   "som": "",
+   "en": "Maybe I'll use you for target practice.",
+   "pt": "Talvez eu use você como alvo de tiro."
+  },
+  {
+   "i": 16,
+   "n": 117,
+   "som": "",
+   "en": "Incompetent son of a bitch! You need healing AGAIN! I hope they\r\n kill you next time!",
+   "pt": "Incompetente de merda! Você precisa de cura DE NOVO! Espero que matem você da próxima vez!"
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "Thanks for the moral support, doc.",
+   "pt": "Valeu pelo apoio moral, doc."
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "I hope they get you, too . . .",
+   "pt": "Espero que peguem você também..."
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "If they do, you'll go down first.",
+   "pt": "Se pegarem, você cai primeiro."
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "What is your problem, asshole? Maybe I\r\n put you to sleep, shithead!",
+   "pt": "Qual é o seu problema, babaca? Talvez eu ponha você para dormir, cabeça de merda!"
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Do you put a lot of people to sleep, doc?",
+   "pt": "Você põe muita gente para dormir, doc?"
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "You'd better not try it.",
+   "pt": "Melhor não tentar."
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "I snooze, you lose, asshole!",
+   "pt": "Eu durmo, você perde, babaca!"
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "The Cause is not helped by morons! Why are you bothering me?\r\n I'm a very busy doctor, asshole! You need me or not?",
+   "pt": "A Causa não se ajuda com idiotas! Por que você está me incomodando? Sou um médico muito ocupado, babaca! Você precisa de mim ou não?"
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "What's keeping you busy?",
+   "pt": "O que deixa você tão ocupado?"
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "Sure, doc.",
+   "pt": "Claro, doc."
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "What's your diagnosis, doc?",
+   "pt": "Qual é o seu diagnóstico, doc?"
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "I am not a library! You go outside for answers! Get out now!",
+   "pt": "Eu não sou biblioteca! Procure respostas lá fora! Fora daqui, agora!"
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "Fine! It's always patch you up! Fix you up! Asshole!",
+   "pt": "Tudo bem! É sempre remendar! Consertar! Babaca!"
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "I hear they say very bad things about you . . .",
+   "pt": "Ouvi dizer que falam muito mal de você..."
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "The enemies of the Master will stop at nothing to discredit the Faithful.",
+   "pt": "Os inimigos do Mestre não medem esforços para desacreditar os Fiéis."
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "You swore an oath, doctor. Do your job.",
+   "pt": "Você fez um juramento, doc. Faça o seu trabalho."
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "Forget it. I can't trust you.",
+   "pt": "Esqueça. Não posso confiar em você."
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Heal me or die, doctor!",
+   "pt": "Me cure ou morra, doc!"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "This should do it . . .",
+   "pt": "Isto deve resolver..."
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Owww!!",
+   "pt": "Owww!!"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "Ha ha ha!",
+   "pt": "Ha ha ha!"
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "You screamed like a woman! Ha ha ha!",
+   "pt": "Você gritou como uma mulher! Ha ha ha!"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Bitch shouldn't play in a man's world! Ha ha ha!",
+   "pt": "Vadia não devia brincar no mundo dos homens! Ha ha ha!"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "Go to hell! You wanna get fixed or you just wanna be an asshole?",
+   "pt": "Vá pro inferno! Quer um conserto ou só quer ser babaca?"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "You loser! Why don't you just crawl out into the Glow and lick\r\n puddles? Stupid drunken craving asshole!",
+   "pt": "Perdedor! Por que não rasteja até o Glow e lambe as poças? Babaca bebum, sempre na fissura!"
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "And maybe you need a doctor one day and the doctor won't be there.\r\n Psycho asshole! You wanna get fixed? Maybe I do something about shit in\r\n your brains, too!",
+   "pt": "E talvez um dia você precise de um médico e ele não esteja lá. Babaca psicopata! Quer ser consertado? Talvez eu dê um jeito na merda que você tem na cabeça também!"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "Fine -- do it and shut up!",
+   "pt": "Tudo bem -- faça isso e cale a boca!"
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "Go to Hell.",
+   "pt": "Vá pro inferno."
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Shut up and gimme a diagnosis.",
+   "pt": "Cale a boca e me dê um diagnóstico."
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "You stupid jackass! You're too stupid to feel pain. You remind\r\n me of a lower lifeform!",
+   "pt": "Idiota! Falta cérebro até para sentir dor. Você me lembra uma forma de vida inferior!"
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "I hear you as crazy as you are stupid!",
+   "pt": "Ouvi dizer que você é tão louco quanto é burro!"
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "Ha ha! You really are stupid! I just gave you a lethal poison! Ha ha ha!",
+   "pt": "Ha ha! Que burrice a sua! Acabei de dar um veneno letal a você! Ha ha ha!"
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "This will hurt a lot!",
+   "pt": "Isto vai doer muito!"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Aaaaagh!",
+   "pt": "Aaaaagh!"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "You screamed like a castrated pig! Ha ha ha!",
+   "pt": "Você gritou como um porco castrado! Ha ha ha!"
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "You are an idiot! Quality, not quantity! You think the Nightkin\r\n care when they're outnumbered? Go cry to your mother, you little baby!\r\n Now, do you want to get better or not?",
+   "pt": "Você é idiota! Qualidade, não quantidade! Acha que os Nightkin se importam quando estão em desvantagem? Vá chorar no colo da mamãe, bebezinho! Agora, quer melhorar ou não?"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "Be quiet or I'll take out your vocal cords! Debark you like dog!\r\n Ha ha ha! Now you wanna get well or not?",
+   "pt": "Cale a boca ou eu arranco as suas cordas vocais! Tiro o seu latido, como se faz com cachorro! Ha ha ha! Agora quer melhorar ou não?"
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "I'm a doctor, not a cheerleader! You need healing or not?",
+   "pt": "Sou médico, não líder de torcida! Precisa de cura ou não?"
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "I'm shaking, asshole! Now, you wanna get well or not?",
+   "pt": "Estou tremendo, babaca! Agora, quer melhorar ou não?"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "Do it. Just don't screw with me!",
+   "pt": "Faça. Só não me enrole!"
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Damn straight I do. There's gotta be a real doctor around this place.",
+   "pt": "Com certeza. Tem que haver um médico de verdade por aqui."
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Just take a look and see what's busted first.",
+   "pt": "Dê uma olhada primeiro e veja o que está quebrado."
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Nightkin prefer to do that. I give them chems sometimes. Nobody pays\r\n attention to Doctor Wu. They're all assholes! Now, you wanna get fixed up?",
+   "pt": "Os Nightkin preferem assim. Às vezes eu dou narcos a eles. Ninguém dá atenção ao Doutor Wu. São todos uns babacas! Agora, quer um conserto?"
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Patch it, doc!",
+   "pt": "Remende, doc!"
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "If the Nightkin don't trust you, neither do I. I'm outta here.",
+   "pt": "Se os Nightkin não confiam em você, eu também não. Estou fora."
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Idiot! Cathedral very busy! Unity keeps Doctor Wu very busy! Now, you\r\n wanna get fixed up?",
+   "pt": "Idiota! Catedral muito ocupada! Unidade deixa Doutor Wu muito ocupado! Agora, quer um conserto?"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "Now comes the fun part!",
+   "pt": "Agora vem a parte divertida!"
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "This should do it . . .",
+   "pt": "Isto deve resolver..."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "What a dork! I've heard more many screams from children! Ha ha ha!",
+   "pt": "Que otário! Já ouvi mais gritos de criança! Ha ha ha!"
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "I made the bitch scream! Ha ha ha!",
+   "pt": "Fiz a vadia gritar! Ha ha ha!"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Asshole! Shithead! I'm very busy, and you have to bother me!\r\n Screw you! Get out of here, you puke! Now!",
+   "pt": "Babaca! Cabeça de merda! Estou muito ocupado e você tem de me incomodar! Vá se foder! Fora daqui, seu vômito! Agora!"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "You are healthy as a brahmin, but not as bright! Get out of here,\r\n you hypochondriac asshole!",
+   "pt": "Você tem a saúde de um Brahmin, mas não a mesma esperteza! Fora daqui, babaca! Você não tem nada!"
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "You have taken some wounds. I can fix that, dickhead, if you stay\r\n very still!",
+   "pt": "Você levou uns ferimentos. Eu posso consertar isso, imbecil, se você não se mexer!"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "You treat your body like shit. You must be a real idiot. I\r\n could put you out of your misery, or I could fix you up.",
+   "pt": "Você trata o seu corpo como lixo. Deve ser mesmo idiota. Eu poderia acabar com o seu sofrimento, ou poderia consertar você."
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "Fine. But I hope I perform an autopsy on you by the end of the day!",
+   "pt": "Tudo bem. Mas espero fazer uma autópsia em você até o fim do dia!"
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Ow! You little . . .",
+   "pt": "Ai! Mas que..."
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Now get out of here, and don't come back!",
+   "pt": "Agora saia daqui e não volte!"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Fine, I heal you!",
+   "pt": "Tudo bem, eu curo você!"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "That should fix you real good!",
+   "pt": "Isso deve deixar você novinho em folha!"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Then leave, asshole! I'll be laughing at your corpse real soon.",
+   "pt": "Então saia, babaca! Logo estarei rindo do seu cadáver."
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "You little asshole! Who do you think you are to bother Dr. Wu?\r\n Stupid shithead!",
+   "pt": "Babaca! Quem você pensa que é para incomodar o Dr. Wu? Cabeça de merda idiota!"
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "You have taken some wounds. I can fix that, dickhead, if you stay\r\n very still!",
+   "pt": "Você levou uns ferimentos. Eu posso consertar isso, imbecil, se você não se mexer!"
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Five broken bones at least, and you've lost lots of blood.\r\n Being an idiot is hazardous to your health! You want to get fixed?",
+   "pt": "Cinco ossos quebrados, no mínimo, e você perdeu muito sangue. Ser idiota é prejudicial à saúde! Quer um conserto?"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Depends on the definition of \"fix.\" You can treat me, doc.",
+   "pt": "Depende da definição de \"consertar\". Pode me tratar, doc."
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu ir."
+  }
+ ]
+}

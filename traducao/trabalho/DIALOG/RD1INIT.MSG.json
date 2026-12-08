@@ -1,0 +1,236 @@
+{
+ "arquivo": "DIALOG/RD1INIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jerry, a young Initiate.",
+   "pt": "Você vê Jerry, um jovem Iniciante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Knight Initiate.",
+   "pt": "Você vê um Cavaleiro Iniciante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a Scribe Initiate.",
+   "pt": "Você vê um Escriba Iniciante."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi there! You must be Brother ",
+   "pt": "Oi! Você deve ser o Irmão "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": ", the new initiate from the outside. My name's Jerry, I'm your\r\n new roommate. I'm an initiate too! I've been studying so hard. Are you\r\n an Initiate Knight or Scribe?",
+   "pt": ", o novo iniciante que veio de fora. Meu nome é Jerry, sou o seu novo colega de quarto. Também sou iniciante! Tenho estudado tanto. Você é Cavaleiro ou Escriba Iniciante?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I haven't decided.",
+   "pt": "Ainda não decidi."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Knight.",
+   "pt": "Cavaleiro."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Scribe.",
+   "pt": "Escriba."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uk.",
+   "pt": "Uk."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yea, being a Knight would be great, they see lots of action and\r\n get to build all the stuff. I haven't decided yet, but I'm leaning\r\n towards a Knight myself. Am I boring you? Some people say I talk a lot\r\n but I just don't think they understand. I just have a lot to say.",
+   "pt": "É, ser Cavaleiro seria ótimo, eles veem muita ação e constroem as coisas todas. Eu ainda não decidi, mas estou me inclinando para Cavaleiro. Estou te entediando? Tem gente que diz que eu falo demais, mas acho que não entendem. Eu só tenho muito a dizer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No, not at all.",
+   "pt": "Não, de jeito nenhum."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've got to go. Nice meeting you.",
+   "pt": "Preciso ir. Prazer em conhecer você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yea, Scribes have such a creative position. It would be great\r\n to think up new weapons, modify old ones, and keep records of every \r\n detail of every item in the Brotherhood. Am I boring you? Some people\r\n say I talk a lot but I just don't think they understand. I just have\r\n a lot to say.",
+   "pt": "É, os Escribas têm uma função tão criativa. Seria ótimo bolar armas novas, modificar as antigas e registrar cada detalhe de cada item da Irmandade. Estou te entediando? Tem gente que diz que eu falo demais, mas acho que não entendem. Eu só tenho muito a dizer."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yea, I'm still trying to decide. It's so tough, they're both\r\n really exciting. By the way, if you want the top bunk just let me\r\n know, I don't mind.",
+   "pt": "É, ainda estou tentando decidir. É tão difícil, os dois são muito empolgantes. Aliás, se você quiser a cama de cima, é só avisar, eu não me importo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Are you all right? Maybe you need to see the doctor or maybe\r\n you just need some sleep. Well I better get back to studying.  Bye.",
+   "pt": "Você está bem? Talvez precise ver a médica, ou talvez só precise dormir. Bom, é melhor eu voltar a estudar. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh, by the way, I'm glad you'll be my new roommate. My last\r\n one always wore ear plugs, I don't know why. Anyhow, feel free to\r\n leave anything you like here, I don't take up much space. Do you want\r\n the top bunk? I'll change if you want... you don't snore do you? Oh,\r\n it doesn't matter. See ya.",
+   "pt": "Ah, aliás, que bom que você vai ser o meu novo colega de quarto. O último sempre usava tampões de ouvido, não sei por quê. Enfim, fique à vontade para deixar o que quiser aqui, eu não ocupo muito espaço. Quer a cama de cima? Eu troco se você quiser... você não ronca, né? Ah, não importa. Até mais."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yea, that's what I thought. Well, I'm glad you'll be my new\r\n roommate. My last one always wore earplugs, I don't know why. Anyhow,\r\n feel free to leave anything you like here, I don't take up much space.\r\n Do you want the top bunk? I'll change if you want... you don't snore\r\n do you? Oh, it doesn't matter. See ya.",
+   "pt": "É, foi o que pensei. Bom, que bom que você vai ser o meu novo colega de quarto. O último sempre usava tampões de ouvido, não sei por quê. Enfim, fique à vontade para deixar o que quiser aqui, eu não ocupo muito espaço. Quer a cama de cima? Eu troco se você quiser... você não ronca, né? Ah, não importa. Até mais."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Just let me know if I'm snoring.",
+   "pt": "É só me avisar se eu estiver roncando."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thomas says I talk to much.",
+   "pt": "O Thomas diz que eu falo demais."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Talus says I'd be a good Knight if I didn't talk so much.",
+   "pt": "O Talus diz que eu seria um bom Cavaleiro se não falasse tanto."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Nice to see you again, roommate!",
+   "pt": "Que bom ver você de novo, colega de quarto!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I didn't sleep well last night.",
+   "pt": "Não dormi bem na noite passada."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hi again.",
+   "pt": "Oi de novo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I get to go on a patrol tomorrow.",
+   "pt": "Amanhã vou fazer uma patrulha."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'll be a Senior Initiate in a few years.",
+   "pt": "Daqui a alguns anos serei Iniciante Sênior."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "This isn't your room, please leave.",
+   "pt": "Este não é o seu quarto, por favor, saia."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I think you're in Jerry's room.",
+   "pt": "Acho que você está no quarto do Jerry."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Good luck, you get to room with Jerry the mouth.",
+   "pt": "Boa sorte, você vai dividir o quarto com o Jerry Matraca."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What are you doin in here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Are you an Initiate too?",
+   "pt": "Você também é Iniciante?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Visiting?",
+   "pt": "De visita?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Your room is the first one of the left as you come in.",
+   "pt": "O seu quarto é o primeiro à esquerda quando se entra."
+  }
+ ]
+}

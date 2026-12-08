@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/FLSUPMUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Lou of the Nightkin.",
+   "pt": "Você vê Lou, dos Nightkin."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Sue of the Nightkin.",
+   "pt": "Você vê Sue, dos Nightkin."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Drew of the Nightkin.",
+   "pt": "Você vê Drew, dos Nightkin."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Kurt of the Nightkin.",
+   "pt": "Você vê Kurt, dos Nightkin."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Bert of the Nightkin.",
+   "pt": "Você vê Bert, dos Nightkin."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Tyche of the Nightkin.",
+   "pt": "Você vê Tyche, dos Nightkin."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Mike of the Nightkin.",
+   "pt": "Você vê Mike, dos Nightkin."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Char of the Nightkin.",
+   "pt": "Você vê Char, dos Nightkin."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Reine of the Nightkin.",
+   "pt": "Você vê Reine, dos Nightkin."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Daggarth of the Nightkin.",
+   "pt": "Você vê Daggarth, dos Nightkin."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Me was told to take you to do something. Something about Normies.\r\n Me no remember what.",
+   "pt": "Eu mandado levar você fazer coisa. Coisa de Normais. Eu não lembrar o quê."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Me think Normies is stupid.",
+   "pt": "Eu achar Normais burros."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "All Normies should die!",
+   "pt": "Todos Normais deve morrer!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Uthern a smart one. Uh huh.",
+   "pt": "Uthern ser esperto. Uhum."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Boss say Normies are nothings.",
+   "pt": "Chefe dizer Normais ser nada."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Don't know why boss want these books.",
+   "pt": "Eu não saber por que chefe querer livros."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Me glad those stupid Normies ain't around. They ugly.",
+   "pt": "Eu feliz Normais burros não estar aqui. Eles feios."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Me is better than you! Me is better than you!",
+   "pt": "Eu ser melhor que você! Eu ser melhor que você!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Me squish you now!",
+   "pt": "Eu esmagar você agora!"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/DUGAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Dugan, craver of Nuka-Cola.",
+   "pt": "Você vê Dugan, viciado em Nuka-Cola."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a very tall thin man with glasses.\r\n He has a bottle of Nuka-Cola clutched in his hand.",
+   "pt": "Você vê um homem muito alto e magro, de óculos. Ele segura firme uma garrafa de Nuka-Cola."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm just looking around, thanks.",
+   "pt": "Só estou dando uma olhada, valeu."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you do around here?",
+   "pt": "O que você faz por aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What's with the Nuka-Cola?",
+   "pt": "Qual é a da Nuka-Cola?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Whose in charge around here?",
+   "pt": "Quem manda por aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ah, never mind.",
+   "pt": "Ah, deixa pra lá."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Dah, Cola, good?",
+   "pt": "Dah, Cola, bom?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, then stop wasting my time.",
+   "pt": "Bem, então pare de perder o meu tempo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I pontificate on life a lot, and help the Blades understand\r\n the true meaning of Nuka-Cola.",
+   "pt": "Eu filosofo bastante sobre a vida e ajudo os Blades a entenderem o verdadeiro significado da Nuka-Cola."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What's so good about Nuka-Cola?",
+   "pt": "O que tem de tão bom na Nuka-Cola?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Is that all? That doesn't seem to help anyone that much.",
+   "pt": "Só isso? Não parece ajudar tanta gente assim."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "How much of that stuff do you drink?",
+   "pt": "Quanto dessa coisa você bebe?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Ah, ok.  I'll be seeing you.",
+   "pt": "Ah, tá. A gente se vê."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It is the stuff of life . . . Well actually, if I don't drink it on\r\n an hourly basis I get a splitting headache.",
+   "pt": "É a essência da vida... Bem, na verdade, se eu não beber de hora em hora, fico com uma dor de cabeça de rachar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "So? [Dugan raises his eyebrows at you.]",
+   "pt": "E então? [Dugan ergue as sobrancelhas para você.]"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "About 5 litres a day.",
+   "pt": "Uns 5 litros por dia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Razor's the woman you'll want to talk to.",
+   "pt": "A Razor é a mulher com quem você deve falar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I am the dumbest person I've ever met - well, besides you. Get out of here!",
+   "pt": "Eu sou a pessoa mais burra que já conheci - bem, fora você. Saia daqui!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I need another Nuka-Cola!",
+   "pt": "Preciso de outra Nuka-Cola!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Where'd my hair go!",
+   "pt": "Cadê o meu cabelo?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Carbonated Water, Caramel Color, Aspartame, Phosphoric Acid,\r\n Potassium Benzoate (To Protect Taste), Natural Flavors, Citric Acid, Caffeine",
+   "pt": "Água Carbonatada, Corante Caramelo, Aspartame, Ácido Fosfórico, Benzoato de Potássio (Para Proteger o Sabor), Aromas Naturais, Ácido Cítrico, Cafeína"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Too bad we ran out of Diet.",
+   "pt": "Pena que acabou a Diet."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Where'd those short women go?",
+   "pt": "Para onde foram aquelas mulheres baixinhas?"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "arquivo": "DIALOG/GRETCH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a rotund midget.",
+   "pt": "Você vê um anão rechonchudo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Gretch, Doc Morbid's assistant.",
+   "pt": "Você vê Gretch, assistente do Doc Morbid."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What you down here for?",
+   "pt": "Você aqui pra quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Urgh?",
+   "pt": "Urgh?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Your boss sent me down.",
+   "pt": "O seu chefe mandou eu descer."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Don't talk to me like that, cretin.",
+   "pt": "Não fale assim comigo, cretino."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "To see how you're doing.",
+   "pt": "Pra ver como você está indo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing. Goodbye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I know you . . . right?",
+   "pt": "Eu conhecer você... certo?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Um . . . okay.",
+   "pt": "Hum... tá."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Okay? Does that mean that you're almost done?",
+   "pt": "Tá? Isso quer dizer que você está quase terminando?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You're a little slow, aren't you?",
+   "pt": "Você é meio lento, não é?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yes, yes, almost done.",
+   "pt": "Sim, sim, quase pronto."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "With what?",
+   "pt": "Com o quê?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It's about time.",
+   "pt": "Já era hora."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Great. I'll see you later.",
+   "pt": "Ótimo. A gente se vê depois."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Body parts almost ready to go to Hub.",
+   "pt": "Partes de corpo quase pronto pra ir pro Hub."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "For what?",
+   "pt": "Pra quê?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Of course. That's why I'm here.",
+   "pt": "Claro. É por isso que estou aqui."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I don't think I want to hear about this.",
+   "pt": "Acho que não quero ouvir sobre isso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Iguana man Bob send you . . . he happy, lots of good meat . . .",
+   "pt": "Homem da iguana, Bob, mandar você... ele feliz, muita carne boa..."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "He's selling human body parts for people to eat?",
+   "pt": "Ele vende partes de corpo humano pra comer?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You sick little scab, I'm gonna cut you up and sell you as meat!",
+   "pt": "Seu verme doentio, vou picar você e vender como carne!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Of course . . . I'll be back in a minute.",
+   "pt": "Claro... volto já."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "For Bob to sell . . . to eat . . . why you ask what we use for?",
+   "pt": "Pro Bob vender... pra comer... por que você perguntar pra que a gente usar?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No reason. Goodbye.",
+   "pt": "Sem motivo. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I wasn't sure this was where Bob got his human meat from.",
+   "pt": "Eu não tinha certeza de que era daqui que o Bob tirava a carne humana."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Sometimes I have a little trouble thinking.",
+   "pt": "Às vezes tenho um pouco de dificuldade pra pensar."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Me have trouble thinking, too . . . what we talk about?",
+   "pt": "Eu também ter dificuldade pra pensar... a gente falar de quê?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I don't remember. Goodbye.",
+   "pt": "Não lembro. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You were telling me what you're doing.",
+   "pt": "Você estava me contando o que está fazendo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "We were talking about how stupid you are.",
+   "pt": "Estávamos falando de como você é burro."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Dunna.",
+   "pt": "Dunna."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I don't talk to you any more.",
+   "pt": "Eu não falar mais com você."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Yes . . . Doc Morbid has best human bodies around. None better.",
+   "pt": "Sim... Doc Morbid ter melhores corpos humanos de todos. Nenhum melhor."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Uh . . . I'll be back to pick up the . . . bodies . . . in a little\r\n while. Goodbye.",
+   "pt": "Hã... volto pra buscar os... corpos... daqui a pouco. Tchau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I go back to work now.",
+   "pt": "Eu voltar a trabalhar agora."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Don't be messing with the Doctor's stuff!",
+   "pt": "Não mexer nas coisas do Doc!"
+  }
+ ]
+}

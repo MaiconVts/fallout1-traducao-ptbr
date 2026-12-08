@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/NH2OCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a water processing control computer. It has\r\n malfunctioned due to the removal of a critical piece\r\n of hardware.",
+   "pt": "Você vê um computador de controle de processamento de água. Ele pifou pela retirada de uma peça de hardware fundamental."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Your search the water processing control computer is successful.\r\n You find the water chip without a problem.",
+   "pt": "A sua busca no computador de controle de processamento de água dá resultado. Você encontra o chip de água sem problemas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You search the water computer. It takes a while but you\r\n eventually discover the water chip.",
+   "pt": "Você revista o computador de água. Leva um tempo, mas por fim você descobre o chip de água."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The computer cannot be repaired without a functional water\r\n chip.",
+   "pt": "O computador não pode ser consertado sem um chip de água funcionando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You easily remove the water chip from the computer. You hear\r\n the flow of water to the city stop.",
+   "pt": "Você retira o chip de água do computador com facilidade. Você ouve o fluxo de água para a cidade parar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You struggle with the computer for a while, but you cannot\r\n remove the chip. After a moment, you realize you forgot to remove\r\n the locking bolts.",
+   "pt": "Você luta com o computador por um tempo, mas não consegue retirar o chip. Depois de um momento, percebe que esqueceu de retirar os parafusos de trava."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You did not remove the chip. Perhaps you should try again,\r\n this time a little more carefully.",
+   "pt": "Você não retirou o chip. Talvez deva tentar de novo, desta vez com um pouco mais de cuidado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You are too far away to carefully examine the water computer.",
+   "pt": "Você está longe demais para examinar com cuidado o computador de água."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You fail to repair the computer.",
+   "pt": "Você não consegue consertar o computador."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You learn nothing special about the water computer.",
+   "pt": "Você não descobre nada de especial sobre o computador de água."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You reinstall the water chip into the computer. The computer\r\n reboots after a moment, and proceeds to function as normal.",
+   "pt": "Você reinstala o chip de água no computador. O computador reinicia depois de um momento e passa a funcionar normalmente."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "This item cannot be used on the computer.",
+   "pt": "Este item não pode ser usado no computador."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You see a water processing control computer. It is functional.",
+   "pt": "Você vê um computador de controle de processamento de água. Está funcionando."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganhou "
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": " experience points for getting a water chip.",
+   "pt": " pontos de experiência por conseguir um chip de água."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You examine the computer carefully. Your analytical mind discovers\r\n a couple of methods that will ease the removal of the water chip.",
+   "pt": "Você examina o computador com cuidado. A sua mente analítica descobre alguns métodos que facilitam a retirada do chip de água."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You learn that there is no way to fix the computer without\r\n reinstalling the water chip.",
+   "pt": "Você descobre que não há como consertar o computador sem reinstalar o chip de água."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "After shutting down the Water Purification Computer, you can now\r\n hear the repaired water pump working in the distance, bringing water up\r\n from what must be a deep well under Necropolis.",
+   "pt": "Depois de desligar o Computador de Purificação de Água, agora você ouve ao longe a bomba de água consertada funcionando, trazendo água do que deve ser um poço profundo sob Necropolis."
+  }
+ ]
+}

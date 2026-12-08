@@ -1,0 +1,31 @@
+{100}{}{Você vê um habitante do Refúgio sonolento.}
+{101}{}{Você vê um habitante do Refúgio agindo de modo suspeito.}
+{102}{}{Ele parece evitar o seu olhar.}
+{103}{}{Você avista o ladrão de água!}
+{104}{}{Você ganha 500 pontos de experiência por acabar com a ameaça às rações de água do Refúgio ao matar o ladrão.}
+{105}{}{Obrigado por resolver esse caso. Isso vai ajudar bastante o moral.}
+{106}{}{Você ganha 1.000 pontos de experiência por capturar com sucesso o ladrão de água.}
+{107}{}{Olá, }
+{108}{}{.}
+{109}{}{Olá. O que você está fazendo aqui a esta hora?}
+{110}{}{Eaah!}
+{111}{}{Fiquei preocupado com o Refúgio e tive um pesadelo. Não consegui voltar a dormir, então pensei em dar uma volta para relaxar.}
+{112}{}{Tá.}
+{113}{}{Você viu mais alguém por aqui?}
+{114}{}{Desculpe, mas estou atrás do ladrão de água e preciso ver o que você está carregando.}
+{115}{}{Vi, um sujeito estava agindo de modo suspeito lá perto da sala de rações de água. Ele me assustou. Espero que não tenha me visto.}
+{116}{}{Como ele era?}
+{117}{}{Desculpe, mas eu ainda preciso ver o que você está carregando.}
+{118}{}{Não vi direito, porque saí correndo.}
+{119}{}{Ok. Valeu mesmo assim.}
+{120}{}{Claro. Não tenho nada a esconder.}
+{121}{}{[Revistá-lo]}
+{122}{}{Não me toque! Não tenho nada. Agora me deixe em paz!}
+{123}{}{Ok. Desculpe.}
+{124}{}{Você prefere uma bala na cabeça?}
+{125}{}{Fui eu que roubei a água. Desculpe! Por favor, não me machuque!}
+{126}{}{Vou levar você ao oficial.}
+{127}{}{Tá, tá. Não tenho nada a esconder. Pode olhar à vontade.}
+{128}{}{Bem, boa noite.}
+{129}{}{Boa noite.}
+{130}{}{Você não encontra nada.}

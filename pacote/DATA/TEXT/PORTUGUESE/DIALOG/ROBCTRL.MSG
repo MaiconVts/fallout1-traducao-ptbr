@@ -1,0 +1,98 @@
+{100}{}{Parece um terminal de controle de robôs.}
+{101}{}{Não há resposta.}
+{102}{}{Reprogramação concluída. Inicializando subsistemas de comunicação por voz. Inicializando subsistema de personalidade. [Clique!] Em que este terminal pode ser útil?}
+{103}{}{Hng.}
+{104}{}{Quem ou o que é você?}
+{105}{}{Qual é a sua função?}
+{106}{}{Exibir lista de programas.}
+{107}{}{Erro de entrada. Comando fora do conjunto. Reformule.}
+{108}{}{Hng.}
+{109}{}{Lá-lá.}
+{110}{}{Cére!}
+{111}{}{Nigle!}
+{112}{}{Encerrar subsistema de comunicação. Encerrar processo.}
+{113}{}{Este terminal é uma Inteligência Artificial. Este terminal faz parte de uma rede matricial WLAN para otimizar as operações das unidades remotas.}
+{114}{}{Valeu. Ah, fim da entrada.}
+{115}{}{Quais são as unidades remotas que você controla?}
+{116}{}{Quais programas estão em execução?}
+{117}{}{Este terminal é responsável pela operação de todos os robôs industriais da General Atomics International nesta instalação.}
+{118}{}{Especifique melhor.}
+{119}{}{Quais programas estão em execução?}
+{120}{}{O modelo de robô industrial é comumente chamado de "Robomente". [Clique!] A General Atomics International tem os melhores robôs industriais do mundo. Compre dois ou mais robôs GAI e economize! Oferta especial nos modelos "Mr. Handy"! [Clique!] Applet publicitário encerrado.}
+{121}{}{Quais programas estão em execução?}
+{122}{}{Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76.}
+{123}{}{Encerrar Movimento.}
+{124}{}{Encerrar Sensores.}
+{125}{}{Encerrar Controle de Pragas.}
+{126}{}{Encerrar Copas.}
+{127}{}{Valeu. Fim da entrada.}
+{128}{}{Tentando encerrar. [Clique!] Erro de sistema. Falha ao encerrar o aplicativo. Direitos de exclusão indisponíveis.}
+{129}{}{Hmm, ajustar os parâmetros de Movimento.}
+{130}{}{Ajustar os parâmetros de Sensores.}
+{131}{}{Modificar Controle de Pragas.}
+{132}{}{Jogar Copas.}
+{133}{}{Valeu. Fim da entrada.}
+{134}{}{Aplicativo atual: Movimento v4.8b. Configuração atual: [máximo/metade da taxa/mínimo]. Alterar para: máximo, metade da taxa ou mínimo.}
+{135}{}{Movimento máximo.}
+{136}{}{Movimento na metade da taxa.}
+{137}{}{Movimento mínimo.}
+{138}{}{Aplicativo atual: Sensores '76. Configuração atual: [completo/mínimo]. Alterar para: completo ou mínimo.}
+{139}{}{Sensores completos.}
+{140}{}{Sensores mínimos.}
+{141}{}{Aplicativo atual: Controle de Pragas v1.4. Configuração atual: [Clique!] não autorizadas. Alterar para: [Clique!] todas, nenhuma, vivas pequenas, vivas grandes ou não autorizadas.}
+{142}{}{Todas as pragas.}
+{143}{}{Nenhuma praga.}
+{144}{}{Pragas vivas pequenas.}
+{145}{}{Pragas vivas grandes.}
+{146}{}{Pragas não autorizadas.}
+{147}{}{Aplicativo Copas em execução. O usuário vence. [Clique!] Obrigado pela partida.}
+{148}{}{Aplicativo Copas em execução. Este terminal vence. [Clique!] Obrigado pela partida.}
+{149}{}{Parâmetro do programa alterado. Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76.}
+{150}{}{Ajustar os parâmetros de Movimento.}
+{151}{}{Ajustar os parâmetros de Sensores.}
+{152}{}{Modificar Controle de Pragas.}
+{153}{}{Jogar Copas.}
+{154}{}{Valeu. Fim da entrada.}
+{155}{}{Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76.}
+{156}{}{Ajustar os parâmetros de Movimento.}
+{157}{}{Ajustar os parâmetros de Sensores.}
+{158}{}{Modificar Controle de Pragas.}
+{159}{}{Jogar Copas.}
+{160}{}{Valeu. Fim da entrada.}
+{161}{}{Inicializando subsistemas de comunicação por voz. Inicializando subsistemas de personalidade. [Clique!] Em que este terminal pode ser útil?}
+{162}{}{Hnng.}
+{163}{}{Mostre os seus programas.}
+{164}{}{Desligue todos os campos de força.}
+{165}{}{Você sabe que lugar é este?}
+{166}{}{Iniciar desligamento de emergência.}
+{167}{}{Fim da entrada.}
+{168}{}{Este terminal não pode executar essa função. Pedido negado.}
+{169}{}{Mostre os seus programas.}
+{170}{}{Você sabe que lugar é este?}
+{171}{}{Iniciar desligamento de emergência.}
+{172}{}{Fim da entrada.}
+{173}{}{Este é o -- confidencial [clique!] [clique!]}
+{174}{}{Cancelar pedido. Mostrar programas.}
+{175}{}{Anular, continuar pedido.}
+{176}{}{[Clique!] Esta é a instalação de controle de produção de FEV. Este terminal ativado em 2074. Processo final de pré-produção em 2075. No momento, está em construção final e deve ser inaugurada em 2078. [Clique!]}
+{177}{}{Você sabe o que é FEV?}
+{178}{}{Você sabe que data é hoje?}
+{179}{}{FEV é o Vírus de [clique!] Evolução Forçada, um produto dos Laboratórios Livermore/Broansoun. Foi projetado para aumentar a complexidade genética de uma série de DNA/RNA em um período de tempo mais curto.}
+{180}{}{Mostrar programas.}
+{181}{}{Fim da entrada.}
+{182}{}{Afirmativo. A data do terminal é 2 de fevereiro de 2077.}
+{183}{}{Mostrar programas.}
+{184}{}{Fim da entrada.}
+{185}{}{Essa data está incorreta. Recalibre.}
+{186}{}{Corrigindo. [Clique!] Erro. Tentando autodiagnóstico. [Clique! CLIQUE!] ERRO! ERRO FATAL DE SISTEMA. SISTEMA CORROMPIDO, TENTANDO RECOMPILAÇÃO. [Pausa longa.]}
+{187}{}{Terminal?}
+{188}{}{[clique] Erro na recompilação... [clique]}
+{189}{}{Não é possível processar o pedido. Encerrando o diálogo.}
+{190}{}{Confirmar embaralhamento de códigos de emergência.}
+{191}{}{Confirmado.}
+{192}{}{Encerrar procedimento de desligamento.}
+{193}{}{[Clique!]}
+{194}{}{Processando pedido. Encerrando o diálogo.}
+{195}{}{Este computador não é compatível com o seu rádio. Ele usa uma faixa especial de alta frequência, apenas para uso robótico.}
+{196}{}{Você aperta alguns botões, mas o computador parece estar danificado. Vai dar trabalho para operá-lo.}
+{197}{}{O computador não está fisicamente danificado, mas parece ter dados corrompidos.}

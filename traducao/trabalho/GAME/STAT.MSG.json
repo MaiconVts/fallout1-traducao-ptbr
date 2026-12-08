@@ -1,0 +1,684 @@
+{
+ "arquivo": "GAME/STAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Strength",
+   "pt": "Força"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Perception",
+   "pt": "Percepção"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Endurance",
+   "pt": "Resistência"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Charisma",
+   "pt": "Carisma"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Intelligence",
+   "pt": "Inteligência"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Agility",
+   "pt": "Agilidade"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Luck",
+   "pt": "Sorte"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Maximum Hit Points",
+   "pt": "Pontos de Vida Máximos"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Maximum Action Points",
+   "pt": "Pontos de Ação Máximos"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Armor Class",
+   "pt": "Cl. de Armadura"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Unarmed Damage",
+   "pt": "Dano Desarmado"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Melee Damage",
+   "pt": "Dano Corpo a Corpo"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Carry Weight",
+   "pt": "Cap. de Carga"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sequence",
+   "pt": "Sequência"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Healing Rate",
+   "pt": "Taxa de Cura"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Critical Chance",
+   "pt": "Chance Acerto Crítico"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Better Criticals",
+   "pt": "Melh. Acertos Críticos"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Damage Threshold",
+   "pt": "Limiar de Dano"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Damage Threshold Laser",
+   "pt": "Limiar de Dano Laser"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Damage Threshold Fire",
+   "pt": "Limiar de Dano Fogo"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Damage Threshold Plasma",
+   "pt": "Limiar de Dano Plasma"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Damage Threshold Electrical",
+   "pt": "Limiar de Dano Elétrico"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Damage Threshold EMP",
+   "pt": "Limiar de Dano PEM"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Damage Threshold Explosion",
+   "pt": "Limiar de Dano Explosão"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Damage Resistance",
+   "pt": "Resistência a Dano"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Damage Resistance Laser",
+   "pt": "Resistência a Dano Laser"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Damage Resistance Fire",
+   "pt": "Resistência a Dano Fogo"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Damage Resistance Plasma",
+   "pt": "Resistência a Dano Plasma"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Damage Resistance Electrical",
+   "pt": "Resistência a Dano Elétrico"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Damage Resistance EMP",
+   "pt": "Resistência a Dano PEM"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Damage Resistance Explosion",
+   "pt": "Resistência a Dano Explosão"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Radiation Resistance",
+   "pt": "Resistência à Radiação"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Poison Resistance",
+   "pt": "Resistência a Veneno"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Age",
+   "pt": "Idade"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Gender",
+   "pt": "Sexo"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Current Hit Points",
+   "pt": "Pontos de Vida Atuais"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Current Poison Level",
+   "pt": "Nível de Veneno Atual"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Current Radiation Level",
+   "pt": "Nível de Radiação Atual"
+  },
+  {
+   "i": 38,
+   "n": 200,
+   "som": "",
+   "en": "Raw physical strength. A high Strength is good for physical characters. Modifies: Hit Points, Melee Damage, and Carry Weight.",
+   "pt": "Pura força física. Uma Força alta é boa para personagens físicos. Modifica: Pontos de Vida, Dano Corpo a Corpo e Capacidade de Carga."
+  },
+  {
+   "i": 39,
+   "n": 201,
+   "som": "",
+   "en": "The ability to see, hear, taste and notice unusual things. A high Perception is important for a sharpshooter.  Modifies: Sequence and ranged combat distance modifiers.",
+   "pt": "A capacidade de ver, ouvir, sentir o gosto e perceber coisas incomuns. Uma Percepção alta é importante para um atirador de elite.  Modifica: Sequência e os modificadores de distância no combate à distância."
+  },
+  {
+   "i": 40,
+   "n": 202,
+   "som": "",
+   "en": "Stamina and physical toughness. A character with a high Endurance will survive where others may not. Modifies: Hit Points, Poison & Radiation Resistance, Healing Rate, and the additional hit points per level.",
+   "pt": "Fôlego e resistência física. Um personagem com Resistência alta sobrevive onde outros podem não sobreviver. Modifica: Pontos de Vida, Resistência a Veneno & Radiação, Taxa de Cura e os pontos de vida adicionais por nível."
+  },
+  {
+   "i": 41,
+   "n": 203,
+   "som": "",
+   "en": "A combination of appearance and charm. A high Charisma is important for characters that want to influence people with words. Modifies: NPC reactions, and barter prices.",
+   "pt": "Uma combinação de aparência e charme. Um Carisma alto é importante para personagens que querem influenciar pessoas com palavras. Modifica: reações dos NPCs e preços de negociação."
+  },
+  {
+   "i": 42,
+   "n": 204,
+   "som": "",
+   "en": "Knowledge, wisdom and the ability to think quickly. A high Intelligence is important for any character. Modifies: the number of new skill points per level, dialogue options, and many skills.",
+   "pt": "Conhecimento, sabedoria e a capacidade de pensar rápido. Uma Inteligência alta é importante para qualquer personagem. Modifica: o número de novos pontos de perícia por nível, opções de diálogo e várias perícias."
+  },
+  {
+   "i": 43,
+   "n": 205,
+   "som": "",
+   "en": "Coordination and the ability to move well. A high Agility is important for any active character. Modifies: Action Points, Armor Class, Sequence, and many skills.",
+   "pt": "Coordenação e a capacidade de se mover bem. Uma Agilidade alta é importante para qualquer personagem ativo. Modifica: Pontos de Ação, Classe de Armadura, Sequência e várias perícias."
+  },
+  {
+   "i": 44,
+   "n": 206,
+   "som": "",
+   "en": "Fate. Karma. An extremely high or low Luck will affect the character - somehow. Events and situations will be changed by how lucky (or unlucky) your character is.",
+   "pt": "Destino. Karma. Uma Sorte extremamente alta ou baixa afeta o personagem - de algum jeito. Eventos e situações mudam conforme a sorte (ou o azar) do seu personagem."
+  },
+  {
+   "i": 45,
+   "n": 207,
+   "som": "",
+   "en": "How much damage your character can take before dying.  If you reach 0 HP or less, you are dead.",
+   "pt": "Quanto dano o seu personagem aguenta antes de morrer.  Se você chegar a 0 PV ou menos, é o fim."
+  },
+  {
+   "i": 46,
+   "n": 208,
+   "som": "",
+   "en": "The number of actions that the character can take during one combat turn.",
+   "pt": "O número de ações que o personagem pode fazer durante um turno de combate."
+  },
+  {
+   "i": 47,
+   "n": 209,
+   "som": "",
+   "en": "Modifies the chance to hit this particular character.",
+   "pt": "Modifica a chance de acertar este personagem."
+  },
+  {
+   "i": 48,
+   "n": 210,
+   "som": "",
+   "en": "The amount of bonus damage your character does in hand-to-hand combat.",
+   "pt": "A quantidade de dano extra que o seu personagem causa no combate corpo a corpo."
+  },
+  {
+   "i": 49,
+   "n": 211,
+   "som": "",
+   "en": "The amount of bonus damage your character does in hand-to-hand combat.",
+   "pt": "A quantidade de dano extra que o seu personagem causa no combate corpo a corpo."
+  },
+  {
+   "i": 50,
+   "n": 212,
+   "som": "",
+   "en": "The maximum amount of equipment your character can carry, in pounds.",
+   "pt": "A quantidade máxima de equipamento que o seu personagem consegue carregar, em libras."
+  },
+  {
+   "i": 51,
+   "n": 213,
+   "som": "",
+   "en": "Determines how soon in a combat turn your character can react.",
+   "pt": "Determina com que rapidez, em um turno de combate, o seu personagem pode reagir."
+  },
+  {
+   "i": 52,
+   "n": 214,
+   "som": "",
+   "en": "At the end of each day, your character will heal 1 HP for each point of Healing Rate.  When you rest, you heal every six hours.",
+   "pt": "No fim de cada dia, o seu personagem cura 1 PV para cada ponto de Taxa de Cura.  Quando você descansa, cura a cada seis horas."
+  },
+  {
+   "i": 53,
+   "n": 215,
+   "som": "",
+   "en": "The chance to cause a critical hit in combat is increased by this amount.",
+   "pt": "A chance de causar um acerto crítico em combate aumenta nesse valor."
+  },
+  {
+   "i": 54,
+   "n": 216,
+   "som": "",
+   "en": "Better Criticals",
+   "pt": "Melh. Acertos Críticos"
+  },
+  {
+   "i": 55,
+   "n": 217,
+   "som": "",
+   "en": "Damage Threshold",
+   "pt": "Limiar de Dano"
+  },
+  {
+   "i": 56,
+   "n": 218,
+   "som": "",
+   "en": "Damage Threshold Laser",
+   "pt": "Limiar de Dano Laser"
+  },
+  {
+   "i": 57,
+   "n": 219,
+   "som": "",
+   "en": "Damage Threshold Fire",
+   "pt": "Limiar de Dano Fogo"
+  },
+  {
+   "i": 58,
+   "n": 220,
+   "som": "",
+   "en": "Damage Threshold Plasma",
+   "pt": "Limiar de Dano Plasma"
+  },
+  {
+   "i": 59,
+   "n": 221,
+   "som": "",
+   "en": "Damage Threshold Electrical",
+   "pt": "Limiar de Dano Elétrico"
+  },
+  {
+   "i": 60,
+   "n": 222,
+   "som": "",
+   "en": "Damage Threshold EMP",
+   "pt": "Limiar de Dano PEM"
+  },
+  {
+   "i": 61,
+   "n": 223,
+   "som": "",
+   "en": "Damage Threshold Explosion",
+   "pt": "Limiar de Dano Explosão"
+  },
+  {
+   "i": 62,
+   "n": 224,
+   "som": "",
+   "en": "Any damage taken is reduced by this amount. Damage Resistance can be increased by wearing armor.",
+   "pt": "Todo dano recebido é reduzido nesse valor. A Resistência a Dano pode aumentar com o uso de armadura."
+  },
+  {
+   "i": 63,
+   "n": 225,
+   "som": "",
+   "en": "Damage Resistance Laser",
+   "pt": "Resistência a Dano Laser"
+  },
+  {
+   "i": 64,
+   "n": 226,
+   "som": "",
+   "en": "Damage Resistance Fire",
+   "pt": "Resistência a Dano Fogo"
+  },
+  {
+   "i": 65,
+   "n": 227,
+   "som": "",
+   "en": "Damage Resistance Plasma",
+   "pt": "Resistência a Dano Plasma"
+  },
+  {
+   "i": 66,
+   "n": 228,
+   "som": "",
+   "en": "Damage Resistance Electrical",
+   "pt": "Resistência a Dano Elétrico"
+  },
+  {
+   "i": 67,
+   "n": 229,
+   "som": "",
+   "en": "Damage Resistance EMP",
+   "pt": "Resistência a Dano PEM"
+  },
+  {
+   "i": 68,
+   "n": 230,
+   "som": "",
+   "en": "Damage Resistance Explosion",
+   "pt": "Resistência a Dano Explosão"
+  },
+  {
+   "i": 69,
+   "n": 231,
+   "som": "",
+   "en": "The amount of radiation you are exposed to is reduced by this percentage. Radiation Resistance can be modified by the type of armor worn, and anti-radiation chems.",
+   "pt": "A quantidade de radiação a que você se expõe é reduzida nessa porcentagem. A Resistência à Radiação pode variar conforme o tipo de armadura usada e os Narcos antirradiação."
+  },
+  {
+   "i": 70,
+   "n": 232,
+   "som": "",
+   "en": "Reduces poison damage by this amount.",
+   "pt": "Reduz o dano de veneno nesse valor."
+  },
+  {
+   "i": 71,
+   "n": 233,
+   "som": "",
+   "en": "Age",
+   "pt": "Idade"
+  },
+  {
+   "i": 72,
+   "n": 234,
+   "som": "",
+   "en": "Gender",
+   "pt": "Sexo"
+  },
+  {
+   "i": 73,
+   "n": 235,
+   "som": "",
+   "en": "Current Hit Points",
+   "pt": "Pontos de Vida Atuais"
+  },
+  {
+   "i": 74,
+   "n": 236,
+   "som": "",
+   "en": "Current Poison Level",
+   "pt": "Nível de Veneno Atual"
+  },
+  {
+   "i": 75,
+   "n": 237,
+   "som": "",
+   "en": "Current Radiation Level",
+   "pt": "Nível de Radiação Atual"
+  },
+  {
+   "i": 76,
+   "n": 301,
+   "som": "",
+   "en": "V. Bad",
+   "pt": "Péssimo"
+  },
+  {
+   "i": 77,
+   "n": 302,
+   "som": "",
+   "en": "Bad",
+   "pt": "Ruim"
+  },
+  {
+   "i": 78,
+   "n": 303,
+   "som": "",
+   "en": "Poor",
+   "pt": "Fraco"
+  },
+  {
+   "i": 79,
+   "n": 304,
+   "som": "",
+   "en": "Fair",
+   "pt": "Razoável"
+  },
+  {
+   "i": 80,
+   "n": 305,
+   "som": "",
+   "en": "Average",
+   "pt": "Médio"
+  },
+  {
+   "i": 81,
+   "n": 306,
+   "som": "",
+   "en": "Good",
+   "pt": "Bom"
+  },
+  {
+   "i": 82,
+   "n": 307,
+   "som": "",
+   "en": "V. Good",
+   "pt": "Muito Bom"
+  },
+  {
+   "i": 83,
+   "n": 308,
+   "som": "",
+   "en": "Great",
+   "pt": "Ótimo"
+  },
+  {
+   "i": 84,
+   "n": 309,
+   "som": "",
+   "en": "Excellent",
+   "pt": "Excelente"
+  },
+  {
+   "i": 85,
+   "n": 310,
+   "som": "",
+   "en": "Heroic",
+   "pt": "Heroico"
+  },
+  {
+   "i": 86,
+   "n": 400,
+   "som": "",
+   "en": "Unspent Skill Points",
+   "pt": "Pontos de Perícia Não Gastos"
+  },
+  {
+   "i": 87,
+   "n": 401,
+   "som": "",
+   "en": "Level",
+   "pt": "Nível"
+  },
+  {
+   "i": 88,
+   "n": 402,
+   "som": "",
+   "en": "Experience",
+   "pt": "Experiência"
+  },
+  {
+   "i": 89,
+   "n": 403,
+   "som": "",
+   "en": "Reputation",
+   "pt": "Reputação"
+  },
+  {
+   "i": 90,
+   "n": 404,
+   "som": "",
+   "en": "Karma",
+   "pt": "Karma"
+  },
+  {
+   "i": 91,
+   "n": 500,
+   "som": "",
+   "en": "Points earned by going up a Level. Can be used to increase a skill by 1%, or a tag skill by 2%, per point spent.",
+   "pt": "Pontos ganhos ao subir de Nível. Podem ser usados para aumentar uma perícia em 1%, ou uma perícia marcada em 2%, por ponto gasto."
+  },
+  {
+   "i": 92,
+   "n": 501,
+   "som": "",
+   "en": "The general competency of the player character. A measure of your experience and abilities.",
+   "pt": "A competência geral do personagem do jogador. Uma medida da sua experiência e das suas habilidades."
+  },
+  {
+   "i": 93,
+   "n": 502,
+   "som": "",
+   "en": "A reward for completing specific tasks, or defeating enemies in combat. More experience points are required to attain higher Levels.",
+   "pt": "Uma recompensa por completar tarefas específicas ou derrotar inimigos em combate. É preciso mais pontos de experiência para alcançar Níveis mais altos."
+  },
+  {
+   "i": 94,
+   "n": 503,
+   "som": "",
+   "en": "What the world knows of your actions and deeds. This will modify NPC reactions.",
+   "pt": "O que o mundo sabe dos seus atos e feitos. Isso modifica as reações dos NPCs."
+  },
+  {
+   "i": 95,
+   "n": 504,
+   "som": "",
+   "en": "The effects of actions that you have taken.  Important information will be displayed.",
+   "pt": "Os efeitos das ações que você tomou.  Informações importantes serão exibidas."
+  },
+  {
+   "i": 96,
+   "n": 600,
+   "som": "",
+   "en": "You have gone up a level.",
+   "pt": "Você subiu de nível."
+  }
+ ]
+}

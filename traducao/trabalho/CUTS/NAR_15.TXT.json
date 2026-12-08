@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_15.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The mutant attack on Necropolis spares none of the ghoulish inhabitants.",
+   "pt": "O ataque mutante a Necropolis não poupa nenhum dos habitantes necróticos."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "After the mutant armies advance, they leave a truly dead city behind them.",
+   "pt": "Depois que os exércitos mutantes avançam, deixam para trás uma cidade verdadeiramente morta."
+  }
+ ]
+}

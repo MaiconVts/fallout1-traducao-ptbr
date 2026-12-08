@@ -1,0 +1,62 @@
+{100}{}{Você vê a Irmã Francis.}
+{101}{}{Oi! Ah, é você! Espero que não tenha vindo me matar. Se não se importar, poderia esperar até eu terminar de meditar?}
+{102}{}{Ah, é você de novo. Não quero ser grosseira, mas estou meditando...}
+{103}{}{Com licença, poderia guardar a sua arma? Eu não consigo meditar sobre a paz quando estou, tipo, ah, encarando a morte certa. Muito obrigada.}
+{104}{}{Sabe, tem gente que diz coisas bem ruins sobre você. Você devia fazer alguma coisa a respeito...}
+{105}{}{Oi. Estou meditando. Você percebeu? Posso ajudar?}
+{106}{}{Claro. Você notou alguma coisa fora do comum por aqui?}
+{107}{}{Quer compartilhar comigo alguma das suas meditações favoritas?}
+{108}{}{Quem manda aqui?}
+{109}{}{Onde posso encontrar o Mestre?}
+{110}{}{Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui...}
+{111}{}{Tem munição?}
+{112}{}{Ajuda! Eu ajuda?}
+{113}{}{Olá, irmão. Posso ajudar?}
+{114}{}{Olá, irmã. Posso ajudar?}
+{115}{}{Claro. Você notou alguma coisa fora do comum por aqui?}
+{116}{}{Quer compartilhar comigo alguma das suas meditações favoritas?}
+{117}{}{Quem manda aqui?}
+{118}{}{Onde posso encontrar o Mestre?}
+{119}{}{Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui...}
+{120}{}{Tem munição?}
+{121}{}{Ajuda! Eu ajuda?}
+{122}{}{Claro. Você notou alguma coisa fora do comum por aqui?}
+{123}{}{Quer compartilhar comigo alguma das suas meditações favoritas?}
+{124}{}{Quem manda aqui?}
+{125}{}{Onde posso encontrar o Mestre?}
+{126}{}{Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui...}
+{127}{}{Tem munição?}
+{128}{}{Ajuda! Eu ajuda?}
+{129}{}{Bem, o Padre Morpheus não faz um sermão há tanto tempo. É uma pena, porque eu adoro os discursos dele, e todo mundo parece muito ocupado com alguma Cruzada.}
+{130}{}{Agora, com licença, preciso voltar a meditar.}
+{131}{}{Bem, eu poderia, mas quem passa pelo processo de Servitor é muito melhor do que eu... A mente deles é muito mais concentrada no Mestre do que a minha. Talvez depois de eu ser transformada eu melhore.}
+{132}{}{Agora, com licença, preciso voltar a meditar.}
+{133}{}{Ora, é o Padre Morpheus. Ele é um orador tão bom, faz a Paz e a Unidade ganharem vida, e quando ele fala eu consigo até ver as Chamas Sagradas!}
+{134}{}{Aquele Padre Morpheus, como sabe falar; e ainda é bonito!}
+{135}{}{Acho que isso é um dos Mistérios Internos que os sacerdotes discutem lá em cima, no Santuário Interno. Eu ainda não tive o privilégio dessa revelação, mas estou me esforçando!}
+{136}{}{Agora, com licença, preciso voltar a meditar.}
+{137}{}{Meu Deus! Álcool e narcos aqui! Deve haver algum engano. O Mestre jamais toleraria isso. Ele quer que todos os seus seguidores mantenham a mente sã e pura.}
+{138}{}{Agora, com licença, preciso voltar a meditar.}
+{139}{}{Acho que munição sagrada está à venda na Loja de Presentes da Catedral...}
+{140}{}{Agora, com licença, preciso voltar a meditar.}
+{141}{}{Ora, não. Ajuda nenhuma. Adeus.}
+{142}{}{Olá, irmão. Não, eu estou meditando como uma boa iniciante, esperando ser batizada pelos Servitors. Tenho certeza de que não há nada com que se preocupar.}
+{143}{}{Olá, irmã. Não, eu estou meditando como uma boa iniciante, esperando ser batizada pelos Servitors. Tenho certeza de que não há nada com que se preocupar.}
+{144}{}{O Mestre é meu amigo. Unidade é prosperidade. Paz é prosperidade. Paz e Unidade vêm pela Obediência. A Obediência se prova pela Submissão à Autoridade...}
+{145}{}{Quem se submete será batizado pela Chama Sagrada, mas os fiéis não serão queimados. Quem atravessar o Fogo sem queimar terá vida eterna...}
+{146}{}{Espero não ter perdido nada...}
+{147}{}{Isso é pergunta de pegadinha? É o Mestre, né?}
+{148}{}{Bem, eu ouvi dizer que o Mestre pode ser encontrado no Fogo Sagrado, que ele espera lá embaixo pela Unidade e pela Paz, e que vive no coração e na mente de todas as pessoas virtuosas...}
+{149}{}{Não tenho certeza de qual dessas coisas é uma metáfora. Talvez ele esteja em toda parte.}
+{150}{}{Ora, irmão, nada tão impuro profana a Catedral. Eu avisaria os sumos sacerdotes se tais pecados estivessem sendo cometidos.}
+{151}{}{Ora, irmã, nada tão impuro profana a Catedral. Eu avisaria os sumos sacerdotes se tais pecados estivessem sendo cometidos.}
+{152}{}{Estou armada, claro, caso a razão não convença os nossos inimigos, mas não me armo em excesso. Não tem munição na Loja de Presentes?}
+{153}{}{Ah, não, irmão, não preciso de ajuda. Com licença.}
+{154}{}{Ah, não, irmã, não preciso de ajuda. Com licença.}
+{155}{}{Bem, disseram-me que a Paz e a Unidade que buscamos para todas as criaturas são algo incomum, mas espero que isso não dure muito mais.}
+{156}{}{Agora, com licença, preciso voltar a meditar.}
+{157}{}{Não sei. Talvez ele se revele com o tempo.}
+{158}{}{[pronto]}
+{159}{}{[mais]}
+{160}{}{Olá, senhor. Posso ajudar?}
+{161}{}{Olá, senhorita. Posso ajudar?}

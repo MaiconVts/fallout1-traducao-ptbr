@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/JOBPOST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Job Post board",
+   "pt": "Você vê o Quadro de Empregos"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "JOBS!  Do you need work? Do you need money?  LOOK HERE! ",
+   "pt": "TRABALHO!  Precisa de trabalho? Precisa de dinheiro?  OLHE AQUI! "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Please do not put up duplicate messages.  -Sheriff Greene.",
+   "pt": "Por favor, não coloque mensagens duplicadas.  -Xerife Greene."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "1       Missing Caravan!  Reward!",
+   "pt": "1       Caravana Desaparecida!  Recompensa!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "2       Caravan Guards Wanted.",
+   "pt": "2       Procuram-se Guardas de Caravana."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "8a",
+   "pt": "8a"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "8b",
+   "pt": "8b"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "8c",
+   "pt": "8c"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "8d",
+   "pt": "8d"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "9       Exit",
+   "pt": "9       Sair"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "1a      REWARD: MISSING CARAVAN.  A reward of 500 Hubbucks goes to anyone who is able to catch the\r\n bastards who have been ransacking our caravans. For details, see Butch Harris, Far Go Trader, Northeast\r\n of the Merchant Market.",
+   "pt": "1a      RECOMPENSA: CARAVANA DESAPARECIDA.  Uma recompensa de 500 Hub Bucks para quem conseguir pegar os desgraçados que andam saqueando as nossas caravanas. Para detalhes, procure Butch Harris, Far Go Trader, a nordeste do Merchant Market."
+  }
+ ]
+}

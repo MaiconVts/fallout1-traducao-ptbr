@@ -1,0 +1,200 @@
+{
+ "_nota": "Narrador: finais, mortes e créditos (SOUND/SPEECH/NARRATOR/<som>.ACM; legendas em TEXT/<idioma>/CUTS/<som>.TXT). A abertura (NAR_1) é o vídeo INTRO.MVE, com roteiro em intro/blocos.json.",
+ "falas": [
+  {
+   "som": "NAR_2",
+   "estilo": "sereno; virada grave e seca em 'o desastre acontece'",
+   "texto": "Levam você embora e, aos poucos, você volta à vida normal do Refúgio. Mas, um mês depois, o desastre acontece."
+  },
+  {
+   "som": "NAR_3",
+   "estilo": "fúnebre, lento, sem piedade",
+   "texto": "Seus ossos são raspados até ficarem limpos pelo vento desolado. O seu Refúgio agora vai morrer, com certeza, assim como você."
+  },
+  {
+   "som": "NAR_4",
+   "estilo": "fúnebre e quase gentil, despedida; final suspenso",
+   "texto": "A escuridão do além é tudo o que espera por você agora. Que você encontre naquele mundo mais paz do que encontrou neste..."
+  },
+  {
+   "som": "NAR_5",
+   "estilo": "seco, com ironia amarga",
+   "texto": "Nem os comedores de carniça se interessam pelo seu cadáver radioativo."
+  },
+  {
+   "som": "NAR_6",
+   "estilo": "curto e definitivo",
+   "texto": "Sua vida termina nos Ermos."
+  },
+  {
+   "som": "NAR_7",
+   "estilo": "clínico e pesado, sem pressa",
+   "texto": "A radiação cobrou o seu preço. Sua morte foi lenta e extremamente dolorosa. Sua aventura chegou ao fim."
+  },
+  {
+   "som": "NAR_8",
+   "estilo": "épico e trágico, crescendo até 'chuva de balas', depois baixo",
+   "texto": "Você lutou com bravura, mas em vão. Seu corpo, retorcido e arruinado, cai sob uma chuva de balas, e assim termina a sua vida nos Ermos."
+  },
+  {
+   "som": "NAR_9",
+   "estilo": "frio e sombrio, como relatório de uma vitória terrível; 'Você está feliz.' plano e perturbador; final suspenso, com uma ponta de dúvida",
+   "texto": "Está feito. O Refúgio Treze pertence à Unidade e ao Mestre. O seu conhecimento das defesas do Refúgio salvou muitas vidas mutantes durante o ataque. Foi você quem deu o golpe final, ao tirar a vida do Supervisor. Você certamente vai se tornar um dos melhores soldados da Unidade, e as suas habilidades serão recompensadas muitas vezes no futuro. Você está feliz. Mas resta uma pequena dúvida sobre o que poderia ter sido..."
+  },
+  {
+   "som": "NAR_10",
+   "estilo": "documental e solene, de vitória cansada",
+   "texto": "A morte do Mestre foi o primeiro grande passo para acabar com o seu sonho insano de conquista e de paz imposta, mas é a destruição dos Tanques que neutraliza a ameaça mutante. Sem poder criar mais mutantes nem impor a sua justiça cruel, os exércitos mutantes fogem para o leste, além da terra de ninguém."
+  },
+  {
+   "som": "NAR_11",
+   "estilo": "solene, de vitória",
+   "texto": "Você conseguiu destruir os Tanques e depois matou o Mestre, antes que ele pudesse realizar os seus planos distorcidos. Sem o Mestre, os exércitos dele fogem para o leste, com medo da vingança dos humanos que restaram."
+  },
+  {
+   "som": "NAR_12",
+   "estilo": "sombrio, árido, lento",
+   "texto": "Os necróticos de Necropolis aprendem na própria pele o significado final da desidratação, quando a cidade sucumbe às areias do deserto e a água acaba. Sem o chip de controle de purificação da água, eles não sobrevivem."
+  },
+  {
+   "som": "NAR_13",
+   "estilo": "esperançoso e leve, quase sorrindo",
+   "texto": "Os necróticos de Necropolis aprendem a manter a bomba d'água consertada e, com o tempo, redescobrem muitos segredos perdidos da engenharia. Eles abrem um negócio, vendendo essa tecnologia para outras cidades."
+  },
+  {
+   "som": "NAR_15",
+   "estilo": "grave e fúnebre; ironia seca em 'uma cidade verdadeiramente morta'",
+   "texto": "O ataque mutante a Necropolis não poupa nenhum dos habitantes necróticos. Depois que os exércitos mutantes avançam, deixam para trás uma cidade verdadeiramente morta."
+  },
+  {
+   "som": "NAR_16",
+   "estilo": "esperançoso, de futuro",
+   "texto": "Os Seguidores do Apocalipse se tornam uma grande influência em Nova Califórnia. Com a sua ajuda, eles assumem o controle do Boneyard de LA."
+  },
+  {
+   "som": "NAR_18",
+   "estilo": "brutal e sombrio, com nojo contido no fim",
+   "texto": "Os exércitos mutantes, levados à batalha pelos ferozes Supermutantes, destroem os Seguidores do Apocalipse. Comedores de carniça, mal e mal humanos, reviram o que sobrou dos Seguidores."
+  },
+  {
+   "som": "NAR_19",
+   "estilo": "caloroso e esperançoso, de lenda nascendo; 'Nova República da Califórnia' com orgulho",
+   "texto": "Em Shady Sands, Tandi ajuda o pai, Aradesh, a tirar uma nova comunidade e uma nova vida dos restos de um mundo destruído. Eles são os responsáveis pela Nova República da Califórnia, cujos ideais se espalham pela terra."
+  },
+  {
+   "som": "NAR_20",
+   "estilo": "melancólico; reviravolta seca no fim",
+   "texto": "Aradesh chora a morte da filha, Tandi, mas acaba transformando Shady Sands numa comunidade respeitada e próspera por muitos anos, até morrer antes da hora, pelas mãos de um Invasor do Deserto."
+  },
+  {
+   "som": "NAR_21",
+   "estilo": "respeitoso, com admiração",
+   "texto": "Tandi assume o controle de Shady Sands depois da morte do pai, Aradesh. A sua liderança, brilhante ainda que teimosa, faz de Shady Sands uma força poderosa nos anos que vêm."
+  },
+  {
+   "som": "NAR_22",
+   "estilo": "começa neutro e político, termina trágico e seco em 'até o chão'",
+   "texto": "Com Aradesh morto, e Tandi desaparecida ou morta, Shady Sands precisa de um novo líder. Depois de várias eleições, percebem que não conseguem ser governados por uma só pessoa e criam um conselho. Pouco depois, os Invasores se reagrupam, atacam Shady Sands e queimam a pequena comunidade até o chão."
+  },
+  {
+   "som": "NAR_23",
+   "estilo": "curto e brutal",
+   "texto": "O exército mutante marcha até Shady Sands, ao norte, e arrasa a pequena cidade."
+  },
+  {
+   "som": "NAR_24",
+   "estilo": "firme e satisfeito, de faroeste",
+   "texto": "Killian Darkwater assume o controle firme de Junktown, expulsa o que restava da gente do Gizmo e impõe a sua própria justiça de fronteira. A vida é justa e segura sob a lei dele."
+  },
+  {
+   "som": "NAR_25",
+   "estilo": "irônico, quase divertido; o final seco e cômico",
+   "texto": "Junktown vira a nova cidade em ascensão, sob a orientação cuidadosa, e lucrativa, de Don Gizmo. Ele é quem mais lucra, e continua aumentando o tamanho do cassino e o alcance do seu poder, até morrer engasgado com uma Iguana no Espeto."
+  },
+  {
+   "som": "NAR_27",
+   "estilo": "trágico, de cerco perdido",
+   "texto": "Os mutantes são freados, mas não detidos, pelos bravos defensores de Junktown. Quando o exército termina o seu cerco brutal, nada resta de Junktown."
+  },
+  {
+   "som": "NAR_28",
+   "estilo": "documental e positivo, sóbrio",
+   "texto": "A Irmandade do Aço ajuda os outros postos humanos a expulsar os exércitos mutantes com o mínimo de mortes, dos dois lados do conflito. A tecnologia avançada da Irmandade volta aos poucos a Nova Califórnia, com pouca confusão e pouco caos. A Irmandade, sabiamente, fica fora da estrutura de poder e se torna um grande centro de pesquisa e desenvolvimento."
+  },
+  {
+   "som": "NAR_29",
+   "estilo": "sombrio, profético; 'mil anos' lento e pesado",
+   "texto": "A Irmandade do Aço, sob nova liderança depois da morte de Rhombus, se torna uma ditadura tecnorreligiosa e fanática. Em vinte anos, a Praga de Aço devasta a recém-formada Nova República da Califórnia e começa uma Idade das Trevas que pode durar mil anos."
+  },
+  {
+   "som": "NAR_31",
+   "estilo": "grave, com alívio contido no fim",
+   "texto": "A Irmandade do Aço repele a primeira onda de uma invasão mutante, mas um traidor entre eles faz a Cidadela cair. Felizmente, os mutantes dominam a tecnologia avançada devagar, e não conseguem usá-la contra você."
+  },
+  {
+   "som": "NAR_32",
+   "estilo": "caloroso, com um sorriso no fim",
+   "texto": "Com a sua ajuda, o velho Harold leva a população necrótica do Hub à igualdade com os humanos. Os dois lados trabalham juntos, e o Hub prospera. O velho Harold continua vivo, até onde se sabe."
+  },
+  {
+   "som": "NAR_34",
+   "estilo": "curto e definitivo",
+   "texto": "O Hub se dispersa diante do poder do exército mutante e nunca mais se recupera."
+  },
+  {
+   "som": "NAR_35",
+   "estilo": "firme e satisfeito",
+   "texto": "Graças à sua persistência, os Invasores são destruídos como força de combate e se dispersam. Nunca mais se ouve falar de nenhum sobrevivente dos Invasores."
+  },
+  {
+   "som": "NAR_36",
+   "estilo": "sombrio, de ameaça que volta",
+   "texto": "Os Invasores do Deserto acabam se reagrupando e conseguem aterrorizar pequenas comunidades nos anos que se seguem às suas aventuras."
+  },
+  {
+   "som": "NAR_37",
+   "estilo": "sombrio; ironia sutil no final",
+   "texto": "Os Invasores do Deserto saqueiam a maior parte do norte de Nova Califórnia. Eles são um flagelo que dura anos, até que um exército rebelde de mutantes acaba com eles."
+  },
+  {
+   "som": "NAR_38",
+   "estilo": "solene e conclusivo",
+   "texto": "A sua missão sob a Fortaleza Mutante foi um sucesso. As suas ações de hoje vão influenciar o mundo lá fora por muitos anos."
+  },
+  {
+   "som": "NAR_39",
+   "estilo": "solene e conclusivo",
+   "texto": "A sua missão sob a Catedral foi um sucesso. As suas ações de hoje vão influenciar o mundo lá fora por muitos anos."
+  },
+  {
+   "som": "NAR_40",
+   "estilo": "reflexivo; a pergunta final lenta, em voz plena, deixando no ar",
+   "texto": "O seu envolvimento com os vários lugares e povos dos Ermos é bem documentado pelos historiadores do futuro. Só uma pergunta ficou sem resposta: o que aconteceu com você?"
+  },
+  {
+   "som": "NAR_41",
+   "estilo": "frio e definitivo, como fecho de filme",
+   "texto": "Você marcha para as areias do deserto, deixando para trás o cadáver despedaçado do Supervisor, e nunca mais volta ao Refúgio."
+  },
+  {
+   "som": "NAR_42",
+   "estilo": "melancólico e definitivo, como fecho de filme",
+   "texto": "Você marcha para as areias do deserto, deixando o Refúgio para trás."
+  },
+  {
+   "som": "NAR_44",
+   "estilo": "anúncio de abertura, solene",
+   "texto": "Interplay Productions apresenta..."
+  },
+  {
+   "som": "NAR_45",
+   "estilo": "título, imponente",
+   "texto": "Fallout, um RPG pós-nuclear."
+  },
+  {
+   "som": "NAR_46",
+   "estilo": "título, imponente",
+   "texto": "Fallout, uma aventura pós-nuclear."
+  }
+ ]
+}

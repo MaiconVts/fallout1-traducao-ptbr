@@ -1,0 +1,1517 @@
+{
+ "arquivo": "DIALOG/DECKER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Decker has no wish to talk to you any more.",
+   "pt": "Decker não tem mais nada a dizer a você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Decker.",
+   "pt": "Você vê Decker."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Decker is too busy to speak to you. Do your job\r\n and come back later.",
+   "pt": "Decker está ocupado demais para falar com você. Faça o seu trabalho e volte mais tarde."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "DECK_1",
+   "en": "\r\nSo.  You're looking for a job.  How fortunate.  I have one that needs doing.  Ahh, but where are my manners?  What's your name?",
+   "pt": "Então. Você procura trabalho. Que conveniente. Tenho um serviço que precisa ser feito. Ah, mas onde estão os meus modos? Qual é o seu nome?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What business is it of yours?",
+   "pt": "Que lhe importa?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "DECK_2",
+   "en": "\r\nWell, the pleasantries are now concluded.  Do you wish to hear about the job?",
+   "pt": "Bem, as formalidades estão encerradas. Deseja ouvir sobre o trabalho?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "That's why I'm here.",
+   "pt": "É por isso que estou aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Not particularly.",
+   "pt": "Não particularmente."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "DECK_3",
+   "en": "\r\nBackground:  There's a certain merchant who's . . . how to phrase this . . . not cooperating fully with the Underground.",
+   "pt": "Contexto: há um certo comerciante que está... como dizer... não cooperando plenamente com o Underground."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "And the job?",
+   "pt": "E o trabalho?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "DECK_4",
+   "en": "\r\nQuite simple.  Hunt down the merchant and his wife and exterminate them. ",
+   "pt": "Bem simples. Encontre o comerciante e a esposa dele e extermine os dois."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You mean kill them?",
+   "pt": "Quer dizer matá-los?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How much for the job?",
+   "pt": "Quanto paga pelo trabalho?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I can't do that!",
+   "pt": "Não posso fazer isso!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "DECK_5",
+   "en": "\r\nAll a matter of semantics, but yes.  Kill them.  Will you take the job?",
+   "pt": "Questão de semântica, mas sim. Matá-los. Aceita o trabalho?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Umm, sure -- why not?",
+   "pt": "Hum, claro... por que não?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No! That would be wrong!",
+   "pt": "Não! Isso seria errado!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "DECK_6",
+   "en": "\r\nOh, excellent.  The standard pay is 500 Scripts to open, and another 2500 . . . to close.",
+   "pt": "Ah, excelente. O pagamento padrão é 500 Hub Scripts para abrir e mais 2500... para fechar."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Where can I find this merchant?",
+   "pt": "Onde posso encontrar esse comerciante?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "DECK_7",
+   "en": "\r\nThey live in the Heights, on Barter Street and Thunder Avenue.  Complete the job and return.",
+   "pt": "Eles moram nos Heights, na Barter Street com a Thunder Avenue. Cumpra o trabalho e volte."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Okay, I will.",
+   "pt": "Certo, eu vou."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "How will you know I killed them?",
+   "pt": "Como vai saber que eu os matei?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "DECK_8",
+   "en": "\r\nQuite excellent.  My assistant will renumerate you on the way out.  Please, close the door behind you.",
+   "pt": "Excelente. Meu assistente lhe pagará na saída. Por favor, feche a porta ao sair."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "deck_9",
+   "en": "Trust me.  I'll know.",
+   "pt": "Pode confiar. Eu saberei."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Okay, I'll do it.",
+   "pt": "Certo, eu faço."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Pass.",
+   "pt": "Passo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "DECK_10",
+   "en": "\r\nI must confess feeling a bit . . . disappointed in you.  But these things happen.  You will remember this is confidential.  Good day.",
+   "pt": "Confesso que me sinto um tanto... decepcionado com você. Mas essas coisas acontecem. Lembre-se de que isto é confidencial. Bom dia."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "DECK_11",
+   "en": "\r\nIt's standard pay.  500 caps to start, another 2500 when the job is done.  Will you do it?",
+   "pt": "É o pagamento padrão. 500 tampas no início e mais 2500 quando o trabalho estiver feito. Vai aceitar?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yeah, I'll do it.",
+   "pt": "Sim, eu faço."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "DECK_12",
+   "en": "\r\nVery nice.  The merchant lives in the Heights, on Barter Street and Thunder Avenue.  Your initial pay will be handed to you on your way out.",
+   "pt": "Muito bem. O comerciante mora nos Heights, na Barter Street com a Thunder Avenue. O pagamento inicial será entregue a você na saída."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "DECK_13",
+   "en": "\r\nEverything is my business in the Hub.  Either tell me, or you may leave.",
+   "pt": "No Hub, tudo é da minha conta. Ou você me diz, ou pode se retirar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'm not telling you anything.",
+   "pt": "Não vou lhe dizer nada."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "DECK_14",
+   "en": "\r\nI see . . . My assistant will show you to the door.",
+   "pt": "Entendo... Meu assistente lhe mostrará a porta."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "DECK_15",
+   "en": "\r\nI'm very proud of you.  You're ruthless, an attribute I admire.  Kane will give you your payment.  I hope you're available in the future.",
+   "pt": "Estou muito orgulhoso de você. Você não tem piedade, uma qualidade que admiro. Kane entregará o seu pagamento. Espero que esteja disponível no futuro."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "DECK_16",
+   "en": "\r\nUnder the circumstances, yes.",
+   "pt": "Nas circunstâncias, sim."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What's in the Hub?",
+   "pt": "O que há no Hub?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Heard any rumors?",
+   "pt": "Ouviu algum boato?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "Deck_16b",
+   "en": "Keep it brief, please.",
+   "pt": "Seja breve, por favor."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "DECK_17",
+   "en": "\r\nThe Merchant Market is in the center of town, surrounded by a number of establishments.  You have the Heights to the west, and Old Town to the east.",
+   "pt": "O Merchant Market fica no centro da cidade, cercado por vários estabelecimentos. Os Heights ficam a oeste, e Old Town a leste."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What kind of establishments?",
+   "pt": "Que tipo de estabelecimentos?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Thanks for the information. Can I ask you a few more questions?",
+   "pt": "Valeu pela informação. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "DECK_18",
+   "en": "\r\nYou're in the Maltese Falcon.  There's also the All in One Store, the Armory, the Friendly Lending Company, the police and, unfortunately, the Children of the Cathedral hospital.",
+   "pt": "Você está no Maltese Falcon. Há também a All-N-One Store, o Arsenal, a Friendly Lending Company, a polícia e, infelizmente, o hospital da Prole da Catedral."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Doesn't sound like you're a fan of the Children. What's up?",
+   "pt": "Parece que você não é fã da Prole. O que houve?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks. Can I ask you some more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "DECK_19",
+   "en": "\r\nThey . . . encroach.  Let's leave it at that, shall we?",
+   "pt": "Eles... se intrometem. Fiquemos por aqui, certo?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Okay. Can I ask you a few more questions?",
+   "pt": "Certo. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "DECK_20",
+   "en": "\r\nI'm not a tour guide.  Go see for yourself.",
+   "pt": "Não sou guia turístico. Vá ver com os seus próprios olhos."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Can I ask some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "True. Tour guides would be much nicer.",
+   "pt": "Verdade. Guias turísticos seriam bem mais simpáticos."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "DECK_21",
+   "en": "\r\nNo.  Please get your payment and leave.",
+   "pt": "Não. Pegue o seu pagamento e saia, por favor."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "DECK_22",
+   "en": "\r\nPardon me? ",
+   "pt": "Perdão?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You heard me.",
+   "pt": "Você ouviu bem."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Nothing. Can I ask you some more questions?",
+   "pt": "Nada. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "DECK_23",
+   "en": "\r\nYou are arrogant.  My assistant will show you through . . . I mean . . . to the door.",
+   "pt": "Você é arrogante. Meu assistente vai levar você através... quer dizer... até a porta."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "deck_24",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, can I ask you something else?",
+   "pt": "Bom, posso perguntar outra coisa?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You're a cranky guy.",
+   "pt": "Você é um sujeito rabugento."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "DECK_25",
+   "en": "\r\nSomeone appears to be stealing whole caravans from the Far Go Traders.  And the Thieves' Circle is causing their normal minor difficulties.",
+   "pt": "Parece que alguém está roubando caravanas inteiras dos Far Go Traders. E o Círculo dos Ladrões está causando suas pequenas dificuldades de sempre."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No way in Hell!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "DECK_27",
+   "en": "\r\nExcellent.  You see, the last job I gave you was a test and you did exceedingly well.  Now comes a job of importance.",
+   "pt": "Excelente. Veja bem, o último trabalho que lhe dei era um teste, e você se saiu extremamente bem. Agora vem um trabalho importante."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Which is?",
+   "pt": "Qual?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Sounds scary. I don't think I'm interested.",
+   "pt": "Parece assustador. Acho que não me interessa."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "DECK_28",
+   "en": "\r\nAs you may know, the Children of the Cathedral have been gaining influence in this town, and frankly, I won't stand for it.",
+   "pt": "Como deve saber, a Prole da Catedral vem ganhando influência nesta cidade e, francamente, não vou tolerar isso."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "So what do you want me to do?",
+   "pt": "E o que quer que eu faça?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "DECK_29",
+   "en": "\r\nA small matter.  Kill the High Priestess, Jain.  Once she's gone, this little nuisance will be ended.  Interested?",
+   "pt": "Um assunto pequeno. Mate a Suma Sacerdotisa, Jain. Quando ela se for, este pequeno incômodo estará encerrado. Interessa?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Absolutely.",
+   "pt": "Com certeza."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "But that would be immoral!",
+   "pt": "Mas isso seria imoral!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "DECK_30",
+   "en": "\r\nI believe I'm beginning to like you.  The pay is 1000 up front and 4000 upon completion.  And trust me, I'll know when it's done.",
+   "pt": "Acho que estou começando a gostar de você. O pagamento é 1000 adiantados e 4000 na conclusão. E acredite, saberei quando estiver feito."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "DECK_31",
+   "en": "\r\nTalk to Kane on your way out.  He'll provide you with details.",
+   "pt": "Fale com Kane ao sair. Ele lhe dará os detalhes."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "DECK_32",
+   "en": "\r\nAnd killing the merchant wasn't?",
+   "pt": "E matar o comerciante não era?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Well, all right, I'll do it.",
+   "pt": "Bom, tudo bem, eu faço."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I don't care. I won't do it.",
+   "pt": "Não me importo. Não vou fazer."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "DECK_33",
+   "en": "\r\nThe pay is 1000 in advance and 4000 upon . . . execution.  And trust me, I'll know when it's over.",
+   "pt": "O pagamento é 1000 adiantados e 4000 na... execução. E acredite, saberei quando tudo estiver terminado."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "DECK_35",
+   "en": "\r\nWhat a pity.  Are you certain you won't even hear what the job is?",
+   "pt": "Que pena. Tem certeza de que nem quer ouvir qual é o trabalho?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Yep, I'm not gonna do it.",
+   "pt": "Sim, não vou fazer."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Okay, what is it?",
+   "pt": "Certo, qual é?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "DECK_36",
+   "en": "Then we have nothing more to discuss.",
+   "pt": "Então não temos mais nada a discutir."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "DECK_37",
+   "en": "Exceptional job.  I believe the religious faction shall not interfere anymore.  Speak with Kane for your reward.  My thanks -- and I will certainly keep you in mind in the future.",
+   "pt": "Trabalho excepcional. Creio que a facção religiosa não vai mais interferir. Fale com Kane para receber a sua recompensa. Meus agradecimentos, e certamente me lembrarei de você no futuro."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "DECK_38",
+   "en": "Put that down.",
+   "pt": "Largue isso."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "DECK_39",
+   "en": "I am quite a patient man, but even I have limits.  Kane, teach this simpleton a lesson.",
+   "pt": "Sou um homem bastante paciente, mas até eu tenho limites. Kane, dê uma lição a esta pessoa simplória."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "DECK_40",
+   "en": "Stop that.",
+   "pt": "Pare com isso."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "DECK_42",
+   "en": "Talk to Kane about that.  He can tell you more.",
+   "pt": "Fale com Kane sobre isso. Ele pode lhe dizer mais."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "DECK_43",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "DECK_44",
+   "en": "Like I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "DECK_45",
+   "en": "I already told you . . .",
+   "pt": "Eu já lhe disse..."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "DECK_46",
+   "en": "Weren't you listening to me?  I said . . .",
+   "pt": "Não estava me ouvindo? Eu disse..."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "DECK_47",
+   "en": "Be advised: I am unaccustomed to repeating myself.",
+   "pt": "Esteja avisado: não tenho o hábito de me repetir."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "DECK_48",
+   "en": "I will not say that again.",
+   "pt": "Não direi isso de novo."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "DECK_49",
+   "en": "You have no need to know anything else about me.",
+   "pt": "Você não precisa saber mais nada sobre mim."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "DECK_50",
+   "en": "Most people do not bandy the name of my organization around lightly.  We control the Hub.",
+   "pt": "Poucos pronunciam o nome da minha organização de maneira leviana. Nós controlamos o Hub."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "DECK_51",
+   "en": "My mother, finest woman I've ever known, gave me the idea for this, the finest entertainment establishment in all the Hub.",
+   "pt": "Minha mãe, a melhor mulher que já conheci, me deu a ideia deste, o melhor estabelecimento de entretenimento de todo o Hub."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "DECK_52",
+   "en": "They steal from the merchants and give to the poor, or some such nonsense.  They are inconsequential to me.  That old mutant, Harold would know more.",
+   "pt": "Roubam dos comerciantes para dar aos pobres, ou alguma bobagem do tipo. Não têm importância para mim. Aquele velho mutante, Harold, saberia mais."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "DECK_53",
+   "en": "He's the head of the police.  Nice guy, if you like the straight arrow, honest type.  Not like his father; now there was a loyal man.",
+   "pt": "Ele é o chefe da polícia. Sujeito simpático, se você gosta do tipo honesto e certinho. Não como o pai dele; aquele, sim, era um homem leal."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "DECK_54",
+   "en": "Harold's been around for some time.  He's over in Old Town.  A good source for certain types of information.",
+   "pt": "Harold está por aqui há bastante tempo. Fica em Old Town. Uma boa fonte para certos tipos de informação."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "DECK_55",
+   "en": "They control the water.  Go to the south end of the Merchant Market, you'll find them there.",
+   "pt": "Eles controlam a água. Vá até o extremo sul do Merchant Market, vai encontrá-los lá."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "DECK_56",
+   "en": "He's the head of the Water Merchants.",
+   "pt": "Ele é o chefe dos Water Merchants."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "DECK_57",
+   "en": "They used to control the hospital until the Children took over.  Now they sit and brood in their warehouse - very strange.  You will find them at the northwest end of the Merchant Market.",
+   "pt": "Eles controlavam o hospital até a Prole assumir. Agora ficam remoendo no armazém deles, muito estranho. Vai encontrá-los no extremo noroeste do Merchant Market."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "DECK_58",
+   "en": "He's the head of the Crimson Caravan.",
+   "pt": "Ele é o chefe da Crimson Caravan."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "DECK_59",
+   "en": "They're the last of the merchants, and I mean that literally.  Small time stuff, mostly.  Look northeast of the Merchant Market.",
+   "pt": "São os últimos dos comerciantes, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Merchant Market."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "DECK_60",
+   "en": "Amusing.  He considers himself the leader of the Far Go Traders.  More of a figurehead, actually.  He knows better than to interfere with my business.",
+   "pt": "Divertido. Ele se considera o líder dos Far Go Traders. Mais um figurante, na verdade. Sabe que não deve interferir nos meus negócios."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "DECK_61",
+   "en": "She's in charge of the Weapons Store.",
+   "pt": "Ela é a responsável pela Loja de Armas."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "DECK_62",
+   "en": "Something is making the Far Go Traders' caravans disappear.  I'd like to know the cause, since it does disrupt a piece of my business.",
+   "pt": "Algo está fazendo as caravanas dos Far Go Traders desaparecerem. Gostaria de saber a causa, já que isso atrapalha parte dos meus negócios."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "Deck_63",
+   "en": "It's in the center of town.",
+   "pt": "Fica no centro da cidade."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "DECK_64",
+   "en": "Myths and legends.  The Death Claw is supposedly a ghost or something.",
+   "pt": "Mitos e lendas. O Destroçador seria supostamente um fantasma ou coisa assim."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "DECK_65",
+   "en": "Old Town takes up the entire east side.  The skags live there.",
+   "pt": "Old Town ocupa todo o lado leste. Os skags moram lá."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "DECK_66",
+   "en": "Most merchants live there.  Simply go west from here.",
+   "pt": "A maioria dos comerciantes mora lá. É só ir para oeste daqui."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "DECK_67",
+   "en": "An annoying organization.  Soon they may need a demonstration in the management of power.",
+   "pt": "Uma organização irritante. Em breve talvez precisem de uma demonstração sobre como se administra o poder."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "DECK_68",
+   "en": "Morpheus is the head of the Children of the Cathedral.  He resides down in the Boneyard.",
+   "pt": "Morpheus é o chefe da Prole da Catedral. Ele reside lá no Boneyard."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "DECK_69",
+   "en": "She's presently the head of the Children of the Cathedral in the Hub.  I've reason to believe that may change soon.",
+   "pt": "No momento, ela é a chefe da Prole da Catedral no Hub. Tenho motivos para crer que isso pode mudar em breve."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "DECK_70",
+   "en": "One of the fabrications of the Children.  He's supposedly some minor deity, or something.",
+   "pt": "Uma das fabricações da Prole. Supostamente seria alguma divindade menor, ou coisa assim."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "DECK_71",
+   "en": "It's a small place that sells . . . fair weapons.  Over by the Far Go Traders.",
+   "pt": "É um lugarzinho que vende... armas razoáveis. Fica perto dos Far Go Traders."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "DECK_72",
+   "en": "Just out the door and to the north.  You can't miss it.",
+   "pt": "Saindo pela porta e seguindo para o norte. Você não vai errar."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "DECK_73",
+   "en": "That's not important.",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "DECK_74",
+   "en": "What?  That isn't important now.",
+   "pt": "O quê? Isso não é importante agora."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "DECK_75",
+   "en": "Really.  Now why would I want to do that?",
+   "pt": "Sério. E por que eu faria isso?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I see you have disposed of my Second.  I will have to take care of you myself.",
+   "pt": "Vejo que você se livrou do meu Segundo. Terei de cuidar de você pessoalmente."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "How good to see you Sheriff Greene!  I see you've come to say your goodbyes.",
+   "pt": "Que bom ver o senhor, Xerife Greene! Vejo que veio se despedir."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "DECK_26",
+   "en": "Good day again, my friend. I have another job for you.\r\n Are you interested?",
+   "pt": "Bom dia de novo. Tenho outro trabalho para você. Tem interesse?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "DECK_26",
+   "en": "Good day again, my friend. I have another job for you.\r\n Are you interested?",
+   "pt": "Bom dia de novo. Tenho outro trabalho para você. Tem interesse?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "DECK_34",
+   "en": "And I had such hopes for you!\r\n But I can't have you warning the Children. Kane, remove our friend here\r\n and pass along some instructions on silence.",
+   "pt": "E eu tinha tantas esperanças em você! Mas não posso permitir que alerte a Prole. Kane, retire esta pessoa daqui e transmita algumas instruções sobre silêncio."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "DECK_34",
+   "en": "And I had such hopes for you!\r\n But I can't have you warning the Children. Kane, remove our friend here\r\n and pass along some instructions on silence.",
+   "pt": "E eu tinha tantas esperanças em você! Mas não posso permitir que alerte a Prole. Kane, retire esta pessoa daqui e transmita algumas instruções sobre silêncio."
+  },
+  {
+   "i": 136,
+   "n": 980,
+   "som": "DECK_73",
+   "en": "That's not important.",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 137,
+   "n": 981,
+   "som": "DECK_74",
+   "en": "What?  That isn't important now.",
+   "pt": "O quê? Isso não é importante agora."
+  },
+  {
+   "i": 138,
+   "n": 1000,
+   "som": "",
+   "en": "Decker",
+   "pt": "Decker"
+  },
+  {
+   "i": 139,
+   "n": 1001,
+   "som": "",
+   "en": "Underground",
+   "pt": "Underground"
+  },
+  {
+   "i": 140,
+   "n": 1002,
+   "som": "",
+   "en": "Maltese",
+   "pt": "Maltese"
+  },
+  {
+   "i": 141,
+   "n": 1003,
+   "som": "",
+   "en": "Thieves",
+   "pt": "Ladrões"
+  },
+  {
+   "i": 142,
+   "n": 1004,
+   "som": "",
+   "en": "Justin",
+   "pt": "Justin"
+  },
+  {
+   "i": 143,
+   "n": 1005,
+   "som": "",
+   "en": "Harold",
+   "pt": "Harold"
+  },
+  {
+   "i": 144,
+   "n": 1006,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Merchants"
+  },
+  {
+   "i": 145,
+   "n": 1007,
+   "som": "",
+   "en": "Daren",
+   "pt": "Daren"
+  },
+  {
+   "i": 146,
+   "n": 1008,
+   "som": "",
+   "en": "Crimson",
+   "pt": "Crimson"
+  },
+  {
+   "i": 147,
+   "n": 1009,
+   "som": "",
+   "en": "Demetre",
+   "pt": "Demetre"
+  },
+  {
+   "i": 148,
+   "n": 1010,
+   "som": "",
+   "en": "Far",
+   "pt": "Far"
+  },
+  {
+   "i": 149,
+   "n": 1011,
+   "som": "",
+   "en": "Butch",
+   "pt": "Butch"
+  },
+  {
+   "i": 150,
+   "n": 1012,
+   "som": "",
+   "en": "Beth",
+   "pt": "Beth"
+  },
+  {
+   "i": 151,
+   "n": 1013,
+   "som": "",
+   "en": "Missing",
+   "pt": "Desaparecidos"
+  },
+  {
+   "i": 152,
+   "n": 1014,
+   "som": "",
+   "en": "Market",
+   "pt": "Market"
+  },
+  {
+   "i": 153,
+   "n": 1015,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 154,
+   "n": 1016,
+   "som": "",
+   "en": "Town",
+   "pt": "Town"
+  },
+  {
+   "i": 155,
+   "n": 1017,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 156,
+   "n": 1018,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 157,
+   "n": 1019,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 158,
+   "n": 1020,
+   "som": "",
+   "en": "Jain",
+   "pt": "Jain"
+  },
+  {
+   "i": 159,
+   "n": 1021,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 160,
+   "n": 1022,
+   "som": "",
+   "en": "Store",
+   "pt": "Store"
+  },
+  {
+   "i": 161,
+   "n": 1023,
+   "som": "",
+   "en": "All-In-One",
+   "pt": "All-N-One"
+  },
+  {
+   "i": 162,
+   "n": 1024,
+   "som": "",
+   "en": "Falcon",
+   "pt": "Falcon"
+  },
+  {
+   "i": 163,
+   "n": 1025,
+   "som": "",
+   "en": "Nightclub",
+   "pt": "Nightclub"
+  },
+  {
+   "i": 164,
+   "n": 1026,
+   "som": "",
+   "en": "Greene",
+   "pt": "Greene"
+  },
+  {
+   "i": 165,
+   "n": 1027,
+   "som": "",
+   "en": "Hightower",
+   "pt": "Hightower"
+  },
+  {
+   "i": 166,
+   "n": 1028,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 167,
+   "n": 1029,
+   "som": "",
+   "en": "Romara",
+   "pt": "Romara"
+  },
+  {
+   "i": 168,
+   "n": 1030,
+   "som": "",
+   "en": "Go",
+   "pt": "Go"
+  },
+  {
+   "i": 169,
+   "n": 1031,
+   "som": "",
+   "en": "Trader",
+   "pt": "Trader"
+  },
+  {
+   "i": 170,
+   "n": 1032,
+   "som": "",
+   "en": "Harris",
+   "pt": "Harris"
+  },
+  {
+   "i": 171,
+   "n": 1033,
+   "som": "",
+   "en": "Death",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 172,
+   "n": 1034,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 173,
+   "n": 1035,
+   "som": "",
+   "en": "Old",
+   "pt": "Old"
+  },
+  {
+   "i": 174,
+   "n": 1036,
+   "som": "",
+   "en": "Oldtown",
+   "pt": "Oldtown"
+  },
+  {
+   "i": 175,
+   "n": 1037,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 176,
+   "n": 1038,
+   "som": "",
+   "en": "All",
+   "pt": "All"
+  },
+  {
+   "i": 177,
+   "n": 1100,
+   "som": "DECK_49",
+   "en": "You have no need to know anything else about me.",
+   "pt": "Você não precisa saber mais nada sobre mim."
+  },
+  {
+   "i": 178,
+   "n": 1101,
+   "som": "DECK_50",
+   "en": "Most people do not bandy the name of my organization around lightly.  We control the Hub.",
+   "pt": "Poucos pronunciam o nome da minha organização de maneira leviana. Nós controlamos o Hub."
+  },
+  {
+   "i": 179,
+   "n": 1102,
+   "som": "DECK_51",
+   "en": "My mother, finest woman I've ever known, gave me the idea for this, the finest entertainment establishment in all the Hub.",
+   "pt": "Minha mãe, a melhor mulher que já conheci, me deu a ideia deste, o melhor estabelecimento de entretenimento de todo o Hub."
+  },
+  {
+   "i": 180,
+   "n": 1103,
+   "som": "DECK_52",
+   "en": "They steal from the merchants and give to the poor, or some such nonsense.  They are inconsequential to me.  That old mutant, Harold would know more.",
+   "pt": "Roubam dos comerciantes para dar aos pobres, ou alguma bobagem do tipo. Não têm importância para mim. Aquele velho mutante, Harold, saberia mais."
+  },
+  {
+   "i": 181,
+   "n": 1104,
+   "som": "DECK_53",
+   "en": "He's the head of the police.  Nice guy, if you like the straight arrow, honest type.  Not like his father, now there was a loyal man.",
+   "pt": "Ele é o chefe da polícia. Sujeito simpático, se você gosta do tipo honesto e certinho. Não como o pai dele; aquele, sim, era um homem leal."
+  },
+  {
+   "i": 182,
+   "n": 1105,
+   "som": "DECK_54",
+   "en": "Harold's been around for some time.  He's over in Old Town.  A good source for certain types of information.",
+   "pt": "Harold está por aqui há bastante tempo. Fica em Old Town. Uma boa fonte para certos tipos de informação."
+  },
+  {
+   "i": 183,
+   "n": 1106,
+   "som": "DECK_55",
+   "en": "They control the water.  Go to the south end of the Merchant Market, you'll find them there.",
+   "pt": "Eles controlam a água. Vá até o extremo sul do Merchant Market, vai encontrá-los lá."
+  },
+  {
+   "i": 184,
+   "n": 1107,
+   "som": "DECK_56",
+   "en": "He's the head of the Water Merchants.",
+   "pt": "Ele é o chefe dos Water Merchants."
+  },
+  {
+   "i": 185,
+   "n": 1108,
+   "som": "DECK_57",
+   "en": "They used to control the hospital until the Children took over.  Now they sit and brood in their warehouse - very strange.  You will find them at the northwest end of the Merchant Market.",
+   "pt": "Eles controlavam o hospital até a Prole assumir. Agora ficam remoendo no armazém deles, muito estranho. Vai encontrá-los no extremo noroeste do Merchant Market."
+  },
+  {
+   "i": 186,
+   "n": 1109,
+   "som": "DECK_58",
+   "en": "He's the head of the Crimson Caravan.",
+   "pt": "Ele é o chefe da Crimson Caravan."
+  },
+  {
+   "i": 187,
+   "n": 1110,
+   "som": "DECK_59",
+   "en": "They're the last of the merchants, and I mean that literally.  Small time stuff, mostly.  Look northeast of the Merchant Market.",
+   "pt": "São os últimos dos comerciantes, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Merchant Market."
+  },
+  {
+   "i": 188,
+   "n": 1111,
+   "som": "DECK_60",
+   "en": "Amusing.  He considers himself the leader of the Far Go Traders.  More of a figurehead, actually.  He knows better than to interfere with my business.",
+   "pt": "Divertido. Ele se considera o líder dos Far Go Traders. Mais um figurante, na verdade. Sabe que não deve interferir nos meus negócios."
+  },
+  {
+   "i": 189,
+   "n": 1112,
+   "som": "DECK_61",
+   "en": "She's in charge of the Weapons Store.",
+   "pt": "Ela é a responsável pela Loja de Armas."
+  },
+  {
+   "i": 190,
+   "n": 1113,
+   "som": "DECK_62",
+   "en": "Something is making the Far Go Traders' caravans disappear.  I'd like to know the cause, since it does disrupt a piece of my business.",
+   "pt": "Algo está fazendo as caravanas dos Far Go Traders desaparecerem. Gostaria de saber a causa, já que isso atrapalha parte dos meus negócios."
+  },
+  {
+   "i": 191,
+   "n": 1114,
+   "som": "Deck_63",
+   "en": "It's in the center of town.",
+   "pt": "Fica no centro da cidade."
+  },
+  {
+   "i": 192,
+   "n": 1115,
+   "som": "DECK_64",
+   "en": "Myths and legends.  The Death Claw is supposedly a ghost or something.",
+   "pt": "Mitos e lendas. O Destroçador seria supostamente um fantasma ou coisa assim."
+  },
+  {
+   "i": 193,
+   "n": 1116,
+   "som": "DECK_65",
+   "en": "Old Town takes up the entire east side.  The skags live there.",
+   "pt": "Old Town ocupa todo o lado leste. Os skags moram lá."
+  },
+  {
+   "i": 194,
+   "n": 1117,
+   "som": "DECK_66",
+   "en": "Most merchants live there.  Simply go west from here.",
+   "pt": "A maioria dos comerciantes mora lá. É só ir para oeste daqui."
+  },
+  {
+   "i": 195,
+   "n": 1118,
+   "som": "DECK_67",
+   "en": "An annoying organization.  Soon they may need a demonstration in the management of power.",
+   "pt": "Uma organização irritante. Em breve talvez precisem de uma demonstração sobre como se administra o poder."
+  },
+  {
+   "i": 196,
+   "n": 1119,
+   "som": "DECK_68",
+   "en": "Morpheus is the head of the Children of the Cathedral.  He resides down in the Boneyard.",
+   "pt": "Morpheus é o chefe da Prole da Catedral. Ele reside lá no Boneyard."
+  },
+  {
+   "i": 197,
+   "n": 1120,
+   "som": "DECK_69",
+   "en": "She's presently the head of the Children of the Cathedral in the Hub.  I've reason to believe that may change soon.",
+   "pt": "No momento, ela é a chefe da Prole da Catedral no Hub. Tenho motivos para crer que isso pode mudar em breve."
+  },
+  {
+   "i": 198,
+   "n": 1121,
+   "som": "DECK_70",
+   "en": "One of the fabrications of the Children.  He's supposedly some minor diety, or something.",
+   "pt": "Uma das fabricações da Prole. Supostamente seria alguma divindade menor, ou coisa assim."
+  },
+  {
+   "i": 199,
+   "n": 1122,
+   "som": "DECK_71",
+   "en": "It's a small place that sells . . . fair weapons.  Over by the Far Go Traders.",
+   "pt": "É um lugarzinho que vende... armas razoáveis. Fica perto dos Far Go Traders."
+  },
+  {
+   "i": 200,
+   "n": 1123,
+   "som": "DECK_72",
+   "en": "Just out the door and to the north.  You can't miss it.",
+   "pt": "Saindo pela porta e seguindo para o norte. Você não vai errar."
+  },
+  {
+   "i": 201,
+   "n": 1124,
+   "som": "DECK_51",
+   "en": "My mother, finest woman I've ever known, gave me the idea for this, the finest entertainment establishment in all the Hub.",
+   "pt": "Minha mãe, a melhor mulher que já conheci, me deu a ideia deste, o melhor estabelecimento de entretenimento de todo o Hub."
+  },
+  {
+   "i": 202,
+   "n": 1125,
+   "som": "DECK_51",
+   "en": "My mother, finest woman I've ever known, gave me the idea for this, the finest entertainment establishment in all the Hub.",
+   "pt": "Minha mãe, a melhor mulher que já conheci, me deu a ideia deste, o melhor estabelecimento de entretenimento de todo o Hub."
+  },
+  {
+   "i": 203,
+   "n": 1126,
+   "som": "DECK_53",
+   "en": "He's the head of the police.  Nice guy, if you like the straight arrow, honest type.  Not like his father, now there was a loyal man.",
+   "pt": "Ele é o chefe da polícia. Sujeito simpático, se você gosta do tipo honesto e certinho. Não como o pai dele; aquele, sim, era um homem leal."
+  },
+  {
+   "i": 204,
+   "n": 1127,
+   "som": "DECK_56",
+   "en": "He's the head of the Water Merchants.",
+   "pt": "Ele é o chefe dos Water Merchants."
+  },
+  {
+   "i": 205,
+   "n": 1128,
+   "som": "DECK_62",
+   "en": "Something is making the Far Go Traders' caravans disappear.  I'd like to know the cause, since it does disrupt a piece of my business.",
+   "pt": "Algo está fazendo as caravanas dos Far Go Traders desaparecerem. Gostaria de saber a causa, já que isso atrapalha parte dos meus negócios."
+  },
+  {
+   "i": 206,
+   "n": 1129,
+   "som": "DECK_58",
+   "en": "He's the head of the Crimson Caravan.",
+   "pt": "Ele é o chefe da Crimson Caravan."
+  },
+  {
+   "i": 207,
+   "n": 1130,
+   "som": "DECK_59",
+   "en": "They're the last of the merchants, and I mean that literally.  Small time stuff, mostly.  Look northeast of the Merchant Market.",
+   "pt": "São os últimos dos comerciantes, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Merchant Market."
+  },
+  {
+   "i": 208,
+   "n": 1131,
+   "som": "DECK_59",
+   "en": "They're the last of the merchants, and I mean that literally.  Small time stuff, mostly.  Look northeast of the Merchant Market.",
+   "pt": "São os últimos dos comerciantes, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Merchant Market."
+  },
+  {
+   "i": 209,
+   "n": 1132,
+   "som": "DECK_60",
+   "en": "Amusing.  He considers himself the leader of the Far Go Traders.  More of a figurehead, actually.  He knows better than to interfere with my business.",
+   "pt": "Divertido. Ele se considera o líder dos Far Go Traders. Mais um figurante, na verdade. Sabe que não deve interferir nos meus negócios."
+  },
+  {
+   "i": 210,
+   "n": 1133,
+   "som": "DECK_64",
+   "en": "Myths and legends.  The Death Claw is supposedly a ghost or something.",
+   "pt": "Mitos e lendas. O Destroçador seria supostamente um fantasma ou coisa assim."
+  },
+  {
+   "i": 211,
+   "n": 1134,
+   "som": "DECK_64",
+   "en": "Myths and legends.  The Death Claw is supposedly a ghost or something.",
+   "pt": "Mitos e lendas. O Destroçador seria supostamente um fantasma ou coisa assim."
+  },
+  {
+   "i": 212,
+   "n": 1135,
+   "som": "DECK_65",
+   "en": "Old Town takes up the entire east side.  The skags live there.",
+   "pt": "Old Town ocupa todo o lado leste. Os skags moram lá."
+  },
+  {
+   "i": 213,
+   "n": 1136,
+   "som": "DECK_65",
+   "en": "Old Town takes up the entire east side.  The skags live there.",
+   "pt": "Old Town ocupa todo o lado leste. Os skags moram lá."
+  },
+  {
+   "i": 214,
+   "n": 1137,
+   "som": "DECK_67",
+   "en": "An annoying organization.  Soon they may need a demonstration in the management of power.",
+   "pt": "Uma organização irritante. Em breve talvez precisem de uma demonstração sobre como se administra o poder."
+  },
+  {
+   "i": 215,
+   "n": 1138,
+   "som": "DECK_72",
+   "en": "Just out the door and to the north.  You can't miss it.",
+   "pt": "Saindo pela porta e seguindo para o norte. Você não vai errar."
+  }
+ ]
+}

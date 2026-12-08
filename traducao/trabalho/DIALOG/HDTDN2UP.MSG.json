@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/HDTDN2UP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You cannot leave the hideout during this combat.",
+   "pt": "Você não pode sair do esconderijo durante este combate."
+  }
+ ]
+}

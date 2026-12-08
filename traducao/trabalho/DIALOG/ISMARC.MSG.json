@@ -1,0 +1,278 @@
+{
+ "arquivo": "DIALOG/ISMARC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a thin, angry-looking man.",
+   "pt": "Você vê um homem magro e de cara zangada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Ismarc.",
+   "pt": "Você vê Ismarc."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yeah, what do you want?",
+   "pt": "É, o que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hey, good singing.",
+   "pt": "Ei, bela cantoria."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Your singing makes my ears bleed.",
+   "pt": "Sua cantoria faz meus ouvidos sangrarem."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hoo!",
+   "pt": "Hoo!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Oh, great. You don't know how gratified that makes me. Go away.",
+   "pt": "Ah, ótimo. Você não faz ideia de como isso me deixa satisfeito. Vá embora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thanks. What can I do for ya?",
+   "pt": "Valeu. O que posso fazer por você?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Do you do music anywhere else?",
+   "pt": "Você toca em algum outro lugar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Just felt like tossing some money in the hat, so to speak.",
+   "pt": "Só deu vontade de jogar uns trocados no chapéu, por assim dizer."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Where did you learn to sing?",
+   "pt": "Onde você aprendeu a cantar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks for your time.",
+   "pt": "Valeu pelo seu tempo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What?!? I don't have time for this.",
+   "pt": "O quê?!? Não tenho tempo pra isso."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeah, I sing at the Hub sometimes, and I've visited the Brotherhood of\r\n Steel and Adytum with the caravans. Why do you ask?",
+   "pt": "É, às vezes canto no Hub, e já visitei a Irmandade do Aço e Adytum com as caravanas. Por que pergunta?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Can you tell me how to get to the Hub?",
+   "pt": "Pode me dizer como chegar ao Hub?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I need to know how to get to the Brotherhood.",
+   "pt": "Preciso saber como chegar à Irmandade."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "How do I get to Adytum?",
+   "pt": "Como chego a Adytum?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Um, never mind, thanks.",
+   "pt": "Hã, deixa pra lá, valeu."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "The Hub? Oh, it's just a short distance down south of Junktown. What else?",
+   "pt": "O Hub? Ah, fica pertinho, ao sul de Junktown. Mais alguma coisa?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "The Brotherhood is a couple days west and a little bit north of here.\r\n Don't go there, though. They won't let you in unless you're with a caravan.\r\n You need anything else?",
+   "pt": "A Irmandade fica a uns dois dias a oeste e um pouco ao norte daqui. Mas não vá lá. Eles não deixam ninguém entrar, a menos que esteja com uma caravana. Precisa de mais alguma coisa?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hmm. Head southwest of the Hub. Adytum is part of the Boneyard. It's a\r\n small, semi-industrial town. I didn't like it much there. What else do you want?",
+   "pt": "Hmm. Vá para o sudoeste do Hub. Adytum faz parte do Boneyard. É uma cidadezinha meio industrial. Não gostei muito de lá. O que mais você quer?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hey, thanks. It's hard being a starving artist. You got anything you\r\n need to know, you just ask.",
+   "pt": "Ei, valeu. É difícil ser artista e viver na miséria. Se precisar saber de alguma coisa, é só perguntar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I appreciate the thought and all, but you're strapped worse than I am.",
+   "pt": "Agradeço o gesto e tudo, mas você está mais sem grana do que eu."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ah, I picked it up here and there. Learned a little from an old singer\r\n at the Hub, and got some music from the scavs in Adytum, in the Boneyard. You\r\n know. Just takes some practice.",
+   "pt": "Ah, fui pegando aqui e ali. Aprendi um pouco com um velho cantor do Hub e peguei umas músicas com os Saqueadores de Adytum, no Boneyard. Sabe como é. Só precisa de prática."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "There is a man singing raucously in the corner.",
+   "pt": "Há um homem cantando de forma escandalosa no canto."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Your head is a bowl!",
+   "pt": "Sua cabeça é uma tigela!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "It's round like a mole!",
+   "pt": "Redonda feito uma panela!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'd rather fry!",
+   "pt": "Prefiro fritar..."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Than pay you the toll!",
+   "pt": "Do que o pedágio pagar!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I know your mind",
+   "pt": "Eu conheço a sua mente"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "It's a steel cage",
+   "pt": "É uma jaula de aço"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Raging inside is . . .",
+   "pt": "Dentro dela se enfurece..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "The DeathClaw",
+   "pt": "O Destroçador"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I need you",
+   "pt": "Preciso de você"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Like a bad dose of poison",
+   "pt": "Feito uma dose ruim de veneno"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I need you",
+   "pt": "Preciso de você"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Like a rad scorpion strike",
+   "pt": "Feito uma picada de Escorpião Radioativo"
+  }
+ ]
+}

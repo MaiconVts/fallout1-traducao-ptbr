@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/MASTER2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This is where you make your mark on the world. (a small pile of ash",
+   "pt": "É aqui que você deixa a sua marca no mundo. (uma pequena pilha de cinzas"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "This is where you make your mark on the world. (a small pile of ash",
+   "pt": "É aqui que você deixa a sua marca no mundo. (uma pequena pilha de cinzas"
+  },
+  {
+   "i": 6,
+   "n": 108,
+   "som": "",
+   "en": "Time left:  ",
+   "pt": "Tempo restante:  "
+  },
+  {
+   "i": 7,
+   "n": 109,
+   "som": "",
+   "en": " seconds.",
+   "pt": " segundos."
+  },
+  {
+   "i": 8,
+   "n": 110,
+   "som": "",
+   "en": "This is where you make your mark on the world. (a small pile of ash",
+   "pt": "É aqui que você deixa a sua marca no mundo. (uma pequena pilha de cinzas"
+  }
+ ]
+}

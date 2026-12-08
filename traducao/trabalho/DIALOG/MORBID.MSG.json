@@ -1,0 +1,964 @@
+{
+ "arquivo": "DIALOG/MORBID.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Doc Morbid.",
+   "pt": "Você vê Doc Morbid."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm Doc Morbid, can I help you?",
+   "pt": "Sou o Doc Morbid, posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yeah, I need some help.",
+   "pt": "Sim, preciso de ajuda."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I need some medical assistance.",
+   "pt": "Preciso de assistência médica."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "No, not today.",
+   "pt": "Não, hoje não."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nng.",
+   "pt": "Nng."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ya.",
+   "pt": "Aham."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, ok, then. Do come back.",
+   "pt": "Bem, tudo bem, então. Volte sempre."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, if not today, then perhaps sometime in the near\r\n future.",
+   "pt": "Bem, se não hoje, talvez num futuro próximo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hopefully not. Bye.",
+   "pt": "Espero que não. Tchau."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "We'll just have to see, now won't we. But I doubt it.",
+   "pt": "Vamos ter que ver, não é? Mas duvido."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hmm, lets have a look.",
+   "pt": "Hmm, vejamos."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You seem to be in nearly perfect health. That will be $10\r\n for the examination.",
+   "pt": "Você parece estar em saúde quase perfeita. Serão $10 pelo exame."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ten caps for you to tell me that? You gotta be kidding.",
+   "pt": "Dez Tampas só para me dizer isso? Só pode ser brincadeira."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Here you go. Take your money.",
+   "pt": "Aqui está. Pegue seu dinheiro."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I never joke. Especially when it comes to physical trauma.\r\n You will pay or I'll have to resort to other forms of\r\n compensation, many of which are much more painful then\r\n just paying my fee.",
+   "pt": "Eu nunca brinco. Principalmente quando se trata de trauma físico. Você vai pagar ou terei que recorrer a outras formas de compensação, muitas delas bem mais dolorosas do que simplesmente pagar meus honorários."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Ok, here's your money.",
+   "pt": "Tudo bem, aqui está o seu dinheiro."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Bite me. I'm leaving.",
+   "pt": "Vá catar coquinho. Estou indo embora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Have it your way. Cougar, Flash. Show our 'patient' to\r\n the lab.",
+   "pt": "Como quiser. Cougar, Flash. Levem nosso 'paciente' ao laboratório."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thank you for your business. Come again.",
+   "pt": "Obrigado pela preferência. Volte sempre."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You do not have enough money. I have a very special way\r\n of dealing with debtors - I don't. Flash and Cougar,\r\n take our new found source of income to the lab for\r\n processing.",
+   "pt": "Você não tem dinheiro suficiente. Tenho um jeito muito especial de lidar com devedores - não lido. Flash e Cougar, levem nossa nova fonte de renda ao laboratório para processamento."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Ok, I have your test results:",
+   "pt": "Certo, tenho os resultados dos seus exames:"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You are ",
+   "pt": "Você está "
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The total cost will be $",
+   "pt": "O custo total será de $"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": ". Payment is due before\r\n treatment. No exceptions. Will you pay?",
+   "pt": ". O pagamento é adiantado, antes do tratamento. Sem exceções. Vai pagar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yes, I will pay.",
+   "pt": "Sim, vou pagar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No, I don't have the money. Will you float me?",
+   "pt": "Não, não tenho o dinheiro. Pode me adiantar?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Ya.",
+   "pt": "Aham."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Nã."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "No. I don't loan anyone, and I mean anyone, any amount\r\n of money. Go away, you pauper.",
+   "pt": "Não. Não faço empréstimo a ninguém, e digo ninguém, de valor nenhum. Vá embora, miserável."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "It's your life. Good-Bye.",
+   "pt": "A vida é sua. Adeus."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Excellent. Let's begin. This might hurt a little . . .",
+   "pt": "Excelente. Vamos começar. Pode doer um pouquinho..."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "There you go. Come back again!",
+   "pt": "Pronto. Volte sempre!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Oh, back so soon. What can I help you with?",
+   "pt": "Ah, de volta tão cedo. Em que posso ajudar?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Nothing, just making small talk.",
+   "pt": "Nada, só puxando conversa."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Wock!",
+   "pt": "Uóc!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Please make it somewhere else, I'm busy.",
+   "pt": "Por favor, faça isso em outro lugar, estou ocupado."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Hmmm. I don't like your looks, stranger. But what can\r\n I do for you? I never, ever turn away a paying customer.",
+   "pt": "Hmmm. Não gosto da sua cara, viajante. Mas o que posso fazer por você? Eu nunca, jamais, recuso um cliente que paga."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I need some help.",
+   "pt": "Preciso de ajuda."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I need some medical assistance.",
+   "pt": "Preciso de assistência médica."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Nothing today, thanks.",
+   "pt": "Nada hoje, valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hep.",
+   "pt": "Ép."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Oh, It's you again. I like your style, even if I don't like\r\n you. What can I help you with, now?",
+   "pt": "Ah, é você de novo. Gosto do seu estilo, mesmo não gostando de você. Em que posso ajudar agora?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Nothing, just making small talk.",
+   "pt": "Nada, só puxando conversa."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Wock!",
+   "pt": "Uóc!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Oh, It's a customer! What can I help you with?",
+   "pt": "Ah, um cliente! Em que posso ajudar?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Nothing, just making small talk.",
+   "pt": "Nada, só puxando conversa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You seem exited to see me. Why?",
+   "pt": "Você parece muito feliz em me ver. Por quê?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Wock!",
+   "pt": "Uóc!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "My business has dropped off recently. I'm happy to see\r\n any customers, these days. Not that I mind your company, of course.",
+   "pt": "Meu movimento caiu ultimamente. Fico feliz em ver qualquer cliente hoje em dia. Não que eu me importe com a sua companhia, é claro."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Excellent, I need some healing.",
+   "pt": "Excelente, preciso de cura."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Why has your business dropped off?",
+   "pt": "Por que seu movimento caiu?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Of course, I understand. Have a good day.",
+   "pt": "Claro, entendo. Tenha um bom dia."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well, if you do need anything, please stop by. No one can beat my service!",
+   "pt": "Bem, se precisar de alguma coisa, passe por aqui. Ninguém supera o meu atendimento!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "In case you haven't noticed, I got some competition.",
+   "pt": "Caso não tenha notado, tenho concorrência."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": " Complaining to Killian won't do anything. He doesn't see\r\n anything wrong with the newcomers.",
+   "pt": " Reclamar com o Killian não vai adiantar nada. Ele não vê nada de errado com os recém-chegados."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": " Those damn Children have moved in next door, and\r\n all, um, much of my business has gone to them. I don't like it, but I can't\r\n lower my prices to match theirs. I can only provide better service.",
+   "pt": " Esses malditos da Prole se mudaram para a porta ao lado, e todo, hã, boa parte do meu movimento foi para eles. Não gosto disso, mas não posso baixar meus preços para igualar os deles. Só posso oferecer um serviço melhor."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Ahh, I do need some healing.",
+   "pt": "Ahh, eu preciso mesmo de cura."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Hmm, better prices, interesting. Thank you.",
+   "pt": "Hmm, preços melhores, interessante. Valeu."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Ahh, a repeat customer. Excellent these days! How can\r\n I help you?",
+   "pt": "Ahh, um cliente que volta. Excelente nestes tempos! Em que posso ajudar?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Nothing, just making small talk.",
+   "pt": "Nada, só puxando conversa."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Wock!",
+   "pt": "Uóc!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I hope you have a good reason for disturbing me. My time is extremely\r\n valuable.",
+   "pt": "Espero que tenha um bom motivo para me incomodar. Meu tempo é extremamente valioso."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I'm dying here! Please help!",
+   "pt": "Estou morrendo aqui! Por favor, ajude!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I'm sorry for disturbing you, but I need assistance.",
+   "pt": "Desculpe incomodar, mas preciso de ajuda."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Aggh!",
+   "pt": "Aaagh!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I don't find your humor funny. Please leave so I can\r\n return to my work.",
+   "pt": "Não acho graça no seu humor. Por favor, saia para eu voltar ao trabalho."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hmm. Well, you seem fine to me. Perhaps you need some rest.\r\n Try the Crash House, around the corner. Good night.",
+   "pt": "Hmm. Bem, você me parece bem. Talvez precise de descanso. Tente a Crash House, virando a esquina. Boa noite."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'm sorry, I don't treat idiots at this time of night.\r\n Something about full moons and lunacy, I suppose.\r\n Have a good night.",
+   "pt": "Desculpe, não trato idiotas a esta hora da noite. Algo sobre lua cheia e loucura, suponho. Tenha uma boa noite."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You again. I hope you have another good reason for disturbing\r\n me . . .",
+   "pt": "Você de novo. Espero que tenha outro bom motivo para me incomodar..."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm dying here! Please help!",
+   "pt": "Estou morrendo aqui! Por favor, ajude!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I'm sorry for disturbing you, but I need assistance.",
+   "pt": "Desculpe incomodar, mas preciso de ajuda."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Aggh!",
+   "pt": "Aaagh!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "perfectly healthy,",
+   "pt": "perfeitamente saudável,"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "slightly wounded,",
+   "pt": "com ferimentos leves,"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "moderately wounded,",
+   "pt": "com ferimentos moderados,"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "seriously wounded,",
+   "pt": "com ferimentos graves,"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "near death,",
+   "pt": "à beira da morte,"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": " in my medical opinion.",
+   "pt": " na minha opinião médica."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": " according to my tests.",
+   "pt": " de acordo com os meus exames."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": " without a doubt.",
+   "pt": " sem dúvida."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": " in my humble opinion.",
+   "pt": " na minha humilde opinião."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": " You are definitely suffering from poison.",
+   "pt": " Você definitivamente está sofrendo de envenenamento."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": " You have been poisoned.",
+   "pt": " Há veneno no seu organismo."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": " Did you know you are poisoned?",
+   "pt": " Sabia que há veneno no seu corpo?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": " You have a deadly toxin in your bloodstream.",
+   "pt": " Há uma toxina mortal na sua corrente sanguínea."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": " You have minor radiation poisoning.",
+   "pt": " Você tem um envenenamento por radiação leve."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": " You have some serious radiation poisoning.",
+   "pt": " Você tem um envenenamento por radiação grave."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": " Your body has absorbed an incredible amount of radiation.",
+   "pt": " Seu corpo absorveu uma quantidade incrível de radiação."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": " I have never seen such readings on my radscanner.\r\n I think you are about to die. I give you two to three weeks.",
+   "pt": " Nunca vi essas leituras no meu scanner de radiação. Acho que você está prestes a morrer. Dou duas a três semanas."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": " There is not much I can do about it.",
+   "pt": " Não há muito que eu possa fazer a respeito."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I hope you have a good reason for disturbing me. My time is extremely\r\n valuable.",
+   "pt": "Espero que tenha um bom motivo para me incomodar. Meu tempo é extremamente valioso."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I'm dying here! Please help!",
+   "pt": "Estou morrendo aqui! Por favor, ajude!"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I'm sorry for disturbing you, but I need some assistance.",
+   "pt": "Desculpe incomodar, mas preciso de ajuda."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Aggh!",
+   "pt": "Aaagh!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I don't find your humor funny. Please leave so I can return to my work.",
+   "pt": "Não acho graça no seu humor. Por favor, saia para eu voltar ao trabalho."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Hmm. Well, you seem fine to me. Perhaps you need some rest. Try the\r\n Crash House, around the corner. Good night.",
+   "pt": "Hmm. Bem, você me parece bem. Talvez precise de descanso. Tente a Crash House, virando a esquina. Boa noite."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I'm sorry, I don't treat idiots at night. Something about full moons\r\n and lunacy, I suppose. Have a good night.",
+   "pt": "Desculpe, não trato idiotas à noite. Algo sobre lua cheia e loucura, suponho. Tenha uma boa noite."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You again. I hope you have another good reason for disturbing me . . .",
+   "pt": "Você de novo. Espero que tenha outro bom motivo para me incomodar..."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Trespasser! This is a private room!",
+   "pt": "Entrada proibida! Este é um quarto privado!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Throw down, butcher!",
+   "pt": "Lute, açougueiro!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Wait!",
+   "pt": "Espere!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Ack!",
+   "pt": "Argh!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Don't try to talk your way out of this one!",
+   "pt": "Não tente se safar com conversa!"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Why should I?",
+   "pt": "Por que eu deveria?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I'm no danger to you!",
+   "pt": "Não represento perigo para você!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "I'm putting a stop to your operation, right here, right now!",
+   "pt": "Vou pôr fim à sua operação, aqui e agora!"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "No! I won't let you shut down my operation! Gretch, get ",
+   "pt": "Não! Não vou deixar você fechar a minha operação! Gretch, pegue "
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Why?!",
+   "pt": "Por quê?!"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "I know what you are doing here, and I won't stop you.",
+   "pt": "Sei o que você está fazendo aqui e não vou impedir."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "You are obviously far more powerful than I am.",
+   "pt": "É evidente que você tem muito mais poder do que eu."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "That is true. Unfortunately, you have seen too much. Hmm.",
+   "pt": "Isso é verdade. Infelizmente, você viu demais. Hmm."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": " You will have to be dealt with. Sorry.",
+   "pt": " Terei que lidar com você. Sinto muito."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": " You must prove your sincerity. And I might be able to make a little\r\n profit out of this deal.",
+   "pt": " Você precisa provar sua sinceridade. E talvez eu consiga um pequeno lucro com este acordo."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "O que quer dizer?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "No deals, no way.",
+   "pt": "Nada de acordos, de jeito nenhum."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Fine. Have it your way!",
+   "pt": "Ótimo. Como quiser!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I will take something from you. And then we will be even.",
+   "pt": "Vou tirar algo de você. E então ficaremos quites."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "No way.",
+   "pt": "De jeito nenhum."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Excellent!",
+   "pt": "Excelente!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Doc Morbid reaches up with a surgical tool, and, before you can react,\r\n removes one of your eyes. It is extremely painful.",
+   "pt": "Doc Morbid levanta um instrumento cirúrgico e, antes que você possa reagir, arranca um dos seus olhos. É extremamente doloroso."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Now, half of what you have just seen is mine again.",
+   "pt": "Agora, metade do que você acabou de ver é minha de novo."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "YOU RIPPED OUT MY EYE! YOU MOTHER . . . ",
+   "pt": "VOCÊ ARRANCOU MEU OLHO! SEU FILHO DA... "
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Now, now. Watch your language.",
+   "pt": "Calma, calma. Olhe a linguagem."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "The doctor is out.",
+   "pt": "O médico saiu."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I know about you and Iguana Bob, you filthy butcher.",
+   "pt": "Sei sobre você e o Iguana Bob, seu açougueiro nojento."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Wh . . . what could you possibly mean?",
+   "pt": "O... o que você poderia querer dizer?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "I had a little conversation with your troll . . .",
+   "pt": "Tive uma conversinha com o seu brutamontes..."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "[He looks shiftily from side to side] That proves nothing. Gretch is a\r\n little . . . slow in the head. No one listens to him around here. You had\r\n best leave.",
+   "pt": "[Ele olha de um lado para o outro, desconfiado] Isso não prova nada. O Gretch é um pouco... lento da cabeça. Ninguém dá ouvidos a ele por aqui. É melhor você ir embora."
+  }
+ ]
+}

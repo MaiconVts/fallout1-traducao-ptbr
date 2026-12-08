@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GUIDO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Guido.",
+   "pt": "Você vê Guido."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I say you just use brute force. It don't take that much to bust a knee cap.",
+   "pt": "Eu digo que é só usar a força bruta. Não precisa de muito pra arrebentar uma rótula."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Who cares about shock value? We ain't artists, we're professionals. Uh, Leone, someone's trying to talk to\r\n us. Aren't we supposed to kill them if they do that?",
+   "pt": "Quem liga pro efeito de choque? A gente não é artista, é profissional. Hã, Leone, tem alguém tentando falar com a gente. Não era pra matar quem faz isso?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I say you just use brute force. It don't take that much to bust a knee cap.",
+   "pt": "Eu digo que é só usar a força bruta. Não precisa de muito pra arrebentar uma rótula."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I ain't paid to talk.",
+   "pt": "Não me pagam pra conversar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who cares about shock value? We ain't artists, we're professionals. Uh, Leone, someone's trying to talk to us. Aren't we supposed to kill them if they do that?",
+   "pt": "Quem liga pro efeito de choque? A gente não é artista, é profissional. Hã, Leone, tem alguém tentando falar com a gente. Não era pra matar quem faz isso?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I say you just use brute force. It don't take that much to bust a knee cap.",
+   "pt": "Eu digo que é só usar a força bruta. Não precisa de muito pra arrebentar uma rótula."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who cares about shock value? We ain't artists, we're professionals. Uh, Leone, someone's trying to talk to\r\n us. Aren't we supposed to kill them if they do that?",
+   "pt": "Quem liga pro efeito de choque? A gente não é artista, é profissional. Hã, Leone, tem alguém tentando falar com a gente. Não era pra matar quem faz isso?"
+  }
+ ]
+}

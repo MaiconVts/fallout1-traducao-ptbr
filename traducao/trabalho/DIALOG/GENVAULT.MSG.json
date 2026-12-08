@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/GENVAULT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Vault dweller.",
+   "pt": "Você vê um habitante do Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I can't believe that you betrayed us!",
+   "pt": "Não acredito que você nos traiu!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Traitor!",
+   "pt": "Que traição!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hate you. Why did you ever come back?!",
+   "pt": "Eu odeio você. Por que você foi voltar?!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I hope you choke on your vileness!",
+   "pt": "Espero que você se engasgue com a sua vileza!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thank you for saving us.",
+   "pt": "Agradeço por nos salvar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I was a little unsure that you could do it,\r\n but I trust you now.",
+   "pt": "Eu estava meio em dúvida se você conseguiria, mas agora eu confio em você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Thank you! Thank you!",
+   "pt": "Valeu! Valeu mesmo!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You are a hero. My little boy wants to be just like you when he grows\r\n up. I don't know if I like that.",
+   "pt": "Você é um herói. O meu filhinho quer ser igualzinho a você quando crescer. Não sei se gosto disso."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You are a heroine. My little girl wants to be\r\n just like you when she grows up. I don't know if I like that.",
+   "pt": "Você é uma heroína. A minha filhinha quer ser igualzinha a você quando crescer. Não sei se gosto disso."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You are a swell guy!",
+   "pt": "Você é um cara e tanto!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You are a swell gal!",
+   "pt": "Você é uma mulher e tanto!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Are you sure you need that in here?",
+   "pt": "Você precisa mesmo disso aqui dentro?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That's a weapon!",
+   "pt": "Isso é uma arma!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Have you actually used that against someone?",
+   "pt": "Você realmente já usou isso contra alguém?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Why do you think it is necessary to carry a\r\n weapon in here?",
+   "pt": "Por que você acha necessário andar com uma arma aqui dentro?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "It's good to see you again.",
+   "pt": "É bom ver você de novo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm glad you are doing well.",
+   "pt": "Que bom que você está bem."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You look OK to me. All those rumors must be\r\n untrue.",
+   "pt": "Você me parece bem. Esses boatos todos devem ser mentira."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hi ",
+   "pt": "Oi, "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": ". Keep\r\n up the good work.",
+   "pt": ". Continue assim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I hope everything is going well out there.\r\n We sure could use the water.",
+   "pt": "Espero que esteja tudo bem lá fora. Nós bem que precisamos da água."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "We are starting to run out of water. This\r\n is terrible!",
+   "pt": "Estamos começando a ficar sem água. Isso é terrível!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Please hurry and find that chip. We need\r\n you.",
+   "pt": "Por favor, se apresse e encontre aquele chip. Precisamos de você."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm glad you are doing well. Keep up the\r\n good work.",
+   "pt": "Que bom que você está bem. Continue assim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I hate to say this, but if you don't find\r\n the water chip soon, we're all going to\r\n die.",
+   "pt": "Odeio dizer isto, mas, se você não encontrar logo o chip de água, vamos todos morrer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "My little one is always crying in the middle\r\n of the night for a drink of water and I\r\n can't give her anything.",
+   "pt": "A minha pequena vive chorando no meio da noite por um gole de água, e eu não tenho nada para dar a ela."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "We're not going to make it, are we?",
+   "pt": "Não vamos conseguir, não é?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The water rations are coming to an end.",
+   "pt": "As rações de água estão acabando."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The hydroponics section has closed down\r\n now. It means our food supply is running out.",
+   "pt": "A seção de hidroponia fechou. Isso quer dizer que o nosso estoque de comida está acabando."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hmm. You still look human to me. It can't be\r\n all that bad outside.",
+   "pt": "Hmm. Você ainda tem aparência humana. Não deve ser tão ruim assim lá fora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Hi ",
+   "pt": "Oi, "
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I hope you are doing well on your quest.",
+   "pt": "Espero que a sua missão esteja indo bem."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "See you around.",
+   "pt": "A gente se vê."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Have you talked to the Overseer recently?",
+   "pt": "Você falou com o Supervisor ultimamente?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "The Overseer is very concerned about the\r\n status of your mission.",
+   "pt": "O Supervisor está muito preocupado com o andamento da sua missão."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You need to hurry. We can't afford any failure\r\n on your part.",
+   "pt": "Você precisa se apressar. Não podemos admitir nenhuma falha da sua parte."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I hope you are doing the best you can.",
+   "pt": "Espero que você esteja fazendo o melhor que pode."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "This is no time to rest, get back out there.",
+   "pt": "Não é hora de descansar, volte lá para fora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "This isn't what you are supposed to be doing,\r\n is it?",
+   "pt": "Não é isso que você deveria estar fazendo, é?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "We're going to die, and it's your fault.",
+   "pt": "Vamos morrer, e a culpa é sua."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Don't just stand here, get back out there! Now!",
+   "pt": "Não perca tempo aqui, volte lá para fora! Agora!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "If we die, it will be your fault.",
+   "pt": "Se morrermos, a culpa será sua."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "The outside has corrupted you, hasn't it?",
+   "pt": "O mundo lá fora corrompeu você, não foi?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Just leave me alone.",
+   "pt": "Só me deixe em paz."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I think you should leave me and my family\r\n alone, ",
+   "pt": "Acho que você deveria deixar a mim e à minha família em paz, "
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": ". It\r\n would be for the best.",
+   "pt": ". Seria o melhor."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You should be ashamed of yourself.",
+   "pt": "Você devia ter vergonha."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "And to think that I used to like you.",
+   "pt": "E pensar que eu gostava de você."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "The Vault dweller refuses to talk to you.",
+   "pt": "O habitante do Refúgio se recusa a falar com você."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "An empty stare meets your request to talk.",
+   "pt": "Um olhar vazio é a resposta ao seu pedido para conversar."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I regret that we picked you to go outside.",
+   "pt": "Lamento que tenhamos escolhido você para ir lá fora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "The water is foul, but your company is worse.",
+   "pt": "A água está podre, mas a sua companhia é pior."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Go away. Just leave. You can redeem yourself\r\n by finding that water chip.",
+   "pt": "Vá embora. Simplesmente saia. Você pode se redimir encontrando aquele chip de água."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I hope you are satisfied.",
+   "pt": "Espero que você fique feliz com isso."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "The Vault dweller refuses to talk to you.",
+   "pt": "O habitante do Refúgio se recusa a falar com você."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You caused this! You probably broke the water chip\r\n in the first place, too!",
+   "pt": "Foi você que causou isso! Aposto que foi você quem quebrou o chip de água, para começar!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I hate you. I really, really hate you.",
+   "pt": "Eu odeio você. Odeio mesmo, mesmo."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "The Vault dweller just sobs great big tears.",
+   "pt": "O habitante do Refúgio só soluça, com lágrimas enormes."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Your request to talk is met by a cold stare.",
+   "pt": "O seu pedido para conversar é recebido com um olhar frio."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "It's late. Come back some other time.",
+   "pt": "Está tarde. Volte outra hora."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "The Vault dweller is resting.",
+   "pt": "O habitante do Refúgio está descansando."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/SCRIBEA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Scribe",
+   "pt": "Escriba"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Research is one of my favorite things to do. I feel like I'm\r\n trying to solve a mystery.",
+   "pt": "Pesquisar é uma das coisas que mais gosto de fazer. Parece que estou tentando resolver um mistério."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Being a scribe is the best. You get to study all the old\r\n technologies and try to develop new ones.",
+   "pt": "Ser Escriba é o melhor. A gente estuda todas as tecnologias antigas e tenta desenvolver novas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "These terminals could use an enhancement.\r\n Maybe we should put the display over here.",
+   "pt": "Estes terminais poderiam ser melhorados. Talvez devêssemos colocar o monitor aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, I'm right in the middle of a possible breakthrough.\r\n I can't talk right now.",
+   "pt": "Desculpe, estou no meio de uma possível descoberta. Não posso conversar agora."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hey Initiate. You should train to be a Scribe, if you haven't\r\n decided yet.",
+   "pt": "Ei, Iniciante. Você deveria treinar para ser Escriba, se ainda não decidiu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Us Scribes design all the equipment, weapons, and supplies.\r\n It's quite exciting.",
+   "pt": "Nós, os Escribas, projetamos todo o equipamento, as armas e os suprimentos. É bem empolgante."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Please don't disturb me. I'm trying to finish my research.",
+   "pt": "Por favor, não me perturbe. Estou tentando terminar a minha pesquisa."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "That's Vree right there. She's also a scribe.",
+   "pt": "Aquela ali é a Vree. Ela também é Escriba."
+  }
+ ]
+}

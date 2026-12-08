@@ -1,0 +1,34 @@
+{100}{}{Você vê um prisioneiro sujo e imundo.}
+{101}{}{Um prisioneiro da segunda cela não é como os outros. Ele fica de pé, ereto, e olha você bem nos olhos.}
+{102}{}{O prisioneiro encara a parede, sem expressão.}
+{103}{}{O prisioneiro ignora suas tentativas de conversa.}
+{104}{}{Ele lança um olhar desvairado para você por um instante e depois vira o rosto.}
+{105}{}{Ela olha para você por um instante e depois baba.}
+{106}{}{Você não obtém resposta.}
+{107}{}{Estamos livres! Estamos livres!}
+{108}{}{A sua laia é repugnante. Não fale comigo.}
+{109}{}{Quib!}
+{110}{}{Você não tem o direito de falar comigo desse jeito.}
+{111}{}{Você não entende. Eu vim para libertar vocês.}
+{112}{}{Não zombe de mim.}
+{113}{}{Eu não tenho direitos e não ligo a mínima. Vá embora e nos deixe em paz.}
+{114}{}{Eu me recuso a dar qualquer informação. Deixe-me em paz.}
+{115}{}{Hng!!}
+{116}{}{Eu vim mesmo para libertar vocês. Sou um humano normal.}
+{117}{}{Se é assim que você quer. Claro. Adeus.}
+{118}{}{Já esqueceu que tentou esse truque na semana passada? Não caí naquela vez e não vou cair agora.}
+{119}{}{O quê? Sem capuz para se esconder? Sua natureza traiçoeira é evidente.}
+{120}{}{Eu vim libertar vocês.}
+{121}{}{Então, adeus.}
+{122}{}{Você é cruel. Deixe-nos em paz.}
+{123}{}{Não vou abrir o bico sobre o meu povo. Você não pode forçar um homem a trair a si mesmo, só pode forçá-lo a parar de viver.}
+{124}{}{Você não entende mesmo. Sou um ser humano, vim resgatá-la.}
+{125}{}{Nem preciso forçar você a apodrecer no inferno. Você já está fazendo isso muito bem por conta própria.}
+{126}{}{Você continua zombando de mim.}
+{127}{}{Da boca de um homem saem as palavras da serpente.}
+{128}{}{Certo, eu imaginava. Vá embora e nos deixe em paz.}
+{200}{}{O prisioneiro parece sujo e cansado. A coleira em volta do pescoço é nova e brilhante.}
+{201}{}{O prisioneiro olha de volta para você com um olhar vazio. Você nota uma coleira em volta do pescoço.}
+{300}{}{Uma placa na parede diz: 'Proibida a entrada. Área segura. Somente tratadores de prisioneiros!'}
+{301}{}{Você ganha }
+{302}{}{ pontos de experiência por libertar prisioneiros do sofrimento.}

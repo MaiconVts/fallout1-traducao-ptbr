@@ -1,0 +1,845 @@
+{
+ "arquivo": "DIALOG/FGTCARVN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Fargo Traders Caravan Driver.",
+   "pt": "Você vê o Motorista da Caravana da Far Go Traders."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi, if you're wantin' a job on a caravan, you should talk to Rutger.  He's just over there.",
+   "pt": "Oi, se você quer trabalho numa caravana, fale com o Rutger. Ele está logo ali."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're gonna need to talk to Rutger.",
+   "pt": "Você vai ter que falar com o Rutger."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "So you signed up.  Good to hear it.  So ya know, we leave just about every ten days. That's\r\n the 8th, 18th, and 28th of each month.  Right now we're making runs to The Brotherhood, Junktown and the LA Boneyard.",
+   "pt": "Então você entrou pra equipe. Que bom. Pra você saber, a gente parte mais ou menos a cada dez dias. Ou seja, nos dias 8, 18 e 28 de cada mês. No momento, estamos fazendo viagens para a Irmandade, Junktown e o Boneyard de LA."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "So what's the pay?",
+   "pt": "E o pagamento?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Um.",
+   "pt": "Hã."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You'll get 400 hubbucks. You might be sayin' that it ain't that much, but we go out often and you ain't\r\n gonna lose your life that easy.  But you get that pay going each way, not that you have to go each way, but you'll\r\n get a total of 800 if you do. ",
+   "pt": "Você recebe 400 Hub Bucks. Pode parecer pouco, mas a gente sai sempre e não é fácil perder a vida por aí. E você recebe esse valor em cada trecho. Não que você precise fazer os dois, mas se fizer, são 800 no total."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " We're headin' out today.  You interested?",
+   "pt": " Estamos de saída hoje. Tem interesse?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " We take off on ",
+   "pt": " Saímos no dia "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Empty",
+   "pt": "Vazio"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": ". You interested?",
+   "pt": ". Tem interesse?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'll still give you a job, even though... never mind.  Are you interested?",
+   "pt": "Eu ainda te dou um trabalho, mesmo que... deixa pra lá. Tem interesse?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sure. ",
+   "pt": "Claro."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Maybe.",
+   "pt": "Talvez."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yaya.",
+   "pt": "Xim."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Tae?",
+   "pt": "Tá?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Alrighty.  Not a problem.  Just let me know if you change your mind.",
+   "pt": "Beleza. Sem problema. Só me avise se mudar de ideia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Would you just make up your mind?",
+   "pt": "Dá pra decidir de uma vez?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Come back by if you end up looking for something to do.  That's the 8st, 18th, and 28th. Bye.",
+   "pt": "Volte aqui se estiver procurando algo pra fazer. São os dias 8, 18 e 28. Tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh, it ain't gonna work if you can't tell your right foot from your left.  Sorry big guy.",
+   "pt": "Ah, não vai dar certo se você não sabe distinguir o pé direito do esquerdo. Desculpe, mas não dá."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Head on back when your feeling better.",
+   "pt": "Volte quando estiver se sentindo melhor."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Man, you don't seem to be doing well.   You should get something in your stomach, just stay clar of Bob's.",
+   "pt": "Cara, você não parece nada bem. Devia pôr algo no estômago, só fique longe do Bob's."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Get on out of here!",
+   "pt": "Suma daqui!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Couldn't just leave my stuff alone, could you?  Why did you do it?",
+   "pt": "Não conseguiu deixar minhas coisas em paz, né? Por que você fez isso?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Cuz I'm a mean green moth'a from outer space, and I'm... 'bad'!",
+   "pt": "Porque eu sou a maldade verde vinda do espaço sideral, e eu sou... do mal!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I didn't want to, but I'm starving and I have kids to feed.",
+   "pt": "Eu não queria, mas estou morrendo de fome e tenho filhos pra alimentar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'll carve your heart out with a spoon! ",
+   "pt": "Vou arrancar o seu coração com uma colher!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "(Surrender)",
+   "pt": "(Render-se)"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "(Attack)",
+   "pt": "(Atacar)"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "So you just spit in my face huh?  I guess the only way to get this through your thick skull, is to remove it\r\n from that neck of yours.",
+   "pt": "Então você cuspiu na minha cara, é? Acho que o único jeito de isso entrar na sua cabeça dura é tirando ela desse seu pescoço."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Fine, but that don't make it right.  You still are gonna have to get out of here.",
+   "pt": "Tudo bem, mas isso não torna certo. Você ainda vai ter que sair daqui."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You think I'd believe that crap?  Guards!",
+   "pt": "Acha que eu vou acreditar nessa porcaria? Guardas!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Maybe putting you in the tank will give you a better set of manners.  Are you gonna come quietly, or are\r\n we going to have to do this the hard way?",
+   "pt": "Quem sabe passar um tempo na cadeia te ensine alguns modos. Você vai se entregar numa boa, ou vamos ter que fazer isso do jeito difícil?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'll see you in hell!",
+   "pt": "Te vejo no inferno!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yes.  I'm sorry.",
+   "pt": "Sim. Me desculpe."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "So you're a tough guy, huh?  Just lookin' for another fight?",
+   "pt": "Então você se acha valente, é? Só está procurando outra briga?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "If you don't get out of here, I'm gonna call the cops!",
+   "pt": "Se você não sair daqui, vou chamar a polícia!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Guards! Police!",
+   "pt": "Guardas! Polícia!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I think you should leave..",
+   "pt": "Acho melhor você ir embora."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Sorry, but I ain't gonna offer you a job.",
+   "pt": "Desculpe, mas não vou te oferecer trabalho."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'd love to give you a job, but it's just not gonna happen.",
+   "pt": "Eu adoraria te dar um trabalho, mas isso simplesmente não vai acontecer."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Pretty cute, but I'm not really into your kind.",
+   "pt": "Gracinha, mas não faz o meu tipo."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Well OK then! It'll pay 400 hubbucks. Which route would you prefer?",
+   "pt": "Ora, está bem! Paga 400 Hub Bucks. Qual rota você prefere?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Great to hear.  Come back by on ",
+   "pt": "Ótimo. Volte no dia "
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Brotherhood of Steel ",
+   "pt": "Irmandade do Aço "
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": ".  You'll be headin' out then.  Like always it'll pay 400 hubbucks.",
+   "pt": ". Então você vai partir pra lá. Como sempre, paga 400 Hub Bucks."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Sorry, can't wait.",
+   "pt": "Desculpe, não posso esperar."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Not sure what happened, but the whole caravan was lost.  Funny thing for something like that to happen, and\r\n for you to be the only one left standing?  Things don't generally fall that way.  I just don't think I can hire you\r\n anymore because of it.  I'm sure you understand why.",
+   "pt": "Não sei o que aconteceu, mas a caravana inteira se perdeu. É estranho uma coisa dessas acontecer, e você ser a única pessoa de pé, não acha? As coisas não costumam cair assim. Não acho que posso contratar você de novo por causa disso. Tenho certeza de que entende o motivo."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "LA Boneyard ",
+   "pt": "Boneyard de LA "
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Um, not right now. Maybe another time.",
+   "pt": "Hã, agora não. Talvez outra hora."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Good to hear, I'll round up the rest of the crew.",
+   "pt": "Que bom, vou reunir o resto da equipe."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Great.",
+   "pt": "Ótimo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Get on out of here.  Good luck!",
+   "pt": "Suma daqui. Boa sorte!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Try to avoid trouble, don't go lookin' for it.",
+   "pt": "Tente evitar encrenca, não saia procurando."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You be careful out there, the Boneyard ain't the safest of places..",
+   "pt": "Tome cuidado lá fora, o Boneyard não é dos lugares mais seguros..."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "That's good. Those black walkways are really strange, but they're great to travel on.",
+   "pt": "Bom. Aquelas calçadas pretas são muito estranhas, mas são ótimas pra viajar."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "They definitely got a bad element out that way.  I'd watch who you deal with while down that way.",
+   "pt": "Com certeza tem gente ruim por aqueles lados. Eu ficaria de olho com quem você negocia por lá."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Great.  Junktown ain't a bad place.",
+   "pt": "Ótimo. Junktown não é um lugar ruim."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Oh, and stop on by Killain, and tell him 'Hi\" for me.  Man, the times we used to have on the caravans.",
+   "pt": "Ah, e passe pra ver o Killian e dê um \"oi\" por mim. Nossa, os tempos que a gente teve nas caravanas."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Hear some odd doctor is out that way.  Deals in the dead, so they say.",
+   "pt": "Dizem que tem um médico esquisito por lá. Negocia com os mortos, pelo que dizem."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "What in the hell were you thinkin leaving that caravan.  It came back safe, but that was pure damn luck.",
+   "pt": "Que diabos você tinha na cabeça pra largar aquela caravana? Ela voltou em segurança, mas foi pura sorte, droga."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Can I have another chance?",
+   "pt": "Posso ter outra chance?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I don't give a crap!",
+   "pt": "Eu tô pouco me lixando!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Ig wa neeka rooola?",
+   "pt": "Ug qué ôtra cança?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Lig.",
+   "pt": "Lig."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You screwed it up again.  You just can't seem to handle this line of work.",
+   "pt": "Você estragou tudo de novo. Parece que não dá conta desse tipo de trabalho."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Why should I?",
+   "pt": "Por que eu deveria?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You shouldn't.",
+   "pt": "Não deveria."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Because I'm going to put a hole through your head if you don't.",
+   "pt": "Porque eu vou abrir um buraco na sua cabeça se não fizer."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I had better things to do than hang around some dumb caravan.",
+   "pt": "Eu tinha coisas melhores pra fazer do que ficar de bobeira numa caravana qualquer."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I didn't know I wasn't allowed to leave. Everything seemed okay.",
+   "pt": "Eu não sabia que não podia sair. Parecia estar tudo bem."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I see... you where on chems.  Well, live that life if you wish it.",
+   "pt": "Entendi... você estava sob efeito de Narcos. Bem, viva essa vida se quiser."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I'm sorry you feel that way.",
+   "pt": "Sinto muito que pense assim."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Surprisin' that you ain't done this before.  Since that's the case, it ain't gonna harm anyone if I give you\r\n another chance.",
+   "pt": "É surpreendente que você nunca tenha feito isso antes. Sendo assim, não faz mal a ninguém te dar outra chance."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You did a good piece of work.  You want to sign up for another?",
+   "pt": "Você fez um bom trabalho. Quer entrar em outra?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Maybe.",
+   "pt": "Talvez."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Eeek!",
+   "pt": "Iiik!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Lub.",
+   "pt": "Lub."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Got all you're gear?  We're going out today.",
+   "pt": "Pegou todas as suas coisas? Vamos sair hoje."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Ack!",
+   "pt": "Argh!"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Otherwise I'll just give it to someone else, don't worry about it. You're not obligated...\r\n until you leave with the caravan, right?",
+   "pt": "Senão eu dou pra outra pessoa, não se preocupe. Você não tem obrigação... até partir com a caravana, certo?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Next caravan ain't runnin' until ",
+   "pt": "A próxima caravana só sai no dia "
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": ". Head on back here if you still want the job. ",
+   "pt": ". Volte aqui se ainda quiser o trabalho. "
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "January ",
+   "pt": " de janeiro "
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "February ",
+   "pt": " de fevereiro "
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "March ",
+   "pt": " de março "
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "April ",
+   "pt": " de abril "
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "May ",
+   "pt": " de maio "
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "June ",
+   "pt": " de junho "
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "July ",
+   "pt": " de julho "
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "August ",
+   "pt": " de agosto "
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "September ",
+   "pt": " de setembro "
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "October ",
+   "pt": " de outubro "
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "November ",
+   "pt": " de novembro "
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "December ",
+   "pt": " de dezembro "
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Brotherhood of Steel, here we come! Well… I'm not going with you, but you know what I mean.",
+   "pt": "Irmandade do Aço, lá vamos nós! Bem... eu não vou com você, mas você entendeu."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Okay, get out of my face already.  Those Brotherhood fanatics are waiting for you.",
+   "pt": "Certo, agora saia da minha frente. Aqueles fanáticos da Irmandade estão te esperando."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I hope you like mountains!  You're going right into them.  You should see lots of action there.",
+   "pt": "Espero que goste de montanhas! Você vai direto pra dentro delas. Deve ter muita ação por lá."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Ready to go, and you'll be heading straight though the mountains!  It should be a blast!",
+   "pt": "Tudo certo pra partir, e você vai direto pelas montanhas! Vai ser uma explosão!"
+  }
+ ]
+}

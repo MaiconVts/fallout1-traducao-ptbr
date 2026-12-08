@@ -1,0 +1,390 @@
+{
+ "arquivo": "DIALOG/FIRE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Fire.",
+   "pt": "Você vê Fire."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You think that might be Books.",
+   "pt": "Você acha que pode ser o Books."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You think that might be Scars.",
+   "pt": "Você acha que pode ser o Scars."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think that might be Gunner.",
+   "pt": "Você acha que pode ser o Gunner."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You think that might be Twitch.",
+   "pt": "Você acha que pode ser o Twitch."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You think that might be Hammer.",
+   "pt": "Você acha que pode ser o Hammer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You think that might be Razor.",
+   "pt": "Você acha que pode ser a Razor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Whatcha want, loser?",
+   "pt": "O que você quer, lixo?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Err.",
+   "pt": "Hã."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I want to become a Blade.",
+   "pt": "Quero entrar para os Blades."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What would it take for me to get peace between you and\r\n Adytum?",
+   "pt": "O que seria preciso para haver paz entre vocês e Adytum?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This! *smack*",
+   "pt": "Isto aqui! *tapa*"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Nothing. Sorry I bothered you.",
+   "pt": "Nada. Desculpe o incômodo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I am just inspecting your place.",
+   "pt": "Só estou inspecionando o lugar de vocês."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Great. Another stupid one. You have the sound of a Ripper.",
+   "pt": "Ótimo. Mais uma anta. Você tem jeito de Ripper."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Rrrrr.",
+   "pt": "Rrrrr."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Arrrr.",
+   "pt": "Arrrr."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Arrooo?",
+   "pt": "Arruuu?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Don't like them much either? Maybe we can use you for a little\r\n 'work.'",
+   "pt": "Também não gosta muito deles? Talvez a gente possa usar você pra um 'servicinho'."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Urroo.",
+   "pt": "Urruu."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Un nah.",
+   "pt": "Uh não."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Okay, talk to the head wench. Razor'll set you\r\n straight as to what ta do.",
+   "pt": "Beleza, fale com a chefona. A Razor vai te explicar direitinho o que fazer."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Stupid and a chicken. I'll put you out of your misery now.",
+   "pt": "Idiota e covarde. Vou te tirar dessa miséria agora mesmo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "So you are a Ripper! I'd be sorry to hear that, but then\r\n I already knew they were stupid. Goodnight!",
+   "pt": "Então você é um Ripper! Sinto muito ouvir isso, mas eu já sabia que eram burros. Boa noite!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "The Rippers. Those inbreds on the other side of town.\r\n Never mind. You're too stupid to know anything.",
+   "pt": "Os Rippers. Aqueles filhos de primos do outro lado da cidade. Deixa pra lá. Você é idiota demais pra saber de alguma coisa."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You want to be a Blade? Good luck. But, if you can find\r\n Razor, talk to her about that. Maybe she'll let you get\r\n jumped in.",
+   "pt": "Quer ser um Blade? Boa sorte. Mas, se você achar a Razor, fale com ela sobre isso. Quem sabe ela deixa você passar pelo batismo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Then I don't want in!",
+   "pt": "Então eu não quero entrar!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What do you mean, 'jumped in?'",
+   "pt": "Como assim, 'batismo'?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Can't you just make me a Blade?",
+   "pt": "Você não pode simplesmente me fazer um Blade?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Your momma never wanted you, and we don't either.",
+   "pt": "Sua mãe nunca te quis, e a gente também não."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Simple. You'll have to kill someone to get in here.\r\n She will tell you who you're gonna need to kill.",
+   "pt": "Simples. Você vai ter que matar alguém pra entrar. Ela vai dizer quem você precisa matar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Never mind. I don't want to be part of your stupid gang.",
+   "pt": "Deixa pra lá. Não quero fazer parte dessa gangue idiota."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No. I can't. I don't lead. I just keep Razor going straight.",
+   "pt": "Não. Não posso. Eu não mando. Só impeço a Razor de sair da linha."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Simple. Slaughter our enemies, then we will give Adytum\r\n a break.",
+   "pt": "Simples. Massacre os nossos inimigos e a gente dá um alívio a Adytum."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Who are your enemies?",
+   "pt": "Quem são os seus inimigos?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Fair enough. Will you give me proof of this?",
+   "pt": "Justo. Você me dá uma prova disso?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Fighting is wrong! I won't do it!",
+   "pt": "Lutar é errado! Eu não vou fazer isso!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Rippers. Those Gun Runners are just a pain, but nothing\r\n important. They are a  bunch of soft-sellers, anyway.",
+   "pt": "Os Rippers. Aqueles Gun Runners são só um aborrecimento, mas nada importante. São um bando de moles, de qualquer jeito."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Okay, I'll kill the Rippers.",
+   "pt": "Certo, vou matar os Rippers."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "If you plan on doing that, you may want to let Razor know.\r\n Otherwise, she will have your head before you get out of here.",
+   "pt": "Se você pretende fazer isso, é bom avisar a Razor. Senão ela arranca a sua cabeça antes de você sair daqui."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Suit yourself. Goodbye.",
+   "pt": "Como quiser. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I don't make the deals. I only make suggestions. Talk to Razor\r\n if you want to deal.",
+   "pt": "Eu não faço os acordos. Só dou sugestões. Fale com a Razor se quiser negociar."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Then killing you now would save you many years of suffering.",
+   "pt": "Então matar você agora pouparia você de muitos anos de sofrimento."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Then inspect this!",
+   "pt": "Então inspecione isto!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Get lost if you want to live.",
+   "pt": "Suma daqui se quiser viver."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Quiet. We are trying to sneak up on the Rippers.",
+   "pt": "Silêncio. Estamos tentando chegar de mansinho nos Rippers."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "If ya' got the head, take it to Razor. She still wants\r\n to play soccer. Otherwise, get out!",
+   "pt": "Se você trouxe a cabeça, leve pra Razor. Ela ainda quer jogar futebol. Senão, saia daqui!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Yo, homie!",
+   "pt": "Fala, parceiro!"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/DRAGON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Dragon.",
+   "pt": "Você vê Dragon."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You think that might be Books.",
+   "pt": "Você acha que pode ser o Books."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You think that might be Scars.",
+   "pt": "Você acha que pode ser o Scars."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think that might be Gunner.",
+   "pt": "Você acha que pode ser o Gunner."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You think that might be Twitch.",
+   "pt": "Você acha que pode ser o Twitch."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You think that might be Hammer.",
+   "pt": "Você acha que pode ser o Hammer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You think that might be Razor.",
+   "pt": "Você acha que pode ser a Razor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Get lost! Can't you tell I'm trying to get some rest!",
+   "pt": "Some daqui! Não vê que estou tentando descansar!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What are ya doing roaming around out here?",
+   "pt": "O que você está fazendo zanzando por aqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Just looking at the stars.",
+   "pt": "Só olhando as estrelas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Out looking for you.",
+   "pt": "Procurando você."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hunting.",
+   "pt": "Caçando."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Your looking's cost you dearly. What's the story?\r\n Tell me the truth, and you may live.",
+   "pt": "Essa sua curiosidade vai te custar caro. Qual é a história? Diga a verdade e talvez você viva."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm really here to kill you.",
+   "pt": "Na verdade vim aqui para matar você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I want to end the gang wars.",
+   "pt": "Quero acabar com as guerras de gangues."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Just looking for home. It's right there. The moon.",
+   "pt": "Só procurando o caminho de casa. É logo ali. A lua."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I think I'd be sorry about that, but I don't pay heed to\r\n dead people.",
+   "pt": "Acho que eu lamentaria isso, mas não dou atenção a gente morta."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Fat chance. Now, get out of here before I send the night\r\n guard after you.",
+   "pt": "Sem chance. Agora, saia daqui antes que eu mande a guarda da noite atrás de você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "My, you don't enjoy life much. I'll help you end it.",
+   "pt": "Nossa, você não gosta muito da vida. Vou ajudar você a acabar com ela."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You found me. Now, walk or die!",
+   "pt": "Você me achou. Agora, ande ou morra!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I think I'll walk.",
+   "pt": "Acho que vou andar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'd rather live.",
+   "pt": "Prefiro viver."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What's the word on the Rippers?",
+   "pt": "E as notícias dos Rippers?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "They're gonna kill ya!",
+   "pt": "Eles vão matar você!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "They're dead. See?",
+   "pt": "Estão mortos. Viu?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Nothing yet.",
+   "pt": "Nada ainda."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Great. Go take it to Razor.",
+   "pt": "Ótimo. Vá levar isso à Razor."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Don't lie to me. Get out!",
+   "pt": "Não minta pra mim. Fora!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Then get your butt out of here and can the bastard!",
+   "pt": "Então tire essa bunda daqui e acabe com aquele desgraçado!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yo, homie! Nice job you did on the Rippers!",
+   "pt": "Fala, parceiro! Belo serviço você fez nos Rippers!"
+  }
+ ]
+}

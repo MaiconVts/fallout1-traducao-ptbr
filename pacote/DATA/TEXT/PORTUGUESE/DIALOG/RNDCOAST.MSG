@@ -1,0 +1,16 @@
+
+#
+# Coastal encounter messages
+#
+
+{100}{}{Você vê várias criaturas flutuantes estranhas...}
+{101}{}{Você vê um pequeno enxame de ratos se aproximando rapidamente.}
+{102}{}{Você vê um grupo de camponeses sendo atacado por Invasores!}
+{103}{}{Você vê algumas pessoas pescando.}
+{104}{}{Há um cadáver macabro por perto, parcialmente devorado.}
+{105}{}{Você tropeça em algumas poças de água...}
+{106}{}{Morrendo de sede, você bebe um pouco de água... O gosto não é nada bom.}
+{107}{}{A água parece altamente radioativa e podre.}
+{108}{}{Ahhh...}
+{109}{}{Arrgg...}
+{110}{}{Que nojo!}

@@ -1,0 +1,431 @@
+{100}{}{Habitante do Refúgio}
+{101}{}{}
+{200}{}{Morador}
+{201}{}{Homem vestido com roupas de couro protetoras}
+{300}{}{Morador}
+{301}{}{Homem usando uma armadura pesada de aço.}
+{400}{}{Perdedor}
+{401}{}{Um perdedor patético.}
+{500}{}{Camponês}
+{501}{}{}
+{600}{}{Habitante do Refúgio}
+{601}{}{}
+{700}{}{Armadura Potente}
+{800}{}{Supervisor do Refúgio}
+{900}{}{Supermutante}
+{901}{}{}
+{1000}{}{Rato-Toupeira Maior}
+{1001}{}{}
+{1100}{}{Escorpião Radioativo}
+{1101}{}{Escorpião Radioativo}
+{1200}{}{Pessoa de Túnica}
+{1300}{}{Comerciante}
+{1301}{}{}
+{1400}{}{Guarda Zumbi}
+{1401}{}{}
+{1500}{}{Mulher de Armadura de Combate}
+{1600}{}{Resplandecente}
+{1601}{}{}
+{1700}{}{Homem de Jaqueta de Couro}
+{1800}{}{Camponês}
+{1900}{}{Mulher de Jaqueta de Couro}
+{2000}{}{Camponês}
+{2100}{}{Homem de Armadura de Combate}
+{2200}{}{Moradora}
+{2201}{}{Mulher usando uma armadura de aço atraente.}
+{2300}{}{Tenente Supermutante}
+{2301}{}{}
+{2400}{}{Moradora}
+{2401}{}{Mulher usando uma armadura de couro protetora.}
+{2500}{}{Nightkin}
+{2501}{}{}
+{2600}{}{Habitante do Refúgio}
+{2601}{}{}
+{2700}{}{Guarda Homem}
+{2800}{}{Brahmin}
+{2801}{}{Uma vaca mutante de duas cabeças.}
+{2900}{}{Camponês}
+{3000}{}{Camponês}
+{3100}{}{Homem de Armadura de Couro}
+{3200}{}{Camponês}
+{3201}{}{}
+{3300}{}{Cidadão}
+{3301}{}{}
+{3400}{}{Habitante do Refúgio}
+{3500}{}{Habitante do Refúgio}
+{3501}{}{}
+{3600}{}{Cachorro}
+{3601}{}{Um canino, provavelmente de raça mista.}
+{3700}{}{Mulher}
+{3800}{}{Homem}
+{3900}{}{Camponês}
+{3901}{}{}
+{4000}{}{Camponês}
+{4001}{}{}
+{4100}{}{Pessoa de Armadura Potente}
+{4200}{}{Menino}
+{4201}{}{}
+{4300}{}{Centauro Menor}
+{4301}{}{}
+{4400}{}{Mr. Handy}
+{4500}{}{Flutuador}
+{4501}{}{}
+{4600}{}{Escriba}
+{4700}{}{Supervisor}
+{4800}{}{Rato de Caverna}
+{4801}{}{}
+{4900}{}{Gizmo}
+{5000}{}{Mestre}
+{5100}{}{Destroçador}
+{5101}{}{}
+{5200}{}{Técnico}
+{5201}{}{}
+{5300}{}{Técnico}
+{5301}{}{}
+{5400}{}{Técnico}
+{5401}{}{}
+{5500}{}{Guarda}
+{5501}{}{}
+{5600}{}{Guarda}
+{5601}{}{}
+{5700}{}{Guarda}
+{5800}{}{Técnico}
+{5801}{}{}
+{5900}{}{Cidadão}
+{5901}{}{}
+{6000}{}{Mendigo}
+{6001}{}{}
+{6100}{}{Trabalhador}
+{6101}{}{}
+{6200}{}{Estudante da Catedral}
+{6201}{}{}
+{6300}{}{Tandi}
+{6400}{}{Aradesh}
+{6500}{}{Seth}
+{6600}{}{Comerciante}
+{6601}{}{}
+{6700}{}{Guarda}
+{6701}{}{}
+{6800}{}{Mantis}
+{6801}{}{}
+{6900}{}{Robomente}
+{7000}{}{Guarda Invasor}
+{7100}{}{Cidadão}
+{7101}{}{}
+{7200}{}{Cidadão}
+{7201}{}{}
+{7300}{}{Conselheiro de Garl}
+{7400}{}{Cidadão}
+{7401}{}{}
+{7500}{}{Invasor}
+{7600}{}{Ian}
+{7700}{}{Olho Flutuante}
+{7800}{}{Pig Rat}
+{7801}{}{}
+{7900}{}{Killian Darkwater}
+{8000}{}{Lars}
+{8100}{}{Izo}
+{8200}{}{Viajante}
+{8201}{}{}
+{8300}{}{Cidadão}
+{8301}{}{}
+{8400}{}{Cidadão}
+{8401}{}{}
+{8500}{}{Viajante}
+{8501}{}{}
+{8600}{}{Camponês}
+{8601}{}{}
+{8700}{}{Cidadão}
+{8701}{}{}
+{8800}{}{Comerciante}
+{8801}{}{}
+{8900}{}{Estranho}
+{8901}{}{}
+{9000}{}{Guarda}
+{9001}{}{}
+{9100}{}{Fazendeiro}
+{9101}{}{}
+{9200}{}{Comerciante}
+{9201}{}{}
+{9300}{}{Camponês}
+{9301}{}{}
+{9400}{}{Neal}
+{9500}{}{Camponês}
+{9501}{}{}
+{9600}{}{Trabalhador}
+{9601}{}{}
+{9700}{}{Comerciante}
+{9800}{}{Camponês}
+{9801}{}{}
+{9900}{}{Bandido}
+{9901}{}{}
+{10000}{}{Estranho}
+{10001}{}{}
+{10100}{}{Prole da Catedral}
+{10200}{}{Vinnie}
+{10201}{}{}
+{10300}{}{Viajante}
+{10301}{}{}
+{10400}{}{Set}
+{10500}{}{Garret}
+{10600}{}{Necrótico}
+{10601}{}{}
+{10700}{}{Guarda Nightkin}
+{10701}{}{}
+{10800}{}{Supermutante Durão}
+{10801}{}{}
+{10900}{}{Guarda Necrótico}
+{10901}{}{}
+{11000}{}{Morador do Subsolo}
+{11001}{}{}
+{11100}{}{Dan}
+{11200}{}{Xerife Greene}
+{11300}{}{Agente Fry}
+{11400}{}{Kane}
+{11500}{}{Demetre}
+{11600}{}{Keri}
+{11700}{}{Rutger}
+{11800}{}{Daren Hightower}
+{11900}{}{Martha}
+{12000}{}{Lorenzo}
+{12100}{}{Jacob}
+{12200}{}{Dogmeat}
+{12300}{}{Jasmine}
+{12400}{}{Troy}
+{12500}{}{Darrell}
+{12600}{}{Talus}
+{12700}{}{Thomas}
+{12800}{}{Mathia}
+{12900}{}{Razor}
+{13000}{}{Tangler}
+{13100}{}{Talius}
+{13200}{}{Gabriel}
+{13300}{}{Avellone}
+{13400}{}{VanHagan}
+{13500}{}{Surf}
+{13600}{}{Lasher}
+{13700}{}{Barracus}
+{13800}{}{Jeremiah}
+{13900}{}{Médico Supermutante}
+{14000}{}{Gideon}
+{14001}{}{As mãos dele brilham com uma energia estranha.}
+{14100}{}{Dominic}
+{14101}{}{Uma energia estranha jorra dos olhos dele.}
+{14200}{}{Lucy}
+{14201}{}{A cabeça dela brilha com uma energia estranha.}
+{14300}{}{Wiggup}
+{14301}{}{Pequenas faíscas de energia percorrem o corpo dele.}
+{14400}{}{Viscious}
+{14500}{}{Tenente Supermutante}
+{14600}{}{Laura}
+{14700}{}{Morpheus}
+{14800}{}{Nicole}
+{14900}{}{Vree}
+{15000}{}{Maxson}
+{15100}{}{Rhombus}
+{15200}{}{Cabbot}
+{15300}{}{Decker}
+{15400}{}{Butch}
+{15500}{}{Loxley}
+{15600}{}{Jain}
+{15700}{}{Harold}
+{15800}{}{Harry}
+{15900}{}{Rato Durão}
+{15901}{}{}
+{16000}{}{Rato Radioativo}
+{16001}{}{}
+{16100}{}{Rato Radioativo Durão}
+{16101}{}{}
+{16200}{}{Rato-Toupeira Menor}
+{16201}{}{}
+{16300}{}{Coiote}
+{16301}{}{}
+{16400}{}{Brahmin Grande}
+{16401}{}{}
+{16500}{}{Cria de Destroçador}
+{16501}{}{}
+{16600}{}{Escorpião Radioativo Agressivo}
+{16601}{}{}
+{16700}{}{Flutuador Sangrento}
+{16701}{}{}
+{16800}{}{Centauro Maior}
+{16801}{}{}
+{16900}{}{Camponês Humilde}
+{16901}{}{}
+{17000}{}{Camponês}
+{17001}{}{}
+{17100}{}{Fazendeiro}
+{17101}{}{}
+{17200}{}{Trabalhador}
+{17201}{}{}
+{17300}{}{Fazendeiro}
+{17301}{}{}
+{17400}{}{Comerciante}
+{17401}{}{}
+{17500}{}{Guarda}
+{17501}{}{}
+{17600}{}{Mantis Grande}
+{17601}{}{}
+{17700}{}{Pig Rat Malvado}
+{17701}{}{}
+{17800}{}{Fazendeiro}
+{17801}{}{}
+{17900}{}{Trabalhador}
+{17901}{}{}
+{18000}{}{Comerciante}
+{18001}{}{}
+{18100}{}{Guarda}
+{18101}{}{}
+{18200}{}{Brilhante}
+{18201}{}{}
+{18300}{}{Resplandecente Maluco}
+{18301}{}{}
+{18400}{}{Zumbi}
+{18401}{}{}
+{18500}{}{Guarda}
+{18501}{}{}
+{18600}{}{Guarda Supermutante}
+{18601}{}{}
+{18700}{}{Supermutante Cruel}
+{18701}{}{}
+{18800}{}{Supermutante Maluco}
+{18900}{}{Supermutante Letal}
+{19000}{}{Nightkin Durão}
+{19001}{}{}
+{19100}{}{Nightkin Letal}
+{19101}{}{}
+{19200}{}{Super Nightkin}
+{19300}{}{Nightkin Mestre}
+{19301}{}{}
+{19400}{}{Guarda}
+{19401}{}{}
+{19500}{}{Comerciante}
+{19501}{}{}
+{19600}{}{Guarda}
+{19601}{}{}
+{19700}{}{Guarda}
+{19701}{}{}
+{19800}{}{Guarda}
+{19801}{}{}
+{19900}{}{Menina}
+{19901}{}{}
+{20000}{}{Escriba}
+{20100}{}{Guarda}
+{20101}{}{}
+{20200}{}{Estranho}
+{20201}{}{}
+{20300}{}{Bandido}
+{20301}{}{}
+{20400}{}{Mercenário}
+{20401}{}{}
+{20500}{}{Guarda}
+{20501}{}{}
+{20600}{}{Habitante do Refúgio}
+{20700}{}{Garl}
+{20800}{}{Doc Morbid}
+{20900}{}{Gretch}
+{21000}{}{Tycho}
+{21100}{}{Jonathan}
+{21200}{}{Jacob}
+{21300}{}{Mary}
+{21400}{}{Rachael}
+{21500}{}{Caleb}
+{21600}{}{Viajante}
+{21700}{}{Estranho}
+{21800}{}{Bandido}
+{21900}{}{Mercenário}
+{22000}{}{Guarda}
+{22100}{}{Cidadão}
+{22200}{}{Estranho}
+{22300}{}{Bandido}
+{22400}{}{Mercenário}
+{22500}{}{Guarda}
+{22600}{}{Cidadão}
+{22700}{}{Viajante}
+{22800}{}{Estranho}
+{22900}{}{Bandido}
+{23000}{}{Mercenário}
+{23100}{}{Guarda}
+{23200}{}{Cidadão}
+{23300}{}{Viajante}
+{23400}{}{Mercenário}
+{23500}{}{Guarda}
+{23600}{}{Viajante}
+{23700}{}{Estranho}
+{23800}{}{Bandido}
+{23900}{}{Mercenário}
+{24000}{}{Guarda}
+{24100}{}{Bandido}
+{24200}{}{Mercenário}
+{24300}{}{Guarda}
+{24400}{}{Viajante}
+{24500}{}{Estranho}
+{24600}{}{Bandido}
+{24700}{}{Mercenário}
+{24800}{}{Guarda}
+{24900}{}{Viajante}
+{25000}{}{Estranho}
+{25100}{}{Bandido}
+{25200}{}{Mercenário}
+{25300}{}{Guarda}
+{25400}{}{Viajante}
+{25500}{}{Estranho}
+{25600}{}{Bandido}
+{25700}{}{Mercenário}
+{25800}{}{Guarda}
+{25900}{}{Viajante}
+{26000}{}{Estranho}
+{26100}{}{Bandido}
+{26200}{}{Mercenário}
+{26300}{}{Guarda}
+{26400}{}{Cavaleiro Iniciante}
+{26500}{}{Cavaleiro Iniciante Sênior}
+{26600}{}{Cavaleiro Aprendiz}
+{26700}{}{Cavaleiro Oficial}
+{26800}{}{Cavaleiro Sênior}
+{26900}{}{Cavaleiro Iniciante}
+{27000}{}{Cavaleiro Iniciante Sênior}
+{27100}{}{Cavaleiro Aprendiz}
+{27200}{}{Cavaleiro Oficial}
+{27300}{}{Cavaleiro Sênior}
+{27400}{}{Paladino Júnior}
+{27500}{}{Paladino}
+{27600}{}{Paladino Sênior}
+{27700}{}{Paladino Júnior}
+{27800}{}{Paladino}
+{27900}{}{Paladino Sênior}
+{28000}{}{Escriba Iniciante}
+{28100}{}{Escriba Iniciante Sênior}
+{28200}{}{Escriba Aprendiz}
+{28300}{}{Escriba Oficial}
+{28400}{}{Escriba Sênior}
+{28500}{}{Escriba Iniciante}
+{28600}{}{Escriba Iniciante Sênior}
+{28700}{}{Escriba Aprendiz}
+{28800}{}{Escriba Oficial}
+{28900}{}{Escriba Sênior}
+{29000}{}{Homem de Túnica}
+{29100}{}{Filho do Mestre}
+{29200}{}{Estudante da Catedral}
+{29300}{}{Mulher de Túnica}
+{29400}{}{Filho do Mestre}
+{29500}{}{Mascote do Mestre}
+{29600}{}{Bandido do Mestre}
+{29700}{}{Guarda do Mestre}
+{29800}{}{Mascote do Mestre}
+{29900}{}{Bandido do Mestre}
+{30000}{}{Guarda do Mestre}
+{30100}{}{Médico}
+{30200}{}{Katja}
+{30300}{}{Sasha}
+{30301}{}{Você vê uma husky siberiana esperando pacientemente pelo dono dela.}
+{30400}{}{Estranho Misterioso}
+{30500}{}{Necrótico Sem Mente}
+{30600}{}{Globo Ocular, Mk II}
+{30700}{}{Ovo}
+{30701}{}{Ovo de Destroçador}
+{30800}{}{Dugan}
+{30900}{}{Destroçador Fêmea}
+{31000}{}{Hammer}
+{31100}{}{Viajante Morto}
+{31200}{}{Kenji}

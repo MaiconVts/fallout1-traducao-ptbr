@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/JAIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jain",
+   "pt": "Você vê Jain"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "JAIN00",
+   "en": "Why do you disturb an elder of the Cathedral?",
+   "pt": "Por que você perturba uma anciã da Catedral?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I have come seeking a blessing.",
+   "pt": "Vim em busca de uma bênção."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm interested in your church, and I want some information. Do you have any pamphlets?",
+   "pt": "Tenho interesse na sua igreja e quero algumas informações. Você tem folhetos?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Just looking around.",
+   "pt": "Só dando uma olhada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "JAIN01",
+   "en": "I am hardly your mother.",
+   "pt": "Eu certamente não sou a sua mãe."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nuh-uh?",
+   "pt": "Nã-ã?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Poopie!",
+   "pt": "Cocô!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "JAIN02",
+   "en": "How dare you speak to me in that manner! You will be punished for your insolence! Guards!",
+   "pt": "Como ousa falar comigo desse modo! Haverá punição pela sua insolência! Guardas!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "JAIN03",
+   "en": "Perhaps one of our priests will discuss your needed education. Leave now.",
+   "pt": "Talvez um dos nossos sacerdotes discuta a educação de que você precisa. Saia agora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "JAIN04",
+   "en": "Have you studied the sacraments, child?",
+   "pt": "Você estudou os sacramentos, criança?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "JAIN05",
+   "en": "Then you would have known high elders of the Cathedral do not just 'hand out' blessings. You will leave now.",
+   "pt": "Então saberia que os altos anciãos da Catedral não simplesmente 'distribuem' bênçãos. Saia agora."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "JAIN07",
+   "en": "Continue to mock me and I will have you thrown out.",
+   "pt": "Continue a zombar de mim e mandarei expulsar você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "But I'm not mocking you, honest.",
+   "pt": "Mas eu não estou zombando de você, juro."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Mock you? Now why would I do something like that?!",
+   "pt": "Zombar de você? Por que eu faria uma coisa dessas?!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It's obvious that kindness and good temper aren't part of this religion.",
+   "pt": "É óbvio que bondade e bom humor não fazem parte desta religião."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sorry, I think I'll be leaving now.",
+   "pt": "Desculpe, acho que vou indo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "JAIN08",
+   "en": "You will pay for those heretical words.",
+   "pt": "Você pagará por essas palavras heréticas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "JAIN09",
+   "en": "Your words do not match your conviction. They burn of the heresy within. You will be cleansed, then forgotten.",
+   "pt": "Suas palavras não condizem com a sua convicção. Elas queimam com a heresia que há dentro de você. Você passará pela purificação e depois o esquecimento será o seu destino."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "JAIN10",
+   "en": "Then why are you here? What would bring you to the Children of the Cathedral?",
+   "pt": "Então por que está aqui? O que traz você à Prole da Catedral?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I am a seeker of knowledge. I would like to learn more.",
+   "pt": "Busco o conhecimento e gostaria de saber mais."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I need to know how to burn this place down, so I was looking for structural weaknesses.",
+   "pt": "Preciso saber como incendiar este lugar, então estava procurando falhas na estrutura."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'm just looking.",
+   "pt": "Só estou olhando."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "JAIN11",
+   "en": "Are you a Child?",
+   "pt": "Você é membro da Prole?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Lady, do I look that young to you?",
+   "pt": "Moça, eu pareço tão jovem assim para você?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Am I one of the Children of the Cathedral? No.",
+   "pt": "Se eu sou da Prole da Catedral? Não."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I am a devout believer.",
+   "pt": "Tenho fé devota."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "JAIN12",
+   "en": "Then you should know better then to be here. I would caution you about your manners. Leave.",
+   "pt": "Então deveria saber que não tem o que fazer aqui. Aconselho que cuide dos seus modos. Saia."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Bite me.",
+   "pt": "Vai se danar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "JAIN13",
+   "en": "Are you interested in converting to our faith? We can offer you what no one else can...",
+   "pt": "Você tem interesse em se converter à nossa fé? Podemos oferecer o que ninguém mais pode..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "And what's that?",
+   "pt": "E o que é isso?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No, not interested. I think you're a bunch of kooks.",
+   "pt": "Não, sem interesse. Acho que vocês são um bando de malucos."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "JAIN14",
+   "en": "A lifetime of contentment. Fulfillment in the knowledge you're working to rebuild the planet and make a better place for those that follow.",
+   "pt": "Uma vida inteira de contentamento. A realização de saber que você trabalha para reconstruir o planeta e criar um lugar melhor para os que vierem depois."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Sounds very interesting, could you tell me more? I seek fulfillment.",
+   "pt": "Parece muito interessante, poderia me contar mais? Busco realização."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Oh yeah, I bet there's a lot of rebuilding going on and I'm sure your cups are overflowing with fulfillment.",
+   "pt": "Ah, claro, aposto que há muita reconstrução acontecendo por aqui e tenho certeza de que os seus cálices transbordam de realização."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I don't think so. Sounds a little fishy to me.",
+   "pt": "Acho que não. Me parece meio suspeito."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "JAIN15",
+   "en": "Believe what you will. Just do it elsewhere. You may leave.",
+   "pt": "Acredite no que quiser. Só faça isso em outro lugar. Pode ir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "JAIN17",
+   "en": "Mocking our holy cause is not appreciated. You will be punished if you continue.",
+   "pt": "Zombar da nossa causa sagrada não é bem-visto. Haverá punição se continuar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "And who's going to do the punishing? Ooh, I'd like to request the extra hard whip, if you don't mind.",
+   "pt": "E quem vai me punir? Ooh, eu gostaria de pedir o chicote mais duro, se não se importa."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpe."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "JAIN18",
+   "en": "When the Children walk the reborn land, your kind will vanish, heretic. Leave now.",
+   "pt": "Quando a Prole caminhar pela terra renascida, a sua espécie desaparecerá, herege. Saia agora."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "JAIN19",
+   "en": "I am not completely devoid of humor, but leading the Children is something I take seriously. Please remember that.",
+   "pt": "Não sou totalmente desprovida de humor, mas liderar a Prole é algo que levo a sério. Lembre-se disso, por favor."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Sorry, I'm not that familiar with the Children.",
+   "pt": "Desculpe, não conheço muito bem a Prole."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "OK. Bye.",
+   "pt": "Ok. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "JAIN20",
+   "en": "You are in the right place for spiritual fulfillment. The Children of the Cathedral seek a peaceful resolution of our world's problems and could use your help.",
+   "pt": "Você está no lugar certo para a realização espiritual. A Prole da Catedral busca uma solução pacífica para os problemas do nosso mundo e poderia contar com a sua ajuda."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What are the Children's plans for mutants?",
+   "pt": "Quais são os planos da Prole para os mutantes?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "How can Children find peace in this wasteland?",
+   "pt": "Como a Prole pode encontrar paz nestes Ermos?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "JAIN21",
+   "en": "Those that can be brought into the fold, shall be. Those that resist will suffer.",
+   "pt": "Os que puderem ser trazidos para o rebanho, serão. Os que resistirem sofrerão."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sounds like a tough job.",
+   "pt": "Parece um trabalho difícil."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Now it's time for you to have a little suffering.",
+   "pt": "Agora é a sua vez de sofrer um pouquinho."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "As it should be. May you succeed in your crusade!",
+   "pt": "Assim deve ser. Que você tenha sucesso na sua cruzada!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Uh, I got to go.",
+   "pt": "Hã, preciso ir."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "JAIN22",
+   "en": "With perseverance, the Children can accomplish anything. We will not fail.",
+   "pt": "Com perseverança, a Prole pode realizar qualquer coisa. Não vamos fracassar."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Good. I hope you don't.",
+   "pt": "Ótimo. Espero que não fracassem."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Yeah, right. Whatever.",
+   "pt": "Sei, claro. Tanto faz."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Ok. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "JAIN26",
+   "en": "Blasphemer! This is a Holy House! How could you think such a thing?",
+   "pt": "Blasfemo! Esta é uma Casa Sagrada! Como pôde pensar numa coisa dessas?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Relax, I didn't mean it!",
+   "pt": "Calma, eu não falei a sério!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Easy. Let me show you.",
+   "pt": "Calma. Deixe-me mostrar."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "JAIN27",
+   "en": "Blessings of the Holy Flame to you, my Child.",
+   "pt": "Bênçãos da Chama Sagrada, criança."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Who's the Holy Flame?",
+   "pt": "Quem é a Chama Sagrada?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "This place is a sham.",
+   "pt": "Este lugar é uma farsa."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "And to you, Priestess Jain. Goodbye.",
+   "pt": "E para você, Sacerdotisa Jain. Adeus."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Ug luk to ruk?",
+   "pt": "Ug luk to ruk?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Ooook!",
+   "pt": "Ooook!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "JAIN28",
+   "en": "Once you had potential. You are no longer welcome here.",
+   "pt": "Você já teve potencial. Aqui, não há mais lugar para você."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "JAIN29",
+   "en": "You are not welcome here. Please leave.",
+   "pt": "Não há boas-vindas para você aqui. Por favor, saia."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "JAIN30",
+   "en": "What brings you here?",
+   "pt": "O que traz você aqui?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I have slain the Master, and I believe he was masquerading as the Holy Flame.",
+   "pt": "Eu matei o Mestre, e acredito que ele estava se passando pela Chama Sagrada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You have been freed from the oppression of the Master.",
+   "pt": "Você foi libertada da opressão do Mestre."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Mu tuk doh tub?",
+   "pt": "Mu tuk doh tub?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Feeties.",
+   "pt": "Feeties."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "JAIN31",
+   "en": "You have done what? You shall pay for your sin against the Holy Flame himself.",
+   "pt": "Você fez o quê? Você pagará por seu pecado contra a própria Chama Sagrada."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "JAIN32",
+   "en": "The who?",
+   "pt": "Quem?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "The master. He was going to unite the mutants and take over the world.",
+   "pt": "O Mestre. Ele ia unir os mutantes e dominar o mundo."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Don't worry about it.",
+   "pt": "Não se preocupe com isso."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "JAIN33",
+   "en": "You appear delusional. I suggest seeing a counselor to work out your problems.",
+   "pt": "Você parece delirante. Sugiro procurar um conselheiro para resolver os seus problemas."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "JAIN204",
+   "en": "I told you to leave. Are you deaf or feeble?",
+   "pt": "Mandei sair. Falta-lhe audição ou compreensão?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "JAIN200",
+   "en": "Leave this room immediately or I will have you cleansed by holy flame.",
+   "pt": "Saia desta sala imediatamente ou mandarei purificar você pela Chama Sagrada."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "JAIN202",
+   "en": "There is no one greater then the Holy Flame and we are His servants.",
+   "pt": "Não há ninguém maior do que a Chama Sagrada, e somos Seus servos."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Really? Wow. So, what's the reason for someone to join your order?",
+   "pt": "É mesmo? Uau. Então, qual é o motivo para alguém entrar na sua ordem?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Uh, okay. Bye.",
+   "pt": "Hã, tá. Tchau."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "JAIN27",
+   "en": "Blessings of the Holy Flame to you, my Child.",
+   "pt": "Bênçãos da Chama Sagrada, criança."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "JAIN22",
+   "en": "With perseverance, the Children can accomplish anything. We will not fail.",
+   "pt": "Com perseverança, a Prole pode realizar qualquer coisa. Não vamos fracassar."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "JAIN201",
+   "en": "That is not an appropriate question.",
+   "pt": "Essa não é uma pergunta apropriada."
+  },
+  {
+   "i": 89,
+   "n": 1000,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 90,
+   "n": 1001,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 91,
+   "n": 1002,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 92,
+   "n": 1003,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 93,
+   "n": 1004,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 94,
+   "n": 1005,
+   "som": "",
+   "en": "Steel",
+   "pt": "Aço"
+  },
+  {
+   "i": 95,
+   "n": 1006,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 96,
+   "n": 1007,
+   "som": "",
+   "en": "Holy",
+   "pt": "Sagrado"
+  },
+  {
+   "i": 97,
+   "n": 1008,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 98,
+   "n": 1009,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 99,
+   "n": 1010,
+   "som": "",
+   "en": "Flame",
+   "pt": "Chama"
+  },
+  {
+   "i": 100,
+   "n": 1011,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 101,
+   "n": 1100,
+   "som": "JAIN300",
+   "en": "It was the cleansing of the planet.  The inattention by those who came before caused the holy fires.  It was justice.",
+   "pt": "Foi a purificação do planeta. A desatenção dos que vieram antes causou os fogos sagrados. Foi justiça."
+  },
+  {
+   "i": 102,
+   "n": 1101,
+   "som": "JAIN301",
+   "en": "There is no Master but the Holy Flame.  He is our master, He is the Master of all.",
+   "pt": "Não há Mestre além da Chama Sagrada. Ela é o nosso mestre, é o Mestre de todos."
+  },
+  {
+   "i": 103,
+   "n": 1102,
+   "som": "JAIN302",
+   "en": "The will of the Holy One brings a rebirth to the planet.  We are His Children and carry out His plan.",
+   "pt": "A vontade do Santo traz o renascimento do planeta. Somos Seus filhos e cumprimos o Seu plano."
+  },
+  {
+   "i": 104,
+   "n": 1103,
+   "som": "JAIN303",
+   "en": "They are holy for they bear marks of past sins for present witnesses.",
+   "pt": "São sagrados, pois carregam as marcas dos pecados passados como testemunhas do presente."
+  },
+  {
+   "i": 105,
+   "n": 1104,
+   "som": "JAIN304",
+   "en": "Like many other cities, they will embrace the moral leadership of the Cathedral.",
+   "pt": "Como muitas outras cidades, elas abraçarão a liderança moral da Catedral."
+  },
+  {
+   "i": 106,
+   "n": 1105,
+   "som": "JAIN305",
+   "en": "They claim a religious foundation, but lack that which would make them truly righteous.  Their zeal is refreshing, however.",
+   "pt": "Dizem ter uma base religiosa, mas lhes falta aquilo que os tornaria verdadeiramente justos. O zelo deles, porém, é revigorante."
+  },
+  {
+   "i": 107,
+   "n": 1106,
+   "som": "JAIN306",
+   "en": "I have never heard of such things.",
+   "pt": "Nunca ouvi falar dessas coisas."
+  },
+  {
+   "i": 108,
+   "n": 1107,
+   "som": "JAIN308",
+   "en": "The Holiest of Holies.  He is the guiding light we follow.  He shall cleanse those unfaithful when the Nexus of Rebirth is reached.",
+   "pt": "O Santo dos Santos. É a luz que nos guia. Ele purificará os infiéis quando o Nexo do Renascimento for alcançado."
+  },
+  {
+   "i": 109,
+   "n": 1108,
+   "som": "JAIN309",
+   "en": "It is the uniting, by the Holy Flame, of all people, of all races and the cleansing of the heathens from this world.",
+   "pt": "É a união, pela Chama Sagrada, de todos os povos, de todas as raças, e a purificação dos pagãos deste mundo."
+  },
+  {
+   "i": 110,
+   "n": 1109,
+   "som": "JAIN305",
+   "en": "They claim a religious foundation, but lack that which would make them truly righteous.  Their zeal is refreshing, however.",
+   "pt": "Dizem ter uma base religiosa, mas lhes falta aquilo que os tornaria verdadeiramente justos. O zelo deles, porém, é revigorante."
+  },
+  {
+   "i": 111,
+   "n": 1110,
+   "som": "JAIN308",
+   "en": "The Holiest of Holies.  He is the guiding light we follow.  He shall cleanse those unfaithful when the Nexus of Rebirth is reached.",
+   "pt": "O Santo dos Santos. É a luz que nos guia. Ele purificará os infiéis quando o Nexo do Renascimento for alcançado."
+  },
+  {
+   "i": 112,
+   "n": 1111,
+   "som": "JAIN302",
+   "en": "The will of the Holy One brings a rebirth to the planet.  We are His Children and carry out His plan.",
+   "pt": "A vontade do Santo traz o renascimento do planeta. Somos Seus filhos e cumprimos o Seu plano."
+  }
+ ]
+}

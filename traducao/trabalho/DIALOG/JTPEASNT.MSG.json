@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/JTPEASNT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Junktown peasant.",
+   "pt": "Você vê um camponês de Junktown."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Get out of here!",
+   "pt": "Saia daqui!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I've heard bad things about you. Are they true?",
+   "pt": "Ouvi coisas ruins sobre você. São verdade?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This is our place. Wanna hang out for a while?",
+   "pt": "Este é o nosso lugar. Quer passar um tempo com a gente?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hmmm, you look juicy . . .",
+   "pt": "Hmmm, que coisa mais suculenta..."
+  }
+ ]
+}

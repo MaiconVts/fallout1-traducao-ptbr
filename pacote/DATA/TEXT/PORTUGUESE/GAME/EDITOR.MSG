@@ -1,0 +1,273 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used by EDITOR.C
+#
+# (These MUST match "text message" enumeration on the top of EDITOR.C)
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+#
+{100}{}{PRONTO}
+{101}{}{OPÇÕES}
+{102}{}{CANCELAR}
+{103}{}{IMPRIMIR}
+{104}{}{IDADE}
+{105}{}{SEXO}
+{106}{}{NOME}
+{107}{}{HOMEM}
+{108}{}{MULHER}
+{109}{}{VANTAGENS}
+{110}{}{KARMA}
+{111}{}{MORTES}
+{112}{}{PONTOS DE PERÍCIA}
+{113}{}{Nível:}
+{114}{}{Exp:}
+{115}{}{Próx. Nível:}
+{116}{}{PONTOS}
+{117}{}{PERÍCIAS}
+{118}{}{Você deve usar todos os pontos de personagem} # 1
+{119}{}{antes de começar o jogo!}         # 2
+#
+{120}{}{Pontos de Personagem}
+{121}{}{Quantidade de pontos de personagem livres que podem ser somados a um dos atributos básicos.}
+{122}{}{Próximo Nível}
+{123}{}{A quantidade de pontos de experiência necessária para subir ao próximo nível.}
+{124}{}{Vantagens}
+{125}{}{Karma}
+{126}{}{Mortes}
+{127}{}{As vantagens dão habilidades adicionais. A cada três níveis de experiência, você pode escolher uma vantagem.}
+{128}{}{Estes são os efeitos das escolhas que você faz durante o jogo.}
+{129}{}{Um contador que registra o tipo e o número de criaturas que você abateu, ou que viu serem mortas na sua presença.}
+{130}{}{Pontos de Perícia}
+{131}{}{Use pontos de perícia livres para aumentar o nível de uma perícia.}
+#
+{132}{}{No nível máximo.}        # 1
+{133}{}{Não é possível aumentar.}  # 2
+{134}{}{No nível mínimo.}        # 1
+{135}{}{Não é possível diminuir.}  # 2
+{136}{}{Sem pontos de perícia livres.}
+{137}{}{Base:}
+{138}{}{MARCAR PERÍCIAS}
+{139}{}{TRAÇOS OPCIONAIS}
+{140}{}{Você já tem o máximo de} # 1
+{141}{}{três perícias marcadas!}               # 2
+{142}{}{Você deve marcar todas as perícias}  # 1
+{143}{}{antes de começar o jogo!}       # 2
+{144}{}{Perícias Marc.}
+{145}{}{Perícias marcadas são aquelas em que o seu personagem se especializa.  Cada perícia marcada ganha +20% e aumenta duas vezes mais rápido.  Você deve escolher três perícias marcadas.}
+{146}{}{Traços Opcionais}
+{147}{}{Os traços opcionais descrevem melhor o seu personagem.  Todos os traços têm efeitos positivos e negativos.  Você pode escolher até dois traços na criação.}
+{148}{}{Você já tem o máximo de} # 1
+{149}{}{dois traços!}                     # 2
+{150}{}{Perícias}
+{151}{}{Perícias são conhecimento aprendido.  Elas aumentam com a experiência, ou ao longo do jogo por eventos especiais.  Quanto maior o nível da perícia, melhor você é nela.}
+#
+{152}{}{ESCOLHA VANTAGEM}
+{153}{}{ESCOLHA UM NOVO TRAÇO}
+{154}{}{PERCA UM TRAÇO}
+{155}{}{ESCOLHA PERÍCIA MARCADA}
+{156}{}{TRAÇOS}
+#
+{157}{}{Todos os atributos devem estar entre 1 e 10} # 1
+{158}{}{antes de começar o jogo!}          # 2
+
+
+#
+# Abbreviated basic stat levels
+#
+{200}{}{M.Ruim}  # Terrible
+{201}{}{Ruim}    # Bad
+{202}{}{Fraco}   # Poor
+{203}{}{Razoáv}   # Fair
+{204}{}{Médio}   # Average
+{205}{}{Bom}   # Good
+{206}{}{M.Bom} # Very Good
+{207}{}{Ótimo}  # Great
+{208}{}{Excel} # Excellent
+{209}{}{Heroico} # Heroic
+
+#
+# Abbreviated Derived/Non Derived stat names
+#
+{300}{}{Pontos de Vida}
+{301}{}{Pontos de Ação }
+{302}{}{Cl. de Armadura}
+{303}{}{Dano Desarmado}
+{304}{}{Dano Corpo a Corpo}
+{305}{}{Res. a Dano  }
+{306}{}{Res. a Veneno   }
+{307}{}{Res. à Radiação}
+{308}{}{Sequência}
+{309}{}{Taxa de Cura}
+{310}{}{Chance Acerto Crítico}
+{311}{}{Cap. de Carga}
+{312}{}{Envenenado}
+{313}{}{Radioativo}
+{314}{}{Dano nos Olhos}
+{315}{}{Braço Dir. Inutilizado}
+{316}{}{Braço Esq. Inutilizado}
+{317}{}{Perna Dir. Inutilizada}
+{318}{}{Perna Esq. Inutilizada}
+
+#
+# Damage info texts
+#
+# Poisoned
+{400}{}{O seu personagem foi envenenado.  O veneno causa dano ao longo do tempo, até ser curado ou sair do seu organismo.}
+# Radiation
+{401}{}{O seu personagem sofre de um grau significativo de envenenamento por radiação.  Quanto maior o dano da radiação, mais letal o efeito.}
+# Eye Damage
+{402}{}{Isso significa que o seu personagem foi gravemente atingido em um ou nos dois olhos.  Isso afeta a sua Percepção.}
+# Crippled right arm
+{403}{}{O braço direito foi gravemente ferido e não funciona bem.  Se um braço está inutilizado, você não pode usar armas de duas mãos.  Se os dois braços estão inutilizados, você não pode atacar com armas.}
+# Crippled left arm
+{404}{}{O braço esquerdo do seu personagem foi gravemente ferido e não funciona bem.  Se um braço está inutilizado, você não pode usar armas de duas mãos.  Se os dois braços estão inutilizados, você não pode atacar com armas.}
+# Crippled right leg
+{405}{}{O seu personagem está com a perna direita inutilizada.}
+# Crippled left leg
+{406}{}{O seu personagem está com a perna esquerda inutilizada.}
+
+# Month strings
+{500}{}{Janeiro}
+{501}{}{Fevereiro}
+{502}{}{Março}
+{503}{}{Abril}
+{504}{}{Maio}
+{505}{}{Junho}
+{506}{}{Julho}
+{507}{}{Agosto}
+{508}{}{Setembro}
+{509}{}{Outubro}
+{510}{}{Novembro}
+{511}{}{Dezembro}
+
+#
+# Option menu text
+#
+{600}{}{SALVAR}
+{601}{}{CARREGAR}
+{602}{}{IMPRIMIR EM ARQUIVO}
+{603}{}{APAGAR}
+{604}{}{PRONTO}
+{605}{}{Tem certeza de que quer apagar}      # line 1
+{606}{}{o personagem atual?}                 # line 2
+{607}{}{ foi salvo com sucesso.}
+{608}{}{ foi carregado com sucesso.}
+{609}{}{já existe.}
+{610}{}{Deseja sobrescrever?}
+{611}{}{Erro ao salvar }
+{612}{}{Erro ao carregar }
+{613}{}{Arquivo de personagem inválido.}
+{614}{}{Dados do personagem inválidos.}
+{615}{}{Erro ao ler a lista de arquivos!}
+{616}{}{IMPRIMIR}
+{617}{}{JOGADOR}
+{618}{}{BLANK.GCD}
+
+#
+# ASCII text file printing text
+#
+{620}{}{FALLOUT}                   # Title line 1
+{621}{}{FICHA DE PESSOAL DO REFÚGIO 13} # Title line 2
+{622}{}{horas} # Title line 3
+# -
+# -
+#{000}{}{      Strength: 00        Hit Points: 000/000          Sequence: 00}
+#{000}{}{    Perception: 00       Armor Class: 000          Healing Rate: 00}
+#{000}{}{     Endurance: 00     Action Points: 000       Critical Chance: 000%}
+#{000}{}{      Charisma: 00      Melee Damage: 000          Carry Weight: 000 lbs.}
+#{000}{}{  Intelligence: 00       Damage Res.: 000%}
+#{000}{}{       Agility: 00    Radiation Res.: 000%}
+#{000}{}{          Luck: 00       Poison Res.: 000%}
+#
+{623}{}{ ::: Atributos ::: }
+{624}{}{          Força:}
+{625}{}{      Pts. de Vida:}
+{626}{}{       Sequência:}
+# -
+{627}{}{      Percepção:}
+{628}{}{      Cl. Armadura:}
+{629}{}{        Taxa de Cura:}
+# -
+{630}{}{    Resistência:}
+{631}{}{      Pts. de Ação:}
+{632}{}{     Chance Ac. Crít.:}
+# -
+{633}{}{        Carisma:}
+{634}{}{      Dano C. a C.:}
+{635}{}{        Cap. de Carga:}
+# -
+{636}{}{   Inteligência:}
+{637}{}{       Res. a Dano:}
+# -
+{638}{}{      Agilidade:}
+{639}{}{   Res. à Radiação:}
+# -
+{640}{}{          Sorte:}
+{641}{}{       Res. Veneno:}
+# -
+# -
+#{000}{}{ Name: 01234567890        Age: 00         Gender: Female}
+{642}{}{  Nome:}
+{643}{}{Idade:}
+{644}{}{                 Sexo:}
+{645}{}{Homem}
+{646}{}{Mulher}
+#-
+#{000}{}{ Level: 00                 Exp: 000,000    Next Level: 000,000}
+{647}{}{ Nível:}
+{648}{}{                Exp:}
+{649}{}{ Próx. Nv.:}
+#-
+{650}{}{ ::: Traços :::           ::: Vantagens :::       ::: Karma :::}
+#-
+{651}{}{ ::: Perícias :::             ::: Mortes :::}
+#-
+{652}{}{::: Inventário :::}
+#-
+{653}{}{                                        Peso Total:}
+
+#
+# Karma name strings
+#
+{1000}{}{Reputação (Geral) }
+{1001}{}{Berserker}
+{1002}{}{Campeão}
+{1003}{}{Mata-Crianças}
+{1004}{}{Vício em Nuka-Cola}
+{1005}{}{Vício em Anabol}
+{1006}{}{Vício em Mentats}
+{1007}{}{Vício em Psycho}
+{1008}{}{Vício em RadAway}
+{1009}{}{Vício em Álcool}
+#
+# Karma description strings
+#
+{1100}{}{Este é um valor em escala que representa a sua reputação geral. Quanto maior o número, mais conhecido e respeitado você é. Se a sua reputação for negativa, alguns odeiam você por suas ações malignas.}
+{1101}{}{Você matou um grande número de pessoas. Em geral, isso não é uma boa fama. Gente do lado errado da cidade, porém, vai gostar um pouco mais de você.}
+{1102}{}{Suas ações revelaram você como um campeão do povo. Sua guerra contra o mal e a vilania é conhecida por todos. Pessoas honradas vão respeitar você mais.}
+{1103}{}{Você matou crianças, a juventude dos Ermos. Isso é considerado algo realmente péssimo. Que pessoa cruel, cruel.}
+{1104}{}{Você aprecia de verdade a Nuka-Cola, a cola do mundo pós-nuclear.}
+{1105}{}{Você deseja o Narco Anabol. Precisa tomá-lo continuamente ou sofrer os efeitos da abstinência.}
+{1106}{}{Você sofre de desejo por Mentats. Precisa tomar esse Narco ou sofrer a abstinência.}
+{1107}{}{Você tem desejo por um Narco. Se não tomar Psycho com regularidade, você vai sofrer. Se tomar, os outros vão sofrer.}
+{1108}{}{O seu corpo deseja RadAway. Embora não ameace a vida, você precisa tomá-lo com regularidade.}
+{1109}{}{Você tem um problema com álcool. Na verdade, você tem vários problemas com o seu jeito de beber.}
+{1110}{}{TEMPORÁRIO - O que é isto?}
+
+
+#
+# Special Demo version only text
+#
+{5000}{}{Desculpe, só é possível imprimir o seu}   # 1
+{5001}{}{personagem na versão completa.}   # 2
+{5002}{}{Desculpe, só é possível salvar o seu}    # 1
+{5003}{}{personagem na versão completa.}   # 2
+{5004}{}{Desculpe, só é possível carregar um} # 1
+{5005}{}{personagem salvo na versão completa.}   # 2
+{5006}{}{MODO TRAPAÇA}
+{5007}{}{Indisponível na demo.}
+
+
+

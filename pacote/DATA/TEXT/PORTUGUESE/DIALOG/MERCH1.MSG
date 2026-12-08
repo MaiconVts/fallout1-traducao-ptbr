@@ -1,0 +1,45 @@
+{100}{}{Você vê Mephisto, um comerciante irritado.}
+{101}{}{Você vê um comerciante chamado Harms.}
+{102}{}{Você vê um comerciante aborrecido chamado Fowler.}
+{103}{}{Você vê Dixon, um comerciante irritado.}
+{104}{}{Você vê Morgan, um comerciante.}
+{105}{}{Você vê Marco, um comerciante irritado.}
+{106}{}{Você vê Kjolnir, um comerciante.}
+{107}{}{Você vê Marzen, um comerciante.}
+{108}{}{Você vê Joshua, um comerciante aborrecido.}
+{109}{}{Você vê Anthony, um comerciante.}
+{110}{}{Você vê Clark, um comerciante.}
+{111}{}{Você vê Malantic, um comerciante aborrecido.}
+{112}{}{Você vê Orlando, um comerciante.}
+{113}{}{Você vê um comerciante chamado Ilya.}
+{114}{}{Você vê Tracy, uma comerciante aborrecida.}
+{115}{}{Dá para acreditar nesse caos?}
+{116}{}{Entre na fila.}
+{117}{}{Você não é desta casa.}
+{118}{}{A sua caravana também atrasou?}
+{119}{}{Boa sorte para conseguir resolver alguma coisa.}
+{120}{}{Você viu o Hightower?}
+{121}{}{Se eu fosse você, procurava os Far Go Traders.}
+{122}{}{Procurando a Mestre Comerciante? Ela está logo ali.}
+{123}{}{Se a minha carga não sair logo, vai ter o diabo para pagar.}
+{124}{}{A Martha está logo ali.}
+{125}{}{Você não é comerciante, dê o fora.}
+{126}{}{Os alojamentos da guarda ficam do outro lado.}
+{127}{}{Não vou lhe dar dinheiro nenhum, então vá embora.}
+{128}{}{A minha carga nunca vai sair.}
+{129}{}{Nem pense em invadir o meu território.}
+{130}{}{Por que a minha carga ainda não saiu?}
+{131}{}{Cadê os meus suprimentos?}
+{132}{}{Os seus preços são péssimos!}
+{133}{}{Cadê o Hightower?}
+{134}{}{Eu devia ter prioridade!}
+{135}{}{A minha carga está duas semanas atrasada!}
+{136}{}{Quero o meu dinheiro de volta!}
+{137}{}{Quero falar com o Hightower.}
+{138}{}{Vou levar o meu negócio para a Crimson Caravan.}
+{139}{}{O que há de errado com vocês?}
+{140}{}{Cansei de esperar!}
+{141}{}{Chega de desculpas!}
+{142}{}{A minha carga é mais importante que a dele!}
+{143}{}{O que você não entendeu?}
+{144}{}{Faça isso ou vou procurar outro lugar!}

@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/CALLY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Cally.",
+   "pt": "Você vê Cally."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You're good enough to sneak in here, but dumb enough to show yourself? Too bad!",
+   "pt": "Conseguiu entrar escondido até aqui, mas teve a falta de juízo de se mostrar? Que pena!"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/LT.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "LIEUT1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem, o que temos aqui? Disseram-me que você deseja revelar informações da mais alta importância. Espero que seja verdade."
+  },
+  {
+   "som": "LIEUT1A",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um insulto. Que divertido. Eu definiria essa palavra para você, mas seria um desperdício, não é? Vamos às suas duas opções: você me conta o que eu quero saber. Ou eu faço isso... do meu jeito."
+  },
+  {
+   "som": "LIEUT1B",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não me lembro de ter oferecido nada. Mas lhe darei os meus agradecimentos por me dizer onde fica o seu Refúgio. Tenho certeza de que o Mestre ficará... imensamente grato."
+  },
+  {
+   "som": "LIEUT2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que bom para nós dois. Agora, se não se importa, a localização do seu Refúgio."
+  },
+  {
+   "som": "LIEUT3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Condições? Que encantador. Vamos, divirta-me com a sua... condição."
+  },
+  {
+   "som": "LIEUT4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que senso de humor esplêndido. Pena que eu não tenho um. Então... a localização do seu Refúgio, por favor."
+  },
+  {
+   "som": "LIEUT5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mas é claro, meu caro humano. Estou curioso para ver o que você vai perguntar."
+  },
+  {
+   "som": "LIEUT7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meu caro humano, este é o grande procriador! Aqui criaremos outros da raça superior e garantiremos a Unidade. É tudo muito glorioso, eu lhe garanto."
+  },
+  {
+   "som": "LIEUT8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "No momento, há um pequeno... problema no processo reprodutivo. Estamos cuidando disso. Por ora, precisamos usar os Tanques para transformar humanos em Supermutantes. Você mesmo vai experimentar essa glória em instantes."
+  },
+  {
+   "som": "lieut8a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu poderia recusar um pedido formulado assim?"
+  },
+  {
+   "som": "LIEUT9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro. Temos todo o tempo do mundo... Confie em mim."
+  },
+  {
+   "som": "LIEUT10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Unidade é o nosso objetivo. É bem simples, na verdade. Certamente até você notou o declínio constante da civilização?"
+  },
+  {
+   "som": "LIEUT11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Supermutante é o próximo avanço na evolução humana. Para salvar o mundo, converteremos todos os indivíduos dignos. Simples, eficiente, glorioso."
+  },
+  {
+   "som": "LIEUT12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A sua mente humana é mal equipada para lidar com isso, então um simples sim bastará por enquanto. Em breve todos no mundo serão convertidos, e a paz reinará."
+  },
+  {
+   "som": "LIEUT13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por acaso você escolheu nascer neste mundo coberto de cinzas? Nós, os Supermutantes, somos os mais bem preparados para o mundo que vem. O que é a livre escolha perto da vida?"
+  },
+  {
+   "som": "LIEUT14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Intuitivamente óbvio até para o observador mais desatento. Somos altamente inteligentes e imunes a doenças. Os fortes sobrevivem! O nosso objetivo é aprimorar a raça humana."
+  },
+  {
+   "som": "LIEUT15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, as maravilhas da tecnologia. Antes da guerra, os cientistas humanos criaram um composto químico chamado FEV. Ele foi projetado para criar o ser humano perfeito."
+  },
+  {
+   "som": "LIEUT16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Melhor. Mais que humano. Eu também já fui humano. Como você, eu era uma lesma rastejando na lama, antes de ser exposto ao FEV e passar pela minha gloriosa transformação."
+  },
+  {
+   "som": "LIEUT17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Exatamente. Agora você entendeu."
+  },
+  {
+   "som": "LIEUT18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, que decepção. Eu esperava tanto que você enxergasse a luz antes de... Bem, quando você for um de nós, tenho certeza de que entenderá. Então abraçará a Unidade."
+  },
+  {
+   "som": "LIEUT19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sem guerra e sem doença. Todos os Supermutantes são ligados pela Unidade. Somos a esperança do mundo."
+  },
+  {
+   "som": "LIEUT20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Todos trabalhamos para o Mestre, para sustentar a glória da Unidade. Ele foi o primeiro, entende."
+  },
+  {
+   "som": "LIEUT21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Destino. Pura sorte. Eu fui o mais forte da minha leva a ser mergulhado no vírus, e sempre apoiei os ideais da Unidade e do Mestre, pois ele está certo. E, pela minha devoção, fui recompensado."
+  },
+  {
+   "som": "LIEUT22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Antes da guerra, os humanos criaram um vírus chamado FEV para fazer o homem perfeito. Tiveram sucesso, como você pode ver claramente. O Mestre foi o primeiro a realmente usar o FEV em todo o seu potencial."
+  },
+  {
+   "som": "LIEUT23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele está ocupado com a Prole da Catedral. Eles realmente nos consideram deuses. Mas, também, quem pode culpá-los."
+  },
+  {
+   "som": "LIEUT24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Honestidade é convencimento? Somos o próximo passo da evolução. Por meio da nossa Unidade, o mundo vai sobreviver. Onde está o convencimento nisso?"
+  },
+  {
+   "som": "LIEUT25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro que não. Somos simplesmente o futuro."
+  },
+  {
+   "som": "LIEUT26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, suspeito que isso esteja muito além da sua capacidade de compreensão. Mas não se preocupe. Em breve os seus olhos serão abertos para uma vida totalmente nova."
+  },
+  {
+   "som": "LIEUT27",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: O Tenente suspira",
+   "texto": "Ainda não percebeu? Você é um Normal Primário. Em breve será um de nós."
+  },
+  {
+   "som": "LIEUT28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode perguntar. Não temos pressa."
+  },
+  {
+   "som": "LIEUT29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele foi o nosso guia até o vírus que dá vida, e é o Pai de todos nós. E quer muito conhecer você. Espero que isso lhe seja uma honra."
+  },
+  {
+   "som": "LIEUT30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O FEV sofreu mutação por causa da radiação da guerra. Quem vive nestes Ermos desolados foi exposto a esse FEV mutante, ficando essencialmente imunizado contra os efeitos completos."
+  },
+  {
+   "som": "LIEUT31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então você vem de um Refúgio e teve pouca exposição a esse vírus mutado. O FEV original dos Tanques deve funcionar muito bem em você."
+  },
+  {
+   "som": "LIEUT32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fizemos experimentos extensos com humanos para chegar a essa conclusão. O meu mestre vem procurando Refúgios fechados para provar as suas teorias. E agora você apareceu. Que gentileza a sua."
+  },
+  {
+   "som": "LIEUT33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, nossa, você é mais inteligente do que eu pensava. Agora sabe por que precisamos do seu Refúgio."
+  },
+  {
+   "som": "LIEUT34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Indo? Acredito que... deixe-me verificar... Ora, sim, quase ri! Que maravilhosamente engraçado. O único lugar aonde você vai é o Tanque. Mas antes, vai me dizer onde fica o seu Refúgio."
+  },
+  {
+   "som": "LIEUT35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Veremos, não é?"
+  },
+  {
+   "som": "lieut35a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Curiosamente, acredito que você não pretende me contar. Teremos que corrigir isso!"
+  },
+  {
+   "som": "LIEUT36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sente-se melhor agora? Como a tortura é uma técnica tão grosseira, mas curiosamente satisfatória e eficaz, vou perguntar mais uma vez, com educação. Onde... fica... o Refúgio!"
+  },
+  {
+   "som": "LIEUT37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu até esperava que você dissesse isso."
+  },
+  {
+   "som": "LIEUT37b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E então? Num humor mais... tagarela? Onde estávamos? Ah, claro... o Refúgio."
+  },
+  {
+   "som": "LIEUT38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, me sinto bem melhor. E você? ... Agora, seja um bom humano e diga onde fica o seu Refúgio. Isto está ficando muito tedioso."
+  },
+  {
+   "som": "LIEUT39a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, veja, há um pequeno inconveniente. Às vezes, não sempre, a memória de uma pessoa é, hã... como dizer... interrompida pelo mergulho. Então há uma pequena chance de você esquecer a localização."
+  },
+  {
+   "som": "LIEUT39b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Infelizmente, neste ponto, preciso arriscar. Eu preciso dessa informação."
+  },
+  {
+   "som": "LIEUT40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Excelente. Acho que você entende. Então tem certeza de que quer contar onde fica o Refúgio? A tortura pode ser tão prazerosa."
+  },
+  {
+   "som": "LIEUT40a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Achei que você veria as coisas do meu jeito. Nenhuma dúvida?"
+  },
+  {
+   "som": "LIEUT41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, isso é excelente. Sabe, eu cheguei a duvidar dos meus oficiais quando disseram que tinham capturado um Normal Primário. É tão bom ver você."
+  },
+  {
+   "som": "LIEUT42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim, você tem jeito com as palavras, não é? E é de palavras que precisamos, antes de..."
+  },
+  {
+   "som": "LIEUT43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, quando você se tornar um de nós, é claro! Não posso ter um Normal Primário perfeitamente bom e não torná-lo um dos Escolhidos, não é mesmo? Depois que você me disser onde fica o seu Refúgio."
+  },
+  {
+   "som": "LIEUT44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, que louvável. Chega de bobagem. Onde fica o seu Refúgio?"
+  },
+  {
+   "som": "LIEUT45f",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, estou bastante impressionado. Meus espiões me disseram que você era cheia de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-na!"
+  },
+  {
+   "som": "LIEUT46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahh, teve uma boa soneca? Espero que sim. Mas agora é hora de ir ao que interessa."
+  },
+  {
+   "som": "LIEUT48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A mente simplesmente se espanta com o seu intelecto. Por que as legiões ainda não se curvaram aos seus pés, nunca vou entender. Guardas, levem este caso perdido daqui!"
+  },
+  {
+   "som": "LIEUT50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "lieut51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu já lhe disse antes..."
+  },
+  {
+   "som": "LIEUT52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por favor, ouça com atenção desta vez. Eu disse..."
+  },
+  {
+   "som": "lieut53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu lhe disse..."
+  },
+  {
+   "som": "LIEUT54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sabe, você me lembra uma barata que eu tive. Eu a esmaguei porque me irritava com os seus barulhinhos de correria. Lembre-se disso."
+  },
+  {
+   "som": "LIEUT55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é um pequeno humano irritante, não é? Não vou repetir de novo."
+  },
+  {
+   "som": "LIEUT56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Unidade é o objetivo de todos os Supermutantes. Por meio do vírus FEV, vamos unir toda a humanidade em paz."
+  },
+  {
+   "som": "LIEUT57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto."
+  },
+  {
+   "som": "LIEUT58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Mestre é o pai de todos nós."
+  },
+  {
+   "som": "LIEUT59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nada além de um dispositivo para favorecer os nossos planos. Não importa, todos os humanos serão Escolhidos... ou estarão mortos."
+  },
+  {
+   "som": "LIEUT60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Tanques são onde o FEV é guardado, e onde vocês, Normais, se tornam um de nós. É claro que alguns morrem mortes horríveis e excruciantemente dolorosas, mas, enfim, são os ossos do ofício."
+  },
+  {
+   "som": "LIEUT61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São humanos que não foram expostos à radiação. Costumam se sair melhor nos Tanques do que os outros. Você é um exemplo perfeito disso."
+  },
+  {
+   "som": "LIEUT62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Foram construídos antes da guerra. Também são a nossa principal fonte de Normais Primários."
+  },
+  {
+   "som": "LIEUT63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Morpheus. É bem divertido. Ele acha que é muito mais do que uma lesma que o Mestre recrutou para chefiar essa bobagem da Prole da Catedral. Ah, enfim. Ele também será mergulhado nos Tanques e provavelmente terá uma morte horrível... espero."
+  },
+  {
+   "som": "LIEUT64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso não é importante agora."
+  },
+  {
+   "som": "LIEUT65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Essa pergunta é irrelevante para a Unidade."
+  },
+  {
+   "som": "LIEUT66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou nem dignificar isso com uma resposta."
+  },
+  {
+   "som": "LIEUT45m",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, estou bastante impressionado. Meus espiões me disseram que você era cheio de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-no!"
+  },
+  {
+   "som": "LIEUT39f",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, admiro tanto a sua determinação. Guardas, levem-na embora e preparem-na para o mergulho. Ela dirá onde fica o Refúgio dela quando for uma de nós."
+  },
+  {
+   "som": "LIEUT39m",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Admiro tanto a sua determinação. Guardas, levem-no para a cela e preparem-no para o mergulho. Ele dirá onde fica o Refúgio dele quando for um de nós."
+  }
+ ]
+}

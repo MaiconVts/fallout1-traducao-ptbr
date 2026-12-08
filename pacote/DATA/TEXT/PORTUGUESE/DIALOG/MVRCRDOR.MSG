@@ -1,0 +1,5 @@
+{100}{}{Você vê uma porta de aço. Uma placa nela diz: "Sala de Controle do Núcleo do Reator. Somente Pessoal Autorizado."}
+{101}{}{A porta está trancada eletronicamente.}
+{102}{}{A porta não está trancada.}
+{103}{}{Você consegue contornar a trava eletrônica.}
+{104}{}{Sua tentativa de burlar a trava eletrônica falha.}

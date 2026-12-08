@@ -1,0 +1,670 @@
+{
+ "arquivo": "DIALOG/RNDDESRT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "From the look of things, they can't have traveled very far. They must have a lair nearby.",
+   "pt": "Pelo que se vê, eles não devem ter viajado muito longe. Devem ter uma toca por perto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "They appear to have traveled here from somewhere nearby.",
+   "pt": "Parece que eles viajaram até aqui de algum lugar próximo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It looks like they traveled from somewhere far north of here.",
+   "pt": "Parece que eles viajaram de algum lugar bem ao norte daqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Apparently, they were just wandering the wastes.",
+   "pt": "Pelo visto, estavam apenas vagando pelos Ermos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You have stumbled on to a fierce battle between Rad Scorpions and Mole Rats.",
+   "pt": "Você se meteu no meio de uma batalha feroz entre Escorpiões Radioativos e Ratos-Toupeira."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "AMBUSH!!!",
+   "pt": "EMBOSCADA!!!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You have stumbled upon a large pack of radscorpions!",
+   "pt": "Você se deparou com uma grande matilha de Escorpiões Radioativos!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You have stumbled upon a pack of Rad Scorpions.",
+   "pt": "Você se deparou com uma matilha de Escorpiões Radioativos."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You have stumbled upon a family of Mole Rats.",
+   "pt": "Você se deparou com uma família de Ratos-Toupeira."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You manage to avoid a serious case of dehydration by searching for water. The search takes an additional hour.",
+   "pt": "Você consegue evitar um caso grave de desidratação procurando água. A busca leva uma hora a mais."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You manage to avoid a serious case of dehydration by searching for water. The search takes an additional ",
+   "pt": "Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais  "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": " hours.",
+   "pt": " horas."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Your water supply runs low, and your search of an hour fails to locate more water.\r\n Severe dehydration sets in, causing you ",
+   "pt": "Sua reserva de água está acabando, e a sua busca de uma hora não encontra mais água. A desidratação severa se instala, causando  "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": " points of health damage.",
+   "pt": " pontos de dano à saúde."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Your water supply runs low, and your search of ",
+   "pt": "Sua reserva de água está acabando, e a sua busca de  "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": " hours fails to locate more water. Severe dehydration sets in causing you ",
+   "pt": " horas não encontra mais água. A desidratação severa se instala, causando  "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": " points of health damage.",
+   "pt": " pontos de dano à saúde."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You search for water in the high desert landscape for an hour, but you do not find enough to fully\r\n satisfy your thirst. You have sustained a point of\r\n health damage.",
+   "pt": "Você procura água na paisagem do alto deserto por uma hora, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu um ponto de dano à saúde."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You search for water in the high desert landscape for an hour, but you do not find enough to fully\r\n satisfy your thirst. You have sustained ",
+   "pt": "Você procura água na paisagem do alto deserto por uma hora, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu  "
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": " points of health damage.",
+   "pt": " pontos de dano à saúde."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You search for water in the high desert landscape for ",
+   "pt": "Você procura água na paisagem do alto deserto por  "
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": " hours, but you do not find\r\n enough to fully satisfy your thirst. You have sustained a point of health damage.",
+   "pt": " horas, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu um ponto de dano à saúde."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You search for water in the high desert landscape for ",
+   "pt": "Você procura água na paisagem do alto deserto por  "
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": " hours, but you do not find enough to fully satisfy your thirst. You have\r\n sustained ",
+   "pt": " horas, mas não encontra o bastante para saciar totalmente a sua sede. Você sofreu  "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " points of health damage.",
+   "pt": " pontos de dano à saúde."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You manage to avoid dehydration due to your supplies of water.",
+   "pt": "Você consegue evitar a desidratação graças às suas reservas de água."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You've run into some Radscorpions hunting Mole rats.",
+   "pt": "Você topou com uns Escorpiões Radioativos caçando Ratos-Toupeira."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Skinny hostile humanoids with greenish skin approach.",
+   "pt": "Humanoides magros e hostis, de pele esverdeada, se aproximam."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Junk and rocks are scattered about.",
+   "pt": "Sucata e pedras estão espalhadas por todo lado."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "A lone radscorpion ambushed you!",
+   "pt": "Um Escorpião Radioativo solitário emboscou você!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You note a partially-eaten corpse here.",
+   "pt": "Você nota aqui um cadáver parcialmente devorado."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "STAMPEDE!!!",
+   "pt": "ESTOURO DA MANADA!!!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You stumble onto a large pack of Rad Scorpions!",
+   "pt": "Você tropeça numa grande matilha de Escorpiões Radioativos!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Raiders ambush you!",
+   "pt": "Invasores emboscam você!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "A pack of nasty radscorpions strikes from the desert!",
+   "pt": "Uma matilha de escorpiões radioativos agressivos ataca do deserto!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You encounter a group of guardsmen on patrol.",
+   "pt": "Você encontra um grupo de guardas em patrulha."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You come across a merchant with several guards.",
+   "pt": "Você encontra um comerciante com vários guardas."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You see a peasant herding several brahmin.",
+   "pt": "Você vê um camponês conduzindo vários Brahmin."
+  },
+  {
+   "i": 38,
+   "n": 143,
+   "som": "",
+   "en": "Raiders!!!",
+   "pt": "Invasores!!!"
+  },
+  {
+   "i": 39,
+   "n": 144,
+   "som": "",
+   "en": "You have stumbled on a large gathering of Mole Rats.",
+   "pt": "Você se deparou com uma grande reunião de Ratos-Toupeira."
+  },
+  {
+   "i": 40,
+   "n": 145,
+   "som": "",
+   "en": "You encounter a band of wild radscorpions.",
+   "pt": "Você encontra um bando de Escorpiões Radioativos selvagens."
+  },
+  {
+   "i": 41,
+   "n": 146,
+   "som": "",
+   "en": "You encounter some peasants under attack.",
+   "pt": "Você encontra uns camponeses sob ataque."
+  },
+  {
+   "i": 42,
+   "n": 169,
+   "som": "",
+   "en": "You stumble into a family of Rad Scorpions.",
+   "pt": "Você tropeça numa família de Escorpiões Radioativos."
+  },
+  {
+   "i": 43,
+   "n": 170,
+   "som": "",
+   "en": "You come across a traveling merchant and guards.",
+   "pt": "Você encontra um comerciante viajante e seus guardas."
+  },
+  {
+   "i": 44,
+   "n": 171,
+   "som": "",
+   "en": "You encounter a dead traveler.",
+   "pt": "Você encontra um viajante morto."
+  },
+  {
+   "i": 45,
+   "n": 172,
+   "som": "",
+   "en": "You have stumbled across some items laying on the ground.",
+   "pt": "Você tropeçou em alguns itens largados no chão."
+  },
+  {
+   "i": 46,
+   "n": 173,
+   "som": "",
+   "en": "You spot the remains of a caravan, being looted by raiders.",
+   "pt": "Você avista os restos de uma caravana sendo saqueada por Invasores."
+  },
+  {
+   "i": 47,
+   "n": 196,
+   "som": "",
+   "en": "Radscorpions, incoming!",
+   "pt": "Escorpiões Radioativos se aproximando!"
+  },
+  {
+   "i": 48,
+   "n": 197,
+   "som": "",
+   "en": "Uh oh . . . a raiding party!",
+   "pt": "Ih... um grupo de ataque!"
+  },
+  {
+   "i": 49,
+   "n": 198,
+   "som": "",
+   "en": "You see a lone raider in the distance.",
+   "pt": "Você vê um Invasor solitário ao longe."
+  },
+  {
+   "i": 50,
+   "n": 199,
+   "som": "",
+   "en": "You come upon the remains of a battlefield, with bodies strewn about.",
+   "pt": "Você chega aos restos de um campo de batalha, com corpos espalhados por todo lado."
+  },
+  {
+   "i": 51,
+   "n": 200,
+   "som": "",
+   "en": "Radscorpions, incoming!",
+   "pt": "Escorpiões Radioativos se aproximando!"
+  },
+  {
+   "i": 52,
+   "n": 223,
+   "som": "",
+   "en": "You spot a wandering pack of wild coyotes.",
+   "pt": "Você avista uma matilha de coiotes selvagens vagando."
+  },
+  {
+   "i": 53,
+   "n": 224,
+   "som": "",
+   "en": "You notice several individuals scouting about.",
+   "pt": "Você nota vários indivíduos fazendo reconhecimento."
+  },
+  {
+   "i": 54,
+   "n": 225,
+   "som": "",
+   "en": "You come across a small party of merchants and guards.",
+   "pt": "Você encontra um pequeno grupo de comerciantes e guardas."
+  },
+  {
+   "i": 55,
+   "n": 226,
+   "som": "",
+   "en": "You see a small war going on -- men versus mutants!",
+   "pt": "Você vê uma pequena guerra em andamento: homens contra mutantes!"
+  },
+  {
+   "i": 56,
+   "n": 227,
+   "som": "",
+   "en": "A tremendous horde of radscorpions is coming this way!",
+   "pt": "Uma imensa horda de Escorpiões Radioativos vem nesta direção!"
+  },
+  {
+   "i": 57,
+   "n": 250,
+   "som": "",
+   "en": "Several men in power armor are approaching you.",
+   "pt": "Vários homens em Armadura Potente se aproximam de você."
+  },
+  {
+   "i": 58,
+   "n": 251,
+   "som": "",
+   "en": "You see a group of merchants and guards.",
+   "pt": "Você vê um grupo de comerciantes e guardas."
+  },
+  {
+   "i": 59,
+   "n": 252,
+   "som": "",
+   "en": "You see a vicious battle underway between several desert raiders and a group of men in power armor.",
+   "pt": "Você vê uma batalha violenta em andamento entre vários Invasores do Deserto e um grupo de homens em Armadura Potente."
+  },
+  {
+   "i": 60,
+   "n": 253,
+   "som": "",
+   "en": "You see several mutants exploring a patch of hostile ground.",
+   "pt": "Você vê vários mutantes explorando um trecho de terreno hostil."
+  },
+  {
+   "i": 61,
+   "n": 254,
+   "som": "",
+   "en": "You see some strange creatures ahead . . .",
+   "pt": "Você vê umas criaturas estranhas adiante..."
+  },
+  {
+   "i": 62,
+   "n": 25500,
+   "som": "",
+   "en": "You spot the ruins of a tiny village.",
+   "pt": "Você avista as ruínas de um minúsculo vilarejo."
+  },
+  {
+   "i": 63,
+   "n": 255,
+   "som": "",
+   "en": "You find some items.",
+   "pt": "Você encontra alguns itens."
+  },
+  {
+   "i": 64,
+   "n": 256,
+   "som": "",
+   "en": "A patrol unit of super mutants is passing close by!",
+   "pt": "Uma unidade de patrulha de Supermutantes está passando por perto!"
+  },
+  {
+   "i": 65,
+   "n": 279,
+   "som": "",
+   "en": "Ahead you can see junk strewn about the sands.",
+   "pt": "Adiante, você vê sucata espalhada pela areia."
+  },
+  {
+   "i": 66,
+   "n": 280,
+   "som": "",
+   "en": "You stumble upon a Super Mutant war party.",
+   "pt": "Você tropeça num bando de guerra de Supermutantes."
+  },
+  {
+   "i": 67,
+   "n": 281,
+   "som": "",
+   "en": "You stumble upon a pack of bizarre creatures.",
+   "pt": "Você tropeça numa matilha de criaturas bizarras."
+  },
+  {
+   "i": 68,
+   "n": 282,
+   "som": "",
+   "en": "You stumble across a pack of hungry Radscorpions.",
+   "pt": "Você tropeça numa matilha de Escorpiões Radioativos famintos."
+  },
+  {
+   "i": 69,
+   "n": 283,
+   "som": "",
+   "en": "You feel nauseous, and the air seems to waver with heat.",
+   "pt": "Você sente náusea, e o ar parece ondular com o calor."
+  },
+  {
+   "i": 70,
+   "n": 284,
+   "som": "",
+   "en": "You have stumbled across a bizarre floating creature.",
+   "pt": "Você tropeçou numa criatura flutuante bizarra."
+  },
+  {
+   "i": 71,
+   "n": 285,
+   "som": "",
+   "en": "You encounter something out of an old SciFi movie.",
+   "pt": "Você encontra algo saído de um velho filme de ficção científica."
+  },
+  {
+   "i": 72,
+   "n": 286,
+   "som": "",
+   "en": "The Deathclaw!!",
+   "pt": "O Destroçador!!"
+  },
+  {
+   "i": 73,
+   "n": 287,
+   "som": "",
+   "en": "You stumble into a migrating pack of Rad Scorpions.",
+   "pt": "Você tropeça numa matilha migratória de Escorpiões Radioativos."
+  },
+  {
+   "i": 74,
+   "n": 288,
+   "som": "",
+   "en": "You encounter a mutated creature of the desert.",
+   "pt": "Você encontra uma criatura mutante do deserto."
+  },
+  {
+   "i": 75,
+   "n": 299,
+   "som": "",
+   "en": "You see several radscorpions some distance away.",
+   "pt": "Você vê vários Escorpiões Radioativos a certa distância."
+  },
+  {
+   "i": 76,
+   "n": 300,
+   "som": "",
+   "en": "You run across a ragged peasant.",
+   "pt": "Você dá de cara com um camponês maltrapilho."
+  },
+  {
+   "i": 77,
+   "n": 301,
+   "som": "",
+   "en": "You encounter a Mole rat.",
+   "pt": "Você encontra um Rato-Toupeira."
+  },
+  {
+   "i": 78,
+   "n": 302,
+   "som": "",
+   "en": "The Deathclaw!!",
+   "pt": "O Destroçador!!"
+  },
+  {
+   "i": 79,
+   "n": 303,
+   "som": "",
+   "en": "You stumble into a migrating pack of Rad Scorpions.",
+   "pt": "Você tropeça numa matilha migratória de Escorpiões Radioativos."
+  },
+  {
+   "i": 80,
+   "n": 304,
+   "som": "",
+   "en": "Scene_Type == ",
+   "pt": "Scene_Type ==  "
+  },
+  {
+   "i": 81,
+   "n": 305,
+   "som": "",
+   "en": "You come across what's left of merchant Duc's hostile guards.",
+   "pt": "Você encontra o que sobrou dos guardas hostis do comerciante Duc."
+  },
+  {
+   "i": 82,
+   "n": 306,
+   "som": "",
+   "en": "A patrol unit of mutants is passing close by, along with them are some strange creatures!",
+   "pt": "Uma unidade de patrulha de mutantes está passando por perto, e com eles vêm umas criaturas estranhas!"
+  },
+  {
+   "i": 83,
+   "n": 307,
+   "som": "",
+   "en": "You are ambushed by a small Super Mutant war party.",
+   "pt": "Um pequeno bando de guerra de Supermutantes embosca você."
+  },
+  {
+   "i": 84,
+   "n": 308,
+   "som": "",
+   "en": "Looks like you've stumbled into a vicious gang war!",
+   "pt": "Parece que você se meteu numa guerra de gangues violenta!"
+  },
+  {
+   "i": 85,
+   "n": 309,
+   "som": "",
+   "en": "A group of hostile gangers bursts forth!",
+   "pt": "Um grupo de membros de gangue hostis irrompe!"
+  },
+  {
+   "i": 86,
+   "n": 310,
+   "som": "",
+   "en": "A small group of raiders attack!",
+   "pt": "Um pequeno grupo de Invasores ataca!"
+  },
+  {
+   "i": 87,
+   "n": 311,
+   "som": "",
+   "en": "A small group of gangers attack!",
+   "pt": "Um pequeno grupo de membros de gangue ataca!"
+  },
+  {
+   "i": 88,
+   "n": 312,
+   "som": "",
+   "en": "You are suddenly attacked by rats!",
+   "pt": "Ratos atacam você de repente!"
+  },
+  {
+   "i": 89,
+   "n": 313,
+   "som": "",
+   "en": "You are suddenly attacked by a swarm of Mantis!",
+   "pt": "Um enxame de Mantis ataca você de repente!"
+  },
+  {
+   "i": 90,
+   "n": 314,
+   "som": "",
+   "en": "Hey! They're really out there.",
+   "pt": "Ei! Eles estão mesmo lá fora."
+  },
+  {
+   "i": 91,
+   "n": 315,
+   "som": "",
+   "en": "You see an overturned truck in the distance.",
+   "pt": "Você vê um caminhão tombado ao longe."
+  },
+  {
+   "i": 92,
+   "n": 316,
+   "som": "",
+   "en": "You stumble across some wrecked cars in the middle of the wasteland.",
+   "pt": "Você tropeça em alguns carros destruídos no meio dos Ermos."
+  },
+  {
+   "i": 93,
+   "n": 317,
+   "som": "",
+   "en": "To the Northeast you spot a police box.",
+   "pt": "Ao nordeste, você avista uma cabine de polícia."
+  },
+  {
+   "i": 94,
+   "n": 318,
+   "som": "",
+   "en": "You come across a heard of wild Brahmin. You feel there is something wrong...",
+   "pt": "Você encontra uma manada de Brahmin selvagens. Você sente que há algo errado..."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/GLOWTABL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "With all the mess, it is hard to see what was actually\r\n on this table at one time.",
+   "pt": "Com toda essa bagunça, é difícil ver o que realmente havia nesta mesa."
+  }
+ ]
+}

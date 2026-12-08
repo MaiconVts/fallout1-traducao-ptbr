@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/PLEASANT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a peasant.",
+   "pt": "Você vê um camponês."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I got nothing to say to you, stranger.",
+   "pt": "Não tenho nada a dizer a você, viajante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The brahmin sure do stink this time of year.",
+   "pt": "Os Brahmin fedem mesmo nesta época do ano."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We still need to expand the irrigation.",
+   "pt": "Ainda precisamos ampliar a irrigação."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me amole."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I hear the radscorpions killed again last night.",
+   "pt": "Ouvi dizer que os Escorpiões Radioativos mataram de novo ontem à noite."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Got any brahmin burgers?",
+   "pt": "Tem hambúrguer de Brahmin aí?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Haven't been attacked by raiders recently. Lucky, I guess.",
+   "pt": "Não fomos atacados por invasores ultimamente. Sorte, acho."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{100}{}{Fique longe de mim! Me deixe em paz!}
+{101}{}{Olá, viajante. Você não devia estar aqui fora. Aqui fora só tem morte!}
+{102}{}{Você por acaso sabe alguma coisa sobre caravanas desaparecidas?}
+{103}{}{Quem é você?}
+{104}{}{Que tipo de morte?}
+{105}{}{Preciso de suprimentos. Passe tudo para cá!}
+{106}{}{Estou procurando um chip de água. Pode me ajudar?}
+{107}{}{Queria saber o que você sabe sobre o Destroçador.}
+{108}{}{Rurr? Fungf?}
+{109}{}{O que você quer! Me deixe em paz!}
+{110}{}{Rrr. Snrg.}
+{111}{}{Enorme! Enorme! Do tamanho de três homens! Garras do comprimento do meu antebraço! Despedaçados! Despedaçados!}
+{112}{}{Sim. O que mais?}
+{113}{}{Calma, cara. Agora você está a salvo.}
+{114}{}{Nossa, isso parece um filho da puta bem feio!}
+{115}{}{Você matou a coisa?}
+{116}{}{Sou o Trent. Sou guarda dos Water Merchants. Nossa caravana foi atacada... por um monstro! Tão enorme, tão rápido. Comeu o Joe, e levou tiros de fuzil sem nem se abalar! Tão enorme!}
+{117}{}{O que atacou vocês?}
+{118}{}{Parece algum tipo de mutante.}
+{119}{}{Parece o Destroçador!}
+{120}{}{Bem, isso vai ensinar vocês a parar de inflar os preços!}
+{121}{}{Tudo bem. Nem preciso mais deles.}
+{122}{}{Chip de água! Sou guarda, não engenheiro! Pergunte aos Water Merchants no Hub, eles provavelmente sabem!}
+{123}{}{Destroçador!}
+{124}{}{O que você está fazendo? Me deixe em paz!}
+{125}{}{Eu... eu não sei. Faz tanto tempo que não durmo. Fome. Sede. Cansaço. Preciso voltar para casa.}
+{126}{}{}
+{127}{}{Chifres enormes, pele vermelha e doentia, como algo saído de uma história de demônios, e ele comeu o Joe em três bocadas...}
+{128}{}{Ninguém está a salvo! Ninguém está a salvo, ninguém mais está a salvo, e o que eu vou fazer...}
+{129}{}{Está maluco?! Acertei três tiros da minha Desert Eagle nele, e ele nem se abalou!}
+{130}{}{Não me importo se é um mutante, um alienígena ou um demônio do Inferno, nunca mais quero ver uma dessas coisas enquanto eu viver!}
+{131}{}{Sou só um guarda, droga! Não me culpe! E eles me pagam bem! Não tenho problema nenhum com eles!}
+{132}{}{Como posso ajudar?}
+{133}{}{Os Destroçadores pegaram eles. Eu achava que era só história, mas... você não acreditaria no tamanho deles, nem na velocidade. Primeiro sentimos o cheiro, depois eles apareceram por cima da elevação e nos atacaram. Todo mundo correu e, de algum jeito, eu escapei.}
+{134}{}{Trent, Trent Barrister. Moro no Hub. Ultimamente o trabalho anda escasso, e eu sou muito bom de mira, então me contratei como guarda dos Water Merchants. A paga é boa, o risco é baixo... ou foi o que pensei.}
+{135}{}{Não faço ideia. É tecnologia antiga, não é? Suponho que saqueadores possam achar um de vez em quando, mas eu não saberia nem por onde começar a procurar. Ninguém mais usa isso... usa?}
+{136}{}{São enormes. Como lagartos grandes, mas com pele de couro. Garras enormes, dentes, chifres enormes, e adoram o gosto de humanos. E rápidos, meu Deus, como são rápidos. Ainda bem que decidiram não me perseguir, senão eu estaria morto.}
+{137}{}{Obrigado. Talvez o que aconteceu tenha sido só um mal-entendido. Não tenho muito dinheiro, mas agora é seu.}
+{138}{}{Obrigado. Ah, meu Deus, que bom... Não tenho muito dinheiro, mas agora é seu.}
+{139}{}{Obrigado. Talvez o que aconteceu tenha sido só um mal-entendido. Não tenho muito dinheiro, mas... droga! Devo ter deixado cair. Agora é seu.}
+{140}{}{Obrigado. Ah, meu Deus, que bom... Não tenho muito dinheiro, mas... droga! Devo ter deixado cair. Agora é seu.}
+{141}{}{Me ajude!}
+
+#
+# TRANSLATION NOTE: The following two lines are identical in English, but they
+# differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{142}{}{O cheiro da morte, sabe? O cheiro da morte...}
+{143}{}{O cheiro da morte, sabe? O cheiro da morte...}

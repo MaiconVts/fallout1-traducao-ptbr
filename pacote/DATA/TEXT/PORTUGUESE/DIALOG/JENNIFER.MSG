@@ -1,0 +1,142 @@
+{100}{}{Você vê Jennifer.}
+{101}{}{Você vê uma Paladina.}
+{102}{}{Com licença, Irmão. Guarde a sua arma sempre que estiver na Irmandade. Somos uma ordem amistosa, mas, como você sabe, os tempos são duros.}
+{103}{}{Alguns membros da Irmandade podem se ofender se um estranho... quer dizer, um novo Iniciante... se aproximar deles com uma arma.}
+{104}{}{Bom dia, Iniciante. Em que posso ajudar?}
+{105}{}{Olá, Irmã, é bom ver que há mulheres com patente nesta organização. Eu não sabia o que esperar de um nome como Irmandade.}
+{106}{}{E aí, pernuda. Você está um espetáculo. A que horas eu te pego?}
+{107}{}{Oooooga!}
+{108}{}{Pode me dizer onde encontro o nosso Alto Ancião?}
+{109}{}{Quem manda neste buraco?}
+{110}{}{Onde fica esse tal de Alto Ancião?}
+{111}{}{Gruk!}
+{112}{}{Maxson, o Alto Ancião, está no quarto andar. Se você pegar o outro elevador até o andar quatro, ele deve estar na Sala do Conselho ou nos aposentos dos Anciões.}
+{113}{}{Você pode perguntar a um dos guardas desse andar; eles devem saber onde ele está no momento.}
+{114}{}{Agradeço.}
+{115}{}{Onde posso conseguir armas melhores?}
+{116}{}{Você devia falar com Talus. Ele pode ajudar, ou pelo menos dizer com quem falar.}
+{117}{}{Durante o dia, Talus costuma supervisionar o salão de treinamento. Você sabe onde fica?}
+{118}{}{Sei, sim. Valeu.}
+{119}{}{Não.}
+{120}{}{Claro que sei!}
+{121}{}{O salão de treinamento fica logo ali na esquina. Siga por este corredor, vire à esquerda, passe pela porta no fim do corredor e ele estará atrás da porta à sua direita.}
+{122}{}{Agradeço muito. Você foi extremamente prestativa. Espero que a gente possa conversar de novo em breve. Bom dia.}
+{123}{}{Salão de treinamento? Você acha que eu poderia treinar lá? Agora eu sou membro da Irmandade, certo?}
+{124}{}{Agradeço a ajuda, Irmã. É bom ver que há mulheres com patente nesta organização. Eu não sabia o que esperar de um nome como Irmandade.}
+{125}{}{Valeu, docinho. Sabe, você está um espetáculo. Que tal a gente conferir o 'equipamento' um do outro mais tarde? A que horas você sai?}
+{126}{}{Ah, aquele lugar. Certo, tchau.}
+{127}{}{Com licença? Há algo errado?}
+{128}{}{Muk lug?}
+{129}{}{Sinto muito, acho que não posso ajudar. Você devia procurar a médica. Ela está no segundo andar.}
+{130}{}{Claro que há. Duas dos nossos cinco Anciões são mulheres, a nossa Mestre Escriba é uma mulher, e temos muitas outras mulheres em todos os postos.}
+{131}{}{As mulheres da Irmandade também são chamadas de Irmãos. Não chamamos as mulheres de Irmãs. Afinal, esta é a Irmandade do Aço, e não os Irmãos e Irmãs do Aço.}
+{132}{}{Você não acha curioso que se chame Irmandade, o que dá a entender que seus membros são só homens?}
+{133}{}{Mas então por que se chama Irmandade?}
+{134}{}{Bem, só achei estranho.}
+{135}{}{Não sei. Esse sempre foi o nosso nome, a minha vida inteira. Tenho certeza de que há um motivo.}
+{136}{}{Acho que você tem razão.}
+{137}{}{Bem, ainda me parece um pouco estranho.}
+{138}{}{Isso é estranho. Nunca pensei muito nisso. Somos a Irmandade do Aço a minha vida inteira. Os nossos ancestrais devem ter tido um motivo para dar esse nome.}
+{139}{}{Mas isso não quer dizer que as coisas não possam mudar.}
+{140}{}{É, você provavelmente tem razão.}
+{141}{}{Então, há mais alguma coisa em que eu possa ajudar?}
+{142}{}{Sim, onde posso encontrar o Alto Ancião?}
+{143}{}{Onde posso conseguir armas melhores?}
+{144}{}{Não, é só isso. Tchau.}
+{145}{}{Não, somos muito rígidos com a tradição. Não creio que isso possa mudar um dia. Não me incomoda nada ser chamada de Irmão. Mas é curioso, de fato.}
+{146}{}{Acho que vou conversar com Vree. Ela talvez saiba explicar por que os nossos ancestrais decidiram nos chamar de Irmandade do Aço.}
+{147}{}{Quem é Vree? Uma dos Anciões?}
+{148}{}{Vree é a Mestre Escriba. É com ela que você deve falar se tiver dúvidas técnicas, mas não a perturbe durante as meditações dela à noite.}
+{149}{}{Ela quase sempre fica no quarto dela, que também abriga o computador central, no terceiro andar.}
+{150}{}{Buraco? Como ousa falar assim da Irmandade? Agora você é membro da nossa ordem e deveria ter orgulho de pertencer à Irmandade do Aço.}
+{151}{}{Orgulho? Por quê? Vocês não passam de um bando de robôs viciados, se escondendo do mundo real. Não há do que se orgulhar.}
+{152}{}{Desculpe. Às vezes eu me exalto um pouco.}
+{153}{}{Sei, claro.}
+{154}{}{Bem, acho que todos nós nos exaltamos às vezes.}
+{155}{}{Então quem manda neste lugar?}
+{156}{}{É. Bem, preciso ir.}
+{157}{}{Maxson, o Alto Ancião. Ele está no quarto andar.}
+{158}{}{}
+{159}{}{}
+{160}{}{}
+{161}{}{}
+{162}{}{}
+{163}{}{Bem, você tem o seu charme... mas acho que não. Acho que não seria boa ideia me envolver com um forasteiro, de qualquer jeito. Mas você tem charme, e é até atraente.}
+{164}{}{Não sei se é por você ser forasteiro ou pela sua extrema... falta de tato. Então, 'querido', posso fazer mais alguma coisa por você?}
+{165}{}{É, hã, acho que sim. Hã, quem manda por aqui?}
+{166}{}{Hã, certo... hum. Que tal umas armas, então? Onde posso pôr as mãos em algumas?}
+{167}{}{Hmpf!}
+{168}{}{Não.}
+{169}{}{Isso é... bem engraçado. Você está brincando, espero? Na verdade... não responda. Acho que não quero saber.}
+{170}{}{É, MUITO engraçado. Quase tanto quanto a sua cara!}
+{171}{}{Valeu mesmo. É exatamente o que eu precisava ouvir agora.}
+{172}{}{Estou indo embora.}
+{173}{}{Desculpe. É que vocês, forasteiros, têm um jeito muito estranho de falar com as pessoas às vezes. Posso ajudar em alguma coisa?}
+{174}{}{Bem, acho que devo falar com esse tal Alto Ancião. Onde ele está?}
+{175}{}{Eu gostaria de conseguir armas melhores. Com quem eu falo sobre isso?}
+{176}{}{Não.}
+{177}{}{Você está falando sério? Nunca ouvi uma cantada tão deplorável na minha vida!}
+{178}{}{É? Bem, eu não saio muito. Tá bom?}
+{179}{}{Sai da minha frente, lixo ambulante!}
+{180}{}{Pfft!}
+{181}{}{Bem, sim, você é membro da Irmandade, mas os Anciões suspenderam todo o treinamento de novos Iniciantes.}
+{182}{}{Por quê?}
+{183}{}{Ah, que ÓTIMO! Por que diabos eu entrei neste grupo idiota? Onde fica a porta?!}
+{184}{}{Há rumores sobre algum tipo de exército. Acho que os Anciões querem concentrar os recursos naqueles que já estão adiantados o bastante no treinamento para fazer diferença se tivermos mesmo uma grande batalha pela frente.}
+{185}{}{Acreditamos firmemente que treinar poucos combatentes extremamente bem é melhor do que dar um treinamento medíocre a um monte deles. Salvar vidas é um dos nossos principais objetivos.}
+{186}{}{Você provavelmente aprenderia bastante só observando o treinamento. O Irmão Thomas é o melhor instrutor que a Irmandade já teve.}
+{187}{}{Bem, vou trabalhar fora da Irmandade, certo? Lá fora o mundo é muito hostil e vou arriscar a vida a cada minuto. Você não acha que eu deveria receber treinamento se quiser ou precisar? Ou vocês só 'dizem' que salvar vidas é o objetivo principal?}
+{188}{}{Agradeço a sugestão, vou dar uma olhada.}
+{189}{}{Vocês são todos uns tolos.}
+{190}{}{Pode me dizer onde está Maxson?}
+{191}{}{Bem, só estou repetindo o que me disseram. Se você falar com Thomas ou Talus, talvez eles abram uma exceção.}
+{192}{}{Certo, valeu.}
+{193}{}{É bom que abram. Já passei por obstáculos demais por vocês.}
+{194}{}{Então, pode me dizer onde está Maxson?}
+{195}{}{Ah, meu querido. Quando vamos nos casar?}
+{196}{}{Você está tão bonito, como sempre.}
+{197}{}{Me dá um beijo.}
+{198}{}{Senti tanto a sua falta.}
+{199}{}{Vou esperar acordada por você.}
+{200}{}{Pensei em você o dia inteiro.}
+{201}{}{Você fica tão fofo quando olha assim para mim.}
+{202}{}{Não me assuste assim. Pensei que nunca mais fosse te ver.}
+{203}{}{Você não apareceu ontem à noite.}
+{204}{}{Há quanto tempo não te vejo? Parece uma eternidade.}
+{205}{}{Senti tanto, tanto a sua falta.}
+{206}{}{Venha para a cama, querido.}
+{207}{}{Podemos nos casar de manhã.}
+{208}{}{Acho que devíamos ter uns cinco filhos.}
+{209}{}{Aonde você quer ir na nossa lua de mel? Ouvi dizer que a Prole da Catedral tem um lugar lindo.}
+{210}{}{Os meus pais ainda estão esperando para te conhecer.}
+{211}{}{Olá de novo. Espero que esteja tudo bem com você. Espero que tenha falado com Vree.}
+{212}{}{Olá, Irmão }
+{213}{}{.}
+{214}{}{Cuidado se for para o norte. Os nossos batedores nunca voltaram.}
+{215}{}{Irmão }
+{216}{}{, é bom te ver de novo.}
+{217}{}{Já falou com Rhombus? Ele é o Cavaleiro-Chefe. Está logo ali, naquela sala.}
+{218}{}{Não tenho tempo para conversar. Estou ocupada.}
+{219}{}{Desculpe, não estou a fim de falar com gente mal-educada.}
+{220}{}{Não me incomode.}
+{221}{}{O quê? Não pode ir incomodar outra pessoa?}
+{222}{}{Vá embora.}
+{223}{}{Não quero falar com você.}
+{224}{}{Iniciante, volte aos seus estudos.}
+{225}{}{Sem tempo para conversa, Iniciante.}
+{226}{}{Venha aqui, seu gostoso!}
+{227}{}{Querido, aqui!}
+{228}{}{Senti sua falta.}
+{229}{}{Deixei o quartinho do bebê pronto, querido.}
+{230}{}{Oi, querido.}
+{231}{}{Estou te vendo.}
+{232}{}{Você precisa conhecer os meus pais.}
+{233}{}{Uhuu!}
+{234}{}{Venha cá, meu docinho.}
+{235}{}{Está me provocando?}
+{236}{}{Está se fazendo de difícil, não é?}
+{237}{}{Aqui, suadinho!}
+{238}{}{Oi, querido!}
+{239}{}{Aí está você. Eu estava começando a me preocupar.}
+{240}{}{Venha aqui me dar um beijo, bonitão.}
+{241}{}{Entre, querido.}

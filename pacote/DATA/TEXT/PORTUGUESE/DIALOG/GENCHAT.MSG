@@ -1,0 +1,96 @@
+{100}{}{Agradeço.}
+{101}{}{Tchau.}
+{102}{}{Olá.}
+{103}{}{Você ganha }
+{104}{}{ pontos de experiência.}
+{105}{}{Ih!}
+{106}{}{Clique!}
+{107}{}{Opa!}
+{108}{}{Ai!}
+{109}{}{A gente se vê por aí.}
+{110}{}{Vai na manha, malandro.}
+{111}{}{Foi divertido.}
+{112}{}{Aqui está.}
+{113}{}{Mais alguma coisa?}
+{114}{}{Sim.}
+{115}{}{Não.}
+{116}{}{Você ganha }
+{117}{}{ pontos de perícia em Armas Pequenas.}
+{118}{}{ pontos de perícia em Armas Pesadas.}
+{119}{}{ pontos de perícia em Armas de Energia.}
+{120}{}{ pontos de perícia em Desarmado.}
+{121}{}{ pontos de perícia em Armas Brancas.}
+{122}{}{ pontos de perícia em Arremesso.}
+{123}{}{ pontos de perícia em Primeiros Socorros.}
+{124}{}{ pontos de perícia em Médico.}
+{125}{}{ pontos de perícia em Furtividade.}
+{126}{}{ pontos de perícia em Roubar.}
+{127}{}{ pontos de perícia em Arrombamento.}
+{128}{}{ pontos de perícia em Armadilhas.}
+{129}{}{ pontos de perícia em Ciência.}
+{130}{}{ pontos de perícia em Consertar.}
+{131}{}{ pontos de perícia em Oratória.}
+{132}{}{ pontos de perícia em Negociação.}
+{133}{}{ pontos de perícia em Apostas.}
+{134}{}{ pontos de perícia em Natureba.}
+{135}{}{Você ganha um ponto de perícia em Armas Pequenas.}
+{136}{}{Você ganha um ponto de perícia em Armas Pesadas.}
+{137}{}{Você ganha um ponto de perícia em Armas de Energia.}
+{138}{}{Você ganha um ponto de perícia em Desarmado.}
+{139}{}{Você ganha um ponto de perícia em Armas Brancas.}
+{140}{}{Você ganha um ponto de perícia em Arremesso.}
+{141}{}{Você ganha um ponto de perícia em Primeiros Socorros.}
+{142}{}{Você ganha um ponto de perícia em Médico.}
+{143}{}{Você ganha um ponto de perícia em Furtividade.}
+{144}{}{Você ganha um ponto de perícia em Roubar.}
+{145}{}{Você ganha um ponto de perícia em Arrombamento.}
+{146}{}{Você ganha um ponto de perícia em Armadilhas.}
+{147}{}{Você ganha um ponto de perícia em Ciência.}
+{148}{}{Você ganha um ponto de perícia em Consertar.}
+{149}{}{Você ganha um ponto de perícia em Oratória.}
+{150}{}{Você ganha um ponto de perícia em Negociação.}
+{151}{}{Você ganha um ponto de perícia em Apostas.}
+{152}{}{Você ganha um ponto de perícia em Natureba.}
+{153}{}{Sua Força aumentou em }
+{154}{}{Sua Percepção aumentou em }
+{155}{}{Sua Resistência aumentou em }
+{156}{}{Seu Carisma aumentou em }
+{157}{}{Sua Inteligência aumentou em }
+{158}{}{Sua Agilidade aumentou em }
+{159}{}{Sua Sorte aumentou em }
+{160}{}{pontos.}
+{161}{}{Sua Força aumentou em um ponto.}
+{162}{}{Sua Percepção aumentou em um ponto.}
+{163}{}{Sua Resistência aumentou em um ponto.}
+{164}{}{Seu Carisma aumentou em um ponto.}
+{165}{}{Sua Inteligência aumentou em um ponto.}
+{166}{}{Sua Agilidade aumentou em um ponto.}
+{167}{}{Sua Sorte aumentou em um ponto.}
+{168}{}{Valeu pela ajuda.}
+{169}{}{Valeu por nada.}
+{170}{}{Aradesh está furioso e se recusa a falar com você.}
+{171}{}{Creio que o Mestre deseja falar com você.}
+{172}{}{Você pagará pela sua BLASFÊMIA!}
+{173}{}{Este robô parece estar inoperante. Possivelmente por falta de energia.}
+{174}{}{Você não vê nada de especial neste robô.}
+{175}{}{Este Blade se recusa a falar com você.}
+{176}{}{A mala está lacrada e não pode ser aberta.}
+{177}{}{Por favor, precisamos nos apressar. Não temos tempo para conversar.}
+{178}{}{Só o Morpheus tem a chave desta porta. Preciso ir agora para avisar a Nicole do que está acontecendo aqui.}
+{179}{}{Por favor, preciso sair daqui antes que descubram quem eu sou.}
+{180}{}{Você não consegue roubar nada e fica na dúvida se alguém percebeu.}
+{181}{}{Os membros da Irmandade pegaram você roubando.}
+# Mysterious Stranger messages
+{182}{}{Vamos nessa!}                                # 0
+{183}{}{Parece que você precisa de ajuda.} # 1
+{184}{}{Eu te ajudarei.}                         # 0
+{185}{}{Eu não falo muito.}                        # 1
+{186}{}{Você ouve pelo alto-falante: Atenção! Alerta de intruso.}
+{187}{}{A gosma atrasou a transmissão das suas teclas digitadas.}
+{188}{}{Os Escorpiões Radioativos agora estão trancados na caverna deles.}
+{189}{}{A boca da caverna chama você para dentro do covil dos Escorpiões Radioativos.}
+
+{200}{}{Você vê um campo emissor horrivelmente danificado.}
+{201}{}{O emissor está danificado demais para ser usado.}
+{202}{}{O emissor está danificado demais para ser consertado.}
+{203}{}{Você nota que o campo está danificado o bastante para ser atravessado.}

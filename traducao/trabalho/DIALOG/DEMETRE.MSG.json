@@ -1,0 +1,1027 @@
+{
+ "arquivo": "DIALOG/DEMETRE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Demetre.",
+   "pt": "Você vê Demetre."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?",
+   "pt": "Ei, e aí! Como vai? O nome é Demetre, Demetre Romara, chefe da melhor caravana dos Ermos. Está procurando trabalho?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hmmm, you don't look very strong at all, but... you MUST be great\r\n with guns then to have survived the outside! Hell, you're probably one mean\r\n fighter when the time comes!",
+   "pt": "Hmmm, você não parece nada forte, mas... então você DEVE mandar muito bem com armas para ter sobrevivido lá fora! Aposto que, quando a coisa aperta, você luta pra valer!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You look pretty fit.",
+   "pt": "Você parece bem em forma."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You look pretty strong.",
+   "pt": "Você parece bem forte."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Damn, you look strong!",
+   "pt": "Nossa, você parece forte!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Damn! You look like you could lift a mountain!",
+   "pt": "Nossa! Você parece capaz de levantar uma montanha!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, so?",
+   "pt": "É, e daí?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem com isso?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "That's just what we're lookin' for! You like the thrill and excitement of battle don't you?!  Bullets flying everywhere, whippin' by your head, blowin' your enemy in two, seein' the fear in their eyes! Ahhhh, that's the life! You look like the kind of person that could serve us well, and we pay well!  Oh yes, we do! We've just had a few new openin's, if you are interested; but of course you are, right?!",
+   "pt": "É exatamente o que procuramos! Você gosta da emoção e da adrenalina de uma batalha, não gosta?! Balas voando para todo lado, zunindo na sua cabeça, rachando o inimigo ao meio, vendo o medo nos olhos dele! Ahhhh, isso é que é vida! Você parece o tipo de pessoa que nos serviria bem, e nós pagamos bem! Ah, se pagamos! Acabamos de abrir algumas vagas, se você tiver interesse; mas é claro que tem, não é?!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What's the pay?",
+   "pt": "Quanto pagam?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'll kill anything that gets in our way!",
+   "pt": "Eu mato qualquer coisa que entrar no nosso caminho!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I need a water chip.",
+   "pt": "Preciso de um chip de água."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What do you know about the missing caravans?",
+   "pt": "O que você sabe sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I've got to go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Ugggg uggg!",
+   "pt": "Ugggg uggg!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "We pay 600 hub bucks a job! That's each way! Hell, people say we take all\r\n the dangerous routes but I say they're the most excitin'! You need a\r\n little excitement in your life, am I right? Of course I am!",
+   "pt": "Pagamos 600 Hub Bucks por serviço! Em cada trecho! Dizem que pegamos todas as rotas perigosas, mas eu digo que são as mais empolgantes! Você precisa de um pouco de emoção na vida, não é? Claro que precisa!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hell, I think that's just what I'm lookin' for!",
+   "pt": "Puxa, acho que é exatamente isso que eu procuro!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Do you always talk so loud?",
+   "pt": "Você sempre fala tão alto?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Dangerous?",
+   "pt": "Perigoso?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "No thanks, bub.",
+   "pt": "Não, valeu, parceiro."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Damn straight it is! Just go talk to Keri in the next room, she'll let you know when\r\n the next caravan is leavin'.",
+   "pt": "Pode apostar que é! Vá falar com a Keri na sala ao lado, ela avisa quando sai a próxima caravana."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Bub? What the hell are you talkin' about? Well, no skin off my back.",
+   "pt": "Parceiro? Que diabo é isso? Bom, tanto faz pra mim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What, are you afraid of loud noises or somethin'?",
+   "pt": "O que foi, tem medo de barulho alto ou coisa assim?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Only at night.",
+   "pt": "Só à noite."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No, I was just wondering you were deaf or dumb.",
+   "pt": "Não, só estava me perguntando se você era surdo ou burro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No, but my ears were getting a little sore.",
+   "pt": "Não, mas meus ouvidos estavam começando a doer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ha! Maybe both! Well, go talk to Keri in the next room if you do want a job.",
+   "pt": "Ha! Talvez os dois! Bom, vá falar com a Keri na sala ao lado se quiser um trabalho."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You're a smart little ass, are you? Well, it doesn't matter to me!\r\n Just as long as you defend the caravans I'll be satisfied. Go talk to\r\n Keri in the next room if you want a job.",
+   "pt": "Você é do tipo que se acha esperto, é? Bom, pra mim tanto faz! Contanto que defenda as caravanas, eu fico satisfeito. Vá falar com a Keri na sala ao lado se quiser um trabalho."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Ha! That's a funny one! Well, if you think you can brave the\r\n darkness, come see me.",
+   "pt": "Ha! Essa foi boa! Bom, se acha que aguenta a escuridão, venha falar comigo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Of course it's dangerous -- why else would I fork out 600 bucks?",
+   "pt": "Claro que é perigoso -- senão por que eu soltaria 600 Hub Bucks?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Oh, okay. Bye.",
+   "pt": "Ah, tudo bem. Tchau."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'll still take the job.",
+   "pt": "Mesmo assim eu aceito o trabalho."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Get out of here before I rip your head off!",
+   "pt": "Saia daqui antes que eu arranque a sua cabeça!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'll shove your head up your ass!",
+   "pt": "Eu vou enfiar a sua cabeça onde o sol não bate!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That's it!",
+   "pt": "Chega!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Of course you will! Go talk to Keri in the next room, she works the schedules.",
+   "pt": "Claro que vai! Vá falar com a Keri na sala ao lado, ela cuida das escalas."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Hell, that's disappointin', but oh well.",
+   "pt": "Puxa, que decepção, mas tudo bem."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yeah! I like you! You're hired! Go talk to Keri in the next room, she'll assign you to\r\n a caravan.",
+   "pt": "Isso! Gostei de você! Contratação fechada! Vá falar com a Keri na sala ao lado, ela vai colocar você em uma caravana."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "A water chip? Hmmm, haven't heard of one of those before. You might\r\n want to check with one of the shops outside -- they have lots of stuff. So, did you want a job?",
+   "pt": "Um chip de água? Hmmm, nunca ouvi falar. Talvez você queira perguntar em alguma das lojas lá fora -- elas têm um monte de coisa. Então, queria um trabalho?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Well, what's it pay?",
+   "pt": "Bom, quanto paga?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No, not really.",
+   "pt": "Não, na verdade não."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Not much, I've only lost two. I really have no idea why they're hittin'\r\n the Far Go Traders more then anyone else.",
+   "pt": "Não muito, só perdi duas. Realmente não faço ideia de por que atacam os Far Go Traders mais do que qualquer outro."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Any suspicions?",
+   "pt": "Alguma suspeita?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "What about your routes and cargo?",
+   "pt": "E as suas rotas e a carga?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Who ever is doin' this has got to have one hell of a raidin' party.\r\n Our caravans are well armed and you would think that someone would have\r\n gotten away by now. They don't leave a trace.",
+   "pt": "Quem quer que esteja fazendo isso deve ter um grupo de invasores e tanto. Nossas caravanas são bem armadas e era de se esperar que alguém já tivesse escapado. Não deixam nem rastro."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "So, how much does that job pay?",
+   "pt": "Então, quanto paga esse trabalho?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What about your routes and cargo?",
+   "pt": "E as suas rotas e a carga?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Hell, we go to more dangerous places than they do and our cargo is better!",
+   "pt": "Ora, nós vamos a lugares mais perigosos que eles e a nossa carga é melhor!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "How is your cargo better?",
+   "pt": "Como assim, a sua carga é melhor?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Just checking, thanks.",
+   "pt": "Só conferindo, valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You're full of crap!",
+   "pt": "Isso é conversa fiada!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well, okay -- maybe it's not better but we do carry a larger variety than them.",
+   "pt": "Bom, tudo bem -- talvez não seja melhor, mas carregamos uma variedade maior que a deles."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You know, Beth's been yapping about some Death Claw. I would check\r\n that out if I where you! I've heard a few rumors from other sources\r\n about somethin' creepin' around at night to the northwest.",
+   "pt": "Sabe, a Beth anda falando de um Destroçador. Eu investigaria isso se fosse você! Ouvi uns boatos de outras fontes sobre algo rondando à noite no noroeste."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Sorry, but we're paid good money to be sure the job gets done!\r\n We'll only hire the best! We've got to have reliable men and women on\r\n those caravans!",
+   "pt": "Desculpe, mas nos pagam bem para garantir que o serviço seja feito! Só contratamos os melhores! Precisamos de homens e mulheres confiáveis nessas caravanas!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Like I really wanted a job, ya' loud-mouthed moron!",
+   "pt": "Como se eu quisesse mesmo um trabalho, seu idiota gritão!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sorry to have bothered you.",
+   "pt": "Desculpe o incômodo."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Please, can I have another job?",
+   "pt": "Por favor, posso ter outro trabalho?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Huta?",
+   "pt": "Huta?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I said we won't hire you!",
+   "pt": "Eu disse que não vamos contratar você!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Sorry, I'm done takin' risks with you!",
+   "pt": "Desculpe, cansei de correr riscos com você!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You're wastin' your time here!",
+   "pt": "Você está perdendo o seu tempo aqui!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Please stop botherin' me!",
+   "pt": "Por favor, pare de me incomodar!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Beat it.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Demetre ignores you.",
+   "pt": "Demetre ignora você."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hell, I don't hire dirty chem cravers! If you want a job you better sober up!",
+   "pt": "Não contrato viciados em Narcos imundos! Se quer trabalho, é melhor se desintoxicar!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'm no chem add . . . I mean . . . Arg!",
+   "pt": "Eu não tenho vício em Nar... quer dizer... Argh!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Blah!",
+   "pt": "Blé!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Doing chems are we? Hell, it's a good thing we aren't hiring your ass again!",
+   "pt": "Usando Narcos, é? Ainda bem que não vamos contratar você de novo!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Hell, no! I don't think you realize just how much is at stake!\r\n We can't afford to take the risk! Hell, I don't no how the Far Go Traders are\r\n still in business with all those missin' caravans!",
+   "pt": "Claro que não! Acho que você não faz ideia do quanto está em jogo! Não podemos correr o risco! Eu nem sei como os Far Go Traders ainda estão no negócio com tantas caravanas desaparecidas!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sorry, you'll have to see if one of the others' houses will take a\r\n risk with you. I can't afford to take another one.",
+   "pt": "Desculpe, você vai ter que ver se alguma das outras casas arrisca com você. Eu não posso me dar ao luxo de arriscar de novo."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Get out of here, you make me sick!",
+   "pt": "Saia daqui, você me dá nojo!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Hey! What do you think your doin'?",
+   "pt": "Ei! O que você pensa que está fazendo?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "That leads to our warehouse.",
+   "pt": "Isso leva ao nosso depósito."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "It can only be opened from the other side.",
+   "pt": "Só pode ser aberta do outro lado."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You're a strange one.",
+   "pt": "Você é esquisito."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "You're wastin' your time.",
+   "pt": "Você está perdendo o seu tempo."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "He ignores you.",
+   "pt": "Ele ignora você."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "So? Do you want a job or what? I'm offerin' you a great chance at some\r\n excitement and lots of cash! You can never have too much of either!",
+   "pt": "E então? Quer um trabalho ou não? Estou oferecendo uma ótima chance de emoção e muito dinheiro! Nunca se tem demais de nenhum dos dois!"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Oh, yeah. How much was that?",
+   "pt": "Ah, é. Quanto era mesmo?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I'll kill anything that gets in our way!",
+   "pt": "Eu mato qualquer coisa que entrar no nosso caminho!"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I need a water chip.",
+   "pt": "Preciso de um chip de água."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "What do you know about the missing caravans?",
+   "pt": "O que você sabe sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I've got to go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Ruk luk?",
+   "pt": "Ruk luk?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Hey, you did a fine job on that last caravan -- good goin'! Did you need\r\n somethin'?",
+   "pt": "Ei, você fez um ótimo trabalho naquela última caravana -- mandou bem! Precisa de alguma coisa?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Yeah, I wanted another job.",
+   "pt": "É, queria outro trabalho."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I need a water chip.",
+   "pt": "Preciso de um chip de água."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "What do you know about the missing caravans?",
+   "pt": "O que você sabe sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "No.  Just stopped by to say hi.",
+   "pt": "Não. Só passei para dar um oi."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Nothing, bye.",
+   "pt": "Nada, tchau."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "We lost all of our cargo! I'm afraid we can't hire you anymore, sorry.",
+   "pt": "Perdemos toda a nossa carga! Sinto muito, mas não podemos mais contratar você."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "You're lucky, we almost lost that caravan you bugged out on!\r\n I'm afraid we can't hire you for any more jobs, sorry.",
+   "pt": "Você teve sorte, quase perdemos aquela caravana de onde você fugiu! Sinto muito, mas não podemos mais contratar você para nenhum trabalho."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "We're not hiring, so what do you want?",
+   "pt": "Não estamos contratando, então o que você quer?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Get lost! We're not hiring.",
+   "pt": "Cai fora! Não estamos contratando."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I need a water chip.",
+   "pt": "Preciso de um chip de água."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Tell me what you know about the missing caravans.",
+   "pt": "Conte o que você sabe sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I want your ugly face out of my way!",
+   "pt": "Quero a sua cara feia fora do meu caminho!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I want your head on a stick!",
+   "pt": "Quero a sua cabeça num espeto!"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Ruk luk?",
+   "pt": "Ruk luk?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "You think you're tough? Don't make me laugh!",
+   "pt": "Acha que aguenta o tranco? Não me faça rir!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Well, you should be talking to my daughter, Keri; she takes care of all that!  She's in the next room.",
+   "pt": "Bom, você deveria falar com a minha filha, a Keri; ela cuida de tudo isso! Está na sala ao lado."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "I already told you. Just talk to Keri in the next room.",
+   "pt": "Eu já disse. Fale com a Keri na sala ao lado."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Your daughter?",
+   "pt": "A sua filha?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "That ugly thing is your daughter?  That explains a lot!",
+   "pt": "Aquela coisa feia é a sua filha? Isso explica muita coisa!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Yes, she's my pride and joy! Isn't she beautiful? Just talk to her\r\n when you want another job. Some day . . . hopefully soon,\r\n I'll be able to retire and she'll take over for me.",
+   "pt": "Sim, ela é o meu orgulho e alegria! Não é linda? Fale com ela quando quiser outro trabalho. Um dia... espero que logo, eu possa me aposentar e ela assuma o meu lugar."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "You can't if you're both dead!",
+   "pt": "Não vai poder se estiverem os dois mortos!"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "You dare insult someone's family? I should rip your heart out!",
+   "pt": "Você ousa insultar a família dos outros? Eu devia arrancar o seu coração!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I'm sorry, I was just kidding!",
+   "pt": "Desculpe, eu só estava brincando!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I'll do more than insult you!",
+   "pt": "Eu vou fazer mais do que insultar você!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Too late for apologies! [His face gets very red . . . then in a calm,\r\n controlled voice.] Get, before I make good on my threat!",
+   "pt": "Tarde demais para pedir desculpas! [O rosto dele fica bem vermelho... depois, numa voz calma e controlada.] Suma, antes que eu cumpra a minha ameaça!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Is that your poor attempt at a threat?",
+   "pt": "Essa é a sua tentativa fracassada de ameaça?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "It's not a threat! You're about to die!",
+   "pt": "Não é uma ameaça! Você está prestes a morrer!"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Yeah, well, I gave it the old college try!",
+   "pt": "Pois é, eu me esforcei ao máximo!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "No, I'm sorry. I've got to go. Bye!",
+   "pt": "Não, desculpe. Preciso ir. Tchau!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Well I've got to admit, I've heard better.",
+   "pt": "Bom, tenho que admitir, já ouvi melhores."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Yeah, I know. See ya.",
+   "pt": "É, eu sei. Até mais."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Well, you're still going to die!",
+   "pt": "Bom, você ainda vai morrer!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Uh, okay.",
+   "pt": "Hã, tudo bem."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Well, what are you waiting for? There are caravans to run!",
+   "pt": "Então, o que está esperando? Há caravanas para tocar!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "They're not ready to leave yet.",
+   "pt": "Elas ainda não estão prontas para partir."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "I've still got some things to do first.",
+   "pt": "Ainda tenho algumas coisas para fazer primeiro."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "I need a water chip.",
+   "pt": "Preciso de um chip de água."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Tell me what you know about the missing caravans.",
+   "pt": "Conte o que você sabe sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Certo, tchau."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Rik rok?",
+   "pt": "Rik rok?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Roerow?",
+   "pt": "Roerow?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Damn! You're missing out on some good action! I'm sure there are\r\n lots of people, creatures, and things waiting to attack the caravans!\r\n Nothing beats a good fire fight! Here - take this, it'll give you something\r\n to play with until the next caravan is ready to go. [He hands you a frag grenade.]",
+   "pt": "Droga! Você está perdendo muita ação boa! Tenho certeza de que há muita gente, criatura e coisa esperando para atacar as caravanas! Nada supera um bom tiroteio! Aqui, pegue isto, vai servir de brinquedo até a próxima caravana ficar pronta. [Ele entrega uma granada de fragmentação.]"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Damn! Do our caravans ever leave?",
+   "pt": "Droga! As nossas caravanas chegam a partir algum dia?"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "What about your boat?",
+   "pt": "E o seu barco?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Don't take too long.",
+   "pt": "Não demore muito."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Keri, are we book yet?",
+   "pt": "Keri, a agenda já está fechada?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "You've got to kill the enemy before it gets you!",
+   "pt": "Você precisa matar o inimigo antes que ele pegue você!"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Nothin' like squeezin' the life out of your enemies!",
+   "pt": "Não há nada como espremer a vida dos seus inimigos!"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "The hell you are!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Damn it, where's my gun!",
+   "pt": "Droga, cadê a minha arma?!"
+  }
+ ]
+}

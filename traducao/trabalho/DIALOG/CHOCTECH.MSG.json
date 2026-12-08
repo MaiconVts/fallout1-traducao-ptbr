@@ -1,0 +1,222 @@
+{
+ "arquivo": "DIALOG/CHOCTECH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Children of the Cathedral technician.",
+   "pt": "Você vê um técnico da Prole da Catedral."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Drop your weapons and the Nightkin will let you live.",
+   "pt": "Solte as suas armas e os Nightkin deixarão você viver."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Join us, don't fight us.",
+   "pt": "Junte-se a nós, não lute contra nós."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You will become one with the Unity!",
+   "pt": "Você se tornará um com a Unidade!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nightkin, take this fool prisoner. Our Master will be pleased.",
+   "pt": "Nightkin, prendam essa figura. O nosso Mestre ficará satisfeito."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Please don't kill me. I only work here.",
+   "pt": "Por favor, não me mate. Eu só trabalho aqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You wouldn't kill an unarmed man, would you? Would you?!",
+   "pt": "Você não mataria alguém desarmado, mataria? Mataria?!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I surrender!",
+   "pt": "Eu me rendo!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You have no right to be here. What do you want?",
+   "pt": "Você não tem direito de estar aqui. O que quer?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hne.",
+   "pt": "Hne."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You sick dogs! I tire of your life!",
+   "pt": "Seus cachorros doentes! Cansei da sua existência!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You are nearly a Nightkin now. I hope the dipping will not damage\r\n your intelligence further.",
+   "pt": "Você já é quase um Nightkin. Espero que o mergulho não prejudique ainda mais a sua inteligência."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I am part of the Unity. I am a glorious servant of our Master.\r\n I will be the one who sees you become part of the Unity.",
+   "pt": "Eu faço parte da Unidade. Sou um glorioso servo do nosso Mestre. Serei eu quem verá você se tornar parte da Unidade."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You will find out soon enough.",
+   "pt": "Você descobrirá em breve."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "This is the birthplace of the superior race! This is the womb from\r\n which the armies of god will strike from! From the flesh of the weak comes\r\n the next race of man. Those who survive the dip will become the soldiers of god,\r\n and with their hands we shall shape the Unity.",
+   "pt": "Este é o berço da raça superior! Este é o ventre de onde os exércitos de deus atacarão! Da carne dos fracos vem a próxima raça do homem. Aqueles que sobreviverem ao mergulho se tornarão os soldados de deus, e com as mãos deles daremos forma à Unidade."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You are mad! You are just plain crazy! Die!",
+   "pt": "Você enlouqueceu! Isso é pura loucura! Morra!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "How does it work?",
+   "pt": "Como funciona?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You will be bound in the holy restraints. We will lower you into a\r\n vat of the blood of god, the holiest of holies. The FEV will shape and change\r\n you. You will be strong. You become a Nightkin if you are fortunate and\r\n worthy of the honor, else you will die the most painful death possible. Soon, I\r\n will be honored. I will become strong. Then I will fear no man.",
+   "pt": "Você será preso nas amarras sagradas. Vamos baixar você em um tanque do sangue de deus, o mais sagrado dos sagrados. O FEV dará forma a você e o transformará. Você será forte. Você se tornará um Nightkin se tiver sorte e merecer essa honra; caso contrário, morrerá da morte mais dolorosa possível. Em breve, serei honrado. Ficarei forte. Então não temerei homem nenhum."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You've been around the Nightkin for far too long. Goodbye.",
+   "pt": "Você ficou perto demais dos Nightkin por tempo demais. Adeus."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Just why are you telling me this?",
+   "pt": "Por que exatamente você está me contando isso?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Where did you get the FEV from?",
+   "pt": "De onde veio o FEV?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You will only leave here as part of the Unity, or a lost soul in Hell!\r\n [pause] Besides, I sit down here with a bunch of converts. It felt good to get\r\n this off my chest.",
+   "pt": "Você só sairá daqui como parte da Unidade, ou como uma alma perdida no Inferno! [pausa] Além disso, eu fico aqui embaixo com um bando de convertidos. Foi bom desabafar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Where did you get the FEV from?",
+   "pt": "De onde veio o FEV?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You killed the Right Hand of god. The Master will be most upset.\r\n Now, it has come time for us to join the holy flame!",
+   "pt": "Você matou a Mão Direita de deus. O Mestre ficará muito aborrecido. Agora chegou a hora de nos juntarmos à Chama Sagrada!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You killed the Master. The death of the Unity is your fault.\r\n You have caused the death of the human race. I hope you feel good about yourself.",
+   "pt": "Você matou o Mestre. A morte da Unidade é culpa sua. Você causou a morte da raça humana. Espero que se sinta bem com isso."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "As a matter of fact, I do.",
+   "pt": "Na verdade, sinto sim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You'll join him in a moment. Pray to whatever god took his place.",
+   "pt": "Você se juntará a ele num instante. Reze para o deus que tomou o lugar dele."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I go to join him now, in the holy flames!",
+   "pt": "Vou me juntar a ele agora, nas chamas sagradas!"
+  }
+ ]
+}

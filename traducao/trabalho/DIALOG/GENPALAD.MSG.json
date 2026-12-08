@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/GENPALAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Paladin.",
+   "pt": "Você vê um Paladino."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Sorry, can't talk, Initiate.",
+   "pt": "Desculpe, não posso conversar, Iniciante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Did you know you could survive for weeks without water in a suit\r\n of powered armor?",
+   "pt": "Sabia que dá para sobreviver semanas sem água dentro de uma Armadura Potente?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't you just love a good fight?",
+   "pt": "Você não adora uma boa briga?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I really like the new laser rifles, but the old laser pistols\r\n are my favorite.",
+   "pt": "Gosto muito dos novos fuzis laser, mas as velhas pistolas laser são as minhas favoritas."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The night perimeter patrols are very dangerous. I wouldn't wander\r\n too far at night if I were you.",
+   "pt": "As patrulhas noturnas do perímetro são muito perigosas. Eu não andaria muito longe à noite se fosse você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Be careful, it's a deadly world out there.",
+   "pt": "Cuidado, o mundo lá fora é mortal."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I think my armor has a spot on it!",
+   "pt": "Acho que a minha armadura tem uma mancha!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The Brotherhood is great. I haven't had any experience\r\n outside of it, but it couldn't possibly get better than this.",
+   "pt": "A Irmandade é ótima. Nunca tive experiência fora dela, mas não tem como ser melhor que isto."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good day, Initiate.",
+   "pt": "Bom dia, Iniciante."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "If you need anything, you should talk to Vree.",
+   "pt": "Se precisar de alguma coisa, fale com a Vree."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Vree's right over there if you need to talk to someone.",
+   "pt": "A Vree está logo ali, se precisar conversar com alguém."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I've got to find time between the patrols and training to keep up\r\n with my studies. I think I'm getting a little rusty.",
+   "pt": "Preciso arranjar tempo, entre as patrulhas e o treinamento, para manter os meus estudos em dia. Acho que estou ficando um pouco enferrujado."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You've got to keep your mind and body in top condition at all times,\r\n Initiate.",
+   "pt": "Você precisa manter a mente e o corpo em ótimas condições o tempo todo, Iniciante."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Being a Paladin isn't just combat, my son.",
+   "pt": "Ser Paladino não é só combate, meu filho."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Being a Paladin isn't just combat, my lady.",
+   "pt": "Ser Paladino não é só combate, minha jovem."
+  }
+ ]
+}

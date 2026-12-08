@@ -1,0 +1,295 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/TANDI.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "TAND_1",
+   "estilo": "animada, sorriso largo; 'Oi!' vivo, pergunta do nome curiosa",
+   "texto": "Oi! Ouvi dizer que tinha alguém de fora na cidade, mas fiquei meio desconfiada até ver você. Meu nome é Tandi, e o seu?"
+  },
+  {
+   "som": "tand_2",
+   "estilo": "curiosa, provocando de leve; 'Já entediou?' com riso na voz",
+   "texto": "Então... o que achou da nossa cidadezinha? Já entediou?"
+  },
+  {
+   "som": "TAND_3",
+   "estilo": "solícita, um pouco insegura; 'Do que você precisa?' animado",
+   "texto": "Claro, pode ser. Eu nunca saí daqui, então não sei como posso ajudar. Mas... do que você precisa?"
+  },
+  {
+   "som": "TAND_4",
+   "estilo": "desabafo, revirando os olhos; 'envelhece rápido' enfático",
+   "texto": "É, mas você não mora aqui. Não tem nada interessante para fazer, e pode acreditar: derrubar brahmin dormindo enjoa bem rápido."
+  },
+  {
+   "som": "TAND_5",
+   "estilo": "frustrada, cada vez mais indignada; 'ataque do coração' dramático",
+   "texto": "Eu, sair daqui? Quem dera. Eu não sei o bastante para ir sozinha, ninguém mais quer ir, e o pior: meu pai diz que teria um ataque do coração se acontecesse alguma coisa comigo!"
+  },
+  {
+   "som": "TAND_6",
+   "estilo": "sem jeito, meio rindo, constrangida",
+   "texto": "Ah... é que eu tenho que ficar aqui agora."
+  },
+  {
+   "som": "TAND_12",
+   "estilo": "desafiadora, bem-humorada",
+   "texto": "Vive aqui a vida inteira e depois me conta se você gosta! Mais alguma coisa que você quer saber?"
+  },
+  {
+   "som": "TAND_13",
+   "estilo": "irônica, exagerada; 'meu cérebro vai vazar' com graça",
+   "texto": "Ah, bem seguro, sim... e tão chato que acho que meu cérebro vai vazar pela orelha a qualquer momento."
+  },
+  {
+   "som": "TAND_14",
+   "estilo": "empolgada, aliviada de achar alguém igual; ri no final",
+   "texto": "Finalmente! Alguém que enxerga! Mas, claro, você já deve ter ido a todo lugar, então aqui deve ser um inferno para você."
+  },
+  {
+   "som": "TAND_15",
+   "estilo": "pensando em voz alta, tropeça nas lembranças; 'Ah, droga' e a descoberta do Hub com alívio",
+   "texto": "Junktown fica ao sudoeste, mas não sei a que distância. Depois tem um lugar estranho mais abaixo, chamado Cidade da Morte. Ah, ah, sim, tem outro lugar também... Ah, droga, qual era? Ah, é! O Hub."
+  },
+  {
+   "som": "tand_15a",
+   "estilo": "provocação simpática, elogio meio irônico",
+   "texto": "Tem um monte de cidades ao sul. Mas, como você viaja tanto, com certeza já sabe disso."
+  },
+  {
+   "som": "TAND_16",
+   "estilo": "rápida e simpática",
+   "texto": "Sem problema. Mais alguma coisa?"
+  },
+  {
+   "som": "tand_16a",
+   "estilo": "indiferente, dispensando",
+   "texto": "Ah, tá, tanto faz."
+  },
+  {
+   "som": "TAND_20",
+   "estilo": "empolgada, quase festiva; 'a coisa mais perto de emoção' com brilho",
+   "texto": "Temos Escorpiões Radioativos! Quer dizer, sei que não é coisa boa, mas ninguém morreu das ferroadas. E é a coisa mais perto de emoção que a gente tem aqui!"
+  },
+  {
+   "som": "TAND_21",
+   "estilo": "fascinada, invejosa; 'queria ter visto' com suspiro",
+   "texto": "Nada de mais, depois que você acabou com aqueles Escorpiões Radioativos. Nossa, queria muito ter visto isso."
+  },
+  {
+   "som": "TAND_22",
+   "estilo": "arrastada, entediada; 'Che-ia' esticado",
+   "texto": "A mesma coisa de sempre. Que cha-ta."
+  },
+  {
+   "som": "tand_23b",
+   "estilo": "seca, evasiva, curta",
+   "texto": "Ah, umas coisas."
+  },
+  {
+   "som": "tand_23g",
+   "estilo": "animada, baixando a voz como quem conta segredo",
+   "texto": "A história mais esquisita que ouvi é a do Destroçador."
+  },
+  {
+   "som": "TAND_24",
+   "estilo": "suspiro, sonhadora; 'quero ver o mundo' com desejo",
+   "texto": "É legal, eu acho. Quer dizer, é a minha casa e tudo, mas é tão chato! Sabe, eu quero ver o mundo."
+  },
+  {
+   "som": "tand_27f",
+   "estilo": "atrapalhada, gaguejando, vermelha; alívio rápido no 'Ufa!' e sai correndo",
+   "texto": "Escuta... é que... eu... e-eu gosto de garotos, tá? Ufa! Ah, com licença, tenho umas coisas para fazer."
+  },
+  {
+   "som": "tand_27m",
+   "estilo": "ofendida, firme, meio debochada",
+   "texto": "Eu não sou esse tipo de garota, moço. Vai procurar um brahmin ou coisa assim."
+  },
+  {
+   "som": "TAND_28",
+   "estilo": "simpática, calorosa; 'Tchau!' animado",
+   "texto": "Bom, valeu pela conversa. A gente quase não recebe estranhos por aqui, então é sempre bom conversar com gente nova. Bom, tchau!"
+  },
+  {
+   "som": "TAND_29",
+   "estilo": "apressada, desculpa esfarrapada; sorriso sem graça",
+   "texto": "Ah, olha, eu tenho que ir cuidar dos brahmin. Foi, é, legal conversar com você."
+  },
+  {
+   "som": "tand_30a",
+   "estilo": "alegre, recebendo de volta",
+   "texto": "Oi de novo! Em que posso ajudar agora?"
+  },
+  {
+   "som": "TAND_35",
+   "estilo": "sem graça, rápida",
+   "texto": "Ah... ei, valeu. Até mais."
+  },
+  {
+   "som": "TAND_36",
+   "estilo": "radiante, agradecida, empolgada com a aventura; 'Aah!' maravilhada; final sincero",
+   "texto": "Oi! Eu tinha medo de você ter ido embora e eu não ter chance de agradecer por me salvar. Nossa! Foi demais! Ação, aventura... Enfim, se eu puder fazer qualquer coisa por você, é só pedir."
+  },
+  {
+   "som": "TAND_37",
+   "estilo": "assustada, desconfiada, sussurrada",
+   "texto": "Quem é você? O que você quer?"
+  },
+  {
+   "som": "TAND_38",
+   "estilo": "esperança súbita, trêmula; 'me tirar daqui?' com ânsia",
+   "texto": "Meu pai mandou você?! Veio me tirar daqui?"
+  },
+  {
+   "som": "TAND_39",
+   "estilo": "ansiosa, cobrando",
+   "texto": "Então, qual é o seu plano?"
+  },
+  {
+   "som": "TAND_40",
+   "estilo": "incrédula, bufa no 'Ugh!'; depois urgente, baixa e assustada",
+   "texto": "Só isso? Esse é o seu plano? Ugh! Tá bom. Mas anda logo. Eu ouvi eles conversando e não gostei nada dos planos deles."
+  },
+  {
+   "som": "TAND_41",
+   "estilo": "descrente; suspira no meio; tom de quem se conforma; incluir de forma audível: Suspiro",
+   "texto": "Você? Lutar com ele? Só pode ser brincadeira! Escuta, se você tiver outro plano, me avisa, tá?"
+  },
+  {
+   "som": "TAND_42",
+   "estilo": "irritada, sarcástica; 'ou o quê?' com impaciência",
+   "texto": "Ah, olha só, temos alguém sarcástico! Você vai me tirar daqui ou não?!"
+  },
+  {
+   "som": "TAND_43",
+   "estilo": "impaciente, esperançosa",
+   "texto": "Ah, é você de novo! Você vai me tirar daqui?"
+  },
+  {
+   "som": "tand_43a",
+   "estilo": "crescendo até o desespero; última frase gritada",
+   "texto": "Alô, tem alguém aí? Dá para me tirar daqui? Dá para ME TIRAR DAQUI!"
+  },
+  {
+   "som": "tand_43b",
+   "estilo": "tensa, sussurro urgente",
+   "texto": "Não é hora de conversar, a gente precisa sair daqui."
+  },
+  {
+   "som": "TAND_44",
+   "estilo": "casual, meio resignada; leve sorriso",
+   "texto": "Aradesh é meu pai. Ele é legal, para ser pai."
+  },
+  {
+   "som": "TAND_45",
+   "estilo": "descontraída, brincando; riso leve",
+   "texto": "Sou eu mesma. Quem mais você achou que fosse?"
+  },
+  {
+   "som": "TAND_46",
+   "estilo": "bem-humorada, afetuosa e provocadora; ri do 'fóssil'",
+   "texto": "O Razlo é o velhinho do lado leste da cidade. É um ótimo médico, mesmo sendo um fóssil."
+  },
+  {
+   "som": "TAND_47",
+   "estilo": "debochada; 'não faz meu tipo' com graça",
+   "texto": "O Seth é o capitão da guarda. Meu pai já tentou nos juntar uma vez, mas ele não faz o meu tipo."
+  },
+  {
+   "som": "TAND_48",
+   "estilo": "carinhosa, empolgada com as histórias",
+   "texto": "A Agatha é a mais velha daqui. A gente adora ela, principalmente as histórias dela. Passa lá para ver, se quiser ouvir uma boa história."
+  },
+  {
+   "som": "TAND_49",
+   "estilo": "frustrada, meio queixosa; 'nunca me conta' com mágoa",
+   "texto": "Um bando bem ruim, pelo que ouvi dizer. Meu pai sabe mais sobre eles. Ele nunca me conta muita coisa sobre o mundo lá fora."
+  },
+  {
+   "som": "TAND_50",
+   "estilo": "natural, simples",
+   "texto": "É de lá que vem toda a nossa água. Está aí desde antes de eu nascer."
+  },
+  {
+   "som": "TAND_51",
+   "estilo": "empolgada e arrepiada; descreve com ênfase e conselho no final",
+   "texto": "Eu já vi um, mesmo que de longe. São criaturas nojentas, com garras e um ferrão enorme. E o veneno pode ser mortal se não for tratado. Você devia falar com meu pai, o Aradesh, ele sabe mais sobre isso."
+  },
+  {
+   "som": "TAND_52",
+   "estilo": "contando história de fogueira, voz misteriosa; 'Não que eu acredite' despreocupada",
+   "texto": "Ouvi uma história de um viajante que veio do sul. Ele disse que o Destroçador era uma criatura que matava gente à noite. Disse que ninguém consegue pegar, porque ele some como fumaça. Não que eu acredite, claro."
+  },
+  {
+   "som": "TAND_53",
+   "estilo": "curiosa, depois irritada; 'Ah, claro' sarcástico, 'enjaulada' amargo",
+   "texto": "Junktown é uma cidade pequena ao sudoeste. Dizem que o comércio lá é muito bom, mas meu pai nem quer ouvir falar. Diz que a gente precisa ficar 'protegido'. Ah, claro. Enjaulado é o que a gente está."
+  },
+  {
+   "som": "TAND_54",
+   "estilo": "sonhadora, desejosa",
+   "texto": "Dizem que o Hub é uma cidade enorme ao sul. Eu sempre quis conhecer, mas nunca tive a chance."
+  },
+  {
+   "som": "TAND_55",
+   "estilo": "baixa e misteriosa; arrepio no 'mortos andavam pelas ruas'",
+   "texto": "Não sei, mas o cara que me contou tinha muito medo desse lugar. Ele disse que os mortos andavam pelas ruas!"
+  },
+  {
+   "som": "TAND_62",
+   "estilo": "simples, sugerindo",
+   "texto": "Não sei. Mas talvez você possa perguntar ao Seth ou ao meu pai."
+  },
+  {
+   "som": "TAND_63",
+   "estilo": "pensativa, curta",
+   "texto": "Hum... não me lembra nada."
+  },
+  {
+   "som": "TAND_64",
+   "estilo": "pensativa, curta",
+   "texto": "Hum... não. Nunca ouvi falar."
+  },
+  {
+   "som": "TAND_65",
+   "estilo": "indignada, bronca; 'Põe de volta!' firme",
+   "texto": "Ei! O que você pensa que está fazendo? Põe isso de volta!"
+  },
+  {
+   "som": "TAND_66",
+   "estilo": "furiosa, ameaçando",
+   "texto": "Chega! Vou contar para o meu pai!"
+  },
+  {
+   "som": "TAND_67",
+   "estilo": "explosiva, brava; 'Para com isso!' gritado",
+   "texto": "Que diabos você pensa que está fazendo? Para com isso!"
+  },
+  {
+   "som": "TAND_68",
+   "estilo": "sussurrando, nervosa, aviso rápido",
+   "texto": "O que você está fazendo aqui? É melhor ir embora antes que meu pai acorde."
+  },
+  {
+   "som": "TAND_69",
+   "estilo": "impaciente, curta",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "TAND_70",
+   "estilo": "impaciente, suspiro",
+   "texto": "Escuta, eu já te falei..."
+  },
+  {
+   "som": "TAND_71",
+   "estilo": "exasperada, ironia no 'cera nos ouvidos'",
+   "texto": "De novo? Alô? Quantas vezes eu vou ter que repetir? Você está com muita cera nos ouvidos, é isso?"
+  },
+  {
+   "som": "TAND_72",
+   "estilo": "casual, simpática, mandando pra outra pessoa",
+   "texto": "Ah, é, eu já ouvi falar disso, mas você devia conversar com a Agatha. Ela sabe mais do que eu."
+  }
+ ]
+}

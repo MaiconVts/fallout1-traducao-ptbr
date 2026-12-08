@@ -1,0 +1,26 @@
+{
+ "arquivo": "CUTS/NAR_7.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The radiation has taken its toll.",
+   "pt": "A radiação cobrou o seu preço."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Your death was lingering and extremely painful.",
+   "pt": "Sua morte foi lenta e extremamente dolorosa."
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "3",
+   "en": "Your adventure is done.",
+   "pt": "Sua aventura chegou ao fim."
+  }
+ ]
+}

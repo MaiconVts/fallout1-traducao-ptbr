@@ -1,0 +1,340 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/CABBOT.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Cab_1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá, e boas-vindas à Irmandade do Aço. Posso saber o que você veio fazer aqui?"
+  },
+  {
+   "som": "Cab_2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, eu sou o Cabbot, mas, é, você não me respondeu. O que posso fazer por você?"
+  },
+  {
+   "som": "Cab_4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que ótimo! É... E-espere aqui um instante que eu vou ver o que você precisa fazer!"
+  },
+  {
+   "som": "Cab_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, bem, eu falei com o Alto Ancião, e ele disse que não é qualquer um que pode entrar. Ele, hã, ele disse que você precisa cumprir uma missão primeiro."
+  },
+  {
+   "som": "Cab_5a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, na verdade não. Mas as coisas estão um pouco diferentes agora."
+  },
+  {
+   "som": "Cab_6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você precisa ir até as ruínas da Ordem Antiga. Ficam ao sul daqui. É, você tem que entrar lá e trazer alguma coisa que prove que esteve lá."
+  },
+  {
+   "som": "Cab_7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Esse lugar é de alta tecnologia. Tem coisas lá dentro como você nunca viu. Ah, é, e também é radioativo. Hehe."
+  },
+  {
+   "som": "Cab_9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você vai fazer? Vai mesmo? Ótimo! É só trazer aqui! Boa sorte."
+  },
+  {
+   "som": "Cab_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah... tudo bem, então. Até logo."
+  },
+  {
+   "som": "Cab_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, é, eu sou um Iniciante. No momento, o meu trabalho é receber as pessoas na porta."
+  },
+  {
+   "som": "Cab_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, é, eu tenho que perguntar. É o meu trabalho."
+  },
+  {
+   "som": "Cab_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sinto muito, eu realmente não posso. E-eles mandaram não falar. Tchau!"
+  },
+  {
+   "som": "Cab_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não! Vá embora!"
+  },
+  {
+   "som": "Cab_19g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, olá de novo. Já decidiu o que queria?"
+  },
+  {
+   "som": "Cab_19n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá. O que você precisa agora?"
+  },
+  {
+   "som": "Cab_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você está zombando de mim, não está? Tchau!"
+  },
+  {
+   "som": "Cab_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vá embora!"
+  },
+  {
+   "som": "Cab_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não! Acho que você só está mentindo para mim. Tchau!"
+  },
+  {
+   "som": "Cab_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm. Tudo bem, por enquanto eu acredito em você. Então, o que você quer?"
+  },
+  {
+   "som": "Cab_24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Você voltou! Conseguiu alguma coisa?"
+  },
+  {
+   "som": "Cab_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo! Mas... hã... o Alto Ancião disse que você precisa me entregar isso primeiro, antes de poder entrar. Desculpe."
+  },
+  {
+   "som": "Cab_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso é ótimo! Espere enquanto eu abro a porta."
+  },
+  {
+   "som": "Cab_28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmmm... Desculpe, mas, é, isso pode ter vindo de qualquer lugar."
+  },
+  {
+   "som": "Cab_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo, então eu vou deixar você entrar. Mas depois eu vou contar o que está acontecendo, tá? Eu vou estar na sala da guarda. Você pode sair quando quiser, mas eu tenho que deixar você entrar de volta. Ah, e o Alto Ancião quer falar com você na sala de guerra. Fica no terceiro andar."
+  },
+  {
+   "som": "Cab_31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não precisa mentir. Volte quando tiver alguma coisa."
+  },
+  {
+   "som": "Cab_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, me avise quando tiver."
+  },
+  {
+   "som": "Cab_33g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá! Quer entrar de novo?"
+  },
+  {
+   "som": "Cab_33b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Está voltando para dentro?"
+  },
+  {
+   "som": "Cab_33n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quer entrar de novo?"
+  },
+  {
+   "som": "Cab_34g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo! A gente se vê por aí, tá?"
+  },
+  {
+   "som": "Cab_34b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo bem."
+  },
+  {
+   "som": "Cab_34n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo."
+  },
+  {
+   "som": "Cab_35a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode entrar."
+  },
+  {
+   "som": "Cab_36g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, olá! Em que posso ajudar?"
+  },
+  {
+   "som": "Cab_36b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você precisa?"
+  },
+  {
+   "som": "Cab_36n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Posso ajudar com alguma coisa?"
+  },
+  {
+   "som": "Cab_37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tchau."
+  },
+  {
+   "som": "Cab_38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu recebo as pessoas nos portões e decido se deixo entrar. Agora só você e os comerciantes conseguem entrar, porque os Anciões parecem estar se preparando para alguma coisa."
+  },
+  {
+   "som": "Cab_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... eu não sei, mas, é, eu ouvi o Alto Ancião discutindo com os outros Anciões."
+  },
+  {
+   "som": "Cab_40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por que eu deixo eles entrarem? Bem... a gente precisa de comida e outras coisas. A gente troca as nossas armas por tudo isso."
+  },
+  {
+   "som": "Cab_41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, bem, o propósito deste lugar é formar Escribas e Cavaleiros. Quem quer ser outra coisa simplesmente vai embora."
+  },
+  {
+   "som": "Cab_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, alguns dos Iniciantes acham que estamos nos preparando para a guerra. É por isso que quase ninguém entra agora. Eu fiquei surpreso quando o Alto Ancião mandou deixar você entrar."
+  },
+  {
+   "som": "Cab_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que isso não é seu."
+  },
+  {
+   "som": "Cab_44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sinto muito, mas vou ter que avisar os guardas."
+  },
+  {
+   "som": "Cab_45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que você não deveria fazer isso."
+  },
+  {
+   "som": "Cab_46a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, tá bem. Tanto faz."
+  },
+  {
+   "som": "Cab_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Cab_48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, como eu disse..."
+  },
+  {
+   "som": "Cab_49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu já disse antes..."
+  },
+  {
+   "som": "Cab_50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, é como eu disse..."
+  },
+  {
+   "som": "Cab_51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Agora, é, eu não quero ser mal-educado, mas não gosto de me repetir. Tá bom?"
+  },
+  {
+   "som": "Cab_53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, esse sou eu."
+  },
+  {
+   "som": "Cab_54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ela é a chefe dos Escribas. Geralmente está na biblioteca. Desça até o porão e, é, fica do lado direito."
+  },
+  {
+   "som": "Cab_55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Cavaleiros dizem que ele pode ser um mestre exigente, mas eu não posso dizer por experiência, porque, é, estou estudando com a Vree para me tornar Escriba."
+  },
+  {
+   "som": "Cab_56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O General Maxson era Mestre Cavaleiro. Acho que ele não gosta muito de ser Alto Ancião."
+  },
+  {
+   "som": "Cab_57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles tomam todas as decisões por aqui, desde o que a gente come até quais são as nossas tarefas. E, é, eles também discutem muito. O Alto Ancião parece ter que intervir o tempo todo."
+  },
+  {
+   "som": "Cab_58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo, bem, os Escribas são os guardiões de todas as histórias e dos projetos das armas que a gente fabrica. Eu simplesmente adoro livros; é por isso que quero ser um... um Escriba, quer dizer."
+  },
+  {
+   "som": "Cab_59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, veja, são eles que querem se tornar protetores da Irmandade. Não são muitos, mas treinam a vida inteira para se tornarem Paladinos."
+  },
+  {
+   "som": "Cab_60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É a cidade ao sul, certo? Os comerciantes vêm aqui o tempo todo, mas eu nunca fui lá. Nossa, eu não saberia o que fazer numa cidade grande daquelas."
+  },
+  {
+   "som": "Cab_61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que você deveria falar com a Vree. Ela vai contar tudo sobre eles."
+  },
+  {
+   "som": "Cab_62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles fazem trocas com a gente por comida e outras coisas. A gente dá armas a eles. Eles não aparecem mais com tanta frequência, mas, é, eu não sei por quê."
+  },
+  {
+   "som": "Cab_63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nossa, é uma história comprida. Vá até a biblioteca e fale com a Vree. Ela pode mostrar onde ficam os CDs de história."
+  },
+  {
+   "som": "Cab_64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, bem, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sul. Aí, há uns dez anos, a gente mandou Cavaleiros atrás deles, e tudo o que acharam foram ruínas. Ninguém sabe o que aconteceu."
+  },
+  {
+   "som": "Cab_65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Irmandade antiga veio de algum lugar bem ao norte, há muito, muito tempo. A gente chama isso de grande Êxodo. Você pode ler mais sobre isso se perguntar à Vree na biblioteca."
+  },
+  {
+   "som": "Cab_66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... eu não sei nada sobre isso."
+  },
+  {
+   "som": "Cab_67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm... não sei. Talvez você deva perguntar a alguém mais importante do que eu."
+  },
+  {
+   "som": "Cab_68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não sei o que é isso. Talvez você deva perguntar por aí."
+  }
+ ]
+}

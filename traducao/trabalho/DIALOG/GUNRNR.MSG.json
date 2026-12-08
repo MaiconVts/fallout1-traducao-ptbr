@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/GUNRNR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hey! Whaddya think you're doing?!",
+   "pt": "Ei! O que você pensa que está fazendo?!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey, you got any Nuka Cola?",
+   "pt": "Ei, você tem alguma Nuka-Cola?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Business is good.",
+   "pt": "Os negócios vão bem."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Gabriel is a great boss.",
+   "pt": "O Gabriel é um ótimo chefe."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nice day, isn't it?",
+   "pt": "Belo dia, não é?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Talk to Zack if you're looking for gear.",
+   "pt": "Fale com o Zack se está procurando equipamento."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Zack sells the weapons.",
+   "pt": "O Zack vende as armas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Keep your weapons holstered.",
+   "pt": "Mantenha as armas no coldre."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Don't try any funny business.",
+   "pt": "Nem tente nenhuma gracinha."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "We could hold off an army in here.",
+   "pt": "Aqui dentro a gente aguentaria um exército."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Some guy fell in the moat once. What a horrible way to go.",
+   "pt": "Um cara caiu no fosso uma vez. Que jeito horrível de ir embora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Damn that moat, the fumes are making my eyes hurt.",
+   "pt": "Maldito fosso, os vapores estão fazendo os meus olhos arderem."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I hate this job.",
+   "pt": "Odeio este trabalho."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Get out of my way!",
+   "pt": "Saia da minha frente!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me incomode."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Can't you see that I'm busy?",
+   "pt": "Não vê que estou ocupado?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You see a typical Gun Runner.",
+   "pt": "Você vê um Gun Runner típico."
+  }
+ ]
+}

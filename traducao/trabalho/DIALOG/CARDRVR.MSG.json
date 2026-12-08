@@ -1,0 +1,404 @@
+{
+ "arquivo": "DIALOG/CARDRVR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Caravan Driver.",
+   "pt": "Você vê o Motorista da Caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Did you want to return to the Hub? I'll pay you another 400 scripts.",
+   "pt": "Quer voltar para o Hub? Eu pago mais 400 Hub Scripts."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Rutger should be pleased; we made it without any casualties. Did you\r\n want to come back with us? We're almost ready to go. The pay will be\r\n another 400 scripts.",
+   "pt": "O Rutger vai ficar satisfeito: chegamos sem nenhuma baixa. Quer voltar com a gente? Já estamos quase prontos para partir. O pagamento é mais 400 Hub Scripts."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "That was easier than I expected. Are you coming back with us?\r\n I'm sure another 400 scripts would come in handy.",
+   "pt": "Foi mais fácil do que eu esperava. Vai voltar com a gente? Tenho certeza de que mais 400 Hub Scripts vêm a calhar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That wasn't too bad. If you want to come back with us to the Hub,\r\n you're welcome to. We'll pay you another 400 scripts.",
+   "pt": "Até que não foi ruim. Se quiser voltar com a gente para o Hub, fique à vontade. Pagamos mais 400 Hub Scripts."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "It's always a shame to lose someone. Rutger isn't going to take\r\n this well, but we could use your help getting back. Are you interested?\r\n Pay's still 400 scripts.",
+   "pt": "É sempre uma pena perder alguém. O Rutger não vai levar isso numa boa, mas a gente precisa da sua ajuda na volta. Tem interesse? O pagamento continua sendo 400 Hub Scripts."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Damn! I hate losing good guards. We've got to be more careful\r\n on our way back. We've got to cover each other. We can't let this\r\n happen again. I'll pay you another 400 scripts. Up for it?",
+   "pt": "Droga! Odeio perder bons guardas. Temos que tomar mais cuidado na volta. Precisamos nos cobrir uns aos outros. Não podemos deixar isso acontecer de novo. Eu pago mais 400 Hub Scripts. Topa?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Are you able to come back to the Hub with us? I can't risk losing\r\n another guard. The pay's 400 scripts. What do you say?",
+   "pt": "Dá para voltar para o Hub com a gente? Não posso arriscar perder outro guarda. O pagamento é 400 Hub Scripts. O que me diz?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I really could use your help getting back. Rutger's going to kill\r\n me and I don't know if I can make it alone. If you're interested, pay's\r\n still 400 scripts. So, what do you say?",
+   "pt": "Eu preciso mesmo da sua ajuda na volta. O Rutger vai me matar e não sei se consigo voltar sozinho. Se tiver interesse, o pagamento continua sendo 400 Hub Scripts. Então, o que me diz?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It's going to be a tough trip back going alone. Would you come\r\n back to the Hub with me for another 400 scripts?",
+   "pt": "Vai ser uma viagem difícil de volta sozinho. Você voltaria para o Hub comigo por mais 400 Hub Scripts?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I can't believe we lost both of the other guards. Rutger and\r\n Butch are going to have my ass.",
+   "pt": "Não acredito que perdemos os outros dois guardas. O Rutger e o Butch vão ter a minha cabeça."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Great. Let's go.",
+   "pt": "Ótimo. Vamos lá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What, are you afraid?",
+   "pt": "O que foi, está com medo?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Ah, you're missing out on some action.",
+   "pt": "Ah, você está perdendo um pouco de ação."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That's okay. I'm sure we can make it back without a problem.\r\n Thanks for helping us all get here in one piece.",
+   "pt": "Tudo bem. Tenho certeza de que voltamos sem problema. Obrigado por ajudar a gente a chegar aqui sem um arranhão."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "That's okay. I understand. It'll be rough with just one guard,\r\n but we'll make it.",
+   "pt": "Tudo bem, eu entendo. Vai ser difícil com um guarda só, mas a gente chega lá."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh, okay. I'm sure I can make it alone.",
+   "pt": "Hã, certo. Tenho certeza de que consigo voltar sozinho."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You all right? The trip must have been harder on you than I thought.",
+   "pt": "Você está bem? A viagem deve ter sido mais pesada para você do que eu imaginava."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You on chems?",
+   "pt": "Você está sob efeito de Narcos?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Maybe I don't want you on my caravan.",
+   "pt": "Talvez eu não queira você na minha caravana."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "So did you change your mind? Do you want the job?",
+   "pt": "Então, mudou de ideia? Quer o trabalho?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Ru?",
+   "pt": "Ru?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Easy money. So, do you want to come back with us to the Hub?\r\n The pay's the same either way; but then again, so is the danger.",
+   "pt": "Dinheiro fácil. Então, quer voltar com a gente para o Hub? O pagamento é o mesmo de qualquer jeito, mas o perigo também."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "So, you up for 600 more caps? I've got to head back to the Hub.\r\n Hopefully this'll be another easy one.",
+   "pt": "Então, topa mais 600 Tampas? Preciso voltar para o Hub. Com sorte vai ser mais uma viagem tranquila."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I knew you'd come back with us. It'll be 600 caps again. You\r\n interested?",
+   "pt": "Eu sabia que você voltaria com a gente. Serão 600 Tampas de novo. Tem interesse?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I hate losing someone like that; that's why we pay the big bucks.\r\n This is a dangerous route. Well, Demetre's expecting us back soon. Pay's\r\n the same. Do you want to come back with us?",
+   "pt": "Odeio perder alguém assim; é por isso que pagamos bem. Esta rota é perigosa. Enfim, o Demetre espera a gente de volta logo. O pagamento é o mesmo. Quer voltar com a gente?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You ready for some more action? This time we won't even get a\r\n scratch! I'll give you 600 caps for the trip back to the Hub.",
+   "pt": "Quer mais ação? Dessa vez a gente nem vai levar um arranhão! Pago 600 Tampas pela viagem de volta ao Hub."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I know. It's a shame to lose someone, but at least it was in\r\n battle. You up for another go at it? We're heading back to the Hub.\r\n Give you 600 caps again.",
+   "pt": "Eu sei. É uma pena perder alguém, mas pelo menos foi em combate. Topa mais uma rodada? Estamos voltando para o Hub. Pago 600 Tampas de novo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Damn, I can't believe we lost both of those guards. Demetre's\r\n going to be pissed. The pay will be the same, but I'm heading back\r\n soon. So what do you say? You and me kick some butt?",
+   "pt": "Droga, não acredito que perdemos aqueles dois guardas. O Demetre vai ficar furioso. O pagamento será o mesmo, mas vou voltar logo. Então, o que me diz? Você e eu, descendo a mão neles?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Now that was a fight, it's a shame about the other two. Demetre\r\n won't like these losses but at least we made it. Are you going to be\r\n accompanying me back the Hub? It will, of course, pay 600 caps.",
+   "pt": "Aquilo sim foi uma luta, e é uma pena pelos outros dois. O Demetre não vai gostar dessas perdas, mas pelo menos chegamos. Vai me acompanhar de volta ao Hub? Claro que o pagamento é de 600 Tampas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I love the taste of battle but I hate loosing my troops. Do you\r\n think you and I can handle them again? I'm heading out soon -- only\r\n down side is that the pay's the same. Sorry, no compensation.",
+   "pt": "Adoro o gosto de uma batalha, mas odeio perder meus homens. Acha que você e eu damos conta deles de novo? Vou partir logo - o único porém é que o pagamento é o mesmo. Desculpe, sem bônus."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Mug.",
+   "pt": "Mug."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Okay. I'm sure we'll make it back just fine.",
+   "pt": "Certo. Tenho certeza de que voltamos numa boa."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I only really need one guard anyhow.",
+   "pt": "Para falar a verdade, eu só preciso mesmo de um guarda."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Ah, I can take them all on myself.",
+   "pt": "Ah, eu dou conta de todos eles sozinho."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Ah, you're back! You want the job then, right?",
+   "pt": "Ah, você voltou! Quer o trabalho, então, certo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Arg.",
+   "pt": "Arg."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Why, hello there. Looking for a job? We could use someone to help\r\n guard our caravans on the way back to the Hub. The pay's 400 scripts.",
+   "pt": "Ora, olá! Procurando trabalho? Precisamos de alguém para ajudar a guardar as nossas caravanas na volta para o Hub. O pagamento é 400 Hub Scripts."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Zuk.",
+   "pt": "Zuk."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Why, hello there. Looking for a job? We could use someone to help\r\n guard our caravans on the way back to the Hub. The pay's 600 caps, but\r\n mind you it's normally quite a dangerous trip.",
+   "pt": "Ora, olá! Procurando trabalho? Precisamos de alguém para ajudar a guardar as nossas caravanas na volta para o Hub. O pagamento é 600 Tampas, mas já aviso que normalmente a viagem é bem perigosa."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yek.",
+   "pt": "Yek."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Let me know if you change your mind. We leave at 1400 hours.",
+   "pt": "Avise se mudar de ideia. Saímos às 14h."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sorry, you don't look like you're in any shape for caravan duty.",
+   "pt": "Desculpe, mas você não parece estar em condições para o serviço de caravana."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "If you can't talk straight I can't hire you.",
+   "pt": "Se você não consegue falar direito, não posso contratar."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "If you want a job, lay off the chems.",
+   "pt": "Se quer trabalho, largue os Narcos."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Did you change your mind about the job?",
+   "pt": "Mudou de ideia sobre o trabalho?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Yes. I'll hire on.",
+   "pt": "Sim. Eu aceito."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Lum?",
+   "pt": "Lum?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Here's your pay. Let me know if you're coming back with us.",
+   "pt": "Aqui está o seu pagamento. Avise se for voltar com a gente."
+  }
+ ]
+}

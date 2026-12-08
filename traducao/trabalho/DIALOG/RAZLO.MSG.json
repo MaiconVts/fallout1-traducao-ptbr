@@ -1,0 +1,901 @@
+{
+ "arquivo": "DIALOG/RAZLO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Razlo.",
+   "pt": "Você vê Razlo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm sorry but I can't help you.",
+   "pt": "Sinto muito, mas não posso ajudar você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Can't or won't?",
+   "pt": "Não pode ou não quer?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Razlo looks at you for a moment, and then turns away.",
+   "pt": "Razlo olha para você por um instante e depois se vira."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You look distraught. Are you in need of assistance?",
+   "pt": "Parece que algo aflige você. Precisa de ajuda?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tandi has been kidnapped.",
+   "pt": "Tandi foi sequestrada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hng, Tanny boo.",
+   "pt": "Hng, Tani bu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Tandi is gone? That is a terrible thing. I hope they find her.",
+   "pt": "Tandi desapareceu? Que coisa terrível. Espero que a encontrem."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hmm, Tandi is gone? I find this hard to believe, but maybe\r\n she ran away with Seth. I know that they have been eyeing\r\n each other lately. Aradesh was always a little bit of a\r\n prude, perhaps it was too much for her finally.",
+   "pt": "Hmm, Tandi desapareceu? Acho difícil de acreditar, mas talvez ela tenha fugido com Seth. Sei que os dois andam se olhando ultimamente. Aradesh sempre foi um pouco puritano, talvez tenha sido demais para ela, enfim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hmm, I didn't think of that.",
+   "pt": "Hmm, não pensei nisso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I don't think so, I think that she was kidnapped.",
+   "pt": "Acho que não, acho que ela foi sequestrada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Perhaps, I'll go talk to some other people.",
+   "pt": "Talvez. Vou falar com outras pessoas."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "How awful! If that is the case, I hope she is not hurt.\r\n Who is looking for her?",
+   "pt": "Que horror! Se for isso, espero que ela não esteja ferida. Quem está procurando por ela?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Almost everyone.",
+   "pt": "Quase todo mundo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Many people, including myself.",
+   "pt": "Muita gente, inclusive eu."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I hope she is found before it is too late.",
+   "pt": "Espero que a encontrem antes que seja tarde demais."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "If she is hurt, it could be bad. Here, take these . . .\r\n I hope that you won't need them.",
+   "pt": "Se ela estiver ferida, pode ser grave. Tome, leve estes... Espero que você não precise deles."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I hope Tandi gets back soon. Aradesh must be feeling\r\n terrible right now.",
+   "pt": "Espero que Tandi volte logo. Aradesh deve estar se sentindo péssimo agora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I heard that you helped save Tandi. Congratulations\r\n and thank you. Anytime you need healing, come here.",
+   "pt": "Soube que você ajudou a salvar Tandi. Parabéns e obrigado. Sempre que precisar de cura, venha aqui."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "My grief knows no end. Tandi, the only child of my\r\n good friend, is gone. I cannot work right now.",
+   "pt": "A minha dor não tem fim. Tandi, a única filha do meu bom amigo, se foi. Não consigo trabalhar agora."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm Razlo. Can I help you?",
+   "pt": "Sou Razlo. Posso ajudar?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Not right now, but it was nice meeting you.",
+   "pt": "Agora não, mas foi um prazer conhecer você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hnngh!",
+   "pt": "Hnngh!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hmmm. I think I've seen Brahmin with more brain cells\r\n then you. Well, let's see if you're wounded.",
+   "pt": "Hmmm. Acho que já vi Brahmin com mais células cerebrais do que você. Bem, vamos ver se tem algum ferimento."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Well, you seem fine to me. Perhaps later, then?",
+   "pt": "Bem, você me parece bem. Talvez mais tarde, então?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Let's see here.",
+   "pt": "Vejamos."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I have already given you as much as I can. Good luck.",
+   "pt": "Já dei a você tudo o que podia. Boa sorte."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hmmm, I don't like your looks. I hope that you have come\r\n for business, and will be moving on shortly . . .",
+   "pt": "Hmmm, não gosto da sua cara. Espero que tenha vindo a negócios e logo siga o seu caminho..."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No need to get defensive, I'm just looking around",
+   "pt": "Não precisa ficar na defensiva, só estou dando uma olhada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Help, I need some healing.",
+   "pt": "Socorro, preciso de cura."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Hello, again. How can I be of service?",
+   "pt": "Olá de novo. Em que posso ser útil?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hello again. Just stopping by.",
+   "pt": "Olá de novo. Só passei por aqui."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Ug!",
+   "pt": "Ug!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "It was nice seeing you again. Have a good day.",
+   "pt": "Foi bom ver você de novo. Tenha um bom dia."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Of course. It's you again. Now what?",
+   "pt": "Mas é claro. É você de novo. O que será agora?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Luki!",
+   "pt": "Oiá!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Of course you do.",
+   "pt": "Mas é claro que precisa."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I've been poisoned!",
+   "pt": "Estou com veneno no corpo!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What do you know about Radscorpions?",
+   "pt": "O que você sabe sobre os Escorpiões Radioativos?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I have a sample of the Radscorpion poison, can you do\r\n something with it?",
+   "pt": "Tenho uma amostra do veneno de Escorpião Radioativo. Você consegue fazer algo com ela?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Luki!",
+   "pt": "Oiá!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sorry, I can't cure any poisons. I don't have the\r\n proper ingredients to make a decent anti-venom.",
+   "pt": "Sinto muito, não consigo curar venenos. Não tenho os ingredientes certos para fazer um antiveneno decente."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Here, let's see.",
+   "pt": "Venha, vejamos."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Yep, just as I thought. Let me get the cure.",
+   "pt": "Sim, como eu imaginava. Deixe-me buscar a cura."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You seem fine, now. Be careful in the future.",
+   "pt": "Você parece bem agora. Tenha cuidado daqui para a frente."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Stop by again, but stay healthy next time.",
+   "pt": "Volte aqui, mas fique saudável da próxima vez."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Not too much. They seem to be extremely large versions\r\n of the north American Emperor scorpion. Contrary to my\r\n medical knowledge, their poison has grown more potent,\r\n not diluted, as I would expect. Seth has been hunting them, which helps\r\n some of my tests.",
+   "pt": "Não muito. Parecem versões enormes do escorpião-imperador norte-americano. Ao contrário do que o meu conhecimento médico diria, o veneno deles ficou mais potente, e não diluído, como eu esperaria. Seth tem caçado esses bichos, o que ajuda em alguns dos meus testes."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "And how such a large\r\n creature can even be possible by natural evolution,\r\n or even radiation induced mutation is beyond me.",
+   "pt": "E como uma criatura tão grande pode existir por evolução natural, ou mesmo por mutação induzida por radiação, está além da minha compreensão."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You seem well educated. What are you doing here?",
+   "pt": "Você parece ter boa instrução. O que faz aqui?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "They seem to be sensitive to light. Nocturnal. If I\r\n could get a sample of their poison, especially the\r\n venom production sac located in their tail, I could\r\n create an anti-venom.",
+   "pt": "Parecem ser sensíveis à luz. Noturnos. Se eu conseguisse uma amostra do veneno deles, principalmente da bolsa de veneno na cauda, poderia criar um antiveneno."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Doc Morbid in Junktown taught me some. And just\r\n because we live in stone huts, does not mean we are\r\n less intelligent or educated. Have a nice day.",
+   "pt": "O Doc Morbid, de Junktown, me ensinou um pouco. E só porque moramos em cabanas de pedra não significa que somos menos inteligentes ou instruídos. Tenha um bom dia."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Let me see the sac! Yes, I can do something with\r\n this.",
+   "pt": "Deixe-me ver a bolsa! Sim, posso fazer algo com isto."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Here, take this as a free sample. It seems to work\r\n well against radscorpion stings, of course, but it\r\n shows much potential as a general anti-venom and\r\n poison cure.",
+   "pt": "Tome, leve isto como amostra grátis. Parece funcionar bem contra ferroadas de Escorpião Radioativo, claro, mas mostra muito potencial como antiveneno geral e cura para venenos."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "It's late. Come back in the morning.",
+   "pt": "Está tarde. Volte de manhã."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "But I need your help.",
+   "pt": "Mas preciso da sua ajuda."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I'm trying to kill some radscorpions. Do you have anything\r\n to help?",
+   "pt": "Estou tentando matar alguns Escorpiões Radioativos. Você tem algo que ajude?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm looking for Tandi. Can you help?",
+   "pt": "Estou procurando Tandi. Pode ajudar?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Hnn?! What is that? Great, I get awakened by the great\r\n mumbling beast of the north. Come back in the morning.",
+   "pt": "Hnn?! O que é isso? Ótimo, fui acordado pela grande fera resmungona do norte. Volte de manhã."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Are you hurt?",
+   "pt": "Você se machucou?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You will be, if you keep me from my sleep. Now come\r\n back in the morning.",
+   "pt": "Vai ficar, se continuar me privando do sono. Agora volte de manhã."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Great Brahmin! Why didn't you say so?",
+   "pt": "Grande Brahmin! Por que não disse logo?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Uhhh. I did . . .",
+   "pt": "Uhhh. Eu disse..."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You're barely hurt. I suggest a good nights sleep and\r\n some rest; you will heal naturally over time.",
+   "pt": "Você mal se machucou. Sugiro uma boa noite de sono e descanso; vai se curar naturalmente com o tempo."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You're barely hurt, you wimp. Come back in the morning.",
+   "pt": "Você mal se machucou, molenga. Volte de manhã."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Ouch, that does look a little painful. That will be $25.",
+   "pt": "Ai, isso parece mesmo doloroso. Vai custar $25."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "OK, here you go.",
+   "pt": "Certo, aqui está."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I don't have enough money.",
+   "pt": "Não tenho dinheiro suficiente."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Oh Great Brahmin! That is very, very serious. It will\r\n cost $50.",
+   "pt": "Ó, Grande Brahmin! Isso é muito, muito sério. Vai custar $50."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "OK, here you go.",
+   "pt": "Certo, aqui está."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I don't have enough money.",
+   "pt": "Não tenho dinheiro suficiente."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "How can you still be walking?! This looks extremely\r\n serious. We'll need some special prayers for this one\r\n and a lot of luck. Not to mention $100.",
+   "pt": "Como você ainda consegue andar?! Isso parece extremamente sério. Vamos precisar de algumas orações especiais e de muita sorte. Sem falar de $100."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "OK, here you go.",
+   "pt": "Certo, aqui está."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I don't have enough money.",
+   "pt": "Não tenho dinheiro suficiente."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You don't have enough money! I'm sorry, but my work ethic\r\n doesn't permit me to heal for free, you know. Come back\r\n when you have enough money.",
+   "pt": "Você não tem dinheiro suficiente! Sinto muito, mas a minha ética de trabalho não permite curar de graça, sabe. Volte quando tiver o bastante."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Can you take something in trade?",
+   "pt": "Aceita alguma coisa em troca?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Thanks for nothing.",
+   "pt": "Valeu por nada."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Sorry, not today.",
+   "pt": "Desculpe, hoje não."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Why would I be able to help you kill radscorpions?\r\n I'm a doctor, not a warrior. For that you should see\r\n Aradesh, or even Tandi, or her boyfriend, Seth. Leave\r\n me.",
+   "pt": "Por que eu poderia ajudar você a matar Escorpiões Radioativos? Sou médico, não guerreiro. Para isso, procure Aradesh, ou até Tandi, ou o namorado dela, Seth. Deixe-me em paz."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I need something for their poison.",
+   "pt": "Preciso de algo para o veneno deles."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "If I had a sample of their poison, I could create\r\n a cure.",
+   "pt": "Se eu tivesse uma amostra do veneno deles, poderia criar uma cura."
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "I don't think so, I think that she was kidnapped.",
+   "pt": "Acho que não, acho que ela foi sequestrada."
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Perhaps, I'll go talk to some other people.",
+   "pt": "Talvez. Vou falar com outras pessoas."
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "This will take a little bit of time. Come, relax in\r\n the back. You might have a slight headache from the\r\n junja juice, as well. Come, come . . .",
+   "pt": "Isso vai levar um tempo. Venha, relaxe nos fundos. Talvez você sinta uma leve dor de cabeça por causa do suco de junja também. Venha, venha..."
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "I have already given you as much as I can. Good luck.",
+   "pt": "Já dei a você tudo o que podia. Boa sorte."
+  },
+  {
+   "i": 97,
+   "n": 300,
+   "som": "",
+   "en": "You gain 250 experience points for helping make the antidote.",
+   "pt": "Você ganha 250 pontos de experiência por ajudar a fazer o antídoto."
+  },
+  {
+   "i": 98,
+   "n": 301,
+   "som": "",
+   "en": "K, me giv?",
+   "pt": "K, eu dar?"
+  },
+  {
+   "i": 99,
+   "n": 302,
+   "som": "",
+   "en": "Nunga.",
+   "pt": "Nunga."
+  },
+  {
+   "i": 100,
+   "n": 303,
+   "som": "",
+   "en": "Scorpin, Scorpin?",
+   "pt": "Escorpion, escorpion?"
+  },
+  {
+   "i": 101,
+   "n": 304,
+   "som": "",
+   "en": "My giv dis?",
+   "pt": "Eu dar isso?"
+  },
+  {
+   "i": 102,
+   "n": 305,
+   "som": "",
+   "en": "How about a Radscorpion tail instead?",
+   "pt": "Que tal uma cauda de Escorpião Radioativo, então?"
+  },
+  {
+   "i": 103,
+   "n": 306,
+   "som": "",
+   "en": "Let me see the sac! Yes, I can do something with\r\n this, as well as heal you for this great gift.",
+   "pt": "Deixe-me ver a bolsa! Sim, posso fazer algo com isto, e também curar você por esse grande presente."
+  },
+  {
+   "i": 104,
+   "n": 307,
+   "som": "",
+   "en": "This will take a little bit of time. Come, relax in\r\n the back, while I work with the sac. You might have a slight headache from the\r\n junja juice, as well. Come, come . . .",
+   "pt": "Isso vai levar um tempo. Venha, relaxe nos fundos, enquanto eu trabalho com a bolsa. Talvez você sinta uma leve dor de cabeça por causa do suco de junja também. Venha, venha..."
+  },
+  {
+   "i": 105,
+   "n": 308,
+   "som": "",
+   "en": "Please do not take my things.",
+   "pt": "Por favor, não mexa nas minhas coisas."
+  },
+  {
+   "i": 106,
+   "n": 1000,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 107,
+   "n": 1001,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 108,
+   "n": 1002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 109,
+   "n": 1003,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 110,
+   "n": 1004,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 111,
+   "n": 1005,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 112,
+   "n": 1006,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 113,
+   "n": 1007,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 114,
+   "n": 1008,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 115,
+   "n": 1009,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 116,
+   "n": 1010,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 117,
+   "n": 1100,
+   "som": "",
+   "en": "They are a lawless group who pretend to be some people from the\r\n far past.",
+   "pt": "Eles são um grupo sem lei que finge ser gente de um passado distante."
+  },
+  {
+   "i": 118,
+   "n": 1101,
+   "som": "",
+   "en": "He leads the Khans.  He is one of the most dangerous men that\r\n has ever set eyes on Shady Sands.  He leads the raider clans with a\r\n heavy fist.",
+   "pt": "Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Governa os clãs de invasores com mão pesada."
+  },
+  {
+   "i": 119,
+   "n": 1102,
+   "som": "",
+   "en": "It's 4-6 days to the southwest.  Good trading occasionally, but\r\n more often than not, they try to stiff us.",
+   "pt": "São 4 a 6 dias a sudoeste. Às vezes o comércio é bom, mas na maioria das vezes tentam passar a perna na gente."
+  },
+  {
+   "i": 120,
+   "n": 1103,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está pisando nela."
+  },
+  {
+   "i": 121,
+   "n": 1104,
+   "som": "",
+   "en": "Much farther to the south than Junktown.  The Hub is the largest\r\n city I've heard about.  Must be a thousand people there, at least.",
+   "pt": "Fica muito mais ao sul que Junktown. O Hub é a maior cidade de que já ouvi falar. Deve ter mil pessoas lá, no mínimo."
+  },
+  {
+   "i": 122,
+   "n": 1105,
+   "som": "",
+   "en": "Sorry, I can't help you.",
+   "pt": "Desculpe, não posso ajudar."
+  },
+  {
+   "i": 123,
+   "n": 1106,
+   "som": "",
+   "en": "She is the daughter of Aradesh.  Some day she could lead us, but\r\n she must learn to temper her ways.",
+   "pt": "Ela é a filha de Aradesh. Um dia poderá nos liderar, mas precisa aprender a moderar o jeito dela."
+  },
+  {
+   "i": 124,
+   "n": 1107,
+   "som": "",
+   "en": "He is the leader of our community, and a true hero.  You can always\r\n find him at work in the communal hall.",
+   "pt": "Ele é o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunitário."
+  },
+  {
+   "i": 125,
+   "n": 1108,
+   "som": "",
+   "en": "He works with Aradesh to make sure we are safe.",
+   "pt": "Ele trabalha com Aradesh para garantir a nossa segurança."
+  },
+  {
+   "i": 126,
+   "n": 1109,
+   "som": "",
+   "en": "That is me. I am the doctor for Shady Sands.",
+   "pt": "Sou eu. Sou o médico de Shady Sands."
+  },
+  {
+   "i": 127,
+   "n": 1110,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está pisando nela."
+  }
+ ]
+}

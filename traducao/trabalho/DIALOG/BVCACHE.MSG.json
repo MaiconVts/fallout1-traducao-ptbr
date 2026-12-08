@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/BVCACHE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There is an emergency medical cache on the east\r\n wall. It may prove useful.",
+   "pt": "Há um estoque médico de emergência na parede leste. Pode ser útil."
+  }
+ ]
+}

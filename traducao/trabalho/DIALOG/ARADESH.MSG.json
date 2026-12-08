@@ -1,0 +1,1489 @@
+{
+ "arquivo": "DIALOG/ARADESH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Aradesh.",
+   "pt": "Você vê Aradesh."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "Ara_1g",
+   "en": "Greetings, wanderer. Please do not be offended if the\r\n gentlefolk about seem rude. As Dharma said, 'Tough\r\n times tan the human hide.' Your business in Shady\r\n Sands might be?",
+   "pt": "Saudações, viajante. Não se ofenda se o povo daqui parecer rude. Como dizia Dharma: \"Tempos duros curtem a pele do homem.\" E o seu assunto em Shady Sands seria...?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "Ara_1n",
+   "en": "Greetings. Your business in Shady Sands might be?",
+   "pt": "Saudações. E o seu assunto em Shady Sands seria...?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "Ara_1b",
+   "en": "We don't take to strangers much. Your business in\r\n Shady Sands?",
+   "pt": "Não costumamos receber bem estranhos. Qual é o seu assunto em Shady Sands?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm from a small village west of here. I'm just\r\n exploring and mean you no harm.",
+   "pt": "Venho de uma pequena vila a oeste daqui. Só estou explorando e não quero fazer mal a ninguém."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem com isso?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "My reasons are mine to keep.",
+   "pt": "Meus motivos são só meus."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm from a Vault to the west. My people are dying\r\n of thirst and I need to find a water purifier chip\r\n for them to survive.",
+   "pt": "Venho de um Refúgio a oeste. O meu povo está morrendo de sede e preciso achar um chip purificador de água para que sobreviva."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm saving an entire people from destruction!",
+   "pt": "Estou salvando um povo inteiro da destruição!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Shady Sands? Whoops, I'm lost! I'll just be going now.",
+   "pt": "Shady Sands? Ops, me perdi! Já estou indo embora."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "Ara_2",
+   "en": "I know of no village to the west.",
+   "pt": "Não conheço nenhuma vila a oeste."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Have you been through the mountains west of here?",
+   "pt": "Você já atravessou as montanhas a oeste daqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Are you saying you know every location from here\r\n to the ocean?",
+   "pt": "Está dizendo que conhece todos os lugares daqui até o oceano?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm sure you've been many places, but you must have\r\n missed my tiny village.",
+   "pt": "Tenho certeza de que você já esteve em muitos lugares, mas deve ter deixado passar a minha pequena vila."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Ara_3",
+   "en": "Ah well, to my regret, I have not. Which begs the question,\r\n how did you make that passage?",
+   "pt": "Ah, pois lamento, mas não. O que levanta a pergunta: como você fez essa travessia?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "It was pretty tough, but I made it.",
+   "pt": "Foi bem difícil, mas consegui."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem com isso?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Look, all I wanted was a few supplies and things,\r\n but I will gladly go elsewhere.",
+   "pt": "Olha, eu só queria alguns suprimentos e coisas assim, mas vou com prazer para outro lugar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I don't need to answer you.",
+   "pt": "Não preciso responder a você."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "Ara_4",
+   "en": "Yes, hmmm, yes, yes. yes. I shall believe you...for now.\r\n But we do not trust easily, especially those who might be dangerous.\r\n Know that Seth and I will be watching you.",
+   "pt": "Hmm, sim, sim, sim. Vou acreditar em você... por enquanto. Mas nós não confiamos com facilidade, ainda mais em quem pode ser perigoso. Saiba que Seth e eu estaremos de olho em você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "Ara_5",
+   "en": "It is my town, wanderer. You must answer my questions\r\n or leave. This is not a matter of choice.",
+   "pt": "A cidade é minha, viajante. Você responde às minhas perguntas ou vai embora. Não é questão de escolha."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que contar nada para você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I mean you no harm, really.",
+   "pt": "Não quero fazer mal a ninguém, de verdade."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Don't worry, I'm leaving.",
+   "pt": "Pode deixar, já estou indo embora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "Ara_6",
+   "en": "You are quite insolent. I believe you should leave. Do\r\n not return. You will not be welcome.",
+   "pt": "Você é muito insolente. Acho melhor ir embora. Não volte. Ninguém aqui vai receber você bem."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "Ara_7",
+   "en": "So be it, wanderer. Seth will show you out.",
+   "pt": "Que seja assim, viajante. Seth vai acompanhar você até a saída."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "Ara_8",
+   "en": "You must think me quite gullible, wanderer. You\r\n conquered the mountains by yourself?",
+   "pt": "Você deve me achar muito ingênuo, viajante. Atravessou as montanhas sem companhia?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Doesn't matter how I think. It's true I came\r\n from the mountains.",
+   "pt": "Não importa o que você pensa. É verdade que vim das montanhas."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "No, just stupid.",
+   "pt": "Não, só burrice mesmo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "Ara_9",
+   "en": "As Dharma said, 'Caution is life in troubled times.'\r\n Your origin is not the issue. Your intent is.",
+   "pt": "Como dizia Dharma: \"Cautela é vida em tempos difíceis.\" De onde você veio não é a questão. O que você pretende, é."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "Ara_9A",
+   "en": "I will let you pass, but know this: Seth and I will\r\n watch you very, very closely. Do not even consider\r\n bringing trouble here.",
+   "pt": "Vou deixar você passar, mas saiba: Seth e eu vamos vigiar você muito, muito de perto. Nem pense em trazer problemas para cá."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "Ara_10",
+   "en": "And keep them you may. But this is not a city of\r\n open hospitality. If you desire that, go to Junktown.\r\n You may enter, but know we have our eyes on you.",
+   "pt": "Pode ficar com elas, sim. Mas esta não é uma cidade de hospitalidade aberta. Se é isso que você quer, vá para Junktown. Pode entrar, mas saiba que estamos de olho em você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "Ara_11",
+   "en": "A Vault. How shall I trust you, wanderer, when you\r\n are not honest with me?",
+   "pt": "Um Refúgio. Como vou confiar em você, viajante, se você não fala a verdade comigo?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No, honestly, I come from a Vault!",
+   "pt": "Não, sério, eu venho de um Refúgio!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The Vault is . . . the name of my village.",
+   "pt": "O Refúgio é... o nome da minha vila."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You're right, I was lying.",
+   "pt": "Você tem razão, eu estava mentindo."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "Ara_12",
+   "en": "Hmmm, yes, yes, yes. Then tell me of this Vault.",
+   "pt": "Hmmm, sim, sim, sim. Então me fale desse Refúgio."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well . . . the Vault is actually the name of my town.\r\n We name it that because it's in between two big cliffs.",
+   "pt": "Bom... o Refúgio, na verdade, é o nome da minha cidade. Damos esse nome porque fica entre dois grandes penhascos."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "It's a big place built into a mountain far to the west.\r\n My people have been there for the last 80 years.",
+   "pt": "É um lugar enorme, construído dentro de uma montanha, bem longe a oeste. O meu povo vive lá há 80 anos."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Why do you want to know?",
+   "pt": "Por que você quer saber?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Ara_13",
+   "en": "Wanderer, I shall believe you . . . for now. You may\r\n enter Shady Sands, but be warned your every move will be watched.",
+   "pt": "Viajante, vou acreditar em você... por enquanto. Pode entrar em Shady Sands, mas saiba que cada movimento seu será vigiado."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "Ara_14",
+   "en": "I will not be lied to, wanderer.",
+   "pt": "Não vou aceitar mentiras, viajante."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't have to tell you anything.",
+   "pt": "Não tenho que contar nada para você."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I mean you no harm, really.",
+   "pt": "Não quero fazer mal a ninguém, de verdade."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Don't worry, I'm leaving.",
+   "pt": "Pode deixar, já estou indo embora."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "Ara_15",
+   "en": "Hmmm. You may enter. But stay out of trouble.",
+   "pt": "Hmmm. Pode entrar. Mas fique longe de encrenca."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What can you tell me about the other towns around here?",
+   "pt": "O que você pode me contar sobre as outras cidades daqui?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "Ara_17",
+   "en": "Greetings again, young wanderer. I hope your stay here has been pleasant.",
+   "pt": "Saudações de novo, jovem viajante. Espero que a sua estadia aqui tenha sido agradável."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "It's been great. Can I ask you some questions?",
+   "pt": "Foi ótima. Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "It has. I gotta run though.",
+   "pt": "Foi, sim. Mas preciso correr."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "If you like sewers.",
+   "pt": "Se você gosta de esgoto."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Nuh-huh.",
+   "pt": "Nã-nã."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Ara_18n",
+   "en": "Greetings. What may I help you with this fine day?",
+   "pt": "Saudações. Em que posso ajudar neste belo dia?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "Ara_18b",
+   "en": "Is there something you want?",
+   "pt": "Quer alguma coisa?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Can you tell me about Shady Sands?",
+   "pt": "Pode me falar sobre Shady Sands?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I was wondering if I could ask you a few questions?",
+   "pt": "Será que eu poderia fazer algumas perguntas?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Nothing, really, I was just leaving.",
+   "pt": "Nada, na verdade. Eu já estava de saída."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Nuh-uh.",
+   "pt": "Nã-ã."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "Ara_19",
+   "en": "Certainly. What do you wish to know?",
+   "pt": "Claro. O que você deseja saber?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "Ara_19b",
+   "en": "You may ask, but please hurry. There are more important uses for my time.",
+   "pt": "Pode perguntar, mas por favor, depressa. Tenho usos mais importantes para o meu tempo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "What can you tell me about the other towns around here?",
+   "pt": "O que você pode me contar sobre as outras cidades daqui?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "Ara_20g",
+   "en": "Ah. Happy journeys, wanderer.",
+   "pt": "Ah. Boa viagem, viajante."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Ara_20n",
+   "en": "Goodbye.",
+   "pt": "Até logo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Ara_20b",
+   "en": "I certainly hope so.",
+   "pt": "Assim espero."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "Ara_21",
+   "en": "Dharma said, 'A man and his wayward tongue are soon parted.' Come back\r\n when you have learned some manners.",
+   "pt": "Dharma dizia: \"O homem e a língua desgovernada logo se separam.\" Volte quando tiver aprendido boas maneiras."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Ara_22",
+   "en": "That is quite enough, wanderer. Seth will show\r\n you out of the city. Do not return. Your welcome will not be pleasant.",
+   "pt": "Já chega, viajante. Seth vai acompanhar você para fora da cidade. Não volte. A sua recepção não será agradável."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "Ara_23g",
+   "en": "Shady Sands is much like a family, one that keeps\r\n to itself.",
+   "pt": "Shady Sands é como uma família, uma que vive para si mesma."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "Ara_23b",
+   "en": "We are a very protective community. As Dharma said,\r\n 'Many sticks can be broken. A bundle cannot.'",
+   "pt": "Somos uma comunidade muito protetora. Como dizia Dharma: \"Muitos gravetos se quebram. Um feixe, não.\""
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What kind of things do you have around here?",
+   "pt": "Que tipo de coisa vocês têm por aqui?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Interesting. Are there any other cities around here?",
+   "pt": "Interessante. Há outras cidades por aqui?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "How cute. Well, I better be going.",
+   "pt": "Que fofo. Bom, é melhor eu ir."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "Ara_24",
+   "en": "The Gardens are on the south side. The Brahma Pens\r\n are north, although the smell is, I fear, quite intense this time of year.",
+   "pt": "As Hortas ficam ao sul. Os Currais de Brahmin ficam ao norte, embora o cheiro, receio, esteja bem forte nesta época do ano."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Ara_24a",
+   "en": "We are small and self sufficient so there is little else\r\n to tell.",
+   "pt": "Somos pequenos e nos bastamos, então há pouco mais a contar."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Thanks. Can I ask you a few more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "Ara_24b",
+   "en": "It is a small place. You have feet.",
+   "pt": "É um lugar pequeno. Você tem pés."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Thanks. Can I ask you a few more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "Ara_25b",
+   "en": "Dharma said, 'Heed not the call of the wolf when the fox is raiding\r\n the hen house.'",
+   "pt": "Dharma dizia: \"Não dê ouvidos ao chamado do lobo quando a raposa ataca o galinheiro.\""
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "Ara_25g",
+   "en": "Junktown lies south of here, though there is little in\r\n the way of visitation. From stories, I'm certain there\r\n are cities south of that.",
+   "pt": "Junktown fica ao sul daqui, embora quase ninguém vá até lá. Pelo que contam, tenho certeza de que há cidades mais ao sul."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks. I . . . Can I ask you a few more questions?",
+   "pt": "Valeu. Eu... Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Ara_26",
+   "en": "It is a quiet time, thankfully.",
+   "pt": "É um tempo tranquilo, graças a Deus."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Sounds . . . boring",
+   "pt": "Parece... chato."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Well, then, can I ask you a few more questions?",
+   "pt": "Bom, então, posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Good. Hopefully it will stay that way for a while.",
+   "pt": "Que bom. Tomara que continue assim por um bom tempo."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Ara_27",
+   "en": "Yes. We like it that way.",
+   "pt": "Sim. Gostamos assim."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "What can you tell me about the other towns around here?",
+   "pt": "O que você pode me contar sobre as outras cidades daqui?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "Ara_28",
+   "en": "Oh my yes. Great packs of Rad Scorpions are killing\r\n our herds. We don't know where they're from, and no\r\n matter how many we kill, there's always more!",
+   "pt": "Ah, e como! Grandes bandos de Escorpiões Radioativos estão matando os nossos rebanhos. Não sabemos de onde vêm, e por mais que a gente mate, sempre aparecem mais!"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Go on.",
+   "pt": "Continue."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "Ara_28a",
+   "en": "And now the monsters are attacking my people! Razlo\r\n is trying to find a cure for their poison, but I'm not\r\n sure how it goes.",
+   "pt": "E agora os monstros estão atacando o meu povo! Razlo está tentando achar a cura para o veneno deles, mas não sei bem como vai indo."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Well, I'll help you get rid of these things!",
+   "pt": "Bom, eu ajudo vocês a se livrarem dessas coisas!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I can help you for a price.",
+   "pt": "Posso ajudar vocês, por um preço."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "That's terrible. Can I ask you a few more questions?",
+   "pt": "Que terrível. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "Ara_29",
+   "en": "Ummm, yes, yes, yes, yes, yes! Please talk to Razlo. He\r\n possesses far more information on these creatures than I.",
+   "pt": "Hmmm, sim, sim, sim, sim, sim! Por favor, fale com Razlo. Ele sabe muito mais sobre essas criaturas do que eu."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "Ara_30",
+   "en": "As Dharma said, 'Those who tend their own flock,\r\n know the shepherd.'",
+   "pt": "Como dizia Dharma: \"Quem cuida do próprio rebanho conhece o pastor.\""
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I know it's hard for you to trust, but I would like\r\n to help.",
+   "pt": "Sei que é difícil para você confiar, mas eu gostaria de ajudar."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Your choice. Can I ask you some more questions?",
+   "pt": "A escolha é sua. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "Ara_30a",
+   "en": "Please hurry and rid us of those Rad Scorpions!",
+   "pt": "Por favor, depressa, livre a gente desses Escorpiões Radioativos!"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "Ara_31",
+   "en": "Things are much more settled now. Razlo has been working\r\n on a cure for Rad Scorpion poison, and with that, we should be\r\n able to fight what's left of them.",
+   "pt": "As coisas estão bem mais calmas agora. Razlo vem trabalhando numa cura para o veneno dos Escorpiões Radioativos e, com ela, devemos conseguir enfrentar o que sobrou deles."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "It was nothing. Can I ask you some more questions?",
+   "pt": "Não foi nada. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You don't need to worry anymore. I destroyed the Nest.",
+   "pt": "Você não precisa mais se preocupar. Eu destruí o Ninho."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "Ara_32",
+   "en": "You are truly a hero! Know that the people of Shady\r\n Sands are most grateful.",
+   "pt": "O que você fez foi heroico! Saiba que o povo de Shady Sands é muito grato."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Thanks. Can I ask you a few more questions, though?",
+   "pt": "Valeu. Mas posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Thanks. Bye!",
+   "pt": "Valeu. Tchau!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "Ara_33",
+   "en": "If you can understand me, please try to find my\r\n daughter.",
+   "pt": "Se você consegue me entender, por favor, tente encontrar a minha filha."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "Ara_35",
+   "en": "Since you brought my Tandi back to me, things are\r\n quite fine. My eternal gratitude to you, wanderer.",
+   "pt": "Desde que você trouxe a minha Tandi de volta, as coisas estão muito bem. A minha eterna gratidão, viajante."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "What can you tell me about the other towns around\r\n here?",
+   "pt": "O que você pode me contar sobre as outras cidades daqui?"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "Ara_36",
+   "en": "Yes, yes. Umm. Have a good stay.",
+   "pt": "Sim, sim. Hmm. Tenha uma boa estadia."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "Ara_37",
+   "en": "Ahh, wanderer. How goes the search for my daughter?",
+   "pt": "Ah, viajante. Como vai a busca pela minha filha?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Sorry, but I haven't found her. I will, though.",
+   "pt": "Sinto muito, mas não a encontrei. Mas vou encontrar."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I'm sorry, but she is dead.",
+   "pt": "Sinto muito, mas ela está morta."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Duh-nada.",
+   "pt": "Dunada."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Sorry, but I haven't found her. I will, though.",
+   "pt": "Sinto muito, mas não a encontrei. Mas vou encontrar."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Slow, but I am making some progress. Can I ask you\r\n a few more questions?",
+   "pt": "Devagar, mas estou progredindo. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Guunngggg!",
+   "pt": "Guunngggg!"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "Ara_37a",
+   "en": "Thank you for trying. Please leave me to my grief.",
+   "pt": "Obrigado por tentar. Por favor, deixe-me com a minha dor."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "Ara_38",
+   "en": "May my thoughts be wings to your feet. Please hurry.",
+   "pt": "Que os meus pensamentos sejam asas nos seus pés. Por favor, depressa."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "Ara_39",
+   "en": "Thank goodness you came! I am in desperate\r\n need of assistance. My daughter, Tandi, is missing.\r\n I do not know what to do!",
+   "pt": "Graças a Deus você veio! Preciso desesperadamente de ajuda. A minha filha, Tandi, desapareceu. Não sei o que fazer!"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Have you tried to save her?",
+   "pt": "Você já tentou salvá-la?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Uhh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "Ara_39a",
+   "en": "My people are not skilled in this. Already three patrols\r\n have gone out to look, but none returned. Will you help me?",
+   "pt": "O meu povo não tem prática nisso. Três patrulhas já saíram para procurar, e nenhuma voltou. Você vai nos ajudar?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Okay. Who could have taken her?",
+   "pt": "Tudo bem. Quem poderia tê-la levado?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I'll do it . . . for a fee.",
+   "pt": "Eu faço isso... mediante pagamento."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "I am sorry, but I have other things I have to do.",
+   "pt": "Sinto muito, mas tenho outras coisas a fazer."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "Ara_40",
+   "en": "Seth and I believe one of the raider clans is\r\n responsible - retribution for our resistance to\r\n them. Take this spear. It was found where my daughter\r\n was last seen.",
+   "pt": "Seth e eu acreditamos que um dos clãs de invasores é o responsável, uma retaliação pela nossa resistência a eles. Pegue esta lança. Foi encontrada onde a minha filha foi vista pela última vez."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Okay, I'll check it out.",
+   "pt": "Tudo bem, vou dar uma olhada."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "Ara_40A",
+   "en": "Please, talk to Seth. He knows much about these\r\n raiders. And God speed, wanderer.",
+   "pt": "Por favor, fale com Seth. Ele sabe muito sobre esses invasores. E que Deus acompanhe você, viajante."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "Ara_41",
+   "en": "Of course, I will reward you. Bring her and you\r\n will receive 500 in Hub Script. Will you help me?",
+   "pt": "Claro que vou recompensar você. Traga-a de volta e receberá quinhentos em Hub Scripts. Você vai nos ajudar?"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Okay. Who could have taken her?",
+   "pt": "Tudo bem. Quem poderia tê-la levado?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Ah . . . no thanks. I got other stuff I gotta\r\n take care of.",
+   "pt": "Ah... não, valeu. Tenho outras coisas para resolver."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "Ara_42",
+   "en": "As Dharma said, 'While you are out hunting the\r\n wolves, do not bring the lion to your den.' If you will\r\n not help, you must leave here.",
+   "pt": "Como dizia Dharma: \"Enquanto caça os lobos, não leve o leão para a sua toca.\" Se não vai ajudar, precisa deixar este lugar."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "Ara_43",
+   "en": "I will be forever in your debt for your courage and\r\n bravery, wanderer. Here is your reward.",
+   "pt": "Serei eternamente grato pela sua coragem e bravura, viajante. Aqui está a sua recompensa."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Thanks. Can I ask you a few more questions, first?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas antes?"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "Ara_44",
+   "en": "Until we meet again, my friend. May the water you find\r\n in the desert not shine at you in the dark.",
+   "pt": "Até nos encontrarmos de novo, viajante. Que a água que você achar no deserto não brilhe para você no escuro."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "Ara_45",
+   "en": "What are you doing? Put that back at once!",
+   "pt": "O que você está fazendo? Ponha isso de volta agora mesmo!"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "Ara_46",
+   "en": "That is not yours. Please do not take it.",
+   "pt": "Isso não é seu. Por favor, não pegue."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "Ara_47",
+   "en": "Stop that at once!",
+   "pt": "Pare com isso agora mesmo!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "Ara_48",
+   "en": "What are you doing here? I am resting, come back in the morning!",
+   "pt": "O que você faz aqui? Estou descansando, volte de manhã!"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "Ara_49",
+   "en": "I am he. I lead this humble town of Shady Sands.",
+   "pt": "Sou eu. Eu lidero esta humilde cidade de Shady Sands."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "Ara_49A",
+   "en": "Dharma was a great, religious man. You would do well to\r\n listen closely to his sayings.",
+   "pt": "Dharma foi um grande homem, e religioso. Faria bem em ouvir com atenção os ditos dele."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "Ara_50",
+   "en": "She is my daughter. It is she that makes this hard\r\n life worth living.",
+   "pt": "Ela é minha filha. É ela que faz esta vida dura valer a pena."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "Ara_51",
+   "en": "Hmm, yes, yes. Razlo is our doctor. If it ails you,\r\n he can heal it. I would wager he is just a little\r\n north of here at this moment.",
+   "pt": "Hmm, sim, sim. Razlo é o nosso médico. Se você está doente, ele cura. Aposto que ele está um pouco ao norte daqui agora."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "Ara_52",
+   "en": "A fine young man, Seth. Captain of our guards. He\r\n is likely to be at the Guard House. ",
+   "pt": "Um bom rapaz, o Seth. Capitão da nossa guarda. Provavelmente está no Posto da Guarda."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "Ara_53",
+   "en": "A wonderful woman. She just celebrated her sixtieth\r\n birthday! She spends much time with Razlo, talking his\r\n ear off with her veritable treasure trove of stories.",
+   "pt": "Uma mulher maravilhosa. Acabou de fazer sessenta anos! Passa muito tempo com Razlo, enchendo os ouvidos dele com o seu verdadeiro tesouro de histórias."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "Ara_54",
+   "en": "Ummm, um, um. Very bad. There are two bands of raiders\r\n that we know of. They call themselves the Vipers and\r\n the Khans.",
+   "pt": "Hmm, hum, hum. Muito ruim. Há dois bandos de invasores que conhecemos. Eles se chamam Vipers e Khans."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "Ara_55",
+   "en": "Be very careful with such as these. Raiders who are\r\n fanatically  religious can be quite dangerous. No one\r\n here knows of their base.",
+   "pt": "Tenha muito cuidado com gente assim. Invasores fanaticamente religiosos podem ser muito perigosos. Ninguém aqui sabe onde fica a base deles."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "Ara_56",
+   "en": "Umm, yes, yes. The Khans are nastier then the Vipers,\r\n let me tell you. These barbarians attack from the\r\n southeast.",
+   "pt": "Hmm, sim, sim. Os Khans são mais cruéis que os Vipers, pode acreditar. Esses bárbaros atacam pelo sudeste."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "Ara_57",
+   "en": "Mean creatures, they are. Be careful of their tail.\r\n Their poison can be lethal if not looked after.",
+   "pt": "Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "Ara_58",
+   "en": "Yes, yes. yes. It is a rumor of a monster created\r\n during the War.",
+   "pt": "Sim, sim, sim. É um boato sobre um monstro criado durante a Guerra."
+  },
+  {
+   "i": 161,
+   "n": 262,
+   "som": "Ara_60",
+   "en": "Junktown is south or here. Their merchants occasionally\r\n come to trade, but not often.",
+   "pt": "Junktown fica ao sul daqui. Os mercadores de lá vêm trocar de vez em quando, mas não com frequência."
+  },
+  {
+   "i": 162,
+   "n": 263,
+   "som": "Ara_61",
+   "en": "The Vipers and Khans both use spears. We know this from\r\n their attacks.",
+   "pt": "Os Vipers e os Khans usam lanças. Sabemos disso pelos ataques deles."
+  },
+  {
+   "i": 163,
+   "n": 264,
+   "som": "Ara_62",
+   "en": "You will find it at the front of town. Seth will likely be there.",
+   "pt": "Você vai encontrar na entrada da cidade. Seth provavelmente está lá."
+  },
+  {
+   "i": 164,
+   "n": 265,
+   "som": "Ara_63",
+   "en": "No one knows for certain, but the packs seem to be\r\n coming from the northeast.",
+   "pt": "Ninguém sabe com certeza, mas os bandos parecem vir do nordeste."
+  },
+  {
+   "i": 165,
+   "n": 266,
+   "som": "Ara_64",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 166,
+   "n": 267,
+   "som": "Ara_65",
+   "en": "I can't really say I have heard of that.",
+   "pt": "Não posso dizer que já ouvi falar disso."
+  },
+  {
+   "i": 167,
+   "n": 268,
+   "som": "Ara_66",
+   "en": "Hm, no. No, I have not heard of that.",
+   "pt": "Hm, não. Não, nunca ouvi falar disso."
+  },
+  {
+   "i": 168,
+   "n": 269,
+   "som": "Ara_67",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 169,
+   "n": 270,
+   "som": "Ara_68",
+   "en": "Like I mentioned earlier . . .",
+   "pt": "Como mencionei antes..."
+  },
+  {
+   "i": 170,
+   "n": 271,
+   "som": "Ara_69",
+   "en": "Like I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 171,
+   "n": 272,
+   "som": "Ara_70",
+   "en": "As I had told you before . . .",
+   "pt": "Como eu já tinha dito..."
+  },
+  {
+   "i": 172,
+   "n": 273,
+   "som": "Ara_71",
+   "en": "I shall not repeat myself so often as to make myself\r\n sound stupid. Please listen next time.",
+   "pt": "Não vou me repetir tantas vezes a ponto de parecer tolo. Por favor, ouça da próxima vez."
+  },
+  {
+   "i": 173,
+   "n": 274,
+   "som": "Ara_72",
+   "en": "I will not stand here like a sputtering candle simply\r\n because you cannot listen.",
+   "pt": "Não vou ficar aqui parado, chiando como uma vela, só porque você não sabe ouvir."
+  },
+  {
+   "i": 174,
+   "n": 275,
+   "som": "Ara_73",
+   "en": "Go talk to Seth about that. He'll know more than I.",
+   "pt": "Converse com Seth sobre isso. Ele sabe mais do que eu."
+  },
+  {
+   "i": 175,
+   "n": 276,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 176,
+   "n": 277,
+   "som": "",
+   "en": "I will not waste my time on treacherous outsiders.",
+   "pt": "Não vou perder o meu tempo com forasteiros traiçoeiros."
+  },
+  {
+   "i": 177,
+   "n": 980,
+   "som": "Ara_64",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 178,
+   "n": 981,
+   "som": "Ara_65",
+   "en": "I can't really say I have heard of that.",
+   "pt": "Não posso dizer que já ouvi falar disso."
+  },
+  {
+   "i": 179,
+   "n": 982,
+   "som": "Ara_66",
+   "en": "Hm, no. No, I have not heard of that.",
+   "pt": "Hm, não. Não, nunca ouvi falar disso."
+  },
+  {
+   "i": 180,
+   "n": 1000,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 181,
+   "n": 1001,
+   "som": "",
+   "en": "Dharma",
+   "pt": "Dharma"
+  },
+  {
+   "i": 182,
+   "n": 1002,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 183,
+   "n": 1003,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 184,
+   "n": 1004,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 185,
+   "n": 1005,
+   "som": "",
+   "en": "Vipers",
+   "pt": "Vipers"
+  },
+  {
+   "i": 186,
+   "n": 1006,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 187,
+   "n": 1007,
+   "som": "",
+   "en": "Scorpions",
+   "pt": "Escorpiões Radioativos"
+  },
+  {
+   "i": 188,
+   "n": 1008,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 189,
+   "n": 1009,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 190,
+   "n": 1010,
+   "som": "",
+   "en": "Spear",
+   "pt": "Lança"
+  },
+  {
+   "i": 191,
+   "n": 1011,
+   "som": "",
+   "en": "Station",
+   "pt": "Posto"
+  },
+  {
+   "i": 192,
+   "n": 1012,
+   "som": "",
+   "en": "Lair",
+   "pt": "Covil"
+  },
+  {
+   "i": 193,
+   "n": 1013,
+   "som": "",
+   "en": "Scorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 194,
+   "n": 1014,
+   "som": "",
+   "en": "Tower",
+   "pt": "Torre"
+  },
+  {
+   "i": 195,
+   "n": 1015,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 196,
+   "n": 1100,
+   "som": "Ara_49",
+   "en": "I am he. I lead this humble town of Shady Sands.",
+   "pt": "Sou eu. Eu lidero esta humilde cidade de Shady Sands."
+  },
+  {
+   "i": 197,
+   "n": 1101,
+   "som": "Ara_49A",
+   "en": "Dharma was a great, religious man. You would do well to\r\n listen closely to his sayings.",
+   "pt": "Dharma foi um grande homem, e religioso. Faria bem em ouvir com atenção os ditos dele."
+  },
+  {
+   "i": 198,
+   "n": 1102,
+   "som": "Ara_50",
+   "en": "She is my daughter. It is she that makes this hard\r\n life worth living.",
+   "pt": "Ela é minha filha. É ela que faz esta vida dura valer a pena."
+  },
+  {
+   "i": 199,
+   "n": 1103,
+   "som": "Ara_51",
+   "en": "Hmm, yes, yes. Razlo is our doctor. If it ails you,\r\n he can heal it. I would wager he is just a little\r\n north of here at this moment.",
+   "pt": "Hmm, sim, sim. Razlo é o nosso médico. Se você está doente, ele cura. Aposto que ele está um pouco ao norte daqui agora."
+  },
+  {
+   "i": 200,
+   "n": 1104,
+   "som": "Ara_54",
+   "en": "Ummm, um, um. Very bad. There are two bands of raiders\r\n that we know of. They call themselves the Vipers and\r\n the Khans.",
+   "pt": "Hmm, hum, hum. Muito ruim. Há dois bandos de invasores que conhecemos. Eles se chamam Vipers e Khans."
+  },
+  {
+   "i": 201,
+   "n": 1105,
+   "som": "Ara_55",
+   "en": "Be very careful with such as these. Raiders who are\r\n fanatically  religious can be quite dangerous. No one\r\n here knows of their base.",
+   "pt": "Tenha muito cuidado com gente assim. Invasores fanaticamente religiosos podem ser muito perigosos. Ninguém aqui sabe onde fica a base deles."
+  },
+  {
+   "i": 202,
+   "n": 1106,
+   "som": "Ara_56",
+   "en": "Umm, yes, yes. The Khans are nastier then the Vipers,\r\n let me tell you. These barbarians attack from the\r\n southeast.",
+   "pt": "Hmm, sim, sim. Os Khans são mais cruéis que os Vipers, pode acreditar. Esses bárbaros atacam pelo sudeste."
+  },
+  {
+   "i": 203,
+   "n": 1107,
+   "som": "Ara_57",
+   "en": "Mean creatures, they are. Be careful of their tail.\r\n Their poison can be lethal if not looked after.",
+   "pt": "Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado."
+  },
+  {
+   "i": 204,
+   "n": 1108,
+   "som": "Ara_58",
+   "en": "Yes, yes. yes. It is a rumor of a monster created\r\n during the War.",
+   "pt": "Sim, sim, sim. É um boato sobre um monstro criado durante a Guerra."
+  },
+  {
+   "i": 205,
+   "n": 1109,
+   "som": "Ara_60",
+   "en": "Junktown is south of here. Their merchants occasionally\r\n come to trade, but not often.",
+   "pt": "Junktown fica ao sul daqui. Os mercadores de lá vêm trocar de vez em quando, mas não com frequência."
+  },
+  {
+   "i": 206,
+   "n": 1110,
+   "som": "Ara_61",
+   "en": "The Vipers and Khans both use spears. We know this from\r\n their attacks.",
+   "pt": "Os Vipers e os Khans usam lanças. Sabemos disso pelos ataques deles."
+  },
+  {
+   "i": 207,
+   "n": 1111,
+   "som": "Ara_62",
+   "en": "You will find it at the front of town. Seth will likely be there.",
+   "pt": "Você vai encontrar na entrada da cidade. Seth provavelmente está lá."
+  },
+  {
+   "i": 208,
+   "n": 1112,
+   "som": "Ara_63",
+   "en": "No one knows for certain, but the packs seem to be\r\n coming from the northeast.",
+   "pt": "Ninguém sabe com certeza, mas os bandos parecem vir do nordeste."
+  },
+  {
+   "i": 209,
+   "n": 1113,
+   "som": "Ara_57",
+   "en": "Mean creatures, they are. Be careful of their tail.\r\n Their poison can be lethal if not looked after.",
+   "pt": "Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado."
+  },
+  {
+   "i": 210,
+   "n": 1114,
+   "som": "Ara_62",
+   "en": "You will find it at the front of town. Seth will likely be there.",
+   "pt": "Você vai encontrar na entrada da cidade. Seth provavelmente está lá."
+  },
+  {
+   "i": 211,
+   "n": 1115,
+   "som": "Ara_52",
+   "en": "A fine young man, Seth. Captain of our guards. He\r\n is likely to be at the Guard House. ",
+   "pt": "Um bom rapaz, o Seth. Capitão da nossa guarda. Provavelmente está no Posto da Guarda."
+  }
+ ]
+}

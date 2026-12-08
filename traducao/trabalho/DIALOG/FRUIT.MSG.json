@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/FRUIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Although the fruit here appears abnormal, you recognize it\r\n and recall that it has healing properties.",
+   "pt": "Embora a fruta daqui pareça anormal, você a reconhece e lembra que tem propriedades curativas."
+  }
+ ]
+}

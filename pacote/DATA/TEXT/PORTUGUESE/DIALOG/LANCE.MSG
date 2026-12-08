@@ -1,0 +1,112 @@
+{100}{}{Você vê um viajante exausto.}
+{101}{}{Você vê Lance, um dos guardas das patrulhas de longo alcance de Shady Sands.}
+{102}{}{Fique onde está. Ouvimos falar de você em Shady Sands e não queremos nada com você.}
+{103}{}{A única parte de você que me interessa é o que você carrega. Tire tudo.}
+{104}{}{Sou uma pessoa de paz, pode acreditar.}
+{105}{}{Ei, não fui eu que salvei a Tandi e matei todos os seus Escorpiões Radioativos?}
+{106}{}{Não tenho rixa nenhuma com Shady Sands. Até gosto do lugar.}
+{107}{}{Herung?}
+{108}{}{Ouvi falar de você e não vou deixar você me matar.}
+{109}{}{Não tenho nada para dizer a você.}
+{110}{}{É? O que você quer desta vez?}
+{111}{}{Sabe onde posso achar um chip de água?}
+{112}{}{Algum sinal da Tandi?}
+{113}{}{Algum problema com invasores ultimamente?}
+{114}{}{Como vão as coisas em Shady Sands?}
+{115}{}{Hnng!}
+{116}{}{Olá, viajante. O que traz você aos Ermos? De onde você vem?}
+{117}{}{Eu poderia perguntar o mesmo a você.}
+{118}{}{Sinto muito, mas tenho a impressão de que essa é uma pergunta bem perigosa de responder.}
+{119}{}{Conhece algum lugar bom para arrumar suprimentos?}
+{120}{}{Venho de um Refúgio. O sortudo Refúgio 13!}
+{121}{}{Uáááh?}
+{122}{}{Olá, viajante. Eu recomendo que siga em frente, se sabe o que é bom para você.}
+# TRANSLATION NOTE
+# After line 123, the player-character's name is inserted by the code, and
+# then line 124 or line 131 is added.
+{123}{}{Olá, }
+{124}{}{. Achei que você estivesse do nosso lado quando resgatou a Tandi, mas agora ouço uns boatos bem feios sobre você. São verdade?}
+{125}{}{As pessoas dizem de tudo. Quem se importa?}
+{126}{}{Não sou seu amigo. E se você fizer um movimento errado, eu estripo você. Entendeu?}
+{127}{}{Que tipo de boatos?}
+{128}{}{É. São todos verdade. Agora tire tudo para eu levar o que você tem.}
+{129}{}{Talvez eu tenha feito umas coisas das quais me arrependo, mas você devia ter mais juízo do que acreditar nessas besteiras.}
+{130}{}{. Ainda bem que é você e não algum invasor! Como vai! Eu sou o Lance, um dos guardas de Shady Sands. Desculpe por termos tratado você tão mal quando chegou à cidade!}
+{131}{}{Oi, Lance, e aí?}
+{132}{}{Oi, Lance. Eu já fui uma boa pessoa, mas aí a vida me ferrou. Agora tire tudo e entregue as suas coisas.}
+{133}{}{Relaxe, Lance. O que você está fazendo aqui sozinho?}
+{134}{}{Tudo bem. Mas vou me lembrar disso.}
+{135}{}{Vá se ferrar.}
+{136}{}{Poupe-me das ameaças vazias. Eu mato pirralhos como você dormindo. Entregue os seus pertences e talvez eu deixe você viver.}
+{137}{}{Se você realmente acha que sou uma ameaça, vá em frente e me mate.}
+{138}{}{Vamos fazer um movimento errado. Sempre quis ver como são as minhas entranhas.}
+{139}{}{Isso foi antes, agora é agora. O que você fez por nós ultimamente? É melhor ir embora antes que eu perca a paciência.}
+{140}{}{A gente também gosta. Principalmente quando você não está nela. Agora some!}
+{141}{}{Cara, você deve ter passado tempo demais no Glow!}
+{142}{}{Não sei o que é um chip de água. Desculpe.}
+{143}{}{É um dispositivo eletrônico usado em sistemas de purificação de água.}
+{144}{}{Como está o problema dos Escorpiões Radioativos?}
+{145}{}{Os invasores a levaram. Faço parte de um dos grupos de busca. Acho que ela está no acampamento dos invasores ao sul de Shady Sands, mas os Khans fecharam o lugar como uma fortaleza.}
+{146}{}{Pode me levar a Shady Sands?}
+{147}{}{Pode me levar até os Khans?}
+{148}{}{Vamos ter que achar um jeito de trazê-la de volta.}
+{149}{}{Valeu pela informação. Boa sorte na busca.}
+{150}{}{Ãh, é, mas estamos lidando melhor com isso desde que os Khans levaram uma surra. Pelo que sei, temos você para agradecer por isso. Somos gratos.}
+{151}{}{Eu não me incomodaria de ver um pouco de gratidão.}
+{152}{}{Valeu. Posso fazer mais alguma coisa?}
+{153}{}{Me avise se eles incomodarem de novo.}
+{154}{}{Estamos indo bem.}
+{155}{}{Tem certeza disso?}
+{156}{}{Que ótimo.}
+{157}{}{Não faço a menor ideia. Idiota.}
+{158}{}{Certo, vou confiar em você. Eu sou de Shady Sands. É uma comunidade que não fica longe daqui.}
+{159}{}{Pode me levar até lá?}
+{160}{}{Como é a cidade?}
+{161}{}{Tem chips de água lá?}
+{162}{}{Parece um lugar agradável.}
+{163}{}{Bom, você guarda os seus segredos, eu guardo os meus. Tchau.}
+{164}{}{Talvez seja. Uma pena, porém.}
+{165}{}{Já estive em Junktown. Acho que fica a sudoeste daqui, mas já faz tantos dias que estou viajando que é difícil dizer.}
+{166}{}{Sei, claro. Todos os Refúgios foram destruídos, até onde sei. Conte outra.}
+{167}{}{Não era isso que eu estava perguntando... ah, esqueça!}
+{168}{}{Isso não é resposta. Dizem que você mata, rouba, saqueia túmulos e elimina quem aparecer no seu caminho. É verdade?}
+{169}{}{Bom, ainda não matei você, então é óbvio que alguém está mentindo.}
+{170}{}{Mais ou menos. Já tive a minha cota de bons tempos.}
+{171}{}{Fiz a minha cota de inimigos. Deixei vivos o bastante deles para me caluniarem.}
+{172}{}{Matei um bocado de gente, sim. Sempre tive um motivo.}
+{173}{}{Dizem que você mata, rouba, saqueia túmulos e elimina quem aparecer no seu caminho. É verdade?}
+{174}{}{Certo, eu faço isso. Mas se você continuar agindo como invasor, vai morrer como invasor.}
+{175}{}{Vou dar a você o benefício da dúvida, por enquanto. Mas uma pessoa só vale o quanto vale a sua reputação, e a sua precisa de uns reparos. Espero que você faça algo a respeito antes de nos encontrarmos de novo.}
+{176}{}{Só voltando para a cidade. Quer vir junto? Eu aceitaria a companhia.}
+{177}{}{Claro.}
+{178}{}{Hoje não.}
+{179}{}{Um pouco de busca por sucata. Achamos algumas bases abandonadas de invasores que ainda não foram saqueadas por completo; suspeito que andaram atacando uns aos outros. Sempre dá para usar mais munição e Narcos.}
+{180}{}{Vou me arrepender disso.}
+{181}{}{Saia da minha frente antes que eu recobre o juízo.}
+{182}{}{Ainda vemos alguns; devem estar migrando do deserto elevado ou do Glow. Mas está bem melhor agora do que no ano passado, graças a você.}
+{183}{}{Parece bom. Tchau.}
+{184}{}{Claro. Vamos lá.}
+{185}{}{Cara, eu devo estar louco. Mas vou levar você. Vamos lá.}
+{186}{}{Bom suicídio. E, para o que valer, boa sorte.}
+{187}{}{Estou indo. Cuide-se.}
+{188}{}{Bom, não tenho muito, mas o que é meu é seu.}
+{189}{}{Não que eu me lembre. Estou indo. Cuide-se.}
+{190}{}{Vamos, sim. Estou indo. Cuide-se.}
+{191}{}{Bom, tudo bem. Vamos lá.}
+{192}{}{Não vou levar um possível inimigo para casa. Se você chegar mesmo a Shady Sands, mantenha o nariz limpo.}
+{193}{}{Pequena. Vivemos de criar Brahmin. É uma região bem dura por aqui, e pasto é coisa bem preciosa.}
+{194}{}{Num fim de mundo de criadores de Brahmin? Isso só pode ser loucura! Provavelmente não há um equipamento eletrônico funcionando num raio de trezentos quilômetros.}
+{195}{}{Você tem razão. Acho que devemos ir com cautela e seguir cada um o seu caminho. Se eu fosse você, faria algo a respeito dessas histórias. A menos que você goste de ser odiado e desconfiado pelos outros.}
+{196}{}{Eu devia matar você agora mesmo. Se cruzar o meu caminho de novo, eu mato. Agora some.}
+{197}{}{Vamos.}
+{198}{}{Deixe-me adivinhar: alguém falou do meu ronco. Enfim. Cuide-se.}
+{199}{}{É. Bom, estou indo. Cuide-se.}
+{200}{}{Fique onde está. Não sei se você está mancomunado com aqueles mutantes, mas, se estiver, eu mato você.}
+{201}{}{Que mutantes?}
+{202}{}{Quem é você?}
+{203}{}{O que aconteceu com você?}
+{204}{}{Certo, tranquilo.}
+{205}{}{Ru-hum?}
+{206}{}{Os mutantes tomaram Shady Sands. A maioria de nós está morta. Acho que é só questão de tempo até pegarem o resto.}
+{207}{}{Não me importa o que você diz, nem o que pergunta. Estamos todos mortos! Todos nós! E eu achava que os invasores e os Escorpiões Radioativos eram ruins... não eram nada! Ha! Ha ha ha!}
+{208}{}{Cale a boca! Não estou a fim de conversar! Conversa não resolve nada! Conversa só me entedia até a morte...}

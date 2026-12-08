@@ -1,0 +1,500 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/NICOLE.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Nic_1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Saudações. Que bom que você pôde se juntar a nós! Esperamos que tenha achado a nossa humilde morada do seu agrado."
+  },
+  {
+   "som": "Nic_2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não é bem adoração: seguimos um conjunto de princípios. Queremos trazer a paz de volta aos Ermos. O mundo tende à destruição, então tentamos fazer a diferença."
+  },
+  {
+   "som": "Nic_4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tentamos lembrar às pessoas por que a Grande Guerra aconteceu, para começar. E ajudar a garantir que nunca aconteça de novo."
+  },
+  {
+   "som": "Nic_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca perdemos a esperança. E nunca vamos perder, mesmo que hoje a maioria viva pela arma. E nos preocupamos com a Prole da Catedral..."
+  },
+  {
+   "som": "Nic_6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles dizem querer a paz, como nós. Mas quem discorda deles simplesmente desaparece. O Deus Sombrio deles não é o que parece, acredite."
+  },
+  {
+   "som": "Nic_7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chame de instinto. Vimos Morpheus e os Nightkin e eles não parecem pacificadores para nós. Os hospitais e a mensagem de paz os tornam atraentes, mas sabemos que há maldade ali."
+  },
+  {
+   "som": "Nic_8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Talvez, mas foi isso que nos manteve vivos até agora."
+  },
+  {
+   "som": "Nic_8a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Somos unidos. Se não formos, perecemos. Agora perdoe-me se isso irrita você."
+  },
+  {
+   "som": "Nic_8b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Há mais alguma coisa que você precise saber?"
+  },
+  {
+   "som": "Nic_9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pergunte, e eu respondo se puder."
+  },
+  {
+   "som": "Nic_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não temos tempo para perguntas de gente como você. Meu assistente vai mostrar a saída."
+  },
+  {
+   "som": "Nic_11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Não gosto disso, mas vou relevar se você pedir desculpas."
+  },
+  {
+   "som": "Nic_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo. Não temos tempo para bancar a babá. Deixe-nos."
+  },
+  {
+   "som": "Nic_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desculpas aceitas. Lembre-se de que a hospitalidade aqui é um favor nosso. Agora, mais alguma coisa?"
+  },
+  {
+   "som": "Nic_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desejamos o melhor nas jornadas que virão. Sinta-se à vontade para usar a nossa base o quanto quiser."
+  },
+  {
+   "som": "Nic_15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sabemos que poderia ser melhor. Mas quando se está preparando para a guerra..."
+  },
+  {
+   "som": "Nic_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Prole da Catedral. Acreditamos em trazer a paz à terra, mas há coisas que simplesmente não se pode evitar."
+  },
+  {
+   "som": "Nic_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desde que a Prole apareceu, todo mundo que não acredita na visão deles desaparece. Dizem que estão aqui pela paz, mas sabemos que não é assim."
+  },
+  {
+   "som": "Nic_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo o que podemos fazer é nos preparar. Mas chegará a hora em que teremos de lutar contra essa Prole e o Deus Sombrio deles."
+  },
+  {
+   "som": "Nic_19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo! Qualquer informação nos serve. Agora, há mais alguma coisa que queira perguntar?"
+  },
+  {
+   "som": "Nic_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acreditamos na paz, mas defenderemos esta terra se for preciso. Se isso significar que os Seguidores vão à guerra, que seja."
+  },
+  {
+   "som": "Nic_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nem tanto. Viemos ensinar a paz, mas nos defenderemos, se necessário. Isso inclui as nossas crenças."
+  },
+  {
+   "som": "Nic_21b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não entenderia."
+  },
+  {
+   "som": "Nic_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Apareceram mais ou menos na mesma época que nós, mas ninguém sabe como surgiram. Ouvimos boatos de que o líder deles, Morpheus, fazia parte dos Rippers antes de ser \"iluminado\" pelo Deus Sombrio."
+  },
+  {
+   "som": "Nic_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Essa é uma descrição muito caridosa. Agora, mais alguma coisa?"
+  },
+  {
+   "som": "Nic_24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tome muito cuidado. É claro que adoraríamos saber o que está acontecendo por lá."
+  },
+  {
+   "som": "Nic_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fundamos este grupo depois de ver que o derramamento de sangue ainda dominava a terra. Parecia não haver mais esperança. O ser humano não vive sem esperança."
+  },
+  {
+   "som": "Nic_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tentamos. Fazemos o nosso melhor. A maioria das pessoas não quer ouvir, mas algumas querem."
+  },
+  {
+   "som": "Nic_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que contar toda a história dos Seguidores seria entediante. Há vários livros aqui com essas informações."
+  },
+  {
+   "som": "Nic_28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vários dos nossos espiões viram Nightkin entrando e saindo da sala dos fundos do templo da Prole. Há algo importante lá atrás."
+  },
+  {
+   "som": "Nic_29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você gostaria de saber?"
+  },
+  {
+   "som": "Nic_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem ao sul, perto do Great Glow. Eram tempos difíceis, mas conseguimos sobreviver. Foi ali que percebemos que a Grande Guerra jamais deve se repetir."
+  },
+  {
+   "som": "Nic_31",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: suspiro",
+   "texto": "Depois que meus pais foram mortos por bandidos, chegou a hora de o massacre acabar. Nosso objetivo é deixar esta terra como era antes da guerra."
+  },
+  {
+   "som": "Nic_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca descobrimos, embora tenhamos ouvido que um grupo vive no norte, em uma velha cidade em ruínas. Deixamos isso de lado."
+  },
+  {
+   "som": "Nic_33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Estamos aqui para fazer a paz, não para matar por ódio."
+  },
+  {
+   "som": "Nic_34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não me surpreende. Os Seguidores estão aqui para botar juízo em gente como você."
+  },
+  {
+   "som": "Nic_35",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "As diferenças ainda não estão ao seu alcance. Tudo bem. Então por que não pensa a respeito e volta para conversar?"
+  },
+  {
+   "som": "Nic_36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não restam muitos no sul. A radiação contaminou quase tudo. A maioria dos que sobraram nos seguiu para formar a organização."
+  },
+  {
+   "som": "Nic_37",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "Vivíamos nos arredores do Great Glow. A doença começou a se espalhar, então reunimos todo mundo e seguimos para o norte. Foi quando meus pais foram mortos."
+  },
+  {
+   "som": "Nic_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Obrigada, eu agradeço. Agora, há mais alguma coisa que você precisava me perguntar?"
+  },
+  {
+   "som": "Nic_41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, o boato é que havia algo tão importante ali que a área foi saturada de bombas para garantir que tudo fosse varrido."
+  },
+  {
+   "som": "Nic_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, o Boneyard é bem desolado, como você pode ver. Adytum fica a oeste. A Prole da Catedral fica ao norte. Eu não aconselharia ir muito ao sul, para dentro da cidade, os Rippers e os Blades a transformaram em um campo de batalha."
+  },
+  {
+   "som": "Nic_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sobre o quê?"
+  },
+  {
+   "som": "Nic_44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Finalmente! O que você descobriu?"
+  },
+  {
+   "som": "Nic_45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Espere aí... o Deus Sombrio? Você não vai me dizer que ele existe."
+  },
+  {
+   "som": "Nic_46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que os Nightkin têm a ver com isso?"
+  },
+  {
+   "som": "Nic_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que eles planejam fazer?"
+  },
+  {
+   "som": "Nic_49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que devemos fazer?"
+  },
+  {
+   "som": "Nic_50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não podemos deixar essa oportunidade passar. Faça o reconhecimento da Catedral. Nós nos encontramos lá e ajudamos você a invadir o lugar."
+  },
+  {
+   "som": "Nic_52a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não, mas conheço alguém que sabe. Vá até a Catedral e procure uma mulher chamada Laura. Diga a ela \"Red Rider\". Vamos criar uma distração, se pudermos."
+  },
+  {
+   "som": "Nic_53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A sorte não tem nada a ver com isso. Eu tenho fé em você."
+  },
+  {
+   "som": "Nic_56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O nosso destino está diante de nós. Esperemos que sejamos dignos."
+  },
+  {
+   "som": "Nic_57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê? Este é o nosso destino. Os Seguidores combaterão esse mal para que a cura da terra possa finalmente começar."
+  },
+  {
+   "som": "Nic_58",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Risada",
+   "texto": "Você não nos controla. Vamos atacar, com ou sem a sua bênção!"
+  },
+  {
+   "som": "Nic_59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Conversar com ele?! Perdeu o juízo?"
+  },
+  {
+   "som": "Nic_60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, sim, mas..."
+  },
+  {
+   "som": "Nic_61a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É óbvio que você já se decidiu. Isto pode ajudar. Vá até a Catedral e procure uma mulher chamada Laura. Diga a frase \"Red Rider\". E por favor... volte são e salvo."
+  },
+  {
+   "som": "Nic_63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você tem um senso de humor estranho. Por que não volta quando tiver algo sério a dizer?"
+  },
+  {
+   "som": "Nic_65a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então você trabalha por dinheiro. Tudo bem, dou a você cem Tampas."
+  },
+  {
+   "som": "Nic_66b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Agora, o que você tem para mim?"
+  },
+  {
+   "som": "Nic_67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Boa sorte. Agora precisamos examinar as nossas opções."
+  },
+  {
+   "som": "Nic_68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que nobre, que impressionante. E nós achávamos que você era diferente. Agora pegue o seu dinheiro e vá embora."
+  },
+  {
+   "som": "Nic_69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá. Em que posso ajudar agora?"
+  },
+  {
+   "som": "Nic_70",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer agora?"
+  },
+  {
+   "som": "Nic_70a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Apenas vá embora."
+  },
+  {
+   "som": "Nic_71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desculpas aceitas. Em que posso ajudar?"
+  },
+  {
+   "som": "Nic_72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por favor, estamos ocupados. Você não tem o que fazer?"
+  },
+  {
+   "som": "Nic_74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você está fazendo? Largue isso!"
+  },
+  {
+   "som": "Nic_75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare!"
+  },
+  {
+   "som": "Nic_76",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare com isso!"
+  },
+  {
+   "som": "Nic_77",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Saia daqui!"
+  },
+  {
+   "som": "Nic_78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, se você diz. Agora vá, porque temos trabalho a fazer."
+  },
+  {
+   "som": "Nic_79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com Jake. Ele sabe mais sobre isso."
+  },
+  {
+   "som": "Nic_80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Nic_81",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como mencionei antes..."
+  },
+  {
+   "som": "Nic_82",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu disse..."
+  },
+  {
+   "som": "Nic_83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, como eu disse..."
+  },
+  {
+   "som": "Nic_84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oi! Você é idiota?"
+  },
+  {
+   "som": "Nic_85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Já falei isso várias vezes. Talvez você devesse trabalhar a memória."
+  },
+  {
+   "som": "Nic_86",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Morpheus é o líder da Prole da Catedral. Ele é mau, e esse fato precisa ser exposto."
+  },
+  {
+   "som": "Nic_87",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não há muito a dizer."
+  },
+  {
+   "som": "Nic_87a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Laura é uma das nossas informantes dentro da Catedral. É extremamente leal à nossa causa."
+  },
+  {
+   "som": "Nic_87b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Jake é o segundo em comando."
+  },
+  {
+   "som": "Nic_88",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aqui dentro você encontra textos históricos e filosóficos... quase tudo. Fique à vontade para olhar."
+  },
+  {
+   "som": "Nic_89",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Prole da Catedral o adora. Dizem que ele só quer curar a humanidade, mas isso é mentira."
+  },
+  {
+   "som": "Nic_90",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ouvi muito pouco sobre ele."
+  },
+  {
+   "som": "Nic_91",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São os servos pessoais de Morpheus. São criaturas enormes e brutas. Argh!"
+  },
+  {
+   "som": "Nic_92",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você provavelmente já viu os hospitais deles por aí. Pregam a paz, mas há algo errado com eles. Precisamos descobrir o quê."
+  },
+  {
+   "som": "Nic_93",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É um pequeno povoado. Fica a oeste, no Boneyard."
+  },
+  {
+   "som": "Nic_94",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte."
+  },
+  {
+   "som": "Nic_95",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles estão em guerra com os Blades ao sul. Os Rippers são a gangue mais impiedosa do Boneyard. Quando mandamos gente para convertê-los, tudo o que recebemos de volta foram as cabeças."
+  },
+  {
+   "som": "Nic_96",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Blades lutam contra os Rippers ao sul. São os mais afáveis das duas gangues, embora isso não queira dizer muito. Convertemos alguns deles."
+  },
+  {
+   "som": "Nic_97",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nossa história está na última estante, na prateleira de cima."
+  },
+  {
+   "som": "Nic_98",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo foi queimado, tudo foi destruído. Tentamos ensinar a paz às pessoas, para que isso nunca mais aconteça."
+  },
+  {
+   "som": "Nic_99",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É a cidade comercial ao norte. Estamos tentando montar uma banca por lá."
+  },
+  {
+   "som": "Nic_100",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles..."
+  },
+  {
+   "som": "Nic_101",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sabemos nada sobre isso."
+  },
+  {
+   "som": "Nic_102",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca ouvimos falar disso."
+  },
+  {
+   "som": "Nic_103",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sabemos do que você está falando."
+  }
+ ]
+}

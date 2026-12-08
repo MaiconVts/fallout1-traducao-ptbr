@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/BVENT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is where the main entrance to the Vault should be.",
+   "pt": "É aqui que deveria ficar a entrada principal do Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The collapse looks natural. You cannot find any\r\n evidence of foul play or explosives.",
+   "pt": "O desabamento parece natural. Você não encontra nenhum indício de crime nem de explosivos."
+  }
+ ]
+}

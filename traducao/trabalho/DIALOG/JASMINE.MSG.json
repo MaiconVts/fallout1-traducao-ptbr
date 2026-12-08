@@ -1,0 +1,236 @@
+{
+ "arquivo": "DIALOG/JASMINE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jasmine.",
+   "pt": "Você vê Jasmine."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Excuse me, sir, this person is a member of one of the merchant guilds.",
+   "pt": "Com licença, senhor, esta pessoa é membro de uma das guildas de comerciantes."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Let me get this straight; you're shooting my boss and my friends, and you want to talk? Get bent!",
+   "pt": "Deixa eu ver se entendi: você atira no meu chefe e nos meus amigos e ainda quer conversar? Vá se catar!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The door's over there. Don't let it hit you on the way out.",
+   "pt": "A porta é ali. Não deixe ela bater em você na saída."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi. Welcome to the Circle of Thieves. Play your cards right and you're in.",
+   "pt": "Oi. Boas-vindas ao Círculo dos Ladrões. Jogue bem as suas cartas e você entra."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Welcome to the Circle of Thieves. I'm Jasmine. I'm here to help make your infiltration of the \r\nDaren Hightower estate as painless as possible. Hightower's estate is located in the Heights. It has a \r\nminimum of two guards on duty at all times. The necklace is probably in a strongbox, which often have \r\nsome minor traps, so be careful. Here are some lockpicks and a couple of flares to make your job a little \r\neasier.. And a bottle of Nuka-Cola.  Try not to kill Mr. Hightower.  He's one of our \"favorite\" people. You \r\ngot all that?",
+   "pt": "Bem-vindo ao Círculo dos Ladrões. Eu sou a Jasmine. Estou aqui para tornar a sua infiltração na propriedade de Daren Hightower o mais indolor possível. A propriedade fica em Heights e tem no mínimo dois guardas de plantão o tempo todo. O colar provavelmente está num cofre, e eles costumam ter umas armadilhas simples, então cuidado. Aqui estão umas gazuas e duas cápsulas sinalizadoras para facilitar o seu trabalho... E uma garrafa de Nuka-Cola. Tente não matar o Sr. Hightower. Ele é uma das nossas pessoas \"favoritas\". Entendeu tudo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What do you mean by \"favorite.\"",
+   "pt": "O que você quer dizer com \"favoritas\"?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Lockpicks and Flares? That's all.",
+   "pt": "Gazuas e cápsulas sinalizadoras? Só isso?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nuka Cola?",
+   "pt": "Nuka-Cola?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Don't kill him? No promises, woman.",
+   "pt": "Não matar? Sem promessas, mulher."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This job sucks. Find someone else.",
+   "pt": "Esse trabalho é uma droga. Procure outra pessoa."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "No problem. I'm outta here.",
+   "pt": "Sem problema. Estou fora."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Runk!",
+   "pt": "Runk!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Excuse me, sir, but shouldn't you be working on your assignment?",
+   "pt": "Com licença, senhor, mas não devia estar cuidando da sua missão?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Excuse me, miss, but shouldn't you be working on your assignment?",
+   "pt": "Com licença, senhorita, mas não devia estar cuidando da sua missão?"
+  },
+  {
+   "i": 15,
+   "n": 117,
+   "som": "",
+   "en": "Hi again. If you've got the necklace, you'll have to give it to Mr. Loxley before you get your reward.",
+   "pt": "Oi de novo. Se está com o colar, tem que entregá-lo ao Sr. Loxley antes de receber a recompensa."
+  },
+  {
+   "i": 16,
+   "n": 118,
+   "som": "",
+   "en": "Well done, lad.  Here's your reward.  [Jasmine gives you 3000 bucks]",
+   "pt": "Muito bem, rapaz. Aqui está a sua recompensa. [Jasmine entrega 3000 pratas]"
+  },
+  {
+   "i": 17,
+   "n": 119,
+   "som": "",
+   "en": "Well done, miss.  Here's your reward.  [Jasmine gives you 3000 bucks]",
+   "pt": "Muito bem, moça. Aqui está a sua recompensa. [Jasmine entrega 3000 pratas]"
+  },
+  {
+   "i": 18,
+   "n": 121,
+   "som": "",
+   "en": "By the way, here's a little something extra to help you out in your future felonious forays.",
+   "pt": "Aliás, aqui vai um agrado extra para ajudar nas suas futuras incursões criminosas."
+  },
+  {
+   "i": 19,
+   "n": 122,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 20,
+   "n": 123,
+   "som": "",
+   "en": "Well, he's been our benefactor on many occasions. If you kill him, someone smarter may take his place. \r\nWe wouldn't like that.",
+   "pt": "Bom, ele já foi nosso benfeitor em muitas ocasiões. Se você o matar, alguém mais esperto pode tomar o lugar dele. A gente não ia gostar disso."
+  },
+  {
+   "i": 21,
+   "n": 124,
+   "som": "",
+   "en": "Pfah! A real thief lives on her wits. We're being generous with you. Now scat!",
+   "pt": "Pfff! Ladrão de verdade vive da própria esperteza. Estamos sendo generosos com você. Agora xô!"
+  },
+  {
+   "i": 22,
+   "n": 125,
+   "som": "",
+   "en": "They're our corporate sponsor. Loxley got thirsty, and they \"donated\" several dozen bottles to us. Real\r\n nice of them to help us out.",
+   "pt": "Eles são o nosso patrocinador corporativo. O Loxley ficou com sede, e eles \"doaram\" algumas dúzias de garrafas para nós. Foi muito gentil da parte deles nos ajudar."
+  },
+  {
+   "i": 23,
+   "n": 126,
+   "som": "",
+   "en": "Hmm, don't think I like the attitude. Oh well, nobody's perfect.",
+   "pt": "Hum, não gostei dessa atitude. Enfim, ninguém é perfeito."
+  },
+  {
+   "i": 24,
+   "n": 127,
+   "som": "",
+   "en": "Fine. I think I can speak for Mr. Loxley when I say that I hope we never cross paths again. Get out of\r\n here.",
+   "pt": "Tudo bem. Acho que posso falar pelo Sr. Loxley quando digo que espero que nossos caminhos nunca mais se cruzem. Saia daqui."
+  },
+  {
+   "i": 25,
+   "n": 128,
+   "som": "",
+   "en": "Good luck. Diamonds are my second favorite thing in the world!",
+   "pt": "Boa sorte. Diamantes são a minha segunda coisa favorita no mundo!"
+  },
+  {
+   "i": 26,
+   "n": 129,
+   "som": "",
+   "en": "Right. Runk. Sure.",
+   "pt": "Certo. Runk. Claro."
+  },
+  {
+   "i": 27,
+   "n": 130,
+   "som": "",
+   "en": "We warned you, but you didn't listen. Too bad about that hearing problem.",
+   "pt": "Nós avisamos, mas você não ouviu. Que pena esse problema de audição."
+  },
+  {
+   "i": 28,
+   "n": 131,
+   "som": "",
+   "en": "I think you just failed the test! Don't come back.",
+   "pt": "Acho que você acabou de ser reprovado no teste! Não volte."
+  },
+  {
+   "i": 29,
+   "n": 132,
+   "som": "",
+   "en": "Excuse me, sir, this person is a member of one of the merchant guilds.",
+   "pt": "Com licença, senhor, esta pessoa é membro de uma das guildas de comerciantes."
+  },
+  {
+   "i": 30,
+   "n": 133,
+   "som": "",
+   "en": "We warned you, but you didn't listen. Too bad about that hearing problem.",
+   "pt": "Nós avisamos, mas você não ouviu. Que pena esse problema de audição."
+  },
+  {
+   "i": 31,
+   "n": 134,
+   "som": "",
+   "en": "Pfah! A real thief lives on her wits. We're being generous with you miss. Now scat!",
+   "pt": "Pfff! Ladra de verdade vive da própria esperteza. Estamos sendo generosos com você, moça. Agora xô!"
+  },
+  {
+   "i": 32,
+   "n": 135,
+   "som": "",
+   "en": "[Jasmine hands you a set of Electronic Lockpicks]",
+   "pt": "[Jasmine entrega um conjunto de Gazuas Eletrônicas]"
+  }
+ ]
+}

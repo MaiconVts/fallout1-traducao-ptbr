@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/INVADER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an invading super mutant.",
+   "pt": "Você vê um supermutante invasor."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Come here Human!",
+   "pt": "Vir aqui, Humano!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Stop!",
+   "pt": "Parar!"
+  }
+ ]
+}

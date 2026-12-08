@@ -1,0 +1,306 @@
+{
+ "arquivo": "DIALOG/MISSBRO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a battered man.",
+   "pt": "Você vê um homem espancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Thank you stranger! I don't know how many weeks, perhaps months, those thugs have\r\n had me here. I'm very grateful for your help, and I'm sure the Brotherhood of Steel is also.",
+   "pt": "Obrigado, viajante! Não sei quantas semanas, talvez meses, aqueles bandidos me mantiveram aqui. Sou muito grato pela sua ajuda, e tenho certeza de que a Irmandade do Aço também é."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Brotherhood of Steel?",
+   "pt": "Irmandade do Aço?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Well, I'm glad that I could help.",
+   "pt": "Bom, fico feliz por ter ajudado."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Are you going to be okay?",
+   "pt": "Você vai ficar bem?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm from the Brotherhood. I've been looking for you.",
+   "pt": "Sou da Irmandade. Estive procurando você."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You're welcome. Bye.",
+   "pt": "De nada. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You haven't heard of us? I'm really surprised. You must not leave the Hub very often. You\r\n should get out more. We're northwest of here, on the west side of the mountain range.",
+   "pt": "Você nunca ouviu falar de nós? Estou realmente surpreso. Você deve sair pouco do Hub. Devia sair mais. Ficamos a noroeste daqui, no lado oeste da cadeia de montanhas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I really appreciate you helping me, but why are you trying to lie to me? Do you not think\r\n I know every member of our order?",
+   "pt": "Agradeço muito a sua ajuda, mas por que você está tentando mentir para mim? Acha que eu não conheço todos os membros da nossa ordem?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Talus sent me.",
+   "pt": "O Talus me enviou."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, you don't know me, because I just joined.",
+   "pt": "Bom, você não me conhece porque eu acabei de entrar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You obviously don't know what you're talking about.",
+   "pt": "É óbvio que você não sabe do que está falando."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks again! If you stop by the Brotherhood, I'd appreciate it if you could let Talus know I'm\r\n okay. I'm sure he's worried. Bye, and take care.",
+   "pt": "Obrigado de novo! Se passar pela Irmandade, eu agradeceria se avisasse ao Talus que estou bem. Tenho certeza de que ele está preocupado. Tchau, e se cuide."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Oh, I'll be fine now, thanks. I have some friends here that I can stay with while I regain my\r\n strength. I'll try to send word to the Brotherhood to let them know that I am safe now, thanks to you. Bye",
+   "pt": "Ah, agora vou ficar bem, obrigado. Tenho uns amigos aqui com quem posso ficar enquanto recupero as forças. Vou tentar mandar um recado à Irmandade para avisar que estou a salvo, graças a você. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "How… Oh, I'm sorry. You must have passed that \"test\" the Elders made up. I completely forgot\r\n about that. Well, my thanks goes even deeper. I'm glad you never gave up. My life could have been in jeopardy at any moment. It must have taken you a while to hunt me down. This city is huge. The obstacles you must have overcome.",
+   "pt": "Como... Ah, desculpe. Você deve ter passado naquele \"teste\" que os Anciões inventaram. Eu tinha me esquecido completamente disso. Bom, então o meu agradecimento é ainda maior. Fico feliz que você nunca tenha desistido. A minha vida podia ter corrido perigo a qualquer momento. Deve ter levado um tempo para me encontrar. Esta cidade é enorme. Os obstáculos que você deve ter superado."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Well, you know… I'm just that good.",
+   "pt": "Bom, sabe como é... sou fera nisso."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Actually, it was quite easy. Talus knew where you went.",
+   "pt": "Na verdade, foi bem fácil. O Talus sabia para onde você tinha ido."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Just lucky I guess.",
+   "pt": "Só tive sorte, eu acho."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Well, you're welcome. I'm just glad I found you.",
+   "pt": "Bom, de nada. Fico feliz por ter encontrado você."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh… Well, I'm still very grateful.",
+   "pt": "Ah... Bom, mesmo assim sou muito grato."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I guess so. that was some fine handy work you did.",
+   "pt": "Acho que sim. Foi um belo trabalho o que você fez."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, I'm glad I could help.",
+   "pt": "Bom, fico feliz por ter ajudado."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Are you going to be okay?",
+   "pt": "Você vai ficar bem?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, thanks again. I am going to stay with some friend of mine until I regain my strength. By the\r\n way, I'd watch it around here. I heard my hosts talking about some Thieves' Circle. I guess we're close to\r\n their territory or something. I think that might be why they were talking about moving to a different\r\n location. Bye.",
+   "pt": "Bom, obrigado de novo. Vou ficar com um amigo meu até recuperar as forças. A propósito, tome cuidado por aqui. Ouvi os meus anfitriões falando de um tal Círculo dos Ladrões. Acho que estamos perto do território deles, ou algo assim. Talvez seja por isso que estavam falando em se mudar para outro lugar. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Well, I'm glad your luck held out. I've heard some bad things about Old Town. The skags are creepy, I\r\n think it's something else.",
+   "pt": "Bom, fico feliz que a sua sorte tenha durado. Ouvi coisas ruins sobre Old Town. Os skags são assustadores, mas acho que é outra coisa."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Whatever you say. I'm just grateful to be free again. I don't take well to torture.",
+   "pt": "Como quiser. Só estou grato por estar livre de novo. Não lido bem com tortura."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "No, really, Talus sent me.",
+   "pt": "Não, sério, o Talus me enviou."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Well, I'm glad i could help.",
+   "pt": "Bom, fico feliz por ter ajudado."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Are you going to be okay?",
+   "pt": "Você vai ficar bem?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Maybe not. I've been having trouble remembering things. I think it was something they fed me.",
+   "pt": "Talvez não. Tenho tido dificuldade para me lembrar das coisas. Acho que foi alguma coisa que me deram para comer."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "No, really, Talus sent me.",
+   "pt": "Não, sério, o Talus me enviou."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, I'm glad I could help.",
+   "pt": "Bom, fico feliz por ter ajudado."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Are you going to be okay?",
+   "pt": "Você vai ficar bem?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'm leaving soon. Just gathering my strength.",
+   "pt": "Vou embora logo. Só estou recuperando as forças."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Obrigado de novo."
+  },
+  {
+   "i": 37,
+   "n": 1000,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 38,
+   "n": 1001,
+   "som": "",
+   "en": "Steel",
+   "pt": "Aço"
+  },
+  {
+   "i": 39,
+   "n": 1002,
+   "som": "",
+   "en": "Talus",
+   "pt": "Talus"
+  },
+  {
+   "i": 40,
+   "n": 1100,
+   "som": "",
+   "en": "The only salvation this tortured planet and its people have.  Without them, humanity is sure to perish.",
+   "pt": "A única salvação que este planeta torturado e o seu povo têm. Sem eles, a humanidade com certeza vai perecer."
+  },
+  {
+   "i": 41,
+   "n": 1101,
+   "som": "",
+   "en": "The only salvation this tortured planet and its people have.  Without them, humanity is sure to perish.",
+   "pt": "A única salvação que este planeta torturado e o seu povo têm. Sem eles, a humanidade com certeza vai perecer."
+  },
+  {
+   "i": 42,
+   "n": 1102,
+   "som": "",
+   "en": "He is my mentor and a great man.  I look forward to seeing him once again.",
+   "pt": "Ele é o meu mentor e um grande homem. Mal posso esperar para vê-lo mais uma vez."
+  }
+ ]
+}

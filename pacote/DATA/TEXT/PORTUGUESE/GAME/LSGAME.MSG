@@ -1,0 +1,57 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used in LOADSAVE.C
+#
+# (These MUST match "text message" enumeration on the top of LOADSAVE.C)
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+
+# System
+{100}{}{CARREGAR JOGO}              # Titles
+{101}{}{ESCOLHA UM SLOT DE CARGA RÁPIDA}
+{102}{}{SALVAR JOGO}
+{103}{}{ESCOLHA UM SLOT DE SALVAMENTO RÁPIDO}
+{104}{}{PRONTO}
+{105}{}{CANCELAR}
+{106}{}{Erro ao carregar a lista de jogos salvos!} # Line 1
+{107}{}{Pasta dos jogos salvos:}    # Line 2
+{108}{}{Não existe ou está corrompida.} # Line 3
+{109}{}{SALVAR JOGO}
+{110}{}{CARREGAR JOGO}
+{111}{}{- VAZIO -}
+{112}{}{- SAVE CORROMPIDO -}
+{113}{}{- VERSÃO ANTIGA -}
+{114}{}{Vazio.}
+{115}{}{Erro!}
+{116}{}{Versão antiga.}
+{117}{}{JAN}                            # Months
+{118}{}{FEV}
+{119}{}{MAR}
+{120}{}{ABR}
+{121}{}{MAI}
+{122}{}{JUN}
+{123}{}{JUL}
+{124}{}{AGO}
+{125}{}{SET}
+{126}{}{OUT}
+{127}{}{NOV}
+{128}{}{DEZ}
+{129}{}{Nível}
+{130}{}{DESCRIÇÃO}
+{131}{}{Já existe um jogo salvo aqui. Sobrescrever?}
+{132}{}{Erro ao salvar o jogo!}             # Line 1
+{133}{}{Falha ao salvar o jogo.}           # Line 2
+{134}{}{Erro ao carregar o jogo!}            # Line 1
+{135}{}{Falha ao carregar o jogo.}           # Line 2
+{136}{}{O jogo salvo é de uma versão mais antiga.}
+{137}{}{Mapa}
+
+{140}{}{Jogo salvo.}
+{141}{}{Jogo carregado.}
+#
+# Demo versions only
+#
+{200}{}{Desculpe, não é possível salvar nem carregar} # 1
+{201}{}{na versão demo.}         # 2
+

@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FRYSTUB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Deputy Fry.",
+   "pt": "Você vê o Agente Fry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The sheriff is in charge of this operation.  Talk to him instead.",
+   "pt": "O xerife é quem está no comando desta operação. Fale com ele."
+  }
+ ]
+}

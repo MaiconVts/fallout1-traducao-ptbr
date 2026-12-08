@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/UNDRBED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see something in the darkness under the bed.",
+   "pt": "Você vê algo na escuridão sob a cama."
+  }
+ ]
+}

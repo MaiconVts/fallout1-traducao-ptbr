@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/LOCKER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The locker is locked.",
+   "pt": "O armário está trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You broke your lockpicks.",
+   "pt": "Você quebrou as suas gazuas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You unlock the locker.",
+   "pt": "Você destranca o armário."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to unlock the locker.",
+   "pt": "Você não consegue destrancar o armário."
+  }
+ ]
+}

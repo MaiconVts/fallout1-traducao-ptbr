@@ -1,0 +1,113 @@
+# These are people who are running caravans. either gender, but majority Male
+# Tone of voice similar to truck drivers of California-- rough and partially
+# harsh.
+
+{100}{}{Você vê um motorista de caravana.}
+{101}{}{Hoje vai ser um dia longo!}
+{102}{}{Eu realmente não quero trabalhar hoje.}
+{103}{}{Espero que não sejamos atacados... ou coisa pior.}
+# attacked by raiders
+
+{104}{}{Desculpe, não precisamos de mais guardas... acho.}
+{105}{}{Desculpe, já estamos com a equipe completa.}
+# we have enough people for this trip
+
+{106}{}{Se quer trabalho, procure no Merchant Market.}
+# Merchant Market is a section of town in which people gather.
+
+{107}{}{Espero que a gente venda tudo.}
+{108}{}{Mal posso esperar para terminar.}
+# finish this job.
+
+{109}{}{Vamos pegar a estrada.}
+{110}{}{Estou pronto para sair no braço com quem precisar.}
+# i'm ready for some brawling
+
+{111}{}{Estamos indo embora daqui!}
+{112}{}{Nossa, como fez calor hoje.}
+{113}{}{Nossa, que sede.}
+# i am very thirsty
+
+{114}{}{Que dia é hoje?}
+{115}{}{Assim que eu terminar, vou direto para o Falcon!}
+# Falcon is short for Maltese Falcon--Drinking and gambling hall
+
+{116}{}{Desculpe, acabamos de voltar de uma rota.}
+{117}{}{Se quer trabalho, procure no Merchant Market.}
+# Merchant Market is a section of town in which people gather.
+
+{118}{}{Hoje é dia de pagamento!}
+{119}{}{Vou direto para o Bob's!}
+# Bob's is short for Bob's Iguana Bits -- eating establishment
+{120}{}{Hoje eu preciso pagar o empréstimo!}
+{121}{}{Estou tão cansado.}
+{122}{}{Que viagem longa!}
+
+{123}{}{Acho que está na hora de encerrar por hoje.}
+{124}{}{Até amanhã, pessoal.}
+{125}{}{Nossa, que noite foi aquela.}
+{126}{}{Estou ficando velho...}
+
+{200}{}{Você vê Mat.}
+{201}{}{Vejo vocês amanhã. Não deixem os percevejos morderem...}
+{202}{}{Nossa, que sonho esquisito.}
+
+{203}{}{Sim? Em que posso servir?}
+{204}{}{Hã?}
+{205}{}{Que lugar é este?}
+{206}{}{Poderia me dizer onde posso achar um chip de água?}
+{207}{}{O que todas essas carroças estão fazendo aqui?}
+{208}{}{Ah. Desculpe, achei que você fosse outra pessoa. Tchau.}
+{209}{}{É. Você pode morrer.}
+
+{210}{}{Tempo demais nos Ermos, né? Que pena.}
+{211}{}{Este é o Hub. É um centro de comércio dos Ermos. É a maior cidade que eu conheço, dá pra achar quase tudo que se quer aqui. E se está procurando trabalho, este é o lugar. Parece que quase todo mundo aqui quer contratar você para alguma coisa, seja legal ou não.}
+
+{212}{}{Poderia me dizer onde posso achar um chip de água?}
+{213}{}{O que todas essas carroças estão fazendo aqui?}
+{214}{}{Comércio? O que vocês comerciam?}
+{215}{}{Aonde eu iria para arrumar emprego?}
+{216}{}{Tchau.}
+
+{217}{}{Um chip de água? Nossa. Essa você me pegou. Nunca ouvi falar disso. Talvez você deva procurar na Loja Geral, em Downtown. Eles podem ajudar.}
+{218}{}{O que todas essas carroças estão fazendo aqui?}
+{219}{}{Valeu. Tchau.}
+
+{220}{}{Estas são as caravanas. Levamos mercadorias para quase todos os cantos dos Ermos. Junktown, a Irmandade, Shady Sands e muitos outros lugares. Necropolis e o Glow são as únicas áreas que evitamos. Eu estou no comando deste grupo e vamos partir em breve. O grupo do outro lado da rua acabou de chegar.}
+{221}{}{Parece a mesma caravana que vi antes?}
+{222}{}{O que vocês comerciam?}
+{223}{}{Que lugar é este?}
+{224}{}{Aonde eu iria para arrumar emprego?}
+{225}{}{Valeu. Tchau.}
+
+{226}{}{Hum... Muita coisa. Coisas gerais de que as pessoas precisam para viver. Comida, água, muita água. A água é provavelmente a mercadoria mais escassa dos Ermos.}
+{227}{}{Poderia me dizer onde posso achar um chip de água?}
+{228}{}{Aonde eu iria para arrumar emprego?}
+{229}{}{Valeu. Tchau.}
+
+{230}{}{É só perguntar a qualquer pessoa aqui no Hub. Ou dar uma olhada em um dos quadros de empregos. Tem alguns espalhados pelo Hub. Com certeza tem mais vagas do que gente aqui.}
+{231}{}{Que lugar é este?}
+{232}{}{Poderia me dizer onde posso achar um chip de água?}
+{233}{}{O que todas essas carroças estão fazendo aqui?}
+{234}{}{Valeu. Tchau.}
+
+{235}{}{[Ri] Sim. Dá pra dizer isso. Depois de um tempo todas começam a parecer iguais. Mas acredite, não são.}
+{236}{}{Você vai morrer por zombar de mim!!!}
+{237}{}{Aonde eu iria para arrumar emprego?}
+{238}{}{Tchau.}
+
+{300}{}{Você vê Luke.}
+{301}{}{Estas são as caravanas. Levamos mercadorias para quase todos os cantos dos Ermos. Junktown, a Irmandade, Shady Sands e muitos outros lugares. Acabamos de chegar e foi uma viagem longa. O grupo do outro lado da rua está se preparando para partir.}
+
+{400}{}{Você vê John.}
+{401}{}{O que você está fazendo aqui fora a esta hora?}
+{402}{}{Você não bate bem. Suma daqui, skag.}
+{403}{}{Um chip de água? Nunca ouvi falar disso.}
+{404}{}{Estas são as caravanas que eu estou protegendo. Os comerciantes levam mercadorias para quase todos os cantos dos Ermos, Junktown, a Irmandade, Shady Sands e muitos outros lugares.}
+{405}{}{Bem... Muita coisa. Coisas gerais de que as pessoas precisam para viver. Comida, água, muita água. Porque a água provavelmente é a mercadoria mais escassa dos Ermos.}
+{406}{}{É só perguntar a qualquer pessoa aqui no Hub. Ou dar uma olhada em um dos quadros de empregos, tem alguns espalhados pelo Hub.}
+{407}{}{Sou segurança contratado pelos Comerciantes donos da carga destas carroças. Trabalho perigoso, mas paga bem. Outra noite mesmo um dos meus colegas foi morto enquanto vigiava as caravanas.}
+{408}{}{O que são as caravanas?}
+{409}{}{Ahhhh. [sarcástico] Que história triste. Que tal se juntar ao seu amigo?}
+{410}{}{Tchau.}
+

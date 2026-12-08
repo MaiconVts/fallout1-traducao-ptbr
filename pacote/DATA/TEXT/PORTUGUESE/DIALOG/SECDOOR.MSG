@@ -1,0 +1,6 @@
+{100}{}{A porta de segurança está trancada.}
+{101}{}{A porta de segurança não está trancada.}
+{102}{}{Você consegue destrancar a porta de segurança.}
+{103}{}{Você não consegue destrancar a porta de segurança.}
+{104}{}{Você consegue acionar o alerta passivo da porta, travando a tranca eletrônica. Belo trabalho, trouxa.}
+{105}{}{Você ganha 25 pontos de experiência por arrombar a fechadura.}

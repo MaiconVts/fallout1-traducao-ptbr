@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/INVADED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 101,
+   "som": "",
+   "en": "The caravan traders didn't have a chance. They're all dead.",
+   "pt": "Os comerciantes da caravana não tiveram chance. Estão todos mortos."
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "It looks like the mutants were heavily armed. The caravan traders\r\n didn't have a chance against this kind of firepower.",
+   "pt": "Parece que os mutantes estavam fortemente armados. Os comerciantes da caravana não tiveram chance contra esse tipo de poder de fogo."
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "They're dead.",
+   "pt": "Estão mortos."
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "You're pretty sure it's a dead person.",
+   "pt": "Você tem quase certeza de que é uma pessoa morta."
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Through all the mutated flesh and muscle one of them looks familiar.\r\n It's one of the scouts that was sent out by the Vault that never returned...",
+   "pt": "Em meio a toda a carne e músculo mutados, um deles parece familiar. É um dos batedores enviados pelo Refúgio que nunca voltaram..."
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Through all the mutated flesh and muscle you somehow recognize one of\r\n the mutants to be Sean, one of the scouts sent out by your Vault a few months\r\n before you left.",
+   "pt": "Em meio a toda a carne e músculo mutados, você reconhece de algum modo um dos mutantes como Sean, um dos batedores enviados pelo seu Refúgio alguns meses antes de você partir."
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "All the mutants are dead, but one looks strangely familiar, but you\r\n can't place the 'face'.",
+   "pt": "Todos os mutantes estão mortos, mas um parece estranhamente familiar, só que você não consegue identificar o \"rosto\"."
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Dead mutants.",
+   "pt": "Mutantes mortos."
+  }
+ ]
+}

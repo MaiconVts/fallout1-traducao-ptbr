@@ -1,0 +1,215 @@
+{
+ "arquivo": "GAME/INVENTRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "ST",
+   "pt": "FOR"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "PE",
+   "pt": "PER"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "EN",
+   "pt": "RES"
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "CH",
+   "pt": "CAR"
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "IN",
+   "pt": "INT"
+  },
+  {
+   "i": 5,
+   "n": 5,
+   "som": "",
+   "en": "AG",
+   "pt": "AGI"
+  },
+  {
+   "i": 6,
+   "n": 6,
+   "som": "",
+   "en": "LK",
+   "pt": "SOR"
+  },
+  {
+   "i": 7,
+   "n": 7,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 8,
+   "n": 8,
+   "som": "",
+   "en": "Armor Class",
+   "pt": "Cl. Armadura"
+  },
+  {
+   "i": 9,
+   "n": 9,
+   "som": "",
+   "en": "  Normal",
+   "pt": "  Normal"
+  },
+  {
+   "i": 10,
+   "n": 10,
+   "som": "",
+   "en": "  Laser",
+   "pt": "  Laser"
+  },
+  {
+   "i": 11,
+   "n": 11,
+   "som": "",
+   "en": "  Fire",
+   "pt": "  Fogo"
+  },
+  {
+   "i": 12,
+   "n": 12,
+   "som": "",
+   "en": "  Plasma",
+   "pt": "  Plasma"
+  },
+  {
+   "i": 13,
+   "n": 13,
+   "som": "",
+   "en": "  Explode",
+   "pt": "  Explosão"
+  },
+  {
+   "i": 14,
+   "n": 14,
+   "som": "",
+   "en": "No item",
+   "pt": "Sem item"
+  },
+  {
+   "i": 15,
+   "n": 15,
+   "som": "",
+   "en": "Dmg:",
+   "pt": "Dano:"
+  },
+  {
+   "i": 16,
+   "n": 16,
+   "som": "",
+   "en": "Rng:",
+   "pt": "Alc.:"
+  },
+  {
+   "i": 17,
+   "n": 17,
+   "som": "",
+   "en": "Ammo:",
+   "pt": "Munição:"
+  },
+  {
+   "i": 18,
+   "n": 18,
+   "som": "",
+   "en": "(Not worn)",
+   "pt": "(Não vestido)"
+  },
+  {
+   "i": 19,
+   "n": 19,
+   "som": "",
+   "en": "You don't have enough action points to use inventory.",
+   "pt": "Você não tem pontos de ação suficientes para usar o inventário."
+  },
+  {
+   "i": 20,
+   "n": 20,
+   "som": "",
+   "en": "Total Wt:",
+   "pt": "Peso Total:"
+  },
+  {
+   "i": 21,
+   "n": 21,
+   "som": "",
+   "en": "MOVE ITEMS",
+   "pt": "MOVER ITENS"
+  },
+  {
+   "i": 22,
+   "n": 22,
+   "som": "",
+   "en": "ALL",
+   "pt": "TUDO"
+  },
+  {
+   "i": 23,
+   "n": 23,
+   "som": "",
+   "en": "SET TIMER",
+   "pt": "AJUSTAR TEMPO"
+  },
+  {
+   "i": 24,
+   "n": 24,
+   "som": "",
+   "en": "Unarmed dmg:",
+   "pt": "Dano desarmado:"
+  },
+  {
+   "i": 25,
+   "n": 25,
+   "som": "",
+   "en": "You cannot pick that up. You are at your maximum weight capacity.",
+   "pt": "Você não pode pegar isso. Você já está carregando o peso máximo."
+  },
+  {
+   "i": 26,
+   "n": 26,
+   "som": "",
+   "en": "There is no space left for that item.",
+   "pt": "Não há mais espaço para esse item."
+  },
+  {
+   "i": 27,
+   "n": 27,
+   "som": "",
+   "en": "OK, that's a good trade.",
+   "pt": "Certo, é uma boa troca."
+  },
+  {
+   "i": 28,
+   "n": 28,
+   "som": "",
+   "en": "No, your offer is not good enough.",
+   "pt": "Não, a sua oferta não é boa o bastante."
+  },
+  {
+   "i": 29,
+   "n": 29,
+   "som": "",
+   "en": "You gain %d experience points for successfully using your Steal skill.",
+   "pt": "Você ganha %d pontos de experiência por usar com sucesso a sua perícia Roubar."
+  }
+ ]
+}

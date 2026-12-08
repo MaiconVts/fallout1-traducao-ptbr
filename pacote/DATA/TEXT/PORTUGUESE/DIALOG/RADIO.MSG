@@ -1,0 +1,41 @@
+{100}{}{rádio}
+{101}{}{[Há um chiado de estática, e então você ouve uma voz grave pelo rádio.] Comando para patrulha, comando para patrulha. Qual é a sua situação? Câmbio.}
+{102}{}{Ai!}
+{103}{}{Hã, não há nada de errado aqui. Estamos bem, hã, e vocês?}
+{104}{}{Comando, estamos sob ataque de um grande grupo de humanos armados. Solicitamos reforços. Câmbio.}
+{105}{}{Socorro! Atacantes desconhecidos! Danos pesados! Coordenadas a seguir: 10... Argh!}
+{106}{}{Entendido, patrulha. Estamos enviando reforços agora. Câmbio.}
+{107}{}{Quem fala? Qual é o seu propósito?}
+{108}{}{O meu propósito é calar a boca de uma vez.}
+{109}{}{Eu sou, hã, ah, deixa para lá. Eu vou matar todos vocês de qualquer jeito.}
+{110}{}{Aqui é, hmm, o Fred. O meu propósito é a patrulha. Acho que estou meio, hã, tonto depois daquela queda.}
+{111}{}{Entendido, patrulha. Quais são as suas coordenadas?}
+{112}{}{224 por 104.}
+{113}{}{Quatro milhas ao sul-sudoeste.}
+{114}{}{Setor Gama, em Ômicron-Delta-Beta.}
+{115}{}{Entendido, patrulha. Comando, desligo.}
+{116}{}{Entendido, patrulha. Estamos enviando reforços.}
+{117}{}{Ah, isso explica. Estamos enviando ajuda agora.}
+{118}{}{Entendido, patrulha. Estamos enviando ajuda agora! Aguentem firmes!}
+{119}{}{Só há estática no rádio.}
+{120}{}{Você ouve uma conversa no rádio. Escuta por um tempo e não descobre nada importante.}
+{121}{}{O rádio tem uma luz vermelha piscando. Você ouve um chiado agudo no alto-falante do rádio.}
+{122}{}{Parece áudio criptografado.}
+{123}{}{Você envia o código de comando para alternar as configurações do campo de força.}
+{124}{}{Há apenas uma estática baixa no canal do rádio.}
+{125}{}{O rádio não está funcionando.}
+{126}{}{Este rádio está em perfeito estado. A origem do problema deve ser externa.}
+{127}{}{Não há nada além do chiado de dados criptografados no rádio.}
+{128}{}{[Chiado-estalo-pop] Aqui é o Comando, prossiga, patrulha.}
+{129}{}{Aah!}
+{130}{}{Hã, desculpe, Comando. Apertei o botão de falar sem querer.}
+{131}{}{Intrusos na base! Soar o alerta!}
+{132}{}{Entendido, patrulha. Comando, desligo.}
+{133}{}{[Você sintoniza o rádio no canal de controle de segurança] [Clique!] Digite o número de acesso. [Clique!]}
+{134}{}{Hng!}
+{135}{}{Hã, 69.}
+{136}{}{5566534571}
+{137}{}{Encerrar acesso.}
+{138}{}{Desligamento automático do canal de segurança.}
+{139}{}{Você ganha 1.500 pontos de experiência por enganar os guardas mutantes.}
+{140}{}{Você ganha 2.000 pontos de experiência por se infiltrar nas profundezas da base militar sem chamar atenção (ainda)...}

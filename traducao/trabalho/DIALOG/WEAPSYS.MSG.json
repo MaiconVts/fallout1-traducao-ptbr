@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/WEAPSYS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It looks as though the automated security system is armed.",
+   "pt": "Parece que o sistema automático de segurança está armado."
+  }
+ ]
+}

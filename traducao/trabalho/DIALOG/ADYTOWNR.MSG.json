@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/ADYTOWNR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an inhabitant of Adytown.",
+   "pt": "Você vê um habitante de Adytum."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Looks like rain . . . as always.",
+   "pt": "Parece que vai chover... como sempre."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Sorry, have to go. Got work to do.",
+   "pt": "Desculpe, tenho que ir. Tenho trabalho a fazer."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We don't get many outsiders here.",
+   "pt": "A gente não recebe muitos forasteiros aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Gotta get back to work.",
+   "pt": "Preciso voltar ao trabalho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'd get back to the Hub, if I were you.",
+   "pt": "Se eu fosse você, voltava para o Hub."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Good day . . . if that is what you can call it.",
+   "pt": "Bom dia... se é que dá para chamar isso de bom dia."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah . . . whatever.",
+   "pt": "É... tanto faz."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "No time to talk.",
+   "pt": "Sem tempo para conversa."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can't talk right now.",
+   "pt": "Não posso conversar agora."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hope the rain ain't glowin' like yesterday.",
+   "pt": "Espero que a chuva não esteja brilhando como ontem."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Looks like we're going to be short food again.",
+   "pt": "Parece que vamos ficar sem comida de novo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I hope the caravans pass by again soon.",
+   "pt": "Espero que as caravanas passem por aqui logo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "We have a chance to make it now.",
+   "pt": "Agora temos uma chance de conseguir."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Adytum will be the town we want it to be.",
+   "pt": "Adytum será a cidade que queremos que seja."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thank you for your help.",
+   "pt": "Agradeço pela ajuda."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Thank you for getting rid of the Regulators.",
+   "pt": "Agradeço a você por ter acabado com os Regulators."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Thank you for our freedom.",
+   "pt": "Agradeço pela nossa liberdade."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It is good that the Regulators are gone.",
+   "pt": "É bom que os Regulators tenham ido embora."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Welcome to the New Adytum.",
+   "pt": "Boas-vindas ao Novo Adytum."
+  }
+ ]
+}

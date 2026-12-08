@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/BLKROM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The rubble has piled up high in the entrance way. It is too\r\n heavy to move. You wonder if the water chip might have once\r\n been there. If it was, it is no longer available.",
+   "pt": "O entulho se acumulou na entrada, alto demais para ser movido. Você se pergunta se o chip de água não estaria ali um dia. Se estava, não está mais ao seu alcance."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Big, heavy rocks are blocking the way to the room. You\r\n strain to move a rock, but it fails to budge.",
+   "pt": "Rochas grandes e pesadas bloqueiam o caminho até a sala. Você faz força para mover uma delas, mas ela não se mexe."
+  }
+ ]
+}

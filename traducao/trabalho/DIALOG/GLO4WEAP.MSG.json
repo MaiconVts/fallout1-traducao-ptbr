@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/GLO4WEAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a door which looks very secure.",
+   "pt": "Você vê uma porta que parece muito segura."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door is uneffected by the skill.",
+   "pt": "A porta não é afetada pela perícia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You get shocked by the security system for ",
+   "pt": "Você leva um choque do sistema de segurança de "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You unlock the door with the Red Pass Key.",
+   "pt": "Você destrava a porta com a Chave de Acesso Vermelha."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That item has no effect on the door. Perhaps another item\r\n will be more useful.",
+   "pt": "Esse item não tem efeito sobre a porta. Talvez outro item seja mais útil."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You get shocked by the security system for ",
+   "pt": "Você leva um choque do sistema de segurança de "
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The door seems to be protected by an energy field. Perhaps you\r\n can de-activate it somehow.",
+   "pt": "A porta parece protegida por um campo de energia. Talvez você consiga desativá-lo de algum modo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The door seems to have a secondary lock on it.",
+   "pt": "A porta parece ter uma fechadura secundária."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You notice that there are some red markings on the door.",
+   "pt": "Você nota algumas marcas vermelhas na porta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You notice that there are some red markings on the door.",
+   "pt": "Você nota algumas marcas vermelhas na porta."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You wonder what could unlock the door.",
+   "pt": "Você se pergunta o que poderia destravar a porta."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You successfully bypassed the security system.",
+   "pt": "Você contornou o sistema de segurança com sucesso."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You activate the security system and get shocked for ",
+   "pt": "Você ativa o sistema de segurança e leva um choque de "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You do not detect any traps on the door.",
+   "pt": "Você não detecta nenhuma armadilha na porta."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You successfully bypassed the security system.",
+   "pt": "Você contornou o sistema de segurança com sucesso."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You activate the security system and get shocked for ",
+   "pt": "Você ativa o sistema de segurança e leva um choque de "
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You do not detect any traps on the door.",
+   "pt": "Você não detecta nenhuma armadilha na porta."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You get shocked by the security system for ",
+   "pt": "Você leva um choque do sistema de segurança de "
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The door seems to be protected by an energy field. Perhaps you\r\n can de-activate it somehow.",
+   "pt": "A porta parece protegida por um campo de energia. Talvez você consiga desativá-lo de algum modo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You successfully unlock the door.",
+   "pt": "Você destrava a porta com sucesso."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You failed to pick the lock on the door.",
+   "pt": "Você não conseguiu arrombar a fechadura da porta."
+  }
+ ]
+}

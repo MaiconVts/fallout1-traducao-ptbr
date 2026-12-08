@@ -1,0 +1,152 @@
+{
+ "arquivo": "DIALOG/HTWRGRGE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see George, the door guard.",
+   "pt": "Você vê George, o guarda da porta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "wHant see miStr tOwer!",
+   "pt": "quErO vÊ sÔ tOwEr!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yes.  I'm here to see Mr. Hightower.",
+   "pt": "Sim. Estou aqui para ver o Sr. Hightower."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I have an appointment with Mr. Hightower and I'm running very late.",
+   "pt": "Tenho hora marcada com o Sr. Hightower e já passei muito da hora."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Let me in.",
+   "pt": "Deixe-me entrar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Mr. Hightower doesn't see just anyone.",
+   "pt": "O Sr. Hightower não recebe qualquer um."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, he wants to see me.",
+   "pt": "Bem, ele quer me ver."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How do I set up an appointment with him?",
+   "pt": "Como faço para marcar uma hora com ele?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm not just anyone, you idiot!",
+   "pt": "Eu não sou qualquer um, seu idiota!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh well.  Goodbye.",
+   "pt": "Ah, tudo bem. Adeus."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ok.  Go on in.",
+   "pt": "Certo. Pode entrar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I know all of Mr. Hightower's associates and I've never seen you before, so you'd better leave.  Now.",
+   "pt": "Conheço todos os sócios do Sr. Hightower e nunca vi você antes, então é melhor ir embora. Agora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, man are you in trouble!  Mr. H hates it when his appointments are late.  I'll let him chew you out himself.\r\n Go on in.",
+   "pt": "Ih, você está encrencado! O Sr. H odeia quando os compromissos atrasam. Vou deixar que ele mesmo dê o sermão. Pode entrar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You're not getting in here.  Beat it, skag!",
+   "pt": "Você não vai entrar aqui. Dê o fora, skag!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I don't want any trouble here, so you'd better leave now.",
+   "pt": "Não quero confusão aqui, então é melhor sair agora."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Get lost!",
+   "pt": "Suma!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You're not getting in this door.",
+   "pt": "Você não vai passar por esta porta."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What the hell are you sneaking around for?!?  Guards!!!",
+   "pt": "Que diabos você está fazendo escondido por aí?!? Guardas!!!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Get away from that door!  Nobody gets in there without going through me first!",
+   "pt": "Afaste-se dessa porta! Ninguém entra aí sem passar por mim primeiro!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You've got a lot of nerve coming around here!  Guards!!",
+   "pt": "Você tem muita coragem de aparecer por aqui! Guardas!!"
+  }
+ ]
+}

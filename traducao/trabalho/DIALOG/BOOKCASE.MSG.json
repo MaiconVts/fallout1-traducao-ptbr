@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/BOOKCASE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The bookshelf is filled with religious and philosophy books. The\r\n bookshelf is very dusty.",
+   "pt": "A estante de livros está cheia de livros religiosos e de filosofia. Está muito empoeirada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You take a book down, examine it and quickly replace it on the shelf. \r\n The shelf itself seems very sturdy.",
+   "pt": "Você pega um livro, o examina e o devolve rapidamente à prateleira. A prateleira em si parece muito firme."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You find a hidden latch.",
+   "pt": "Você encontra uma trava escondida."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "That does nothing.",
+   "pt": "Isso não faz nada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The wall next to the bookshelf quietly slides out of the way.",
+   "pt": "A parede ao lado da estante de livros desliza silenciosamente para o lado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fumble with the bookcase for a moment but you fail to accomplish\r\n anything.",
+   "pt": "Você mexe na estante de livros por um momento, mas não consegue nada."
+  },
+  {
+   "i": 6,
+   "n": 200,
+   "som": "",
+   "en": "The bookshelf is filled with religious and philosophy books.",
+   "pt": "A estante de livros está cheia de livros religiosos e de filosofia."
+  },
+  {
+   "i": 7,
+   "n": 201,
+   "som": "",
+   "en": "The latch will not budge.",
+   "pt": "A trava não se move."
+  }
+ ]
+}

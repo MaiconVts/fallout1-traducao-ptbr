@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/HGENCVAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a caravan driver.",
+   "pt": "Você vê um motorista de caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Today’s going to be a long day!",
+   "pt": "Hoje vai ser um dia longo!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I really don’t want to work today.",
+   "pt": "Eu realmente não quero trabalhar hoje."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hope we don’t get raided… or worse.",
+   "pt": "Espero que não sejamos atacados... ou coisa pior."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, we don’t need anymore guards… I think.",
+   "pt": "Desculpe, não precisamos de mais guardas... acho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Sorry we’re full.",
+   "pt": "Desculpe, já estamos com a equipe completa."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You should check at the Merchant Market if you want a job.",
+   "pt": "Se quer trabalho, procure no Merchant Market."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I hope we sell everything.",
+   "pt": "Espero que a gente venda tudo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I can’t wait until we finish.",
+   "pt": "Mal posso esperar para terminar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Let’s hit the road.",
+   "pt": "Vamos pegar a estrada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I’m ready to kick some butt.",
+   "pt": "Estou pronto para sair no braço com quem precisar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "We’re out of here!",
+   "pt": "Estamos indo embora daqui!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "It sure was hot today.",
+   "pt": "Nossa, como fez calor hoje."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Boy am I thirsty.",
+   "pt": "Nossa, que sede."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What day is it?",
+   "pt": "Que dia é hoje?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I’m off to the Falcon as soon as I’m done!",
+   "pt": "Assim que eu terminar, vou direto para o Falcon!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sorry we’re just getting back from a route.",
+   "pt": "Desculpe, acabamos de voltar de uma rota."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You should check at the Merchant Market if you want a job.",
+   "pt": "Se quer trabalho, procure no Merchant Market."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Today’s payday!",
+   "pt": "Hoje é dia de pagamento!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'm heading strait for Bob’s!",
+   "pt": "Vou direto para o Bob's!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I’ve got to pay back the loan today!",
+   "pt": "Hoje eu preciso pagar o empréstimo!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I’m so tired.",
+   "pt": "Estou tão cansado."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That was a long trip!",
+   "pt": "Que viagem longa!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Time to call it a night, I guess.",
+   "pt": "Acho que está na hora de encerrar por hoje."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "See ya tomorrow, folks.",
+   "pt": "Até amanhã, pessoal."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Oh man, what a night that was.",
+   "pt": "Nossa, que noite foi aquela."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm getting old…",
+   "pt": "Estou ficando velho..."
+  },
+  {
+   "i": 27,
+   "n": 200,
+   "som": "",
+   "en": "You see Mat.",
+   "pt": "Você vê Mat."
+  },
+  {
+   "i": 28,
+   "n": 201,
+   "som": "",
+   "en": "I shall see you guys tomorrow. Don't let the bedbug bite you…",
+   "pt": "Vejo vocês amanhã. Não deixem os percevejos morderem..."
+  },
+  {
+   "i": 29,
+   "n": 202,
+   "som": "",
+   "en": "Now that was a weird dream.",
+   "pt": "Nossa, que sonho esquisito."
+  },
+  {
+   "i": 30,
+   "n": 203,
+   "som": "",
+   "en": "Yes? How can I be of service?",
+   "pt": "Sim? Em que posso servir?"
+  },
+  {
+   "i": 31,
+   "n": 204,
+   "som": "",
+   "en": "Duh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 32,
+   "n": 205,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 33,
+   "n": 206,
+   "som": "",
+   "en": "Could you tell me where I could find a water chip?",
+   "pt": "Poderia me dizer onde posso achar um chip de água?"
+  },
+  {
+   "i": 34,
+   "n": 207,
+   "som": "",
+   "en": "What are all these carts doing here?",
+   "pt": "O que todas essas carroças estão fazendo aqui?"
+  },
+  {
+   "i": 35,
+   "n": 208,
+   "som": "",
+   "en": "Oh.  Excuse me I thought you were someone else. Bye.",
+   "pt": "Ah. Desculpe, achei que você fosse outra pessoa. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 209,
+   "som": "",
+   "en": "Yeah.  You could die.",
+   "pt": "É. Você pode morrer."
+  },
+  {
+   "i": 37,
+   "n": 210,
+   "som": "",
+   "en": "Too long in the wastes, unh? That's too bad.",
+   "pt": "Tempo demais nos Ermos, né? Que pena."
+  },
+  {
+   "i": 38,
+   "n": 211,
+   "som": "",
+   "en": "This is the Hub.  It is a trade center for the wastes.  It’s the biggest city I know of, you can find just about any thing you could want here.  And if you're lookin’ for work this is the place to be. It seems like just about everyone here is lookin’ ta hire you for somethin’ be it legal or not.",
+   "pt": "Este é o Hub. É um centro de comércio dos Ermos. É a maior cidade que eu conheço, dá pra achar quase tudo que se quer aqui. E se está procurando trabalho, este é o lugar. Parece que quase todo mundo aqui quer contratar você para alguma coisa, seja legal ou não."
+  },
+  {
+   "i": 39,
+   "n": 212,
+   "som": "",
+   "en": "Could you tell me where I could find a water chip?",
+   "pt": "Poderia me dizer onde posso achar um chip de água?"
+  },
+  {
+   "i": 40,
+   "n": 213,
+   "som": "",
+   "en": "What are all of these carts doing here?",
+   "pt": "O que todas essas carroças estão fazendo aqui?"
+  },
+  {
+   "i": 41,
+   "n": 214,
+   "som": "",
+   "en": "Trade? What is it you Trade?",
+   "pt": "Comércio? O que vocês comerciam?"
+  },
+  {
+   "i": 42,
+   "n": 215,
+   "som": "",
+   "en": "Where would I go to get a job?",
+   "pt": "Aonde eu iria para arrumar emprego?"
+  },
+  {
+   "i": 43,
+   "n": 216,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 44,
+   "n": 217,
+   "som": "",
+   "en": "A Water Chip?  Wow.  You got me on that one.  I’ve never heard of one of those.  Maybe you should check the General store downtown, they may be able to help you.",
+   "pt": "Um chip de água? Nossa. Essa você me pegou. Nunca ouvi falar disso. Talvez você deva procurar na Loja Geral, em Downtown. Eles podem ajudar."
+  },
+  {
+   "i": 45,
+   "n": 218,
+   "som": "",
+   "en": "What are all of these carts doing here?",
+   "pt": "O que todas essas carroças estão fazendo aqui?"
+  },
+  {
+   "i": 46,
+   "n": 219,
+   "som": "",
+   "en": "Thank you.  Good bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 47,
+   "n": 220,
+   "som": "",
+   "en": "These are the caravans.  We cart goods to just about all corners of the wastes.  Junktown, The Brotherhood, Shady Sands, and numerous other places.  Necropolis and the Glow are the only areas we steer clear of.  I’m headin’ this group and we will be leavin’ shortly.  The group across the street just arrived.",
+   "pt": "Estas são as caravanas. Levamos mercadorias para quase todos os cantos dos Ermos. Junktown, a Irmandade, Shady Sands e muitos outros lugares. Necropolis e o Glow são as únicas áreas que evitamos. Eu estou no comando deste grupo e vamos partir em breve. O grupo do outro lado da rua acabou de chegar."
+  },
+  {
+   "i": 48,
+   "n": 221,
+   "som": "",
+   "en": "This looks like the same Caravan I saw earlier?",
+   "pt": "Parece a mesma caravana que vi antes?"
+  },
+  {
+   "i": 49,
+   "n": 222,
+   "som": "",
+   "en": "What is it you trade?",
+   "pt": "O que vocês comerciam?"
+  },
+  {
+   "i": 50,
+   "n": 223,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 51,
+   "n": 224,
+   "som": "",
+   "en": "Where would I go to get a job?",
+   "pt": "Aonde eu iria para arrumar emprego?"
+  },
+  {
+   "i": 52,
+   "n": 225,
+   "som": "",
+   "en": "Thank you.  Good bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 226,
+   "som": "",
+   "en": "Hum...Lots of stuff.  General stuff people need to live, Food, Water, lots of Water.  Water is probably the scarcest commodity in the wastes.",
+   "pt": "Hum... Muita coisa. Coisas gerais de que as pessoas precisam para viver. Comida, água, muita água. A água é provavelmente a mercadoria mais escassa dos Ermos."
+  },
+  {
+   "i": 54,
+   "n": 227,
+   "som": "",
+   "en": "Could you tell me where I could find a water chip?",
+   "pt": "Poderia me dizer onde posso achar um chip de água?"
+  },
+  {
+   "i": 55,
+   "n": 228,
+   "som": "",
+   "en": "Where would I go to get a job?",
+   "pt": "Aonde eu iria para arrumar emprego?"
+  },
+  {
+   "i": 56,
+   "n": 229,
+   "som": "",
+   "en": "Thank you.  Good bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 57,
+   "n": 230,
+   "som": "",
+   "en": "You could just about ask any one here in the Hub.  Or you can check one of the job bulletin boards.  There are a few of them around the Hub.  Definitely more jobs than people here.",
+   "pt": "É só perguntar a qualquer pessoa aqui no Hub. Ou dar uma olhada em um dos quadros de empregos. Tem alguns espalhados pelo Hub. Com certeza tem mais vagas do que gente aqui."
+  },
+  {
+   "i": 58,
+   "n": 231,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 59,
+   "n": 232,
+   "som": "",
+   "en": "Could you tell me where I could find a water chip?",
+   "pt": "Poderia me dizer onde posso achar um chip de água?"
+  },
+  {
+   "i": 60,
+   "n": 233,
+   "som": "",
+   "en": "What are all of these carts doing here?",
+   "pt": "O que todas essas carroças estão fazendo aqui?"
+  },
+  {
+   "i": 61,
+   "n": 234,
+   "som": "",
+   "en": "Thank you.  Good bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 62,
+   "n": 235,
+   "som": "",
+   "en": "[Laughs] Yes. I guess you could say that.  After a while they all start to look the same.  But believe me they’re not.",
+   "pt": "[Ri] Sim. Dá pra dizer isso. Depois de um tempo todas começam a parecer iguais. Mas acredite, não são."
+  },
+  {
+   "i": 63,
+   "n": 236,
+   "som": "",
+   "en": "You shall die for mocking me!!!",
+   "pt": "Você vai morrer por zombar de mim!!!"
+  },
+  {
+   "i": 64,
+   "n": 237,
+   "som": "",
+   "en": "Where would I go to get a job?",
+   "pt": "Aonde eu iria para arrumar emprego?"
+  },
+  {
+   "i": 65,
+   "n": 238,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 66,
+   "n": 300,
+   "som": "",
+   "en": "You see Luke.",
+   "pt": "Você vê Luke."
+  },
+  {
+   "i": 67,
+   "n": 301,
+   "som": "",
+   "en": "These are the caravans.  We cart goods to just about all corners of the wastes.  Junktown, The Brotherhood, Shady Sands, and numerous other places.  We just got in and it’s been a long trip.  The Group across the street is getting ready to depart.",
+   "pt": "Estas são as caravanas. Levamos mercadorias para quase todos os cantos dos Ermos. Junktown, a Irmandade, Shady Sands e muitos outros lugares. Acabamos de chegar e foi uma viagem longa. O grupo do outro lado da rua está se preparando para partir."
+  },
+  {
+   "i": 68,
+   "n": 400,
+   "som": "",
+   "en": "You see John.",
+   "pt": "Você vê John."
+  },
+  {
+   "i": 69,
+   "n": 401,
+   "som": "",
+   "en": "What are you doing out here at this hour?",
+   "pt": "O que você está fazendo aqui fora a esta hora?"
+  },
+  {
+   "i": 70,
+   "n": 402,
+   "som": "",
+   "en": "You’re an idiot.  Get outta here you skag.",
+   "pt": "Você não bate bem. Suma daqui, skag."
+  },
+  {
+   "i": 71,
+   "n": 403,
+   "som": "",
+   "en": "A Water Chip? I never even heard of one of those.",
+   "pt": "Um chip de água? Nunca ouvi falar disso."
+  },
+  {
+   "i": 72,
+   "n": 404,
+   "som": "",
+   "en": "These are the caravans that I’m guarding.  The merchant’s cart goods to just about all corners of the wastes, Junktown, The Brotherhood, Shady Sands, and numerous other places.",
+   "pt": "Estas são as caravanas que eu estou protegendo. Os comerciantes levam mercadorias para quase todos os cantos dos Ermos, Junktown, a Irmandade, Shady Sands e muitos outros lugares."
+  },
+  {
+   "i": 73,
+   "n": 405,
+   "som": "",
+   "en": "Well...Lots of stuff. General stuff people need to live, Food, Water, lots of Water.  Since water probably is the most scarcest commodity in the wastes.",
+   "pt": "Bem... Muita coisa. Coisas gerais de que as pessoas precisam para viver. Comida, água, muita água. Porque a água provavelmente é a mercadoria mais escassa dos Ermos."
+  },
+  {
+   "i": 74,
+   "n": 406,
+   "som": "",
+   "en": "You could just about ask any one here in the Hub.  Or you can check one of the job bulletin boards there are a few of them around the Hub.",
+   "pt": "É só perguntar a qualquer pessoa aqui no Hub. Ou dar uma olhada em um dos quadros de empregos, tem alguns espalhados pelo Hub."
+  },
+  {
+   "i": 75,
+   "n": 407,
+   "som": "",
+   "en": "I’m a security guard hired by the Merchants who own the goods in these carts.  Dangerous job, but it pays well.  Just the other night one of my coworkers was killed while watching over the Caravans.",
+   "pt": "Sou segurança contratado pelos Comerciantes donos da carga destas carroças. Trabalho perigoso, mas paga bem. Outra noite mesmo um dos meus colegas foi morto enquanto vigiava as caravanas."
+  },
+  {
+   "i": 76,
+   "n": 408,
+   "som": "",
+   "en": "What are the caravans?",
+   "pt": "O que são as caravanas?"
+  },
+  {
+   "i": 77,
+   "n": 409,
+   "som": "",
+   "en": "Ahhhh.[sarcastic] What a sad story.  How would you like to join your friend.",
+   "pt": "Ahhhh. [sarcástico] Que história triste. Que tal se juntar ao seu amigo?"
+  },
+  {
+   "i": 78,
+   "n": 410,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  }
+ ]
+}

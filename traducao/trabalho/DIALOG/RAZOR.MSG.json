@@ -1,0 +1,985 @@
+{
+ "arquivo": "DIALOG/RAZOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hello, what can I do for you?",
+   "pt": "Olá, o que posso fazer por você?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Are you the leader of this gang?",
+   "pt": "Você é a líder desta gangue?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Razor's the name.  I'm the closest thing we have to a leader.",
+   "pt": "Meu nome é Razor. Sou o que temos de mais parecido com uma líder."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "So you are the leader of this gang?",
+   "pt": "Então você é a líder desta gangue?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What's the story with the Fenced area to the south?",
+   "pt": "Qual é a história da área cercada ao sul?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good to meet you.  I'm ",
+   "pt": "Prazer em conhecer você. Eu sou "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Good to meet you.  But I must be going.",
+   "pt": "Prazer em conhecer você. Mas preciso ir."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Gang?  We're hardly a gang. But I am the leader here.",
+   "pt": "Gangue? Mal somos uma gangue. Mas sou a líder aqui."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "If you're not a gang, then what are you?",
+   "pt": "Se vocês não são uma gangue, então o que são?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, you look like a gang to me.",
+   "pt": "Bom, para mim vocês parecem uma gangue."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Goodbye",
+   "pt": "Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "That's Adytum. It's a slave labor camp run by a group called the Regulators, but they tell everyone it's a \"town\". They come here and take our people to work them until they die. Then they come and take more of us.",
+   "pt": "Aquilo é Adytum. É um campo de trabalho escravo dirigido por um grupo chamado Regulators, mas eles dizem a todo mundo que é uma \"cidade\". Eles vêm aqui, levam nosso povo para trabalhar até morrer e depois vêm buscar mais."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Can't you go in there and free your people?",
+   "pt": "Você não pode entrar lá e libertar o seu povo?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Then what am I talking to you for? Those are the guys I need to hook up with.",
+   "pt": "Então por que estou falando com você? São esses caras que eu preciso encontrar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm going to go find out what I can about Adytum. Goodbye.",
+   "pt": "Vou descobrir o que puder sobre Adytum. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "So.  What brought you to this corner of the wastes?",
+   "pt": "Então. O que traz você a este canto dos Ermos?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'm looking for a Water Chip.  Do you know where I can find one?",
+   "pt": "Estou procurando um chip de água. Sabe onde posso achar um?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm just walking the earth.",
+   "pt": "Só estou andando pelo mundo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Just lookin' around.  Bye.",
+   "pt": "Só dando uma olhada. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "We are just people tryin' to survive.  Adytum put us in this position.  They keep us down  and use our friends and families like animals. We don't even have a way to defend ourselves.",
+   "pt": "Somos só gente tentando sobreviver. Foi Adytum que nos colocou nesta situação. Eles nos mantêm por baixo e usam nossos amigos e nossas famílias como animais. Nem meios de nos defender nós temos."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Why don't you  fight them?",
+   "pt": "Por que vocês não lutam contra eles?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Defend yourselves from who?",
+   "pt": "Se defender de quem?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Well, the people of Adytum are stronger and smarter than you, it's their right to exploit the weak.",
+   "pt": "Bem, o povo de Adytum é mais forte e mais esperto que vocês; têm o direito de explorar os fracos."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm going to go look around to see what I can find out.  Bye",
+   "pt": "Vou dar uma olhada por aí para ver o que descubro. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I wish we were a gang.  At least then we'd have decent weapons to defend our selves with.",
+   "pt": "Eu queria que fôssemos uma gangue. Pelo menos teríamos armas decentes para nos defender."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Defend yourselves from who?",
+   "pt": "Se defender de quem?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Well, you're not foolin' me.  You're all just a bunch of degenerates and I think you're up to no good.",
+   "pt": "Ora, você não me engana. Vocês não passam de um bando de degenerados e acho que estão tramando algo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You all look a lot like a gang to me.",
+   "pt": "Para mim, vocês parecem mesmo uma gangue."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Well, I can't help you with that.",
+   "pt": "Bom, não posso ajudar você com isso."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What's the story with the Fenced area to the south?",
+   "pt": "Qual é a história da área cercada ao sul?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Are you the leader of this gang?",
+   "pt": "Você é a líder desta gangue?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "We need better weapons.  The Gun Runners, a little ways from here, have weapons, but we can't get to them.",
+   "pt": "Precisamos de armas melhores. Os Gun Runners, um pouco longe daqui, têm armas, mas não conseguimos chegar até eles."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Why can't you?",
+   "pt": "Por que não?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I'm going to go find out what I can about the situation.",
+   "pt": "Vou descobrir o que puder sobre a situação."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The Regulators .  They are the ones that really run Adytum. Not Zimmerman.  They come here and drag our people back to Adytum as slaves. They kill us when we try to fight them off.  Sometimes they just come and kill a couple of us to bring to Zimmerman , so they can say we tried to break into their town, or some other ridiculous story. Those sons of bitches even killed Zimmerman's son!",
+   "pt": "Os Regulators. São eles que realmente mandam em Adytum, não o Zimmerman. Eles vêm aqui e arrastam o nosso povo de volta para Adytum como escravos. Matam a gente quando tentamos reagir. Às vezes só vêm matar uns dois de nós para levar ao Zimmerman e poder dizer que tentamos invadir a cidade, ou alguma outra história ridícula. Aqueles filhos da mãe mataram até o filho do Zimmerman!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Zimmerman's son?  Why would the they want to kill him?",
+   "pt": "O filho do Zimmerman? Por que eles iam querer matá-lo?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You're saying that you've never done anything against Adytum?",
+   "pt": "Está dizendo que vocês nunca fizeram nada contra Adytum?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "There's a Death Claw nest between us and them.  We have never even spoken with any of the Gun Runners.  The Regulators have the fire power to clear out the Death Claws, but they don't for some reason.",
+   "pt": "Existe um ninho de Destroçadores entre nós e eles. Nunca nem falamos com os Gun Runners. Os Regulators têm poder de fogo para acabar com os Destroçadores, mas, por algum motivo, não acabam."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Where can I find the Gun Runners located?",
+   "pt": "Onde posso encontrar os Gun Runners?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "OK.  Goodbye.",
+   "pt": "Certo. Tchau."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Josh lived here with me... a... I...I mean us.  He knew the truth behind what was going on.  The Regulators told him if he ever tried to contact his father or return to Adytum that they would kill him.",
+   "pt": "O Josh morava aqui comigo... com... eu... quer dizer, conosco. Ele sabia a verdade sobre o que estava acontecendo. Os Regulators disseram que, se ele tentasse falar com o pai ou voltar para Adytum, eles o matariam."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "They killed him?  What did he do?",
+   "pt": "Eles o mataram? O que ele fez?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I'm going to Adytum to check this out.",
+   "pt": "Vou a Adytum investigar isso."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Late one night he tried to sneak into town to tell his father what was really going on.  I was monitoring the Regulators radio transmissions the night that .. they.. he got ...caught. [She looks down and shakes her head slowly.] Here, it's all on this holodisk.",
+   "pt": "Uma noite, bem tarde, ele tentou entrar escondido na cidade para contar ao pai o que realmente estava acontecendo. Eu estava monitorando as transmissões de rádio dos Regulators na noite em que... eles... ele foi... pego. [Ela olha para baixo e balança a cabeça devagar.] Aqui, está tudo neste holodisco."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Why haven't you given this to Josh's Father?",
+   "pt": "Por que você não entregou isto ao pai do Josh?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "It's not like any of us can even get close to Adytum. We'd be shot dead before we even reached the gates.",
+   "pt": "Nenhum de nós consegue nem chegar perto de Adytum. Levaríamos tiro antes de alcançar os portões."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Why don't I give him the disk?.",
+   "pt": "Por que eu não entrego o disco a ele?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Why don't you get a large group together and take Adytum by force?",
+   "pt": "Por que vocês não juntam um grupo grande e tomam Adytum à força?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You would risk your life to help us?",
+   "pt": "Você arriscaria a vida para nos ajudar?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sure.  Anything to help.",
+   "pt": "Claro. Qualquer coisa para ajudar."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I might. I need to go  check things out before I do anything.",
+   "pt": "Talvez. Preciso dar uma olhada nas coisas antes de fazer qualquer coisa."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thank you.  This really could help us.  Good luck. [She hands you the holodisk.]",
+   "pt": "Obrigada. Isto pode mesmo nos ajudar. Boa sorte. [Ela entrega o holodisco a você.]"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "See you later.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Very well. I hope you make the right decision.",
+   "pt": "Muito bem. Espero que você tome a decisão certa."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "The Gun Runners are over to the east  and then north of here.  But be careful - Death Claws are not to be taken lightly.  I've seen a Death Claw tear a man in half with one swipe.",
+   "pt": "Os Gun Runners ficam a leste e depois ao norte daqui. Mas tome cuidado: Destroçadores não são para brincadeira. Já vi um Destroçador partir um homem ao meio com um golpe só."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I'm going to go see what I can find out.",
+   "pt": "Vou ver o que consigo descobrir."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I'm sorry you feel that way.  I think it would be best if you leave.",
+   "pt": "Lamento que você pense assim. Acho que seria melhor você ir embora."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Are you the leader of this gang?",
+   "pt": "Você é a líder desta gangue?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Gang?  We're hardly a gang.  But I am the one they all come to for direction.",
+   "pt": "Gangue? Mal somos uma gangue. Mas sou a pessoa a quem todos recorrem em busca de direção."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Zimmerman sent me.",
+   "pt": "O Zimmerman me mandou."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well, you look like a gang to me.",
+   "pt": "Bom, para mim vocês parecem uma gangue."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Goodbye",
+   "pt": "Tchau."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "(Looking a little nervous) What? Did he...",
+   "pt": "(Um pouco nervosa) O quê? Ele..."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "To put a bullet in your head.",
+   "pt": "Para meter uma bala na sua cabeça."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "To pay you back for killing his son.",
+   "pt": "Para acertar as contas com você por ter matado o filho dele."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "WHAT!!!  THOSE FUCKING PIECE OF SHIT BASTARDS! I\"LL KILL THEM, I\"LL SEND THEM ALL TO HELL!!",
+   "pt": "O QUÊ!!! AQUELES FILHOS DA PUTA, DESGRAÇADOS! VOU MATAR TODOS ELES, VOU MANDAR TODOS PARA O INFERNO!!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "No, you're the one that's going to hell.",
+   "pt": "Não, quem vai para o inferno é você."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Uh...who are you going to send to hell?",
+   "pt": "Hã... quem você vai mandar para o inferno?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "... the Regulators.  They were the ones that killed Josh!  I never would do any thing to hurt Josh.  It's the Regulators who are running Adytum, not Zimmerman.",
+   "pt": "... os Regulators. Foram eles que mataram o Josh! Eu jamais faria qualquer coisa para machucar o Josh. São os Regulators que mandam em Adytum, não o Zimmerman."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "This is a pathetic attempt to talk your way out of this.",
+   "pt": "Essa é uma tentativa patética de se safar na conversa."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Why would the Regulators kill Zimmerman's son?",
+   "pt": "Por que os Regulators matariam o filho do Zimmerman?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Josh lived here with me... a... I...I mean us.  He knew the truth behind what was going on.  The Regulators told him if he ever tried to contact his father or return to Adytum that they would kill him. They laughed at him... they were so sure he couldn't get to his father....",
+   "pt": "O Josh morava aqui comigo... com... eu... quer dizer, conosco. Ele sabia a verdade sobre o que estava acontecendo. Os Regulators disseram que, se ele tentasse falar com o pai ou voltar para Adytum, eles o matariam. Eles riram dele... tinham tanta certeza de que ele não chegaria ao pai..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "They killed him?  What did he do?",
+   "pt": "Eles o mataram? O que ele fez?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "How's our plan coming along?",
+   "pt": "Como está indo o nosso plano?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I'm still trying to get everything worked out.",
+   "pt": "Ainda estou tentando acertar tudo."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I'm not so sure it would help without the threat of violence to back it up. What we really need are some weapons from the Gun Runners.",
+   "pt": "Não tenho certeza de que ajudaria sem a ameaça de violência para sustentar. O que realmente precisamos é de algumas armas dos Gun Runners."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Well, where are these Gun Runners? Why don't you get some weapons from them?",
+   "pt": "Bem, onde ficam esses Gun Runners? Por que você não pega algumas armas com eles?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Oh, well, I offered. Goodbye.",
+   "pt": "Ah, bem, eu me ofereci. Tchau."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "They're a little to the east of here, but there's a Death Claw nest between us and them.  We have never even spoken with any of the Gun Runners. ",
+   "pt": "Ficam um pouco a leste daqui, mas existe um ninho de Destroçadores entre nós e eles. Nunca nem falamos com os Gun Runners."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Okay, give me the holodisk, and I'll go talk to the Gun Runners before I approach Zimmerman.",
+   "pt": "Certo, me dê o holodisco, e vou falar com os Gun Runners antes de me aproximar do Zimmerman."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "I hope that you can find a way to help us. Goodbye.",
+   "pt": "Espero que você consiga um jeito de nos ajudar. Tchau."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "What's wrong?",
+   "pt": "O que houve?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "They killed Zimmerman!",
+   "pt": "Mataram o Zimmerman!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "....Now we have no choice but to get those weapons from the Gun Runners. Will you help us?",
+   "pt": "...Agora não temos escolha a não ser conseguir aquelas armas com os Gun Runners. Você nos ajuda?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Thank you. May the Gods be with you on your journey.",
+   "pt": "Obrigada. Que os deuses estejam com você na sua jornada."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thank you for all your help. We're going to invade Adytum, we could use someone like you on our side.",
+   "pt": "Obrigada por toda a ajuda. Vamos invadir Adytum, e nos serviria ter alguém como você do nosso lado."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "No thanks, I've seen enough action this week.",
+   "pt": "Não, valeu. Já vi ação demais esta semana."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Sure, I'd be glad to take the Regulators down.",
+   "pt": "Claro, vou adorar derrubar os Regulators."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I'd like to talk to Zimmerman first.",
+   "pt": "Quero falar com o Zimmerman primeiro."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Well, thanks again for you help. Goodbye.",
+   "pt": "Bem, obrigada de novo pela ajuda. Tchau."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Great. Let's go.",
+   "pt": "Ótimo. Vamos."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I don't think that's a good idea, but you're welcome to try.",
+   "pt": "Não acho que seja uma boa ideia, mas você pode tentar."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "You ass! With the Gun Runners gone we will never even have the chance to arm our selves.  Get outta here your not  welcome here.",
+   "pt": "Imbecil! Com os Gun Runners fora do caminho, nunca teremos nem a chance de nos armar. Cai fora, aqui ninguém quer você."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I'm sorry.",
+   "pt": "Sinto muito."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Go stuff it.",
+   "pt": "Vá se ferrar."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I'm Going to go talk to Zimmerman give him this holodisk disk everything is going to be OK.",
+   "pt": "Vou falar com o Zimmerman, dar a ele este holodisco, e vai ficar tudo bem."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You know what? I'm going to kill you.",
+   "pt": "Sabe de uma coisa? Vou matar você."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "A...Wha?",
+   "pt": "Ã...Quê?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Go ahead. It's your funeral.  With out those guns we have nothing to back us up.",
+   "pt": "Vá em frente. O funeral é seu. Sem aquelas armas, não temos nada que nos sustente."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Go Away!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Your not welcome here.",
+   "pt": "Ninguém quer você aqui."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Get Lost.",
+   "pt": "Suma daqui."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Obrigada."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "My people are free.",
+   "pt": "O meu povo está livre."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "What happened to you did someone shoot you in the head?",
+   "pt": "O que aconteceu com você? Alguém deu um tiro na sua cabeça?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "You see Razor, leader of the Blades.",
+   "pt": "Você vê Razor, líder dos Blades."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "You see a very beautiful woman with a sad look in her eyes.",
+   "pt": "Você vê uma mulher muito bonita, com um olhar triste."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Please go away. I'm very busy.",
+   "pt": "Por favor, vá embora. Estou muito ocupada."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Thank you for helping us with the Regulators. Please feel free to stay as long as you want. You might want to check in with Miles and Smitty, they may be able to help you with your further travels.",
+   "pt": "Obrigada por nos ajudar com os Regulators. Fique o quanto quiser. Talvez valha a pena falar com o Miles e o Smitty; eles podem ajudar nas suas próximas viagens."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Hi, can I help you?",
+   "pt": "Oi, posso ajudar?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Hootzpah!",
+   "pt": "Hootzpah!"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "The name is Razor, I am the leader of the people you see here.   We live here at the whim of the Regulators of Adytum.",
+   "pt": "Meu nome é Razor, sou a líder do povo que você vê aqui. Vivemos aqui ao bel-prazer dos Regulators de Adytum."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Regulators? I've taken care of all of them.  Is that a problem?",
+   "pt": "Regulators? Eu cuidei de todos eles. Isso é um problema?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "You've killed them all?  That's not a problem at all.  My people can now live free lives with the people of Adytum",
+   "pt": "Você matou todos eles? Não é problema nenhum. Agora o meu povo pode viver livre ao lado do povo de Adytum."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I can't believe it.  You were able to kill them all.  The Blades and I thank you.",
+   "pt": "Não consigo acreditar. Você conseguiu matar todos eles. Os Blades e eu agradecemos."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "I have heard that the Regulators still control Adytum.  Are you not able to kill them all like you had hoped.",
+   "pt": "Ouvi dizer que os Regulators ainda controlam Adytum. Você não conseguiu matar todos, como esperava?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Don't worry, I'll take care of it.",
+   "pt": "Não se preocupe, eu resolvo isso."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I don't think I am going to be able to do it.",
+   "pt": "Acho que não vou conseguir."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "We would go with you, but without weapons the Regulators would kill us all.  There might be another possibility [Razor ponders a moment]  If you could get the Gun Runners to supply us weapons then a number of us could go with you.",
+   "pt": "Iríamos com você, mas sem armas os Regulators matariam todos nós. Pode haver outra possibilidade. [Razor pensa por um instante.] Se você conseguisse que os Gun Runners nos fornecessem armas, vários de nós poderiam ir com você."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Sounds good.  I'll go talk to them.",
+   "pt": "Parece bom. Vou falar com eles."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "I'll try to take the Regulators out myself again.",
+   "pt": "Vou tentar eliminar os Regulators por conta própria de novo."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Hello again,  I've heard that you have been playing with the Regulators.  I wanted to thank you for getting rid of them.  My people will be able to live with the people of Adytum in freedom now.",
+   "pt": "Olá de novo. Soube que você andou se metendo com os Regulators. Queria agradecer por se livrar deles. Agora o meu povo poderá viver em liberdade ao lado do povo de Adytum."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I'll just take care of Regulators myself",
+   "pt": "Eu cuido dos Regulators por conta própria."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "You will?  Well if you need help or have done it come back and talk to me.",
+   "pt": "É mesmo? Bem, se precisar de ajuda, ou quando tiver feito isso, volte e fale comigo."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/DEMOCRYP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Crypt.",
+   "pt": "Você vê um Cripta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ganger.",
+   "pt": "Você vê um membro de gangue."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Welcome to the gang, man.",
+   "pt": "Boas-vindas à gangue, cara."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We Crypts will bury those Fools.",
+   "pt": "Nós, os Criptas, vamos enterrar esses Tolos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm glad you're on on our side.",
+   "pt": "Que bom que você está do nosso lado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "With your help, we can kill them Fools.",
+   "pt": "Com a sua ajuda, a gente acaba com esses Tolos."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This town is all ours now.",
+   "pt": "Esta cidade agora é toda nossa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I like your style.",
+   "pt": "Gosto do seu estilo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You gotta get yourself some leather. You a Crypt now.",
+   "pt": "Você precisa arrumar uma roupa de couro. Agora você é Cripta."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "We don't want your kind around here, Fool.",
+   "pt": "A gente não quer gente da sua laia por aqui, Tolo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Get out, before we throw you out.",
+   "pt": "Saia daqui, antes que a gente te jogue pra fora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "If you start any trouble, the whole Crypt will come down on you.",
+   "pt": "Se você arrumar confusão, a Cripta inteira vai cair em cima de você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You made the wrong choice. Now you gonna be buried.",
+   "pt": "Você fez a escolha errada. Agora vai pra cova."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Scrapheap belongs to us.",
+   "pt": "Scrapheap é nossa."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "In Scrapheap, if you ain't with us, you are either a loser or a Fool. What are you?",
+   "pt": "Em Scrapheap, quem não está com a gente é perdedor ou Tolo. Qual é o seu caso?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You talking to me? Are you talking to me?",
+   "pt": "Tá falando comigo? Tá falando comigo?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "This ain't no game, man. You either a Crypt or you gonna be buried.",
+   "pt": "Isso não é brincadeira, cara. Ou você é Cripta ou vai pra cova."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Only Crypts got the right to wear leathers.",
+   "pt": "Só os Criptas têm o direito de usar couro."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Run, Fools, while you still have a chance to live.",
+   "pt": "Corram, Tolos, enquanto ainda têm chance de viver."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hey, Rayze, hunting season just openned, and Fools are on the list of dumb animals.",
+   "pt": "Ei, Rayze, a temporada de caça acabou de abrir, e os Tolos estão na lista dos animais burros."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hey guys, leave a Fool for me to kill.",
+   "pt": "Ei, pessoal, deixem um Tolo pra eu matar."
+  }
+ ]
+}

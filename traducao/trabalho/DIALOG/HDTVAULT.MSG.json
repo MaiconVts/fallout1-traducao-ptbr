@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/HDTVAULT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There seems to be a lock on this door.",
+   "pt": "Parece haver uma tranca nesta porta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door is already unlocked.",
+   "pt": "A porta já está destrancada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Those are inadequate for the job.",
+   "pt": "Isso não serve para o trabalho."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You bypass the electronic lock.",
+   "pt": "Você contorna a trava eletrônica."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You failed to bypass the electronic lock.",
+   "pt": "Você não conseguiu contornar a trava eletrônica."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  }
+ ]
+}

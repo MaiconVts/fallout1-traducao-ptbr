@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/BULLBORD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Bulletin Board.",
+   "pt": "Você vê um Quadro de Avisos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "NEED WORK?  The Far Go Traders are currently filling the following positions:",
+   "pt": "PRECISA DE TRABALHO?  Os Far Go Traders estão preenchendo as seguintes vagas:"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "1. Caravan Guards.  Must be in good physical condition and dependable.",
+   "pt": "1. Guardas de Caravana.  Precisa ter boa forma física e ser de confiança."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "2. Special Position.  Must be observant and willing to travel in dangerous territory.",
+   "pt": "2. Posição Especial.  Precisa ter olhar atento e disposição para viajar por território perigoso."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Own weapons and ammo required for all jobs.  Inquire with Rutger at the Far Go Traders office.",
+   "pt": "Armas e munição próprias são necessárias para todos os trabalhos.  Informe-se com o Rutger no escritório dos Far Go Traders."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  }
+ ]
+}

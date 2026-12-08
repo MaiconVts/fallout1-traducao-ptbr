@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/GATEDEMO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The guard is enraged and begins to attack.",
+   "pt": "O guarda fica furioso e começa a atacar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The guard is frightened by your power.",
+   "pt": "O guarda está apavorado com o seu poder."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Only Shadow Sword can intimidate this guard by his very presence. You must do so through words.",
+   "pt": "Só Shadow Sword consegue intimidar este guarda com a mera presença. Você precisa fazer isso com palavras."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You successfully swipe something from the guard.",
+   "pt": "Você afana algo do guarda com sucesso."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You have been spotted.",
+   "pt": "Você foi notado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The guard has nothing else on him.",
+   "pt": "O guarda não tem mais nada com ele."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The guard is unaffected.",
+   "pt": "O guarda não se abala."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "A Junktown gate guard.",
+   "pt": "Um guarda do portão de Junktown."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What are you doing in Junktown, stranger?",
+   "pt": "O que você faz em Junktown, viajante?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Looking for a little fun.",
+   "pt": "Procurando um pouco de diversão."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Give me everything you have!",
+   "pt": "Me dê tudo o que você tem!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Might you assist me in acquiring equipment?",
+   "pt": "Poderia me ajudar a conseguir equipamento?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nothing. Thank you. Good bye.",
+   "pt": "Nada. Valeu. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "There are a lot of things to do here. Let's see. You can practice your aim on the cows,\r\n or you can just wander around Junktown and see the sights, as long as you don't start any trouble.",
+   "pt": "Tem muita coisa para fazer por aqui. Vejamos. Você pode treinar a mira nas vacas,\r\n ou simplesmente passear por Junktown e conhecer o lugar, desde que não arrume confusão."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Is there anything else around here?",
+   "pt": "Tem mais alguma coisa por aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Fine! Give me everything you have!",
+   "pt": "Tudo bem! Me dê tudo o que você tem!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Thank you. Good bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, supposedly one of the old residents had a nasty gun hidden in his\r\n house, on the northwest side.  But nobody has every found it.",
+   "pt": "Bem, dizem que um dos antigos moradores escondeu uma arma perigosa na\r\n casa dele, no lado noroeste. Mas ninguém nunca a encontrou."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ok. Thank you for you time.",
+   "pt": "Certo. Valeu pelo seu tempo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Is there anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Ok, Ok, Ok. Please, don't hurt me.",
+   "pt": "Tá, tá, tá. Por favor, não me machuque."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Not a chance! Die scum!!",
+   "pt": "Nem pensar! Morra, escória!!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, supposedly the fellow who used to live in the building to the northwest had a pretty\r\n nasty gun.  Maybe you can find it.",
+   "pt": "Bem, dizem que o sujeito que morava no prédio ao noroeste tinha uma arma\r\n bem perigosa. Talvez você consiga encontrá-la."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry, I'm just a guard.  Try talking with some of the other residents.",
+   "pt": "Desculpe, sou só um guarda. Tente falar com outros moradores."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "This is just a taste of things which you can do when the full game comes out. You can either:\r\n kill everything that gets in your way, pilfer and sneak your way through situations, or you can\r\n talk your way out of trouble and into the graces of others.",
+   "pt": "Isto é só uma amostra do que você poderá fazer quando o jogo completo for lançado. Você pode:\n matar tudo o que aparecer no caminho, furtar e se esgueirar pelas situações, ou\n conversar para sair de encrencas e cair nas graças dos outros."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "When the full game comes out, you will be able to see more use of your skills than here.",
+   "pt": "Quando o jogo completo for lançado, você verá um uso maior das suas perícias do que aqui."
+  }
+ ]
+}

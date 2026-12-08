@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/CREDDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The door is locked. You have never seen a lock quite like this.",
+   "pt": "A porta está trancada. Você nunca viu uma fechadura como essa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door is closed, but it is unlocked.",
+   "pt": "A porta está fechada, mas destrancada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You try to open the door, but fail. You suddenly realized the door is locked.",
+   "pt": "Você tenta abrir a porta, mas não consegue. De repente, percebe que ela está trancada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to pick the lock on the door.",
+   "pt": "Você não consegue arrombar a fechadura da porta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You pick the lock on the door.",
+   "pt": "Você arromba a fechadura da porta."
+  }
+ ]
+}

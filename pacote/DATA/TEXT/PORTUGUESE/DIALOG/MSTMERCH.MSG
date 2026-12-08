@@ -1,0 +1,59 @@
+{100}{}{Você vê um Mestre Comerciante.}
+{101}{}{Prendam quem roubou!}
+{102}{}{...Não me importa o que dizem. Precisamos de peças novas... Ah, sim. Desculpe. O que posso fazer por você?}
+{103}{}{Quero um emprego.}
+{104}{}{Você tem um chip de água?}
+{105}{}{Nada, tchau.}
+{106}{}{Shek.}
+{107}{}{Claro, ótimo. Pode começar. Espere. Para qual função? Ah, guarda de caravana, certo? Sim, claro. Pode trabalhar para nós. Você parece capaz. Mais alguma coisa?}
+{108}{}{Não.}
+{109}{}{Sim, você tem um chip de água?}
+{110}{}{Veh?}
+{111}{}{Desculpe, não tenho tempo para bobagens!}
+{112}{}{Chip de água... hmm. Ah, aqueles velhos chips de controle de purificação dos Refúgios. Bem, tenho certeza de que falo por toda a cidade ao dizer que você não vai achar um aqui. Sem o equipamento certo, eles não valem nada. Só um Refúgio, ou talvez Necropolis, teria alguma utilidade para um. Por que pergunta?}
+{113}{}{Necropolis? Por que eles precisariam de um?}
+{114}{}{O chip do meu Refúgio quebrou e estou procurando um substituto.}
+{115}{}{Só curiosidade.}
+{116}{}{Não posso dizer.}
+{117}{}{É mesmo? Bem, como você provavelmente já ouviu, nós fornecemos muita água por toda a região. Tenho certeza de que podemos mandar uma caravana até o seu Refúgio, mediante uma taxa.}
+{118}{}{De quanto estamos falando?}
+{119}{}{Não sei se posso confiar em você.}
+{120}{}{Não, valeu.}
+{121}{}{É, se você diz.}
+{122}{}{Então sinto muito, acho que não posso ajudar.}
+{123}{}{Não pode confiar em mim?!? Costumam confiar em mim para entregar água a gente muito mais paranoica que você! O que você acha que somos? Terroristas?}
+{124}{}{Certo, tudo bem. Quanto dinheiro você quer para iniciar as caravanas?}
+{125}{}{Sinto muito. Não quis insinuar nada, mas não posso correr o risco.}
+{126}{}{Bem, se mudar de ideia, me avise. Agora fiquei com muita curiosidade.}
+{127}{}{Olá de novo.}
+{128}{}{Preciso de um chip de água.}
+{129}{}{Ainda estou procurando um chip de água.}
+{130}{}{Quero um emprego.}
+{131}{}{Tchau.}
+{132}{}{Claro, ótimo. Pode começar. Espere. Para qual função? Ah, guarda de caravana, certo? Sim, claro. Pode trabalhar para nós. Você parece capaz.}
+{133}{}{Já falamos sobre isso. Você topa pagar o preço para as caravanas de água começarem?}
+{134}{}{Antes você mencionou que Necropolis poderia ter um chip de água. Por que eles precisariam de um?}
+{135}{}{De quanto estamos falando?}
+{136}{}{Não, ainda não.}
+{137}{}{Bem, é só um palpite, na verdade. Tentamos abrir uma rota de caravana para Necropolis uma vez, mas eles se recusaram a negociar conosco. Ninguém em sã consciência recusa água hoje em dia, a não ser que tenha um suprimento confiável. Imagino que eles tenham o próprio purificador, ou teriam morrido há muito tempo. Então, quer que a gente envie uma caravana até o seu Refúgio?}
+{138}{}{Sim, quanto isso vai me custar?}
+{139}{}{Não, valeu.}
+{140}{}{Bem, é uma distância e tanto. 2000 Tampas devem cobrir a primeira caravana, e tenho certeza de que o seu Refúgio terá coisas para trocar e manter a gente por um tempo. Mas, com as nossas reservas atuais, imagino que só conseguiremos manter o seu Refúgio por mais uns 100 dias.}
+{141}{}{Certo, aqui está o dinheiro.}
+{142}{}{O Refúgio deve poder cobrir a maior parte do pagamento inicial. Que tal eu pagar 1000 no começo?}
+{143}{}{É uma boa distância, mas o Refúgio tem muitos bens para reembolsar o que você adiantar. Então, que tal 500?}
+{144}{}{Não tenho o dinheiro, volto quando tiver.}
+{145}{}{Parece que você não tem dinheiro suficiente, volte quando tiver. Lembre-se de que você precisa de }
+{146}{}{ Tampas.}
+{147}{}{Certo, posso começar a enviar as caravanas ao seu Refúgio hoje mesmo. Mas saiba que as caravanas ficam bem visíveis atravessando o deserto. Enviá-las nessa direção vai dar uma boa pista para quem estiver procurando o seu Refúgio. Ainda tem certeza de que quer que sejam enviadas?}
+{148}{}{Acho que não.}
+{149}{}{Sim, o Refúgio precisa de água.}
+{150}{}{Parece justo. A tecnologia dos Refúgios rende um bom preço aqui no Hub.}
+{151}{}{Sinto muito, mas só posso aceitar o pagamento integral.}
+{152}{}{Parece justo. A tecnologia dos Refúgios rende um bom preço aqui no Hub.}
+{153}{}{Sinto muito, mas só posso aceitar o pagamento integral.}
+{154}{}{Vai pagar o valor que pedi para as caravanas de água começarem a rodar?}
+{155}{}{Certo, elas partem em algumas horas.}
+{156}{}{Sinto muito, mas os Water Merchants não vão mais se associar a você.}
+{157}{}{Você tem as }
+{158}{}{ Tampas para começarmos a caravana de água até o seu Refúgio?}

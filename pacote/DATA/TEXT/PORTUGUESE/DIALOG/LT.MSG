@@ -1,0 +1,210 @@
+{100}{}{Você vê o Tenente do exército do Mestre.}
+{101}{LIEUT1}{Muito bem, o que temos aqui? Disseram-me que você deseja revelar informações da mais alta importância. Espero que seja verdade.}
+{102}{}{Hã, é.}
+{103}{}{Não para alguém tão feio quanto você.}
+{104}{}{Com uma condição.}
+{105}{}{Dã!}
+{106}{LIEUT1A}{Um insulto. Que divertido. Eu definiria essa palavra para você, mas seria um desperdício, não é? Vamos às suas duas opções: você me conta o que eu quero saber. Ou eu faço isso... do meu jeito.}
+{107}{}{Vou ficar com "nenhuma das anteriores".}
+{108}{}{Tá bem, mas com uma condição.}
+{109}{}{Tudo bem, eu conto. Fica do outro lado das montanhas, bem ao norte. Você vai encontrá-lo perto de uma rocha estranha, em forma de meia-cúpula... Agora, o que eu ganho com isso?}
+{110}{LIEUT1B}{Não me lembro de ter oferecido nada. Mas lhe darei os meus agradecimentos por me dizer onde fica o seu Refúgio. Tenho certeza de que o Mestre ficará... imensamente grato.}
+{111}{LIEUT2}{Que bom para nós dois. Agora, se não se importa, a localização do seu Refúgio.}
+{112}{}{É, hã... é, hã...}
+{113}{}{Com uma condição, colega.}
+{114}{}{Enganei você, não foi? Eu nunca vou contar!}
+{115}{}{Tá, tá! Só não me mate! Eu conto tudo o que sei!}
+{116}{LIEUT3}{Condições? Que encantador. Vamos, divirta-me com a sua... condição.}
+{117}{}{Quero a minha liberdade.}
+{118}{}{Ponha um saco na cabeça para eu conseguir suportar a sua presença.}
+{119}{}{Quero poder fazer algumas perguntas antes.}
+{120}{LIEUT4}{Que senso de humor esplêndido. Pena que eu não tenho um. Então... a localização do seu Refúgio, por favor.}
+{121}{}{Tudo bem, mas posso fazer algumas perguntas primeiro?}
+{122}{}{Não vou contar e você não pode me obrigar.}
+{123}{}{É, hã... é, hã...}
+{124}{LIEUT5}{Mas é claro, meu caro humano. Estou curioso para ver o que você vai perguntar.}
+{125}{}{O que você faz aqui?}
+{126}{}{Para quem você trabalha?}
+{127}{}{O que você quer comigo?}
+{128}{}{Que tal eu simplesmente ir embora agora?}
+{129}{LIEUT7}{Meu caro humano, este é o grande procriador! Aqui criaremos outros da raça superior e garantiremos a Unidade. É tudo muito glorioso, eu lhe garanto.}
+{130}{}{Fale sobre a Unidade.}
+{131}{}{Parece mesmo. Por que você precisa de tudo isso para, hã, procriar?}
+{132}{}{Então, quem está no comando?}
+{133}{LIEUT8}{No momento, há um pequeno... problema no processo reprodutivo. Estamos cuidando disso. Por ora, precisamos usar os Tanques para transformar humanos em Supermutantes. Você mesmo vai experimentar essa glória em instantes.}
+{134}{}{Ah, que ótimo. Mais algumas perguntas antes de eu... brilhar?}
+{135}{lieut8a}{Como eu poderia recusar um pedido formulado assim?}
+{136}{LIEUT9}{Claro. Temos todo o tempo do mundo... Confie em mim.}
+{137}{LIEUT10}{A Unidade é o nosso objetivo. É bem simples, na verdade. Certamente até você notou o declínio constante da civilização?}
+{138}{}{Bem, sim, mas...}
+{139}{LIEUT11}{O Supermutante é o próximo avanço na evolução humana. Para salvar o mundo, converteremos todos os indivíduos dignos. Simples, eficiente, glorioso.}
+{140}{}{Então você está transformando todo mundo em mutantes grandes, verdes e feios para salvar o mundo?}
+{141}{}{Em que vocês são mais avançados?}
+{142}{}{Mas não há escolha nenhuma.}
+{143}{LIEUT12}{A sua mente humana é mal equipada para lidar com isso, então um simples sim bastará por enquanto. Em breve todos no mundo serão convertidos, e a paz reinará.}
+{144}{}{E o livre-arbítrio?}
+{145}{}{Está me dizendo que não haverá guerra?}
+{146}{LIEUT13}{Por acaso você escolheu nascer neste mundo coberto de cinzas? Nós, os Supermutantes, somos os mais bem preparados para o mundo que vem. O que é a livre escolha perto da vida?}
+{147}{}{Discutível. Mas como vocês estão mais preparados que os humanos normais?}
+{148}{}{Mas é maldade obrigar as pessoas a viverem do seu jeito!}
+{149}{LIEUT14}{Intuitivamente óbvio até para o observador mais desatento. Somos altamente inteligentes e imunes a doenças. Os fortes sobrevivem! O nosso objetivo é aprimorar a raça humana.}
+{150}{}{Um objetivo e tanto. Como vocês ficaram assim?}
+{151}{LIEUT15}{Ah, as maravilhas da tecnologia. Antes da guerra, os cientistas humanos criaram um composto químico chamado FEV. Ele foi projetado para criar o ser humano perfeito.}
+{152}{}{Então você é o humano perfeito?}
+{153}{LIEUT16}{Melhor. Mais que humano. Eu também já fui humano. Como você, eu era uma lesma rastejando na lama, antes de ser exposto ao FEV e passar pela minha gloriosa transformação.}
+{154}{}{Então você planeja mergulhar todo mundo nesse FEV?}
+{155}{LIEUT17}{Exatamente. Agora você entendeu.}
+{156}{}{Ah, claro que entendi. Posso fazer mais algumas perguntas?}
+{157}{}{Mas isso é errado!}
+{158}{LIEUT18}{Ah, que decepção. Eu esperava tanto que você enxergasse a luz antes de... Bem, quando você for um de nós, tenho certeza de que entenderá. Então abraçará a Unidade.}
+{159}{}{Nunca! Isso é maligno. Maligno, estou dizendo!}
+{160}{}{Talvez. Posso fazer mais algumas perguntas primeiro?}
+{161}{LIEUT19}{Sem guerra e sem doença. Todos os Supermutantes são ligados pela Unidade. Somos a esperança do mundo.}
+{162}{}{Parece delírio para mim.}
+{163}{}{Como vocês são a esperança do mundo?}
+{164}{LIEUT20}{Todos trabalhamos para o Mestre, para sustentar a glória da Unidade. Ele foi o primeiro, entende.}
+{165}{}{Como você veio a trabalhar para ele?}
+{166}{}{O que é a Unidade?}
+{167}{LIEUT21}{Destino. Pura sorte. Eu fui o mais forte da minha leva a ser mergulhado no vírus, e sempre apoiei os ideais da Unidade e do Mestre, pois ele está certo. E, pela minha devoção, fui recompensado.}
+{168}{}{Que vírus?}
+{169}{}{Então, como é esse Mestre?}
+{170}{LIEUT22}{Antes da guerra, os humanos criaram um vírus chamado FEV para fazer o homem perfeito. Tiveram sucesso, como você pode ver claramente. O Mestre foi o primeiro a realmente usar o FEV em todo o seu potencial.}
+{171}{}{Então, onde está esse Mestre?}
+{172}{}{Como ele funciona?}
+{173}{LIEUT23}{Ele está ocupado com a Prole da Catedral. Eles realmente nos consideram deuses. Mas, também, quem pode culpá-los.}
+{174}{}{Nossa, não somos convencidos?}
+{175}{}{Vocês se acham deuses?}
+{176}{LIEUT24}{Honestidade é convencimento? Somos o próximo passo da evolução. Por meio da nossa Unidade, o mundo vai sobreviver. Onde está o convencimento nisso?}
+{177}{}{Que tal dentro dessa sua cabeça grotesca?}
+{178}{}{Bem, se você diz. Posso fazer mais algumas perguntas?}
+{179}{LIEUT25}{Claro que não. Somos simplesmente o futuro.}
+{180}{}{Eu não acredito em você.}
+{181}{}{Antes de o futuro chegar, tenho curiosidade sobre mais algumas coisas.}
+{182}{LIEUT26}{Ah, suspeito que isso esteja muito além da sua capacidade de compreensão. Mas não se preocupe. Em breve os seus olhos serão abertos para uma vida totalmente nova.}
+{183}{}{O que você quer dizer com isso!?}
+{184}{}{Antes de isso acontecer, tenho curiosidade sobre mais algumas coisas.}
+{185}{LIEUT27}{[O Tenente suspira.] Ainda não percebeu? Você é um Normal Primário. Em breve será um de nós.}
+{186}{}{Que tal "nem pensar"?}
+{187}{}{Antes de eu virar um idiota como você, tenho curiosidade sobre mais algumas coisas.}
+{188}{}{Por que me chamam de Normal Primário?}
+{189}{LIEUT28}{Pode perguntar. Não temos pressa.}
+{190}{LIEUT29}{Ele foi o nosso guia até o vírus que dá vida, e é o Pai de todos nós. E quer muito conhecer você. Espero que isso lhe seja uma honra.}
+{191}{}{Hã... tá. E esse vírus? O que é?}
+{192}{}{Antes de me conceder essa honra, que tal responder a mais algumas perguntas?}
+{193}{}{Onde ele está?}
+{194}{LIEUT30}{O FEV sofreu mutação por causa da radiação da guerra. Quem vive nestes Ermos desolados foi exposto a esse FEV mutante, ficando essencialmente imunizado contra os efeitos completos.}
+{195}{}{E daí?}
+{196}{}{Então vocês precisam de quem não foi contaminado para fazer Supermutantes?}
+{197}{LIEUT31}{Então você vem de um Refúgio e teve pouca exposição a esse vírus mutado. O FEV original dos Tanques deve funcionar muito bem em você.}
+{198}{}{E como você sabe disso?}
+{199}{LIEUT32}{Fizemos experimentos extensos com humanos para chegar a essa conclusão. O meu mestre vem procurando Refúgios fechados para provar as suas teorias. E agora você apareceu. Que gentileza a sua.}
+{200}{}{Você não vai encontrá-lo.}
+{201}{}{Bem, antes de isso acontecer, tenho curiosidade sobre mais algumas coisas.}
+{202}{LIEUT33}{Ah, nossa, você é mais inteligente do que eu pensava. Agora sabe por que precisamos do seu Refúgio.}
+{203}{}{Que pena que você não vai conseguir.}
+{204}{}{É um Refúgio grande. Que tal algumas respostas pequenas primeiro?}
+{205}{LIEUT34}{Indo? Acredito que... deixe-me verificar... Ora, sim, quase ri! Que maravilhosamente engraçado. O único lugar aonde você vai é o Tanque. Mas antes, vai me dizer onde fica o seu Refúgio.}
+{206}{}{Espero que você saiba lidar com rejeição.}
+{207}{LIEUT35}{Veremos, não é?}
+{208}{lieut35a}{Curiosamente, acredito que você não pretende me contar. Teremos que corrigir isso!}
+{209}{LIEUT36}{Sente-se melhor agora? Como a tortura é uma técnica tão grosseira, mas curiosamente satisfatória e eficaz, vou perguntar mais uma vez, com educação. Onde... fica... o Refúgio!}
+{210}{}{Eu. Não. Vou. Contar.}
+{211}{}{Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa.}
+{212}{LIEUT37}{Eu até esperava que você dissesse isso.}
+{213}{LIEUT37b}{E então? Num humor mais... tagarela? Onde estávamos? Ah, claro... o Refúgio.}
+{214}{}{Fica... fica... nos seus sonhos.}
+{215}{}{Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa.}
+{216}{LIEUT38}{Ah, me sinto bem melhor. E você? ... Agora, seja um bom humano e diga onde fica o seu Refúgio. Isto está ficando muito tedioso.}
+{217}{}{Vá para o inferno.}
+{218}{}{Eu conto! Só não me machuque mais!}
+{219}{}{Admiro tanto a sua determinação. Guardas, levem esse humano de volta para a cela e preparem-no para o mergulho. Quando for um de nós, esse humano nos dirá onde fica o Refúgio.}
+{220}{}{Se você tem tanta certeza de que eu conto depois do mergulho, então por que tudo isso?}
+{221}{LIEUT39a}{Bem, veja, há um pequeno inconveniente. Às vezes, não sempre, a memória de uma pessoa é, hã... como dizer... interrompida pelo mergulho. Então há uma pequena chance de você esquecer a localização.}
+{222}{}{Então vocês não podem me mergulhar.}
+{223}{}{Parece que estamos ferrados, nós dois.}
+{224}{LIEUT39b}{Infelizmente, neste ponto, preciso arriscar. Eu preciso dessa informação.}
+{225}{}{Eu conto.}
+{226}{}{É bom torcer para eu esquecer. Porque, se eu me lembrar de qualquer coisa disso, o seu couro é meu.}
+{227}{LIEUT40}{Excelente. Acho que você entende. Então tem certeza de que quer contar onde fica o Refúgio? A tortura pode ser tão prazerosa.}
+{228}{}{Sim, tenho certeza.}
+{229}{}{Agora que você falou, não.}
+{230}{}{Posso fazer algumas perguntas primeiro?}
+{231}{LIEUT40a}{Achei que você veria as coisas do meu jeito. Nenhuma dúvida?}
+{232}{}{Eu conto tudo.}
+{233}{}{Sim, mudei de ideia e nunca vou contar.}
+{234}{}{Posso fazer algumas perguntas primeiro?}
+{235}{LIEUT41}{Ah, isso é excelente. Sabe, eu cheguei a duvidar dos meus oficiais quando disseram que tinham capturado um Normal Primário. É tão bom ver você.}
+{236}{}{Vá para o inferno.}
+{237}{}{O que você quer comigo?}
+{238}{}{Dã!}
+{239}{LIEUT42}{Sim, você tem jeito com as palavras, não é? E é de palavras que precisamos, antes de...}
+{240}{}{O que quer dizer com "antes"?}
+{241}{}{Você não vai conseguir nada de mim!}
+{242}{LIEUT43}{Ora, quando você se tornar um de nós, é claro! Não posso ter um Normal Primário perfeitamente bom e não torná-lo um dos Escolhidos, não é mesmo? Depois que você me disser onde fica o seu Refúgio.}
+{243}{}{Contar? Você chega a ser engraçado.}
+{244}{}{Com uma condição.}
+{245}{LIEUT44}{Ah, que louvável. Chega de bobagem. Onde fica o seu Refúgio?}
+{246}{}{Não vou contar.}
+{247}{}{Bem... com uma condição.}
+{248}{LIEUT45f}{Bem, estou bastante impressionado. Meus espiões me disseram que você era cheia de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-na!}
+{249}{LIEUT46}{Ahh, teve uma boa soneca? Espero que sim. Mas agora é hora de ir ao que interessa.}
+{250}{}{Vá para o inferno.}
+{251}{}{O que você quer comigo?}
+{252}{LIEUT48}{A mente simplesmente se espanta com o seu intelecto. Por que as legiões ainda não se curvaram aos seus pés, nunca vou entender. Guardas, levem este caso perdido daqui!}
+{253}{LIEUT50}{Como eu disse...}
+{254}{lieut51}{Como eu já lhe disse antes...}
+{255}{LIEUT52}{Por favor, ouça com atenção desta vez. Eu disse...}
+{256}{lieut53}{Eu lhe disse...}
+{257}{LIEUT54}{Sabe, você me lembra uma barata que eu tive. Eu a esmaguei porque me irritava com os seus barulhinhos de correria. Lembre-se disso.}
+{258}{LIEUT55}{Você é um pequeno humano irritante, não é? Não vou repetir de novo.}
+{259}{LIEUT56}{A Unidade é o objetivo de todos os Supermutantes. Por meio do vírus FEV, vamos unir toda a humanidade em paz.}
+{260}{LIEUT57}{O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto.}
+{261}{LIEUT58}{O Mestre é o pai de todos nós.}
+{262}{LIEUT59}{Nada além de um dispositivo para favorecer os nossos planos. Não importa, todos os humanos serão Escolhidos... ou estarão mortos.}
+{263}{LIEUT60}{Os Tanques são onde o FEV é guardado, e onde vocês, Normais, se tornam um de nós. É claro que alguns morrem mortes horríveis e excruciantemente dolorosas, mas, enfim, são os ossos do ofício.}
+{264}{LIEUT61}{São humanos que não foram expostos à radiação. Costumam se sair melhor nos Tanques do que os outros. Você é um exemplo perfeito disso.}
+{265}{LIEUT62}{Foram construídos antes da guerra. Também são a nossa principal fonte de Normais Primários.}
+{266}{LIEUT63}{Morpheus. É bem divertido. Ele acha que é muito mais do que uma lesma que o Mestre recrutou para chefiar essa bobagem da Prole da Catedral. Ah, enfim. Ele também será mergulhado nos Tanques e provavelmente terá uma morte horrível... espero.}
+{267}{LIEUT64}{Isso não é importante agora.}
+{268}{LIEUT65}{Essa pergunta é irrelevante para a Unidade.}
+{269}{LIEUT66}{Não vou nem dignificar isso com uma resposta.}
+{270}{LIEUT45m}{Bem, estou bastante impressionado. Meus espiões me disseram que você era cheio de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-no!}
+{271}{LIEUT39f}{Ah, admiro tanto a sua determinação. Guardas, levem-na embora e preparem-na para o mergulho. Ela dirá onde fica o Refúgio dela quando for uma de nós.}
+{272}{LIEUT39m}{Admiro tanto a sua determinação. Guardas, levem-no para a cela e preparem-no para o mergulho. Ele dirá onde fica o Refúgio dele quando for um de nós.}
+
+
+# Lieutenant Tell-Me-Abouts generic responses
+{980}{LIEUT64}{Isso não é importante agora.}
+{981}{LIEUT65}{Essa pergunta é irrelevante para a Unidade.}
+{982}{LIEUT66}{Não vou nem dignificar isso com uma resposta.}
+
+#
+# Lieutenant Tell-Me-Abouts
+#
+
+
+{1000}{}{Unidade}
+{1001}{}{FEV}
+{1002}{}{Mestre}
+{1003}{}{Catedral}
+{1004}{}{Tanques}
+{1005}{}{Normais}
+{1006}{}{Refúgios}
+{1007}{}{Morpheus}
+{1008}{}{Vírus}
+
+{1100}{LIEUT56}{A Unidade é o objetivo de todos os Supermutantes. Por meio do vírus FEV, vamos unir toda a humanidade em paz.}
+{1101}{LIEUT57}{O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto.}
+{1102}{LIEUT58}{O Mestre é o pai de todos nós.}
+{1103}{LIEUT59}{Nada além de um dispositivo para favorecer os nossos planos. Não importa, todos os humanos serão Escolhidos... ou estarão mortos.}
+{1104}{LIEUT60}{Os Tanques são onde o FEV é guardado, e onde vocês, Normais, se tornam um de nós. É claro que alguns morrem mortes horríveis e excruciantemente dolorosas, mas, enfim, são os ossos do ofício.}
+{1105}{LIEUT61}{São humanos que não foram expostos à radiação. Costumam se sair melhor nos Tanques do que os outros. Você é um exemplo perfeito disso.}
+{1106}{LIEUT62}{Foram construídos antes da guerra. Também são a nossa principal fonte de Normais Primários.}
+{1107}{LIEUT63}{Morpheus. É bem divertido. Ele acha que é muito mais do que uma lesma que o Mestre recrutou para chefiar essa bobagem da Prole da Catedral. Ah, enfim. Ele também será mergulhado nos Tanques e provavelmente terá uma morte horrível... espero.}
+{1108}{LIEUT57}{O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto.}
+
+{1109}{LIEUT65}{Essa pergunta é irrelevante para a Unidade.}
+{1110}{LIEUT66}{Não vou nem dignificar isso com uma resposta.}
+{1111}{lieut45m}{Bem, estou bastante impressionado. Meus espiões me disseram que você era cheio de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-no!}
+{1112}{lieut39f}{Ah, admiro tanto a sua determinação. Guardas, levem-na embora e preparem-na para o mergulho. Ela dirá onde fica o Refúgio dela quando for uma de nós.}
+{1113}{lieut39m}{Admiro tanto a sua determinação. Guardas, levem-no para a cela e preparem-no para o mergulho. Ele dirá onde fica o Refúgio dele quando for um de nós.}

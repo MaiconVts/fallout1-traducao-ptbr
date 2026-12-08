@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/YOURROOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This door leads to your room. You have lived your entire life in this\r\n room, until now. Your fellow Vault citizens have told you that they\r\n will leave this room empty in your honor.",
+   "pt": "Esta porta leva ao seu quarto. Você viveu a vida inteira neste quarto, até agora. Os seus companheiros do Refúgio disseram que vão deixá-lo vazio em sua homenagem."
+  }
+ ]
+}

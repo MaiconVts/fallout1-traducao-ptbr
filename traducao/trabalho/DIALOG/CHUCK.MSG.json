@@ -1,0 +1,523 @@
+{
+ "arquivo": "DIALOG/CHUCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dark-skinned man adorned with bright scarves and trinkets.",
+   "pt": "Você vê um homem de pele escura, enfeitado com lenços coloridos e berloques."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Chuck, the gypsy fortune-teller.",
+   "pt": "Você vê Chuck, o cigano vidente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello, stranger. May I be of service?",
+   "pt": "Olá, visitante. Posso ser útil?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Uugh!",
+   "pt": "Uugh!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm just looking around, thanks.",
+   "pt": "Só estou dando uma olhada, valeu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm getting to know the people of Adytum.",
+   "pt": "Estou conhecendo o povo de Adytum."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Why do you assume that I need something?",
+   "pt": "Por que você presume que preciso de alguma coisa?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hmm. Don't worry, my simple friend, you have great things ahead.",
+   "pt": "Hmm. Não se preocupe, alma simples, grandes coisas aguardam você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "And what do you think of our town?",
+   "pt": "E o que você acha da nossa cidade?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It's okay.",
+   "pt": "É legal."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Don't like it much. Not too friendly.",
+   "pt": "Não gosto muito. Não é muito simpática."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You've done remarkably well, considering the hostile circumstances.",
+   "pt": "Você se saiu notavelmente bem, considerando as circunstâncias hostis."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm called Chuck. Welcome to Adytum. I'm afraid that most of the people here aren't too forthcoming with strangers, though.",
+   "pt": "Sou chamado de Chuck. Boas-vindas a Adytum. Receio que a maioria das pessoas aqui não seja muito aberta com forasteiros."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yeah, I noticed.",
+   "pt": "É, percebi."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "So, what's your job, Chuck?",
+   "pt": "E então, qual é o seu trabalho, Chuck?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "See you around, Chuck.",
+   "pt": "A gente se vê, Chuck."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Good journeys, wanderer.",
+   "pt": "Boas jornadas, viajante."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We all need something, don't we? And you wouldn't have talked to me if you didn't want something, whether information, conversation, or perhaps guidance. I can tell that you've been through a lot. What do you need?",
+   "pt": "Todos precisamos de algo, não é? E você não teria falado comigo se não quisesse alguma coisa, seja informação, conversa ou talvez orientação. Percebo que você já passou por muita coisa. De que você precisa?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh, I don't need anything, thanks.",
+   "pt": "Hã, não preciso de nada, valeu."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Now that you mention it, perhaps you can give me some advice.",
+   "pt": "Agora que você mencionou, talvez possa me dar um conselho."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[Chuck pulls out a set of Tarot cards.] Let me consult the cards. [Chuck shuffles the cards.]",
+   "pt": "[Chuck tira um baralho de Tarô.] Deixe-me consultar as cartas. [Chuck embaralha as cartas.]"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "[Chuck pulls out a card with a picture of a man in a lab coat with a computer in one hand, and a card with a man in power armor.] The Heirophant and the Prince of Wands in the south . . . great wisdom and nobility await in a place to the south.",
+   "pt": "[Chuck tira uma carta com a imagem de um homem de jaleco com um computador numa das mãos, e uma carta com um homem em Armadura Potente.] O Hierofante e o Príncipe de Paus ao sul... grande sabedoria e nobreza aguardam num lugar ao sul."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "[Chuck pulls out a card with a picture of a man with a vibro-blade and a flag.] The Prince of Swords in the north . . . you must face a powerful foe far to the north.",
+   "pt": "[Chuck tira uma carta com a imagem de um homem com uma lâmina vibratória e uma bandeira.] O Príncipe de Espadas ao norte... você deve enfrentar um inimigo poderoso bem ao norte."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "[Chuck pulls out a card with a picture of a radio tower, and a card with a picture of a man in a suit with a scepter.] The Tower and the Emperor . . . great change awaits by the hands of a powerful leader. Whether that change is death, I cannot tell.",
+   "pt": "[Chuck tira uma carta com a imagem de uma torre de rádio e outra com um homem de terno com um cetro.] A Torre e o Imperador... uma grande mudança aguarda, pelas mãos de um líder poderoso. Se essa mudança é a morte, não sei dizer."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "[Chuck pulls out a card with a picture of a man dancing on a nuclear warhead.] The Fool. I cannot help you; you must make your own way in the world.",
+   "pt": "[Chuck tira uma carta com a imagem de um homem dançando sobre uma ogiva nuclear.] O Louco. Não posso ajudar você; você deve fazer o seu próprio caminho no mundo."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hmm. Thanks for the advice.",
+   "pt": "Hmm. Valeu pelo conselho."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Do you actually believe this stuff?!",
+   "pt": "Você acredita mesmo nisso?!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "It works for me. If you don't want to believe then it's not for you.",
+   "pt": "Funciona para mim. Se você não quer acreditar, não é para você."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No offense, but it sounds like a load of superstition.",
+   "pt": "Sem querer ofender, mas isso parece um monte de superstição."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well, I guess we each have our own beliefs.",
+   "pt": "Bem, acho que cada um tem as suas crenças."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "If that is how you feel, then I suppose we have nothing more to discuss.",
+   "pt": "Se é assim que você se sente, suponho que não tenhamos mais nada a discutir."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Indeed, we do. And your universe is shaped by your beliefs, while my universe is shaped by my thoughts. We may not share beliefs, but I wish you well in your universe.",
+   "pt": "De fato, temos. E o seu universo é moldado pelas suas crenças, enquanto o meu é moldado pelos meus pensamentos. Podemos não compartilhar crenças, mas desejo tudo de bom a você no seu universo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "It is home.",
+   "pt": "É um lar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Uh, yeah. See you around.",
+   "pt": "Hã, é. A gente se vê."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Things do seem a little quite around here.",
+   "pt": "As coisas parecem um pouco quietas por aqui."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I know what you mean. I've seen a lot of suffering.",
+   "pt": "Sei o que quer dizer. Já vi muito sofrimento."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The Regulators make sure of that. The people of Adytum sometimes\r\n suffer because of their strict rules.",
+   "pt": "Os Regulators fazem questão disso. O povo de Adytum às vezes sofre por causa das regras rígidas deles."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I guess so. Well, see you around.",
+   "pt": "Acho que sim. Bem, a gente se vê."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "And you're okay with this?",
+   "pt": "E você está de acordo com isso?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Since I wish to stay here, I accept the Regulators as part of that\r\n which is Adytum. However, I do what I can to lighten their lives.",
+   "pt": "Como desejo permanecer aqui, aceito os Regulators como parte do que é Adytum. No entanto, faço o que posso para tornar a vida das pessoas mais leve."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You do not seem to agree with what they do.",
+   "pt": "Parece que você não concorda com o que eles fazem."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Is there anything else that you could do?",
+   "pt": "Há mais alguma coisa que você poderia fazer?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Regulators protect their own interests, and I must respect that.",
+   "pt": "Os Regulators protegem os próprios interesses, e devo respeitar isso."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yeah, whatever.",
+   "pt": "É, tanto faz."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't necessarily agree with that view, but can understand it.",
+   "pt": "Não concordo necessariamente com esse ponto de vista, mas consigo entendê-lo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "It's been good talking. See you around.",
+   "pt": "Foi bom conversar. A gente se vê."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, I'm only one person, but help in what way I can.\r\n I advise you to fight for what you believe in, but most of all, choose\r\n the fights that are worth fighting, and find the times when compromise and\r\n hope will win greater victories.",
+   "pt": "Bem, sou só uma pessoa, mas ajudo no que posso. Aconselho você a lutar pelo que acredita, mas, acima de tudo, a escolher as lutas que valem a pena e a reconhecer os momentos em que o compromisso e a esperança conquistarão vitórias maiores."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Do you have any other advice?",
+   "pt": "Você tem algum outro conselho?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "The people of Adytum have much to do in a normal day.\r\n They do not want their work to be found wanting at the end of the day.",
+   "pt": "O povo de Adytum tem muito a fazer num dia normal. Eles não querem que o seu trabalho seja considerado insuficiente ao fim do dia."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Yeah, well, whatever.",
+   "pt": "É, bem, tanto faz."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Things do seem a little quiet around here.",
+   "pt": "As coisas parecem um pouco quietas por aqui."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thank you. It has been difficult. We lose people to the Deathclaws\r\n sometimes, and winters can be hard, especially when the Hub traders don't\r\n come. But we are surviving.",
+   "pt": "Obrigado. Tem sido difícil. Perdemos gente para os Destroçadores às vezes, e os invernos podem ser duros, principalmente quando os comerciantes do Hub não vêm. Mas estamos sobrevivendo."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Good luck.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What is going on with the DeathClaws?",
+   "pt": "O que está acontecendo com os Destroçadores?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "They infest an area North-East from here, and can often take\r\n the lives of people given the task of trading with the Gun Runners.",
+   "pt": "Eles infestam uma área a nordeste daqui e muitas vezes tiram a vida de quem recebe a tarefa de negociar com os Gun Runners."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Hopefully you will find a solution.",
+   "pt": "Tomara que você encontre uma solução."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Yeah. Whatever.",
+   "pt": "É. Tanto faz."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Perhaps. I think Adytum will be here. Instead of going to the world,\r\n the world must come to us, like you have.",
+   "pt": "Talvez. Acho que Adytum continuará aqui. Em vez de irmos ao mundo, o mundo deve vir a nós, como você veio."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Hmm. I guess so.",
+   "pt": "Hmm. Acho que sim."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I'm a farmer. I also like to do a little bit of work on the buildings,\r\n restoring them and keeping them intact, and sometimes I give advice.",
+   "pt": "Sou fazendeiro. Também gosto de fazer uns trabalhos nos prédios, restaurando-os e mantendo-os de pé, e às vezes dou conselhos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What kind of advice?",
+   "pt": "Que tipo de conselho?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Yes, unfortunately. I think . . . it is a kind of crucible, that\r\n by surviving these hard times, we come to rely on each other and to learn\r\n the skills we need to survive. I think, eventually, mankind will be better for it.",
+   "pt": "Sim, infelizmente. Acho que... é uma espécie de prova de fogo: ao sobreviver a estes tempos difíceis, passamos a depender uns dos outros e a aprender as habilidades de que precisamos para sobreviver. Acho que, no fim, a humanidade sairá melhor disso."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I don't agree.  I have come across many gangs and raiders in my travels.\r\n They've become petty killers and thieves. I think that we all risk that eventually.",
+   "pt": "Não concordo. Cruzei com muitas gangues e invasores nas minhas viagens. Eles se tornaram assassinos e ladrões mesquinhos. Acho que todos corremos esse risco, no fim."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Perhaps you're right. Certainly those who survive will be stronger.",
+   "pt": "Talvez você tenha razão. Com certeza quem sobreviver será mais forte."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "They will eventually destroy themselves. And the people who will be\r\n left will be the ones who work together to survive, like us.",
+   "pt": "No fim, eles se destruirão. E as pessoas que restarão serão as que trabalham juntas para sobreviver, como nós."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm glad that some of the outsiders, like you, feel that way.\r\n We need to find ways to work together to build something new.\r\n It won't start here; we are too regulated, but it has to start somewhere.",
+   "pt": "Fico feliz que alguns forasteiros, como você, pensem assim. Precisamos encontrar jeitos de trabalhar juntos para construir algo novo. Não começará aqui, somos regulados demais, mas tem que começar em algum lugar."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Hello. What can I do for you?",
+   "pt": "Olá. O que posso fazer por você?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Just stopping by to say hello.",
+   "pt": "Só passei para dizer olá."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm looking for a little advice.",
+   "pt": "Estou procurando um conselho."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "May I ask what you do around here?",
+   "pt": "Posso perguntar o que você faz por aqui?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Hello, then. I hope you're doing well.",
+   "pt": "Olá, então. Espero que você esteja bem."
+  }
+ ]
+}

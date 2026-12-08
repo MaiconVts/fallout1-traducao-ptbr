@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/HTWRGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Hightower's guards.",
+   "pt": "Você vê um dos guardas do Hightower."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You better leave. Daren Hightower doesn't take visitors.",
+   "pt": "É melhor ir embora. Daren Hightower não recebe visitas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Your company is not desired.",
+   "pt": "A sua companhia não é desejada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Leave!",
+   "pt": "Saia!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You're not allowed here.",
+   "pt": "Você não tem permissão para estar aqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Go away, or you'll regret it.",
+   "pt": "Vá embora ou vai se arrepender."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This house is off limits to the likes of you.",
+   "pt": "Esta casa é proibida para gente como você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What the…  Get em!",
+   "pt": "Mas que...? Peguem!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You made a big mistake coming in here!",
+   "pt": "Você cometeu um grande erro vindo aqui!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What are you doing here?  You're dead meat.",
+   "pt": "O que você está fazendo aqui? Você já era."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Mmmm, looks good.",
+   "pt": "Mmmm, parece bom."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Is that Brahmin I smell?",
+   "pt": "Estou sentindo cheiro de Brahmin?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hook it to my veins!",
+   "pt": "Liga isso na minha veia!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Anything in the fridge?",
+   "pt": "Tem alguma coisa no refrigerador?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How much longer?",
+   "pt": "Quanto tempo ainda falta?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm hungry.",
+   "pt": "Estou com fome."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Is it almost ready?",
+   "pt": "Já está quase pronto?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm going to pass out!",
+   "pt": "Vou desmaiar!"
+  }
+ ]
+}

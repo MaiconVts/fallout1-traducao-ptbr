@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/GENMERCA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hello! What can I do for you?",
+   "pt": "Olá! Em que posso ajudar?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yeah, gimme everything you've got.",
+   "pt": "É, me dê tudo o que você tem."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Lub!",
+   "pt": "Lub!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm Lox. I'm a merchant.",
+   "pt": "Eu sou o Lox. Sou comerciante."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm Terrance. I'm a trader.",
+   "pt": "Eu sou o Terrance. Sou comerciante."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm Julian. I'm a tinker.",
+   "pt": "Eu sou o Julian. Sou funileiro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm Dale. I buy and sell small goods.",
+   "pt": "Eu sou o Dale. Compro e vendo mercadorias miúdas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm on a trip to Adytum to sell some goods.",
+   "pt": "Estou viajando para Adytum para vender algumas mercadorias."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm on a trip to Junktown to do some trading.",
+   "pt": "Estou viajando para Junktown para fazer uns negócios."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm on a trip to the Hub to barter my wares.",
+   "pt": "Estou viajando para o Hub para negociar as minhas mercadorias."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm on a trip to Necropolis to do some exploring.",
+   "pt": "Estou viajando para Necropolis para fazer umas explorações."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Aack!",
+   "pt": "Aaack!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Do you mind if I join you?",
+   "pt": "Você se importa se eu for com você?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure, come along. The company will be good.",
+   "pt": "Claro, venha junto. Companhia é sempre bem-vinda."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sorry, this company is already full.",
+   "pt": "Sinto muito, mas o grupo já está cheio."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sorry, but I don't think I can trust you.",
+   "pt": "Sinto muito, mas acho que não posso confiar em você."
+  }
+ ]
+}

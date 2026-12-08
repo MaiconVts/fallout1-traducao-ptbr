@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/ALYA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Alya, a desert raider.",
+   "pt": "Você vê Alya, uma invasora do deserto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I am Alya of the Khans. How might I help you today?",
+   "pt": "Eu sou Alya dos Khans. Como posso ajudar hoje?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm looking for a woman named Tandi. Have you seen her?",
+   "pt": "Estou procurando uma mulher chamada Tandi. Você a viu?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "How about a little kiss?",
+   "pt": "Que tal um beijinho?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why has your band of Raiders attacked Shady Sands?",
+   "pt": "Por que o seu bando de Invasores atacou Shady Sands?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No, thank you.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hooroo!",
+   "pt": "Hooroo!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "If she is one of those women from Shady Sands, maybe you should look there.\r\n Now go, I need to finish sharpening my knives. ",
+   "pt": "Se ela é uma daquelas mulheres de Shady Sands, talvez deva procurar lá. Agora vá, preciso terminar de afiar as minhas facas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Kiss this!",
+   "pt": "Beije isto!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "We do not attack those of Shady Sands. We are from the same place they are.\r\n It is only right that they share with us!",
+   "pt": "Nós não atacamos o povo de Shady Sands. Viemos do mesmo lugar que eles. É justo que dividam conosco!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "But you are hurting their livestock and terrifying them.",
+   "pt": "Mas vocês estão ferindo o gado deles e deixando todos aterrorizados."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That seems fair to me.",
+   "pt": "Isso me parece justo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Uh, yeah. I think I will be going now.",
+   "pt": "Hã, é. Acho que já vou indo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You sound just as wimpy as they are. Look, if they were in any trouble\r\n of starvation, then it is their own fault for not planning ahead.\r\n Consider what we do a trade in talents.",
+   "pt": "Você fala com a mesma frouxidão deles. Olha, se estão passando fome, a culpa é deles por não se planejarem. Considere o que fazemos uma troca de talentos."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "A trade in talents?!? How can this be a trade in talents? You don't\r\n give them anything.",
+   "pt": "Uma troca de talentos?!? Como pode ser uma troca de talentos? Vocês não dão nada a eles."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure, and chickens have three legs.",
+   "pt": "Claro, e galinha tem três pernas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Uh, yeah. I think I will be going now.",
+   "pt": "Hã, é. Acho que já vou indo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I am sorry, but I can't understand you. I'm sharpening my knives and would\r\n not like to be bothered.",
+   "pt": "Sinto muito, mas não consigo entender você. Estou afiando as minhas facas e não quero ser incomodada."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "We give them the most important thing possible. We give their dreary\r\n lives excitement.",
+   "pt": "Damos a eles a coisa mais importante possível. Damos emoção às vidas tediosas deles."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't think they want your type of excitement.",
+   "pt": "Duvido que queiram esse tipo de emoção."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I think I will make their lives boring again. I'll start with you!",
+   "pt": "Acho que vou deixar a vida deles chata de novo. Começo por você!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh, yeah. I think I will be going now.",
+   "pt": "Hã, é. Acho que já vou indo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I didn't ask. But since you obviously don't have any concept of fun,\r\n I think I will end your existence.",
+   "pt": "Eu não perguntei. Mas, como você claramente não faz ideia do que é diversão, acho que vou acabar com a sua existência."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Mocking me does not bode well for you. I suggest you leave my presence.",
+   "pt": "Zombar de mim não vai acabar bem para você. Sugiro que saia da minha presença."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Darn straight that it's fair. Now get out of my face.",
+   "pt": "Com certeza é justo. Agora saia da minha frente."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I am busy right now preparing for our next raid.",
+   "pt": "Estou ocupada agora, me preparando para o nosso próximo ataque."
+  }
+ ]
+}

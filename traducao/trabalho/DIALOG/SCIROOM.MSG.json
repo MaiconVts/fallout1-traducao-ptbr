@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/SCIROOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This room once belonged to esteemed scientists.",
+   "pt": "Esta sala já pertenceu a cientistas respeitados."
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "arquivo": "DIALOG/INVGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Paladin.",
+   "pt": "Você vê um Paladino."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Sorry, we're on alert. I can't talk right now.",
+   "pt": "Desculpe, estamos em alerta. Não posso conversar agora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Do you see anything.",
+   "pt": "Está vendo alguma coisa?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Those mutants will pay for what they did.",
+   "pt": "Aqueles mutantes vão pagar pelo que fizeram."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't worry, we have everything under control.",
+   "pt": "Não se preocupe, temos tudo sob controle."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I wouldn't stick around here if I were you initiate, there's likely\r\n to be more bloodshed.",
+   "pt": "Eu não ficaria por aqui se fosse você, Iniciante. É provável que haja mais derramamento de sangue."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Keep an eye out for us Initiate.",
+   "pt": "Fique de olho por nós, Iniciante."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I wouldn't stick around here if I were you stranger, there's likely\r\n to be more bloodshed.",
+   "pt": "Eu não ficaria por aqui se fosse você, viajante. É provável que haja mais derramamento de sangue."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Keep an eye out stranger, trouble's brewing.",
+   "pt": "Fique de olho, viajante. Vem encrenca por aí."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Saia."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Do not distract me, we're on alert.",
+   "pt": "Não me distraia, estamos em alerta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Keep quite.",
+   "pt": "Silêncio."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Stop wasting my time, initiate.",
+   "pt": "Pare de me fazer perder tempo, Iniciante."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Button your hatch stranger.",
+   "pt": "Feche a matraca, viajante."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Beat it stranger, before there's more bloodshed.",
+   "pt": "Suma daqui, viajante, antes que haja mais derramamento de sangue."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This world should be cleansed of these vile abominations.",
+   "pt": "Este mundo deveria ser purificado dessas abominações imundas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What was that?",
+   "pt": "O que foi isso?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "My feet hurt.",
+   "pt": "Meus pés estão doendo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "They will pay for this...",
+   "pt": "Eles vão pagar por isso..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Let them try that again.",
+   "pt": "Que tentem de novo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What the... Oh, it's nothing.",
+   "pt": "Que diab... Ah, não é nada."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Stay alert!",
+   "pt": "Fiquem alertas!"
+  },
+  {
+   "i": 22,
+   "n": 200,
+   "som": "",
+   "en": "Bob, what's your status?",
+   "pt": "Bob, qual é a sua situação?"
+  },
+  {
+   "i": 23,
+   "n": 201,
+   "som": "",
+   "en": "All clear.",
+   "pt": "Tudo limpo."
+  },
+  {
+   "i": 24,
+   "n": 202,
+   "som": "",
+   "en": "I don't think they're coming back.",
+   "pt": "Acho que eles não vão voltar."
+  },
+  {
+   "i": 25,
+   "n": 203,
+   "som": "",
+   "en": "Don't count on it.",
+   "pt": "Não conte com isso."
+  },
+  {
+   "i": 26,
+   "n": 204,
+   "som": "",
+   "en": "Have we heard back from the scouts?",
+   "pt": "Alguma notícia dos batedores?"
+  },
+  {
+   "i": 27,
+   "n": 205,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 28,
+   "n": 206,
+   "som": "",
+   "en": "Scouts report that everything is clear.",
+   "pt": "Os batedores informam que está tudo limpo."
+  },
+  {
+   "i": 29,
+   "n": 207,
+   "som": "",
+   "en": "Good.",
+   "pt": "Bom."
+  },
+  {
+   "i": 30,
+   "n": 208,
+   "som": "",
+   "en": "So, what were you working on this morning Ray?",
+   "pt": "Então, em que você estava trabalhando esta manhã, Ray?"
+  },
+  {
+   "i": 31,
+   "n": 209,
+   "som": "",
+   "en": "Just trying to increase the range on the plasma rifle.",
+   "pt": "Só tentando aumentar o alcance do fuzil de plasma."
+  },
+  {
+   "i": 32,
+   "n": 210,
+   "som": "",
+   "en": "Have you checked out the Gatling laser?",
+   "pt": "Você já viu o Laser Gatling?"
+  },
+  {
+   "i": 33,
+   "n": 211,
+   "som": "",
+   "en": "Yea, I assisted with the first prototype.",
+   "pt": "Já, ajudei com o primeiro protótipo."
+  },
+  {
+   "i": 34,
+   "n": 212,
+   "som": "",
+   "en": "Quit with the chatter!",
+   "pt": "Chega de conversa!"
+  },
+  {
+   "i": 35,
+   "n": 213,
+   "som": "",
+   "en": "Yes, sir. Sorry, sir.",
+   "pt": "Sim, senhor. Desculpe, senhor."
+  }
+ ]
+}

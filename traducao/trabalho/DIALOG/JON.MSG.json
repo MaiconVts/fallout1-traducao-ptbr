@@ -1,0 +1,621 @@
+{
+ "arquivo": "DIALOG/JON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Your guards said you had a job for me.",
+   "pt": "Seus guardas disseram que você tinha um serviço para mim."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't like your attitude, old man.",
+   "pt": "Não gosto da sua atitude, velhote."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Fluup.",
+   "pt": "Fluup."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I might . . . Have you ever dealt with a vicious murdering\r\n band of thieves before?",
+   "pt": "Talvez... Você já lidou antes com um bando cruel de ladrões assassinos?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Don't tell me. You've got a gang problem.",
+   "pt": "Não me diga. Você tem um problema com gangue."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What is it out here? Is there any place in the wasteland\r\n that doesn't have a gang problem?",
+   "pt": "O que é isso aqui? Existe algum lugar nos Ermos que não tenha problema com gangue?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I've dealt with a few.",
+   "pt": "Já lidei com algumas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh . . . You've dealt with gangs before ?",
+   "pt": "Hã... Você já lidou com gangues antes?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You could say that.",
+   "pt": "Pode-se dizer que sim."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What's your problem, old man? I just said that I had, didn't I?",
+   "pt": "Qual é o seu problema, velhote? Acabei de dizer que já lidei, não foi?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No I haven't, and I don't plan on starting now. Good day, sir.",
+   "pt": "Não, nunca lidei, e não pretendo começar agora. Bom dia, senhor."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Good, then you know how ruthless and bloodthirsty they can be.\r\n The Blades are the worst of them all, I'm afraid.\r\n We're a humble, god fearing town that is only trying to survive, and these\r\n . . . these . . . monsters . . . prey on us . . .\r\n [He whispers under his breath] and our children . . .",
+   "pt": "Ótimo, então você sabe como eles são cruéis e sedentos de sangue. Os Blades são os piores de todos, infelizmente. Somos uma cidade humilde, temente aos deuses, que só tenta sobreviver, e esses... esses... monstros... nos atacam... [Ele sussurra, quase sem voz] e as nossas crianças..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yeah, yeah, that's great. What's the job entail and what's it worth to ya?",
+   "pt": "Sim, sim, ótimo. Qual é o serviço e quanto paga?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What do you mean \"prey on you?\"",
+   "pt": "O que você quer dizer com \"atacam vocês\"?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Why don't you get your guards to do something about them?",
+   "pt": "Por que você não manda os seus guardas fazerem alguma coisa a respeito?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, the Regulators keep them from attacking us outright,\r\n but it's all they can do to keep our little community safe.\r\n They try to sneak in at night to kill our citizens, or to,\r\n to kidnap our children . . . and . . .\r\n [He stops a moment to compose himself before continuing]\r\n Just last week one of them burst through the north gate in the middle\r\n of the night with dynamite strapped to his body to blow up the Regulator's\r\n barracks . . . no doubt to weaken us enough so that they could launch\r\n a full scale attack.",
+   "pt": "Bem, os Regulators os impedem de nos atacar abertamente, mas é só o que conseguem fazer para manter a nossa pequena comunidade segura. Eles tentam entrar de noite para matar os nossos cidadãos, ou para, para sequestrar as nossas crianças... e... [Ele para um momento para se recompor antes de continuar] Na semana passada, um deles invadiu pelo portão norte no meio da noite com dinamite amarrada ao corpo para explodir o alojamento dos Regulators... sem dúvida para nos enfraquecer o bastante para lançar um ataque em larga escala."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What happened to him?",
+   "pt": "O que aconteceu com ele?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That sounds a bit extreme, doesn't it?",
+   "pt": "Isso parece um pouco exagerado, não acha?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Luckily, the Regulators killed him before he could complete his plan.\r\n I saw his body myself.",
+   "pt": "Por sorte, os Regulators o mataram antes que ele completasse o plano. Eu mesmo vi o corpo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I see. What would you like me to do about it?",
+   "pt": "Entendo. O que você gostaria que eu fizesse a respeito?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "So you didn't actually see this guy run into your town\r\n with dynamite strapped to his body?",
+   "pt": "Então você não viu esse sujeito entrar correndo na sua cidade com dinamite amarrada ao corpo?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'll give you 2000 caps to kill their leader! I want that bitch's head!",
+   "pt": "Dou a você 2000 Tampas para matar a líder deles! Quero a cabeça daquela vagabunda!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You seem to have something personal against her.",
+   "pt": "Parece que você tem algo pessoal contra ela."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Why just the leader?",
+   "pt": "Por que só a líder?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sounds good to me.",
+   "pt": "Parece bom para mim."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "They'll fall apart without her . . . her . . . vile influence.",
+   "pt": "Eles vão se desfazer sem ela... sem a sua... influência vil."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Sounds like a fun girl.",
+   "pt": "Parece uma garota divertida."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I've heard enough. I'll do it.",
+   "pt": "Já ouvi o bastante. Eu faço."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, right. I want no part of this sickness.",
+   "pt": "Hã, certo. Não quero fazer parte dessa doença."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "She had my son kidnapped, tortured and killed.\r\n They left him impaled on a post right outside the gates.",
+   "pt": "Ela mandou sequestrar, torturar e matar o meu filho. Deixaram-no empalado numa estaca bem na frente dos portões."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Those sick bastards . . . I'll take the job.",
+   "pt": "Aqueles doentes desgraçados... Aceito o serviço."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I don't think I want the job, after all.",
+   "pt": "Acho que não quero o serviço, afinal."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thank the gods. Finally, my son shall be avenged.\r\n The Blades camp is to the north of here. Come back when you've done the job.",
+   "pt": "Graças aos deuses. Finalmente o meu filho será vingado. O acampamento dos Blades fica ao norte daqui. Volte quando o serviço estiver feito."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "It was the middle of the night, as I told you. I was asleep.\r\n Luckily, the Regulators usually catch these barbarians before they even\r\n make it inside our town.",
+   "pt": "Foi no meio da noite, como eu disse. Eu estava dormindo. Por sorte, os Regulators costumam pegar esses bárbaros antes mesmo de entrarem na nossa cidade."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah, that's pretty lucky. Pretty convenient, too.",
+   "pt": "É, isso é muita sorte. E muito conveniente também."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I don't like how this all sounds. Count me out.",
+   "pt": "Não gosto de como tudo isso soa. Pode me tirar dessa."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Get out of here then! If you won't help Adytum, Adytum has no need for you!",
+   "pt": "Saia daqui, então! Se você não ajudar Adytum, Adytum não precisa de você!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I have no time for idiots. Get out of here.",
+   "pt": "Não tenho tempo para idiotas. Saia daqui."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I might just ignore that remark if you've come here to solve\r\n my problem for me.",
+   "pt": "Talvez eu ignore essa observação se você veio resolver o meu problema para mim."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What problem is that?",
+   "pt": "Que problema é esse?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What, that you're old and stupid?",
+   "pt": "O quê, que você é velho e burro?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Have you ever dealt with a vicious, murdering band of thieves before?",
+   "pt": "Você já lidou antes com um bando cruel de ladrões assassinos?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Don't tell me. You've got a gang problem.",
+   "pt": "Não me diga. Você tem um problema com gangue."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What is it out here? Is there any place in the wasteland that\r\n doesn't have a gang problem?",
+   "pt": "O que é isso aqui? Existe algum lugar nos Ermos que não tenha problema com gangue?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I've dealt with a few.",
+   "pt": "Já lidei com algumas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Not another backwater town with a gang problem! This is ridiculous!",
+   "pt": "Mais uma cidade perdida no meio do nada com problema de gangue! Isso é ridículo!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What would be convenient would be to put an end to their foulness\r\n once and for all!",
+   "pt": "Conveniente seria acabar com a imundície deles de uma vez por todas!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Let me guess - you want them dead.",
+   "pt": "Deixa eu adivinhar: você quer todos mortos."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "How can I help?",
+   "pt": "Como posso ajudar?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "There's a lot more going on here than I want to know about.\r\n I'll be going, now.",
+   "pt": "Está acontecendo muito mais coisa aqui do que eu quero saber. Estou indo embora."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What?! You again? What do you want now?",
+   "pt": "O quê?! Você de novo? O que você quer agora?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I've reconsidered. I'll take the job, old man.",
+   "pt": "Reconsiderei. Aceito o serviço, velhote."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I don't like your attitude, old man.",
+   "pt": "Não gosto da sua atitude, velhote."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "[He looks at you warily.] . . . The Blades camp is to the north of here.\r\n Come back when you've done the job, and I'll pay you 2000 caps.",
+   "pt": "[Ele olha para você com desconfiança.] ... O acampamento dos Blades fica ao norte daqui. Volte quando o serviço estiver feito, e eu pago 2000 Tampas."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Why haven't you taken care of it yet?",
+   "pt": "Por que você ainda não resolveu isso?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I changed my mind.",
+   "pt": "Mudei de ideia."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I'm working on it.",
+   "pt": "Estou trabalhando nisso."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Hey, back off old man.",
+   "pt": "Ei, calma, velhote."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Well, work faster. Don't bother me again until you've ended\r\n her miserable life!",
+   "pt": "Bem, trabalhe mais rápido. Não me incomode de novo até ter acabado com a vida miserável dela!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Have you done it?! Is she dead? Is she dead?",
+   "pt": "Já fez? Ela está morta? Está morta?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You need some help, old man. Yeah, she's dead.",
+   "pt": "Você precisa de ajuda, velhote. Sim, ela está morta."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Of course. I made her suffer as a personal favor to you.",
+   "pt": "Claro. Fiz com que ela sofresse, como um favor pessoal a você."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Thank the gods!!! Here's your money. You'll always be welcome in Adytum,\r\n my son.",
+   "pt": "Graças aos deuses!!! Aqui está o seu dinheiro. Adytum sempre terá as portas abertas para você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Finally she knows the taste of hell fire! Bless you, my son.\r\n [He wipes away a tear]. Here's an extra 500 caps for putting in the extra\r\n effort. You'll always be welcome here.",
+   "pt": "Finalmente ela conhece o gosto do fogo do inferno! Que os deuses abençoem você. [Ele enxuga uma lágrima.] Aqui estão mais 500 Tampas pelo esforço extra. As portas de Adytum estarão sempre abertas para você."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Have you done it?!? Is she dead? Is she dead?",
+   "pt": "Já fez?!? Ela está morta? Está morta?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Wipe the drool off your mouth and sit down, old man.\r\n There's something we need to talk about.",
+   "pt": "Limpe a baba da boca e sente-se, velhote. Temos algo para conversar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I've got something you need to hear.",
+   "pt": "Tenho algo que você precisa ouvir."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I've had enough of your impudence! Is she dead or not?!",
+   "pt": "Já aguentei demais a sua insolência! Ela está morta ou não?!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Here, listen to this.",
+   "pt": "Aqui, ouça isto."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "[As he listens to the holodisk he begins to shake and turn red.\r\n You think he might drop dead on the spot from sheer hate.]\r\n I'll kill all of you fucking bastards!",
+   "pt": "[Enquanto ouve o holodisco, ele começa a tremer e a ficar vermelho. Você acha que ele pode cair morto ali mesmo, de pura raiva.] Vou matar todos vocês, filhos da puta!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You bastard! You've brought the devils in to our home!",
+   "pt": "Canalha! Você trouxe os demônios para dentro da nossa casa!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You see middle aged man in civilian clothing.",
+   "pt": "Você vê um homem de meia-idade em roupas civis."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You see Jon Zimmerman, mayor of Adytum.",
+   "pt": "Você vê Jon Zimmerman, prefeito de Adytum."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Yeah, what do you want?",
+   "pt": "Sim, o que você quer?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I have something you should listen to about your son.",
+   "pt": "Tenho algo que você deveria ouvir sobre o seu filho."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Blorb.",
+   "pt": "Blorb."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I'm Jon Zimmerman, mayor of Adytum.  What's it to you?",
+   "pt": "Sou Jon Zimmerman, prefeito de Adytum. O que você tem a ver com isso?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Good to see you.",
+   "pt": "Bom ver você."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Thanks for all your help.",
+   "pt": "Obrigado por toda a ajuda."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "My son can now rest in peace.",
+   "pt": "Meu filho agora pode descansar em paz."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "My son is revenged.",
+   "pt": "Meu filho foi vingado."
+  }
+ ]
+}

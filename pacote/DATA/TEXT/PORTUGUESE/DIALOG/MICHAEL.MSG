@@ -1,0 +1,167 @@
+{100}{}{Você vê Michael.}
+{101}{}{Bem, acho que era esse o problema. Você devia procurar a médica, ela está no segundo andar.}
+{102}{}{Você está bem, até onde posso ver.}
+{103}{}{O almoxarifado é área restrita, meu filho. Só eu e mais duas pessoas temos acesso àquela sala. Se precisar de alguma coisa, fale comigo.}
+{104}{}{O almoxarifado é área restrita, senhora. Só eu e mais duas pessoas temos acesso àquela sala. Se precisar de alguma coisa, fale comigo.}
+{105}{}{Não me ouviu? Eu disse que as salas são área restrita.}
+{106}{}{Olá, Irmão. Em que posso ajudar?}
+{107}{}{Perdoe a pergunta, mas qual é a sua função na nossa Irmandade?}
+{108}{}{O que você faz por aqui?}
+{109}{}{Eu me machuquei. Pode me curar?}
+{110}{}{Urak Chufar!}
+{111}{}{Sinto muito, mas não entendo o que você quer. Se precisa de suprimentos, precisa ter autorização.}
+{112}{}{Taga ma.}
+{113}{}{Caroo!}
+{114}{}{Ainda não entendo você. Talvez precise procurar a médica. Ela está no segundo andar.}
+{115}{}{Você devia procurar a médica. Ela está no segundo andar.}
+{116}{}{Ah, nada tão glorioso quanto os nossos Paladinos. Eu só cuido do almoxarifado, entregando equipamentos e outros suprimentos às pessoas.}
+{117}{}{Quem me mandou aqui foi... o Bob. Ele quis que eu trouxesse aquela arma nova de alta tecnologia, aquela... coisinha. Disse para trazer logo.}
+{118}{}{Gostaria de retirar uma coisa. Como faço?}
+{119}{}{Ah, que bom. Tchau.}
+{120}{}{[Mentira Mal-Sucedida] Bob? Que Bob? Do que você está falando? Que arma nova de alta tecnologia? Preciso de mais detalhes do que isso, e quem quer que seja precisa me conseguir a autorização adequada. Não posso entregar nada sem autorização.}
+{121}{}{[Mentira Bem-Sucedida] Ah, você quer dizer a pistola laser? Certo, espere um instante. Não tenho nenhuma autorização de um Bob para entregar laser a ninguém. Ah, espere. Já entendi. Aquelas garotas lá embaixo acham que são muito engraçadas, não é? Queria que parassem de me importunar.}
+{122}{}{Bem, sabe como é. Pediram para eu não contar, mas é só porque gostam muito de você. Acho que uma delas tem uma queda por você.}
+{123}{}{Desculpe, eu não fazia ideia do que elas estavam tramando. Mandaram eu vir aqui dizer isso, e disseram que você ia achar o máximo.}
+{124}{}{Sinto muito. Foi uma péssima piada. Eu só estava brincando com você.}
+{125}{}{[Mentira Mal-Sucedida] Está fazendo de novo! Pare de me atormentar! Elas são tão cruéis! Não acredito que você desceria ao nível delas. Nós, homens, devemos ficar unidos.}
+{126}{}{Você está mentindo! Está de conluio com elas. Como pode ser tão cruel?}
+{127}{}{[Mentira Bem-Sucedida] Sério? Você não estaria me enganando de novo, estaria? Não, você parece um bom rapaz. Provavelmente forçaram você a fazer isso. Sabe, já flagrei Lara me olhando durante o Treinamento. Aposto que foi ela, certo?}
+{128}{}{É isso aí, acertou. Foi ela. Não diga que eu contei. Ela me mataria.}
+{129}{}{Não, desculpe. Eu só estava brincando com você. Ninguém me mandou aqui.}
+{130}{}{Está fazendo de novo! Pare de me atormentar! Vocês, mulheres, são tão cruéis!}
+{131}{}{[Mentira Bem-Sucedida] Sério? Você não estaria me enganando de novo, estaria? Não, você parece uma boa moça. Provavelmente forçaram você a fazer isso. Sabe, já flagrei Lara me olhando durante o Treinamento. Aposto que foi ela, certo?}
+{132}{}{É isso aí, acertou. Foi ela. Não diga que eu contei. Ela me mataria.}
+{133}{}{Não, desculpe. Eu só estava brincando com você. Ninguém me mandou aqui.}
+{134}{}{Bem, não sei o que dizer. Sempre tive uma queda por ela, mas não quis tomar a iniciativa, porque não sabia se ela sentia o mesmo. Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um jantar romântico. Muito obrigado. Você realmente alegrou o meu dia. Tome, leve isto. Deve achar alguma utilidade para elas. São granadas de pulso. Muito úteis contra robôs. Espero que nunca precise usá-las. Tchau.}
+{135}{}{Que feio da sua parte. Por que diria uma coisa dessas se não fosse verdade? Que gente!}
+{136}{}{Ah. Você tem um senso de humor estranho. Bem, não me incomode a menos que tenha algo para retirar.}
+{137}{}{Ah, aquelas garotas vivem pegando no meu pé. Não sei por que continuam com isso. Mas aquela Lara é mesmo bonitinha. Gosto dela há bastante tempo. Eu a conheci quando era mais nova. Era um doce de menina. Agora ela cresceu e me trata terrivelmente. Nunca fiz nada para merecer isso.}
+{138}{}{Bem, talvez ela goste de você. Já pensou nisso? Talvez ela só não saiba como se aproximar. Você devia convidá-la. Se você gosta mesmo dela, o que tem a perder?}
+{139}{}{Talvez ela goste de você.}
+{140}{}{Hã, é. Certo. Tchau.}
+{141}{}{Sabe de uma coisa, você tem razão. O que tenho a perder? Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um jantar romântico. Muito obrigado. Você realmente alegrou o meu dia. Tome, leve isto. Deve achar alguma utilidade para eles. São estimulantes de destreza. Cuidado, porque podem causar vício. Tchau.}
+{142}{}{Não, é improvável. As mulheres realmente me confundem às vezes. Consigo ler e entender qualquer esquema novo que ponham na minha frente, mas, quando o assunto é mulher, estou completamente perdido. Mesmo assim, obrigado.}
+{143}{}{Não, é improvável. Vocês, mulheres, realmente me confundem às vezes. Consigo ler e entender qualquer esquema novo que ponham na minha frente, mas, quando o assunto é mulher, estou completamente perdido. Mesmo assim, obrigado.}
+{144}{}{Você precisa ter a autorização adequada. Só algumas pessoas específicas podem autorizar a retirada de itens do almoxarifado.}
+{145}{}{Ah. Certo, valeu. Com quem eu preciso falar, então?}
+{146}{}{Recebi autorização para retirar uma coisa. Poderia conferir no terminal se já foi aprovada?}
+{147}{}{Quem pode me dar autorização?}
+{148}{}{Bem, há várias pessoas, na verdade, mas Talus é com quem você provavelmente deve falar. Talvez também queira procurar Mathia, que também pode ajudar.}
+{149}{}{Onde posso encontrar Mathia?}
+{150}{}{Onde está Talus?}
+{151}{}{Certo, valeu.}
+{152}{}{Mathia é assistente de Maxson. Tecnicamente, é assistente do Alto Ancião, mas trabalha com todos os outros Anciões. Ela costuma ficar nos Aposentos dos Anciões, no quarto andar.}
+{153}{}{Certo. Onde está Talus?}
+{154}{}{Certo. Valeu. Tchau.}
+{155}{}{Ora, ele está na sala de treinamento, à minha esquerda.}
+{156}{}{Ótimo. Agora, poderia também me dizer onde encontro Mathia?}
+{157}{}{E Mathia?}
+{158}{}{Valeu. Falo com você mais tarde.}
+{159}{}{Sim, durante o dia ela costuma ficar nos Aposentos dos Anciões, no quarto andar.}
+{160}{}{Agradeço. Você foi muito prestativo.}
+{161}{}{Bem, aqui está o Narco para o qual você tinha autorização. Cuidado com ele. Pode causar vício se for usado com frequência demais. Desintoxicação e tempo de recuperação não são nada divertidos, mas acho que no fundo é tudo a mesma coisa. Use por sua conta e risco. Posso fazer mais alguma coisa por você?}
+{162}{}{Não, é só isso. Valeu.}
+{163}{}{Sim, tenho mais uma coisa para retirar.}
+{164}{}{Bem, aqui está o Narco que você queria. É coisa útil. Tenho certeza de que vai servir. Precisa de mais alguma coisa?}
+{165}{}{Não, é só isso. Valeu.}
+{166}{}{Sim, tenho mais uma coisa para retirar.}
+{167}{}{Certo, tenho um pouco disso. Munição nunca é demais, não é? Pronto, aqui está. Mais alguma coisa?}
+{168}{}{Não, é só isso. Valeu.}
+{169}{}{Sim, tenho mais uma coisa para retirar.}
+{170}{}{Ah, essas podem ser realmente perigosas. Só se certifique de estar bem longe quando explodirem. Aqui está. Mais alguma coisa?}
+{171}{}{Não, é só isso. Valeu.}
+{172}{}{Sim, tenho mais uma coisa para retirar.}
+{173}{}{Ah, nada como uma boa arma ao seu lado. Mais alguma coisa?}
+{174}{}{Não, é só isso. Valeu.}
+{175}{}{Sim, tenho mais uma coisa para retirar.}
+{176}{}{A melhor defesa é o ataque. Ou era o contrário? Bem, não importa. Aqui está a sua armadura. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?}
+{177}{}{Não, é só isso. Valeu.}
+{178}{}{Sim, tenho mais uma coisa para retirar.}
+{179}{}{Bem, isto pode ser útil nas mãos certas. Aqui está. Mais alguma coisa?}
+{180}{}{Não, é só isso. Valeu.}
+{181}{}{Sim, tenho mais uma coisa para retirar.}
+{182}{}{Ah, mais uma coisa? Desculpe, devo ter deixado passar. Deixe-me ver.}
+{183}{}{Olá de novo. Como vai hoje? Em que posso ajudar?}
+{184}{}{Posso ajudar em alguma coisa? Você parece ter muito o que fazer.}
+{185}{}{Tenho uma coisa para retirar.}
+{186}{}{Nada, tchau.}
+{187}{}{Será que você poderia me ajudar? Acho que não. Saia da minha frente.}
+{188}{}{Certo, deixe-me ver aqui.}
+{189}{}{Ah, sim. Você tem autorização para retirar uma coisa.}
+{190}{}{Bem, na verdade, Sophia está precisando de umas granadas de pulso, mas ainda não tive chance de levá-las até ela. Acha que poderia levá-las para mim?}
+{191}{}{Claro. Pode entregar.}
+{192}{}{Desculpe, não tenho tempo. Espero que você ache outra pessoa.}
+{193}{}{Está me achando com cara de quê, o seu criado?}
+{194}{}{Certo, aqui estão. Sophia é uma das duas assistentes de Mestre Escriba de Vree. Ela costuma ficar na biblioteca, no terceiro andar.}
+{195}{}{Por que ainda não entregou os itens que lhe dei? Sophia está esperando por eles.}
+{196}{}{Desculpe. Poderia me dizer onde ela está de novo?}
+{197}{}{Eu perdi. Pode me dar mais?}
+{198}{}{Desculpe, perdi a noção do tempo.}
+{199}{}{Ha! Achou mesmo que eu ia entregar? Você é mais burro do que parece!}
+{200}{}{Ela costuma ficar na biblioteca, no terceiro andar.}
+{201}{}{Guardas! Temos um ladrão! Mostrem a ele o que fazemos com quem trai a Irmandade.}
+{202}{}{Guardas! Temos uma ladra! Mostrem a ela o que fazemos com quem trai a Irmandade.}
+{203}{}{Desculpe, não converso com gente como você.}
+{204}{}{Conversa fiada. Eu sabia que não devia ter confiado em alguém como você.}
+{205}{}{Não acredito que ainda tenha coragem de aparecer por aqui. Espero que as granadas tenham sido úteis, porque você nunca mais vai receber nada de mim. Não me importa quem supostamente dá autorização a você.}
+{206}{}{Ora, olá de novo. Sophia disse que você entregou as granadas. Foi muito gentil da sua parte. Ela está trabalhando numa versão melhor e precisava ver se os circuitos eram compatíveis.}
+{207}{}{O que você quer?}
+{208}{}{Só me dê o que tenho para retirar e saio do seu caminho.}
+{209}{}{Nada.}
+{210}{}{Pois bem. Deixe-me conferir se há algum pedido.}
+{211}{}{Certo, você precisa de munição, é isso? Bem, de que tipo?}
+{212}{}{Não sei.}
+{213}{}{10mm JHP (ponta oca).}
+{214}{}{10mm AP (perfurante).}
+{215}{}{Magnum .44 JHP (ponta oca).}
+{216}{}{Magnum .44 FMJ (encamisada).}
+{217}{}{14mm AP (perfurante).}
+{218}{}{.223 FMJ (encamisada).}
+{219}{}{5mm JHP (ponta oca).}
+{220}{}{5mm AP (perfurante).}
+{221}{}{Cartuchos de Escopeta.}
+{222}{}{Bem, você precisa descobrir que tipo de munição precisa antes que eu possa entregá-la. Basta examinar a arma para a qual pediu a munição. Quando descobrir, é só me chamar.}
+{223}{}{Ah, um lança-foguetes... nada como uma boa arma ao seu lado. Então, é só isso?}
+{224}{}{Não, é só isso. Valeu.}
+{225}{}{Sim, tenho mais uma coisa para retirar.}
+{226}{}{Ah, sim, aqui está a bela pistola que você procura. Então, é só isso?}
+{227}{}{Não, é só isso. Valeu.}
+{228}{}{Sim, tenho mais uma coisa para retirar.}
+{229}{}{A melhor defesa é o ataque. Ou era o contrário? Bem, não importa. Aqui está a sua armadura. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?}
+{230}{}{Não, é só isso. Valeu.}
+{231}{}{Sim, tenho mais uma coisa para retirar.}
+{232}{}{Hmmm... Armadura Potente. Cuide bem dela. Não posso entregar mais de um conjunto. Precisava de mais algum item?}
+{233}{}{Não, é só isso. Valeu.}
+{234}{}{Sim, tenho mais uma coisa para retirar.}
+{235}{}{Bem, isto pode ser útil nas mãos certas. Aqui está. Mais alguma coisa?}
+{236}{}{Não, é só isso. Valeu.}
+{237}{}{Sim, tenho mais uma coisa para retirar.}
+{240}{}{Estou procurando um Motivador Sistólico.}
+{241}{}{Você tem a autorização adequada?}
+{242}{}{Me mandaram aqui para buscar um Motivador Sistólico.}
+{243}{}{Não tenho, mas é imprescindível que eu consiga essa peça.}
+{244}{}{Kyle me mandou buscar a peça.}
+{245}{}{Não. Como consigo autorização?}
+{246}{}{Deixe-me ver aqui. (ele confere o terminal) Bem, não vejo nenhum pedido de Motivador Sistólico. Você precisa conseguir a autorização adequada.}
+{247}{}{Olhe só! Não quero confusão. Apenas me dê a maldita peça.}
+{248}{}{Vamos lá? Por favor. Eu preciso mesmo dessa peça.}
+{249}{}{Certo. Desculpe incomodar.}
+{250}{}{Não tem? O Armamento devia ter mandado uma ontem. Olhe, pode me ajudar? Se eu não conseguir essa peça, vou me dar mal. Tenho certeza de que o formulário chega ainda hoje.}
+{251}{}{Certo. Aqui está. Só não conte a ninguém que eu entreguei. Rhombus me mataria se soubesse que entreguei peças sem a autorização adequada.}
+{252}{}{Valeu. Tchau.}
+{253}{}{Eu daria a você se pudesse. Mas não posso. Não sem a autorização adequada.}
+{254}{}{Sabe, Michael, você é provavelmente um dos caras mais inteligentes com quem falei aqui. Mas não entendo por que está me dando tanto trabalho. Eu preciso mesmo dessa peça.}
+{255}{}{Ah... Bem. Acho que entendo. Mas não sei o que vou fazer.}
+{256}{}{Apenas me dê isso.}
+{257}{}{Sem autorização, não é possível obter peças de reposição.} 
+{258}{}{Vamos lá? Por favor. Eu preciso mesmo dessa peça.}
+{259}{}{Certo. Desculpe incomodar. Tchau.}
+{260}{}{Kyle? É por causa daquela Armadura Potente velha e sucateada?}
+{261}{}{Sim.}
+{262}{}{Não.}
+{263}{}{Pode dizer a ele que, quando devolver aquela unidade à sua glória original, só então ele terá a autorização de que precisa. Adeus.}
+{264}{}{Você não consegue. Primeiro Kyle precisa ver a Unidade que precisa de reparo. Se ele achar que o reparo se justifica, faz um pedido de peças. Rhombus analisa os pedidos e decide quais são viáveis. Vá falar com Kyle. Tchau.}
+{265}{}{Adeus.}
+{266}{}{Ah... é, bem, Kyle me mandou. Poderia conferir o terminal mais uma vez?}
+{267}{}{Mas Rhombus me mandou.}
+{268}{}{Você não vai levar a peça e ponto final. Já disse o que você precisa fazer e não vou repetir.}

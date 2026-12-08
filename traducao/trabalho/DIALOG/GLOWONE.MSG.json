@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/GLOWONE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing creature.",
+   "pt": "Você vê uma criatura resplandecente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Mmmm . . .",
+   "pt": "Mmmm . . ."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Ahhh . . .",
+   "pt": "Ahhh . . ."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The glowing one mumbles something and is then silent. He is\r\n drooling uncontrollably",
+   "pt": "O resplandecente murmura algo e depois se cala. Está babando\n sem parar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There is no response.",
+   "pt": "Não há resposta."
+  }
+ ]
+}

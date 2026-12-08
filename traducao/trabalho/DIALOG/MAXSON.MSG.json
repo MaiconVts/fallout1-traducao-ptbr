@@ -1,0 +1,2175 @@
+{
+ "arquivo": "DIALOG/MAXSON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see General Maxson.",
+   "pt": "Você vê o General Maxson."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What's the Brotherhood really about?",
+   "pt": "Qual é, de verdade, a razão de ser da Irmandade?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'll bet you know a lot of the history behind the Brotherhood.",
+   "pt": "Aposto que você sabe muito da história da Irmandade."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Heard any good rumors?",
+   "pt": "Ouviu algum boato interessante?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I have some information to report.",
+   "pt": "Tenho uma informação para relatar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That's all. Thanks.",
+   "pt": "É só isso. Valeu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "Gen_1",
+   "en": "Hello, youngster. Cabbot said you wanted to talk. Look I'm uh . . .\r\n I'm pretty stacked up right now, so I'll uh . . . I'll help you out as long\r\n as you don't start flappin' your gums too much. You know, outsiders are like that,\r\n always jawin' . . . Hehehe. Kinda like me, huh?",
+   "pt": "Olá, jovem. Cabbot disse que você queria falar comigo. Olha, eu estou... estou com a agenda lotada agora, então eu... eu te ajudo, desde que você não comece a ficar de lenga-lenga. Sabe como é, forasteiro é assim, vive tagarelando... Hehehe. Um pouco como eu, né?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Outsiders? What do you mean by that?",
+   "pt": "Forasteiros? O que quer dizer com isso?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How 'bout a few questions then?",
+   "pt": "Que tal umas perguntas, então?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "Gen_2",
+   "en": "I can't. I just moderate these endless damn meetings. There's four Elders,\r\n and me, you see? I break up fights and tie votes. Now, if all four vote to pick our\r\n noses while an army rolls in here and kicks our collective butt, there's not a helluva\r\n lot I can do about it.",
+   "pt": "Não posso. Eu só presido essas reuniões intermináveis. São quatro Anciões e eu, entende? Separo briga e desempato votação. Agora, se os quatro votarem para ficar coçando o nariz enquanto um exército invade isto aqui e nos dá uma surra coletiva, não tem muito o que eu possa fazer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, well.",
+   "pt": "Ah, tudo bem."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That stinks. Why don't you do something?",
+   "pt": "Que droga. Por que você não faz alguma coisa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "Gen_2a",
+   "en": "Tradition. It's hard to change our ways. Now, maybe if the Elders had some real info, they'd get off their brains and do something.",
+   "pt": "Tradição. É difícil mudar os nossos costumes. Agora, se os Anciões tivessem informação concreta, talvez saíssem da inércia e fizessem alguma coisa."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "Gen_3",
+   "en": "An Initiate not born here. You're the first Outsider we've let join in\r\n a long, long time. Well, near on twenty years now. ",
+   "pt": "Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why me?",
+   "pt": "Por que eu?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm flattered. How about some of those questions now?",
+   "pt": "Que honra. Que tal umas daquelas perguntas agora?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Gen_4",
+   "en": "Because we need to do something. An army's gatherin', Hub-caravans are\r\n disappearin', and our scouts sure as hell ain't gettin' the job done.\r\n So the Elders actually did something once and figured the right\r\n Outsider might have something to offer. That Outsider is you... We hope.",
+   "pt": "Porque precisamos fazer alguma coisa. Há um exército se reunindo, as caravanas do Hub estão sumindo, e os nossos batedores não estão dando conta do recado, isso eu garanto. Então, pela primeira vez, os Anciões fizeram alguma coisa e concluíram que a pessoa de fora certa poderia ter algo a oferecer. Essa pessoa é você... Esperamos."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What army?",
+   "pt": "Que exército?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What about these missing caravans?",
+   "pt": "E essas caravanas desaparecidas?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hmm. I guess there are some more things I need to ask then.",
+   "pt": "Hmm. Acho que ainda tenho outras coisas a perguntar, então."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What's the problem with the scouts?",
+   "pt": "Qual é o problema com os batedores?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I have some info you might want.",
+   "pt": "Tenho uma informação que talvez lhe interesse."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "Gen_5",
+   "en": "When we heard about the missing caravans, we sent out a few\r\n scouts east and the north. The ones who went north never returned. One came\r\n back from the east. He talked about a score of strange beings, all muscle\r\n with burnin' eyes. The Elder's aren't doin' squat, but I'm getting ready\r\n just the same.",
+   "pt": "Quando soubemos das caravanas desaparecidas, mandamos alguns batedores para o leste e para o norte. Os que foram para o norte nunca voltaram. Um voltou do leste. Falou de umas vinte criaturas estranhas, só músculo, com olhos em chamas. Os Anciões não estão fazendo nada, mas eu já estou me preparando mesmo assim."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Twenty isn't an army. Why are you worried?",
+   "pt": "Vinte não é um exército. Por que está preocupado?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sounds like your guy baked in the sun too long.",
+   "pt": "Parece que o seu homem tomou sol demais."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'll do what I can.",
+   "pt": "Vou fazer o que puder."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Did he say where to the east?",
+   "pt": "Ele disse em que parte do leste?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I have some info you might want.",
+   "pt": "Tenho uma informação que talvez lhe interesse."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "Gen_6",
+   "en": "They may or may not be good scouts, but don't question\r\n the truthfulness of my men. We can revoke your Initiate status at any time.",
+   "pt": "Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sounds like you need me more than I need you.",
+   "pt": "Parece que você precisa mais de mim do que eu de você."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpe."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "Gen_7",
+   "en": "That's it. I warned the Elders that bringin' in an Outsider could be trouble. (shouting aside) Guards! There's an Initiate here who needs some quiet time to discover some manners. ",
+   "pt": "Chega. Avisei aos Anciões que trazer alguém de fora podia dar problema. (aos gritos, para o lado) Guardas! Tem alguém aqui que precisa de um tempo quieto para aprender boas maneiras."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Gen_8",
+   "en": "You're an Outsider, but I expect you to learn our ways. I'll be watching. Now, ask your questions. ",
+   "pt": "Você veio de fora, mas espero que aprenda os nossos costumes. Estarei de olho. Agora, faça as suas perguntas."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "Gen_9",
+   "en": "Good. Anything else you need to ask? ",
+   "pt": "Ótimo. Mais alguma coisa que precise perguntar?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "Gen_10",
+   "en": "Deep in the mountains. He couldn't be more specific.",
+   "pt": "No fundo das montanhas. Ele não soube ser mais específico."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Too bad. Can I ask you a few more questions?",
+   "pt": "Que pena. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "What about to the north?",
+   "pt": "E ao norte?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Go ahead. ",
+   "pt": "Pode falar."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "Gen_11a",
+   "en": "Yeah, Fire away.",
+   "pt": "Claro, manda ver."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "Gen_11b",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "Gen_11c",
+   "en": "Shoot.",
+   "pt": "Diga."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "Gen_12",
+   "en": "I got a gut feeling there's a small force in the east and\r\n a much bigger one in the north. The Elders are collecting dust because\r\n none of the scouts returned from the north. I can't do anything but watch.",
+   "pt": "Tenho um pressentimento de que há uma força pequena no leste e uma bem maior no norte. Os Anciões estão acumulando poeira porque nenhum dos batedores voltou do norte. Não posso fazer nada além de observar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well, I'll do what I can.",
+   "pt": "Bem, vou fazer o que puder."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Why don't you do something?",
+   "pt": "Por que você não faz alguma coisa?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I think I'm in a bit over my head. Count me out.",
+   "pt": "Acho que me meti em coisa grande demais. Pode me tirar dessa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I have some info on that.",
+   "pt": "Tenho informações sobre isso."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "Gen_13",
+   "en": "Well the Merchants from the Hub told us a bunch of caravans\r\n disappeared on their way up north. I think there's an army in the mountains,\r\n but the Elders, well, they don't want to act until they're sure. ",
+   "pt": "Bem, os Comerciantes do Hub nos contaram que um monte de caravanas sumiu a caminho do norte. Acho que há um exército nas montanhas, mas os Anciões, bem, não querem agir enquanto não tiverem certeza."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Where did they disappear?",
+   "pt": "Onde elas desapareceram?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Aren't you the High Elder? Why don't you do something?",
+   "pt": "Você não é o Alto Ancião? Por que não faz alguma coisa?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Didn't you do anything?",
+   "pt": "Você não fez nada?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I have some info on that.",
+   "pt": "Tenho informações sobre isso."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "Gen_14",
+   "en": "The word I got was that the caravans disappeared around the\r\n southern tip of the mountains to the east. I imagine the Hub merchants can probably\r\n tell you more.",
+   "pt": "Ouvi dizer que as caravanas sumiram na ponta sul das montanhas a leste. Imagino que os comerciantes do Hub possam lhe contar mais."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks. I've got some more questions, if that's okay.",
+   "pt": "Valeu. Tenho mais algumas perguntas, se não se importa."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks. I'll talk to you later.",
+   "pt": "Valeu. Falo com você mais tarde."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I have some info on that.",
+   "pt": "Tenho informações sobre isso."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "Gen_15g",
+   "en": "See you around, Initiate. You're not so bad...for an Outsider.",
+   "pt": "Até mais, Iniciante. Você não é tão ruim assim... para quem veio de fora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "Gen_15n",
+   "en": "Goodbye, Initiate.",
+   "pt": "Adeus, Iniciante."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Gen_15b",
+   "en": "Goodbye!",
+   "pt": "Adeus!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "Gen_16",
+   "en": "I grew up too isolated here. Can you imagine spending your whole life inside one small place, then having to go out into the world? ",
+   "pt": "Eu cresci isolado demais aqui. Imagine passar a vida inteira num lugar pequeno e depois ter que sair para o mundo."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Well, as a matter a fact . . .",
+   "pt": "Bem, na verdade..."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I guess I'm destined to be your scout, then.",
+   "pt": "Acho que estou destinado a ser o seu batedor, então."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "So because they didn't get out, I get to do your dirty work. Forget it.",
+   "pt": "Ou seja, como eles não saíram de lá, sobra para mim o seu trabalho sujo. Esqueça."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "Gen_17",
+   "en": "Then you understand the problem. To survive, we need someone who knows the outside. Like you. ",
+   "pt": "Então você entende o problema. Para sobreviver, precisamos de alguém que conheça o lado de fora. Como você."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Ok, I'll do it.",
+   "pt": "Está bem, eu faço."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I've got my own problems. I pass.",
+   "pt": "Já tenho os meus próprios problemas. Passo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Gen_18",
+   "en": "Well . . . with what I guess is coming, we don't have time for anyone\r\n who's gonna . . . not contribute. Now, you either work with us, or you take a hike.",
+   "pt": "Bem... com o que eu acho que vem por aí, não temos tempo para quem não vai... contribuir. Ou você trabalha com a gente, ou vai dar uma volta."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Well, if you put it that way, I'm in.",
+   "pt": "Bem, se você coloca assim, eu entro."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Looks like a nice day for a stroll.",
+   "pt": "Parece um bom dia para um passeio."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "Gen_19",
+   "en": "Your choice. Hope you can live with it. ",
+   "pt": "A escolha é sua. Espero que consiga viver com ela."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Gen_20",
+   "en": "What? It's who we are and what we live for. It's ideals. As you spend\r\n more time with us, hopefully, you'll understand.",
+   "pt": "O quê? É quem nós somos e aquilo por que vivemos. São ideais. Conforme passar mais tempo conosco, espero que você entenda."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yeah, but what do you actually do?",
+   "pt": "Sim, mas o que vocês fazem de fato?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm not too sure about this.",
+   "pt": "Não tenho muita certeza disso."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Gen_21",
+   "en": "Our main goal is to survive. The Scribes copy old plans for weapons or design new ones, and the Knights make the guns from 'em. Most guns come from us.",
+   "pt": "O nosso objetivo principal é sobreviver. Os Escribas copiam projetos antigos de armas ou criam novos, e os Cavaleiros fabricam as armas a partir deles. A maioria das armas vem de nós."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You trade the weapons to the Hub?",
+   "pt": "Vocês trocam as armas com o Hub?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "That's all you do?",
+   "pt": "É só isso que vocês fazem?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Makes sense. There's a couple of other things I need to ask.",
+   "pt": "Faz sentido. Há mais algumas coisas que preciso perguntar."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Gen_22",
+   "en": "That's the way we get our supplies.",
+   "pt": "É assim que conseguimos os nossos suprimentos."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Okay, I get it. There's a couple of other things I need to ask.",
+   "pt": "Certo, entendi. Há mais algumas coisas que preciso perguntar."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Okay. I need to get going now, though.",
+   "pt": "Certo. Mas preciso ir agora."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Guess I'm not too sure about this.",
+   "pt": "Não estou com muita certeza disso."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Gen_23",
+   "en": "All? It's damn important. It's critical to our survival.",
+   "pt": "Só isso? É muito importante. É fundamental para a nossa sobrevivência."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Whatever. I need to ask a few more questions.",
+   "pt": "Tanto faz. Preciso fazer mais algumas perguntas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Yeah, well, it's stupid.",
+   "pt": "Pois é, é uma bobagem."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Ok, thanks. I really should be going now, though.",
+   "pt": "Certo, valeu. Mas eu preciso mesmo ir agora."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "Gen_26",
+   "en": "Then you need to get sure. Because being unsure is bound to get you killed.",
+   "pt": "Então trate de ter certeza. Porque a dúvida vai acabar matando você."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "The more I know, the more sure I'll be.",
+   "pt": "Quanto mais eu souber, mais certeza vou ter."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "Gen_28",
+   "en": "Look I don't have time for a story that long right now. Here. All of us grew up on this. ",
+   "pt": "Olha, não tenho tempo para uma história tão longa agora. Tome. Todos nós crescemos com isto."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "Gen_29n",
+   "en": "There's rumors concerning the missing caravans in the Hub, as well as the strange army brewing in the eastern mountains. ",
+   "pt": "Há boatos sobre as caravanas desaparecidas no Hub, e também sobre o estranho exército que está se formando nas montanhas do leste."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Certo."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "What army?",
+   "pt": "Que exército?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "What about these missing caravans?",
+   "pt": "E essas caravanas desaparecidas?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I have some info on that.",
+   "pt": "Tenho informações sobre isso."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Gen_29b",
+   "en": "I don't take stock in rumors. ",
+   "pt": "Eu não dou crédito a boatos."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Gen_30",
+   "en": "Ahh . . . Hello again, Initiate. Are things going well? ",
+   "pt": "Ahh... Olá de novo, Iniciante. As coisas estão indo bem?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Pretty good. Can I ask you a few more questions?",
+   "pt": "Muito bem. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Well, actually, it sucks.",
+   "pt": "Bem, na verdade, está uma droga."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Yes, thanks, but I gotta go.",
+   "pt": "Sim, valeu, mas preciso ir."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "Gen_32",
+   "en": "I'm sorry we're not what you're used to but you could show a little self-discipline. ",
+   "pt": "Lamento que não sejamos como você está acostumado, mas você poderia mostrar um pouco de autodisciplina."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Sorry. Can I ask you a few more questions?",
+   "pt": "Desculpe. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Why? This place is a joke?",
+   "pt": "Por quê? Este lugar é uma piada?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I have to get going. Bye.",
+   "pt": "Preciso ir. Tchau."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "Gen_34",
+   "en": "What the hell do you want now? ",
+   "pt": "O que diabos você quer agora?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I want to know why an idiot is in charge here.",
+   "pt": "Quero saber por que um idiota está no comando aqui."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I need to ask a few more questions.",
+   "pt": "Preciso fazer mais algumas perguntas."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Never mind, thanks.",
+   "pt": "Deixa para lá, valeu."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "Gen_35",
+   "en": "Whaddya got? ",
+   "pt": "O que você tem?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Sorry, I didn't really have anything.",
+   "pt": "Desculpe, na verdade eu não tinha nada."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "The Hub caravans are being taken by huge, green mutants. They're gathering an army.",
+   "pt": "As caravanas do Hub estão sendo levadas por mutantes enormes e verdes. Eles estão reunindo um exército."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "There's a large army to the north controlled by someone called the Master.",
+   "pt": "Há um grande exército ao norte, controlado por alguém chamado o Mestre."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "Gen_36",
+   "en": "You've seen 'em? This might actually get the Elders to do something.\r\n I'm gonna get on this, thanks!",
+   "pt": "Você os viu? Isso pode finalmente fazer os Anciões agirem. Vou cuidar disso, obrigado!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "Gen_38",
+   "en": "Uh . . . What's he plan to do with this . . . army of his? ",
+   "pt": "Hã... E o que ele pretende fazer com esse... exército dele?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "He plans to take over the Brotherhood, the Hub, Junktown . . . everyone.",
+   "pt": "Ele pretende dominar a Irmandade, o Hub, Junktown... todo mundo."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "How much you paying for this information?",
+   "pt": "Quanto você vai pagar por essa informação?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "Gen_39",
+   "en": "Finally! Well this'll get the Elders  off their butts. We'll fortify the Fortress and surprise those damn mutants.",
+   "pt": "Finalmente! Isto vai tirar os Anciões da preguiça. Vamos fortificar a Fortaleza e pegar esses malditos mutantes de surpresa."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "No! You don't understand. They are turning people into mutants and adding them to their army.",
+   "pt": "Não! Você não entende. Eles estão transformando pessoas em mutantes e acrescentando-as ao exército."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "Gen_40",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "So, by the time they get here, they'll be unstoppable. And they have advanced weapons, like yours. You don't stand a chance.",
+   "pt": "E daí que, quando chegarem aqui, serão imparáveis. E têm armas avançadas, como a sua. Vocês não têm chance."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Well, okay. Maybe digging in is the right thing.",
+   "pt": "Bem, certo. Talvez se entrincheirar seja a coisa certa."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "Gen_41",
+   "en": "So what's your alternative?",
+   "pt": "Então qual é a sua alternativa?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Help me attack the Master's base. I know where it is.",
+   "pt": "Ajude-me a atacar a base do Mestre. Eu sei onde fica."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "Gen_42",
+   "en": "Hmmm. Not a bad plan. Tell you what, let me go try and beat it into the Elders. No guarantees, but I'll try.",
+   "pt": "Hmmm. Não é um plano ruim. Vou te dizer uma coisa: vou tentar enfiar isso na cabeça dos Anciões. Sem garantias, mas vou tentar."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "Gen_43",
+   "en": "Then get out. I have work to do.",
+   "pt": "Então saia. Tenho trabalho a fazer."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "Gen_44",
+   "en": "Pretty interesting set of priorities and loyalties you got there.",
+   "pt": "Um conjunto de prioridades e lealdades bem interessante o seu."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Loyal to me. 500 in Hub script. Take it or leave it.",
+   "pt": "Minha lealdade é só comigo. 500 Hub Scripts. Pegue ou largue."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Oh . . . yeah. Okay, I'll tell you. He plans to take over everyone and everything.",
+   "pt": "Ah... certo. Está bem, eu conto. Ele pretende dominar todo mundo e tudo."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "Gen_44a",
+   "en": "I'll take it. We need the information to save lives.",
+   "pt": "Fechado. Precisamos da informação para salvar vidas."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Pretty simple. He's changing humans into mutants and he's got advanced weapons. He plans to take over everything.",
+   "pt": "Bem simples. Ele está transformando humanos em mutantes e tem armas avançadas. Pretende dominar tudo."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "Gen_44b",
+   "en": "Well, if he does, hope you find a place to use your scripts.",
+   "pt": "Bem, se ele conseguir, espero que você ache um lugar para gastar os seus Hub Scripts."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "Gen_45",
+   "en": "Well, how about nothing! Guards, kick this fool out. By God!\r\n We'll defend the Brotherhood without your damn help.",
+   "pt": "Bem, que tal nada! Guardas, ponham este tolo para fora. Por Deus! Defenderemos a Irmandade sem a sua maldita ajuda."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "Gen_46",
+   "en": "What do you think you're doing? Put that down. Put it down now!",
+   "pt": "O que você pensa que está fazendo? Largue isso. Largue agora!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "Gen_47",
+   "en": "That's it. Guards! Take this idiot away!",
+   "pt": "Chega. Guardas! Levem este idiota daqui!"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "Gen_48",
+   "en": "Hey, hey, hey, hey! Hold on now. Stop that. Stop it right now!",
+   "pt": "Ei, ei, ei, ei! Calma aí. Pare com isso. Pare agora mesmo!"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "Gen_49",
+   "en": "Like I said...",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "Gen_50",
+   "en": "I said...",
+   "pt": "Eu disse..."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "Gen_51",
+   "en": "I am not in the habit of repeating myself. So open your ears.",
+   "pt": "Eu não tenho o hábito de me repetir. Então abra bem os ouvidos."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "Gen_52",
+   "en": "Look I told ya' already. It's not my fault if you didn't get it.",
+   "pt": "Olha, eu já disse. Não é culpa minha se você não entendeu."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "Gen_52a",
+   "en": "That's where you are. You want the long version, go talk to Vree.",
+   "pt": "É onde você está. Se quiser a versão longa, vá falar com Vree."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "Gen_52b",
+   "en": "Mathia's my assistant.",
+   "pt": "Mathia é o meu assistente."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "Gen_53",
+   "en": "Oh, he's a good kid, even if he does want to be a Scribe.",
+   "pt": "Ah, é um bom garoto, mesmo querendo ser Escriba."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "Gen_54",
+   "en": "Vree's the head Scribe.  She's usually in the Library, she always likes to talk. ",
+   "pt": "Vree é a Escriba-Chefe. Costuma ficar na Biblioteca, e adora conversar."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "Gen_55",
+   "en": "We keep weapon specs and history there.",
+   "pt": "Guardamos lá as especificações das armas e a nossa história."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "Gen_56",
+   "en": "Rhombo's been here a long time. A bit stiff, but a helluva soldier.",
+   "pt": "Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "Gen_58",
+   "en": "Hehehe. A fine, handsome, upstanding man. The High Elder position is to mediate the meetings between the Elders. You see, two years ago I got talked into it. If I'd of known then...",
+   "pt": "Hehehe. Um homem fino, bonito e íntegro. O cargo de Alto Ancião é mediar as reuniões entre os Anciões. Veja bem, há dois anos me convenceram a aceitar. Se eu soubesse na época..."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "Gen_59",
+   "en": "Well you see there's four of them and that's about all they can ever agree on. They can't even agree if they want to piss, much less pick a pot to piss in.",
+   "pt": "Bem, veja só, são quatro, e é só nisso que eles conseguem concordar. Nem se entendem se querem mijar, quanto mais em que penico mijar."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "Gen_60",
+   "en": "Well that's what you are. Initiates train and learn to become knights or scribes.",
+   "pt": "Bem, é isso que você é. Os Iniciantes treinam e aprendem para se tornarem cavaleiros ou escribas."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "Gen_61",
+   "en": "Well, Scribes copy down the weapon specs. We've got information all the way back to\r\n my granddad. Sometimes a scribe comes up with a new idea for a weapon. Hehehe. Doesn't happen too often.\r\n They all answer to Vree.",
+   "pt": "Bem, os Escribas copiam as especificações das armas. Temos informações que vêm desde o meu avô. Às vezes um escriba tem uma ideia nova para uma arma. Hehehe. Não acontece com frequência. Todos respondem a Vree."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "Gen_62",
+   "en": "The Knights make the weapons. And when he's good enough, a Knight can advance to become a Paladin and then an Elder and so forth. Right now Rhombus is the head of the Knights.",
+   "pt": "Os Cavaleiros fabricam as armas. E, quando está bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, Rhombus é o chefe dos Cavaleiros."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "Gen_63",
+   "en": "Paladins are in charge of all security and outside activities. I remember tradin' with the Hub, goin' on scouting missions for the Elders. Ah man, those ware a good times.",
+   "pt": "Os Paladinos cuidam de toda a segurança e das atividades externas. Lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, rapaz, aqueles eram bons tempos."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "Gen_64",
+   "en": "The Hub's down to the southeast. They trade us food and things for the weapons we make here. Now if you're ever down there, you talk to Butch Harris.",
+   "pt": "O Hub fica ao sudeste. Eles nos trocam comida e outras coisas pelas armas que fazemos aqui. Agora, se algum dia você for lá, fale com Butch Harris."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "Gen_65",
+   "en": "Butch is the head of the Far Go Traders. He's a little slimy, but he's not a total waste. Unlike those Water Merchants. Bunch of damn vultures, all of 'em.",
+   "pt": "Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "Gen_66",
+   "en": "They're the main ones we trade with. Not totally trustworthy, but not as bad as the others. ",
+   "pt": "São os principais com quem negociamos. Não são totalmente confiáveis, mas não são tão ruins quanto os outros."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "Gen_67",
+   "en": "You can't trust them. A few years ago, they offered us Water for a huge stockpile of weapons. We told them no, and you know what they did? Sent in thieves to steal the weapons! We caught 'em, but the Elders voted down going to the Hub to teach the merchants a lesson.",
+   "pt": "Não dá para confiar neles. Há alguns anos, ofereceram Água em troca de um estoque enorme de armas. Dissemos não, e sabe o que fizeram? Mandaram ladrões roubar as armas! Pegamos os sujeitos, mas os Anciões votaram contra ir ao Hub dar uma lição nos comerciantes."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "Gen_68",
+   "en": "Holo discs? Hmm? I haven't seen those in a while.",
+   "pt": "Holodiscos? Hmm? Faz tempo que não vejo um desses."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "Gen_69",
+   "en": "Vree has it someplace in the Library.",
+   "pt": "Vree guarda isso em algum lugar da Biblioteca."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "Gen_70",
+   "en": "Roger Maxson huh? Well he led our people here in the great Exodus, started the Brotherhood from scratch. Quite a leader.",
+   "pt": "Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "Gen_71",
+   "en": "Well that was when my granddad, Roger Maxson, led his soldiers here and started the Brotherhood. He never mentioned where they came from, but it  doesn't really matter, 'cause...well, this is our home now.",
+   "pt": "Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "Gen_72",
+   "en": "Well I believe there's an army massing to the north and in the mountains to the east, but I don't have any way to prove it. The Elders, they won't even listen. ",
+   "pt": "Bem, acredito que haja um exército se reunindo ao norte e nas montanhas do leste, mas não tenho como provar. Os Anciões nem querem ouvir."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "Gen_73",
+   "en": "A bunch of religious whackos, if you ask me. I think their main church is in the Boneyard.",
+   "pt": "Um bando de fanáticos religiosos, se quer saber. Acho que a igreja principal deles fica no Boneyard."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "Gen_75",
+   "en": "Well I don't know a lot. There's a bunch of gangs around there, as well as Adytum and the Children of the Cathedral. Not much else. It's pretty damn desolate.",
+   "pt": "Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "Gen_76",
+   "en": "Well, there's not much to tell. I never ran into any of them. I've heard they're a problem for the people of Adytum, though.",
+   "pt": "Bem, não há muito o que contar. Nunca topei com nenhum deles. Ouvi dizer que são um problema para o povo de Adytum."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "Gen_77",
+   "en": "That's a settlement down in the Boneyard. I went there...oh...a long time ago. I was on a scouting mission for the Elders.",
+   "pt": "É um povoado no Boneyard. Fui até lá... ah... faz muito tempo. Era uma missão de reconhecimento para os Anciões."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "Gen_78",
+   "en": "Oh. Just another stupid rumor. Some people say it's a huge fanged monster and others say it's a vampire.",
+   "pt": "Ah. Só mais um boato idiota. Uns dizem que é um monstro enorme de presas, outros dizem que é um vampiro."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "Gen_79",
+   "en": "Oh, I don't know anything about that.",
+   "pt": "Ah, não sei nada sobre isso."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "Gen_80",
+   "en": "What was that? No. I don't believe I've ever heard of it.",
+   "pt": "O que foi isso? Não. Acho que nunca ouvi falar."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "Gen_81a",
+   "en": "Hell if I know.",
+   "pt": "Sei lá, droga."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Surprised to see me? And let you have all the fun?",
+   "pt": "Surpreso de me ver? E deixar você ter toda a diversão?"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "How did you convince the Elders?",
+   "pt": "Como você convenceu os Anciões?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "Gen_82a",
+   "en": "Oh wasn't hard at all.  I just calmly explained the situation. And bingo here we are. Lead on, my friend.",
+   "pt": "Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente, meu amigo."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "Gen_83",
+   "en": "What are you doing in here? This is for Elders.",
+   "pt": "O que você está fazendo aqui? Isto é para os Anciões."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Sorry, I'll just leave.",
+   "pt": "Desculpe, já vou sair."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "I don't care, I'm staying.",
+   "pt": "Não me importo, vou ficar."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "Gen_84",
+   "en": "Good, now shut the door on the way out.",
+   "pt": "Bom, agora feche a porta ao sair."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "Gen_84a",
+   "en": "I'm telling you, Do not interfere.",
+   "pt": "Estou avisando: não interfira."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "Gen_85",
+   "en": "Ha! You forget. I used to teach this stuff.",
+   "pt": "Ha! Você esquece. Eu costumava ensinar isso."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "Gen_86",
+   "en": "Contrary to opinion, we don't want soldiers will no brains whatsoever.",
+   "pt": "Ao contrário do que dizem, não queremos soldados sem cérebro nenhum."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "Gen_87",
+   "en": "Well, I suggest you talk to my assistant, Mathia, about that.",
+   "pt": "Bem, sugiro que fale com a minha assistente, Mathia, sobre isso."
+  },
+  {
+   "i": 177,
+   "n": 300,
+   "som": "",
+   "en": "Maybe you can tell me? Everyone here seems to be on edge. It's like\r\n you are getting ready to go to war, but no one knows with who.",
+   "pt": "Talvez você possa me dizer. Todo mundo aqui parece tenso. É como se estivessem se preparando para a guerra, mas ninguém sabe contra quem."
+  },
+  {
+   "i": 178,
+   "n": 301,
+   "som": "",
+   "en": "Do you have any clues as to what's behind the disappearance of the caravans?",
+   "pt": "Você faz ideia do que está por trás do desaparecimento das caravanas?"
+  },
+  {
+   "i": 179,
+   "n": 302,
+   "som": "",
+   "en": "I'll go scout out the area to the north and then report what I find.",
+   "pt": "Vou explorar a região ao norte e depois relatar o que encontrar."
+  },
+  {
+   "i": 180,
+   "n": 303,
+   "som": "",
+   "en": "For 500 caps, I'll check out what's going on up there.",
+   "pt": "Por 500 Tampas, eu vou ver o que está acontecendo lá."
+  },
+  {
+   "i": 181,
+   "n": 304,
+   "som": "",
+   "en": "For 1000 caps, I'll check out what's going on up north.",
+   "pt": "Por 1000 Tampas, eu vou ver o que está acontecendo no norte."
+  },
+  {
+   "i": 182,
+   "n": 305,
+   "som": "",
+   "en": "I'm not sure if I want to get involved right now.",
+   "pt": "Não sei se quero me envolver agora."
+  },
+  {
+   "i": 183,
+   "n": 306,
+   "som": "",
+   "en": "Would it be possible for me to get a hold of some better weapons?",
+   "pt": "Seria possível arranjar armas melhores?"
+  },
+  {
+   "i": 184,
+   "n": 307,
+   "som": "",
+   "en": "Just a few questions first.",
+   "pt": "Só algumas perguntas antes."
+  },
+  {
+   "i": 185,
+   "n": 308,
+   "som": "",
+   "en": "No, I'll see you after I find out what's going on up there.",
+   "pt": "Não, vejo você depois que descobrir o que está acontecendo lá."
+  },
+  {
+   "i": 186,
+   "n": 309,
+   "som": "",
+   "en": "Ok, bye",
+   "pt": "Certo, tchau."
+  },
+  {
+   "i": 187,
+   "n": 310,
+   "som": "",
+   "en": "How do you know that your scouts didn't desert?",
+   "pt": "Como sabe que os seus batedores não desertaram?"
+  },
+  {
+   "i": 188,
+   "n": 311,
+   "som": "",
+   "en": "I believe I have ran into these creatures you are describing. They are not to be\r\n taken lightly.",
+   "pt": "Acredito que já topei com essas criaturas que você descreve. Não devem ser subestimadas."
+  },
+  {
+   "i": 189,
+   "n": 312,
+   "som": "",
+   "en": "Please forgive me. What do you think is the cause of the disappearance?",
+   "pt": "Perdoe-me. O que você acha que causou o desaparecimento?"
+  },
+  {
+   "i": 190,
+   "n": 313,
+   "som": "",
+   "en": "Go ahead. Revoke it. See if I care.",
+   "pt": "Vá em frente. Revogue. Veja se eu ligo."
+  },
+  {
+   "i": 191,
+   "n": 314,
+   "som": "",
+   "en": "Sorry, but it would be too risky for me to go up there right now.",
+   "pt": "Desculpe, mas seria arriscado demais eu ir até lá agora."
+  },
+  {
+   "i": 192,
+   "n": 315,
+   "som": "",
+   "en": "Alright, I'll go, but can I get some better weapons first?",
+   "pt": "Certo, eu vou, mas posso ter armas melhores antes?"
+  },
+  {
+   "i": 193,
+   "n": 316,
+   "som": "",
+   "en": "Ok, I'll do it for 1000 caps.",
+   "pt": "Certo, eu faço por 1000 Tampas."
+  },
+  {
+   "i": 194,
+   "n": 317,
+   "som": "",
+   "en": "Take it or leave it.",
+   "pt": "Pegar ou largar."
+  },
+  {
+   "i": 195,
+   "n": 318,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa para lá."
+  },
+  {
+   "i": 196,
+   "n": 319,
+   "som": "",
+   "en": "Ok, Ok, I'll do it for free.",
+   "pt": "Está bem, está bem, eu faço de graça."
+  },
+  {
+   "i": 197,
+   "n": 320,
+   "som": "",
+   "en": "Very well, I'll see you when I get back.",
+   "pt": "Muito bem, vejo você quando voltar."
+  },
+  {
+   "i": 198,
+   "n": 321,
+   "som": "",
+   "en": "I have found proof that it is this army which is causing that disappearance\r\n of the caravans. It is an army of mutants. You have good reason to be worried. They look very\r\n formidable.",
+   "pt": "Encontrei provas de que é esse exército que está causando o desaparecimento das caravanas. É um exército de mutantes. Você tem bons motivos para se preocupar. Parecem muito formidáveis."
+  },
+  {
+   "i": 199,
+   "n": 322,
+   "som": "",
+   "en": "It's apparent that someone needs to go up there and check it out.",
+   "pt": "É evidente que alguém precisa ir lá e verificar."
+  },
+  {
+   "i": 200,
+   "n": 323,
+   "som": "",
+   "en": "It's going to take more than a \"gut feeling\" to get me to risk my life\r\n by going up there.",
+   "pt": "Vai ser preciso mais do que um \"pressentimento\" para eu arriscar a vida indo até lá."
+  },
+  {
+   "i": 201,
+   "n": 324,
+   "som": "",
+   "en": "I consider my life to be a fairly important priority.",
+   "pt": "Considero a minha vida uma prioridade bastante importante."
+  },
+  {
+   "i": 202,
+   "n": 325,
+   "som": "",
+   "en": "I just don't think I am ready for the task.",
+   "pt": "Simplesmente não acho que estou à altura da tarefa."
+  },
+  {
+   "i": 203,
+   "n": 326,
+   "som": "",
+   "en": "I'm loyal to only one person.",
+   "pt": "Só sou leal a uma pessoa."
+  },
+  {
+   "i": 204,
+   "n": 327,
+   "som": "",
+   "en": "I can.",
+   "pt": "Posso."
+  },
+  {
+   "i": 205,
+   "n": 328,
+   "som": "",
+   "en": "Duh?",
+   "pt": "Dã?"
+  },
+  {
+   "i": 206,
+   "n": 329,
+   "som": "",
+   "en": "Why does it seem that everyone here is on edge?  Everyone here seems to be on edge. It's like\r\n you are getting ready to go to war, but no one knows with who.",
+   "pt": "Por que todo mundo aqui parece tenso? É como se estivessem se preparando para a guerra, mas ninguém sabe contra quem."
+  },
+  {
+   "i": 207,
+   "n": 330,
+   "som": "",
+   "en": "I need to talk to you about the disappearance of the caravans. Do you have\r\n any insight on the matter.",
+   "pt": "Preciso falar com você sobre o desaparecimento das caravanas. Você tem alguma ideia a respeito?"
+  },
+  {
+   "i": 208,
+   "n": 331,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa para lá."
+  },
+  {
+   "i": 209,
+   "n": 332,
+   "som": "",
+   "en": "I need to ask you some questions.",
+   "pt": "Preciso fazer algumas perguntas."
+  },
+  {
+   "i": 210,
+   "n": 333,
+   "som": "",
+   "en": "Duh?",
+   "pt": "Dã?"
+  },
+  {
+   "i": 211,
+   "n": 334,
+   "som": "",
+   "en": "I have some information on the area north of here.",
+   "pt": "Tenho informações sobre a região ao norte daqui."
+  },
+  {
+   "i": 212,
+   "n": 335,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 213,
+   "n": 336,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa para lá."
+  },
+  {
+   "i": 214,
+   "n": 337,
+   "som": "",
+   "en": "Sorry, I didn't really have anything.",
+   "pt": "Desculpe, na verdade eu não tinha nada."
+  },
+  {
+   "i": 215,
+   "n": 338,
+   "som": "",
+   "en": "I saw their base. It's crawling with mutants.",
+   "pt": "Vi a base deles. Está infestada de mutantes."
+  },
+  {
+   "i": 216,
+   "n": 339,
+   "som": "",
+   "en": "I saw the mutant base to the north. They follow a leader they call the Master.",
+   "pt": "Vi a base dos mutantes ao norte. Eles seguem um líder que chamam de Mestre."
+  },
+  {
+   "i": 217,
+   "n": 340,
+   "som": "",
+   "en": "You can't play defense on this one Maxson.",
+   "pt": "Você não pode se limitar a defender nesta, Maxson."
+  },
+  {
+   "i": 218,
+   "n": 341,
+   "som": "",
+   "en": "Well, it's obvious something needs to be done. It would be best if we attack the\r\n mutants before they attack us. We're going to need the Elders on our side for this one.",
+   "pt": "Bem, é óbvio que algo precisa ser feito. O melhor seria atacar os mutantes antes que eles nos ataquem. Vamos precisar dos Anciões do nosso lado nesta."
+  },
+  {
+   "i": 219,
+   "n": 342,
+   "som": "",
+   "en": "I'm not quite sure what we should do about it right now. Let\r\n me gather some more information, and I'll get back to you.",
+   "pt": "Não tenho certeza do que devemos fazer a respeito agora. Deixe-me reunir mais informações e volto a falar com você."
+  },
+  {
+   "i": 220,
+   "n": 343,
+   "som": "",
+   "en": "He plans to take over any human settlements he can.",
+   "pt": "Ele pretende dominar todos os povoados humanos que puder."
+  },
+  {
+   "i": 221,
+   "n": 344,
+   "som": "",
+   "en": "What can you tell me about the Brotherhood's history?",
+   "pt": "O que pode me contar sobre a história da Irmandade?"
+  },
+  {
+   "i": 222,
+   "n": 345,
+   "som": "",
+   "en": "What is the Brotherhood's main purpose?",
+   "pt": "Qual é o propósito principal da Irmandade?"
+  },
+  {
+   "i": 223,
+   "n": 346,
+   "som": "",
+   "en": "Who are the Elders?",
+   "pt": "Quem são os Anciões?"
+  },
+  {
+   "i": 224,
+   "n": 347,
+   "som": "",
+   "en": "Do you know anything about the Deathclaw?",
+   "pt": "Sabe alguma coisa sobre o Destroçador?"
+  },
+  {
+   "i": 225,
+   "n": 348,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa para lá."
+  },
+  {
+   "i": 226,
+   "n": 349,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 227,
+   "n": 350,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 228,
+   "n": 351,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 229,
+   "n": 352,
+   "som": "",
+   "en": " experience points for scouting the Northern area.",
+   "pt": " pontos de experiência por explorar a região norte."
+  },
+  {
+   "i": 230,
+   "n": 353,
+   "som": "Gen_3",
+   "en": "An Initiate not born here. You're the first Outsider we've let join in\r\n a long, long time. Well, near on twenty years now. ",
+   "pt": "Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos."
+  },
+  {
+   "i": 231,
+   "n": 354,
+   "som": "Gen_3",
+   "en": "An Initiate not born here. You're the first Outsider we've let join in\r\n a long, long time. Well, near on twenty years now. ",
+   "pt": "Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos."
+  },
+  {
+   "i": 232,
+   "n": 355,
+   "som": "Gen_6",
+   "en": "They may or may not be good scouts, but don't question\r\n the truthfulness of my men. We can revoke your Initiate status at any time.",
+   "pt": "Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento."
+  },
+  {
+   "i": 233,
+   "n": 356,
+   "som": "Gen_6",
+   "en": "They may or may not be good scouts, but don't question\r\n the truthfulness of my men. We can revoke your Initiate status at any time.",
+   "pt": "Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento."
+  },
+  {
+   "i": 234,
+   "n": 357,
+   "som": "Gen_15n",
+   "en": "Goodbye, Initiate.",
+   "pt": "Adeus, Iniciante."
+  },
+  {
+   "i": 235,
+   "n": 358,
+   "som": "Gen_15n",
+   "en": "Goodbye, Initiate.",
+   "pt": "Adeus, Iniciante."
+  },
+  {
+   "i": 236,
+   "n": 359,
+   "som": "Gen_30",
+   "en": "Ahh . . . Hello again, Initiate. Are things going well? ",
+   "pt": "Ahh... Olá de novo, Iniciante. As coisas estão indo bem?"
+  },
+  {
+   "i": 237,
+   "n": 360,
+   "som": "Gen_30",
+   "en": "Ahh . . . Hello again, Initiate. Are things going well? ",
+   "pt": "Ahh... Olá de novo, Iniciante. As coisas estão indo bem?"
+  },
+  {
+   "i": 238,
+   "n": 400,
+   "som": "",
+   "en": "I've been to the Mutant base in the north. Let's just say they are no longer a\r\n threat.",
+   "pt": "Estive na base dos mutantes no norte. Digamos apenas que eles não são mais uma ameaça."
+  },
+  {
+   "i": 239,
+   "n": 980,
+   "som": "Gen_79",
+   "en": "Oh, I don't know anything about that.",
+   "pt": "Ah, não sei nada sobre isso."
+  },
+  {
+   "i": 240,
+   "n": 981,
+   "som": "Gen_80",
+   "en": "What was that? No. I don't believe I've ever heard of it.",
+   "pt": "O que foi isso? Não. Acho que nunca ouvi falar."
+  },
+  {
+   "i": 241,
+   "n": 982,
+   "som": "Gen_81a",
+   "en": "Hell if I know.",
+   "pt": "Sei lá, droga."
+  },
+  {
+   "i": 242,
+   "n": 1000,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 243,
+   "n": 1001,
+   "som": "",
+   "en": "Mathia",
+   "pt": "Mathia"
+  },
+  {
+   "i": 244,
+   "n": 1002,
+   "som": "",
+   "en": "Cabbot",
+   "pt": "Cabbot"
+  },
+  {
+   "i": 245,
+   "n": 1003,
+   "som": "",
+   "en": "Vree",
+   "pt": "Vree"
+  },
+  {
+   "i": 246,
+   "n": 1004,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 247,
+   "n": 1005,
+   "som": "",
+   "en": "Rhombus",
+   "pt": "Rhombus"
+  },
+  {
+   "i": 248,
+   "n": 1006,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 249,
+   "n": 1007,
+   "som": "",
+   "en": "Elders",
+   "pt": "Anciões"
+  },
+  {
+   "i": 250,
+   "n": 1008,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 251,
+   "n": 1009,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 252,
+   "n": 1010,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 253,
+   "n": 1011,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 254,
+   "n": 1012,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 255,
+   "n": 1013,
+   "som": "",
+   "en": "Butch",
+   "pt": "Butch"
+  },
+  {
+   "i": 256,
+   "n": 1014,
+   "som": "",
+   "en": "Traders",
+   "pt": "Traders"
+  },
+  {
+   "i": 257,
+   "n": 1015,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 258,
+   "n": 1016,
+   "som": "",
+   "en": "Disks",
+   "pt": "Holodiscos"
+  },
+  {
+   "i": 259,
+   "n": 1017,
+   "som": "",
+   "en": "Player",
+   "pt": "Jogador"
+  },
+  {
+   "i": 260,
+   "n": 1018,
+   "som": "",
+   "en": "Roger",
+   "pt": "Roger"
+  },
+  {
+   "i": 261,
+   "n": 1019,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 262,
+   "n": 1020,
+   "som": "",
+   "en": "Army",
+   "pt": "Exército"
+  },
+  {
+   "i": 263,
+   "n": 1021,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 264,
+   "n": 1022,
+   "som": "",
+   "en": "Angel's",
+   "pt": "Angel's"
+  },
+  {
+   "i": 265,
+   "n": 1023,
+   "som": "",
+   "en": "Gangs",
+   "pt": "Gangues"
+  },
+  {
+   "i": 266,
+   "n": 1024,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 267,
+   "n": 1025,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 268,
+   "n": 1026,
+   "som": "",
+   "en": "Harris",
+   "pt": "Harris"
+  },
+  {
+   "i": 269,
+   "n": 1027,
+   "som": "",
+   "en": "Maxson",
+   "pt": "Maxson"
+  },
+  {
+   "i": 270,
+   "n": 1028,
+   "som": "",
+   "en": "Angels",
+   "pt": "Angels"
+  },
+  {
+   "i": 271,
+   "n": 1029,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 272,
+   "n": 1030,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 273,
+   "n": 1031,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 274,
+   "n": 1032,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 275,
+   "n": 1033,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 276,
+   "n": 1100,
+   "som": "Gen_52a",
+   "en": "That's where you are. You want the long version, go talk to Vree.",
+   "pt": "É onde você está. Se quiser a versão longa, vá falar com Vree."
+  },
+  {
+   "i": 277,
+   "n": 1101,
+   "som": "Gen_52b",
+   "en": "Mathia's my assistant.",
+   "pt": "Mathia é o meu assistente."
+  },
+  {
+   "i": 278,
+   "n": 1102,
+   "som": "Gen_53",
+   "en": "Oh, he's a good kid, even if he does want to be a Scribe.",
+   "pt": "Ah, é um bom garoto, mesmo querendo ser Escriba."
+  },
+  {
+   "i": 279,
+   "n": 1103,
+   "som": "Gen_54",
+   "en": "Vree's the head Scribe.  She's usually in the Library, she always likes to talk. ",
+   "pt": "Vree é a Escriba-Chefe. Costuma ficar na Biblioteca, e adora conversar."
+  },
+  {
+   "i": 280,
+   "n": 1104,
+   "som": "Gen_55",
+   "en": "We keep weapon specs and history there.",
+   "pt": "Guardamos lá as especificações das armas e a nossa história."
+  },
+  {
+   "i": 281,
+   "n": 1105,
+   "som": "Gen_56",
+   "en": "Rhombo's been here a long time. A bit stiff, but a helluva soldier.",
+   "pt": "Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto."
+  },
+  {
+   "i": 282,
+   "n": 1106,
+   "som": "Gen_58",
+   "en": "Hehehe. A fine, handsome, upstanding man. The High Elder position is to mediate the meetings between the Elders. You see, two years ago I got talked into it. If I'd of known then...",
+   "pt": "Hehehe. Um homem fino, bonito e íntegro. O cargo de Alto Ancião é mediar as reuniões entre os Anciões. Veja bem, há dois anos me convenceram a aceitar. Se eu soubesse na época..."
+  },
+  {
+   "i": 283,
+   "n": 1107,
+   "som": "Gen_59",
+   "en": "Well you see there's four of them and that's about all they can ever agree on. They can't even agree if they want to piss, much less pick a pot to piss in.",
+   "pt": "Bem, veja só, são quatro, e é só nisso que eles conseguem concordar. Nem se entendem se querem mijar, quanto mais em que penico mijar."
+  },
+  {
+   "i": 284,
+   "n": 1108,
+   "som": "Gen_60",
+   "en": "Well that's what you are. Initiates train and learn to become knights or scribes.",
+   "pt": "Bem, é isso que você é. Os Iniciantes treinam e aprendem para se tornarem cavaleiros ou escribas."
+  },
+  {
+   "i": 285,
+   "n": 1109,
+   "som": "Gen_61",
+   "en": "Well, Scribes copy down the weapon specs. We've got information all the way back to\r\n my granddad. Sometimes a scribe comes up with a new idea for a weapon. Hehehe. Doesn't happen too often.\r\n They all answer to Vree.",
+   "pt": "Bem, os Escribas copiam as especificações das armas. Temos informações que vêm desde o meu avô. Às vezes um escriba tem uma ideia nova para uma arma. Hehehe. Não acontece com frequência. Todos respondem a Vree."
+  },
+  {
+   "i": 286,
+   "n": 1110,
+   "som": "Gen_62",
+   "en": "The Knights make the weapons. And when he's good enough, a Knight can advance to become a Paladin and then an Elder and so forth. Right now Rhombus is the head of the Knights.",
+   "pt": "Os Cavaleiros fabricam as armas. E, quando está bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, Rhombus é o chefe dos Cavaleiros."
+  },
+  {
+   "i": 287,
+   "n": 1111,
+   "som": "Gen_63",
+   "en": "Paladins are in charge of all security and outside activities. I remember tradin' with the Hub, goin' on scouting missions for the Elders. Ah man, those ware a good times.",
+   "pt": "Os Paladinos cuidam de toda a segurança e das atividades externas. Lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, rapaz, aqueles eram bons tempos."
+  },
+  {
+   "i": 288,
+   "n": 1112,
+   "som": "Gen_64",
+   "en": "The Hub's down to the southeast. They trade us food and things for the weapons we make here. Now if you're ever down there, you talk to Butch Harris.",
+   "pt": "O Hub fica ao sudeste. Eles nos trocam comida e outras coisas pelas armas que fazemos aqui. Agora, se algum dia você for lá, fale com Butch Harris."
+  },
+  {
+   "i": 289,
+   "n": 1113,
+   "som": "Gen_65",
+   "en": "Butch is the head of the Far Go Traders. He's a little slimy, but he's not a total waste. Unlike those Water Merchants. Bunch of damn vultures, all of 'em.",
+   "pt": "Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles."
+  },
+  {
+   "i": 290,
+   "n": 1114,
+   "som": "Gen_66",
+   "en": "They're the main ones we trade with. Not totally trustworthy, but not as bad as the others. ",
+   "pt": "São os principais com quem negociamos. Não são totalmente confiáveis, mas não são tão ruins quanto os outros."
+  },
+  {
+   "i": 291,
+   "n": 1115,
+   "som": "Gen_67",
+   "en": "You want to hear about the Water Merchants. Hehehe, well you can't trust them. A few years ago, they offered us Water for a huge stockpile of weapons. We told them no, and you know what they did? Sent in thieves to steal the weapons! We caught 'em, but the Elders voted down going to the Hub to teach the merchants a lesson.",
+   "pt": "Quer saber dos Water Merchants. Hehehe, bem, não dá para confiar neles. Há alguns anos, ofereceram Água em troca de um estoque enorme de armas. Dissemos não, e sabe o que fizeram? Mandaram ladrões roubar as armas! Pegamos os sujeitos, mas os Anciões votaram contra ir ao Hub dar uma lição nos comerciantes."
+  },
+  {
+   "i": 292,
+   "n": 1116,
+   "som": "Gen_68",
+   "en": "Holo discs? Hmm? I haven't seen those in a while.",
+   "pt": "Holodiscos? Hmm? Faz tempo que não vejo um desses."
+  },
+  {
+   "i": 293,
+   "n": 1117,
+   "som": "Gen_69",
+   "en": "Vree has it someplace in the Library.",
+   "pt": "Vree guarda isso em algum lugar da Biblioteca."
+  },
+  {
+   "i": 294,
+   "n": 1118,
+   "som": "Gen_70",
+   "en": "Roger Maxson huh? Well he led our people here in the great Exodus, started the Brotherhood from scratch. Quite a leader.",
+   "pt": "Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder."
+  },
+  {
+   "i": 295,
+   "n": 1119,
+   "som": "Gen_71",
+   "en": "Well that was when my granddad, Roger Maxson, led his soldiers here and started the Brotherhood. He never mentioned where they came from, but it  doesn't really matter, 'cause...well, this is our home now.",
+   "pt": "Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar."
+  },
+  {
+   "i": 296,
+   "n": 1120,
+   "som": "Gen_72",
+   "en": "Well I believe there's an army massing to the north and in the mountains to the east, but I don't have any way to prove it. The Elders, they won't even listen. ",
+   "pt": "Bem, acredito que haja um exército se reunindo ao norte e nas montanhas do leste, mas não tenho como provar. Os Anciões nem querem ouvir."
+  },
+  {
+   "i": 297,
+   "n": 1121,
+   "som": "Gen_73",
+   "en": "A bunch of religious whackos, if you ask me. I think their main church is in the Boneyard.",
+   "pt": "Um bando de fanáticos religiosos, se quer saber. Acho que a igreja principal deles fica no Boneyard."
+  },
+  {
+   "i": 298,
+   "n": 1122,
+   "som": "Gen_75",
+   "en": "Well I don't know a lot. There's a bunch of gangs around there, as well as Adytum and the Children of the Cathedral. Not much else. It's pretty damn desolate.",
+   "pt": "Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga."
+  },
+  {
+   "i": 299,
+   "n": 1123,
+   "som": "Gen_76",
+   "en": "Well, there's not much to tell. I never ran into any of them. I've heard they're a problem for the people of Adytum, though.",
+   "pt": "Bem, não há muito o que contar. Nunca topei com nenhum deles. Ouvi dizer que são um problema para o povo de Adytum."
+  },
+  {
+   "i": 300,
+   "n": 1124,
+   "som": "Gen_77",
+   "en": "That's a settlement down in the Boneyard. I went there...oh...a long time ago. I was on a scouting mission for the Elders.",
+   "pt": "É um povoado no Boneyard. Fui até lá... ah... faz muito tempo. Era uma missão de reconhecimento para os Anciões."
+  },
+  {
+   "i": 301,
+   "n": 1125,
+   "som": "Gen_78",
+   "en": "Oh. Just another stupid rumor. Some people say it's a huge fanged monster and others say it's a vampire.",
+   "pt": "Ah. Só mais um boato idiota. Uns dizem que é um monstro enorme de presas, outros dizem que é um vampiro."
+  },
+  {
+   "i": 302,
+   "n": 1126,
+   "som": "Gen_65",
+   "en": "Butch is the head of the Far Go Traders. He's a little slimy, but he's not a total waste. Unlike those Water Merchants. Bunch of damn vultures, all of 'em.",
+   "pt": "Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles."
+  },
+  {
+   "i": 303,
+   "n": 1127,
+   "som": "Gen_70",
+   "en": "Roger Maxson huh? Well he led our people here in the great Exodus, started the Brotherhood from scratch. Quite a leader.",
+   "pt": "Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder."
+  },
+  {
+   "i": 304,
+   "n": 1128,
+   "som": "Gen_75",
+   "en": "Well I don't know a lot. There's a bunch of gangs around there, as well as Adytum and the Children of the Cathedral. Not much else. It's pretty damn desolate.",
+   "pt": "Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga."
+  },
+  {
+   "i": 305,
+   "n": 1129,
+   "som": "Gen_75",
+   "en": "Well I don't know a lot. There's a bunch of gangs around there, as well as Adytum and the Children of the Cathedral. Not much else. It's pretty damn desolate.",
+   "pt": "Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga."
+  },
+  {
+   "i": 306,
+   "n": 1130,
+   "som": "Gen_80",
+   "en": "What was that? No. I don't believe I've ever heard of it.",
+   "pt": "O que foi isso? Não. Acho que nunca ouvi falar."
+  },
+  {
+   "i": 307,
+   "n": 1131,
+   "som": "Gen_71",
+   "en": "Well that was when my granddad, Roger Maxson, led his soldiers here and started the Brotherhood. He never mentioned where they came from, but it  doesn't really matter, 'cause...well, this is our home now.",
+   "pt": "Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar."
+  },
+  {
+   "i": 308,
+   "n": 1132,
+   "som": "Gen_65",
+   "en": "Butch is the head of the Far Go Traders. He's a little slimy, but he's not a total waste. Unlike those Water Merchants. Bunch of damn vultures, all of 'em.",
+   "pt": "Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles."
+  },
+  {
+   "i": 309,
+   "n": 1133,
+   "som": "Gen_81a",
+   "en": "Hell if I know.",
+   "pt": "Sei lá, droga."
+  }
+ ]
+}

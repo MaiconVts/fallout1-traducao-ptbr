@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/RNDCITY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You have stumbled into a super mutant ambush!",
+   "pt": "Você caiu numa emboscada de Supermutantes!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Looks like you've stumbled into a gang war!",
+   "pt": "Parece que você se meteu numa guerra de gangues!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A group of hostile raiders bursts forth!",
+   "pt": "Um grupo de Invasores hostis irrompe!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "A large group of rats comes scurrying down the streets!",
+   "pt": "Um grande grupo de ratos vem correndo pelas ruas!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "A group of hostile gangers bursts forth!",
+   "pt": "Um grupo de membros de gangue hostis irrompe!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You are suddenly attacked by rats!",
+   "pt": "Ratos atacam você de repente!"
+  }
+ ]
+}

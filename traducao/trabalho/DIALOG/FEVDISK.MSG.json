@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/FEVDISK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This seems strange. It looks like it can be used in your Pip Boy.",
+   "pt": "Que estranho. Parece que dá para usar isto no seu Pip-Boy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pip Boy displays: File Found on System. Aborting download.",
+   "pt": "O Pip-Boy mostra: Arquivo encontrado no sistema. Cancelando o download."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Pip Boy displays: Downloading data from Disk.",
+   "pt": "O Pip-Boy mostra: Baixando dados do disco."
+  }
+ ]
+}

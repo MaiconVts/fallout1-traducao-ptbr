@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/CITIZEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a citizen of Shady Sands.",
+   "pt": "Você vê um cidadão de Shady Sands."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Welcome to Shady Sands, stranger!",
+   "pt": "Boas-vindas a Shady Sands, viajante!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Uh, thanks.",
+   "pt": "Ãh, valeu."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What's the deal with this place?",
+   "pt": "Qual é a desse lugar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hnnnh!",
+   "pt": "Hnnnh!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "We are a true community. We all work and share together.",
+   "pt": "Somos uma verdadeira comunidade. Todos trabalhamos e dividimos juntos."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "How do you survive out here?",
+   "pt": "Como vocês sobrevivem aqui fora?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who's your leader?",
+   "pt": "Quem é o líder de vocês?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We have farms and irrigation, and we herd Brahmin. Everybody\r\n contributes their skills to making something useful.",
+   "pt": "Temos lavouras e irrigação, e criamos Brahmin. Todo mundo contribui com as suas habilidades para fazer algo útil."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Aradesh is our current elder. With his experience he helps to\r\n lead the community.",
+   "pt": "Aradesh é o nosso ancião atual. Com a sua experiência, ele ajuda a liderar a comunidade."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "How are you?",
+   "pt": "Como vai?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nice to see you.",
+   "pt": "Bom ver você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  }
+ ]
+}

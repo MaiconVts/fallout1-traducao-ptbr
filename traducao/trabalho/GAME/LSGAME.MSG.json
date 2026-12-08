@@ -1,0 +1,299 @@
+{
+ "arquivo": "GAME/LSGAME.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "LOAD GAME",
+   "pt": "CARREGAR JOGO"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "PICK A QUICK LOAD SLOT",
+   "pt": "ESCOLHA UM SLOT DE CARGA RÁPIDA"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "SAVE GAME",
+   "pt": "SALVAR JOGO"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "PICK A QUICK SAVE SLOT",
+   "pt": "ESCOLHA UM SLOT DE SALVAMENTO RÁPIDO"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "CANCEL",
+   "pt": "CANCELAR"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Error loading save game list!",
+   "pt": "Erro ao carregar a lista de jogos salvos!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Save game directory:",
+   "pt": "Pasta dos jogos salvos:"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Doesn't exist or is corrupted.",
+   "pt": "Não existe ou está corrompida."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "SAVE GAME",
+   "pt": "SALVAR JOGO"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "LOAD GAME",
+   "pt": "CARREGAR JOGO"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "- EMPTY -",
+   "pt": "- VAZIO -"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "- CORRUPT SAVE  FILE -",
+   "pt": "- SAVE CORROMPIDO -"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "- OLD VERSION -",
+   "pt": "- VERSÃO ANTIGA -"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Empty.",
+   "pt": "Vazio."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Error!",
+   "pt": "Erro!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Old version.",
+   "pt": "Versão antiga."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "JAN",
+   "pt": "JAN"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "FEB",
+   "pt": "FEV"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "MAR",
+   "pt": "MAR"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "APR",
+   "pt": "ABR"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "MAY",
+   "pt": "MAI"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "JUN",
+   "pt": "JUN"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "JUL",
+   "pt": "JUL"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "AUG",
+   "pt": "AGO"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "SEP",
+   "pt": "SET"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "OCT",
+   "pt": "OUT"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "NOV",
+   "pt": "NOV"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "DEC",
+   "pt": "DEZ"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Level",
+   "pt": "Nível"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "DESCRIPTION",
+   "pt": "DESCRIÇÃO"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Save game already exists, overwrite?",
+   "pt": "Já existe um jogo salvo aqui. Sobrescrever?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Error saving game!",
+   "pt": "Erro ao salvar o jogo!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Unable to save game.",
+   "pt": "Falha ao salvar o jogo."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Error loading game!",
+   "pt": "Erro ao carregar o jogo!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Unable to load game.",
+   "pt": "Falha ao carregar o jogo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Save game file is an older version.",
+   "pt": "O jogo salvo é de uma versão mais antiga."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Map",
+   "pt": "Mapa"
+  },
+  {
+   "i": 38,
+   "n": 140,
+   "som": "",
+   "en": "Game Saved.",
+   "pt": "Jogo salvo."
+  },
+  {
+   "i": 39,
+   "n": 141,
+   "som": "",
+   "en": "Game Loaded.",
+   "pt": "Jogo carregado."
+  },
+  {
+   "i": 40,
+   "n": 200,
+   "som": "",
+   "en": "Sorry you can't save or load",
+   "pt": "Desculpe, não é possível salvar nem carregar"
+  },
+  {
+   "i": 41,
+   "n": 201,
+   "som": "",
+   "en": "in the demo version.",
+   "pt": "na versão demo."
+  }
+ ]
+}

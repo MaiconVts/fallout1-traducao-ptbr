@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/HUBPATNT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Patient.",
+   "pt": "Você vê um Paciente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ohhhh…. Mercy…. Holy Flame….",
+   "pt": "Ohhhh.... Misericórdia.... Chama Sagrada...."
+  }
+ ]
+}

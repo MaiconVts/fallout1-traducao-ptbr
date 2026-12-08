@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/VALTCUPL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a citizen of Vault 13.",
+   "pt": "Você vê um cidadão do Refúgio 13."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We didn't think that you were coming back. You have\r\n such a nice room, and we were a little crowded with\r\n her parents. I hope you don't mind.",
+   "pt": "A gente achou que você não ia voltar. Você tem um quarto tão bom, e a gente estava meio apertado com os pais dela. Espero que não se importe."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes, I do mind. Get out of my room!",
+   "pt": "Me importo, sim. Saiam do meu quarto!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nah, I don't care. Enjoy the room.",
+   "pt": "Ah, não ligo. Aproveitem o quarto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It would be reassuring to have my own quarters back.\r\n Please find somewhere else to live.",
+   "pt": "Seria um alívio ter meus aposentos de volta. Por favor, procurem outro lugar para morar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Look, I don't want to argue with you, but you\r\n obviously don't deserve this room anymore. Please leave.",
+   "pt": "Olha, não quero discutir com você, mas é óbvio que você não merece mais este quarto. Por favor, vá embora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Look, we could really use the space. I hope you will reconsider.",
+   "pt": "Olha, a gente realmente precisaria do espaço. Espero que você reconsidere."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, let me think about it for a moment.\r\n Hmmm. No. Get out!",
+   "pt": "Bem, deixa eu pensar um instante. Hmmm. Não. Fora!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, ok. You need it more than I do.",
+   "pt": "Bem, ok. Vocês precisam mais do que eu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Thanks! We really appreciate it. We put your stuff in the trunk.",
+   "pt": "Valeu! A gente agradece muito. Colocamos as suas coisas no baú."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, I don't know. You don't seem to be using it very\r\n often, and we sure could use the space.",
+   "pt": "Bem, não sei. Você não parece usar muito, e a gente bem que precisa do espaço."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Fine. Take it.",
+   "pt": "Tá bom. Podem ficar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I need this place to remember my roots. And besides,\r\n it's a good place to rest.",
+   "pt": "Preciso deste lugar para lembrar das minhas raízes. E, além disso, é um bom lugar para descansar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Gee, I didn't think you would still care about this place from what\r\n I've heard. You have a good day. We'll go back to her mothers' place.",
+   "pt": "Nossa, eu não achava que você ainda ligasse para este lugar, pelo que ouvi. Tenha um bom dia. Vamos voltar para a casa da mãe dela."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "We really like it here.",
+   "pt": "A gente gosta muito daqui."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You should leave. This isn't your place here anymore.",
+   "pt": "Você deveria ir embora. Este não é mais o seu lugar."
+  }
+ ]
+}

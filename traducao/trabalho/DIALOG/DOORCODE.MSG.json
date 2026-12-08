@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/DOORCODE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Although this tape is damaged beyond use, there is some writing\r\n scratched on the plastic: KODE 010597",
+   "pt": "Embora esta fita esteja danificada demais para uso, há algo riscado no plástico: KODE 010597"
+  }
+ ]
+}

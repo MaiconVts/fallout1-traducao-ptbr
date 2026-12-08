@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/BVCORE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Central Core room of the Vault. It is\r\n here that the computing machines are located.",
+   "pt": "Esta é a sala do Núcleo Central do Refúgio. É aqui que ficam as máquinas de computação."
+  }
+ ]
+}

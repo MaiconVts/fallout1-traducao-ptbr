@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/DEAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Dead bodies . . .",
+   "pt": "Cadáveres . . ."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "They were recently killed by some sort of animal.",
+   "pt": "Foram mortos há pouco por algum tipo de animal."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "They were recently killed.",
+   "pt": "Foram mortos há pouco."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "They might be sleeping.",
+   "pt": "Talvez estejam dormindo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "They're dead.",
+   "pt": "Estão mortos."
+  }
+ ]
+}

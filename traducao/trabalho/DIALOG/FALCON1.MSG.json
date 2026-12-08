@@ -1,0 +1,740 @@
+{
+ "arquivo": "DIALOG/FALCON1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Bar Tender.",
+   "pt": "Você vê o Barman."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Yeah, whadda ya want?",
+   "pt": "E aí, o que vai ser?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Water.",
+   "pt": "Água."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Beer.",
+   "pt": "Cerveja."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Liquor.",
+   "pt": "Bebida forte."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Whatever will get me smashed the quickest.",
+   "pt": "O que me deixar de porre mais rápido."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Tuh?",
+   "pt": "Tuh?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "If ya' don't have the caps, get the hell out!",
+   "pt": "Se não tiver as Tampas, dê o fora daqui!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Suit yerself.",
+   "pt": "Como quiser."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I think you've had enough, buddy.",
+   "pt": "Acho que você já bebeu o bastante, camarada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I think you've had enough, lady.",
+   "pt": "Acho que você já bebeu o bastante, moça."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yeah . . . well beat it.",
+   "pt": "É... bom, então some."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "That'll be two caps.",
+   "pt": "Vão ser duas Tampas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That'll be five caps.",
+   "pt": "Vão ser cinco Tampas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "That'll be ten caps.",
+   "pt": "Vão ser dez Tampas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hmmm, for one of your size . . .",
+   "pt": "Hmmm, para alguém do seu tamanho..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": " ",
+   "pt": " "
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": " ten",
+   "pt": " dez"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": " twenty",
+   "pt": " vinte"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": " thirty",
+   "pt": " trinta"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " forty",
+   "pt": " quarenta"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": " fifty",
+   "pt": " cinquenta"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": " sixty",
+   "pt": " sessenta"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": " seventy",
+   "pt": " setenta"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": " eighty",
+   "pt": " oitenta"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": " ninety",
+   "pt": " noventa"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": " one hundred",
+   "pt": " cem"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": " caps ought to do it.",
+   "pt": " Tampas devem bastar."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Great! That'll be ",
+   "pt": "Ótimo! Vão ser "
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": " caps again.",
+   "pt": " Tampas de novo."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Keep them comin'.",
+   "pt": "Continue servindo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Here. (The bartender slides you a dirty tin cup full of some",
+   "pt": "Tome. (O barman desliza até você um copo de lata sujo cheio de"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": " murky water. After drinking the water, you have a strange",
+   "pt": " água turva. Depois de beber, você sente um gosto"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": " taste in your mouth.",
+   "pt": " estranho na boca."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Here. (The bartender slides you another cup full of the same",
+   "pt": "Tome. (O barman desliza até você outro copo cheio da mesma"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": " murky water, and after you drink it, you're reminded as to",
+   "pt": " água turva e, depois de beber, você se lembra de"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": " how strange it tasted the last time . . .",
+   "pt": " como o gosto foi estranho da última vez..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "This should be amusing . . . (The bartender keeps them coming and",
+   "pt": "Isso vai ser divertido... (O barman continua servindo e"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": " you lose count. After a while you hear a muffled thump, then",
+   "pt": " você perde a conta. Depois de um tempo, você ouve um baque abafado"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": " you realize you're lying on the floor, face down . . .",
+   "pt": " e percebe que foi parar no chão, de bruços..."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Here we go again . . . (The bartender lines them up while everyone",
+   "pt": "Lá vamos nós de novo... (O barman enfileira os copos enquanto todos"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": " around the bar chants . . .",
+   "pt": " em volta do bar entoam..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": " . . .",
+   "pt": " ..."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": " . . .",
+   "pt": " ..."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": " . . .",
+   "pt": " ..."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": " (Soon everything begins to fade . . .)",
+   "pt": " (Logo tudo começa a se apagar...)"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Didn't think you looked like someone that could hold their",
+   "pt": "Não achei que você tivesse cara de quem aguenta"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": " liquor.",
+   "pt": " bebida."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "That's a shame. We were all looking forward to seeing you",
+   "pt": "Que pena. Estávamos todos ansiosos para ver você"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": " 'perform' again.",
+   "pt": " 'se apresentar' de novo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Aww . . . you're not going to show us your 'stuff' again? Well",
+   "pt": "Ah... não vai mostrar o seu 'show' de novo? Bom,"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": " okay, here's your beer. Anything else?",
+   "pt": " tudo bem, aqui está a sua cerveja. Mais alguma coisa?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Are you sure you can resist the temptation? You were quite an",
+   "pt": "Tem certeza de que consegue resistir à tentação? Foi um verdadeiro"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": " act the last time. Well, here you are. (The bartender hands",
+   "pt": " espetáculo da última vez. Bom, aqui está. (O barman entrega"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": " you a liquor bottle.) Anything else?",
+   "pt": " uma garrafa de bebida forte.) Mais alguma coisa?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Here you are. (The bartender hands you a beer bottle.) Anything",
+   "pt": "Aqui está. (O barman entrega uma garrafa de cerveja.) Mais"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": " else?",
+   "pt": " alguma coisa?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Get me smashed again!",
+   "pt": "Me embebede de novo!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Here you are. (The bartender hands you a liquor bottle.)",
+   "pt": "Aqui está. (O barman entrega uma garrafa de bebida forte.)"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": " Anything else?",
+   "pt": " Mais alguma coisa?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You have a very bad taste in your mouth.",
+   "pt": "Você está com um gosto muito ruim na boca."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You think your head is about to explode.",
+   "pt": "Parece que a sua cabeça vai explodir."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You see a Craps Dealer.",
+   "pt": "Você vê um Carteador de Dados."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You see a Roulette Dealer.",
+   "pt": "Você vê um Crupiê da Roleta."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You see a slot machine.",
+   "pt": "Você vê um caça-níquel."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You notice that the odds don't seem quite right.",
+   "pt": "Você percebe que as probabilidades parecem erradas."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You think the dice are loaded.",
+   "pt": "Você acha que os dados são viciados."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You think the table's rigged.",
+   "pt": "Você acha que a mesa é manipulada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Place your bets. ",
+   "pt": "Façam suas apostas. "
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "5 caps.",
+   "pt": "5 Tampas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "15 caps.",
+   "pt": "15 Tampas."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "25 caps.",
+   "pt": "25 Tampas."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "50 caps.",
+   "pt": "50 Tampas."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Rurh.",
+   "pt": "Rurh."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Sorry, but you're in no shape to place any bets. (You look at",
+   "pt": "Desculpe, mas você não está em condições de apostar. (Você olha para"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": " the game and are thoroughly confused.",
+   "pt": " o jogo e não entende absolutamente nada."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sorry, better luck next time.",
+   "pt": "Que pena, mais sorte da próxima vez."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Winner! (You push.)",
+   "pt": "Ganhou! (Você empata.)"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Winner! (You get double your money.)",
+   "pt": "Ganhou! (Você recebe o dobro do dinheiro.)"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Winner! (You get triple your money.)",
+   "pt": "Ganhou! (Você recebe o triplo do dinheiro.)"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You've got to have the money to play, pal.",
+   "pt": "Precisa ter dinheiro para jogar, camarada."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "You've got to have the money to play, lady.",
+   "pt": "Precisa ter dinheiro para jogar, moça."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You notice that the odds seem about right.",
+   "pt": "Você percebe que as probabilidades parecem justas."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "(How much money do you put in?)",
+   "pt": "(Quanto dinheiro você coloca?)"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "1 cap.",
+   "pt": "1 Tampa."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "2 caps.",
+   "pt": "2 Tampas."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "3 caps.",
+   "pt": "3 Tampas."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "4 caps.",
+   "pt": "4 Tampas."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "5 caps.",
+   "pt": "5 Tampas."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "(You don't know what to do with it, but it sure looks pretty.)",
+   "pt": "(Você não sabe o que fazer com isso, mas é bem bonito.)"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "(You lost.)",
+   "pt": "(Você perdeu.)"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "(You push.)",
+   "pt": "(Você empata.)"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "(You get double your money.)",
+   "pt": "(Você recebe o dobro do dinheiro.)"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "(You get triple your money.)",
+   "pt": "(Você recebe o triplo do dinheiro.)"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "(You don't have enough money.)",
+   "pt": "(Você não tem dinheiro suficiente.)"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "You currently have ",
+   "pt": "Você tem no momento "
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": " caps.  \r\nHow many would you like to bet?",
+   "pt": " Tampas.   Quantas você quer apostar?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "  Do you want to play again?",
+   "pt": "  Quer jogar de novo?"
+  }
+ ]
+}

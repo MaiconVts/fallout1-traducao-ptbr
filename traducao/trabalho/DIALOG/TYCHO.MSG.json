@@ -1,0 +1,1419 @@
+{
+ "arquivo": "DIALOG/TYCHO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man in dusty leather armor with a trenchcoat and gas mask.",
+   "pt": "Você vê um homem com armadura de couro empoeirada, sobretudo e máscara de gás."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Tycho.",
+   "pt": "Você vê Tycho."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Another new face. Travelers here are a dime a dozen. But you have the\r\n look of someone different. Care to join me for a drink?",
+   "pt": "Mais um rosto novo. Aqui, viajantes não faltam. Mas você tem jeito de ser diferente. Aceita me acompanhar numa bebida?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sorry, I'm rather pressed for time.",
+   "pt": "Desculpe, estou com muita pressa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Duh-wah?",
+   "pt": "Hã-quê?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Delightful. I hope you don't mind your drink well-watered - they treat\r\n beer here like it's a potted plant.",
+   "pt": "Encantador. Espero que não se importe com a bebida bem aguada. Aqui tratam a cerveja como se fosse planta de vaso."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "So, what's your story?",
+   "pt": "Então, qual é a sua história?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yeah, a drink of water. Never mind.",
+   "pt": "É, um copo d'água. Deixa pra lá."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I could ask the same of you. In the interest of amity, I suppose I'll\r\n tell first. I'm called Tycho. Came from out east, what used to be called Nevada.",
+   "pt": "Eu poderia perguntar o mesmo a você. Em nome da cordialidade, acho que começo eu. Me chamam de Tycho. Vim do leste, do que antigamente chamavam de Nevada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "That's a pretty long trip.",
+   "pt": "É uma viagem bem longa."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "How did you survive all the dangers?",
+   "pt": "Como você sobreviveu a todos os perigos?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yeah, it was. Decided to take it easy for a while. This place shows some\r\n promise, just as soon as someone cleans up some of the scum.",
+   "pt": "Foi, sim. Resolvi descansar um pouco. Este lugar tem potencial, assim que alguém limpar parte da escória."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why don't you?",
+   "pt": "Por que você não faz isso?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yeah, I noticed. What do you know about those jerks?",
+   "pt": "Pois é, notei. O que você sabe sobre esses babacas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Had some pretty good training, and some good weapons, too. My grandfather\r\n was a Ranger way back when, and he taught my father everything he knew. Dad\r\n passed it on to me. So I know enough not to drink glowing water, so to speak.",
+   "pt": "Tive um bom treinamento, e boas armas também. Meu avô foi Vigia nos velhos tempos e ensinou ao meu pai tudo o que sabia. Meu pai passou para mim. Então sei o bastante para não beber água que brilha, por assim dizer."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Interesting. Thanks for the drink.",
+   "pt": "Interessante. Agradeço pela bebida."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Really? Survival's tough these days. You must be pretty knowledgeable.",
+   "pt": "Sério? Sobreviver é difícil hoje em dia. Você deve entender bastante do assunto."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Not my place. I'd rather not cross Killian, after all. He'll clean up\r\n this town when he gets around to it. A good man, mark my words. But watch out\r\n for that fellow Gizmo. Reminds me of another fat freak my father told me about\r\n back in Las Vegas.",
+   "pt": "Não cabe a mim. Prefiro não contrariar Killian, afinal. Ele vai limpar esta cidade quando tiver tempo. Um bom homem, pode anotar. Mas cuidado com aquele tal de Gizmo. Lembra outra aberração gorda de que meu pai me falou, lá em Las Vegas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thanks for the tip, and the drink.",
+   "pt": "Agradeço pela dica e pela bebida."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "There's two grades of scum here. One of 'em's the Skulz, a gang that hangs\r\n out in back of Marcelles' crash house. They're just grade-B twerps. But the other\r\n ones answer to a fat freak whose name you can probably guess. Runs the casino.\r\n Those guys are organized and dangerous.",
+   "pt": "Aqui tem dois tipos de escória. Um deles são os Skulz, uma gangue que fica nos fundos da Crash House da Marcelles. São só pirralhos de segunda categoria. Mas os outros respondem a uma aberração gorda cujo nome você provavelmente adivinha. Toca o cassino. Esses são organizados e perigosos."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I see. Thanks for the info.",
+   "pt": "Entendo. Agradeço pela informação."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yeah, well, my family taught me everything there is to know about survival.\r\n Don't drink water that's totally clear and free of insects and moss, for instance.\r\n Only poisonous or radioactive water would be that clean in the wilderness.\r\n Lots of other little things to look out for, too.",
+   "pt": "Pois é, minha família me ensinou tudo o que há para saber sobre sobrevivência. Não beba água totalmente transparente, sem insetos nem musgo, por exemplo. Só água envenenada ou radioativa seria tão limpa na natureza. E há muitas outras coisinhas a observar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Como o quê?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, if you've got some time, I could go over some pointers.",
+   "pt": "Bem, se você tiver um tempo, posso passar algumas dicas."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sure, that would be great.",
+   "pt": "Claro, seria ótimo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sorry, I'm kind of pressed for time.",
+   "pt": "Desculpe, estou com um pouco de pressa."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Whoa, not so fast. We never finished introductions, remember? What's your\r\n name, stranger?",
+   "pt": "Calma, não tão rápido. Não terminamos as apresentações, lembra? Qual é o seu nome, viajante?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "None of your business, you nut.",
+   "pt": "Não é da sua conta, seu maluco."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Good to meet you. Step carefully, friend.",
+   "pt": "Prazer em conhecer você. Pise com cuidado, amigo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Now, now, no need to get impolite. But with that attitude you'd best be\r\n on your way.",
+   "pt": "Calma, calma, não precisa ser grosseiro. Mas com essa atitude é melhor seguir seu caminho."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Bite me.",
+   "pt": "Vai catar coquinho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Whatever. See ya.",
+   "pt": "Tanto faz. Até mais."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Sorry to disturb your private time. Go wank somewhere else.",
+   "pt": "Desculpe atrapalhar seu momento a sós. Vá bater uma em outro lugar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I need information about the gangers here.",
+   "pt": "Preciso de informações sobre os membros de gangue daqui."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I need information about the town.",
+   "pt": "Preciso de informações sobre a cidade."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Hello again. How can I help you?",
+   "pt": "Olá de novo. Como posso ajudar?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Killian's asked me to clean up this town, and I'd like your help.",
+   "pt": "Killian me pediu para limpar esta cidade, e eu gostaria da sua ajuda."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Well, this is the Skum Pitt, a wretched hive of villainy and all that. Just\r\n west of here is Gizmo's, a big casino. Word is the games are rigged. A little south\r\n of here is the Crash House, run by Marcelles, where you can get a night's sleep\r\n for way too many caps. Past that is Killian's. Killian runs a general store, and\r\n he also enforces the law in this town - a good man. Then south of there you have\r\n Doc Morbid, whose operation is a little funny, if you take my meaning.",
+   "pt": "Bem, este é o Skum Pitt, um miserável ninho de vilania e tudo mais. Logo a oeste daqui fica o Gizmo's, um grande cassino. Dizem que os jogos são viciados. Um pouco ao sul fica a Crash House, administrada por Marcelles, onde se dorme uma noite por Tampas demais. Depois dela fica o Killian's. Killian tem uma loja geral e também faz cumprir a lei nesta cidade, um bom homem. Mais ao sul está o Doc Morbid, cujo consultório é um tanto peculiar, se me entende."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I hope that my little instruction course helped a bit.",
+   "pt": "Espero que meu pequeno curso de instrução tenha ajudado um pouco."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Word out is that you've been having some contacts with Gizmo. I'd step\r\n carefully around that barrel of lard if I were you.",
+   "pt": "Dizem por aí que você anda tendo contato com o Gizmo. Eu pisaria com cuidado perto daquele barril de banha, se fosse você."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "My business is none of yours.",
+   "pt": "Meus assuntos não são da sua conta."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Yeah, I work for Gizmo now. What's it to you?",
+   "pt": "Sim, trabalho para o Gizmo agora. Qual é o problema?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Fair enough. But watch your back. Gizmo isn't known for his consideration\r\n for his employees.",
+   "pt": "Justo. Mas cuide das costas. O Gizmo não é conhecido por sua consideração com os empregados."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Suffice to say that your employer has caused more than enough misery and\r\n strife in this town. Don't expect much help from anyone, least of all Gizmo.\r\n Too bad. You might've been able to change this town for the better.",
+   "pt": "Basta dizer que seu patrão causou mais do que bastante miséria e discórdia nesta cidade. Não espere muita ajuda de ninguém, muito menos do Gizmo. Pena. Você poderia ter mudado esta cidade para melhor."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Any recommendations?",
+   "pt": "Alguma recomendação?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for your help. I think it's time to part ways.",
+   "pt": "Agradeço a ajuda. Acho que é hora de seguirmos caminhos separados."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Yeah, I'd stay the hell away from whatever made that. Seriously, I've never\r\n seen anything like that. I think our best option is to move on, fast.",
+   "pt": "Sim, eu ficaria bem longe do que quer que tenha feito isso. Sério, nunca vi nada parecido. Acho que nossa melhor opção é seguir em frente, e rápido."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Very well. I must say that it has been an honor and a pleasure.",
+   "pt": "Muito bem. Devo dizer que foi uma honra e um prazer."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Watch out for radioactive hot spots. This place obviously sustained a\r\n direct nuclear strike, and secondary cascade radiation may be bad. I'd\r\n recommend avoiding this place completely if we can.",
+   "pt": "Cuidado com os focos de radiação. Este lugar obviamente sofreu um ataque nuclear direto, e a radiação secundária em cascata pode ser grave. Recomendo evitar o local por completo, se possível."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Note the lack of any animal life for quite a distance. And the piles of\r\n bones. Whatever lives here is a real beast. Keep your weapon handy.",
+   "pt": "Repare na ausência de qualquer vida animal por uma boa distância. E nas pilhas de ossos. O que vive aqui é uma fera de verdade. Mantenha a arma à mão."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "A military place like this must have a central command room somewhere.",
+   "pt": "Um lugar militar como este deve ter uma sala de comando central em algum ponto."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I bet we could get through those force-field generators with a little\r\n hot-wiring, or if we could find the force field control computer.",
+   "pt": "Aposto que passaríamos por esses geradores de campo de força com uma ligação direta, ou se achássemos o computador de controle do campo de força."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "There are many strange tales about Necropolis, the city of the dead. Stay\r\n alert, because it could get dangerous really fast.",
+   "pt": "Há muitas histórias estranhas sobre Necropolis, a cidade dos mortos. Fique alerta, porque pode ficar perigoso muito rápido."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I need to change formation.",
+   "pt": "Preciso mudar a formação."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "What distance do you want me at?",
+   "pt": "A que distância você quer que eu fique?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Stay close.",
+   "pt": "Fique perto."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Keep a moderate distance.",
+   "pt": "Mantenha uma distância moderada."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Move out to longer range.",
+   "pt": "Fique a uma distância maior."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What sorts of weapon skills have you learned?",
+   "pt": "Que tipos de perícia com armas você aprendeu?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Pretty good ranger training: I can use a spear, of course, in a pinch;\r\n I'm also skilled with small pistols and rifles.",
+   "pt": "Um bom treinamento de Vigia: sei usar uma lança, claro, se for preciso; também sou habilidoso com pistolas pequenas e fuzis."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Uh, never mind.",
+   "pt": "Hã, deixa pra lá."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Yeah, if you like your lizard well-done.",
+   "pt": "Pois é, se você gosta de lagarto bem passado."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well it's about time. Lead on, my friend, and let's do some street sweeping.\r\n I'd recommend knocking over Gizmo, if I may.",
+   "pt": "Já não era sem tempo. Vá na frente, meu amigo, e vamos fazer uma limpeza nas ruas. Recomendo derrubar o Gizmo, se me permite."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well it's about time. Lead on, my friend, and let's do some street sweeping.\r\n I'd recommend knocking over Gizmo, if I may.",
+   "pt": "Já não era sem tempo. Vá na frente, meu amigo, e vamos fazer uma limpeza nas ruas. Recomendo derrubar o Gizmo, se me permite."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I think maybe we should stick together, after all.",
+   "pt": "Acho que talvez devêssemos ficar juntos, afinal."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Nothing. Never mind.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You gain 300 experience points for recruiting Tycho, the desert ranger.",
+   "pt": "Você ganha 300 pontos de experiência por recrutar Tycho, o Vigia do deserto."
+  },
+  {
+   "i": 74,
+   "n": 1000,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 75,
+   "n": 1001,
+   "som": "",
+   "en": "Rangers",
+   "pt": "Vigias"
+  },
+  {
+   "i": 76,
+   "n": 1002,
+   "som": "",
+   "en": "Chip",
+   "pt": "chip"
+  },
+  {
+   "i": 77,
+   "n": 1003,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 78,
+   "n": 1004,
+   "som": "",
+   "en": "Wastes",
+   "pt": "Ermos"
+  },
+  {
+   "i": 79,
+   "n": 1005,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 80,
+   "n": 1006,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 81,
+   "n": 1007,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 82,
+   "n": 1008,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 83,
+   "n": 1009,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 84,
+   "n": 1010,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 85,
+   "n": 1011,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 86,
+   "n": 1012,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 87,
+   "n": 1013,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 88,
+   "n": 1014,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 89,
+   "n": 1015,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 90,
+   "n": 1016,
+   "som": "",
+   "en": "Medic",
+   "pt": "médico"
+  },
+  {
+   "i": 91,
+   "n": 1017,
+   "som": "",
+   "en": "Healing",
+   "pt": "cura"
+  },
+  {
+   "i": 92,
+   "n": 1018,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 93,
+   "n": 1019,
+   "som": "",
+   "en": "Vault-13",
+   "pt": "Refúgio-13"
+  },
+  {
+   "i": 94,
+   "n": 1020,
+   "som": "",
+   "en": "Vault13",
+   "pt": "Refúgio13"
+  },
+  {
+   "i": 95,
+   "n": 1021,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 96,
+   "n": 1022,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 97,
+   "n": 1023,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 98,
+   "n": 1024,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 99,
+   "n": 1025,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 100,
+   "n": 1026,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 101,
+   "n": 1027,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 102,
+   "n": 1028,
+   "som": "",
+   "en": "Store",
+   "pt": "loja"
+  },
+  {
+   "i": 103,
+   "n": 1029,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 104,
+   "n": 1030,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 105,
+   "n": 1031,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 106,
+   "n": 1032,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 107,
+   "n": 1033,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 108,
+   "n": 1034,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 109,
+   "n": 1036,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 110,
+   "n": 1037,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 111,
+   "n": 1038,
+   "som": "",
+   "en": "Military",
+   "pt": "militar"
+  },
+  {
+   "i": 112,
+   "n": 1039,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 113,
+   "n": 1041,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 114,
+   "n": 1042,
+   "som": "",
+   "en": "Mutants",
+   "pt": "mutantes"
+  },
+  {
+   "i": 115,
+   "n": 1043,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 116,
+   "n": 1044,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 117,
+   "n": 1045,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 118,
+   "n": 1046,
+   "som": "",
+   "en": "Alya",
+   "pt": "Alya"
+  },
+  {
+   "i": 119,
+   "n": 1047,
+   "som": "",
+   "en": "Diana",
+   "pt": "Diana"
+  },
+  {
+   "i": 120,
+   "n": 1048,
+   "som": "",
+   "en": "Gwen",
+   "pt": "Gwen"
+  },
+  {
+   "i": 121,
+   "n": 1049,
+   "som": "",
+   "en": "Petrox",
+   "pt": "Petrox"
+  },
+  {
+   "i": 122,
+   "n": 1050,
+   "som": "",
+   "en": "Tolya",
+   "pt": "Tolya"
+  },
+  {
+   "i": 123,
+   "n": 1051,
+   "som": "",
+   "en": "Booze",
+   "pt": "bebida"
+  },
+  {
+   "i": 124,
+   "n": 1052,
+   "som": "",
+   "en": "chems",
+   "pt": "Narcos"
+  },
+  {
+   "i": 125,
+   "n": 1053,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 126,
+   "n": 1054,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 127,
+   "n": 1055,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 128,
+   "n": 1056,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 129,
+   "n": 1057,
+   "som": "",
+   "en": "Regulators",
+   "pt": "Regulators"
+  },
+  {
+   "i": 130,
+   "n": 1058,
+   "som": "",
+   "en": "Scavs",
+   "pt": "Saqueadores"
+  },
+  {
+   "i": 131,
+   "n": 1059,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 132,
+   "n": 1060,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 133,
+   "n": 1061,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 134,
+   "n": 1062,
+   "som": "",
+   "en": "Psychics",
+   "pt": "psíquicos"
+  },
+  {
+   "i": 135,
+   "n": 1063,
+   "som": "",
+   "en": "Experiments",
+   "pt": "experimentos"
+  },
+  {
+   "i": 136,
+   "n": 1064,
+   "som": "",
+   "en": "Police",
+   "pt": "polícia"
+  },
+  {
+   "i": 137,
+   "n": 1065,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 138,
+   "n": 1100,
+   "som": "",
+   "en": "Well, Junktown's not really home, but it's an interesting city. It has\r\n potential, although I don't know that building out of the refuse of the past is the\r\n best way to construct the future.",
+   "pt": "Junktown não é bem um lar, mas é uma cidade interessante. Tem potencial, embora eu não saiba se construir o futuro com o lixo do passado seja a melhor maneira."
+  },
+  {
+   "i": 139,
+   "n": 1101,
+   "som": "",
+   "en": "We Rangers hail from back east, what used to be called Nevada. Our\r\n heritage stretches back to the days of the Texas Rangers. We learn survival and\r\n combat skills in order to go out into the world and have a chance of surviving and\r\n making things better.",
+   "pt": "Nós, os Vigias, viemos do leste, do que antigamente chamavam de Nevada. Nossa herança remonta aos tempos dos Texas Rangers. Aprendemos habilidades de sobrevivência e de combate para sair pelo mundo com alguma chance de sobreviver e melhorar as coisas."
+  },
+  {
+   "i": 140,
+   "n": 1102,
+   "som": "",
+   "en": "I haven't seen a relic of old technology like a water chip for a long\r\n time. Personally, you're better off depending on yourself, not on some piece of\r\n tech that you can't fix.",
+   "pt": "Faz muito tempo que não vejo uma relíquia de tecnologia antiga como um chip de água. Pessoalmente, é melhor depender de si mesmo do que de uma peça de tecnologia que você não sabe consertar."
+  },
+  {
+   "i": 141,
+   "n": 1103,
+   "som": "",
+   "en": "The War was a testament to human greed and insanity. Let's hope that we\r\n have learned enough to never repeat such folly.",
+   "pt": "A Guerra foi um testemunho da ganância e da insanidade humanas. Esperemos que tenhamos aprendido o suficiente para nunca repetir tamanha loucura."
+  },
+  {
+   "i": 142,
+   "n": 1104,
+   "som": "",
+   "en": "The wastes are hostile and dangerous, even to the wary traveler.\r\n Radiation and strange creatures will take their toll. Tread with caution, and\r\n remember that everything you see and hear is a clue.",
+   "pt": "Os Ermos são hostis e perigosos, mesmo para o viajante cauteloso. A radiação e as criaturas estranhas cobram seu preço. Ande com cautela e lembre-se de que tudo o que você vê e ouve é uma pista."
+  },
+  {
+   "i": 143,
+   "n": 1105,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 144,
+   "n": 1106,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 145,
+   "n": 1107,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 146,
+   "n": 1108,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 147,
+   "n": 1109,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 148,
+   "n": 1110,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 149,
+   "n": 1111,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 150,
+   "n": 1112,
+   "som": "",
+   "en": "The City of Death is well named. It lies in what used to be the little\r\n town of Bakersfield. Now, though, it's home to ghouls and worse.",
+   "pt": "A Cidade da Morte faz jus ao nome. Fica no que antigamente era a pequena cidade de Bakersfield. Hoje é lar de necróticos e coisa pior."
+  },
+  {
+   "i": 151,
+   "n": 1113,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 152,
+   "n": 1114,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 153,
+   "n": 1115,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 154,
+   "n": 1116,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 155,
+   "n": 1117,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 156,
+   "n": 1118,
+   "som": "",
+   "en": "I've heard of the great underground Vaults. I don't know much about them,\r\n though.",
+   "pt": "Já ouvi falar dos grandes Refúgios subterrâneos. Mas não sei muito sobre eles."
+  },
+  {
+   "i": 157,
+   "n": 1119,
+   "som": "",
+   "en": "I've heard of the great underground Vaults. I don't know much about them,\r\n though.",
+   "pt": "Já ouvi falar dos grandes Refúgios subterrâneos. Mas não sei muito sobre eles."
+  },
+  {
+   "i": 158,
+   "n": 1120,
+   "som": "",
+   "en": "I've heard of the great underground Vaults. I don't know much about them,\r\n though.",
+   "pt": "Já ouvi falar dos grandes Refúgios subterrâneos. Mas não sei muito sobre eles."
+  },
+  {
+   "i": 159,
+   "n": 1121,
+   "som": "",
+   "en": "Killian's a good man doing a difficult job.",
+   "pt": "Killian é um bom homem fazendo um trabalho difícil."
+  },
+  {
+   "i": 160,
+   "n": 1122,
+   "som": "",
+   "en": "Gizmo is . . . well, he strikes me as a crook. He'll get his in the end.",
+   "pt": "O Gizmo é... bem, me parece um vigarista. Vai receber o que merece no fim."
+  },
+  {
+   "i": 161,
+   "n": 1123,
+   "som": "",
+   "en": "The Boneyard? I'm told it's a place of gangs and hard life, near the\r\n coast.",
+   "pt": "O Boneyard? Dizem que é um lugar de gangues e vida dura, perto da costa."
+  },
+  {
+   "i": 162,
+   "n": 1124,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 163,
+   "n": 1125,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 164,
+   "n": 1126,
+   "som": "",
+   "en": "The Hub's a giant merchantile community, just a short ways south of\r\n Junktown.",
+   "pt": "O Hub é uma enorme comunidade comercial, a uma curta distância ao sul de Junktown."
+  },
+  {
+   "i": 165,
+   "n": 1127,
+   "som": "",
+   "en": "Gizmo's casino is probably one of the last places I'd want to go,\r\n unless I were going to step on Gizmo's neck. Not that I could get a foot past\r\n all the blubber.",
+   "pt": "O cassino do Gizmo provavelmente é um dos últimos lugares aonde eu iria, a menos que fosse pisar no pescoço do Gizmo. Não que eu conseguisse passar o pé por toda aquela banha."
+  },
+  {
+   "i": 166,
+   "n": 1128,
+   "som": "",
+   "en": "Killian has a decent general store in Junktown.",
+   "pt": "Killian tem uma boa loja geral em Junktown."
+  },
+  {
+   "i": 167,
+   "n": 1129,
+   "som": "",
+   "en": "Heard some tales about something faster, bigger, and meaner than\r\n any living creature has a right to be. Not too many, though, which means that\r\n it doesn't leave many survivors. Big claws, ferocious disposition.",
+   "pt": "Ouvi algumas histórias sobre algo mais rápido, maior e mais cruel do que qualquer criatura viva tem o direito de ser. Não muitas, o que significa que não deixa muitos sobreviventes. Garras enormes, temperamento feroz."
+  },
+  {
+   "i": 168,
+   "n": 1130,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 169,
+   "n": 1131,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 170,
+   "n": 1132,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 171,
+   "n": 1133,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 172,
+   "n": 1134,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 173,
+   "n": 1136,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 174,
+   "n": 1137,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 175,
+   "n": 1138,
+   "som": "",
+   "en": "The military had several secret bases scattered about, I know. I just\r\n don't know where.",
+   "pt": "Os militares tinham várias bases secretas espalhadas por aí, eu sei. Só não sei onde."
+  },
+  {
+   "i": 176,
+   "n": 1139,
+   "som": "",
+   "en": "The military had several secret bases scattered about, I know. I just\r\n don't know where.",
+   "pt": "Os militares tinham várias bases secretas espalhadas por aí, eu sei. Só não sei onde."
+  },
+  {
+   "i": 177,
+   "n": 1141,
+   "som": "",
+   "en": "Nuclear armageddon was the result of pride and foolishness. Now, we're\r\n paying the price.",
+   "pt": "O armagedom nuclear foi resultado de orgulho e tolice. Agora estamos pagando o preço."
+  },
+  {
+   "i": 178,
+   "n": 1142,
+   "som": "",
+   "en": "Certainly there are some strange things out there. I've seen mutated\r\n scorpions and cows, and I've heard that Necropolis is home to ghouls, who seem\r\n human but are far different.",
+   "pt": "Com certeza há coisas estranhas lá fora. Já vi escorpiões e vacas mutantes, e ouvi dizer que Necropolis abriga necróticos, que parecem humanos mas são muito diferentes."
+  },
+  {
+   "i": 179,
+   "n": 1143,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 180,
+   "n": 1144,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 181,
+   "n": 1145,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 182,
+   "n": 1146,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 183,
+   "n": 1147,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 184,
+   "n": 1148,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 185,
+   "n": 1149,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 186,
+   "n": 1150,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 187,
+   "n": 1151,
+   "som": "",
+   "en": "I prefer a good strong stout, or perhaps a Nuka-Cola.",
+   "pt": "Prefiro uma boa cerveja preta forte, ou talvez uma Nuka-Cola."
+  },
+  {
+   "i": 188,
+   "n": 1152,
+   "som": "",
+   "en": "I'd stay away from chems if I were you. Sure, they can give you a boost,\r\n but you always wind up paying for it in the end.",
+   "pt": "Eu ficaria longe dos Narcos, se fosse você. Claro, eles dão um impulso, mas você sempre acaba pagando por isso no fim."
+  },
+  {
+   "i": 189,
+   "n": 1153,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 190,
+   "n": 1154,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 191,
+   "n": 1155,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 192,
+   "n": 1156,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 193,
+   "n": 1157,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 194,
+   "n": 1158,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 195,
+   "n": 1159,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 196,
+   "n": 1160,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 197,
+   "n": 1161,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 198,
+   "n": 1162,
+   "som": "",
+   "en": "You mean telepathetics? Heh . . . seriously, I don't buy it.",
+   "pt": "Você quer dizer telepatas? Heh... falando sério, não acredito nisso."
+  },
+  {
+   "i": 199,
+   "n": 1163,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 200,
+   "n": 1164,
+   "som": "",
+   "en": "I'm sorry, I can't help you there.",
+   "pt": "Sinto muito, não posso ajudar com isso."
+  },
+  {
+   "i": 201,
+   "n": 1165,
+   "som": "",
+   "en": "Some merchants from the Hub visit Junktown and other cities on\r\n a regular basis.",
+   "pt": "Alguns comerciantes do Hub visitam Junktown e outras cidades regularmente."
+  }
+ ]
+}

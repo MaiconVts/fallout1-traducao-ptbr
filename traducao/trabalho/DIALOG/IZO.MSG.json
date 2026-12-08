@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/IZO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "He has the stance and musculature of a master martial artist.",
+   "pt": "Ele tem a postura e a musculatura de um mestre de artes marciais."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Izo says nothing.",
+   "pt": "Izo não diz nada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " He gives you your money.",
+   "pt": " Ele entrega o seu dinheiro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Izo motions to the door.",
+   "pt": "Izo indica a porta com um gesto."
+  }
+ ]
+}

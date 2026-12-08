@@ -1,0 +1,208 @@
+{
+ "arquivo": "DIALOG/THSUPMUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Therax, a Thinker Nightkin.",
+   "pt": "Você vê Therax, um Nightkin Pensador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Justin, a Thinker Nightkin.",
+   "pt": "Você vê Justin, um Nightkin Pensador."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Sereine, a Thinker Nightkin.",
+   "pt": "Você vê Sereine, uma Nightkin Pensadora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Dolkarn, a Thinker Nightkin.",
+   "pt": "Você vê Dolkarn, um Nightkin Pensador."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Hort, a Thinker Nightkin.",
+   "pt": "Você vê Hort, um Nightkin Pensador."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Chris, a Thinker Nightkin.",
+   "pt": "Você vê Chris, um Nightkin Pensador."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Jaunita, a Thinker Nightkin.",
+   "pt": "Você vê Jaunita, uma Nightkin Pensadora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Lesley, a Thinker Nightkin.",
+   "pt": "Você vê Lesley, uma Nightkin Pensadora."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Renfield, a Thinker Nightkin.",
+   "pt": "Você vê Renfield, um Nightkin Pensador."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Timothy, a Thinker Nightkin.",
+   "pt": "Você vê Timothy, um Nightkin Pensador."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Welcome Oh Punt One. You are just in time to help us.",
+   "pt": "Saudações, ó Insignificante. Você chegou bem na hora de nos ajudar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sure. Not a problem",
+   "pt": "Claro. Sem problema."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sorry. Much too busy.",
+   "pt": "Desculpe. Tenho coisas demais a fazer."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why would I wish to assist you?",
+   "pt": "Por que eu desejaria ajudar vocês?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No matter simple one. Come with me, and I shall take you to the job.",
+   "pt": "Não importa, ser simples. Venha comigo, e eu levarei você até o trabalho."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That was not a request. Your presence will be made.",
+   "pt": "Isso não era um pedido. A sua presença será providenciada."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Are you not the one who seeks to bring peace to the wastelands?",
+   "pt": "Você não é quem busca trazer a paz aos Ermos?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yes, however, I don't see how in aiding you how that will happen.",
+   "pt": "Sim, mas não vejo como ajudar vocês faria isso acontecer."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No. I prefer mass destruction.",
+   "pt": "Não. Prefiro a destruição em massa."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "We believe that if everyone, mutants and humans, could learn to work together, then a great\r\n many problems could be resolved.",
+   "pt": "Acreditamos que, se todos, mutantes e humanos, aprendessem a trabalhar juntos, muitíssimos problemas poderiam ser resolvidos."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Sounds promising. Count me in.",
+   "pt": "Parece promissor. Podem contar comigo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Something doesn't sound right about this.",
+   "pt": "Tem alguma coisa estranha nisso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Everything is perfectly fine. Perhaps it is the limited scope of your cranium which deters your\r\n advancement in thought.",
+   "pt": "Está tudo perfeitamente bem. Talvez seja o alcance limitado do seu crânio que impede o seu avanço no pensamento."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You are probably correct. Count me in.",
+   "pt": "Você provavelmente tem razão. Podem contar comigo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Mayhaps. Let me inspect your skull.",
+   "pt": "Talvez. Deixe-me inspecionar o seu crânio."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "If that is your desire, then you shall have your fill.",
+   "pt": "Se é esse o seu desejo, terá o que quer até se fartar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Welcome back. You shall now assist us.",
+   "pt": "Boas-vindas de volta. Agora você nos ajudará."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/DOGMEAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Dogmeat.",
+   "pt": "Você vê o Dogmeat."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Arf! Arf Arf! Arf! Arf! Arf! Arf! Arf! Arf!",
+   "pt": "Au! Au Au! Au! Au! Au! Au! Au! Au!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "[Sniff. Sniff.] Grrrr! Snarl!",
+   "pt": "[Fungando. Fungando.] Grrrr! Rosnando!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "[Sniff. Sniff] Woof!",
+   "pt": "[Fungando. Fungando] Au!"
+  }
+ ]
+}

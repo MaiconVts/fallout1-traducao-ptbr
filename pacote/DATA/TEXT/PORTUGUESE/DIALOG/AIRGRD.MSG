@@ -1,0 +1,46 @@
+{100}{}{Você vê um supermutante. Ele está guardando a porta da trava de ar.}
+{101}{}{Você vê um guarda supermutante.}
+{102}{}{Jeremiah, você pode passar.}
+{103}{}{Circulando.}
+{104}{}{Ande mais rápido, mensageiro.}
+{105}{}{Normais não podem portar armas aqui! Parado e identifique-se!}
+{106}{}{Grrr!}
+{107}{}{Hã, desculpe. Vou guardar.}
+{108}{}{Só estou de passagem. Aqui ninguém precisa se identificar.}
+{109}{}{Morra! Morra! Morra! Sempre quis dizer isso.}
+{110}{}{Não admito que falem assim comigo. Você vai pagar por isso.}
+{111}{}{Parado! Qual é o seu assunto aqui, 'criança'?}
+{112}{}{Hng!}
+{113}{}{Eu estou, hã, fazendo umas coisas.}
+{114}{}{Estou tratando de assuntos importantes. Você não tem o direito de me parar e me interrogar.}
+{115}{}{Não fale comigo, grandalhão.}
+{116}{}{Sua resposta não acalma os meus nervos. Fale rápido e com clareza, ou vou presumir que você está aqui com más intenções. Garanto que você não vai gostar disso...}
+{117}{}{Hã, não, sério, juro. Estou fazendo umas coisas.}
+{118}{}{Estou levando uma mensagem para o nosso líder.}
+{119}{}{Sinto a mentira por trás das suas palavras. Você não terá permissão para entrar. Isso eu prometo...}
+{120}{}{Você pode passar, mas da próxima vez, siga o procedimento adequado...}
+{121}{}{Tá, valeu. A gente se vê.}
+{122}{}{E o que é isso?}
+{123}{}{Que as bênçãos estejam com você, irmão.}
+{124}{}{Um verdadeiro seguidor do Mestre teria esse conhecimento. Você veio se infiltrar aqui!}
+{125}{}{Circulando. Não tenho tempo para as suas perguntas.}
+{126}{}{Você está me aborrecendo.}
+{127}{}{Tenho trabalho a fazer. E você?}
+{128}{}{Você está cometendo um erro ao vir aqui. Explique-se ou pereça...}
+{129}{}{Nuggie!}
+{130}{}{Não tenho nada a dizer.}
+{131}{}{Estou aqui para proteger a humanidade de gente como você.}
+{132}{}{Ah, cale a boca!}
+{133}{}{Você não deveria tentar me enganar fingindo não entender. Estou cansado disso...}
+{134}{}{Que tipo de intolerância idiota é essa? Nós somos a 'humanidade'. Somos tão humanos quanto você.}
+{135}{}{Que tipo de besteira é essa?}
+{136}{}{Não há a menor possibilidade de você ser humano.}
+{137}{}{Meu nome é Kyle. Nasci de uma mãe e de um pai, como você. O Mestre apenas supervisionou o meu renascimento. Estes músculos, esta pele, esta força não me tornam menos humano do que você. Não gosto de tudo o que a Unidade defende, mas ela é a melhor chance de paz que temos.}
+{138}{}{Não enquanto eu estiver aqui. Vim para pôr fim a você e à sua laia.}
+{139}{}{Você pode até ser humano, mas isso não torna a sua Unidade certa. Acho que seremos inimigos.}
+{140}{}{É uma pena que você aja assim, mas não vai passar daqui...}
+{141}{}{Vai ser uma verdadeira vergonha ver a sua cabeça numa lança.}
+{142}{}{Intrusos!}
+{143}{}{Eu não falar com você.}
+{200}{}{Você ganhou }
+{201}{}{ pontos de experiência por enganar os guardas.}

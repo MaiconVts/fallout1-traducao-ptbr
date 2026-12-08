@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/GHOUL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Ghoul Manager.",
+   "pt": "Você vê o Gerente Necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Whatta you doing here?",
+   "pt": "Qué você tá fazeno aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Searching for the remains of the future past.",
+   "pt": "Procurando os restos do futuro passado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm an explorer.",
+   "pt": "Eu exploro lugares."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What's it to you, wormface?",
+   "pt": "E o que isso te importa, cara de minhoca?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Dug-duh.",
+   "pt": "Dug-duh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Whad' you say?",
+   "pt": "O quê-ê você disse?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for lost technology.",
+   "pt": "Estou procurando tecnologia perdida."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "That's what I thought you say. Getta outta my house.",
+   "pt": "Foi isso que eu pensei-a que você dizia. Sai-a da minha casa."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, nonna dat around here. Maybe uppa da\r\n temple or atta water place. Getta going.",
+   "pt": "Ah, nada disso por aqui-a. Talvez lá no templo-o ou no lugar da água-a. Vai-a andando."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ack! Donna you be exploring any my stuff.\r\n Getta out! I mean it.",
+   "pt": "Ack! Não-a vá fuçando nas minhas coisas-a! Sai-a! Tô falando sério."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Donna be in my face likka dat. I runna dis show.",
+   "pt": "Não-a me enfrente assim-a. Quem manda nesse show sou eu-u."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, yeah.",
+   "pt": "Ah, é."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm gonna take that face of yours and shove it up yer . . .",
+   "pt": "Vou pegar essa sua cara e enfiar no seu..."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Ack! OK, I concede. I leave.",
+   "pt": "Ack! Tá, eu me rendo. Eu vou embora."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You no biggie to order me like dat. Take some of dis and shove it!",
+   "pt": "Você não é nenhum figurão pra me dar ordem assim-a. Pega um pouco disso e enfia!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I don wanna talk to you.",
+   "pt": "Eu não quero-a falar com você."
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "arquivo": "DIALOG/RNDMTN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You are nearly crushed by a large boulder in an avalanche.",
+   "pt": "Um grande pedregulho numa avalanche quase esmaga você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You escape with no damage.",
+   "pt": "Você escapa sem nenhum dano."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The displaced rock brings with it the remains of a long-dead traveler.",
+   "pt": "A rocha deslocada traz consigo os restos de um viajante morto há muito tempo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Your leg is critically damaged by falling rocks.",
+   "pt": "Sua perna sofre um dano crítico com a queda de pedras."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Some rock shards slice your face and hands, but you escape with minimal damage.",
+   "pt": "Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Radscorpions!",
+   "pt": "Escorpiões Radioativos!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "A particularly sneaky radscorpion seems to be trying to ambush you.",
+   "pt": "Um Escorpião Radioativo particularmente furtivo parece estar tentando emboscar você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Out of nowhere, a radscorpion suddenly strikes!",
+   "pt": "Do nada, um Escorpião Radioativo ataca de repente!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You have stumbled upon a family of Mole Rats.",
+   "pt": "Você se deparou com uma família de Ratos-Toupeira."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You are nearly crushed by a large boulder in an avalanche.",
+   "pt": "Um grande pedregulho numa avalanche quase esmaga você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You escape with no damage.",
+   "pt": "Você escapa sem nenhum dano."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You escape with no damage. The displaced rock reveals a gold\r\n deposit.",
+   "pt": "Você escapa sem nenhum dano. A rocha deslocada revela uma jazida de ouro."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Your leg is critically damaged by falling rocks.",
+   "pt": "Sua perna sofre um dano crítico com a queda de pedras."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Some rock shards slice your face and hands, but you\r\n escape with minimal damage.",
+   "pt": "Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You are traveling through sheer cliffs and rugged terrain.",
+   "pt": "Você viaja por penhascos íngremes e terreno acidentado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Fortunately, your climbing skills are up to the task.",
+   "pt": "Felizmente, as suas habilidades de escalada estão à altura."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You find a cave with a small spring and manage to get your first good night's sleep in a long time.",
+   "pt": "Você encontra uma caverna com uma pequena nascente e consegue ter a sua primeira boa noite de sono em muito tempo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You fall from a ledge, landing on several sharp stones.",
+   "pt": "Você cai de uma saliência e aterrissa em várias pedras afiadas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You fall from a cliffside to the rocky ground below.",
+   "pt": "Você cai de um penhasco no chão rochoso lá embaixo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You stumble onto a large pack of radscorpions.",
+   "pt": "Você tropeça numa grande matilha de Escorpiões Radioativos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You find several rats scavenging about here.",
+   "pt": "Você encontra vários ratos remexendo por aqui."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You see a lone traveler in the distance.",
+   "pt": "Você vê um viajante solitário ao longe."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "The ground ahead is littered with debris and bodies. It looks like an old battle zone.",
+   "pt": "O chão adiante está coberto de destroços e corpos. Parece uma antiga zona de batalha."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You are nearly crushed by a large boulder in an avalanche.",
+   "pt": "Um grande pedregulho numa avalanche quase esmaga você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You escape with no damage.",
+   "pt": "Você escapa sem nenhum dano."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You escape with no damage. The displaced rock reveals a gold deposit.",
+   "pt": "Você escapa sem nenhum dano. A rocha deslocada revela uma jazida de ouro."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Your leg is critically damaged by falling rocks.",
+   "pt": "Sua perna sofre um dano crítico com a queda de pedras."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Some rock shards slice your face and hands, but you escape with minimal damage.",
+   "pt": "Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You see a lone radscorpion, skittering about.",
+   "pt": "Você vê um Escorpião Radioativo solitário, correndo de um lado para o outro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tremendous molerats are nosing about here.",
+   "pt": "Enormes Ratos-Toupeira fuçam por aqui."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You find several rats scavenging about here.",
+   "pt": "Você encontra vários ratos remexendo por aqui."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You nearly fall over some rough terrain. They could use some environment management out here.",
+   "pt": "Você quase tropeça num terreno acidentado. Bem que precisavam de um pouco de manejo ambiental por aqui."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You fall over some rough terrain and twist an ankle, painfully.",
+   "pt": "Você tropeça num terreno acidentado e torce o tornozelo, com dor."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You fall over some rough terrain and scrape some flesh.",
+   "pt": "Você tropeça num terreno acidentado e esfola a pele."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You see several rats running towards you.",
+   "pt": "Você vê vários ratos correndo na sua direção."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You come across the bones of some long dead traveler.",
+   "pt": "Você encontra os ossos de algum viajante morto há muito tempo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You stumble onto a pack of hostile radscorpions.",
+   "pt": "Você tropeça numa matilha de Escorpiões Radioativos hostis."
+  }
+ ]
+}

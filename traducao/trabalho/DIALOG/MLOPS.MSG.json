@@ -1,0 +1,222 @@
+{
+ "arquivo": "DIALOG/MLOPS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a technician. He is working diligently for the Unity and the Master.",
+   "pt": "Você vê um técnico. Ele trabalha diligentemente pela Unidade e pelo Mestre."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We do the work of the Master.",
+   "pt": "Fazemos o trabalho do Mestre."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "We do the work of the Master, and we cannot be interrupted!",
+   "pt": "Fazemos o trabalho do Mestre, e não podemos ser interrompidos!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Master! An intruder!",
+   "pt": "Mestre! Alerta de intrusão!"
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "You see Viscious, a super mutant leader. He looks mean.",
+   "pt": "Você vê Viscious, um líder Supermutante. Ele parece cruel."
+  },
+  {
+   "i": 5,
+   "n": 201,
+   "som": "",
+   "en": "You see a mean-looking super mutant.",
+   "pt": "Você vê um Supermutante de aparência cruel."
+  },
+  {
+   "i": 6,
+   "n": 202,
+   "som": "",
+   "en": "The will of the Master prevails. What news do you have for me?",
+   "pt": "A vontade do Mestre prevalece. Que notícias você tem para mim?"
+  },
+  {
+   "i": 7,
+   "n": 203,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 8,
+   "n": 204,
+   "som": "",
+   "en": "Uh, the war goes well.",
+   "pt": "Ah, a guerra vai bem."
+  },
+  {
+   "i": 9,
+   "n": 205,
+   "som": "",
+   "en": "I have a message for the Master from his Lieutenant. I must see the\r\n Master now.",
+   "pt": "Tenho uma mensagem do Tenente para o Mestre. Preciso ver o Mestre agora."
+  },
+  {
+   "i": 10,
+   "n": 206,
+   "som": "",
+   "en": "The only news that I have is that you're about to become fertilizer.",
+   "pt": "A única notícia que tenho é que você está prestes a virar adubo."
+  },
+  {
+   "i": 11,
+   "n": 207,
+   "som": "",
+   "en": "An intruder!",
+   "pt": "Alerta de intrusão!"
+  },
+  {
+   "i": 12,
+   "n": 208,
+   "som": "",
+   "en": "Your manner betrays you, intruder. I will end the threat here.",
+   "pt": "O seu jeito denuncia você. Vou acabar com a ameaça aqui mesmo."
+  },
+  {
+   "i": 13,
+   "n": 209,
+   "som": "",
+   "en": "You cannot be serious. In fact, you must be lying.",
+   "pt": "Você não pode estar falando sério. Na verdade, deve estar mentindo."
+  },
+  {
+   "i": 14,
+   "n": 210,
+   "som": "",
+   "en": "Uh, yeah, so what?",
+   "pt": "Ah, é, e daí?"
+  },
+  {
+   "i": 15,
+   "n": 211,
+   "som": "",
+   "en": "I'm not. The Lieutenant could not trust this message to the usual\r\n method. I have to see the Master right now! There is no time to waste!",
+   "pt": "Não estou. O Tenente não podia confiar esta mensagem ao método usual. Preciso ver o Mestre agora mesmo! Não há tempo a perder!"
+  },
+  {
+   "i": 16,
+   "n": 212,
+   "som": "",
+   "en": "Then use the door, and beware the Corridor. I assume that you have\r\n your protection in place?",
+   "pt": "Então use a porta, e cuidado com o Corredor. Presumo que você esteja com a sua proteção?"
+  },
+  {
+   "i": 17,
+   "n": 213,
+   "som": "",
+   "en": "Of course. Thank you. Unity prevails.",
+   "pt": "Claro. Agradeço. A Unidade prevalece."
+  },
+  {
+   "i": 18,
+   "n": 214,
+   "som": "",
+   "en": "No, not really. Should I?",
+   "pt": "Não, na verdade não. Deveria?"
+  },
+  {
+   "i": 19,
+   "n": 215,
+   "som": "",
+   "en": "Of course! You cannot hope to pass the Corridor without it. What did\r\n you do with your nullifier!",
+   "pt": "Claro! Você não pode esperar passar pelo Corredor sem ele. O que você fez com o seu anulador!"
+  },
+  {
+   "i": 20,
+   "n": 216,
+   "som": "",
+   "en": "I left it in my other robes.",
+   "pt": "Deixei nas minhas outras túnicas."
+  },
+  {
+   "i": 21,
+   "n": 217,
+   "som": "",
+   "en": "The Lieutenant did not have time to give me one.",
+   "pt": "O Tenente não teve tempo de me dar um."
+  },
+  {
+   "i": 22,
+   "n": 218,
+   "som": "",
+   "en": "Ah, humor, I like that. [pauses] I do not have one, obviously. You\r\n need to go get one from the braindrains on the second level. Unity prevails.",
+   "pt": "Ah, humor, gosto disso. [pausa] Obviamente, eu não tenho um. Você precisa pegar um com os sugadores de cérebro no segundo nível. A Unidade prevalece."
+  },
+  {
+   "i": 23,
+   "n": 219,
+   "som": "",
+   "en": "Then he was a fool, or you are not who you seem to be. What is it?",
+   "pt": "Então ele foi um tolo, ou você não é quem parece ser. Qual é?"
+  },
+  {
+   "i": 24,
+   "n": 220,
+   "som": "",
+   "en": "Obviously, he is a fool.",
+   "pt": "Obviamente, ele é um tolo."
+  },
+  {
+   "i": 25,
+   "n": 221,
+   "som": "",
+   "en": "The second part.",
+   "pt": "A segunda opção."
+  },
+  {
+   "i": 26,
+   "n": 222,
+   "som": "",
+   "en": "Move alone and continue your mission. I haven't the time for you.",
+   "pt": "Siga em frente e continue a sua missão. Não tenho tempo para você."
+  },
+  {
+   "i": 27,
+   "n": 300,
+   "som": "",
+   "en": "There is a small pile of cigarette butts in the corner of the room.",
+   "pt": "Há uma pequena pilha de bitucas de cigarro no canto da sala."
+  },
+  {
+   "i": 28,
+   "n": 301,
+   "som": "",
+   "en": "The super mutant walks to one side of the room, and lights up a\r\n cigarette.",
+   "pt": "O Supermutante vai até um lado da sala e acende um cigarro."
+  },
+  {
+   "i": 29,
+   "n": 302,
+   "som": "",
+   "en": "You see a super mutant with a cigarette dangling from his mouth.",
+   "pt": "Você vê um Supermutante com um cigarro pendurado na boca."
+  },
+  {
+   "i": 30,
+   "n": 303,
+   "som": "",
+   "en": "The super mutant flicks the butt into the corner.",
+   "pt": "O Supermutante joga a bituca no canto."
+  }
+ ]
+}

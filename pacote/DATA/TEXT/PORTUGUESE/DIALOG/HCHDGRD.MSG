@@ -1,0 +1,79 @@
+{100}{}{Você vê um guarda da Prole.}
+{101}{}{Phillips! Vamos derrubar esse cara!}
+{102}{}{Sai da minha frente!}
+{103}{}{O que você quer?}
+{104}{}{Fale sobre o seu trabalho.}
+{105}{}{Do que se trata este lugar?}
+{106}{}{Por acaso você sabe onde eu acho um chip de água?}
+{107}{}{O que você pode me dizer sobre um homem chamado Decker?}
+{108}{}{Bela arma essa sua...}
+{109}{}{Hã... leite.}
+{110}{}{Sou mão de obra contratada. Se alguém incomodar esses cadetes do espaço, eu mato. Algum problema com isso?}
+{111}{}{Então você é um guarda-costas...}
+{112}{}{Quem contratou você?}
+{113}{}{Alguma novidade interessante no Hub?}
+{114}{}{O que vocês estão construindo?}
+{115}{}{Sim. Um problemão.}
+{116}{}{Sem problema, amigo.}
+{117}{}{Uma tal de Chama Sagrada. Não dê ouvidos a essa besteira, ela apodrece o cérebro!}
+{118}{}{O que você acha dessa Chama Sagrada?}
+{119}{}{Nossa, como essa gente é burra!}
+{120}{}{Alguma novidade interessante no Hub?}
+{121}{}{De onde vieram esses caras?}
+{122}{}{Chip de água? Tipo pedrinhas de gelo? Lá nas montanhas, talvez.}
+{123}{}{Não, eu quero dizer o chip de computador que controla um sistema de purificação de água.}
+{124}{}{Não esse tipo de chip, seu imbecil!}
+{125}{}{Hã, valeu. Acho.}
+{126}{}{Você já foi às montanhas?}
+{127}{}{É, já ouvi falar dele. É um canalha de verdade, mas paga as contas em dia. O Phillips trabalhou para ele algumas vezes.}
+{128}{}{Então você acha que ele é um sujeito asqueroso?}
+{129}{}{Phillips?}
+{130}{}{Você aceitaria um trabalho dele?}
+{131}{}{Valeu!}
+{132}{}{É, este é o único que eu queria ao meu lado num tiroteio. O que posso fazer por você?}
+{133}{}{Onde é que se arranjam armas de qualidade por aqui?}
+{134}{}{Qual é a desses caras da Catedral?}
+{135}{}{Onde é que se encontra ação por aqui?}
+{136}{}{Por acaso você sabe onde eu acho um chip de água?}
+{137}{}{O que você pode me dizer sobre um homem chamado Decker?}
+{138}{}{Desculpe, camarada, mas estou de serviço. Nada de papo-furado.}
+{139}{}{Dê o fora da minha frente antes que eu mate você.}
+{140}{}{Parabéns, Einstein! Quem mais eu seria, o Doc Morbid? Nossa!}
+{141}{}{A desgraçada da sacerdotisa. Quem mais você achou que fosse? Nossa!}
+{142}{}{Odeio admitir, camarada, mas estou por fora de tudo há semanas. É melhor perguntar a outra pessoa.}
+{143}{}{Casa e comida, e mais nada. Esses religiosos são mão de vaca!}
+{144}{}{Então vamos resolver isso!}
+{145}{}{Ótimo. Porque ninguém gosta de problema por aqui.}
+{146}{}{Só pode ser golpe. Ninguém é burro o bastante para acreditar nessa palhaçada religiosa toda. Ou será que é?}
+{147}{}{É. Ainda bem que não me pagam para concordar com eles. Chama Sagrada, uma ova!}
+{148}{}{Sei lá. Só posso dizer uma coisa: pense o que quiser da religião deles, mas eles não são amadores. Chegaram e organizaram este lugar como um relógio. Isto não é só mais um bando de zumbis sem cérebro.}
+{149}{}{Nossa, achei que só os Refúgios usavam esse tipo de porcaria!}
+{150}{}{Olha a boca, babaca. Essa gente pode acreditar em paz e amor, mas eu não!}
+{151}{}{Sem problema.}
+{152}{}{Não. Quanto mais alto você sobe, pior fica a radiação.}
+{153}{}{Ah, se você gosta de bastardos psicóticos, frios e cruéis, então ele é o homem.}
+{154}{}{Meu parceiro. O cara que está guardando a Jain.}
+{155}{}{Depende de quanto risco você curte. A minha vida anda meio agitada ultimamente, então vim para cá me esconder um pouco. Mas se você curte ação, claro. Só não bobeie, senão já era, é só isso.}
+{156}{}{Ouvi dizer que os Water Merchants sempre têm o melhor material. Mas as pessoas dizem qualquer coisa dos Water Merchants. Aqui no meio dessa gente é que não tem, disso eu tenho certeza.}
+{157}{}{Faz semanas que tento entender direito esses caras. No começo achei que eram uns tolos, mas agora... não tenho certeza. Eles são organizados e têm um plano. Eu sinto o cheiro!}
+{158}{}{Ouvi dizer que o Decker tem uns trabalhos, mas, cara, é serviço sujo e, se você pisar na bola, é morte certa.}
+{159}{}{Chip de purificação de água? Vocês não usam água de poço? Santo Deus! Ouvi falar de um Refúgio perto de Shady Sands onde dava para achar um, mas aquele lugar desabou por completo. Acho que não posso ajudar.}
+{160}{}{Não posso falar. O chefe não gosta. Desculpe.}
+{161}{}{Ei, você!}
+{162}{}{Ei! O que você pensa que está fazendo!}
+{163}{}{Por que a tranca?}
+{164}{}{Ei, estou me afastando!}
+{165}{}{Pode me dar uma mão com esta porta? Ela emperrou!}
+{166}{}{Você me viu! Que pena para você...}
+{167}{}{Não é da sua conta! Some daqui!}
+{168}{}{Bom! Agora some daqui!}
+{169}{}{Some! Se aprontar uma dessas de novo, eu mesmo mato você!}
+{170}{}{A gente não deve falar com você. Siga o seu caminho, camarada.}
+{171}{}{Ei! O que você pensa que está fazendo!}
+{172}{}{Por que a tranca?}
+{173}{}{Ei, estou me afastando!}
+{174}{}{Pode me dar uma mão com esta porta? Ela emperrou!}
+{175}{}{Você me viu! Que pena para você...}
+{176}{}{Não é da sua conta! Some daqui!}
+{177}{}{Bom! Agora some daqui!}
+{178}{}{Some! Se aprontar uma dessas de novo, eu mesmo mato você!}

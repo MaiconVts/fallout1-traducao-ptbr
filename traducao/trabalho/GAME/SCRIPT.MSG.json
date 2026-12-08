@@ -1,0 +1,26 @@
+{
+ "arquivo": "GAME/SCRIPT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 20,
+   "som": "",
+   "en": "Loophole",
+   "pt": "Brecha"
+  },
+  {
+   "i": 1,
+   "n": 21,
+   "som": "",
+   "en": "Testing, one, two, me!",
+   "pt": "Testando, um, dois, eu!"
+  },
+  {
+   "i": 2,
+   "n": 22,
+   "som": "",
+   "en": "yeah.  Right!",
+   "pt": "Aham.  Sei!"
+  }
+ ]
+}

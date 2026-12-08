@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/VALTCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You could glean more information from this terminal with a more\r\n scientific approach.",
+   "pt": "Você conseguiria extrair mais informações deste terminal com uma abordagem mais científica."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This terminal is regulating Vault supplies and functions, and performing\r\n routine administrative work.",
+   "pt": "Este terminal regula os suprimentos e as funções do Refúgio e executa trabalho administrativo de rotina."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The terminals on this level perform atmosphere and temperature control\r\n and backup maintenance for the medical lab.",
+   "pt": "Os terminais deste nível controlam a atmosfera e a temperatura e fazem a manutenção de apoio do laboratório médico."
+  }
+ ]
+}

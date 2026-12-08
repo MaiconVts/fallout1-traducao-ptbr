@@ -1,0 +1,152 @@
+{
+ "arquivo": "DIALOG/TAYLOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a cheery man with close-cropped hair.",
+   "pt": "Você vê um homem alegre de cabelo bem curto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the town's trader, Tine.",
+   "pt": "Você vê o comerciante da cidade, Tine."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "We don't get many strangers around here. What do you want?",
+   "pt": "A gente não recebe muitos forasteiros por aqui. O que você quer?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, stranger! What can I do for you today?",
+   "pt": "Olá, visitante! O que posso fazer por você hoje?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "My name's ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Can I ask you about the Hub merchants?",
+   "pt": "Posso perguntar sobre os comerciantes do Hub?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'd like to do some trading.",
+   "pt": "Gostaria de negociar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What's your take on Adytum?",
+   "pt": "O que você acha de Adytum?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nuthin'.",
+   "pt": "Nada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yeah, I trade with 'em.",
+   "pt": "É, eu negocio com eles."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I do some trading with them from time to time. Mostly I sell\r\n bullets in exchange for food.",
+   "pt": "Negocio com eles de vez em quando. Principalmente vendo balas em troca de comida."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm Tine. You have some business to conduct?",
+   "pt": "Sou o Tine. Tem algum negócio a tratar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Pleasure to meet you. I'm Tine.",
+   "pt": "Prazer em conhecer. Sou o Tine."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Great doin' business with you. Come again.",
+   "pt": "Foi ótimo fazer negócio com você. Volte sempre."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Keep in touch!",
+   "pt": "Mantenha contato!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hello again! What can I help you with?",
+   "pt": "Olá de novo! Em que posso ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "It's a good town. Might be a little happier if the Regulators didn't keep such a\r\n tight grip on things. But hey, that's their style.",
+   "pt": "É uma boa cidade. Podia ser um pouco mais feliz se os Regulators não mantivessem as coisas sob rédea tão curta. Mas fazer o quê, esse é o estilo deles."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Ain't a bad little town. Zimmerman's a fair man, maybe not the brightest guy.\r\n And of course we've got Miles, probably the only man in a hundred miles who knows\r\n anything about science.",
+   "pt": "Não é uma cidadezinha ruim. O Zimmerman é um homem justo, talvez não o mais esperto. E claro que temos o Miles, provavelmente o único homem num raio de cem milhas que entende alguma coisa de ciência."
+  }
+ ]
+}

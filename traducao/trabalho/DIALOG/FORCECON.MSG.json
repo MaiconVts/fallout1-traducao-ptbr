@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/FORCECON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks like a control panel for a force field.",
+   "pt": "Parece um painel de controle de um campo de força."
+  }
+ ]
+}

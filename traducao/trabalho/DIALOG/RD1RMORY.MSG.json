@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/RD1RMORY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Kathy, owner of this shop.",
+   "pt": "Você vê Kathy, dona desta loja."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Sorry, I don't have much today.",
+   "pt": "Desculpe, hoje não tenho muita coisa."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What're you looking for today?",
+   "pt": "O que está procurando hoje?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yes? Can I help you?",
+   "pt": "Sim? Posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, still no new inventory.",
+   "pt": "Desculpe, ainda sem estoque novo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Do you have any armor to sell?",
+   "pt": "Você tem alguma armadura para vender?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Greetings.",
+   "pt": "Saudações."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "See anything you like?",
+   "pt": "Está vendo alguma coisa de que gosta?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thanks for stopping by.",
+   "pt": "Obrigada por passar aqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nice to see you.",
+   "pt": "Bom ver você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Come again.",
+   "pt": "Volte sempre."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "See you again soon.",
+   "pt": "Até logo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sorry, I'll try to get more inventory soon.",
+   "pt": "Desculpe, vou tentar conseguir mais estoque logo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I think I might need to diversify.",
+   "pt": "Acho que preciso diversificar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Obrigada."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Thank you for stopping by.",
+   "pt": "Obrigada por passar aqui."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry if I didn't have what you needed.",
+   "pt": "Desculpe se eu não tinha o que você precisava."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Have a good day.",
+   "pt": "Tenha um bom dia."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/SMPRAY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see some mutants and children kneeling before a video screen.",
+   "pt": "Você vê alguns mutantes e crianças ajoelhados diante de uma tela de vídeo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pray with us for peace, child.",
+   "pt": "Reze conosco pela paz, criança."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The Unity will prevail if we are strong. Meditate on the quality of\r\n strength.",
+   "pt": "A Unidade prevalecerá se formos fortes. Medite sobre a qualidade da força."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Our mission to save humanity requires faith. Pray with us.",
+   "pt": "Nossa missão de salvar a humanidade exige fé. Reze conosco."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Unbeliever! Blasphemer! You will be punished!",
+   "pt": "Descrença! Blasfêmia! A sua punição virá!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "We must pray to be strong. The change is almost upon us.",
+   "pt": "Devemos rezar para ser fortes. A mudança está quase sobre nós."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The Unity is our future, brother.",
+   "pt": "A Unidade é o nosso futuro, irmão."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The Unity is our future, sister.",
+   "pt": "A Unidade é o nosso futuro, irmã."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I believe in the Master. His will is our salvation.",
+   "pt": "Eu acredito no Mestre. A vontade dele é a nossa salvação."
+  }
+ ]
+}

@@ -1,0 +1,1398 @@
+{
+ "arquivo": "DIALOG/LT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Lieutenant of the Master's army.",
+   "pt": "Você vê o Tenente do exército do Mestre."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "LIEUT1",
+   "en": "Now what do we have here? I've been told you wish to divulge\r\n information of the utmost importance. I do hope so.",
+   "pt": "Muito bem, o que temos aqui? Disseram-me que você deseja revelar informações da mais alta importância. Espero que seja verdade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Uh, yeah.",
+   "pt": "Hã, é."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Not to someone as ugly as you.",
+   "pt": "Não para alguém tão feio quanto você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "On one condition.",
+   "pt": "Com uma condição."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Doh!",
+   "pt": "Dã!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "LIEUT1A",
+   "en": "An insult. How droll. I'd define that word for you,\r\n but that would be a waste, wouldn't it. Let's get to your two choices:\r\n You can tell me what I want to know. Or I can do it . . . my way.",
+   "pt": "Um insulto. Que divertido. Eu definiria essa palavra para você, mas seria um desperdício, não é? Vamos às suas duas opções: você me conta o que eu quero saber. Ou eu faço isso... do meu jeito."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'll take 'none of the above.'",
+   "pt": "Vou ficar com \"nenhuma das anteriores\"."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Okay, but on one condition.",
+   "pt": "Tá bem, mas com uma condição."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "All right, I'll tell you. It's on the other side of the mountains,\r\n far to the north. You'll find it near a strange, half-dome type rock . . .\r\n Now, what do I get?",
+   "pt": "Tudo bem, eu conto. Fica do outro lado das montanhas, bem ao norte. Você vai encontrá-lo perto de uma rocha estranha, em forma de meia-cúpula... Agora, o que eu ganho com isso?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "LIEUT1B",
+   "en": "I don't believe I offered. But I will give you my thanks for\r\n telling me where your Vault is. I'm sure the Master will be . . . ever so grateful.",
+   "pt": "Não me lembro de ter oferecido nada. Mas lhe darei os meus agradecimentos por me dizer onde fica o seu Refúgio. Tenho certeza de que o Mestre ficará... imensamente grato."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "LIEUT2",
+   "en": "How nice for us both. Now, if you please, the location of your Vault.",
+   "pt": "Que bom para nós dois. Agora, se não se importa, a localização do seu Refúgio."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "It's uh . . . it's uh . . .",
+   "pt": "É, hã... é, hã..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "On one condition, pal.",
+   "pt": "Com uma condição, colega."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Fooled ya, didn't I? I'll never tell you!",
+   "pt": "Enganei você, não foi? Eu nunca vou contar!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Okay, okay! Just don't kill me! I'll tell you everything I know!",
+   "pt": "Tá, tá! Só não me mate! Eu conto tudo o que sei!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "LIEUT3",
+   "en": "Conditions? How delightful. Go ahead, amuse me with\r\n your . . . condition.",
+   "pt": "Condições? Que encantador. Vamos, divirta-me com a sua... condição."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I want to go free.",
+   "pt": "Quero a minha liberdade."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Put a bag over your head so I can stand being in your presence.",
+   "pt": "Ponha um saco na cabeça para eu conseguir suportar a sua presença."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I want to be able to ask you some questions first.",
+   "pt": "Quero poder fazer algumas perguntas antes."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "LIEUT4",
+   "en": "What a splendid sense of humor. Pity I don't have one.\r\n So . . . the location of your Vault, if you please.",
+   "pt": "Que senso de humor esplêndido. Pena que eu não tenho um. Então... a localização do seu Refúgio, por favor."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "All right, but can I ask you some questions first?",
+   "pt": "Tudo bem, mas posso fazer algumas perguntas primeiro?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm not telling and you can't make me.",
+   "pt": "Não vou contar e você não pode me obrigar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "It's uh . . . it's uh . . .",
+   "pt": "É, hã... é, hã..."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "LIEUT5",
+   "en": "Why certainly, my dear human. I'm curious just to see what you'll ask.",
+   "pt": "Mas é claro, meu caro humano. Estou curioso para ver o que você vai perguntar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What is it you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Who do you work for?",
+   "pt": "Para quem você trabalha?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What do you want me for?",
+   "pt": "O que você quer comigo?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "How about I just leave now.",
+   "pt": "Que tal eu simplesmente ir embora agora?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "LIEUT7",
+   "en": "My dear human, this is the great procreator! Here we'll make\r\n others of the master race and insure the Unity. It's all quite glorious,\r\n I assure you.",
+   "pt": "Meu caro humano, este é o grande procriador! Aqui criaremos outros da raça superior e garantiremos a Unidade. É tudo muito glorioso, eu lhe garanto."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Tell me about the Unity.",
+   "pt": "Fale sobre a Unidade."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Sounds like it. Why do you need all this to, uh, procreate?",
+   "pt": "Parece mesmo. Por que você precisa de tudo isso para, hã, procriar?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "So, who's in charge?",
+   "pt": "Então, quem está no comando?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "LIEUT8",
+   "en": "Presently, there is a slight . . . problem in the reproductive\r\n process. It's being attended to. For now, we must use the Vats to turn\r\n humans into Super Mutants. You'll experience that glory yourself momentarily.",
+   "pt": "No momento, há um pequeno... problema no processo reprodutivo. Estamos cuidando disso. Por ora, precisamos usar os Tanques para transformar humanos em Supermutantes. Você mesmo vai experimentar essa glória em instantes."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Oh, goody. A few more questions before I . . . glow?",
+   "pt": "Ah, que ótimo. Mais algumas perguntas antes de eu... brilhar?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "lieut8a",
+   "en": "How could I possibly refuse a request phrased like that?",
+   "pt": "Como eu poderia recusar um pedido formulado assim?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "LIEUT9",
+   "en": "Certainly. We have all the time in the world . . . Trust me.",
+   "pt": "Claro. Temos todo o tempo do mundo... Confie em mim."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "LIEUT10",
+   "en": "The Unity is our goal. It is quite simple, really.\r\n Certainly, even you have noticed the steady downhill slide of civilization?",
+   "pt": "A Unidade é o nosso objetivo. É bem simples, na verdade. Certamente até você notou o declínio constante da civilização?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well ,yeah, but . . .",
+   "pt": "Bem, sim, mas..."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "LIEUT11",
+   "en": "The Super Mutant is the next advancement in human evolution.\r\n To save the world, we will convert all the worthy individuals.\r\n Simple, efficient, glorious.",
+   "pt": "O Supermutante é o próximo avanço na evolução humana. Para salvar o mundo, converteremos todos os indivíduos dignos. Simples, eficiente, glorioso."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "So you're making everyone into big, green, ugly mutants to save the world?",
+   "pt": "Então você está transformando todo mundo em mutantes grandes, verdes e feios para salvar o mundo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "How are you more advanced?",
+   "pt": "Em que vocês são mais avançados?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "But there's no choice involved.",
+   "pt": "Mas não há escolha nenhuma."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "LIEUT12",
+   "en": "Your human mind is rather under-equipped to handle this,\r\n so a simple yes will suffice for now. Soon everyone in the world will\r\n be converted, and peace will reign.",
+   "pt": "A sua mente humana é mal equipada para lidar com isso, então um simples sim bastará por enquanto. Em breve todos no mundo serão convertidos, e a paz reinará."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "But what about free will?",
+   "pt": "E o livre-arbítrio?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You're telling me there will be no war?",
+   "pt": "Está me dizendo que não haverá guerra?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "LIEUT13",
+   "en": "Did you make the choice to be born into this ash covered world?\r\n We, the Super Mutants, are the best prepared for the world to come.\r\n What is free choice compared to life?",
+   "pt": "Por acaso você escolheu nascer neste mundo coberto de cinzas? Nós, os Supermutantes, somos os mais bem preparados para o mundo que vem. O que é a livre escolha perto da vida?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Debatable point. But how are you more prepared than normal humans?",
+   "pt": "Discutível. Mas como vocês estão mais preparados que os humanos normais?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "But it's evil to force people to live your way!.",
+   "pt": "Mas é maldade obrigar as pessoas a viverem do seu jeito!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "LIEUT14",
+   "en": "Intuitively obvious to the most casual observer. We are\r\n highly intelligent and immune to disease. The strong survive! It is our\r\n goal to improve the human race.",
+   "pt": "Intuitivamente óbvio até para o observador mais desatento. Somos altamente inteligentes e imunes a doenças. Os fortes sobrevivem! O nosso objetivo é aprimorar a raça humana."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Pretty lofty goal. How are you made like this?",
+   "pt": "Um objetivo e tanto. Como vocês ficaram assim?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "LIEUT15",
+   "en": "Ahh, the wonders of technology. Before the war, the human\r\n scientists made a chem called FEV. It was designed to make the perfect human.",
+   "pt": "Ah, as maravilhas da tecnologia. Antes da guerra, os cientistas humanos criaram um composto químico chamado FEV. Ele foi projetado para criar o ser humano perfeito."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "So you're the perfect human?",
+   "pt": "Então você é o humano perfeito?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "LIEUT16",
+   "en": "Better. More than human. I, too, was once human.\r\n Like you, I was a slug, wallowing in the mud before being exposed to\r\n FEV and undergoing my glorious transformation.",
+   "pt": "Melhor. Mais que humano. Eu também já fui humano. Como você, eu era uma lesma rastejando na lama, antes de ser exposto ao FEV e passar pela minha gloriosa transformação."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "So you're planning on dipping everyone in this FEV?",
+   "pt": "Então você planeja mergulhar todo mundo nesse FEV?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "LIEUT17",
+   "en": "Exactly. Now you see.",
+   "pt": "Exatamente. Agora você entendeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Uh, sure I do. Can I ask you a few more questions?",
+   "pt": "Ah, claro que entendi. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "But it's wrong!",
+   "pt": "Mas isso é errado!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "LIEUT18",
+   "en": "Oh, how disappointing. I'd so hoped you would see the light\r\n before . . . Well, when you are one of us, I'm certain you'll understand.\r\n Then you'll embrace the Unity.",
+   "pt": "Ah, que decepção. Eu esperava tanto que você enxergasse a luz antes de... Bem, quando você for um de nós, tenho certeza de que entenderá. Então abraçará a Unidade."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Never! It's evil. Evil, I tell you!",
+   "pt": "Nunca! Isso é maligno. Maligno, estou dizendo!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Maybe. Can I ask you a few more questions first?",
+   "pt": "Talvez. Posso fazer mais algumas perguntas primeiro?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "LIEUT19",
+   "en": "No war and no sickness. All Super Mutants are bound by the\r\n Unity. We are the hope for the world.",
+   "pt": "Sem guerra e sem doença. Todos os Supermutantes são ligados pela Unidade. Somos a esperança do mundo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sounds delusional to me.",
+   "pt": "Parece delírio para mim."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "How are you the hope of the world?",
+   "pt": "Como vocês são a esperança do mundo?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "LIEUT20",
+   "en": "We all work for the Master to uphold the glory of the Unity.\r\n He was the first, you see.",
+   "pt": "Todos trabalhamos para o Mestre, para sustentar a glória da Unidade. Ele foi o primeiro, entende."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "How did you come to work for him?",
+   "pt": "Como você veio a trabalhar para ele?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "What's the Unity?",
+   "pt": "O que é a Unidade?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "LIEUT21",
+   "en": "Fate. Luck of the draw. I was the strongest of my batch\r\n to be dipped in the virus, and I have always supported the ideals of\r\n the Unity and the Master, for he is right. And for my devotion, I\r\n have been rewarded.",
+   "pt": "Destino. Pura sorte. Eu fui o mais forte da minha leva a ser mergulhado no vírus, e sempre apoiei os ideais da Unidade e do Mestre, pois ele está certo. E, pela minha devoção, fui recompensado."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "What virus?",
+   "pt": "Que vírus?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "So what's this Master like?",
+   "pt": "Então, como é esse Mestre?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "LIEUT22",
+   "en": "Before the war, the humans made a virus called FEV to create\r\n the perfect man. They were successful, as you can plainly see. The Master\r\n has been the first to truly utilize the FEV to its full potential.",
+   "pt": "Antes da guerra, os humanos criaram um vírus chamado FEV para fazer o homem perfeito. Tiveram sucesso, como você pode ver claramente. O Mestre foi o primeiro a realmente usar o FEV em todo o seu potencial."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "So where is this Master?",
+   "pt": "Então, onde está esse Mestre?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "How does it work?",
+   "pt": "Como ele funciona?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "LIEUT23",
+   "en": "He's busy with the Children of the Cathedral. They actually\r\n consider us gods. But then, who can blame them.",
+   "pt": "Ele está ocupado com a Prole da Catedral. Eles realmente nos consideram deuses. Mas, também, quem pode culpá-los."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "My, aren't we conceited?",
+   "pt": "Nossa, não somos convencidos?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You think you're gods?",
+   "pt": "Vocês se acham deuses?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "LIEUT24",
+   "en": "Is honesty conceit? We're the next step in evolution.\r\n Through our Unity, the world will survive. Where is the conceit in that?",
+   "pt": "Honestidade é convencimento? Somos o próximo passo da evolução. Por meio da nossa Unidade, o mundo vai sobreviver. Onde está o convencimento nisso?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "How about inside that grotesque head of yours?",
+   "pt": "Que tal dentro dessa sua cabeça grotesca?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Well, whatever you say. Can I ask you a few more questions?",
+   "pt": "Bem, se você diz. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "LIEUT25",
+   "en": "Of course not. We are simply the future.",
+   "pt": "Claro que não. Somos simplesmente o futuro."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I don't believe you.",
+   "pt": "Eu não acredito em você."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Before the future comes, there're a couple of other things I'm\r\n curious about.",
+   "pt": "Antes de o futuro chegar, tenho curiosidade sobre mais algumas coisas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "LIEUT26",
+   "en": "Oh, I suspect that's far above your ability to comprehend.\r\n But not to worry. Soon your eyes will be opened to a whole new life.",
+   "pt": "Ah, suspeito que isso esteja muito além da sua capacidade de compreensão. Mas não se preocupe. Em breve os seus olhos serão abertos para uma vida totalmente nova."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "What do you mean!?",
+   "pt": "O que você quer dizer com isso!?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Before that happens, there's a couple of other things that I'm curious\r\n about.",
+   "pt": "Antes de isso acontecer, tenho curiosidade sobre mais algumas coisas."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "LIEUT27",
+   "en": "[The Lieutenant sighs.] Haven't you figured it out yet?\r\n You're a prime normal. Soon you'll be one of us.",
+   "pt": "[O Tenente suspira.] Ainda não percebeu? Você é um Normal Primário. Em breve será um de nós."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "How does 'no way' sound?",
+   "pt": "Que tal \"nem pensar\"?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Before I become a dip like you, there's a couple of other things that\r\n I'm curious about.",
+   "pt": "Antes de eu virar um idiota como você, tenho curiosidade sobre mais algumas coisas."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Why am I a prime human ?",
+   "pt": "Por que me chamam de Normal Primário?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "LIEUT28",
+   "en": "Go ahead, ask your questions. We are in no hurry.",
+   "pt": "Pode perguntar. Não temos pressa."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "LIEUT29",
+   "en": "He was our guide to the life-giving virus, and he is Father\r\n to us all. And he so wants to meet you. I hope you're honored.",
+   "pt": "Ele foi o nosso guia até o vírus que dá vida, e é o Pai de todos nós. E quer muito conhecer você. Espero que isso lhe seja uma honra."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Uh . . . okay. What about that virus? What is it?",
+   "pt": "Hã... tá. E esse vírus? O que é?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Before bestowing this honor, how about answering more questions?",
+   "pt": "Antes de me conceder essa honra, que tal responder a mais algumas perguntas?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Where is he?",
+   "pt": "Onde ele está?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "LIEUT30",
+   "en": "The FEV was mutated by the war radiation. Those living\r\n in this desolate wasteland have been exposed to this mutant FEV,\r\n essentially inoculating them from the full effects.",
+   "pt": "O FEV sofreu mutação por causa da radiação da guerra. Quem vive nestes Ermos desolados foi exposto a esse FEV mutante, ficando essencialmente imunizado contra os efeitos completos."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "So you need those who are uncontaminated in order to make Super Mutants?",
+   "pt": "Então vocês precisam de quem não foi contaminado para fazer Supermutantes?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "LIEUT31",
+   "en": "So, you're from a Vault and have limited exposure to\r\n this mutated virus. The original FEV in the Vats should work quite well on you.",
+   "pt": "Então você vem de um Refúgio e teve pouca exposição a esse vírus mutado. O FEV original dos Tanques deve funcionar muito bem em você."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "And how do you know this?",
+   "pt": "E como você sabe disso?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "LIEUT32",
+   "en": "We have done extensive experiments on humans to reach\r\n this conclusion. My master has been searching for unopened Vaults to\r\n prove his theories. And now you've come along. How thoughtful of you.",
+   "pt": "Fizemos experimentos extensos com humanos para chegar a essa conclusão. O meu mestre vem procurando Refúgios fechados para provar as suas teorias. E agora você apareceu. Que gentileza a sua."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "You won't find it.",
+   "pt": "Você não vai encontrá-lo."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Well before that happens, there's a couple of other things that I'm\r\n curious about.",
+   "pt": "Bem, antes de isso acontecer, tenho curiosidade sobre mais algumas coisas."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "LIEUT33",
+   "en": "Oh, my, you are brighter than I thought. Now you know why\r\n we need your Vault.",
+   "pt": "Ah, nossa, você é mais inteligente do que eu pensava. Agora sabe por que precisamos do seu Refúgio."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Too bad you won't get it.",
+   "pt": "Que pena que você não vai conseguir."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "It's a big Vault. How about some more small answers first?",
+   "pt": "É um Refúgio grande. Que tal algumas respostas pequenas primeiro?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "LIEUT34",
+   "en": "Going? I believe . . . let me check . . . Why, yes, I almost\r\n laughed! How wonderfully humorous. The only place you're going is the Vat.\r\n But first, you'll tell me where your Vault is.",
+   "pt": "Indo? Acredito que... deixe-me verificar... Ora, sim, quase ri! Que maravilhosamente engraçado. O único lugar aonde você vai é o Tanque. Mas antes, vai me dizer onde fica o seu Refúgio."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I hope you can take rejection.",
+   "pt": "Espero que você saiba lidar com rejeição."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "LIEUT35",
+   "en": "We shall see, won't we?",
+   "pt": "Veremos, não é?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "lieut35a",
+   "en": "Oddly enough, I do believe you do not intend to tell me. We'll\r\n have to correct that!",
+   "pt": "Curiosamente, acredito que você não pretende me contar. Teremos que corrigir isso!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "LIEUT36",
+   "en": "Feel better now? Since torture is such a crass, yet oddly\r\n satisfying and effective technique, I'll ask you once more nicely.\r\n Where . . . is . . . the Vault!",
+   "pt": "Sente-se melhor agora? Como a tortura é uma técnica tão grosseira, mas curiosamente satisfatória e eficaz, vou perguntar mais uma vez, com educação. Onde... fica... o Refúgio!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "I'm. Not. Telling.",
+   "pt": "Eu. Não. Vou. Contar."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "You win. It's across the mountains to the west. I'll draw you a map.",
+   "pt": "Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "LIEUT37",
+   "en": "I rather hoped you'd say that.",
+   "pt": "Eu até esperava que você dissesse isso."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "LIEUT37b",
+   "en": "How was that? In a more . . . chatty mood? Now where were we?\r\n Oh, of course . . . the Vault.",
+   "pt": "E então? Num humor mais... tagarela? Onde estávamos? Ah, claro... o Refúgio."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "It's . . . it's . . . in your dreams.",
+   "pt": "Fica... fica... nos seus sonhos."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "You win. It's across the mountains to the west. I'll draw you a map.",
+   "pt": "Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "LIEUT38",
+   "en": "Ah, I feel much better. And you? . . . Now, be a good little\r\n human and tell me where your Vault is. This is getting most tedious.",
+   "pt": "Ah, me sinto bem melhor. E você? ... Agora, seja um bom humano e diga onde fica o seu Refúgio. Isto está ficando muito tedioso."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Go to hell.",
+   "pt": "Vá para o inferno."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I'll tell! Just don't hurt me anymore!",
+   "pt": "Eu conto! Só não me machuque mais!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I do so admire your will. Guards, take him back to\r\n his cell and get him ready for dipping. He'll tell\r\n us where his Vault is when he is one of us.",
+   "pt": "Admiro tanto a sua determinação. Guardas, levem esse humano de volta para a cela e preparem-no para o mergulho. Quando for um de nós, esse humano nos dirá onde fica o Refúgio."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "If you're so sure I'll tell after dipping, then why all of this?",
+   "pt": "Se você tem tanta certeza de que eu conto depois do mergulho, então por que tudo isso?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "LIEUT39a",
+   "en": "Well, you see, there is this minor drawback. Sometimes,\r\n not always, a person's memory is, um . . . how shall we say,\r\n interrupted by dipping. So there is a small chance you'll forget the location.",
+   "pt": "Bem, veja, há um pequeno inconveniente. Às vezes, não sempre, a memória de uma pessoa é, hã... como dizer... interrompida pelo mergulho. Então há uma pequena chance de você esquecer a localização."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "So you can't afford to dip me.",
+   "pt": "Então vocês não podem me mergulhar."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Looks like we're both screwed.",
+   "pt": "Parece que estamos ferrados, nós dois."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "LIEUT39b",
+   "en": "Unfortunately, at this point, I have to take the chance.\r\n I do need that information.",
+   "pt": "Infelizmente, neste ponto, preciso arriscar. Eu preciso dessa informação."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "I'll tell.",
+   "pt": "Eu conto."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "You'd better hope I forget. Because if I remember any of this, your ass is mine.",
+   "pt": "É bom torcer para eu esquecer. Porque, se eu me lembrar de qualquer coisa disso, o seu couro é meu."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "LIEUT40",
+   "en": "Excellent. I believe you understand. So you're sure you want\r\n to tell where the Vault is? Torture can be so enjoyable.",
+   "pt": "Excelente. Acho que você entende. Então tem certeza de que quer contar onde fica o Refúgio? A tortura pode ser tão prazerosa."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Yes, I'm sure.",
+   "pt": "Sim, tenho certeza."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Now that you mention it, no.",
+   "pt": "Agora que você falou, não."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Can I ask you a few questions first?",
+   "pt": "Posso fazer algumas perguntas primeiro?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "LIEUT40a",
+   "en": "I thought you might see it my way. No second thoughts?",
+   "pt": "Achei que você veria as coisas do meu jeito. Nenhuma dúvida?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "I'll tell you everything.",
+   "pt": "Eu conto tudo."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Yes, I changed my mind and I'll never tell.",
+   "pt": "Sim, mudei de ideia e nunca vou contar."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Can I ask you a few questions, first?",
+   "pt": "Posso fazer algumas perguntas primeiro?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "LIEUT41",
+   "en": "Oh, this is excellent. You know, I actually doubted my\r\n officers when they said they'd captured a prime normal. It is so nice to see you.",
+   "pt": "Ah, isso é excelente. Sabe, eu cheguei a duvidar dos meus oficiais quando disseram que tinham capturado um Normal Primário. É tão bom ver você."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Go to hell.",
+   "pt": "Vá para o inferno."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "What do you want with me?",
+   "pt": "O que você quer comigo?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Duh!",
+   "pt": "Dã!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "LIEUT42",
+   "en": "Yes, you do have a way with words, don't you. And words are\r\n what we want, before . . .",
+   "pt": "Sim, você tem jeito com as palavras, não é? E é de palavras que precisamos, antes de..."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "What do you mean 'before?'",
+   "pt": "O que quer dizer com \"antes\"?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "You won't get anything from me!",
+   "pt": "Você não vai conseguir nada de mim!"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "LIEUT43",
+   "en": "Why, when you become one of us, of course! I can't have\r\n a perfectly good prime normal and not make it one of the Chosen Ones,\r\n now can I? After you tell me where your Vault is.",
+   "pt": "Ora, quando você se tornar um de nós, é claro! Não posso ter um Normal Primário perfeitamente bom e não torná-lo um dos Escolhidos, não é mesmo? Depois que você me disser onde fica o seu Refúgio."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Tell you? You're almost funny.",
+   "pt": "Contar? Você chega a ser engraçado."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "On one condition.",
+   "pt": "Com uma condição."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "LIEUT44",
+   "en": "Oh, how commendable. Enough foolishness. Where is your Vault?",
+   "pt": "Ah, que louvável. Chega de bobagem. Onde fica o seu Refúgio?"
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "I'm not telling.",
+   "pt": "Não vou contar."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Well . . . on one condition.",
+   "pt": "Bem... com uma condição."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "LIEUT45f",
+   "en": "Well, I'm quite impressed. My spies told me you were resourceful\r\n but they seemed to have underestimated your talents. Guards, capture her!",
+   "pt": "Bem, estou bastante impressionado. Meus espiões me disseram que você era cheia de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-na!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "LIEUT46",
+   "en": "Ahh, had a nice nap? I do hope so. But now it's time to get\r\n down to business.",
+   "pt": "Ahh, teve uma boa soneca? Espero que sim. Mas agora é hora de ir ao que interessa."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Go to hell.",
+   "pt": "Vá para o inferno."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "What do you want with me?",
+   "pt": "O que você quer comigo?"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "LIEUT48",
+   "en": "The mind simply boggles at your intellect. Why the legions haven't\r\n bowed down at your feet by now, I'll never understand. Guards, take this\r\n idiot away!",
+   "pt": "A mente simplesmente se espanta com o seu intelecto. Por que as legiões ainda não se curvaram aos seus pés, nunca vou entender. Guardas, levem este caso perdido daqui!"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "LIEUT50",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "lieut51",
+   "en": "Like I told you before . . .",
+   "pt": "Como eu já lhe disse antes..."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "LIEUT52",
+   "en": "Please listen closely this time. I said . . .",
+   "pt": "Por favor, ouça com atenção desta vez. Eu disse..."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "lieut53",
+   "en": "I told you . . .",
+   "pt": "Eu lhe disse..."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "LIEUT54",
+   "en": "You know, you remind me of a cockroach I once owned.\r\n I crushed it because I was annoyed with its scurrying little noises. Remember that.",
+   "pt": "Sabe, você me lembra uma barata que eu tive. Eu a esmaguei porque me irritava com os seus barulhinhos de correria. Lembre-se disso."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "LIEUT55",
+   "en": "You're an annoying little human, aren't you?\r\n I'm not going to repeat it again.",
+   "pt": "Você é um pequeno humano irritante, não é? Não vou repetir de novo."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "LIEUT56",
+   "en": "The Unity is the goal of all Super Mutants. Through the FEV\r\n virus, we will bring all of humanity together in peace.",
+   "pt": "A Unidade é o objetivo de todos os Supermutantes. Por meio do vírus FEV, vamos unir toda a humanidade em paz."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "LIEUT57",
+   "en": "The FEV virus was discovered by the Master many years ago. It\r\n is what makes us the Chosen Ones. But you will soon learn that, I assure you.",
+   "pt": "O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "LIEUT58",
+   "en": "The Master is father to us all.",
+   "pt": "O Mestre é o pai de todos nós."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "LIEUT59",
+   "en": "Nothing but a device to further our plans. No matter, all humans\r\n will be Chosen . . . or dead.",
+   "pt": "Nada além de um dispositivo para favorecer os nossos planos. Não importa, todos os humanos serão Escolhidos... ou estarão mortos."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "LIEUT60",
+   "en": "The Vats are where the FEV is stored, and where you normals\r\n become one of us. Of course, some die horrible, excruciatingly\r\n painful deaths, but well, those are the breaks.",
+   "pt": "Os Tanques são onde o FEV é guardado, e onde vocês, Normais, se tornam um de nós. É claro que alguns morrem mortes horríveis e excruciantemente dolorosas, mas, enfim, são os ossos do ofício."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "LIEUT61",
+   "en": "They are humans who have not been exposed to radiation. They tend\r\n to fare better in the Vats than others. You are a perfect example of this.",
+   "pt": "São humanos que não foram expostos à radiação. Costumam se sair melhor nos Tanques do que os outros. Você é um exemplo perfeito disso."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "LIEUT62",
+   "en": "They were constructed before the war. They are also our main\r\n source of Prime Normals.",
+   "pt": "Foram construídos antes da guerra. Também são a nossa principal fonte de Normais Primários."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "LIEUT63",
+   "en": "Morpheus. It's quite amusing. He thinks he's so much more than\r\n just a slug the Master recruited to head his Children of the Cathedral nonsense.\r\n Ah, well. He, too, will be dipped in the Vats and he'll probably die a horrible\r\n death . . . I hope.",
+   "pt": "Morpheus. É bem divertido. Ele acha que é muito mais do que uma lesma que o Mestre recrutou para chefiar essa bobagem da Prole da Catedral. Ah, enfim. Ele também será mergulhado nos Tanques e provavelmente terá uma morte horrível... espero."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "LIEUT64",
+   "en": "That's not important right now.",
+   "pt": "Isso não é importante agora."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "LIEUT65",
+   "en": "That question is irrelevant to the Unity.",
+   "pt": "Essa pergunta é irrelevante para a Unidade."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "LIEUT66",
+   "en": "I won't even dignify that with an answer.",
+   "pt": "Não vou nem dignificar isso com uma resposta."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "LIEUT45m",
+   "en": "Well, I'm quite impressed. My spies told me you were resourceful,\r\n but they seemed to have underestimated your talents. Guards, capture him!",
+   "pt": "Bem, estou bastante impressionado. Meus espiões me disseram que você era cheio de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-no!"
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "LIEUT39f",
+   "en": "Oh, I do so admire your will. Guards, take her away and prepare\r\n her for the dipping. She'll tell us where her Vault is when she is one of us.",
+   "pt": "Ah, admiro tanto a sua determinação. Guardas, levem-na embora e preparem-na para o mergulho. Ela dirá onde fica o Refúgio dela quando for uma de nós."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "LIEUT39m",
+   "en": "I do so admire your will. Guards, take him to his cell and\r\n prepare him for the dipping. He'll tell us where his Vault is when he is one of us.",
+   "pt": "Admiro tanto a sua determinação. Guardas, levem-no para a cela e preparem-no para o mergulho. Ele dirá onde fica o Refúgio dele quando for um de nós."
+  },
+  {
+   "i": 173,
+   "n": 980,
+   "som": "LIEUT64",
+   "en": "That's not important right now.",
+   "pt": "Isso não é importante agora."
+  },
+  {
+   "i": 174,
+   "n": 981,
+   "som": "LIEUT65",
+   "en": "That question is irrelevant to the Unity.",
+   "pt": "Essa pergunta é irrelevante para a Unidade."
+  },
+  {
+   "i": 175,
+   "n": 982,
+   "som": "LIEUT66",
+   "en": "I won't even dignify that with an answer.",
+   "pt": "Não vou nem dignificar isso com uma resposta."
+  },
+  {
+   "i": 176,
+   "n": 1000,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 177,
+   "n": 1001,
+   "som": "",
+   "en": "FEV",
+   "pt": "FEV"
+  },
+  {
+   "i": 178,
+   "n": 1002,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 179,
+   "n": 1003,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 180,
+   "n": 1004,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 181,
+   "n": 1005,
+   "som": "",
+   "en": "Normals",
+   "pt": "Normais"
+  },
+  {
+   "i": 182,
+   "n": 1006,
+   "som": "",
+   "en": "Vaults",
+   "pt": "Refúgios"
+  },
+  {
+   "i": 183,
+   "n": 1007,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 184,
+   "n": 1008,
+   "som": "",
+   "en": "Virus",
+   "pt": "Vírus"
+  },
+  {
+   "i": 185,
+   "n": 1100,
+   "som": "LIEUT56",
+   "en": "The Unity is the goal of all Super Mutants.  Through the FEV virus, we will bring all of humanity together in peace.",
+   "pt": "A Unidade é o objetivo de todos os Supermutantes. Por meio do vírus FEV, vamos unir toda a humanidade em paz."
+  },
+  {
+   "i": 186,
+   "n": 1101,
+   "som": "LIEUT57",
+   "en": "The FEV virus was discovered by the Master many years ago.  It is what makes us the Chosen Ones.  But you will soon learn that, I assure you.",
+   "pt": "O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto."
+  },
+  {
+   "i": 187,
+   "n": 1102,
+   "som": "LIEUT58",
+   "en": "The Master is father to us all.",
+   "pt": "O Mestre é o pai de todos nós."
+  },
+  {
+   "i": 188,
+   "n": 1103,
+   "som": "LIEUT59",
+   "en": "Nothing but a device to further our plans.  No matter, all humans will be Chosen...or dead.",
+   "pt": "Nada além de um dispositivo para favorecer os nossos planos. Não importa, todos os humanos serão Escolhidos... ou estarão mortos."
+  },
+  {
+   "i": 189,
+   "n": 1104,
+   "som": "LIEUT60",
+   "en": "The Vats are where the FEV is stored, and where you normals become one of us.  Of course, some die horrible, excruciatingly painful deaths, but well, those are the breaks.",
+   "pt": "Os Tanques são onde o FEV é guardado, e onde vocês, Normais, se tornam um de nós. É claro que alguns morrem mortes horríveis e excruciantemente dolorosas, mas, enfim, são os ossos do ofício."
+  },
+  {
+   "i": 190,
+   "n": 1105,
+   "som": "LIEUT61",
+   "en": "They are humans who have not been exposed to radiation.  They tend to fare better in the Vats than others.  You are a perfect example of this.",
+   "pt": "São humanos que não foram expostos à radiação. Costumam se sair melhor nos Tanques do que os outros. Você é um exemplo perfeito disso."
+  },
+  {
+   "i": 191,
+   "n": 1106,
+   "som": "LIEUT62",
+   "en": "They were constructed before the war.  They are also our main source of Prime Normals.",
+   "pt": "Foram construídos antes da guerra. Também são a nossa principal fonte de Normais Primários."
+  },
+  {
+   "i": 192,
+   "n": 1107,
+   "som": "LIEUT63",
+   "en": "Morpheus.  It's quite amusing.  He thinks he's so much more than just a slug the Master recruited to head his Children of the Cathedral nonsense.  Ah, well.  He, too, will be dipped in the Vats and he'll probably die a horrible death...I hope.",
+   "pt": "Morpheus. É bem divertido. Ele acha que é muito mais do que uma lesma que o Mestre recrutou para chefiar essa bobagem da Prole da Catedral. Ah, enfim. Ele também será mergulhado nos Tanques e provavelmente terá uma morte horrível... espero."
+  },
+  {
+   "i": 193,
+   "n": 1108,
+   "som": "LIEUT57",
+   "en": "The FEV virus was discovered by the Master many years ago.  It is what makes us the Chosen Ones.  But you will soon learn that, I assure you.",
+   "pt": "O vírus FEV foi descoberto pelo Mestre há muitos anos. É ele que nos faz os Escolhidos. Mas você logo aprenderá isso, eu garanto."
+  },
+  {
+   "i": 194,
+   "n": 1109,
+   "som": "LIEUT65",
+   "en": "That question is irrelevant to the Unity.",
+   "pt": "Essa pergunta é irrelevante para a Unidade."
+  },
+  {
+   "i": 195,
+   "n": 1110,
+   "som": "LIEUT66",
+   "en": "I won't even dignify that with an answer.",
+   "pt": "Não vou nem dignificar isso com uma resposta."
+  },
+  {
+   "i": 196,
+   "n": 1111,
+   "som": "lieut45m",
+   "en": "Well, I'm quite impressed.  My spies told me you were resourceful, but they seemed to have underestimated your talents.  Guards, capture him!",
+   "pt": "Bem, estou bastante impressionado. Meus espiões me disseram que você era cheio de recursos, mas parecem ter subestimado os seus talentos. Guardas, capturem-no!"
+  },
+  {
+   "i": 197,
+   "n": 1112,
+   "som": "lieut39f",
+   "en": "Oh, I do so admire your will.  Guards, take her away and prepare her for the dipping.  She'll tell us where her Vault is when she is one of us.",
+   "pt": "Ah, admiro tanto a sua determinação. Guardas, levem-na embora e preparem-na para o mergulho. Ela dirá onde fica o Refúgio dela quando for uma de nós."
+  },
+  {
+   "i": 198,
+   "n": 1113,
+   "som": "lieut39m",
+   "en": "I do so admire your will.  Guards, take him to his cell and prepare him for the dipping.  He'll tell us where his Vault is when he is one of us.",
+   "pt": "Admiro tanto a sua determinação. Guardas, levem-no para a cela e preparem-no para o mergulho. Ele dirá onde fica o Refúgio dele quando for um de nós."
+  }
+ ]
+}

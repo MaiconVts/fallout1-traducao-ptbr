@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/SKUMDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The door to the Skum Pitt is locked.",
+   "pt": "A porta do Skum Pitt está trancada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You manage to unlock the door.",
+   "pt": "Você consegue destrancar a porta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You fiddle with the door, but fail to unlock it.",
+   "pt": "Você mexe na porta, mas não consegue destrancá-la."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You hear something snap. Looks like the lock is jammed.",
+   "pt": "Você ouve algo estalar. Parece que a tranca emperrou."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door isn't locked.",
+   "pt": "A porta não está trancada."
+  }
+ ]
+}

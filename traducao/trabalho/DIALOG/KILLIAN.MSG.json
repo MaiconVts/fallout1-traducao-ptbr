@@ -1,0 +1,1706 @@
+{
+ "arquivo": "DIALOG/KILLIAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Killian.",
+   "pt": "Você vê Killian."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "How about telling me a bit about this town?",
+   "pt": "Que tal me contar um pouco sobre esta cidade?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Do you own this store?",
+   "pt": "Esta loja é sua?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I want to buy something.",
+   "pt": "Quero comprar uma coisa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What's there to do around here?",
+   "pt": "O que tem pra fazer por aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What do I have to do to help you get rid of Gizmo?",
+   "pt": "O que eu preciso fazer para ajudar você a se livrar do Gizmo?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'd better go.",
+   "pt": "Acho melhor eu ir."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nu-uhh?",
+   "pt": "Nã-não?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "Kill0a",
+   "en": "You want to buy something, friend?",
+   "pt": "Quer comprar alguma coisa, amigo?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nuh-uh.",
+   "pt": "Nã-nã."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "Kill1m",
+   "en": "Welcome to Junktown, stranger. What can I help you with?",
+   "pt": "Boas-vindas a Junktown, viajante. Em que posso ajudar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "Kill1f",
+   "en": "Hello, darlin'. What can I get ya?",
+   "pt": "Olá, querida. O que vai ser?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "Kill1b",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "Kill1g",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How about telling me a bit about this town?",
+   "pt": "Que tal me contar um pouco sobre esta cidade?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Do you own this store?",
+   "pt": "Esta loja é sua?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I want to buy something.",
+   "pt": "Quero comprar uma coisa."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What's there to do around here?",
+   "pt": "O que tem pra fazer por aqui?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What do I have to do to help you get rid of Gizmo?",
+   "pt": "O que eu preciso fazer para ajudar você a se livrar do Gizmo?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'd better go.",
+   "pt": "Acho melhor eu ir."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Nu-uhh?",
+   "pt": "Nã-não?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "Kill02",
+   "en": "The name's Killian. Killian Darkwater. I'm the mayor of this fine\r\n town. And who might you be?",
+   "pt": "Meu nome é Killian. Killian Darkwater. Sou o prefeito desta bela cidade. E você, quem é?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": ". I come from up north.",
+   "pt": ". Venho do norte."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem com isso?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "Kill03",
+   "en": "Not much up that way 'cept desert and Shady Sands. You from there?",
+   "pt": "Lá pra cima não tem muita coisa além de deserto e Shady Sands. Você é de lá?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "No. I come from a Vault, to the west.",
+   "pt": "Não. Venho de um Refúgio, a oeste."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "No. My . . . um . . . village is a little west, in the mountains.",
+   "pt": "Não. Meu... hã... meu vilarejo fica um pouco a oeste, nas montanhas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Not really. Is there anything else up there?",
+   "pt": "Mais ou menos. Tem mais alguma coisa lá em cima?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Of course, I come from there, you idiot.",
+   "pt": "Claro que venho de lá, seu idiota."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "Kill03a",
+   "en": "Hey, you sound like you're hopin' I'll fill in some gaps for you.",
+   "pt": "Ei, parece que você está esperando que eu preencha algumas lacunas pra você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "Kill04",
+   "en": "Yeah, if you say so. So what do you need?",
+   "pt": "Sei, se você está dizendo. Então, do que você precisa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "Kill05",
+   "en": "Oh yeah, sure you do. And when you were a baby, your crib was a safe.",
+   "pt": "Ah, sei. E quando você era bebê, seu berço era um cofre."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No, no. It's called a Vault. It protected us\r\n from the war. It's been full of people for 80 years!",
+   "pt": "Não, não. Chama-se Refúgio. Ele nos protegeu da guerra. Está cheio de gente há 80 anos!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Heh, you got my joke. I actually come from a\r\n village not far from Shady Sands.",
+   "pt": "Hehe, você entendeu minha piada. Na verdade venho de um vilarejo não muito longe de Shady Sands."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "Kill06",
+   "en": "Don't feel bad, ain't the worst story I've\r\n been told. So . . . what can I do for ya?",
+   "pt": "Não se sinta mal, não é a pior história que já me contaram. Então... o que posso fazer por você?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "Kill08",
+   "en": "Well, travelers tell me there's a bunch of crazies up north called the\r\n Vipers. Another group of yahoos out east called the Khans. Neither\r\n one of them likely to invite you to supper as anything but the main course,\r\n if you know what I mean.",
+   "pt": "Bom, os viajantes me contam que tem um bando de loucos lá no norte chamados Vipers. E outro bando de idiotas a leste, os Khans. Nenhum dos dois vai te convidar pra jantar a não ser como prato principal, se é que me entende."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What else is outside Junktown?",
+   "pt": "O que mais tem fora de Junktown?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Kill09",
+   "en": "Well, ya got the Hub southwest. Don't go south, though. That'd be Necropolis;\r\n the, uh . . . climate's bad there, rain or shine. If you understand what I'm\r\n saying.",
+   "pt": "Bom, tem o Hub a sudoeste. Mas não vá pro sul. Lá é Necropolis; o, hã... o clima é ruim lá, faça chuva ou faça sol. Se você entende o que eu quero dizer."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Well, thanks for the information. Can I ask you a few more questions?",
+   "pt": "Bom, valeu pela informação. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You just know everything, don't you?",
+   "pt": "Você sabe tudo mesmo, não é?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'd better be going now.",
+   "pt": "É melhor eu ir agora."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "Kill10a",
+   "en": "Hell, why not. Ask away, friend.",
+   "pt": "Ora, por que não. Pergunte à vontade, amigo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "Kill10b",
+   "en": "Yeah, okay. But make it quick, I got work to do.",
+   "pt": "É, tudo bem. Mas seja rápido, tenho trabalho a fazer."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "Kill11",
+   "en": "Well, Junktown's not much, but it's home. Mostly we trade with\r\n people or let 'em forget their troubles for a bit.\r\n Of course, we have our share of problems.",
+   "pt": "Bom, Junktown não é grande coisa, mas é a nossa casa. Aqui a gente negocia com o povo ou deixa eles esquecerem os problemas por um tempo. Claro que também temos os nossos problemas."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Problems?",
+   "pt": "Problemas?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What's there to do in this town?",
+   "pt": "O que tem pra fazer nesta cidade?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What other cities are around here?",
+   "pt": "Que outras cidades existem por aqui?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "Kill12",
+   "en": "From outside, we've had the occasional to-do with the Khans. But\r\n they've been pretty quiet lately. Inside, trouble's been from the Skulz.\r\n And I hear of some strange things happening down by the Hub, but\r\n they haven't affected us yet, knock on my mother-in-law's head.",
+   "pt": "Lá fora, tivemos uns arranca-rabos de vez em quando com os Khans, mas eles andam bem quietos ultimamente. Aqui dentro, o problema vem dos Skulz. E ouço falar de umas coisas estranhas acontecendo lá pelo Hub, mas ainda não nos atingiram, toc, toc na cabeça da minha sogra."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "Kill13b",
+   "en": "Oh, we got tons to do. The Skum Pitt's on the east side, by the\r\n entrance. Great drinkin' place. Gizmo's is near there. And if you're hurtin', Doc\r\n Morbid's your man.",
+   "pt": "Ah, tem muita coisa pra fazer. O Skum Pitt fica no lado leste, perto da entrada. Ótimo lugar pra beber. O Gizmo's fica ali perto. E se você estiver machucado, o Doc Morbid é o homem certo."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That's all there is to do around here?",
+   "pt": "Só isso que tem pra fazer por aqui?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "Kill14",
+   "en": "Well, if we're too fast for ya, just pass on by, pal. It is pal,\r\n ain't it?",
+   "pt": "Bom, se a gente é rápido demais pra você, é só passar direto, amigo. É amigo, não é?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Better than nothing, I guess.",
+   "pt": "Melhor que nada, acho."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Then there won't be anything exciting in town.",
+   "pt": "Então não vai ter nada de emocionante na cidade."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "Kill15",
+   "en": "By a damn sight.",
+   "pt": "E por uma boa margem."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "Kill16",
+   "en": "Oh, you obviously have me confused with someone who has to take\r\n your lip. Why don't you come back when your mama teaches you some manners.",
+   "pt": "Ah, você está me confundindo com alguém que tem que aguentar sua língua. Por que não volta quando sua mãe tiver te ensinado boas maneiras?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "Kill21",
+   "en": "Well that's a damn fine coincidence! That's what this store's here\r\n for! We got about everything you can need. Let me show you some\r\n things over here . . .",
+   "pt": "Pois que bela coincidência! É pra isso que esta loja existe! Temos quase tudo de que você pode precisar. Deixe eu te mostrar umas coisas aqui..."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "Kill22",
+   "en": "You bet. May not be as big as some in the Hub, but people usually\r\n find what they're looking for. Take a look around . . .",
+   "pt": "Com certeza. Pode não ser tão grande quanto algumas do Hub, mas o povo costuma achar o que procura. Dê uma olhada..."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Kill23",
+   "en": "You have to wear a recorder and tape Gizmo confessing, or plant\r\n this wire tap in his office. Either way, and we got him.",
+   "pt": "Você tem que usar um gravador e gravar o Gizmo confessando, ou plantar esta escuta no escritório dele. De um jeito ou de outro, a gente pega ele."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "Kill24",
+   "en": "Well, howdy! What can I do for you today?",
+   "pt": "Ora, olá! O que posso fazer por você hoje?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "Kill26",
+   "en": "You again. What do you want now?",
+   "pt": "Você de novo. O que você quer agora?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "Kill27",
+   "en": "Unless you're gonna pay for that, you'd better put it down.",
+   "pt": "A não ser que vá pagar por isso, é melhor largar."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Kill28",
+   "en": "You're not too bright, are ya. Boys . . .",
+   "pt": "Você não é muito brilhante, hein. Rapazes..."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Kill29",
+   "en": "It's obvious your mama didn't teach you manners. Am I gonna have to?",
+   "pt": "Dá pra ver que sua mãe não te ensinou boas maneiras. Vou ter que ensinar eu?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "Kill30",
+   "en": "Well, congratulations. You just earned yourself a\r\n night in a cell. Boys . . .",
+   "pt": "Parabéns. Você acaba de ganhar uma noite na cela. Rapazes..."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Kill31",
+   "en": "Now what the Uncle Sam-hell do you think you're doing here?",
+   "pt": "Mas que inferno você acha que está fazendo aqui?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Uh . . . I got lost?",
+   "pt": "Hã... eu me perdi?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Oh, this is your place?",
+   "pt": "Ah, este lugar é seu?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Well . . . I broke in.",
+   "pt": "Bom... eu invadi."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Kill32",
+   "en": "You're damn straight this is my place! Now get the hell out before\r\n I make your head a wall decoration!",
+   "pt": "Pode apostar que este lugar é meu! Agora saia daqui antes que eu faça da sua cabeça um enfeite de parede!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Okay, okay, I'm going.",
+   "pt": "Tá bom, tá bom, já estou indo."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You? Wake up, pal, you're still dreaming.",
+   "pt": "Você? Acorde, amigo, você ainda está sonhando."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Kill34",
+   "en": "Uh, no. You got stupid. Get out of here!",
+   "pt": "Hã, não. Que burrice a sua. Saia daqui!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Okay. Sorry about the inconvenience.",
+   "pt": "Tá bom. Desculpe o incômodo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Who's going to make me? You? Don't make me laugh . . .",
+   "pt": "Quem vai me obrigar? Você? Não me faça rir..."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Kill35",
+   "en": "An honest thief. Hmpf. Well, I'm still gonna have to take you in.\r\n Come along quietly and you won't get hurt.",
+   "pt": "Um ladrão honesto. Hmpf. Bom, mesmo assim vou ter que te levar pra cadeia. Venha quieto e não vai se machucar."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "All right, I'll come along quietly.",
+   "pt": "Tudo bem, eu vou quieto."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Right . . . I don't think so.",
+   "pt": "Sei... acho que não."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "Kill36",
+   "en": "Like I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "Kill37",
+   "en": "I already told you . . .",
+   "pt": "Eu já te falei..."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "Kill38",
+   "en": "I already told you . . .",
+   "pt": "Eu já te falei..."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Kill39",
+   "en": "Are you hearing okay? I said . . .",
+   "pt": "Você está me ouvindo direito? Eu disse..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "Kill40",
+   "en": "Look, if you don't remember, that's tough.",
+   "pt": "Olha, se você não lembra, azar o seu."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "Kill41",
+   "en": "Listen, I've already told you that numerous times.",
+   "pt": "Escute, eu já te falei isso um monte de vezes."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "Kill42",
+   "en": "You leaving so soon? Better pay first.",
+   "pt": "Já vai embora? Melhor pagar antes."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Kill43",
+   "en": "This is not something I take as a joke. Now. Pay up.",
+   "pt": "Isso eu não levo na brincadeira. Agora. Pague."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Kill44",
+   "en": "All right. Fine. Let's see if a night in the locker will\r\n cool you off a bit.",
+   "pt": "Tudo bem. Vamos ver se uma noite no xadrez esfria um pouco essa sua cabeça."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "Kill45",
+   "en": "Any more questions?",
+   "pt": "Mais alguma pergunta?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "You bet.",
+   "pt": "Com certeza."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Nope. That's it, thanks.",
+   "pt": "Não. É só isso, valeu."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "Kill46",
+   "en": "See ya 'round town then. Be careful not to get into too much trouble.",
+   "pt": "Até mais, então. Cuidado pra não se meter em muita encrenca."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "Kill47",
+   "en": "Listen. Thanks for saving my life. It's a mighty brave thing to do.\r\n Looks like we got ourselves a situation here. I know Gizmo's behind this,\r\n but I need proof.  You interested in helpin'?",
+   "pt": "Escute. Obrigado por salvar minha vida. Foi um ato muito corajoso. Parece que temos uma situação aqui. Sei que o Gizmo está por trás disso, mas preciso de provas. Quer ajudar?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Me? What do you need me for?",
+   "pt": "Eu? Por que precisa de mim?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Can't you get someone else? I'm kinda busy . . .",
+   "pt": "Não dá pra chamar outra pessoa? Estou com a agenda cheia..."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I'm in.",
+   "pt": "Estou dentro."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "Kill48",
+   "en": "Now, if I get proof, the people of Junktown will kick him out.\r\n Way I figure it, you need to either plant a bug at his place or wear a wire\r\n and get him to confess to you. Can you handle that?",
+   "pt": "Pois bem, se eu conseguir provas, o povo de Junktown vai expulsá-lo. Do jeito que eu vejo, você precisa plantar uma escuta no lugar dele ou usar um gravador e fazê-lo confessar pra você. Dá conta?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Whoa. Sounds kinda dangerous . . .",
+   "pt": "Uau. Parece meio perigoso..."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "What do I get in return?",
+   "pt": "O que eu ganho em troca?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Ummm . . . no. Getting involved in other people's\r\n problems never works out.",
+   "pt": "Hum... não. Se meter nos problemas dos outros nunca dá certo."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "Kill49",
+   "en": "I'm not gonna lie to you, it will be dangerous. But I'll owe you\r\n one, and Killian Darkwater always pays his debts.",
+   "pt": "Não vou mentir pra você, vai ser perigoso. Mas fico te devendo uma, e Killian Darkwater sempre paga suas dívidas."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "You sure you can't find someone else?",
+   "pt": "Tem certeza de que não dá pra achar outra pessoa?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "What do you mean, 'pays his debts.'",
+   "pt": "O que quer dizer com 'paga suas dívidas'?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I don't think so. Sounds too dangerous to me.",
+   "pt": "Acho que não. Me parece perigoso demais."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "Kill50",
+   "en": "It'll work best if it's you. Gizmo doesn't know you, so he might trust\r\n you. Or, at least he'll have a hard time blaming me. Either way, you're the best\r\n person for the job.",
+   "pt": "Vai dar mais certo se for você. O Gizmo não te conhece, então pode confiar em você. Ou, pelo menos, vai ter dificuldade pra me culpar. De qualquer jeito, você é a melhor pessoa pro serviço."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Fair enough, I'll do it.",
+   "pt": "Justo, eu faço."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Pass. Getting killed doesn't seem like a fun thing for me.",
+   "pt": "Passo. Morrer não me parece uma coisa divertida."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "What do I get out of this?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "Kill51",
+   "en": "I'll tell you what. Anything in the store, even the most expensive,\r\n it's yours. No charge. If it's a gun, I'll give you all the ammo you can carry.\r\n Does that sound fair?",
+   "pt": "Vou te dizer uma coisa. Qualquer coisa da loja, até a mais cara, é sua. De graça. Se for arma, te dou toda a munição que você puder carregar. Parece justo?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Yeah. I'll do it.",
+   "pt": "Sim. Eu faço."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Not even close. I'm not risking my neck for that.",
+   "pt": "Nem de longe. Não vou arriscar meu pescoço por isso."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "Kill52",
+   "en": "Well, damn. That's too bad. But, you know, I'm gonna have to lock\r\n you up until this thing's done. Can't risk Gizmo finding out. Sorry.",
+   "pt": "Bom, droga. Que pena. Mas, sabe, vou ter que trancar você até isso acabar. Não posso arriscar o Gizmo descobrir. Desculpe."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "Kill53",
+   "en": "All right, I owe you. Here's the bug and the wire tap.\r\n You let me know when it's done. And good luck.",
+   "pt": "Certo, fico te devendo. Aqui estão a escuta e o grampo. Avise quando terminar. E boa sorte."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "Kill54",
+   "en": "So, did you get the evidence?",
+   "pt": "Então, conseguiu a prova?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Not yet. But I will, believe me!",
+   "pt": "Ainda não. Mas vou conseguir, pode acreditar!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I sure did.",
+   "pt": "Consegui, sim."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "Kill55",
+   "en": "Well, he's not going to come here and confess! You shouldn't even be\r\n seen with me until this is done. Now go.",
+   "pt": "Ora, ele não vai vir até aqui confessar! Ninguém devia ver você comigo até isso acabar. Agora vá."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "Kill56",
+   "en": "Which, bug or tape?",
+   "pt": "Qual das duas, a escuta ou a fita?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "The bug.",
+   "pt": "A escuta."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "The confession.",
+   "pt": "A confissão."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "Kill57",
+   "en": "Great! Let me make sure it's working.",
+   "pt": "Ótimo! Deixe eu ver se está funcionando."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "Kill57a",
+   "en": "Loud and clear. We're going to get him. In the mean time, we've\r\n got some business . . .",
+   "pt": "Alto e claro. Vamos pegar ele. Enquanto isso, temos um assunto a resolver..."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "Kill58",
+   "en": "Let's hear it.",
+   "pt": "Vamos ouvir."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "Kill58b",
+   "en": "That's the first time I've been happy to hear his voice. Thanks,\r\n friend.  Now, time for you and me to take care of the other business.",
+   "pt": "É a primeira vez que fico feliz em ouvir a voz dele. Obrigado, amigo. Agora é hora de você e eu cuidarmos do outro assunto."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "Kill59",
+   "en": "Well, thanks again. Oh, listen, I'm gonna take the guards and run\r\n Gizmo and his cronies out of town. I could use another gun. You up for it?\r\n Might be good for a laugh.",
+   "pt": "Bom, obrigado de novo. Ah, escute, vou levar os guardas e expulsar o Gizmo e os capangas dele da cidade. Eu poderia usar mais uma arma. Topa? Pode ser divertido."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Sure. It'll be worth it just to see him try to walk more than ten feet.",
+   "pt": "Claro. Só de ver ele tentar andar mais de três metros já vai valer a pena."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Kinda depends on what you're willing to give me.",
+   "pt": "Depende do que você me oferecer."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Again? I don't think so. I've got way too much stuff going on.",
+   "pt": "De novo? Acho que não. Tenho coisa demais pra fazer."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "Kill60",
+   "en": "Go to Lars at the guard station. He'll fill you in.\r\n And listen, this town owes you . . . a lot.",
+   "pt": "Procure o Lars no posto da guarda. Ele te explica tudo. E escute, esta cidade te deve... muito."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "Kill61b",
+   "en": "Well, I can pay you the standard rate for mercenary work,\r\n 500 caps.",
+   "pt": "Bom, posso pagar o valor padrão de trabalho de mercenário, 500 Tampas."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Done.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Sorry, not enough.",
+   "pt": "Desculpe, é pouco."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "Kill62",
+   "en": "Good enough. Go see Lars, he'll give you the details.",
+   "pt": "Está bom. Fale com o Lars, ele te passa os detalhes."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "Kill63",
+   "en": "Listen, that's all I'm offering. Thanks for getting the\r\n evidence, but I'm not going to beg for your services.",
+   "pt": "Escute, isso é tudo que estou oferecendo. Obrigado por conseguir a prova, mas não vou implorar pelos seus serviços."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "All right, I'll do it for that fee.",
+   "pt": "Tudo bem, faço por esse valor."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Oh, well. See ya around.",
+   "pt": "Ah, tudo bem. A gente se vê."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "Kill64",
+   "en": "Good luck in your travels. Now if you'll excuse me, I have a fat ass\r\n to move.",
+   "pt": "Boa sorte nas suas viagens. Agora, com licença, tenho um gordo sem-vergonha pra tirar daqui."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "Kill65",
+   "en": "Gizmo owns the casino. Named it after himself.\r\n Be very careful around him.",
+   "pt": "O Gizmo é dono do cassino. Deu o próprio nome a ele. Tenha muito cuidado com ele."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "Kill66",
+   "en": "Well, that's me. Where have you been?",
+   "pt": "Bom, esse sou eu. Onde você andou?"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "Kill67",
+   "en": "Oh, Lars heads up the guards here. He's a good guy.\r\n Pretty trustworthy.",
+   "pt": "Ah, o Lars é o chefe dos guardas daqui. É um cara legal. Bem confiável."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "Kill68",
+   "en": "Well Vinnie, he's one of the problem children. He leads a group\r\n of punks called the Skulz. Still, they pay rent, and they haven't bothered\r\n anyone too much.",
+   "pt": "Bom, o Vinnie é um dos filhos-problema. Ele lidera um grupo de delinquentes chamado Skulz. Mesmo assim, eles pagam aluguel e não incomodaram ninguém demais."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "Kill69",
+   "en": "Well, Doc owns a little place in the middle of the town. Does\r\n a nice patch job if you need it. Fairly reasonable prices.",
+   "pt": "Bom, o Doc tem um lugarzinho no meio da cidade. Faz um bom curativo se você precisar. Preços razoáveis."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "Kill70",
+   "en": "The Skulz are a bunch of punks who work for Gizmo. They don't cause\r\n that much trouble, but me and Lars keep an eye on them.",
+   "pt": "Os Skulz são um bando de delinquentes que trabalham pro Gizmo. Não causam tanta confusão, mas eu e o Lars ficamos de olho neles."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "Kill71",
+   "en": "Well, the Khans are a bunch of bullies who live outside to the\r\n east. They've been trying to take over Junktown for as long as I can\r\n remember, but they never make it past the gates.",
+   "pt": "Bom, os Khans são um bando de valentões que vivem lá fora, a leste. Tentam tomar Junktown desde que eu me lembro, mas nunca passam dos portões."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "Kill72",
+   "en": "The Vipers are a crazy bunch from up north. They worship snakes, or\r\n something.",
+   "pt": "Os Vipers são um bando de loucos do norte. Adoram cobras, ou algo assim."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "Kill73",
+   "en": "That's my store. You need it, I got it.",
+   "pt": "Aquela é a minha loja. Se você precisa, eu tenho."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "Kill74",
+   "en": "Great place to get a cheap room. Not too dirty, either. But don't\r\n mess with the owner, Marcelles, she'll pull your arms out if you smart\r\n off to her.",
+   "pt": "Ótimo lugar pra conseguir um quarto barato. Nem é tão sujo. Mas não mexa com a dona, Marcelles, ela arranca seus braços se você der uma resposta atravessada."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "Kill75",
+   "en": "Ah, Gizmo's is the casino by the entrance. I'm surprised you didn't notice\r\n it on your way in. You can usually smell the place for miles. But\r\n hey, it brings in the tourists.",
+   "pt": "Ah, o Gizmo's é o cassino perto da entrada. Estou surpreso que você não tenha notado quando chegou. Dá pra sentir o cheiro do lugar a quilômetros. Mas, ei, traz os turistas."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "Kill76",
+   "en": "That's our resident bar. The food's okay, but the beer's great.\r\n The owner, Neil, takes no lip, not even from some of the Raiders that come in.",
+   "pt": "Aquele é o nosso bar. A comida é razoável, mas a cerveja é ótima. O dono, o Neil, não leva desaforo, nem de alguns Invasores que aparecem por lá."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "Kill76a",
+   "en": "Not much to say. Doc Morbid's pretty pissed 'cause their prices are\r\n lower for medical stuff. They're on the west side.",
+   "pt": "Não tem muito o que dizer. O Doc Morbid está bem irritado porque os preços deles pra coisa médica são mais baixos. Ficam no lado oeste."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "Kill77",
+   "en": "The Death Claw? Oh, that's a bedtime story. Drinks blood and howls\r\n at the full moon. Yeah, right.",
+   "pt": "O Destroçador? Ah, isso é história pra boi dormir. Bebe sangue e uiva pra lua cheia. Sei, claro."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "Kill78",
+   "en": "Well, the Hub's the main place for trade. Anything you don't find\r\n here you'll probably find in the Hub. Not sure how safe it is nowadays, with\r\n all those strange things going on.",
+   "pt": "Bom, o Hub é o principal lugar de comércio. O que você não achar aqui provavelmente acha no Hub. Não sei se está seguro hoje em dia, com todas essas coisas estranhas acontecendo."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "Kill79",
+   "en": "Shady Sands? That's a little place up to the north. I'd like to do\r\n more trading with them.",
+   "pt": "Shady Sands? É um lugarzinho lá no norte. Eu queria negociar mais com eles."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "Kill80",
+   "en": "That city's death. I sent two patrols\r\n down there and neither one of them returned.",
+   "pt": "Aquela cidade é a morte. Mandei duas patrulhas pra lá e nenhuma das duas voltou."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "Kill81",
+   "en": "Well, there are two kinds, the Khans and the Vipers.\r\n We usually don't get trouble from the Vipers, and a few of them\r\n actually pass through town. The Khans, though, they're a mean bunch.\r\n They think they can conquer the world, or some such crap.",
+   "pt": "Bom, são dois tipos, os Khans e os Vipers. Normalmente não temos problema com os Vipers, e alguns deles até passam pela cidade. Já os Khans, esses são um bando violento. Acham que podem conquistar o mundo, ou alguma bobagem assim."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "Kill82",
+   "en": "Where've you been for the last 100 years? In a closet? My father used\r\n to tell me stories about the War. His father was a soldier before starting\r\n Junktown.",
+   "pt": "Onde você esteve nos últimos 100 anos? Num armário? Meu pai vivia me contando histórias da Guerra. O pai dele foi soldado antes de fundar Junktown."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "Kill83",
+   "en": "Well, there're some rumors coming up from the Hub. Caravans\r\n disappearing, people being butchered, even some talk of big green monsters\r\n who eat human flesh. All sorts of weird stuff.",
+   "pt": "Bom, tem uns boatos vindo do Hub. Caravanas desaparecendo, gente sendo esquartejada, até conversa de uns monstros verdes enormes que comem carne humana. Todo tipo de coisa esquisita."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "Kill84",
+   "en": "Nope, I've never heard of anything like that.",
+   "pt": "Não, nunca ouvi falar de nada assim."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "Kill85",
+   "en": "No clue.",
+   "pt": "Nem ideia."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "Kill86",
+   "en": "Ohhh . . . I really couldn't tell ya.",
+   "pt": "Ohhh... eu realmente não saberia dizer."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "Kill87",
+   "en": "Go talk to Lars. He'll tell you more.",
+   "pt": "Fale com o Lars. Ele te conta mais."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "You gain 600 experience points for your part in the defeat of Killian.\r\n Junktown will never be the same.",
+   "pt": "Você ganha 600 pontos de experiência por participar da derrota de Killian. Junktown nunca mais será igual."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "You gain 500 experience points for securing Gizmo's confession.",
+   "pt": "Você ganha 500 pontos de experiência por conseguir a confissão do Gizmo."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "I'm here to take you in, Gizmo. This time, I've got the proof I need.",
+   "pt": "Vim te levar preso, Gizmo. Desta vez tenho a prova de que preciso."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "What do you know about this Gizmo character?",
+   "pt": "O que você sabe sobre esse tal de Gizmo?"
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Yeah, he's dangerous. I'm here to kill you for him.",
+   "pt": "É, ele é perigoso. Vim matar você por ele."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "I'll say . . . that fat slob just tried to hire me to kill you.\r\n Why don't you do something about him?",
+   "pt": "Pois é... aquele gordo nojento acabou de tentar me contratar pra matar você. Por que você não faz alguma coisa sobre ele?"
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "I'll take a shotgun and shells.",
+   "pt": "Vou querer uma escopeta e cartuchos."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "I'll take a suit of leather armor.",
+   "pt": "Vou querer uma Armadura de Couro."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "I'll take a doctor's medical kit.",
+   "pt": "Vou querer uma Bolsa de Médico."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "I'll take all the stimpaks you can spare.",
+   "pt": "Vou querer todos os Stimpaks que você puder ceder."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "No thanks. Knowing that Gizmo's going to get his due is thanks enough.",
+   "pt": "Não, valeu. Saber que o Gizmo vai receber o que merece já é agradecimento suficiente."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "I'd like to take a look at traveling gear.",
+   "pt": "Gostaria de dar uma olhada nos equipamentos de viagem."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "I'll look around on my own, thanks.",
+   "pt": "Vou olhar por conta própria, valeu."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Never mind. Thanks.",
+   "pt": "Deixa pra lá. Valeu."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up,\r\n but neither are you. Go see Lars.",
+   "pt": "Você agiu contra o Gizmo sem provas. Sabe, ele não era flor que se cheire, mas você também não. Vá falar com o Lars."
+  },
+  {
+   "i": 185,
+   "n": 980,
+   "som": "Kill84",
+   "en": "Nope, I've never heard of anything like that.",
+   "pt": "Não, nunca ouvi falar de nada assim."
+  },
+  {
+   "i": 186,
+   "n": 981,
+   "som": "Kill85",
+   "en": "No clue.",
+   "pt": "Nem ideia."
+  },
+  {
+   "i": 187,
+   "n": 982,
+   "som": "Kill86",
+   "en": "Ohhh . . . I really couldn't tell ya.",
+   "pt": "Ohhh... eu realmente não saberia dizer."
+  },
+  {
+   "i": 188,
+   "n": 983,
+   "som": "Kill87",
+   "en": "Go talk to Lars. He'll tell you more.",
+   "pt": "Fale com o Lars. Ele te conta mais."
+  },
+  {
+   "i": 189,
+   "n": 1000,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 190,
+   "n": 1001,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 191,
+   "n": 1002,
+   "som": "",
+   "en": "Lars",
+   "pt": "Lars"
+  },
+  {
+   "i": 192,
+   "n": 1003,
+   "som": "",
+   "en": "Vinnie",
+   "pt": "Vinnie"
+  },
+  {
+   "i": 193,
+   "n": 1004,
+   "som": "",
+   "en": "Doc",
+   "pt": "Doc"
+  },
+  {
+   "i": 194,
+   "n": 1005,
+   "som": "",
+   "en": "Skulz",
+   "pt": "Skulz"
+  },
+  {
+   "i": 195,
+   "n": 1006,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 196,
+   "n": 1007,
+   "som": "",
+   "en": "Vipers",
+   "pt": "Vipers"
+  },
+  {
+   "i": 197,
+   "n": 1008,
+   "som": "",
+   "en": "Darkwater's",
+   "pt": "Darkwater's"
+  },
+  {
+   "i": 198,
+   "n": 1009,
+   "som": "",
+   "en": "Crash",
+   "pt": "Crash"
+  },
+  {
+   "i": 199,
+   "n": 1010,
+   "som": "",
+   "en": "Gizmo's",
+   "pt": "Gizmo's"
+  },
+  {
+   "i": 200,
+   "n": 1011,
+   "som": "",
+   "en": "Skum",
+   "pt": "Skum"
+  },
+  {
+   "i": 201,
+   "n": 1012,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 202,
+   "n": 1013,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 203,
+   "n": 1014,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 204,
+   "n": 1015,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 205,
+   "n": 1016,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 206,
+   "n": 1017,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 207,
+   "n": 1018,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 208,
+   "n": 1019,
+   "som": "",
+   "en": "Strange",
+   "pt": "estranhas"
+  },
+  {
+   "i": 209,
+   "n": 1020,
+   "som": "",
+   "en": "Darkwater",
+   "pt": "Darkwater"
+  },
+  {
+   "i": 210,
+   "n": 1021,
+   "som": "",
+   "en": "Morbid",
+   "pt": "Morbid"
+  },
+  {
+   "i": 211,
+   "n": 1022,
+   "som": "",
+   "en": "Darkwaters",
+   "pt": "Darkwaters"
+  },
+  {
+   "i": 212,
+   "n": 1023,
+   "som": "",
+   "en": "Gizmos",
+   "pt": "Gizmos"
+  },
+  {
+   "i": 213,
+   "n": 1024,
+   "som": "",
+   "en": "Pitt",
+   "pt": "Pitt"
+  },
+  {
+   "i": 214,
+   "n": 1025,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 215,
+   "n": 1026,
+   "som": "",
+   "en": "Pit",
+   "pt": "Pit"
+  },
+  {
+   "i": 216,
+   "n": 1100,
+   "som": "Kill65",
+   "en": "Gizmo owns the casino over on the east side. Named it after himself.\r\n Be very careful around him.",
+   "pt": "O Gizmo é dono do cassino do lado leste. Deu o próprio nome a ele. Tenha muito cuidado com ele."
+  },
+  {
+   "i": 217,
+   "n": 1101,
+   "som": "Kill66",
+   "en": "Well, that's me. Where have you been?",
+   "pt": "Bom, esse sou eu. Onde você andou?"
+  },
+  {
+   "i": 218,
+   "n": 1102,
+   "som": "Kill67",
+   "en": "Oh, Lars heads up the guards here. He's a good guy.\r\n Pretty trustworthy.",
+   "pt": "Ah, o Lars é o chefe dos guardas daqui. É um cara legal. Bem confiável."
+  },
+  {
+   "i": 219,
+   "n": 1103,
+   "som": "Kill68",
+   "en": "Well Vinnie, he's one of the problem children. He leads a group\r\n of punks called the Skulz. Still, they pay the rent, and they haven't bothered\r\n anyone too much.",
+   "pt": "Bom, o Vinnie é um dos filhos-problema. Ele lidera um grupo de delinquentes chamado Skulz. Mesmo assim, eles pagam o aluguel e não incomodaram ninguém demais."
+  },
+  {
+   "i": 220,
+   "n": 1104,
+   "som": "Kill69",
+   "en": "Well, Doc owns a little place in the middle of the town. Does\r\n a nice patch job if you need it. Fairly reasonable prices.",
+   "pt": "Bom, o Doc tem um lugarzinho no meio da cidade. Faz um bom curativo se você precisar. Preços razoáveis."
+  },
+  {
+   "i": 221,
+   "n": 1105,
+   "som": "Kill70",
+   "en": "The Skulz are a bunch of punks who work for Gizmo. They don't cause\r\n that much trouble, but me and Lars keep an eye on them.",
+   "pt": "Os Skulz são um bando de delinquentes que trabalham pro Gizmo. Não causam tanta confusão, mas eu e o Lars ficamos de olho neles."
+  },
+  {
+   "i": 222,
+   "n": 1106,
+   "som": "Kill71",
+   "en": "Well, the Khans are a bunch of bullies who live outside to the\r\n east. They've been trying to take over Junktown for as long as I can\r\n remember, but they never make it past the gates.",
+   "pt": "Bom, os Khans são um bando de valentões que vivem lá fora, a leste. Tentam tomar Junktown desde que eu me lembro, mas nunca passam dos portões."
+  },
+  {
+   "i": 223,
+   "n": 1107,
+   "som": "Kill72",
+   "en": "The Vipers are a crazy bunch from up north. They worship snakes, or\r\n something.",
+   "pt": "Os Vipers são um bando de loucos do norte. Adoram cobras, ou algo assim."
+  },
+  {
+   "i": 224,
+   "n": 1108,
+   "som": "Kill73",
+   "en": "That's my store. You need it, I got it.",
+   "pt": "Aquela é a minha loja. Se você precisa, eu tenho."
+  },
+  {
+   "i": 225,
+   "n": 1109,
+   "som": "Kill74",
+   "en": "Great place to get a cheap room. Not too dirty, either. But don't\r\n mess with the owner, Marcelles, she'll pull your arms out if you smart\r\n off to her.",
+   "pt": "Ótimo lugar pra conseguir um quarto barato. Nem é tão sujo. Mas não mexa com a dona, Marcelles, ela arranca seus braços se você der uma resposta atravessada."
+  },
+  {
+   "i": 226,
+   "n": 1110,
+   "som": "Kill75",
+   "en": "Ah, Gizmo's is the casino by the entrance. I'm surprised you didn't notice\r\n it on your way in. You can usually smell the place for miles. But\r\n hey, it brings in the tourists.",
+   "pt": "Ah, o Gizmo's é o cassino perto da entrada. Estou surpreso que você não tenha notado quando chegou. Dá pra sentir o cheiro do lugar a quilômetros. Mas, ei, traz os turistas."
+  },
+  {
+   "i": 227,
+   "n": 1111,
+   "som": "Kill76",
+   "en": "That's our resident bar. The food's okay, but the beer's great.\r\n The owner, Neal, takes no lip, not even from some of the Raiders that come in.",
+   "pt": "Aquele é o nosso bar. A comida é razoável, mas a cerveja é ótima. O dono, o Neal, não leva desaforo, nem de alguns Invasores que aparecem por lá."
+  },
+  {
+   "i": 228,
+   "n": 1112,
+   "som": "Kill76a",
+   "en": "Not much to say. Doc Morbid's pretty pissed 'cause their prices are\r\n lower for medical stuff. They're on the west side.",
+   "pt": "Não tem muito o que dizer. O Doc Morbid está bem irritado porque os preços deles pra coisa médica são mais baixos. Ficam no lado oeste."
+  },
+  {
+   "i": 229,
+   "n": 1113,
+   "som": "Kill77",
+   "en": "The Death Claw? Oh, that's a bedtime story. Drinks blood and howls\r\n at the full moon. Yeah, right.",
+   "pt": "O Destroçador? Ah, isso é história pra boi dormir. Bebe sangue e uiva pra lua cheia. Sei, claro."
+  },
+  {
+   "i": 230,
+   "n": 1114,
+   "som": "Kill78",
+   "en": "Well, the Hub's the main place for trade. Anything you don't find\r\n here you'll probably find in the Hub. Not sure how safe it is nowadays, with\r\n all those strange things going on.",
+   "pt": "Bom, o Hub é o principal lugar de comércio. O que você não achar aqui provavelmente acha no Hub. Não sei se está seguro hoje em dia, com todas essas coisas estranhas acontecendo."
+  },
+  {
+   "i": 231,
+   "n": 1115,
+   "som": "Kill79",
+   "en": "Shady Sands? That's a little place up to the north. I'd like to do\r\n more trading with them.",
+   "pt": "Shady Sands? É um lugarzinho lá no norte. Eu queria negociar mais com eles."
+  },
+  {
+   "i": 232,
+   "n": 1116,
+   "som": "Kill80",
+   "en": "That city's death. I sent two patrols\r\n down there and neither one of them returned.",
+   "pt": "Aquela cidade é a morte. Mandei duas patrulhas pra lá e nenhuma das duas voltou."
+  },
+  {
+   "i": 233,
+   "n": 1117,
+   "som": "Kill81",
+   "en": "Well, there are two kinds, the Khans and the Vipers.\r\n We usually don't get trouble from the Vipers, and a few of them\r\n actually pass through town. The Khans, though, they're a mean bunch.\r\n They think they can conquer the world, or some such crap.",
+   "pt": "Bom, são dois tipos, os Khans e os Vipers. Normalmente não temos problema com os Vipers, e alguns deles até passam pela cidade. Já os Khans, esses são um bando violento. Acham que podem conquistar o mundo, ou alguma bobagem assim."
+  },
+  {
+   "i": 234,
+   "n": 1118,
+   "som": "Kill82",
+   "en": "Where've you been for the last 100 years? In a closet? My father used\r\n to tell me stories about the War. His father was a soldier before starting\r\n Junktown.",
+   "pt": "Onde você esteve nos últimos 100 anos? Num armário? Meu pai vivia me contando histórias da Guerra. O pai dele foi soldado antes de fundar Junktown."
+  },
+  {
+   "i": 235,
+   "n": 1119,
+   "som": "Kill83",
+   "en": "Well, there're some rumors coming up from the Hub. Caravans\r\n disappearing, people being butchered, even some talk of big green monsters\r\n who eat human flesh. All sorts of weird stuff.",
+   "pt": "Bom, tem uns boatos vindo do Hub. Caravanas desaparecendo, gente sendo esquartejada, até conversa de uns monstros verdes enormes que comem carne humana. Todo tipo de coisa esquisita."
+  },
+  {
+   "i": 236,
+   "n": 1120,
+   "som": "Kill66",
+   "en": "Well, that's me. Where have you been?",
+   "pt": "Bom, esse sou eu. Onde você andou?"
+  },
+  {
+   "i": 237,
+   "n": 1121,
+   "som": "Kill69",
+   "en": "Well, Doc owns a little place in the middle of town. Does\r\n a nice patch job if you need it. Fairly reasonable prices.",
+   "pt": "Bom, o Doc tem um lugarzinho no meio da cidade. Faz um bom curativo se você precisar. Preços razoáveis."
+  },
+  {
+   "i": 238,
+   "n": 1122,
+   "som": "Kill73",
+   "en": "That's my store. You need it, I got it.",
+   "pt": "Aquela é a minha loja. Se você precisa, eu tenho."
+  },
+  {
+   "i": 239,
+   "n": 1123,
+   "som": "Kill75",
+   "en": "Ah, Gizmo's is the casino by the entrance. I'm surprised you didn't notice\r\n it on your way in. You can usually smell the place for miles. But\r\n hey, it brings in the tourists.",
+   "pt": "Ah, o Gizmo's é o cassino perto da entrada. Estou surpreso que você não tenha notado quando chegou. Dá pra sentir o cheiro do lugar a quilômetros. Mas, ei, traz os turistas."
+  },
+  {
+   "i": 240,
+   "n": 1124,
+   "som": "Kill76",
+   "en": "That's our resident bar. The food's okay, but the beer's great.\r\n The owner, Neal, takes no lip, not even from some of the Raiders that come in.",
+   "pt": "Aquele é o nosso bar. A comida é razoável, mas a cerveja é ótima. O dono, o Neal, não leva desaforo, nem de alguns Invasores que aparecem por lá."
+  },
+  {
+   "i": 241,
+   "n": 1125,
+   "som": "Kill79",
+   "en": "Shady Sands? That's a little place up to the north. I'd like to do\r\n more trading with them.",
+   "pt": "Shady Sands? É um lugarzinho lá no norte. Eu queria negociar mais com eles."
+  },
+  {
+   "i": 242,
+   "n": 1126,
+   "som": "Kill76",
+   "en": "That's our resident bar. The food's okay, but the beer's great.\r\n The owner, Neal, takes no lip, not even from some of the Raiders that come in.",
+   "pt": "Aquele é o nosso bar. A comida é razoável, mas a cerveja é ótima. O dono, o Neal, não leva desaforo, nem de alguns Invasores que aparecem por lá."
+  }
+ ]
+}

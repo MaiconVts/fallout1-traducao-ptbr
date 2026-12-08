@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/ANDREW.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Andrew, the jail guard.",
+   "pt": "Você vê Andrew, o guarda da cadeia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Okay, you can go now.",
+   "pt": "Certo, pode ir agora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey! You! Stop!",
+   "pt": "Ei! Você! Pare!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm Andrew. My job is to guard the jail.",
+   "pt": "Eu sou Andrew. Meu trabalho é vigiar a cadeia."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm guarding the jail. I make sure that miscreants don't get\r\n in or out.",
+   "pt": "Estou vigiando a cadeia. Garanto que os delinquentes não entrem nem saiam."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Why would you keep people from getting in the jail?",
+   "pt": "Por que você impediria as pessoas de entrar na cadeia?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You have a good day. And stay out of trouble.",
+   "pt": "Tenha um bom dia. E fique longe de encrenca."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Someone might leave something to help a prisoner escape. Or someone\r\n might get locked inside, and stuck until we could get the keys.",
+   "pt": "Alguém poderia deixar algo pra ajudar um prisioneiro a fugir. Ou alguém poderia ficar trancado lá dentro, preso até a gente conseguir as chaves."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Eergh!",
+   "pt": "Eergh!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Move along, fella.",
+   "pt": "Circulando, rapaz."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Move along, miss.",
+   "pt": "Circulando, moça."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hey! Knock it off!",
+   "pt": "Ei! Para com isso!"
+  }
+ ]
+}

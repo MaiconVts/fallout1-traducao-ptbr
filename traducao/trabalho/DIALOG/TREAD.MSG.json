@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/TREAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing ghoul.",
+   "pt": "Você vê um necrótico resplandecente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You tread without permission.",
+   "pt": "Você pisa sem permissão."
+  }
+ ]
+}

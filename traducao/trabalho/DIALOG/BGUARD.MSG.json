@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/BGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard.",
+   "pt": "Você vê um guarda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I work for the Barterman.",
+   "pt": "Eu trabalho para o Barterman."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Got any donuts?",
+   "pt": "Tem rosquinha aí?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "If you break it, you buy it!",
+   "pt": "Quebrou, pagou!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Shoplifters will be killed!",
+   "pt": "Quem furtar será morto!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Are you gonna buy something? Perhaps in this century?",
+   "pt": "Vai comprar alguma coisa? Quem sabe ainda neste século?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Can't fight Rad Scorpions without this stuff.",
+   "pt": "Não dá para enfrentar Escorpiões Radioativos sem essas coisas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I work for the Barterman.",
+   "pt": "Eu trabalho para o Barterman."
+  }
+ ]
+}

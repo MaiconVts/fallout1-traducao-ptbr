@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/MORBCOOL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You cannot bring yourself to root through the assorted bits.",
+   "pt": "Você não consegue se obrigar a remexer nesses pedaços variados."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The cooler is filled with chunks of organs and body parts.",
+   "pt": "O refrigerador está cheio de pedaços de órgãos e partes de corpos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The pieces in the cooler are cut into small chunks, and cooled for shipping.\r\n Nobody's getting any transplants from these bite-size pieces.",
+   "pt": "Os pedaços no refrigerador estão cortados em pequenos nacos e resfriados para o transporte. Ninguém vai conseguir transplantes com esses pedacinhos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Body parts fill the cooler.",
+   "pt": "Partes de corpos enchem o refrigerador."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The cooler is full of body parts, cut into small chunks and\r\n packed in ice. Odd.",
+   "pt": "O refrigerador está cheio de partes de corpos, cortadas em pequenos nacos e embaladas em gelo. Estranho."
+  }
+ ]
+}

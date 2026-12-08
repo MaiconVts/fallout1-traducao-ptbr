@@ -1,0 +1,341 @@
+{
+ "arquivo": "DIALOG/LONERAID.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Just because you've got a weapon drawn doesn't mean that I'm gonna give\r\n you what you want . . .",
+   "pt": "Só porque você sacou uma arma não quer dizer que eu vá dar o que você quer..."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You've beaten me! What more do you want, dammit!",
+   "pt": "Você me venceu! O que mais você quer, droga?!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't got nothing to say! Talk is for the weak!",
+   "pt": "Eu não tenho nada pra dizer! Conversa é coisa de fraco!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't know who you are, but I'll give you a fair warning: anyone who\r\n messes with the Khans, dies messy.",
+   "pt": "Não sei quem você é, mas vou dar um aviso justo: quem se mete com os Khans morre feio."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You know, if you really thought you were stronger, you'd kill me.",
+   "pt": "Sabe, se você realmente se achasse mais forte, me mataria."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Too bad. I'm messing with you!",
+   "pt": "Que pena. Eu tava só brincando com você!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Fine. Let's not mess with each other, and we'll be happy.",
+   "pt": "Beleza. Vamos deixar um ao outro em paz e todo mundo fica feliz."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I surrender. Please don't kill me!",
+   "pt": "Eu me rendo. Por favor, não me mate!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hngrrr!",
+   "pt": "Hngrrr!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hail brother Khan! How goes the hunt? Have many weaklings died today?",
+   "pt": "Salve, irmão Khan! Como vai a caçada? Muitos fracos morreram hoje?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hail sister Khan! How goes the hunt? Have many weaklings died today?",
+   "pt": "Salve, irmã Khan! Como vai a caçada? Muitos fracos morreram hoje?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I will save my boasts for the campfire, but I have many tales to tell!",
+   "pt": "Guardarei minhas façanhas para a fogueira, mas tenho muitas histórias para contar!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I have seen much blood and taken much plunder.",
+   "pt": "Vi muito sangue e tomei muito butim."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Not bad. How about you?",
+   "pt": "Nada mal. E você?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I've done better . . .",
+   "pt": "Já me saí melhor..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You are an enemy of the Khans! You attack our warriors and take our women!\r\n Give me a reason why I shouldn't cut out your heart!",
+   "pt": "Você é inimigo dos Khans! Ataca os nossos guerreiros e leva as nossas mulheres! Dê-me um motivo para eu não arrancar o seu coração!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Cut the bravado. Where's Tandi? Tell me, or you die!",
+   "pt": "Chega de bravata. Onde está Tandi? Diga, ou você morre!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Can't think of anything. Let's fight!",
+   "pt": "Não consigo pensar em nada. Vamos lutar!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Because we'll both live if you don't try.",
+   "pt": "Porque nós dois viveremos se você não tentar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm in no condition to fight. I surrender.",
+   "pt": "Não estou em condições de lutar. Eu me rendo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Are you one of them? One of the mutants?",
+   "pt": "Você é um deles? Um dos mutantes?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What do you know about mutants?",
+   "pt": "O que você sabe sobre os mutantes?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Yeah, I'm a mutant!",
+   "pt": "Sim, sou mutante!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Do I look like a mutant to you?",
+   "pt": "Eu pareço mutante para você?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Perhaps. If you wish to fight, I'll fight. If you wish to go in peace,\r\n you have my word as a Khan that I will not attack.",
+   "pt": "Talvez. Se quiser lutar, eu luto. Se quiser ir em paz, tem a minha palavra de Khan de que não atacarei."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Let's fight.",
+   "pt": "Vamos lutar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Let's not fight.",
+   "pt": "Vamos evitar a luta."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Word of a Khan? What a joke!",
+   "pt": "Palavra de Khan? Que piada!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You are too strong for me, and I am tired by many days in the wastes. I do\r\n not wish to die. Though it shames me, I surrender.",
+   "pt": "Você é forte demais para mim, e estou exausto de tantos dias nos Ermos. Não quero morrer. Embora me envergonhe, eu me rendo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I agree. I give my word that you may go in peace, provided that you do not\r\n provoke me. Do not trouble me again.",
+   "pt": "Concordo. Dou a minha palavra de que pode ir em paz, desde que não me provoque. Não me incomode de novo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't want anything that belongs to a coward, including your life! Get\r\n out of my sight!",
+   "pt": "Não quero nada que pertença a um covarde, nem a sua vida! Saia da minha frente!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You stupid animal. I shall enjoy killing you.",
+   "pt": "Seu animal estúpido. Vou gostar de matar você."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Uh, yes . . .",
+   "pt": "É, sim..."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I shall enjoy hearing them. Farewell, brother!",
+   "pt": "Vou gostar de ouvi-las. Adeus, irmão!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I shall enjoy hearing them. Farewell, sister!",
+   "pt": "Vou gostar de ouvi-las. Adeus, irmã!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Really? Then I must have it for my own!",
+   "pt": "É mesmo? Então eu preciso ficar com isso!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Yes, I have heard that fortune heavily favors you. It is for that reason\r\n alone that I do not challenge you for your spoils. Farewell, my brother! May we\r\n next meet side by side in battle.",
+   "pt": "Sim, ouvi dizer que a fortuna o favorece muito. É só por isso que não o desafio por seus espólios. Adeus, meu irmão! Que nos encontremos lado a lado na próxima batalha."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes, I have heard that fortune heavily favors you. It is for that reason\r\n alone that I do not challenge you for your spoils. Farewell, my sister! May we\r\n next meet side by side in battle.",
+   "pt": "Sim, ouvi dizer que a fortuna a favorece muito. É só por isso que não a desafio por seus espólios. Adeus, minha irmã! Que nos encontremos lado a lado na próxima batalha."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I am tired and weary from a journey many days longer than I expected. Rad\r\n scorpions killed my companions. I long for the comforts of the camp and the\r\n healing caress of our women.",
+   "pt": "Estou cansado e exausto de uma viagem muitos dias mais longa do que eu esperava. Escorpiões Radioativos mataram meus companheiros. Anseio pelo conforto do acampamento e pelo afago curativo das nossas mulheres."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "May fortune again find favor with you. Farewell, my brother.",
+   "pt": "Que a fortuna volte a lhe sorrir. Adeus, meu irmão."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "May fortune again find favor with you. Farewell, my sister.",
+   "pt": "Que a fortuna volte a lhe sorrir. Adeus, minha irmã."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "They have destroyed Shady Sands. They kill anyone in their path. I never\r\n dreamt such ferocity existed. We are all doomed . . .",
+   "pt": "Eles destruíram Shady Sands. Matam quem aparecer pela frente. Nunca imaginei que existisse tanta ferocidade. Estamos todos condenados..."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Murdering dog!",
+   "pt": "Cachorro assassino!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "No, but it is hard to tell. I have heard that they cloak themselves in\r\n night, that they cloud men's minds, and take the form of beautiful women!\r\n We are all doomed!",
+   "pt": "Não, mas é difícil saber. Ouvi dizer que se cobrem com a noite, que turvam a mente dos homens e assumem a forma de belas mulheres! Estamos todos condenados!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That is good. I long to avenge our dead, and even the dead of Shady Sands.\r\n Any mutant that crosses my path will die! Go forth, friend! Go forth and kill!\r\n Death to the mutants!",
+   "pt": "Isso é bom. Anseio por vingar os nossos mortos, e até os mortos de Shady Sands. Qualquer mutante que cruzar o meu caminho vai morrer! Vá em frente, amigo! Vá e mate! Morte aos mutantes!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You will die for those words!",
+   "pt": "Você morrerá por essas palavras!"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/MODREACT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Beleza, valeu."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hmm. Bye.",
+   "pt": "Hum. Tchau."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "See ya.",
+   "pt": "A gente se vê."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Beleza, tchau."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Zzzzz",
+   "pt": "Zzzzz"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I can't use that.",
+   "pt": "Não consigo usar isso."
+  }
+ ]
+}

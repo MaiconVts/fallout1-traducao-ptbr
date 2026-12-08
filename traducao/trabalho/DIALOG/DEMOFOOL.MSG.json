@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/DEMOFOOL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Fool.",
+   "pt": "Você vê um Tolo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ganger.",
+   "pt": "Você vê um membro de gangue."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "They call us Fools, but you's just stupid for showing up here.",
+   "pt": "Eles nos chamam de Tolos, mas o burro é você, por aparecer aqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You gonna start something with us?",
+   "pt": "Vai arrumar briga com a gente?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This ain't your place.",
+   "pt": "Este lugar não é seu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Don't think you can come walking in here and start something.",
+   "pt": "Não pense que pode entrar aqui e começar alguma coisa."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Watch out, or you can end up in a crypt, Crypt.",
+   "pt": "Cuidado, ou você pode acabar numa cripta, Cripta."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, we gonna work those Crypts.",
+   "pt": "É, a gente vai acabar com esses Criptas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Scrapheap ain't gonna be the same without those Crypts. It's gonna be ours!",
+   "pt": "Scrapheap não vai ser a mesma sem esses Criptas. Vai ser nossa!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Ha ha ha! Ha ha ha ha!",
+   "pt": "Ha ha ha! Ha ha ha ha!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Fools! Fools! Fools! Yeah!",
+   "pt": "Tolos! Tolos! Tolos! É isso aí!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Didja hear the one about the chicken and the foxhole?",
+   "pt": "Já ouviu a do frango e da trincheira?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Be cool.",
+   "pt": "Fica frio."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "He who laughs last, laughs last.",
+   "pt": "Quem ri por último, ri por último."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Life's a joke, yuk it up.",
+   "pt": "A vida é uma piada, divirta-se."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "If it wasn't for them Crypts, we would rule this town. Or at least kick Lenny in the crotch.",
+   "pt": "Se não fosse por esses Criptas, a gente mandaria nesta cidade. Ou pelo menos daria um chute no saco do Lenny."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Be a fool.",
+   "pt": "Seja um tolo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You think that puny leather will save you from Baka?",
+   "pt": "Acha que esse couro fajuto vai te salvar do Baka?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What happened? Your mom drop you on your head at birth?",
+   "pt": "O que houve? Sua mãe te deixou cair de cabeça ao nascer?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "If I were that ugly, I'd kill myself.",
+   "pt": "Se eu fosse feio assim, me matava."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You Crypts look like you just came out of one.",
+   "pt": "Vocês, Criptas, parecem ter acabado de sair de uma."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Only a fool would try something that stupid. Oh, wait, I am a Fool.",
+   "pt": "Só um tolo tentaria uma coisa tão idiota. Ah, espera, eu sou um Tolo."
+  }
+ ]
+}

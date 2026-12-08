@@ -1,0 +1,74 @@
+{100}{}{Você vê um Regulator, um dos guardas de Adytum.}
+{101}{}{}
+{102}{}{Mantenha as suas armas sob controle enquanto estiver aqui.}
+{103}{}{Boas-vindas a Adytum, visitante. Cuidado com o que faz, porque estaremos de olho.}
+{104}{}{Eu gostaria de entrar.}
+{105}{}{Posso fazer algumas perguntas?}
+{106}{}{Hmmm...}
+{107}{}{O Zimmerman pode ter uma serventia para você. Entre, mas lembre-se: estamos de olho.}
+{108}{}{Boas-vindas de volta! Venha quando quiser.}
+{109}{}{Você não tem um trabalho a fazer? Volte aqui quando tiver cuidado disso.}
+{110}{}{Vá embora!}
+{111}{}{O que você quer agora?}
+{112}{}{Eu gostaria de entrar.}
+{113}{}{}
+{114}{}{Nada. Deixa pra lá.}
+{115}{}{}
+{116}{}{Não.}
+{117}{}{Sobre o que você quer saber?}
+{118}{}{O que você faz aqui?}
+{119}{}{Pode me contar mais sobre o Boneyard?}
+{120}{}{Como posso entrar?}
+{121}{}{O que você sabe sobre a Prole da Catedral e os Seguidores do Apocalipse?}
+{122}{}{Nada, valeu.}
+{123}{}{Sou um dos Regulators. Nosso trabalho é manter a paz em Adytum e proteger a cidade. Nosso chefe, o Caleb, pode contar mais.}
+{124}{}{A leste ficam os Seguidores, um bando de pacifistas malucos. A leste também ficam os Blades, um bando de skags, se quer saber. Um pouco ao sul daqui fica a Catedral, o centro religioso da Prole.}
+{125}{}{Desculpe, mas precisamos tomar cuidado com forasteiros aqui. É perigoso demais. Talvez você possa fazer algum trabalho para o Zimmerman.}
+{126}{}{Termine o seu trabalho.}
+{127}{}{As portas daqui estão sempre abertas para você, é claro!}
+{128}{}{Os dois são grupos de malucos. Os Seguidores querem que todo mundo seja pacífico e feliz. Não percebem que o mundo é duro demais para isso.}
+{129}{}{A Prole tem um deus qualquer que eles adoram na Catedral, ao sul. Eles têm um hospital, mas são esquisitos demais para ser gente de confiança.}
+{130}{}{Já avisaram para você manter as suas armas sob controle!}
+{131}{}{É melhor guardar as armas enquanto estiver aqui.}
+{132}{}{Um ladrão, é? Deixa eu mostrar o que a gente faz com a sua laia aqui!}
+{133}{}{[Pronto]}
+
+{134}{}{Cuidado com o que faz.}
+{135}{}{Estamos de olho em você.}
+{136}{}{Fique na linha.}
+{137}{}{Tá olhando o quê?}
+{138}{}{Quer o quê?}
+
+{139}{}{Acho que isso quer dizer que acabamos com você, velho.}
+
+{1000}{}{Adytum}
+{1001}{}{Seguidores}
+{1002}{}{Catedral}
+{1004}{}{Blades}
+{1005}{}{Runners}
+{1006}{}{Hub}
+{1007}{}{Junktown}
+{1008}{}{Chip}
+{1009}{}{Loja}
+{1010}{}{Zimmerman}
+{1011}{}{Necropolis}
+{1012}{}{Glow}
+{1013}{}{Regulators}
+{1014}{}{Saqueadores}
+{1015}{}{Boneyard}
+
+{1100}{}{É aqui.}
+{1101}{}{Moram a leste daqui.}
+{1102}{}{Fica um pouco ao sul de nós.}
+{1104}{}{Ficam ao norte daqui.}
+{1105}{}{Ficam a leste dos Blades, e depois ao norte dos Destroçadores.}
+{1106}{}{Nós negociamos com eles.}
+{1107}{}{Não é uma cidade ao norte daqui?}
+{1108}{}{Um quê?}
+{1109}{}{A loja do Tine fica no subsolo, perto do portão.}
+{1110}{}{Ele é o prefeito.}
+{1111}{}{Ouvi dizer que fica a leste.}
+{1112}{}{Isso é um mito.}
+{1113}{}{Nós protegemos Adytum.}
+{1114}{}{Eles saem para buscar coisas.}
+{1115}{}{Aqui é o Boneyard.}

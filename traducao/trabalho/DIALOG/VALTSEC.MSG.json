@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTSEC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Security office. An officer is on\r\n duty here at all times. For what, you are not sure.",
+   "pt": "Este é o escritório de Segurança. Há sempre um oficial de plantão aqui. Para quê, você não sabe ao certo."
+  }
+ ]
+}

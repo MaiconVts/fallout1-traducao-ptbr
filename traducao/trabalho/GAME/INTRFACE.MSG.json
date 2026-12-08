@@ -1,0 +1,26 @@
+{
+ "arquivo": "GAME/INTRFACE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "SNEAK",
+   "pt": "FURTIVO"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "LEVEL",
+   "pt": "NÍVEL"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "CHEM",
+   "pt": "NARCO"
+  }
+ ]
+}

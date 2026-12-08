@@ -1,0 +1,152 @@
+{
+ "arquivo": "DIALOG/GENGAMBL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gambler.",
+   "pt": "Você vê um jogador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ack! It's a stick up!",
+   "pt": "Ai! É um assalto!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't want any trouble with you.",
+   "pt": "Não quero problemas com você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "He's got a gun!",
+   "pt": "Ele está armado!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "She's got a gun!",
+   "pt": "Ela está armada!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Oh, it's you.",
+   "pt": "Ah, é você."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I've heard a lot of bad things about you. Neat.",
+   "pt": "Ouvi muita coisa ruim sobre você. Legal."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You've gotten off to a bad start, huh?",
+   "pt": "Você começou mal, hein?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You horrible person. Killing those kids. I can't believe it.",
+   "pt": "Pessoa horrível. Matar aquelas crianças. Não acredito."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I've heard that there are some bounty hunters after you. Have\r\n you killed them, too?",
+   "pt": "Ouvi dizer que há caçadores de recompensas atrás de você. Você matou eles também?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Don't talk to me.",
+   "pt": "Não fale comigo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Geez, you offed the Mayor, didn't you?",
+   "pt": "Nossa, você apagou o prefeito, não foi?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Oh, when Killian was alive, I didn't like this place. Now it's\r\n OK to come here.",
+   "pt": "Ah, quando o Killian estava vivo, eu não gostava deste lugar. Agora dá pra vir aqui numa boa."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hey, how are you doing today? I'm doing OK.",
+   "pt": "Ei, como você está hoje? Eu estou bem."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hey, how are you doing tonight? I'm doing OK.",
+   "pt": "Ei, como você está hoje à noite? Eu estou bem."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Leave me alone. I'm on a hot streak.",
+   "pt": "Me deixe em paz. Estou numa maré de sorte."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Baby, those slot machines are mine.",
+   "pt": "Baby, aquelas caça-níqueis são minhas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Gimme sumthing to drink, will you bub?",
+   "pt": "Me traz algo pra beber, tá, chapa?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Grrr! This place sucks!",
+   "pt": "Grrr! Este lugar é uma droga!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm making the big bucks, now.",
+   "pt": "Agora estou ganhando uma baita grana."
+  }
+ ]
+}

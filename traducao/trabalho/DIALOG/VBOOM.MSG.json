@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/VBOOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There is a grenade rigged underneath this floor panel.",
+   "pt": "Há uma granada instalada sob este painel do piso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " It is not armed.",
+   "pt": " Ela não está armada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You disarm the trap and remove the plasma grenade.",
+   "pt": "Você desarma a armadilha e retira a granada de plasma."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You are removing the tripwire from the arming switch when you drop\r\n the pin and set off the grenade!",
+   "pt": "Você está retirando o fio de disparo do gatilho de armação quando deixa cair o pino e detona a granada!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You try to slide the panel up slightly and remove the trap, but you\r\n are having trouble getting it up without pulling the tripwire.",
+   "pt": "Você tenta deslizar o painel um pouco para cima e remover a armadilha, mas está tendo dificuldade para levantá-lo sem puxar o fio de disparo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You pry up the plate but you can't get a good grip on the grenade.",
+   "pt": "Você levanta a placa, mas não consegue segurar bem a granada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You pull the plate up, but the tripwire slips from your fingers before\r\n you manage to remove it.",
+   "pt": "Você puxa a placa para cima, mas o fio de disparo escapa dos seus dedos antes de conseguir removê-lo."
+  }
+ ]
+}

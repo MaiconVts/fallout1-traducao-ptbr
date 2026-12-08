@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/GDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You accidentally jam the lock on the door.",
+   "pt": "Você emperra a fechadura da porta sem querer."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You cannot open this lock.",
+   "pt": "Você não consegue abrir esta fechadura."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You were not able to pick the lock.",
+   "pt": "Você não conseguiu arrombar a fechadura."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is unlocked.",
+   "pt": "A porta está destrancada."
+  }
+ ]
+}

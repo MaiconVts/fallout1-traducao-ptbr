@@ -1,0 +1,334 @@
+{
+ "arquivo": "GAME/PRO_MISC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Rocket",
+   "pt": "Foguete"
+  },
+  {
+   "i": 1,
+   "n": 200,
+   "som": "",
+   "en": "Plasma Ball",
+   "pt": "Esfera de Plasma"
+  },
+  {
+   "i": 2,
+   "n": 300,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 3,
+   "n": 400,
+   "som": "",
+   "en": "Blood",
+   "pt": "Sangue"
+  },
+  {
+   "i": 4,
+   "n": 500,
+   "som": "",
+   "en": "No-Trans hex",
+   "pt": "Hex sem transparência"
+  },
+  {
+   "i": 5,
+   "n": 501,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 6,
+   "n": 600,
+   "som": "",
+   "en": "knife",
+   "pt": "faca"
+  },
+  {
+   "i": 7,
+   "n": 700,
+   "som": "",
+   "en": "spear",
+   "pt": "lança"
+  },
+  {
+   "i": 8,
+   "n": 800,
+   "som": "",
+   "en": "EMP Explosion",
+   "pt": "Explosão de EMP"
+  },
+  {
+   "i": 9,
+   "n": 900,
+   "som": "",
+   "en": "Laser Blast",
+   "pt": "Rajada de Laser"
+  },
+  {
+   "i": 10,
+   "n": 1000,
+   "som": "",
+   "en": "Plasma Blast",
+   "pt": "Rajada de Plasma"
+  },
+  {
+   "i": 11,
+   "n": 1100,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 12,
+   "n": 1200,
+   "som": "",
+   "en": "Scroll Blocker",
+   "pt": "Bloqueio de Rolagem"
+  },
+  {
+   "i": 13,
+   "n": 1300,
+   "som": "",
+   "en": "Electricity Bolt",
+   "pt": "Descarga Elétrica"
+  },
+  {
+   "i": 14,
+   "n": 1400,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 15,
+   "n": 1500,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 16,
+   "n": 1600,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 17,
+   "n": 1700,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 18,
+   "n": 1800,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 19,
+   "n": 1900,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 20,
+   "n": 2000,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 21,
+   "n": 2100,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 22,
+   "n": 2200,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 23,
+   "n": 2300,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 24,
+   "n": 2400,
+   "som": "",
+   "en": "Flare",
+   "pt": "Cápsula Sinalizadora"
+  },
+  {
+   "i": 25,
+   "n": 2500,
+   "som": "",
+   "en": "Grenade",
+   "pt": "Granada"
+  },
+  {
+   "i": 26,
+   "n": 2600,
+   "som": "",
+   "en": "Rock",
+   "pt": "Pedra"
+  },
+  {
+   "i": 27,
+   "n": 2700,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 28,
+   "n": 2800,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 29,
+   "n": 2900,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 30,
+   "n": 3000,
+   "som": "",
+   "en": "Molotov Cocktail",
+   "pt": "Coquetel Molotov"
+  },
+  {
+   "i": 31,
+   "n": 3100,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 32,
+   "n": 3200,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 33,
+   "n": 3300,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 34,
+   "n": 3400,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 35,
+   "n": 3500,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 36,
+   "n": 3600,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 37,
+   "n": 3700,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 38,
+   "n": 3800,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 39,
+   "n": 3900,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 40,
+   "n": 4000,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 41,
+   "n": 4100,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 42,
+   "n": 4200,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 43,
+   "n": 4300,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 44,
+   "n": 4400,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 45,
+   "n": 4500,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  },
+  {
+   "i": 46,
+   "n": 4600,
+   "som": "",
+   "en": "Exit Grid",
+   "pt": "Grade de Saída"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{100}{}{Você vê um devoto Membro da Prole da Catedral.}
+{101}{}{Oferecemos a cura do corpo para curar o espírito. Posso ajudar?}
+{102}{}{Sim. Ajude-me.}
+{103}{}{Quem são vocês?}
+{104}{}{Uhn.}
+{105}{}{Está bem, criança. Vamos examinar você agora.}
+{106}{}{Bem-aventurados os mansos de mente. Não há nada de errado com você, criança. Vá brincar.}
+{107}{}{A sua cura está feita. Tome mais cuidado no futuro.}
+{108}{}{Há ferimentos em você.}
+{109}{}{Você não tem ferimentos. Isso é bom.}
+{110}{}{Vejo que há veneno em você.}
+{111}{}{Hmm, um pouco de envenenamento por radiação. Infelizmente, não podemos curar isso.}
+{113}{}{Pedimos uma doação de $}
+{114}{}{ antes de curar você. Isso é aceitável?}
+{115}{}{Sim.}
+{116}{}{Não.}
+{117}{}{Mas eu não tenho tanto dinheiro!}
+{118}{}{Aceitaria $}
+{119}{}{?}
+{120}{}{A Prole não pechincha. Agora, você aceita o nosso preço?}
+{121}{}{Sim, claro que aceito.}
+{122}{}{Não, valeu.}
+{123}{}{Obrigado, meu filho. Vamos rezar pela sua cura.}
+{124}{}{Obrigado, minha filha. Vamos rezar pela sua cura.}
+{125}{}{Pronto. A paz e as bênçãos da Prole vão com você.}
+{126}{}{Você não tem dinheiro suficiente. Se doar tudo o que puder, curaremos você. Isso é aceitável?}
+{127}{}{Sim.}
+{128}{}{Não.}
+{129}{}{Se doar tudo o que puder, curaremos você. Isso é aceitável?}
+{130}{}{Sim.}
+{131}{}{Não.}
+{132}{}{Você tem mais do que o suficiente para fazer a doação. Precisa estudar matemática, criança.}
+{133}{}{Somos a Prole da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam os Ermos. Se algum dia chegar ao Boneyard, passe pela Catedral.}
+{134}{}{Valeu.}
+{135}{}{O que vocês fazem?}
+{136}{}{Somos os curandeiros e professores da paz. Curamos o corpo para curar o espírito. Pedimos apenas uma pequena doação para pagar os nossos suprimentos de cura.}
+{137}{}{Parece uma boa ideia para mim.}
+{138}{}{Parece uma baboseira, se quer saber.}
+{139}{}{Não perguntamos a você. Percebo que você se cansou de ouvir as nossas crenças. Se precisar de mais alguma coisa, estaremos aqui.}
+{140}{}{É a mais sagrada das ideias. Estamos trabalhando pela paz suprema nos Ermos. Todas as criaturas viverão como uma só.}
+{141}{}{Valeu. Bom dia.}
+{142}{}{Não temos tempo para conversar. Estamos de partida. Este lugar é perigoso para nós.}
+{143}{}{Por que está fazendo isso? Não faremos mal a você!}
+
+
+{1000}{}{Catedral}
+{1001}{}{Mutantes}
+{1002}{}{Mestre}
+{1003}{}{Boneyard}
+{1004}{}{Seguidores}
+{1005}{}{Chip}
+{1006}{}{Apocalipse}
+{1007}{}{Necropolis}
+{1008}{}{Set}
+{1009}{}{Galpão de Água}
+{1010}{}{Salão}
+
+{1100}{}{Somos nós.}
+{1101}{}{São pessoas que sofreram mutação por causa da precipitação nuclear. Mas ainda são boas pessoas.}
+{1102}{}{Todos nós temos mestres, não é?}
+{1103}{}{O Boneyard é um terreno fértil de ódio. Há os Seguidores do Apocalipse, as gangues: os Rippers, os Blades e os Gun Runners, e um pequeno povoado chamado Adytum.}
+{1104}{}{São pessoas que procuram destruir a paz que o Mestre tenta estabelecer.}
+{1105}{}{Não faço ideia do que você está falando.}
+{1106}{}{São pessoas que procuram destruir a paz que o Mestre tenta estabelecer.}
+{1107}{}{É aqui. Os tristes restos de um mundo antigo.}
+{1108}{}{Acho que ele é um dos Necróticos.}
+{1109}{}{É logo ali, a nordeste.}
+{1110}{}{Não sei nada sobre isso.}

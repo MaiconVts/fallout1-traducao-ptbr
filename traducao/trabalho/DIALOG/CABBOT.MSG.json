@@ -1,0 +1,1272 @@
+{
+ "arquivo": "DIALOG/CABBOT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Cabbot, an Initiate of the Brotherhood of Steel.",
+   "pt": "Você vê Cabbot, um Iniciante da Irmandade do Aço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "Cab_1",
+   "en": "Hello and welcome to the Brotherhood of Steel.\r\n May I ask your business here?",
+   "pt": "Olá, e boas-vindas à Irmandade do Aço. Posso saber o que você veio fazer aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Who're you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'd like to join.",
+   "pt": "Eu gostaria de entrar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que você faz?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Never mind, thanks.",
+   "pt": "Deixa pra lá, valeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "Cab_2",
+   "en": "Uh, I'm Cabbot, but uh, you didn't answer me. What can\r\n I do for you? ",
+   "pt": "É, eu sou o Cabbot, mas, é, você não me respondeu. O que posso fazer por você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh yeah, as if you'd like to know.",
+   "pt": "Ah, claro, como se você quisesse saber."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'd like to join.",
+   "pt": "Eu gostaria de entrar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que você faz?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Never mind, thanks.",
+   "pt": "Deixa pra lá, valeu."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "Cab_4",
+   "en": "That's great! Uh, W-Wait here a second and let me see what you need to do!",
+   "pt": "Que ótimo! É... E-espere aqui um instante que eu vou ver o que você precisa fazer!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "Cab_5",
+   "en": "Uh, well, I talked to the High Elder, and he said that not just anyone can\r\n join. He, um, he said you have to complete a quest first. ",
+   "pt": "É, bem, eu falei com o Alto Ancião, e ele disse que não é qualquer um que pode entrar. Ele, hã, ele disse que você precisa cumprir uma missão primeiro."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Que tipo de missão?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Never mind, see you later.",
+   "pt": "Deixa pra lá, até mais."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Did you do a quest before you joined?",
+   "pt": "Você cumpriu uma missão antes de entrar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "Cab_5a",
+   "en": "Uh, not exactly. But things are a bit different right now. ",
+   "pt": "É, na verdade não. Mas as coisas estão um pouco diferentes agora."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "So what's the quest?",
+   "pt": "Então qual é a missão?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "So tell me what's different.",
+   "pt": "Então me diga o que está diferente."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Never mind then, I'll come back another time.",
+   "pt": "Deixa pra lá, volto outra hora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "Cab_6",
+   "en": "You have to go to the ruins of the Ancient Order. That's south\r\n of here. Uh, you've gotta go inside and bring back something that\r\n proves that you were there.",
+   "pt": "Você precisa ir até as ruínas da Ordem Antiga. Ficam ao sul daqui. É, você tem que entrar lá e trazer alguma coisa que prove que esteve lá."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "How will you know if it is from inside this place?",
+   "pt": "Como você vai saber se veio mesmo de dentro desse lugar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No way in hell.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "Cab_7",
+   "en": "This place is high tech. There's things inside like you've never\r\n seen before. Oh, uh, it's also radioactive. Aheh.",
+   "pt": "Esse lugar é de alta tecnologia. Tem coisas lá dentro como você nunca viu. Ah, é, e também é radioativo. Hehe."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Okay, I'll do it.",
+   "pt": "Certo, eu faço isso."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sounds scary. Count me out.",
+   "pt": "Parece assustador. Pode me tirar dessa."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "Cab_9",
+   "en": "You'll do it? You will? Great! Just bring it back here! Good Luck.",
+   "pt": "Você vai fazer? Vai mesmo? Ótimo! É só trazer aqui! Boa sorte."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "Cab_10",
+   "en": "Oh . . . okay, then.  Goodbye. ",
+   "pt": "Ah... tudo bem, então. Até logo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Cab_12",
+   "en": "Well uh, I'm an Initiate. Right now, my job is to greet people at the door.",
+   "pt": "Bem, é, eu sou um Iniciante. No momento, o meu trabalho é receber as pessoas na porta."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Doesn't sound terribly exciting, but I still want to\r\n join the Brotherhood.",
+   "pt": "Não parece lá muito emocionante, mas eu ainda quero entrar para a Irmandade."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay, thanks. See you around.",
+   "pt": "Certo, valeu. A gente se vê por aí."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "Cab_16",
+   "en": "Well uh, I have to ask. It's my job.",
+   "pt": "Bem, é, eu tenho que perguntar. É o meu trabalho."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Can I join the Brotherhood?",
+   "pt": "Posso entrar para a Irmandade?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I don't have to tell you anything. Go get your commander.",
+   "pt": "Eu não tenho que dizer nada a você. Vá chamar o seu comandante."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well then, I'll just be going now.",
+   "pt": "Então tá, eu já estou indo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "Cab_17",
+   "en": "I'm sorry, I really can't. Th-They said not to. Goodbye!",
+   "pt": "Sinto muito, eu realmente não posso. E-eles mandaram não falar. Tchau!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "Cab_18",
+   "en": "No! Go away! ",
+   "pt": "Não! Vá embora!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Cab_19g",
+   "en": "Well, hello again. You decide what you wanted?",
+   "pt": "Bem, olá de novo. Já decidiu o que queria?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "Cab_19n",
+   "en": "Hello. What do you need now?",
+   "pt": "Olá. O que você precisa agora?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I've changed my mind. I want to join the Brotherhood.",
+   "pt": "Mudei de ideia. Eu quero entrar para a Irmandade."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Never mind. Goodbye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "Cab_20",
+   "en": "You're making fun of me, aren't you? Good-bye! ",
+   "pt": "Você está zombando de mim, não está? Tchau!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "Cab_21",
+   "en": "Go away!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Please, I'm sorry I made you angry. Can we try again?",
+   "pt": "Por favor, desculpe por ter deixado você com raiva. Podemos tentar de novo?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "Cab_22",
+   "en": "No! I think you're just lying to me. Goodbye!",
+   "pt": "Não! Acho que você só está mentindo para mim. Tchau!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "Cab_23",
+   "en": "Hmmm. All right, I'll believe you for now. So what do you want?",
+   "pt": "Hmm. Tudo bem, por enquanto eu acredito em você. Então, o que você quer?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I've changed my mind. I want to join the Brotherhood.",
+   "pt": "Mudei de ideia. Eu quero entrar para a Irmandade."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Never mind. Goodbye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Cab_24",
+   "en": "Hey! You're back! Did you get something?",
+   "pt": "Ei! Você voltou! Conseguiu alguma coisa?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Yep, sure did.",
+   "pt": "Consegui, sim."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "No, I didn't yet.",
+   "pt": "Não, ainda não."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "Cab_25",
+   "en": "Great! But . . . um . . . the High Elder said you have\r\n to give it to me first before you can be let in. Sorry.",
+   "pt": "Ótimo! Mas... hã... o Alto Ancião disse que você precisa me entregar isso primeiro, antes de poder entrar. Desculpe."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No, I don't want to.",
+   "pt": "Não, eu não quero."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "Cab_27",
+   "en": "This is great! Hang on while I open the door.",
+   "pt": "Isso é ótimo! Espere enquanto eu abro a porta."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "OK.",
+   "pt": "Certo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Cab_28",
+   "en": "Hmmm . . . Sorry, but, uh, this could have come from anywhere.",
+   "pt": "Hmmm... Desculpe, mas, é, isso pode ter vindo de qualquer lugar."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "But . . .",
+   "pt": "Mas..."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "Cab_30",
+   "en": "Alright, so I'm gonna let you in. But I'm gonna tell ya' what's going on\r\n after I do that. Alright? I'll be in the guard room. You can let yourself out, but I have\r\n to let you back in. Oh, and the High Elder wants to speak with\r\n you in the war room. It's on the third floor.",
+   "pt": "Certo, então eu vou deixar você entrar. Mas depois eu vou contar o que está acontecendo, tá? Eu vou estar na sala da guarda. Você pode sair quando quiser, mas eu tenho que deixar você entrar de volta. Ah, e o Alto Ancião quer falar com você na sala de guerra. Fica no terceiro andar."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "Cab_31",
+   "en": "You don't need to lie. Just come back when you have something.",
+   "pt": "Você não precisa mentir. Volte quando tiver alguma coisa."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Cab_32",
+   "en": "Well, let me know when you do.",
+   "pt": "Bem, me avise quando tiver."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Cab_33g",
+   "en": "Hello! You want back in?",
+   "pt": "Olá! Quer entrar de novo?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "Cab_33b",
+   "en": "Are you coming back in?",
+   "pt": "Está voltando para dentro?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Cab_33n",
+   "en": "You want back in?",
+   "pt": "Quer entrar de novo?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Yes, please.",
+   "pt": "Sim, por favor."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "If you'd open the gate.",
+   "pt": "Se você abrisse o portão."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "Cab_34g",
+   "en": "Great! See you around, huh?",
+   "pt": "Ótimo! A gente se vê por aí, tá?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Cab_34b",
+   "en": "Fine.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "Cab_34n",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "What exactly do you do?",
+   "pt": "O que exatamente você faz?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Heard any good rumors lately?",
+   "pt": "Ouviu algum boato interessante ultimamente?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Goodbye, Cabbot.",
+   "pt": "Tchau, Cabbot."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "Cab_35a",
+   "en": "Go ahead.",
+   "pt": "Pode entrar."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Cab_36g",
+   "en": "Well hello! What can I help you with?",
+   "pt": "Bem, olá! Em que posso ajudar?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "Cab_36b",
+   "en": "What do you need?",
+   "pt": "O que você precisa?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "Cab_36n",
+   "en": "Can I help you with something?",
+   "pt": "Posso ajudar com alguma coisa?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Never mind. Goodbye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "Cab_37",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Cab_38",
+   "en": "I greet people at the gates and decide whether to let them in. You\r\n and the merchants are about the only ones that get in now, because the\r\n Elders seem like they're preparing for something.",
+   "pt": "Eu recebo as pessoas nos portões e decido se deixo entrar. Agora só você e os comerciantes conseguem entrar, porque os Anciões parecem estar se preparando para alguma coisa."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Do you know what it could be all about?",
+   "pt": "Você sabe o que pode ser?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Why do you let the merchants in?",
+   "pt": "Por que você deixa os comerciantes entrarem?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "Cab_39",
+   "en": "Uh . . . I don't know, but uh, I've heard the High Elder arguing with the other\r\n Elders. ",
+   "pt": "Hã... eu não sei, mas, é, eu ouvi o Alto Ancião discutindo com os outros Anciões."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Can I ask you a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Thanks. I'll see you around.",
+   "pt": "Valeu. A gente se vê por aí."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "Cab_40",
+   "en": "Why do I let 'em in? Well . . . we have to get our food and other things.  We trade our weapons for\r\n all that.",
+   "pt": "Por que eu deixo eles entrarem? Bem... a gente precisa de comida e outras coisas. A gente troca as nossas armas por tudo isso."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Why don't you just grow food yourselves?",
+   "pt": "Por que vocês mesmos não plantam comida?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Can I ask you a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks. I'll see you around.",
+   "pt": "Valeu. A gente se vê por aí."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "Cab_41",
+   "en": "Uh, well, the purpose of this place is to make Scribes and Knights. Anyone\r\n who wants to be something else just leaves.",
+   "pt": "Hã, bem, o propósito deste lugar é formar Escribas e Cavaleiros. Quem quer ser outra coisa simplesmente vai embora."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Oh. Can I ask you a few more questions?",
+   "pt": "Ah. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Thanks. I'll see you around.",
+   "pt": "Valeu. A gente se vê por aí."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "Cab_42",
+   "en": "Well, some of the Initiates think we're preparing for war. That's why\r\n hardly anyone gets in now. I was surprised when the High Elder\r\n told me to let you in.",
+   "pt": "Bem, alguns dos Iniciantes acham que estamos nos preparando para a guerra. É por isso que quase ninguém entra agora. Eu fiquei surpreso quando o Alto Ancião mandou deixar você entrar."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Thanks. Can I ask you a few more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Thanks for the info. I'll see you around.",
+   "pt": "Valeu pela informação. A gente se vê por aí."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "Cab_43",
+   "en": "I don't think that belongs to you.",
+   "pt": "Acho que isso não é seu."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "Cab_44",
+   "en": "I'm sorry, but I'm going to have to go tell the guards.",
+   "pt": "Sinto muito, mas vou ter que avisar os guardas."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "Cab_45",
+   "en": "I don't think you should be doing that.",
+   "pt": "Acho que você não deveria fazer isso."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "Cab_46a",
+   "en": "Oh, okay. Whatever.",
+   "pt": "Ah, tá bem. Tanto faz."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "Cab_47",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "Cab_48",
+   "en": "Well, as I said . . .",
+   "pt": "Bem, como eu disse..."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "Cab_49",
+   "en": "As I've said before . . .",
+   "pt": "Como eu já disse antes..."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "Cab_50",
+   "en": "Well, it's like I said . . .",
+   "pt": "Bem, é como eu disse..."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "Cab_51",
+   "en": "Now, um, I ha- I hate to be rude, but I don't like to repeat myself.\r\n Okay?",
+   "pt": "Agora, é, eu não quero ser mal-educado, mas não gosto de me repetir. Tá bom?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Um, ya know, I really don't have time to sit here and repeat\r\n myself over and over again. You can understand, can't you?",
+   "pt": "É, sabe, eu realmente não tenho tempo para ficar aqui me repetindo toda hora. Você entende, não entende?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "Cab_53",
+   "en": "Well, that's me.",
+   "pt": "Bem, esse sou eu."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "Cab_54",
+   "en": "She's the head of the Scribes. She's usually in the library.\r\n Go down into the basement and uh, it's on your right hand side.",
+   "pt": "Ela é a chefe dos Escribas. Geralmente está na biblioteca. Desça até o porão e, é, fica do lado direito."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "Cab_55",
+   "en": "The knights say he can be a tough taskmaster, but I don't\r\n personally, because uh, I'm studying under Vree to become a Scribe.",
+   "pt": "Os Cavaleiros dizem que ele pode ser um mestre exigente, mas eu não posso dizer por experiência, porque, é, estou estudando com a Vree para me tornar Escriba."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "Cab_56",
+   "en": "General Maxson used to be Master Knight. I don't think he\r\n  likes being High Elder much.",
+   "pt": "O General Maxson era Mestre Cavaleiro. Acho que ele não gosta muito de ser Alto Ancião."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "Cab_57",
+   "en": "They make all the decisions around here, from what we eat to what\r\n our duties are. And uh, they argue a lot, too. The High Elder seems to have\r\n to step in a lot.",
+   "pt": "Eles tomam todas as decisões por aqui, desde o que a gente come até quais são as nossas tarefas. E, é, eles também discutem muito. O Alto Ancião parece ter que intervir o tempo todo."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "Cab_58",
+   "en": "OK, well, scribes are the keepers of all the histories and the blueprints\r\n for the weapons we make. I just love books; that's why I want to\r\n be one . . . a Scribe, that is.",
+   "pt": "Certo, bem, os Escribas são os guardiões de todas as histórias e dos projetos das armas que a gente fabrica. Eu simplesmente adoro livros; é por isso que quero ser um... um Escriba, quer dizer."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "Cab_59",
+   "en": "Well, you see, they're the ones who want to become protectors\r\n of the Brotherhood. There's not many of them, but they train their\r\n whole lives to become Paladins.",
+   "pt": "Bem, veja, são eles que querem se tornar protetores da Irmandade. Não são muitos, mas treinam a vida inteira para se tornarem Paladinos."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "Cab_60",
+   "en": "That's the town to the south, right? We get the merchants here all\r\n the time, but I've never been there myself. Gee, I wouldn't know\r\n what to do in a big city like that.",
+   "pt": "É a cidade ao sul, certo? Os comerciantes vêm aqui o tempo todo, mas eu nunca fui lá. Nossa, eu não saberia o que fazer numa cidade grande daquelas."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "Cab_61",
+   "en": "You should talk to Vree, I think. She'll tell ya' about 'em.",
+   "pt": "Acho que você deveria falar com a Vree. Ela vai contar tudo sobre eles."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "Cab_62",
+   "en": "They trade with us for food and stuff. We give them weapons.\r\n They don't come around too often anymore, but uh, I don't know why.",
+   "pt": "Eles fazem trocas com a gente por comida e outras coisas. A gente dá armas a eles. Eles não aparecem mais com tanta frequência, mas, é, eu não sei por quê."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "Cab_63",
+   "en": "Whoa, that's a long story. Go to the library and talk to Vree.\r\n She'll be able to show you where the history CDs are.",
+   "pt": "Nossa, é uma história comprida. Vá até a biblioteca e fale com a Vree. Ela pode mostrar onde ficam os CDs de história."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "Cab_64",
+   "en": "Oh, well, in the Exodus, the Brotherhood split into two groups.  The\r\n group that broke away robbed the others of some of the weapons\r\n an-and they went south.  Then about ten years ago we sent out knights to look\r\n for them and all they found was ruins.  No one knows what happened.",
+   "pt": "Ah, bem, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sul. Aí, há uns dez anos, a gente mandou Cavaleiros atrás deles, e tudo o que acharam foram ruínas. Ninguém sabe o que aconteceu."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "Cab_65",
+   "en": "The ancient Brotherhood came from some place far up north a long,\r\n long time ago. We call this the great Exodus. You can read about\r\n it more if you ask Vree in the library. ",
+   "pt": "A Irmandade antiga veio de algum lugar bem ao norte, há muito, muito tempo. A gente chama isso de grande Êxodo. Você pode ler mais sobre isso se perguntar à Vree na biblioteca."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "Cab_66",
+   "en": "Uhh . . . I don't know anything about that.",
+   "pt": "Hã... eu não sei nada sobre isso."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "Cab_67",
+   "en": "Hmm . . . I don't know. You might want to ask someone more important\r\n than me.",
+   "pt": "Hmm... não sei. Talvez você deva perguntar a alguém mais importante do que eu."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "Cab_68",
+   "en": "I don't know what that is. You might want to ask around.",
+   "pt": "Eu não sei o que é isso. Talvez você deva perguntar por aí."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Go talk to Mathia. She'll tell you more about that.",
+   "pt": "Vá falar com Mathia. Ela vai contar mais sobre isso."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "You get 2000 experience points for becoming an initiate.",
+   "pt": "Você ganha 2000 pontos de experiência por se tornar Iniciante."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "We don't want your kind here. Go away!",
+   "pt": "Não queremos gente como você aqui. Vá embora!"
+  },
+  {
+   "i": 134,
+   "n": 980,
+   "som": "Cab_66",
+   "en": "Uhh . . . I don't know anything about that.",
+   "pt": "Hã... eu não sei nada sobre isso."
+  },
+  {
+   "i": 135,
+   "n": 981,
+   "som": "Cab_67",
+   "en": "Hmm . . . I don't know. You might want to ask someone more important\r\n than me.",
+   "pt": "Hmm... não sei. Talvez você deva perguntar a alguém mais importante do que eu."
+  },
+  {
+   "i": 136,
+   "n": 982,
+   "som": "Cab_68",
+   "en": "I don't know what that is. You might want to ask around.",
+   "pt": "Eu não sei o que é isso. Talvez você deva perguntar por aí."
+  },
+  {
+   "i": 137,
+   "n": 1000,
+   "som": "",
+   "en": "Initiate",
+   "pt": "Iniciante"
+  },
+  {
+   "i": 138,
+   "n": 1001,
+   "som": "",
+   "en": "Vree",
+   "pt": "Vree"
+  },
+  {
+   "i": 139,
+   "n": 1002,
+   "som": "",
+   "en": "Rhombus",
+   "pt": "Rhombus"
+  },
+  {
+   "i": 140,
+   "n": 1003,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 141,
+   "n": 1004,
+   "som": "",
+   "en": "Elders",
+   "pt": "Anciões"
+  },
+  {
+   "i": 142,
+   "n": 1005,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 143,
+   "n": 1006,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 144,
+   "n": 1007,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 145,
+   "n": 1008,
+   "som": "",
+   "en": "Disks",
+   "pt": "Discos"
+  },
+  {
+   "i": 146,
+   "n": 1009,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 147,
+   "n": 1010,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 148,
+   "n": 1011,
+   "som": "",
+   "en": "Ancient",
+   "pt": "Antiga"
+  },
+  {
+   "i": 149,
+   "n": 1012,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 150,
+   "n": 1013,
+   "som": "",
+   "en": "Cabbot",
+   "pt": "Cabbot"
+  },
+  {
+   "i": 151,
+   "n": 1014,
+   "som": "",
+   "en": "Order",
+   "pt": "Ordem"
+  },
+  {
+   "i": 152,
+   "n": 1015,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 153,
+   "n": 1016,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 154,
+   "n": 1017,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 155,
+   "n": 1018,
+   "som": "",
+   "en": "Army",
+   "pt": "Exército"
+  },
+  {
+   "i": 156,
+   "n": 1019,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 157,
+   "n": 1020,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 158,
+   "n": 1021,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 159,
+   "n": 1100,
+   "som": "Cab_53",
+   "en": "Well, that's me.",
+   "pt": "Bem, esse sou eu."
+  },
+  {
+   "i": 160,
+   "n": 1101,
+   "som": "Cab_54",
+   "en": "She's the head of the Scribes. She's usually in the library.\r\n Go down into the basement and uh, it's on your right hand side.",
+   "pt": "Ela é a chefe dos Escribas. Geralmente está na biblioteca. Desça até o porão e, é, fica do lado direito."
+  },
+  {
+   "i": 161,
+   "n": 1102,
+   "som": "Cab_55",
+   "en": "The knights say he can be a tough taskmaster, but I don't\r\n personally, because uh, I'm studying under Vree to become a Scribe.",
+   "pt": "Os Cavaleiros dizem que ele pode ser um mestre exigente, mas eu não posso dizer por experiência, porque, é, estou estudando com a Vree para me tornar Escriba."
+  },
+  {
+   "i": 162,
+   "n": 1103,
+   "som": "Cab_56",
+   "en": "General Maxson used to be Master Knight. I don't think he\r\n  likes being High Elder much.",
+   "pt": "O General Maxson era Mestre Cavaleiro. Acho que ele não gosta muito de ser Alto Ancião."
+  },
+  {
+   "i": 163,
+   "n": 1104,
+   "som": "Cab_57",
+   "en": "They make all the decisions around here, from what we eat to what\r\n our duties are. And uh, they argue a lot, too.  The High Elder seems to have\r\n to step in a lot.",
+   "pt": "Eles tomam todas as decisões por aqui, desde o que a gente come até quais são as nossas tarefas. E, é, eles também discutem muito. O Alto Ancião parece ter que intervir o tempo todo."
+  },
+  {
+   "i": 164,
+   "n": 1105,
+   "som": "Cab_58",
+   "en": "OK, well, scribes are the keepers of all the histories and the blueprints\r\n for the weapons we make. I just love books; that's why I want to\r\n be one . . . a Scribe, that is.",
+   "pt": "Certo, bem, os Escribas são os guardiões de todas as histórias e dos projetos das armas que a gente fabrica. Eu simplesmente adoro livros; é por isso que quero ser um... um Escriba, quer dizer."
+  },
+  {
+   "i": 165,
+   "n": 1106,
+   "som": "Cab_59",
+   "en": "Well, you see, they're the ones who want to become protectors of the Brotherhood.\r\n There's not many of them, but they train their whole lives to become\r\n Paladins.",
+   "pt": "Bem, veja, são eles que querem se tornar protetores da Irmandade. Não são muitos, mas treinam a vida inteira para se tornarem Paladinos."
+  },
+  {
+   "i": 166,
+   "n": 1107,
+   "som": "Cab_60",
+   "en": "That's the town to the south, right? We get the merchants here all\r\n the time, but I've never been there myself. Gee, I wouldn't know\r\n what to do in a big city like that.",
+   "pt": "É a cidade ao sul, certo? Os comerciantes vêm aqui o tempo todo, mas eu nunca fui lá. Nossa, eu não saberia o que fazer numa cidade grande daquelas."
+  },
+  {
+   "i": 167,
+   "n": 1108,
+   "som": "Cab_61",
+   "en": "You should talk to Vree, I think. She'll tell ya' about 'em.",
+   "pt": "Acho que você deveria falar com a Vree. Ela vai contar tudo sobre eles."
+  },
+  {
+   "i": 168,
+   "n": 1109,
+   "som": "Cab_62",
+   "en": "They trade with us for food and stuff. We give them weapons.\r\n They don't come around too often anymore, but uh, I don't know why.",
+   "pt": "Eles fazem trocas com a gente por comida e outras coisas. A gente dá armas a eles. Eles não aparecem mais com tanta frequência, mas, é, eu não sei por quê."
+  },
+  {
+   "i": 169,
+   "n": 1110,
+   "som": "Cab_63",
+   "en": "Whoa, that's a long story. Go to the library and talk to Vree.\r\n She'll be able to show you where the history CDs are.",
+   "pt": "Nossa, é uma história comprida. Vá até a biblioteca e fale com a Vree. Ela pode mostrar onde ficam os CDs de história."
+  },
+  {
+   "i": 170,
+   "n": 1111,
+   "som": "Cab_64",
+   "en": "Oh, well, in the Exodus, the Brotherhood split into two groups. The\r\n group that broke away robbed the others of some of the weapons\r\n an-and went southwest. About ten years ago, we sent out knights to\r\n look for them, but all they found was ruins. No one knows what\r\n happened.",
+   "pt": "Ah, bem, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sudoeste. Há uns dez anos, a gente mandou Cavaleiros atrás deles, mas tudo o que acharam foram ruínas. Ninguém sabe o que aconteceu."
+  },
+  {
+   "i": 171,
+   "n": 1112,
+   "som": "Cab_65",
+   "en": "The ancient Brotherhood came from some place far up north a long,\r\n long time ago. We call this the great Exodus. You can read about\r\n it more if you ask Vree in the library. ",
+   "pt": "A Irmandade antiga veio de algum lugar bem ao norte, há muito, muito tempo. A gente chama isso de grande Êxodo. Você pode ler mais sobre isso se perguntar à Vree na biblioteca."
+  },
+  {
+   "i": 172,
+   "n": 1113,
+   "som": "Cab_53",
+   "en": "Well, that's me.",
+   "pt": "Bem, esse sou eu."
+  },
+  {
+   "i": 173,
+   "n": 1114,
+   "som": "Cab_64",
+   "en": "Oh, well, in the Exodus, the Brotherhood split into two groups. The\r\n group that broke away robbed the others of some of the weapons\r\n an-and went southwest. About ten years ago, we sent out knights to\r\n look for them, but all they found was ruins. No one knows what\r\n happened.",
+   "pt": "Ah, bem, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sudoeste. Há uns dez anos, a gente mandou Cavaleiros atrás deles, mas tudo o que acharam foram ruínas. Ninguém sabe o que aconteceu."
+  },
+  {
+   "i": 174,
+   "n": 1115,
+   "som": "Cab_20",
+   "en": "You're making fun of me, aren't you? Good-bye! ",
+   "pt": "Você está zombando de mim, não está? Tchau!"
+  },
+  {
+   "i": 175,
+   "n": 1116,
+   "som": "Cab_67",
+   "en": "Hmm . . . I don't know. You might want to ask someone more important\r\n than me.",
+   "pt": "Hmm... não sei. Talvez você deva perguntar a alguém mais importante do que eu."
+  },
+  {
+   "i": 176,
+   "n": 1117,
+   "som": "Cab_63",
+   "en": "Whoa, that's a long story. Go to the library and talk to Vree.\r\n She'll be able to show you where the history CDs are.",
+   "pt": "Nossa, é uma história comprida. Vá até a biblioteca e fale com a Vree. Ela pode mostrar onde ficam os CDs de história."
+  },
+  {
+   "i": 177,
+   "n": 1118,
+   "som": "Cab_67",
+   "en": "Hmm . . . I don't know. You might want to ask someone more important\r\n than me.",
+   "pt": "Hmm... não sei. Talvez você deva perguntar a alguém mais importante do que eu."
+  },
+  {
+   "i": 178,
+   "n": 1119,
+   "som": "Cab_62",
+   "en": "They trade with us for food and stuff. We give them weapons.\r\n They don't come around too often anymore, but uh, I don't know why.",
+   "pt": "Eles fazem trocas com a gente por comida e outras coisas. A gente dá armas a eles. Eles não aparecem mais com tanta frequência, mas, é, eu não sei por quê."
+  },
+  {
+   "i": 179,
+   "n": 1120,
+   "som": "Cab_66",
+   "en": "Uhh . . . I don't know anything about that.",
+   "pt": "Hã... eu não sei nada sobre isso."
+  },
+  {
+   "i": 180,
+   "n": 1121,
+   "som": "Cab_61",
+   "en": "You should talk to Vree, I think. She'll tell ya' about 'em.",
+   "pt": "Acho que você deveria falar com a Vree. Ela vai contar tudo sobre eles."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/MLCORIDR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The hairs on the back of your neck rise. You feel something from the\r\n corridor ahead. The bile rises as your recognize the mass of flesh ahead -\r\n human parts in the wall itself. The worst part is that it is moving,\r\n calling to you.",
+   "pt": "Os pelos da sua nuca se arrepiam. Você sente algo vindo do corredor à frente. A bile sobe quando você reconhece a massa de carne adiante: partes humanas na própria parede. O pior é que ela está se mexendo, chamando você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Your nose starts to bleed. You hear voices in your head. They are\r\n calling your name. Darkness washes over your eyes for a moment, but you\r\n recover.",
+   "pt": "Seu nariz começa a sangrar. Você ouve vozes na cabeça. Elas estão chamando o seu nome. A escuridão cobre seus olhos por um instante, mas você se recupera."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A voice calls to you. You turn you head and see the image of a\r\n forgotten friend, obviously dead. The worms fall from her rotted jaw as\r\n your headache grows.",
+   "pt": "Uma voz chama você. Você vira a cabeça e vê a imagem de uma amiga esquecida, obviamente morta. Vermes caem da mandíbula apodrecida dela enquanto a sua dor de cabeça aumenta."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It is getting harder to move forward. Your foot seems bonded to the\r\n floor. You look down, and the flesh of the floor is crawling up your leg.\r\n Teeth gnaw at your knees. Still, your headache gets worse.",
+   "pt": "Está ficando mais difícil avançar. Seu pé parece colado ao chão. Você olha para baixo e a carne do piso está subindo pela sua perna. Dentes roem seus joelhos. Mesmo assim, a dor de cabeça só piora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Something catches your attention, a flash of movement from the\r\n ceiling, and then a sliver of bone pierces your eye! With it comes the\r\n thoughts of the dead and tortured!",
+   "pt": "Algo chama a sua atenção, um movimento rápido no teto, e então uma lasca de osso perfura o seu olho! Com ela vêm os pensamentos dos mortos e dos torturados!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The pain in your head is maddening. You feel the sins of others\r\n wash over your soul. And it gets worse, as your sins answer them. Like\r\n madmen, they fight through your psyche, and in the process tear your\r\n personality apart.",
+   "pt": "A dor na sua cabeça é enlouquecedora. Você sente os pecados dos outros inundarem a sua alma. E piora, porque os seus pecados respondem a eles. Como loucos, eles lutam pela sua mente e, no processo, despedaçam a sua personalidade."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Your head is pulsing with the intrusive thoughts of others. The\r\n pain grows and grows. Suddenly, as if it never existed, the pain vanishes.\r\n You fall to the ground and weep. But something does not feel right.",
+   "pt": "Sua cabeça pulsa com os pensamentos intrusos dos outros. A dor cresce e cresce. De repente, como se nunca tivesse existido, a dor some. Você cai no chão e chora. Mas algo não parece certo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The pain in your head does not feel as bad as it did. The effects of\r\n this strange corridor do not feel as strong.",
+   "pt": "A dor na sua cabeça não está tão forte quanto antes. Os efeitos deste corredor estranho parecem menos intensos."
+  }
+ ]
+}

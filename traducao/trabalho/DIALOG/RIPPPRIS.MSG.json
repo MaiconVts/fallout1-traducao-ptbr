@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/RIPPPRIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a hapless prisoner.",
+   "pt": "Você vê um prisioneiro desafortunado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "These people are crazy here. Help me get out of here!",
+   "pt": "Esse povo daqui é maluco. Ajude-me a sair daqui!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "No way!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morra!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Oh, thank you. Thank you. Good bye!",
+   "pt": "Ah, obrigado. Obrigado. Tchau!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "But . . .",
+   "pt": "Mas..."
+  }
+ ]
+}

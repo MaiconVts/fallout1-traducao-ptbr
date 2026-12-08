@@ -1,0 +1,250 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/RHOMBUS.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Rhom1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Posso ajudar?"
+  },
+  {
+   "som": "Rhom2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim."
+  },
+  {
+   "som": "Rhom3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Insolente! Peça desculpas agora e nada lhe acontecerá."
+  },
+  {
+   "som": "Rhom4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer?"
+  },
+  {
+   "som": "Rhom5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é uma vergonha para a Irmandade. Vou lhe ensinar boas maneiras."
+  },
+  {
+   "som": "Rhom6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou perder mais tempo com você."
+  },
+  {
+   "som": "Rhom7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu sou Rhombus, chefe dos Paladinos. Treino quem está disposto a aprender."
+  },
+  {
+   "som": "Rhom8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Coisas? Eu poderia ensinar você a lutar... se tivesse alguma aptidão. Mas o Alto Ancião decretou que não haja treinamento de novos recrutas até a ameaça de invasão passar."
+  },
+  {
+   "som": "Rhom9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não cabe a mim responder. Procure o Alto Ancião, se quiser."
+  },
+  {
+   "som": "Rhom10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Há boatos de que um exército estranho está se reunindo. Não direi mais nada."
+  },
+  {
+   "som": "Rhom11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não."
+  },
+  {
+   "som": "Rhom12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim. É tudo o que precisa haver."
+  },
+  {
+   "som": "Rhom13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não entende o que é ser um Paladino. Pena."
+  },
+  {
+   "som": "Rhom14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Possivelmente. Quando o exército invasor for derrotado, volte para receber treinamento."
+  },
+  {
+   "som": "Rhom15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mais alguma coisa?"
+  },
+  {
+   "som": "Rhom16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então até logo."
+  },
+  {
+   "som": "Rhom17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Demora demais. Passo o meu tempo aprimorando quem já foi treinado."
+  },
+  {
+   "som": "Rhom18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ha ha ha! Vejamos."
+  },
+  {
+   "som": "Rhom19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Escribas copiam os projetos das armas e os Cavaleiros as fabricam. Os Paladinos protegem a Irmandade de qualquer mal."
+  },
+  {
+   "som": "Rhom20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muitos cobiçam a nossa tecnologia. Sofremos pelo menos quatro ataques por semana, de invasores a gente que só quer roubar o que temos."
+  },
+  {
+   "som": "Rhom21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "som": "Rhom22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não dou crédito a boatos."
+  },
+  {
+   "som": "Rhom23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Hub e o Boneyard ficam ao sul, as montanhas a leste e os Ermos desolados ao norte. Quem vai para lá nunca volta."
+  },
+  {
+   "som": "Rhom24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ponha isso de volta agora!"
+  },
+  {
+   "som": "Rhom25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É isto o que fazemos com criminosos..."
+  },
+  {
+   "som": "Rhom26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare com isso!"
+  },
+  {
+   "som": "Rhom27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então você veio roubar? Vou lhe mostrar o que fazemos com ladrões..."
+  },
+  {
+   "som": "Rhom28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem, explique-se, Iniciante."
+  },
+  {
+   "som": "Rhom29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então saia, e esquecerei este pequeno incidente."
+  },
+  {
+   "som": "Rhom30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você mente, Iniciante! É assim que lidamos com ladrões..."
+  },
+  {
+   "som": "Rhom32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ou isso é estupidez, ou você está zombando de mim. Seja como for, não vou perder o meu tempo."
+  },
+  {
+   "som": "Rhom33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com Talus, o meu subcomandante. Ele pode lhe contar mais sobre isso."
+  },
+  {
+   "som": "Rhom34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu disse..."
+  },
+  {
+   "som": "Rhom35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como acabei de lhe dizer..."
+  },
+  {
+   "som": "Rhom36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou me repetir de novo."
+  },
+  {
+   "som": "Rhom37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não ouve? Não vou dizer de novo!"
+  },
+  {
+   "som": "Rhom38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ela é a Escriba-Chefe. Você a encontra na biblioteca."
+  },
+  {
+   "som": "Rhom39b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sou eu."
+  },
+  {
+   "som": "Rhom40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, o General Maxson foi o melhor Paladino-Chefe de todos. Quando ele assumiu como Alto Ancião, eu me tornei Paladino-Chefe."
+  },
+  {
+   "som": "Rhom41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles copiam os documentos das armas e criam ideias novas. O que eles pesquisam, os Cavaleiros fabricam."
+  },
+  {
+   "som": "Rhom42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles são os fabricantes das armas."
+  },
+  {
+   "som": "Rhom43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Hub fica ao sul. Negociamos com eles."
+  },
+  {
+   "som": "Rhom44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pergunte a Vree. Ela saberia."
+  },
+  {
+   "som": "Rhom45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tenho autorização para discutir isso. Fale com o Alto Ancião."
+  },
+  {
+   "som": "Rhom46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Boneyard fica bem ao sul. Lá você só encontrará violência."
+  },
+  {
+   "som": "Rhom47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei nada sobre isso."
+  },
+  {
+   "som": "Rhom48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca ouvi falar disso."
+  },
+  {
+   "som": "Rhom49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tenho conhecimento de tal coisa."
+  },
+  {
+   "som": "Rhom39a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Talus é o meu subcomandante."
+  }
+ ]
+}

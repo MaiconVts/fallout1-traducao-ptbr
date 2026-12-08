@@ -1,0 +1,320 @@
+{
+ "arquivo": "DIALOG/AMBER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Amber, a teacher for the Followers.",
+   "pt": "Você vê Amber, professora dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Now is when I rest. Please, come back during the evening.",
+   "pt": "Agora é a hora do meu descanso. Por favor, volte à noite."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Welcome noble traveler. Have you come here to study?",
+   "pt": "Boas-vindas, nobre viajante. Veio aqui para estudar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "No. I really came here just to kill things.",
+   "pt": "Não. Na verdade, vim aqui só para matar coisas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Depends on what you want to teach me.",
+   "pt": "Depende do que você quer me ensinar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Yes, I am willing to learn.",
+   "pt": "Sim, quero aprender."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I am truly sorry to hear that. The Followers believe in peace at all\r\n costs. For that reason, I have renounced violence. Good evening.",
+   "pt": "Lamento muito ouvir isso. Os Seguidores acreditam na paz a qualquer custo. Por esse motivo, renunciei à violência. Boa noite."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I am skilled in many of the languages and arts. Perhaps you would like\r\n to learn one of those?",
+   "pt": "Domino muitos idiomas e artes. Talvez você queira aprender algum deles?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm sorry, but I need to know things which will help me survive.",
+   "pt": "Sinto muito, mas preciso saber coisas que me ajudem a sobreviver."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I have no time for that type of stuff. I'm gone.",
+   "pt": "Não tenho tempo para esse tipo de coisa. Estou indo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Perhaps I can listen to a song or two.",
+   "pt": "Talvez eu possa ouvir uma canção ou duas."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Can you teach me anything else?",
+   "pt": "Pode me ensinar mais alguma coisa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ah, we have here a student of life. In a case like this, I can teach you\r\n some herbalism, but training takes a while for little result.",
+   "pt": "Ah, temos aqui alguém que estuda a vida. Num caso assim, posso ensinar um pouco de herbalismo, mas o treino leva tempo para pouco resultado."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Fine, just teach me.",
+   "pt": "Tudo bem, só me ensine."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please, teach me what you can.",
+   "pt": "Por favor, ensine o que puder."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sorry, I really don't have time for plants. Goodbye.",
+   "pt": "Desculpe, não tenho tempo para plantas. Adeus."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You need not be rude. Apologize now, or I won't teach you.",
+   "pt": "Não há necessidade de grosseria. Peça desculpas agora, ou não vou ensinar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I am sorry. Will you please teach me?",
+   "pt": "Desculpe. Pode me ensinar, por favor?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That is better now. We will begin your studies.",
+   "pt": "Assim está melhor. Vamos começar os seus estudos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You are an apt learner. May your trials be light. Go in peace.",
+   "pt": "Você aprende com facilidade. Que as suas provações sejam leves. Vá em paz."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "As you see fit. May the future soften your heart and broaden your mind.",
+   "pt": "Como achar melhor. Que o futuro suavize o seu coração e amplie a sua mente."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Very well, I will teach you the ways to survive.",
+   "pt": "Muito bem, vou ensinar os caminhos da sobrevivência."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You are an apt learner. May your trials be light. Go in peace.",
+   "pt": "Você aprende com facilidade. Que as suas provações sejam leves. Vá em paz."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You do not convince me. I think you seek to use my gifts for ill.\r\n Good evening.",
+   "pt": "Você não me convence. Acho que pretende usar os meus dons para o mal. Boa noite."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ah, a student of the arts is a rare thing in this world. Perhaps there\r\n is hope for you yet. Each song is long in time. Which would you like to hear?",
+   "pt": "Ah, alguém que estuda as artes é coisa rara neste mundo. Talvez ainda haja esperança para você. Cada canção é longa. Qual gostaria de ouvir?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "In the Wake of the Shadow.",
+   "pt": "No Rastro da Sombra."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "The Ballad of Aires.",
+   "pt": "A Balada de Aires."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "In Remembrance of Artemis.",
+   "pt": "Em Memória de Artemis."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The Rising of Dawn's Chariot.",
+   "pt": "A Ascensão da Carruagem da Aurora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "An astonishing piece of work. I shall grant you an audience.",
+   "pt": "Uma obra espantosa. Vou conceder uma audiência a você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I must rest. This teaching drains much from me. Good luck to you.",
+   "pt": "Preciso descansar. Ensinar me esgota muito. Boa sorte."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "An astonishing piece of work. I shall grant you an audience.",
+   "pt": "Uma obra espantosa. Vou conceder uma audiência a você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I must rest. This teaching drains much from me. Good luck to you.",
+   "pt": "Preciso descansar. Ensinar me esgota muito. Boa sorte."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "An astonishing piece of work. I shall grant you an audience.",
+   "pt": "Uma obra espantosa. Vou conceder uma audiência a você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I must rest. This teaching drains much from me. Good luck to you.",
+   "pt": "Preciso descansar. Ensinar me esgota muito. Boa sorte."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "An astonishing piece of work. I shall grant you an audience.",
+   "pt": "Uma obra espantosa. Vou conceder uma audiência a você."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I must rest. This teaching drains much from me. Good luck to you.",
+   "pt": "Preciso descansar. Ensinar me esgota muito. Boa sorte."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I fear I have spent myself far too much. I am sorry.",
+   "pt": "Receio ter me desgastado demais. Sinto muito."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Peace and Beauty are all I can teach. I am sorry that those are not\r\n appealing to you. Good day.",
+   "pt": "Paz e Beleza são tudo o que posso ensinar. Sinto muito que isso não lhe agrade. Bom dia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I can teach you the ways of the old bards and minstrels.",
+   "pt": "Posso ensinar os caminhos dos antigos bardos e menestréis."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I would be honored to hear a song.",
+   "pt": "Seria uma honra ouvir uma canção."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Perhaps another time. Thank you.",
+   "pt": "Talvez outra hora. Agradeço."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I was hoping to learn something that may help me more.",
+   "pt": "Eu esperava aprender algo que pudesse me ajudar mais."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You have no need of my talents. You have taught peaceful people the\r\n ways of war. I mourn for them now.",
+   "pt": "Você não precisa dos meus talentos. Você ensinou a gente pacífica os caminhos da guerra. Agora eu lamento por ela."
+  }
+ ]
+}

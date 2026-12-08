@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GLO3WEP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks to be the door leading to a weapons locker.",
+   "pt": "Esta parece ser a porta que leva a um armário de armas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You pick the lock on the door.",
+   "pt": "Você arromba a fechadura da porta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You failed to pick the lock on the door.",
+   "pt": "Você não conseguiu arrombar a fechadura da porta."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This item is useless on the door.",
+   "pt": "Este item é inútil na porta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You pick the lock on the door.",
+   "pt": "Você arromba a fechadura da porta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You failed to pick the lock on the door.",
+   "pt": "Você não conseguiu arrombar a fechadura da porta."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This skill is useless on the door.",
+   "pt": "Esta perícia é inútil na porta."
+  }
+ ]
+}

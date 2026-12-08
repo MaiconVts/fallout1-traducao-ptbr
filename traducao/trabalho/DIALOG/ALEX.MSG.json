@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/ALEX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see: Alex, the night watch Regulator.",
+   "pt": "Você vê Alex, o Regulator da guarda noturna."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Come on in, ",
+   "pt": "Pode entrar, "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Sorry, I can't let you in. Come back in the morning.",
+   "pt": "Desculpe, não posso deixar você entrar. Volte de manhã."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Halt! Who goes there?",
+   "pt": "Alto! Quem vem lá?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm just a traveler. I'd like to come inside.",
+   "pt": "Sou só alguém de passagem. Gostaria de entrar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Um, sorry. I'll leave.",
+   "pt": "Hã, desculpe. Já estou indo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No strangers are allowed within the walls of Adytum, by order of the mayor.",
+   "pt": "Forasteiros não são permitidos dentro dos muros de Adytum, por ordem do prefeito."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I just need a place to sleep for the night.",
+   "pt": "Só preciso de um lugar para dormir esta noite."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm sorry, but I can't let you in. Turn around and leave or I'll have to\r\n shoot.",
+   "pt": "Sinto muito, mas não posso deixar você entrar. Dê meia-volta e vá embora, ou serei obrigado a atirar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Look, it is my duty and my honor to serve as the night watch for Adytum,\r\n so it is my business. You turn around and leave, or I'll have to get serious.",
+   "pt": "Olhe, é o meu dever e a minha honra servir como guarda noturno de Adytum, então é da minha conta, sim. Dê meia-volta e vá embora, ou vou ter que ficar sério."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Get out of my face, John Law.",
+   "pt": "Sai da minha frente, seu xerife."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Try coming back in the morning.",
+   "pt": "Tente voltar de manhã."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, that's it. Now the gloves are off!",
+   "pt": "Ah, chega. Agora acabou a brincadeira!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nghgh.",
+   "pt": "Nghgh."
+  }
+ ]
+}

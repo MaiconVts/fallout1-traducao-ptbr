@@ -1,0 +1,474 @@
+{
+ "arquivo": "DIALOG/SHERRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sherry.",
+   "pt": "Você vê a Sherry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a gang member.",
+   "pt": "Você vê um integrante de gangue."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you and what are you doing here?",
+   "pt": "Quem é você e o que está fazendo aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ". I'm new to this town.",
+   "pt": ". Acabei de chegar nesta cidade."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "None of your business, wench!",
+   "pt": "Não é da sua conta, megera!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Puwah?",
+   "pt": "Puá?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Apparently so, since everyone knows that this is the territory\r\n of the Skulz. You'd better beat it before someone decides to hurt you.",
+   "pt": "Pelo visto, sim, já que todo mundo sabe que este é o território dos Skulz. É melhor vazar antes que alguém resolva te machucar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Bring it on!",
+   "pt": "Pode vir!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sorry, I thought this was the bathroom. Bye.",
+   "pt": "Desculpe, achei que era o banheiro. Tchau."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "The Skulz? Who're they?",
+   "pt": "Os Skulz? Quem são?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yeah, I knew that. I'm just hangin' out.",
+   "pt": "É, eu sabia. Só estou de bobeira."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Take off, you hoser, before one of us decides to tear you up.",
+   "pt": "Some daqui, babaca, antes que um de nós resolva te arrebentar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sheesh, sorry.",
+   "pt": "Nossa, foi mal."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeah? Bring it on!",
+   "pt": "É? Pode vir!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You sorry thing. You should run along. It's not safe here,\r\n especially for someone like you who wouldn't understand.",
+   "pt": "Que coisa lamentável. Você devia ir andando. Não é seguro aqui, principalmente para alguém como você, que não entenderia."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That's us! We're the meanest gang in town. Actually, we're the only gang.\r\n But nobody messes with us.",
+   "pt": "Isso mesmo! Somos a gangue mais pesada da cidade. Na verdade, somos a única gangue. Mas ninguém mexe com a gente."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "So you pretty much have the run of the town, eh?",
+   "pt": "Então vocês mandam na cidade, é?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "How nice. See ya.",
+   "pt": "Que legal. Até mais."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh. Well, you'd better not. I mean, you're not one of the Skulz,\r\n and this is our place. So, you should get lost, before Victor gets itchy.",
+   "pt": "Ah. Bom, é melhor não. Quer dizer, você não é dos Skulz, e este lugar é nosso. Então some daqui antes que o Victor fique impaciente."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Actually, I think I'll stay.",
+   "pt": "Na verdade, acho que vou ficar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Who's Victor?",
+   "pt": "Quem é o Victor?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Fine, I'm out of here.",
+   "pt": "Beleza, estou indo embora."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Fine. It's your funeral.",
+   "pt": "Beleza. O funeral é seu."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Victor's right over there. He's the meanest of us all. He likes torturing\r\n iguanas that he catches. I don't really like him, to tell the truth, but he's one\r\n of us.",
+   "pt": "O Victor está bem ali. É o mais pesado de todos nós. Ele gosta de torturar as iguanas que pega. Eu não gosto muito dele, para falar a verdade, mas ele é dos nossos."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, there's Victor, and Shark, who hangs out at the Skum Pitt. Vinnie, too,\r\n and a couple other guys who stop by from time to time.",
+   "pt": "Bom, tem o Victor, e o Shark, que fica no Skum Pitt. O Vinnie também, e uns outros caras que aparecem de vez em quando."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Where's the Skum Pitt?",
+   "pt": "Onde fica o Skum Pitt?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Oh, the Skum Pitt is a sleazy bar north of here, near Gizmo's casino.",
+   "pt": "Ah, o Skum Pitt é um bar sórdido ao norte daqui, perto do cassino do Gizmo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You bet! Nobody messes with us! Well, except for Killian, but he's cool\r\n and all. He's like the sheriff man. We do whatever we want.",
+   "pt": "Pode apostar! Ninguém mexe com a gente! Bom, tirando o Killian, mas ele é gente boa e tal. É tipo o xerife. Nós fazemos o que a gente quer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "We just hang out, and sometimes we play games at Gizmo's or have some\r\n fun over at the Skum Pitt. Sometimes we do odd jobs for Gizmo or for some\r\n traveler. Victor likes stalking people, too. Come to think of it, you might\r\n want to stay away from him.",
+   "pt": "A gente só fica de bobeira, e às vezes joga no Gizmo's ou se diverte no Skum Pitt. Às vezes fazemos uns bicos para o Gizmo ou para algum viajante. O Victor também gosta de perseguir gente. Pensando bem, é melhor você ficar longe dele."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You work for Gizmo? What can you tell me about him?",
+   "pt": "Você trabalha para o Gizmo? O que pode me contar sobre ele?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "So what is it that you guys do?",
+   "pt": "E o que vocês fazem?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Who all is in the gang?",
+   "pt": "Quem faz parte da gangue?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Why do you hang out with these guys?",
+   "pt": "Por que você anda com esses caras?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "We're like a family! We take care of each other. Well, except for Shark,\r\n who's always breaking things. And Victor, who looks at people funny. But\r\n Vinnie is cool. And we do stuff together. You know, we're like friends and stuff.",
+   "pt": "Somos tipo uma família! A gente cuida um do outro. Bom, menos o Shark, que está sempre quebrando as coisas. E o Victor, que olha torto para as pessoas. Mas o Vinnie é legal. E a gente faz coisas juntos. Sabe, somos tipo amigos e tal."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh, it's you again! You know, it's probably not healthy to hang out here\r\n if you're not one of the Skulz. And you're not.",
+   "pt": "Ah, é você de novo! Sabe, provavelmente não é saudável ficar por aqui se você não é dos Skulz. E você não é."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Yeah, well, your Skulz probably couldn't knock over a sleeping Brahmin,\r\n much less take on me.",
+   "pt": "Pois é, mas seus Skulz provavelmente não derrubariam nem um Brahmin dormindo, que dirá me enfrentar."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What have you been up to lately?",
+   "pt": "O que você tem aprontado ultimamente?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Really? We'll see about that! Victor!",
+   "pt": "Sério? Vamos ver! Victor!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Not too much, actually. There's not much to do. I mean, Shark has been\r\n causing some fights at the Skum Pitt, as usual, but what else is there to\r\n do around here?",
+   "pt": "Não muita coisa, na verdade. Não tem muito o que fazer. Quer dizer, o Shark tem causado umas brigas no Skum Pitt, como sempre, mas o que mais tem para fazer por aqui?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Uh, not much, I guess.",
+   "pt": "Hã, não muita coisa, acho."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You could always try doing something else. You must have some talents\r\n or hobbies.",
+   "pt": "Você podia tentar fazer outra coisa. Deve ter algum talento ou hobby."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Well, I do sort of like to draw. And Vinnie says I'm a pretty good cook.\r\n But I mean, hey, we have fun and stuff, you know?",
+   "pt": "Bom, eu meio que gosto de desenhar. E o Vinnie diz que eu sou uma ótima cozinheira. Mas, sabe, a gente se diverte e tal, né?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I guess that's understandable.",
+   "pt": "Acho que dá para entender."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "But what will you do when you get older? Where will your life go?\r\n How will you make money?",
+   "pt": "Mas o que você vai fazer quando ficar mais velha? Para onde vai a sua vida? Como vai ganhar dinheiro?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Um, well, I never gave it much thought. I mean, Vinnie and Victor make\r\n some money and Shark occasionally does some bodyguarding for visitors here.\r\n I don't know.",
+   "pt": "Hum, bom, nunca pensei muito nisso. Quer dizer, o Vinnie e o Victor ganham algum dinheiro e o Shark às vezes faz uns bicos de segurança para os visitantes. Não sei."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You should probably get out while you still can.",
+   "pt": "Você provavelmente devia sair enquanto ainda pode."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hey, lay off! You sound like Vinnie's parents used to. We all support\r\n each other, okay? So back off.",
+   "pt": "Ei, pega leve! Você parece os pais do Vinnie. Um apoia o outro, tá? Então para com isso."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I guess. I never thought about it much.",
+   "pt": "Acho que sim. Nunca pensei muito nisso."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hi! How are you doing? It's been a while.",
+   "pt": "Oi! Como vai? Faz tempo."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I'm all right, thanks.",
+   "pt": "Estou bem, valeu."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I've been better.",
+   "pt": "Já estive melhor."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Okay. How about you?",
+   "pt": "Tudo bem. E você?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'm sorry to hear that! Perhaps you should get a room and sleep it off.\r\n Talk to Marcelles. Oh, and here, I can fix you something to eat, if you like.",
+   "pt": "Que pena ouvir isso! Talvez você devesse pegar um quarto e dormir para passar. Fale com a Marcelle. Ah, e olha, posso preparar algo para você comer, se quiser."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "That would be swell, thanks.",
+   "pt": "Seria ótimo, valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "No thanks, but I'll see you around.",
+   "pt": "Não, valeu, mas a gente se vê por aí."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Oh, I'm doing much better, thanks! I do some cooking now at the Skum Pitt\r\n and the Crash House. It gets kind of tiresome on some nights, but I do like to\r\n cook, and I get to meet all sorts of interesting people. And I get paid, too.\r\n Thanks for your help.",
+   "pt": "Ah, estou bem melhor, obrigada! Agora eu cozinho no Skum Pitt e no Crash House. Em algumas noites é meio cansativo, mas eu gosto de cozinhar e conheço todo tipo de gente interessante. E ainda recebo. Obrigada pela ajuda."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "There you go. Enjoy. And I'll see you around!",
+   "pt": "Aqui está. Aproveite. E a gente se vê por aí!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "He's this huge fat guy who runs the Casino. He wants to run Junktown,\r\n but Killian keeps him in line. He pays pretty well, though. Occasionally he\r\n hires Vinnie or Victor to deal with people for him, if they've been a\r\n problem, like one stranger who showed up here a few weeks ago.",
+   "pt": "É um gordão enorme que toca o Casino. Ele quer mandar em Junktown, mas o Killian o mantém na linha. Mas ele paga bem. De vez em quando contrata o Vinnie ou o Victor para resolver os problemas dele, tipo um estranho que apareceu aqui há umas semanas."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "You want me to turn in my friends?!?",
+   "pt": "Quer que eu entregue meus amigos?!?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yes, I need your information.",
+   "pt": "Sim, preciso da sua informação."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sorry. Forget I asked.",
+   "pt": "Desculpe. Esqueça que eu perguntei."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "They have been hurting people, and they will go on hurting people unless\r\n they're stopped. You changed your life for the better. Now you have a chance\r\n to help improve the lives of others, too.",
+   "pt": "Eles têm machucado gente, e vão continuar machucando se ninguém os parar. Você mudou de vida para melhor. Agora tem a chance de ajudar a melhorar a vida de outras pessoas também."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hmm. Well, I mean, they are my friends. But I guess that they shouldn't\r\n be allowed to hurt people the way they do. And I guess I trust you since you\r\n helped me. All right.",
+   "pt": "Hmm. Bom, quer dizer, eles são meus amigos. Mas acho que não deveriam poder machucar as pessoas do jeito que fazem. E acho que confio em você, já que me ajudou. Tudo bem."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No, I can't do that! Those are my friends! I may not be a Skul anymore,\r\n but I'm not going to turn my back on my old friends.",
+   "pt": "Não, não posso fazer isso! Eles são meus amigos! Posso não ser mais uma Skul, mas não vou virar as costas para meus velhos amigos."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I need your help. I need your testimony to put away the Skulz for good.",
+   "pt": "Preciso da sua ajuda. Preciso do seu testemunho para prender os Skulz de vez."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/FOOTPRNT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There seems to be a large amount of foot traffic in the area,\r\n possibly leading to the manhole cover.",
+   "pt": "Parece haver muito trânsito de pessoas por aqui,\n talvez levando à tampa do bueiro."
+  }
+ ]
+}

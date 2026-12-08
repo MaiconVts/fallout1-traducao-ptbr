@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/DEMOPEAS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a peasant.",
+   "pt": "Você vê um camponês."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Oh, yeah, big man running from a scary dog. Phil,\r\n you sure showed it. Yep, you sure did.",
+   "pt": "Ah, claro, o grandão fugindo de um cachorro assustador. Phil,\r\n você mostrou pra ele. É, mostrou mesmo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What are you doing, Phil? You're checking the tread on those\r\n sneakers, aren't you?",
+   "pt": "O que você está fazendo, Phil? Está conferindo o solado desses\r\n tênis, não está?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Man, that dog looks hungry. It sure wants to eat you alive,\r\n Phil.",
+   "pt": "Nossa, aquele cachorro parece faminto. Com certeza quer te comer vivo,\r\n Phil."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That might be a little overkill for a poor\r\n defenseless animal, don'cha think?",
+   "pt": "Isso pode ser exagero para um pobre animal\r\n indefeso, não acha?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That sure is a nice pooch you have there.",
+   "pt": "Que cachorrão simpático você tem aí."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm sure Phil would appreciate it if you were\r\n to get rid of his dog.",
+   "pt": "Tenho certeza de que o Phil ficaria agradecido se você\r\n se livrasse do cachorro dele."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Thanks for dealing with that dog.",
+   "pt": "Valeu por resolver o problema do cachorro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You get 50 experience points.",
+   "pt": "Você ganha 50 pontos de experiência."
+  }
+ ]
+}

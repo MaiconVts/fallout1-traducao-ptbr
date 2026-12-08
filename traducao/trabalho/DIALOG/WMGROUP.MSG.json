@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/WMGROUP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Water Caravan employee.",
+   "pt": "Você vê um funcionário da Water Caravan."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Talk to Martha if you want a job.",
+   "pt": "Fale com a Martha se quiser um emprego."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "These caravan trips are getting too dangerous.",
+   "pt": "Essas viagens de caravana estão ficando perigosas demais."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hey, you got any smokes?",
+   "pt": "Ei, tem cigarro aí?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I need a bath.",
+   "pt": "Preciso de um banho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Please leave.",
+   "pt": "Por favor, vá embora."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You'd better be careful.  We don't pay those guards for their looks.",
+   "pt": "É bom tomar cuidado.  Não pagamos esses guardas pela aparência."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Go somewhere else if you want a job.",
+   "pt": "Vá para outro lugar se quiser emprego."
+  }
+ ]
+}

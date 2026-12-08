@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/HUBCARVN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a teamster.",
+   "pt": "Você vê um motorista de caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Today's going to be a long day!",
+   "pt": "Hoje vai ser um dia longo!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I really don't want to work today.",
+   "pt": "Eu realmente não quero trabalhar hoje."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hope we don't get raided . . . or worse.",
+   "pt": "Espero que a gente não seja atacado... ou coisa pior."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, we don't need any more guards . . . I think.",
+   "pt": "Desculpe, não precisamos de mais guardas... acho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Sorry, we're full.",
+   "pt": "Desculpe, estamos cheios."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You should check at the Merchant Market if you want a job.",
+   "pt": "Você devia procurar no Merchant Market se quiser um trabalho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I hope we sell everything.",
+   "pt": "Espero que a gente venda tudo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I can't wait until we finish.",
+   "pt": "Mal posso esperar para a gente terminar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm ready to kick some butt.",
+   "pt": "Estou pronto para chutar umas bundas."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "We're out of here!",
+   "pt": "Estamos indo embora!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It sure was hot today.",
+   "pt": "Como fez calor hoje."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Boy am I thirst.",
+   "pt": "Nossa, que sede."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What day is it?",
+   "pt": "Que dia é hoje?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm off to the Falcon as soon as I'm done!",
+   "pt": "Assim que eu terminar, vou direto para o Falcon!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sorry, we're just getting back from a route.",
+   "pt": "Desculpe, acabamos de voltar de uma rota."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You should check at the Merchant Market if you want a job.",
+   "pt": "Você devia procurar no Merchant Market se quiser um trabalho."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Today's pay day!",
+   "pt": "Hoje é dia de pagamento!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I heading strait for Bob's!",
+   "pt": "Vou direto para o Bob's!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I've got to pay back the loan today!",
+   "pt": "Tenho que pagar o empréstimo hoje!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm so tired.",
+   "pt": "Estou tão cansado."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "That was a long trip!",
+   "pt": "Que viagem longa!"
+  }
+ ]
+}

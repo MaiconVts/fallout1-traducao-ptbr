@@ -1,0 +1,747 @@
+{
+ "arquivo": "DIALOG/GLORDDOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The frame of this security door has remnants of red paint.",
+   "pt": "O batente desta porta de segurança tem restos de tinta vermelha."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You get a mild shock from the electric field on the door and take a point\r\n of damage.",
+   "pt": "Você leva um choque leve do campo elétrico da porta e sofre 1 ponto de dano."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You get a strong shock from the electric field on the door. You sustain ",
+   "pt": "Você leva um choque forte do campo elétrico da porta. Você sofre "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You force the door open.",
+   "pt": "Você força a porta e a abre."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Authorization granted. Now disarming electric field.",
+   "pt": "Autorização concedida. Desativando o campo elétrico."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You are not authorized to enter this room.",
+   "pt": "Você não tem autorização para entrar nesta sala."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "This item does not effect the security systems.",
+   "pt": "Este item não afeta os sistemas de segurança."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You pick the lock on the security door.",
+   "pt": "Você arromba a fechadura da porta de segurança."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "There seems to be some type of security measure on this door.",
+   "pt": "Parece haver algum tipo de medida de segurança nesta porta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You failed to pick the lock on the door.",
+   "pt": "Você não conseguiu arrombar a fechadura da porta."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This skill has no effect on the door.",
+   "pt": "Esta perícia não tem efeito sobre a porta."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You disarm the electric field on the door.",
+   "pt": "Você desativa o campo elétrico da porta."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You intesified the power of the electric field.",
+   "pt": "Você intensificou a potência do campo elétrico."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You fail to disarm the electric field.",
+   "pt": "Você não conseguiu desativar o campo elétrico."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You pick the lock on the door without setting off the security system.",
+   "pt": "Você arromba a fechadura da porta sem disparar o sistema de segurança."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You fail to pick the lock and take serious damage from the security system.",
+   "pt": "Você falha ao arrombar a fechadura e sofre dano grave do sistema de segurança."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You fail to pick the lock and take damage from the security system.",
+   "pt": "Você falha ao arrombar a fechadura e sofre dano do sistema de segurança."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You are shocked by the security system and lose concentration to pick the lock.",
+   "pt": "Você leva um choque do sistema de segurança e perde a concentração para arrombar a fechadura."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You take and intense shock from the security system and lose concentration to pick the lock.",
+   "pt": "Você leva um choque intenso do sistema de segurança e perde a concentração para arrombar a fechadura."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You utterly fail in trying to pick this lock and destroy your picks.",
+   "pt": "Você fracassa por completo ao tentar arrombar esta fechadura e destrói as suas gazuas."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You fail to pick this lock.",
+   "pt": "Você não conseguiu arrombar esta fechadura."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You see a sturdy, rusted door.",
+   "pt": "Você vê uma porta resistente e enferrujada."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You see an unlocked door with yellow paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de amarelo."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You see an unlocked door with yellow paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de amarelo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You see an unlocked door with a moving yellow field in front of it.",
+   "pt": "Você vê uma porta destrancada com um campo amarelo em movimento à frente."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You see an unlocked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta destrancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You see a door with yellow paint on it.",
+   "pt": "Você vê uma porta pintada de amarelo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You see a door with yellow paint on it.",
+   "pt": "Você vê uma porta pintada de amarelo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You see a door with a moving red field in front of it.",
+   "pt": "Você vê uma porta com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You see a door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You see a locked door with yellow paint on it.",
+   "pt": "Você vê uma porta trancada pintada de amarelo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You see a locked door with yellow paint on it.",
+   "pt": "Você vê uma porta trancada pintada de amarelo."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You see a locked door with a moving yellow field in front of it.",
+   "pt": "Você vê uma porta trancada com um campo amarelo em movimento à frente."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You see a locked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta trancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "The lock on this yellow door seems to need a special passkey.",
+   "pt": "A fechadura desta porta amarela parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The lock on this yellow door seems to need a special passkey.",
+   "pt": "A fechadura desta porta amarela parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a shimmering yellow field before the door.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo amarelo cintilante diante da porta."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "The lock on this door seems to need a special yellow passkey. Additionally, you notice a high voltage security system armed upon it.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso amarela especial. Além disso, você nota um sistema de segurança de alta tensão armado nela."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You see an unlocked door.",
+   "pt": "Você vê uma porta destrancada."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You see an unlocked door.",
+   "pt": "Você vê uma porta destrancada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You see an unlocked door with a moving field in front of it.",
+   "pt": "Você vê uma porta destrancada com um campo em movimento à frente."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You see an unlocked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta destrancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You see a door.",
+   "pt": "Você vê uma porta."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You see a door.",
+   "pt": "Você vê uma porta."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You see a door with a moving field in front of it.",
+   "pt": "Você vê uma porta com um campo em movimento à frente."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You see a door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You see a locked door.",
+   "pt": "Você vê uma porta trancada."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You see a locked door.",
+   "pt": "Você vê uma porta trancada."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You see a locked door with a moving field in front of it.",
+   "pt": "Você vê uma porta trancada com um campo em movimento à frente."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You see a locked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta trancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a shimmering field before the door.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo cintilante diante da porta."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a high voltage security system armed upon it.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um sistema de segurança de alta tensão armado nela."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You see an unlocked door with red paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de vermelho."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You see an unlocked door with red paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de vermelho."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You see an unlocked door with a moving red field in front of it.",
+   "pt": "Você vê uma porta destrancada com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You see an unlocked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta destrancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You see a door with a moving red field in front of it.",
+   "pt": "Você vê uma porta com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You see a door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You see a locked door with red paint on it.",
+   "pt": "Você vê uma porta trancada pintada de vermelho."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You see a locked door with red paint on it.",
+   "pt": "Você vê uma porta trancada pintada de vermelho."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You see a locked door with a moving red field in front of it.",
+   "pt": "Você vê uma porta trancada com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You see a locked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta trancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "The lock on this red door seems to need a special passkey.",
+   "pt": "A fechadura desta porta vermelha parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "The lock on this red door seems to need a special passkey.",
+   "pt": "A fechadura desta porta vermelha parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a shimmering red field before the door.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo vermelho cintilante diante da porta."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a high voltage security system armed upon it.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um sistema de segurança de alta tensão armado nela."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You see an unlocked door with red paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de vermelho."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You see an unlocked door with red paint on it.",
+   "pt": "Você vê uma porta destrancada pintada de vermelho."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You see an unlocked door with a moving red field in front of it.",
+   "pt": "Você vê uma porta destrancada com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You see an unlocked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta destrancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You see a door with a moving red field in front of it.",
+   "pt": "Você vê uma porta com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "You see a door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You see a locked door with red paint on it.",
+   "pt": "Você vê uma porta trancada pintada de vermelho."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You see a locked door with red paint on it.",
+   "pt": "Você vê uma porta trancada pintada de vermelho."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "You see a locked door with a moving red field in front of it.",
+   "pt": "Você vê uma porta trancada com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You see a locked door with a high voltage security system armed upon it.",
+   "pt": "Você vê uma porta trancada com um sistema de segurança de alta tensão armado."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "The lock on this red door seems to need a special passkey.",
+   "pt": "A fechadura desta porta vermelha parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "The lock on this red door seems to need a special passkey.",
+   "pt": "A fechadura desta porta vermelha parece precisar de uma chave de acesso especial."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "The lock on this door seems to need a special passkey. Additionally, you notice a shimmering red field before the door.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo vermelho cintilante diante da porta."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "The lock on this door seems to need a special red passkey. Additionally, you notice a high voltage security system armed upon it.",
+   "pt": "A fechadura desta porta parece precisar de uma chave de acesso vermelha especial. Além disso, você nota um sistema de segurança de alta tensão armado nela."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You see a door with yellow paint on it.",
+   "pt": "Você vê uma porta pintada de amarelo."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You see a door with a moving yellow field in front of it.",
+   "pt": "Você vê uma porta com um campo amarelo em movimento à frente."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "You see a high voltage security system on this yellow door.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta amarela."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You see a high voltage security system on this yellow door. You wonder if there is a passkey to bypass it.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta amarela. Você se pergunta se existe uma chave de acesso para contorná-lo."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "You see a door.",
+   "pt": "Você vê uma porta."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "You see a door with a moving field in front of it.",
+   "pt": "Você vê uma porta com um campo em movimento à frente."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "You see a high voltage security system on this door.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "You see a high voltage security system on this door. You wonder if there is a passkey to bypass it.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta. Você se pergunta se existe uma chave de acesso para contorná-lo."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You see a door with a moving red field in front of it.",
+   "pt": "Você vê uma porta com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You see a high voltage security system on this red door.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta vermelha."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "You see a high voltage security system on this red door. You wonder if there is a passkey to bypass it.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta vermelha. Você se pergunta se existe uma chave de acesso para contorná-lo."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "You see a door with red paint on it.",
+   "pt": "Você vê uma porta pintada de vermelho."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "You see a door with a moving red field in front of it.",
+   "pt": "Você vê uma porta com um campo vermelho em movimento à frente."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "You see a high voltage security system on this red door.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta vermelha."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You see a high voltage security system on this red door. You wonder if there is a passkey to bypass it.",
+   "pt": "Você vê um sistema de segurança de alta tensão nesta porta vermelha. Você se pergunta se existe uma chave de acesso para contorná-lo."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "You notice there is a trap on this door.",
+   "pt": "Você nota que há uma armadilha nesta porta."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "The elevator is inoperable. It seems to need power.",
+   "pt": "O elevador não funciona. Parece precisar de energia."
+  }
+ ]
+}

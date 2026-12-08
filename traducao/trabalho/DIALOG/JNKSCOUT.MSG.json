@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/JNKSCOUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a traveller.",
+   "pt": "Você vê um viajante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What do you want, stranger?",
+   "pt": "O que você quer, estranho?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What are you doing out here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Where's the nearest town?",
+   "pt": "Onde fica a cidade mais próxima?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uhh . . .",
+   "pt": "Uhh..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm a scout.",
+   "pt": "Sou um batedor."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm on the watch for raiders and monsters.",
+   "pt": "Fico de olho em invasores e monstros."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "That would be Junktown. It's not far from here.",
+   "pt": "Seria Junktown. Não fica longe daqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You see a guard from Junktown.",
+   "pt": "Você vê um guarda de Junktown."
+  }
+ ]
+}

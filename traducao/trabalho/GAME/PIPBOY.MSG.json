@@ -1,0 +1,7397 @@
+{
+ "arquivo": "GAME/PIPBOY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Happy New Year's Day!",
+   "pt": "Feliz Ano Novo!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Happy Valentine's Day!",
+   "pt": "Feliz Dia de São Valentim!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Happy All Fool's Day!",
+   "pt": "Feliz Dia da Mentira!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Happy Ship Day!",
+   "pt": "Feliz Lançamento!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Happy Independence Day!",
+   "pt": "Feliz Dia da Independência!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Happy Halloween!",
+   "pt": "Feliz Halloween!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Happy Thanksgiving Day!",
+   "pt": "Feliz Dia de Ação de Graças!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Merry Christmas!",
+   "pt": "Feliz Natal!"
+  },
+  {
+   "i": 8,
+   "n": 200,
+   "som": "",
+   "en": "MORE",
+   "pt": "MAIS"
+  },
+  {
+   "i": 9,
+   "n": 201,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 10,
+   "n": 202,
+   "som": "",
+   "en": "STATUS",
+   "pt": "STATUS"
+  },
+  {
+   "i": 11,
+   "n": 203,
+   "som": "",
+   "en": "No current tasks.",
+   "pt": "Nenhuma tarefa atual."
+  },
+  {
+   "i": 12,
+   "n": 204,
+   "som": "",
+   "en": "CLUES",
+   "pt": "PISTAS"
+  },
+  {
+   "i": 13,
+   "n": 205,
+   "som": "",
+   "en": "AUTOMAPS",
+   "pt": "AUTOMAPAS"
+  },
+  {
+   "i": 14,
+   "n": 206,
+   "som": "",
+   "en": "VIDEO ARCHIVES",
+   "pt": "ARQUIVOS DE VÍDEO"
+  },
+  {
+   "i": 15,
+   "n": 207,
+   "som": "",
+   "en": "DATA",
+   "pt": "DADOS"
+  },
+  {
+   "i": 16,
+   "n": 208,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 17,
+   "n": 209,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 210,
+   "som": "",
+   "en": "Status",
+   "pt": "Status"
+  },
+  {
+   "i": 19,
+   "n": 211,
+   "som": "",
+   "en": "DATA",
+   "pt": "DADOS"
+  },
+  {
+   "i": 20,
+   "n": 212,
+   "som": "",
+   "en": "of",
+   "pt": "de"
+  },
+  {
+   "i": 21,
+   "n": 213,
+   "som": "",
+   "en": "Page",
+   "pt": "Página"
+  },
+  {
+   "i": 22,
+   "n": 214,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 23,
+   "n": 215,
+   "som": "",
+   "en": "You can not rest at this location!",
+   "pt": "Você não pode descansar aqui!"
+  },
+  {
+   "i": 24,
+   "n": 300,
+   "som": "",
+   "en": "ALARM CLOCK",
+   "pt": "DESPERTADOR"
+  },
+  {
+   "i": 25,
+   "n": 301,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 26,
+   "n": 302,
+   "som": "",
+   "en": "Rest for ten minutes",
+   "pt": "Descansar por dez minutos"
+  },
+  {
+   "i": 27,
+   "n": 303,
+   "som": "",
+   "en": "Rest for thirty minutes",
+   "pt": "Descansar por trinta minutos"
+  },
+  {
+   "i": 28,
+   "n": 304,
+   "som": "",
+   "en": "Rest for an hour",
+   "pt": "Descansar por uma hora"
+  },
+  {
+   "i": 29,
+   "n": 305,
+   "som": "",
+   "en": "Rest for two hours",
+   "pt": "Descansar por duas horas"
+  },
+  {
+   "i": 30,
+   "n": 306,
+   "som": "",
+   "en": "Rest for three hours",
+   "pt": "Descansar por três horas"
+  },
+  {
+   "i": 31,
+   "n": 307,
+   "som": "",
+   "en": "Rest for four hours",
+   "pt": "Descansar por quatro horas"
+  },
+  {
+   "i": 32,
+   "n": 308,
+   "som": "",
+   "en": "Rest for five hours",
+   "pt": "Descansar por cinco horas"
+  },
+  {
+   "i": 33,
+   "n": 309,
+   "som": "",
+   "en": "Rest for six hours",
+   "pt": "Descansar por seis horas"
+  },
+  {
+   "i": 34,
+   "n": 310,
+   "som": "",
+   "en": "Rest until morning (0600)",
+   "pt": "Descansar até de manhã (0600)"
+  },
+  {
+   "i": 35,
+   "n": 311,
+   "som": "",
+   "en": "Rest until noon (1200)",
+   "pt": "Descansar até o meio-dia (1200)"
+  },
+  {
+   "i": 36,
+   "n": 312,
+   "som": "",
+   "en": "Rest until evening (1800)",
+   "pt": "Descansar até o anoitecer (1800)"
+  },
+  {
+   "i": 37,
+   "n": 313,
+   "som": "",
+   "en": "Rest until midnight (0000)",
+   "pt": "Descansar até a meia-noite (0000)"
+  },
+  {
+   "i": 38,
+   "n": 314,
+   "som": "",
+   "en": "Rest until healed",
+   "pt": "Descansar até se curar"
+  },
+  {
+   "i": 39,
+   "n": 400,
+   "som": "",
+   "en": "FEV Experiment Tape",
+   "pt": "Fita do Experimento FEV"
+  },
+  {
+   "i": 40,
+   "n": 401,
+   "som": "",
+   "en": "Security Tape",
+   "pt": "Fita de Segurança"
+  },
+  {
+   "i": 41,
+   "n": 402,
+   "som": "",
+   "en": "Ancient Brotherhood Tape",
+   "pt": "Fita Antiga da Irmandade"
+  },
+  {
+   "i": 42,
+   "n": 403,
+   "som": "",
+   "en": "Alpha Experiment Tape",
+   "pt": "Fita do Experimento Alpha"
+  },
+  {
+   "i": 43,
+   "n": 404,
+   "som": "",
+   "en": "Delta Experiment Tape",
+   "pt": "Fita do Experimento Delta"
+  },
+  {
+   "i": 44,
+   "n": 405,
+   "som": "",
+   "en": "Vree's Experiment Tape",
+   "pt": "Fita do Experimento de Vree"
+  },
+  {
+   "i": 45,
+   "n": 406,
+   "som": "",
+   "en": "Brotherhood Code",
+   "pt": "Código da Irmandade"
+  },
+  {
+   "i": 46,
+   "n": 407,
+   "som": "",
+   "en": "Mutant Transmissions",
+   "pt": "Transmissões dos Mutantes"
+  },
+  {
+   "i": 47,
+   "n": 408,
+   "som": "",
+   "en": "Brotherhood Tape",
+   "pt": "Fita da Irmandade"
+  },
+  {
+   "i": 48,
+   "n": 409,
+   "som": "",
+   "en": "Sophia Tape",
+   "pt": "Fita da Sophia"
+  },
+  {
+   "i": 49,
+   "n": 410,
+   "som": "",
+   "en": "Maxson Log",
+   "pt": "Registro Maxson"
+  },
+  {
+   "i": 50,
+   "n": 411,
+   "som": "",
+   "en": "Richard Grey Audio Diary",
+   "pt": "Diário em Áudio de Richard Grey"
+  },
+  {
+   "i": 51,
+   "n": 412,
+   "som": "",
+   "en": "Captain Maxson's Diary",
+   "pt": "Diário do Capitão Maxson"
+  },
+  {
+   "i": 52,
+   "n": 413,
+   "som": "",
+   "en": "FEV Research",
+   "pt": "Pesquisa do FEV"
+  },
+  {
+   "i": 53,
+   "n": 414,
+   "som": "",
+   "en": "Power Armor Specs",
+   "pt": "Espec. Armadura Potente"
+  },
+  {
+   "i": 54,
+   "n": 415,
+   "som": "",
+   "en": "West Tech Records",
+   "pt": "Registros da West Tek"
+  },
+  {
+   "i": 55,
+   "n": 416,
+   "som": "",
+   "en": "Vault Locations v34.129",
+   "pt": "Locais dos Refúgios v34.129"
+  },
+  {
+   "i": 56,
+   "n": 417,
+   "som": "",
+   "en": "Regulator Transmission",
+   "pt": "Transmissão dos Regulators"
+  },
+  {
+   "i": 57,
+   "n": 500,
+   "som": "",
+   "en": "InterPlay Logo",
+   "pt": "Logo da InterPlay"
+  },
+  {
+   "i": 58,
+   "n": 501,
+   "som": "",
+   "en": "MacPlay Logo",
+   "pt": "Logo da MacPlay"
+  },
+  {
+   "i": 59,
+   "n": 502,
+   "som": "",
+   "en": "Intro",
+   "pt": "Introdução"
+  },
+  {
+   "i": 60,
+   "n": 503,
+   "som": "",
+   "en": "Vat Destruction",
+   "pt": "Fim dos Tanques"
+  },
+  {
+   "i": 61,
+   "n": 504,
+   "som": "",
+   "en": "Cathedral Destruction",
+   "pt": "Destruição da Catedral"
+  },
+  {
+   "i": 62,
+   "n": 505,
+   "som": "",
+   "en": "Overseer Briefing",
+   "pt": "Resumo do Supervisor"
+  },
+  {
+   "i": 63,
+   "n": 506,
+   "som": "",
+   "en": "Vault 13 Water Deprivation",
+   "pt": "Falta de Água no Refúgio 13"
+  },
+  {
+   "i": 64,
+   "n": 507,
+   "som": "",
+   "en": "Vault 13 Invasion",
+   "pt": "Invasão do Refúgio 13"
+  },
+  {
+   "i": 65,
+   "n": 508,
+   "som": "",
+   "en": "Leaving Vault",
+   "pt": "Saindo do Refúgio"
+  },
+  {
+   "i": 66,
+   "n": 509,
+   "som": "",
+   "en": "Leaving Vault",
+   "pt": "Saindo do Refúgio"
+  },
+  {
+   "i": 67,
+   "n": 510,
+   "som": "",
+   "en": "Dipped in the Vats",
+   "pt": "Mergulhado nos Tanques"
+  },
+  {
+   "i": 68,
+   "n": 511,
+   "som": "",
+   "en": "Vault 13 Water",
+   "pt": "Água do Refúgio 13"
+  },
+  {
+   "i": 69,
+   "n": 512,
+   "som": "",
+   "en": "Vault 13 Water Running Low",
+   "pt": "Água do Refúgio 13 Acabando"
+  },
+  {
+   "i": 70,
+   "n": 513,
+   "som": "",
+   "en": "Rae Kills the Master",
+   "pt": "Rae Mata o Mestre"
+  },
+  {
+   "i": 71,
+   "n": 600,
+   "som": "",
+   "en": "Status",
+   "pt": "Status"
+  },
+  {
+   "i": 72,
+   "n": 601,
+   "som": "",
+   "en": "Clues",
+   "pt": "Pistas"
+  },
+  {
+   "i": 73,
+   "n": 602,
+   "som": "",
+   "en": "Automaps",
+   "pt": "Automapas"
+  },
+  {
+   "i": 74,
+   "n": 603,
+   "som": "",
+   "en": "Archives",
+   "pt": "Arquivos"
+  },
+  {
+   "i": 75,
+   "n": 604,
+   "som": "",
+   "en": "Alarm Clock",
+   "pt": "Despertador"
+  },
+  {
+   "i": 76,
+   "n": 605,
+   "som": "",
+   "en": "Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo",
+   "pt": "Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo"
+  },
+  {
+   "i": 77,
+   "n": 606,
+   "som": "",
+   "en": "Welcome to the Rob Co Pipboy 2000.",
+   "pt": "Boas-vindas ao RobCo Pip-Boy 2000."
+  },
+  {
+   "i": 78,
+   "n": 607,
+   "som": "",
+   "en": "So long.",
+   "pt": "Até logo."
+  },
+  {
+   "i": 79,
+   "n": 608,
+   "som": "",
+   "en": "Wake up.",
+   "pt": "Acorde."
+  },
+  {
+   "i": 80,
+   "n": 700,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 81,
+   "n": 701,
+   "som": "",
+   "en": "Calm rebel faction.",
+   "pt": "Acalme a facção rebelde."
+  },
+  {
+   "i": 82,
+   "n": 702,
+   "som": "",
+   "en": "Destroy the Mutant leader.",
+   "pt": "Destrua o líder mutante."
+  },
+  {
+   "i": 83,
+   "n": 703,
+   "som": "",
+   "en": "Destroy the source of the Mutants.",
+   "pt": "Destrua a origem dos mutantes."
+  },
+  {
+   "i": 84,
+   "n": 704,
+   "som": "",
+   "en": "Find the Water Chip.",
+   "pt": "Encontre o chip de água."
+  },
+  {
+   "i": 85,
+   "n": 705,
+   "som": "",
+   "en": "Find the Water Thief.",
+   "pt": "Encontre o ladrão de água."
+  },
+  {
+   "i": 86,
+   "n": 710,
+   "som": "",
+   "en": "Buried Vault",
+   "pt": "Refúgio Enterrado"
+  },
+  {
+   "i": 87,
+   "n": 720,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 88,
+   "n": 721,
+   "som": "",
+   "en": "Cure Jarvis of Radscorpion Poison.",
+   "pt": "Cure Jarvis do veneno de Escorpião Radioativo."
+  },
+  {
+   "i": 89,
+   "n": 722,
+   "som": "",
+   "en": "Make Poison Antidote.",
+   "pt": "Prepare um antídoto contra o veneno."
+  },
+  {
+   "i": 90,
+   "n": 723,
+   "som": "",
+   "en": "Rescue Tandi from the Raiders.",
+   "pt": "Resgate Tandi dos Invasores."
+  },
+  {
+   "i": 91,
+   "n": 724,
+   "som": "",
+   "en": "Stop the Radscorpions.",
+   "pt": "Detenha os Escorpiões Radioativos."
+  },
+  {
+   "i": 92,
+   "n": 730,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 93,
+   "n": 731,
+   "som": "",
+   "en": "Help Saul.",
+   "pt": "Ajude Saul."
+  },
+  {
+   "i": 94,
+   "n": 732,
+   "som": "",
+   "en": "Kill Killian.",
+   "pt": "Mate Killian."
+  },
+  {
+   "i": 95,
+   "n": 733,
+   "som": "",
+   "en": "Rescue Sinthia.",
+   "pt": "Resgate Sinthia."
+  },
+  {
+   "i": 96,
+   "n": 734,
+   "som": "",
+   "en": "Save Trish.",
+   "pt": "Salve Trish."
+  },
+  {
+   "i": 97,
+   "n": 735,
+   "som": "",
+   "en": "Stop Gizmo.",
+   "pt": "Detenha Gizmo."
+  },
+  {
+   "i": 98,
+   "n": 736,
+   "som": "",
+   "en": "Bust the Skulz gang.",
+   "pt": "Desmantele a gangue Skulz."
+  },
+  {
+   "i": 99,
+   "n": 740,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 100,
+   "n": 750,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 101,
+   "n": 751,
+   "som": "",
+   "en": "Destroy the Super Mutants at the Watershed.",
+   "pt": "Destrua os Supermutantes no Galpão de Água."
+  },
+  {
+   "i": 102,
+   "n": 752,
+   "som": "",
+   "en": "Fix the Necropolis water pump.",
+   "pt": "Conserte a bomba de água de Necropolis."
+  },
+  {
+   "i": 103,
+   "n": 760,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 104,
+   "n": 761,
+   "som": "",
+   "en": "Destroy Deathclaw.",
+   "pt": "Destrua o Destroçador."
+  },
+  {
+   "i": 105,
+   "n": 762,
+   "som": "",
+   "en": "Dispose of Jain.",
+   "pt": "Livre-se de Jain."
+  },
+  {
+   "i": 106,
+   "n": 763,
+   "som": "",
+   "en": "Dispose of merchant.",
+   "pt": "Livre-se do comerciante."
+  },
+  {
+   "i": 107,
+   "n": 764,
+   "som": "",
+   "en": "Find the missing caravans.",
+   "pt": "Encontre as caravanas desaparecidas."
+  },
+  {
+   "i": 108,
+   "n": 765,
+   "som": "",
+   "en": "Steal necklace from the Merchants.",
+   "pt": "Roube o colar dos Comerciantes."
+  },
+  {
+   "i": 109,
+   "n": 770,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 110,
+   "n": 771,
+   "som": "",
+   "en": "Become an Initiate.",
+   "pt": "Torne-se Iniciante."
+  },
+  {
+   "i": 111,
+   "n": 772,
+   "som": "",
+   "en": "Rescue Initiate from the Hub.",
+   "pt": "Resgate o Iniciante no Hub."
+  },
+  {
+   "i": 112,
+   "n": 780,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 113,
+   "n": 790,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 114,
+   "n": 791,
+   "som": "",
+   "en": "Disarm Traps for the Facility.",
+   "pt": "Desarme as armadilhas da Instalação."
+  },
+  {
+   "i": 115,
+   "n": 792,
+   "som": "",
+   "en": "Turn on power for the Glow.",
+   "pt": "Ligue a energia do Glow."
+  },
+  {
+   "i": 116,
+   "n": 800,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 117,
+   "n": 801,
+   "som": "",
+   "en": "Become a Blade.",
+   "pt": "Torne-se um Blade."
+  },
+  {
+   "i": 118,
+   "n": 802,
+   "som": "",
+   "en": "Deliver Locket for Romero.",
+   "pt": "Entregue o medalhão a Romero."
+  },
+  {
+   "i": 119,
+   "n": 803,
+   "som": "",
+   "en": "Deliver package from the Gun Runners.",
+   "pt": "Entregue o pacote dos Gun Runners."
+  },
+  {
+   "i": 120,
+   "n": 804,
+   "som": "",
+   "en": "Find Children spy in the Followers.",
+   "pt": "Encontre o espião da Prole entre os Seguidores."
+  },
+  {
+   "i": 121,
+   "n": 805,
+   "som": "",
+   "en": "Fix hydroponic farms in Adytum.",
+   "pt": "Conserte as fazendas hidropônicas de Adytum."
+  },
+  {
+   "i": 122,
+   "n": 806,
+   "som": "",
+   "en": "Rescue Jason Zimmerman.",
+   "pt": "Resgate Jason Zimmerman."
+  },
+  {
+   "i": 123,
+   "n": 807,
+   "som": "",
+   "en": "Stop the Gangs from attacking Adytum.",
+   "pt": "Impeça as gangues de atacarem Adytum."
+  },
+  {
+   "i": 124,
+   "n": 810,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 125,
+   "n": 1000,
+   "som": "",
+   "en": "• Log Date March 21, 2075:",
+   "pt": "• Registro de 21 de março de 2075:"
+  },
+  {
+   "i": 126,
+   "n": 1001,
+   "som": "",
+   "en": "Major Barnett has ordered experiments with batch",
+   "pt": "O Major Barnett ordenou experimentos com o lote 10-011"
+  },
+  {
+   "i": 127,
+   "n": 1002,
+   "som": "",
+   "en": "10-011 of  panimmunity virion, which has been ",
+   "pt": "do vírion de panimunidade, que foi rebatizado de FEV,"
+  },
+  {
+   "i": 128,
+   "n": 1003,
+   "som": "",
+   "en": "renamed FEV, for Forced Evolutionary Virus. His",
+   "pt": "de Vírus de Evolução Forçada. A principal preocupação"
+  },
+  {
+   "i": 129,
+   "n": 1004,
+   "som": "",
+   "en": "main concern is with the side effects of the ",
+   "pt": "dele são os efeitos colaterais da estrutura de hélice"
+  },
+  {
+   "i": 130,
+   "n": 1005,
+   "som": "",
+   "en": "quad-helix structure rather than its main effect",
+   "pt": "quádrupla, mais do que seu efeito principal, a estabilidade"
+  },
+  {
+   "i": 131,
+   "n": 1006,
+   "som": "",
+   "en": "of replicative stability. He believes the new ",
+   "pt": "replicativa. Ele acredita que a nova estrutura é o"
+  },
+  {
+   "i": 132,
+   "n": 1007,
+   "som": "",
+   "en": "structure is the next logical step for mammalian",
+   "pt": "próximo passo lógico para os núcleos dos mamíferos. Os"
+  },
+  {
+   "i": 133,
+   "n": 1008,
+   "som": "",
+   "en": "nuclei. Experiments with single-celled organisms",
+   "pt": "experimentos com organismos unicelulares foram um grande"
+  },
+  {
+   "i": 134,
+   "n": 1009,
+   "som": "",
+   "en": "is a great success. While their basal metabolism",
+   "pt": "sucesso. Embora o metabolismo basal pareça inalterado, a"
+  },
+  {
+   "i": 135,
+   "n": 1010,
+   "som": "",
+   "en": "appears unchanged, their immunity to infection ",
+   "pt": "imunidade deles a infecções e à radiação está superando"
+  },
+  {
+   "i": 136,
+   "n": 1011,
+   "som": "",
+   "en": "and radiation is exceeding all earlier expectations.",
+   "pt": "todas as expectativas anteriores. Adendo: os cloroplastos"
+  },
+  {
+   "i": 137,
+   "n": 1012,
+   "som": "",
+   "en": "Addendum: choroplasts seem unaffected by the virion.",
+   "pt": "parecem não ser afetados pelo vírion. Novos experimentos"
+  },
+  {
+   "i": 138,
+   "n": 1013,
+   "som": "",
+   "en": "Further experiments on plant cells have been ",
+   "pt": "com células vegetais foram cancelados por ordem do Major"
+  },
+  {
+   "i": 139,
+   "n": 1014,
+   "som": "",
+   "en": "canceled by order of Major Barnett.",
+   "pt": "Barnett."
+  },
+  {
+   "i": 140,
+   "n": 1015,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 141,
+   "n": 1016,
+   "som": "",
+   "en": "• Log Date May 9, 2075",
+   "pt": "• Registro de 9 de maio de 2075"
+  },
+  {
+   "i": 142,
+   "n": 1017,
+   "som": "",
+   "en": "We infected several species of flatworm with FEV. ",
+   "pt": "Infectamos várias espécies de platelmintos com FEV."
+  },
+  {
+   "i": 143,
+   "n": 1018,
+   "som": "",
+   "en": "Within hours the worms had increased in size by ",
+   "pt": "Em poucas horas os vermes aumentaram de tamanho em"
+  },
+  {
+   "i": 144,
+   "n": 1019,
+   "som": "",
+   "en": "28%, and 39 separate viral contagions were resisted",
+   "pt": "28%, e a população resistiu a 39 contágios virais"
+  },
+  {
+   "i": 145,
+   "n": 1020,
+   "som": "",
+   "en": "by the population. Each sample was allowed to ",
+   "pt": "distintos. Cada amostra foi mantida por várias"
+  },
+  {
+   "i": 146,
+   "n": 1021,
+   "som": "",
+   "en": "continue for several generations, and the new DNA ",
+   "pt": "gerações, e a nova estrutura de DNA foi transmitida"
+  },
+  {
+   "i": 147,
+   "n": 1022,
+   "som": "",
+   "en": "structure was successfully passed on to worm's ",
+   "pt": "com sucesso à prole dos vermes, embora só tenha"
+  },
+  {
+   "i": 148,
+   "n": 1023,
+   "som": "",
+   "en": "progeny, although only asexual reproduction was ",
+   "pt": "sido observada reprodução assexuada nas amostras."
+  },
+  {
+   "i": 149,
+   "n": 1024,
+   "som": "",
+   "en": "noticed in the samples. Experiments with insects ",
+   "pt": "Os experimentos com insetos tiveram menos sucesso."
+  },
+  {
+   "i": 150,
+   "n": 1025,
+   "som": "",
+   "en": "have had less success. Major Barnett has postponed ",
+   "pt": "O Major Barnett adiou esses experimentos até segunda"
+  },
+  {
+   "i": 151,
+   "n": 1026,
+   "som": "",
+   "en": "these experiments until further notice.",
+   "pt": "ordem."
+  },
+  {
+   "i": 152,
+   "n": 1027,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 153,
+   "n": 1028,
+   "som": "",
+   "en": "• Log Date June 30, 2075",
+   "pt": "• Registro de 30 de junho de 2075"
+  },
+  {
+   "i": 154,
+   "n": 1029,
+   "som": "",
+   "en": "Several lab strains of white mice have been infected",
+   "pt": "Várias linhagens de laboratório de camundongos brancos"
+  },
+  {
+   "i": 155,
+   "n": 1030,
+   "som": "",
+   "en": "successfully with FEV. Again, an increase in size ",
+   "pt": "foram infectadas com FEV com sucesso. Novamente, o"
+  },
+  {
+   "i": 156,
+   "n": 1031,
+   "som": "",
+   "en": "was noted within hours, and after 9 days all mice ",
+   "pt": "aumento de tamanho foi notado em poucas horas e, depois"
+  },
+  {
+   "i": 157,
+   "n": 1032,
+   "som": "",
+   "en": "had stabilized at 31% larger than the control group. ",
+   "pt": "de 9 dias, todos os camundongos haviam se estabilizado"
+  },
+  {
+   "i": 158,
+   "n": 1033,
+   "som": "",
+   "en": "Dissection revealed the most increase in size in ",
+   "pt": "em 31% acima do grupo de controle. A dissecação revelou"
+  },
+  {
+   "i": 159,
+   "n": 1034,
+   "som": "",
+   "en": "striated muscle tissue and certain internal organs, ",
+   "pt": "o maior aumento no tecido muscular estriado e em certos"
+  },
+  {
+   "i": 160,
+   "n": 1035,
+   "som": "",
+   "en": "such as the liver, heart, and kidneys. In a ",
+   "pt": "órgãos internos, como fígado, coração e rins. Num achado"
+  },
+  {
+   "i": 161,
+   "n": 1036,
+   "som": "",
+   "en": "surprising finding, the infected mice were found to",
+   "pt": "surpreendente, os camundongos infectados percorreram"
+  },
+  {
+   "i": 162,
+   "n": 1037,
+   "som": "",
+   "en": "run mazes in less than half of the time of the ",
+   "pt": "labirintos em menos da metade do tempo do grupo de controle."
+  },
+  {
+   "i": 163,
+   "n": 1038,
+   "som": "",
+   "en": "control group. More testing will be needed to ",
+   "pt": "Mais testes serão necessários para confirmar que isso é"
+  },
+  {
+   "i": 164,
+   "n": 1039,
+   "som": "",
+   "en": "confirm this finding as significant.",
+   "pt": "significativo."
+  },
+  {
+   "i": 165,
+   "n": 1040,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 166,
+   "n": 1041,
+   "som": "",
+   "en": "• Log Date November 9, 2075",
+   "pt": "• Registro de 9 de novembro de 2075"
+  },
+  {
+   "i": 167,
+   "n": 1042,
+   "som": "",
+   "en": "We have infected 218 rabbits with FEV. Half of ",
+   "pt": "Infectamos 218 coelhos com FEV. Metade dos indivíduos"
+  },
+  {
+   "i": 168,
+   "n": 1043,
+   "som": "",
+   "en": "the subjects were implanted with electrodes to ",
+   "pt": "recebeu eletrodos implantados para monitorar a"
+  },
+  {
+   "i": 169,
+   "n": 1044,
+   "som": "",
+   "en": "monitor EEG activity before and after the ",
+   "pt": "atividade de EEG antes e depois da infecção. Notou-se"
+  },
+  {
+   "i": 170,
+   "n": 1045,
+   "som": "",
+   "en": "infection. Increased electrical activity in the ",
+   "pt": "aumento da atividade elétrica no cérebro, em média"
+  },
+  {
+   "i": 171,
+   "n": 1046,
+   "som": "",
+   "en": "brain was noted in 3.2 seconds (on average) after",
+   "pt": "3,2 segundos após a injeção. Mais uma vez, o aumento"
+  },
+  {
+   "i": 172,
+   "n": 1047,
+   "som": "",
+   "en": "injection. Again, the typical size increase was ",
+   "pt": "de tamanho típico foi observado. Porém, também"
+  },
+  {
+   "i": 173,
+   "n": 1048,
+   "som": "",
+   "en": "noted. However, increased aggression and posturing",
+   "pt": "se notou maior agressividade e postura de ameaça"
+  },
+  {
+   "i": 174,
+   "n": 1049,
+   "som": "",
+   "en": "(especially among males) was noted as well. ",
+   "pt": "(especialmente entre os machos). O sacrifício e a"
+  },
+  {
+   "i": 175,
+   "n": 1050,
+   "som": "",
+   "en": "Sacrifice and profusion yielded brain tissue that",
+   "pt": "perfusão revelaram tecido cerebral com maior conexão"
+  },
+  {
+   "i": 176,
+   "n": 1051,
+   "som": "",
+   "en": "showed increased dendritic connection, especially ",
+   "pt": "dendrítica, especialmente no sistema límbico e no córtex"
+  },
+  {
+   "i": 177,
+   "n": 1052,
+   "som": "",
+   "en": "in the limbic system and frontal cortex.",
+   "pt": "frontal."
+  },
+  {
+   "i": 178,
+   "n": 1053,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 179,
+   "n": 1054,
+   "som": "",
+   "en": "• Log Date January 12, 2076",
+   "pt": "• Registro de 12 de janeiro de 2076"
+  },
+  {
+   "i": 180,
+   "n": 1055,
+   "som": "",
+   "en": "With batch 11-011, we have improved the mitotic ",
+   "pt": "Com o lote 11-011, melhoramos em 43% a eficiência"
+  },
+  {
+   "i": 181,
+   "n": 1056,
+   "som": "",
+   "en": "cycle efficiency by 43%. We have infected 53 ",
+   "pt": "do ciclo mitótico. Infectamos 53 guaxinins com"
+  },
+  {
+   "i": 182,
+   "n": 1057,
+   "som": "",
+   "en": "raccoons with the new strain. In addition to the",
+   "pt": "a nova cepa. Além do aumento de tamanho agora"
+  },
+  {
+   "i": 183,
+   "n": 1058,
+   "som": "",
+   "en": "now expected size increase, behavioral tests ",
+   "pt": "esperado, testes comportamentais confirmaram um"
+  },
+  {
+   "i": 184,
+   "n": 1059,
+   "som": "",
+   "en": "confirmed an increase in intelligence and manual ",
+   "pt": "aumento de inteligência e destreza manual de 19"
+  },
+  {
+   "i": 185,
+   "n": 1060,
+   "som": "",
+   "en": "dexterity by 19 points on the Schuler-Kapp index. ",
+   "pt": "pontos no índice Schuler-Kapp. Infelizmente, vários"
+  },
+  {
+   "i": 186,
+   "n": 1061,
+   "som": "",
+   "en": "Unfortunately, several subjects escaped confinement",
+   "pt": "indivíduos escaparam do confinamento e tiveram de"
+  },
+  {
+   "i": 187,
+   "n": 1062,
+   "som": "",
+   "en": "and had to be hunted down and dispatched. Major ",
+   "pt": "ser caçados e abatidos. O Major Barnett ordenou"
+  },
+  {
+   "i": 188,
+   "n": 1063,
+   "som": "",
+   "en": "Barneet ordered the remaining subjects terminated.",
+   "pt": "o sacrifício dos demais. Dois casais não foram"
+  },
+  {
+   "i": 189,
+   "n": 1064,
+   "som": "",
+   "en": "Two pairs were unaccounted for.",
+   "pt": "localizados."
+  },
+  {
+   "i": 190,
+   "n": 1065,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 191,
+   "n": 1066,
+   "som": "",
+   "en": "• Log Date May 13, 2076",
+   "pt": "• Registro de 13 de maio de 2076"
+  },
+  {
+   "i": 192,
+   "n": 1067,
+   "som": "",
+   "en": "We have spliced several new gene sequences, supplied",
+   "pt": "Inserimos no FEV várias novas sequências genéticas,"
+  },
+  {
+   "i": 193,
+   "n": 1068,
+   "som": "",
+   "en": "by Major Barnett's advisory team, into FEV. With ",
+   "pt": "fornecidas pela equipe de consultores do Major Barnett."
+  },
+  {
+   "i": 194,
+   "n": 1069,
+   "som": "",
+   "en": "batch 11-101a, we infected 23 dogs of both pure and ",
+   "pt": "Com o lote 11-101a, infectamos 23 cachorros, de raça pura"
+  },
+  {
+   "i": 195,
+   "n": 1070,
+   "som": "",
+   "en": "mixed breed, and all experienced nearly immediate ",
+   "pt": "e mista, e todos tiveram crescimento quase imediato. O"
+  },
+  {
+   "i": 196,
+   "n": 1071,
+   "som": "",
+   "en": "growth. The larger size was accompanied with ",
+   "pt": "tamanho maior veio acompanhado de maior agressividade, sem"
+  },
+  {
+   "i": 197,
+   "n": 1072,
+   "som": "",
+   "en": "increased aggressiveness, while no significant ",
+   "pt": "aumento significativo de inteligência. Pretendemos tentar"
+  },
+  {
+   "i": 198,
+   "n": 1073,
+   "som": "",
+   "en": "intelligence increase was noted. We plan to attempt",
+   "pt": "o cruzamento de 92 pares de alelos com o lote 11-011."
+  },
+  {
+   "i": 199,
+   "n": 1074,
+   "som": "",
+   "en": "crossover of 92 allele pairs with batch 11-011. All",
+   "pt": "Todos os indivíduos foram sacrificados após 14 semanas de"
+  },
+  {
+   "i": 200,
+   "n": 1075,
+   "som": "",
+   "en": "subjects were terminated after 14 weeks of study.",
+   "pt": "estudo."
+  },
+  {
+   "i": 201,
+   "n": 1076,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 202,
+   "n": 1077,
+   "som": "",
+   "en": "• Log Date October 4, 2076",
+   "pt": "• Registro de 4 de outubro de 2076"
+  },
+  {
+   "i": 203,
+   "n": 1078,
+   "som": "",
+   "en": "The crossover has been completed and 15 chimpanzees",
+   "pt": "O cruzamento foi concluído e 15 chimpanzés foram infectados"
+  },
+  {
+   "i": 204,
+   "n": 1079,
+   "som": "",
+   "en": "were infected with batch 11-111. Growth and immunity",
+   "pt": "com o lote 11-111. Os níveis de crescimento e imunidade"
+  },
+  {
+   "i": 205,
+   "n": 1080,
+   "som": "",
+   "en": "levels are unprecedented. Attempts to induce cancers",
+   "pt": "são sem precedentes. As tentativas de induzir câncer"
+  },
+  {
+   "i": 206,
+   "n": 1081,
+   "som": "",
+   "en": "in the subjects through radiological and chemical ",
+   "pt": "nos indivíduos com agentes radiológicos e químicos"
+  },
+  {
+   "i": 207,
+   "n": 1082,
+   "som": "",
+   "en": "agents were not successful. Increased aggressiveness",
+   "pt": "não tiveram sucesso. A maior agressividade levou ao"
+  },
+  {
+   "i": 208,
+   "n": 1083,
+   "som": "",
+   "en": "have led to isolating the subjects. Two subjects ",
+   "pt": "isolamento dos indivíduos. Dois sofreram convulsões"
+  },
+  {
+   "i": 209,
+   "n": 1084,
+   "som": "",
+   "en": "suffered violent epileptic seizures and died. All ",
+   "pt": "epilépticas violentas e morreram. Todos os demais foram"
+  },
+  {
+   "i": 210,
+   "n": 1085,
+   "som": "",
+   "en": "remaining subjects terminated.",
+   "pt": "sacrificados."
+  },
+  {
+   "i": 211,
+   "n": 1086,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 212,
+   "n": 1087,
+   "som": "",
+   "en": "• Log Date January 7, 2077",
+   "pt": "• Registro de 7 de janeiro de 2077"
+  },
+  {
+   "i": 213,
+   "n": 1088,
+   "som": "",
+   "en": "Major Barnett has ordered transfer of all FEV ",
+   "pt": "O Major Barnett ordenou a transferência de toda a pesquisa do"
+  },
+  {
+   "i": 214,
+   "n": 1089,
+   "som": "",
+   "en": "research  to the Mariposa Military Base. He ",
+   "pt": "FEV para a Base Militar de Mariposa. Ele pretende continuar"
+  },
+  {
+   "i": 215,
+   "n": 1090,
+   "som": "",
+   "en": "plans to continue the project experiments on ",
+   "pt": "os experimentos do projeto com voluntários humanos. Sou contra"
+  },
+  {
+   "i": 216,
+   "n": 1091,
+   "som": "",
+   "en": "volunteer subjects. I am against this, and would ",
+   "pt": "isso e gostaria de deixar registrado aqui que pesquisas com"
+  },
+  {
+   "i": 217,
+   "n": 1092,
+   "som": "",
+   "en": "like it noted here that research on human subjects",
+   "pt": "seres humanos não são recomendadas por mim nem por minha"
+  },
+  {
+   "i": 218,
+   "n": 1093,
+   "som": "",
+   "en": "is not recommended by myself or my staff.",
+   "pt": "equipe."
+  },
+  {
+   "i": 219,
+   "n": 1094,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 220,
+   "n": 2000,
+   "som": "",
+   "en": "Security override Gamma Omicron Delta.",
+   "pt": "Anulação de segurança Gamma Omicron Delta."
+  },
+  {
+   "i": 221,
+   "n": 2001,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 222,
+   "n": 3000,
+   "som": "",
+   "en": "Capt. Maxson was right. This place is death.",
+   "pt": "O Capitão Maxson tinha razão. Este lugar é a morte."
+  },
+  {
+   "i": 223,
+   "n": 3001,
+   "som": "",
+   "en": "I'm writing this so that if we don't make it",
+   "pt": "Estou escrevendo isto para que, se não voltarmos,"
+  },
+  {
+   "i": 224,
+   "n": 3002,
+   "som": "",
+   "en": "back, someone, some day, might find out what",
+   "pt": "alguém, algum dia, descubra o que aconteceu"
+  },
+  {
+   "i": 225,
+   "n": 3003,
+   "som": "",
+   "en": "happened to us.",
+   "pt": "conosco."
+  },
+  {
+   "i": 226,
+   "n": 3004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 227,
+   "n": 3005,
+   "som": "",
+   "en": "We made it to West Tek Research Facility after",
+   "pt": "Chegamos ao Complexo de Pesquisas da West Tek depois de 20"
+  },
+  {
+   "i": 228,
+   "n": 3006,
+   "som": "",
+   "en": "20 days of hell. But that was the easy part. The",
+   "pt": "dias de inferno. Mas essa foi a parte fácil. Os níveis de"
+  },
+  {
+   "i": 229,
+   "n": 3007,
+   "som": "",
+   "en": "radiation levels began to shoot up as soon as we",
+   "pt": "radiação começaram a disparar assim que avistamos a cratera"
+  },
+  {
+   "i": 230,
+   "n": 3008,
+   "som": "",
+   "en": "could see the giant crater. We checked our supplies",
+   "pt": "gigante. Conferimos os suprimentos e concluímos que, com as"
+  },
+  {
+   "i": 231,
+   "n": 3009,
+   "som": "",
+   "en": "and figured with our armor and our anti-rad supplies",
+   "pt": "armaduras e o estoque de antirradiação, ficaríamos bem por"
+  },
+  {
+   "i": 232,
+   "n": 3010,
+   "som": "",
+   "en": "we'd be fine for a least a day of exploring. We ",
+   "pt": "pelo menos um dia de exploração. Achamos que era um risco"
+  },
+  {
+   "i": 233,
+   "n": 3011,
+   "som": "",
+   "en": "felt it was a calculated risk, but the technology ",
+   "pt": "calculado, mas a tecnologia que poderíamos recuperar valia a"
+  },
+  {
+   "i": 234,
+   "n": 3012,
+   "som": "",
+   "en": "we had the potential of recovering was worth it.",
+   "pt": "pena."
+  },
+  {
+   "i": 235,
+   "n": 3013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 236,
+   "n": 3014,
+   "som": "",
+   "en": "We climbed down the crater to the first level and ",
+   "pt": "Descemos a cratera até o primeiro nível e tudo parecia"
+  },
+  {
+   "i": 237,
+   "n": 3015,
+   "som": "",
+   "en": "everything seemed to be according to plan. The power",
+   "pt": "correr conforme o plano. A energia estava desligada, então"
+  },
+  {
+   "i": 238,
+   "n": 3016,
+   "som": "",
+   "en": "was off, so we didn't need to circumvent the ",
+   "pt": "não precisamos driblar a segurança. Ou assim pensávamos."
+  },
+  {
+   "i": 239,
+   "n": 3017,
+   "som": "",
+   "en": "security. Or so we thought. There wasn't much of ",
+   "pt": "Não havia nada de valor neste nível, então seguimos em"
+  },
+  {
+   "i": 240,
+   "n": 3018,
+   "som": "",
+   "en": "value on this level, so we pushed on.",
+   "pt": "frente."
+  },
+  {
+   "i": 241,
+   "n": 3019,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 242,
+   "n": 3020,
+   "som": "",
+   "en": "The second level was more of the same.",
+   "pt": "O segundo nível foi mais do mesmo."
+  },
+  {
+   "i": 243,
+   "n": 3021,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 244,
+   "n": 3022,
+   "som": "",
+   "en": "When Jensen dropped to the third level, all hell ",
+   "pt": "Quando Jensen desceu ao terceiro nível, o inferno se"
+  },
+  {
+   "i": 245,
+   "n": 3023,
+   "som": "",
+   "en": "broke loose. The security sensors had been burned",
+   "pt": "abriu. Os sensores de segurança tinham sido queimados"
+  },
+  {
+   "i": 246,
+   "n": 3024,
+   "som": "",
+   "en": "out on the first two levels, but not on the third.",
+   "pt": "nos dois primeiros níveis, mas não no terceiro. Jensen"
+  },
+  {
+   "i": 247,
+   "n": 3025,
+   "som": "",
+   "en": "Jensen was cut to ribbons before he knew what had ",
+   "pt": "foi retalhado antes de entender o que aconteceu. Nunca"
+  },
+  {
+   "i": 248,
+   "n": 3026,
+   "som": "",
+   "en": "happened. We'd never seen weapons cut through power",
+   "pt": "tínhamos visto armas atravessarem uma armadura potente"
+  },
+  {
+   "i": 249,
+   "n": 3027,
+   "som": "",
+   "en": "armor like that. Men started dropping right and ",
+   "pt": "daquele jeito. Os homens começaram a cair de todos os lados"
+  },
+  {
+   "i": 250,
+   "n": 3028,
+   "som": "",
+   "en": "left, and the ones who were still alive lost it. I",
+   "pt": "e os que sobreviveram perderam a cabeça. Tentei reagrupar"
+  },
+  {
+   "i": 251,
+   "n": 3029,
+   "som": "",
+   "en": "tried to regroup, but only Soto and Camarillo made",
+   "pt": "todos, mas só Soto e Camarillo voltaram comigo ao primeiro"
+  },
+  {
+   "i": 252,
+   "n": 3030,
+   "som": "",
+   "en": "it back up here to the first level with me.",
+   "pt": "nível."
+  },
+  {
+   "i": 253,
+   "n": 3031,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 254,
+   "n": 3032,
+   "som": "",
+   "en": " The fact that I can smell Soto's burning flesh ",
+   "pt": "O fato de eu sentir o cheiro da carne queimada de Soto, onde o"
+  },
+  {
+   "i": 255,
+   "n": 3033,
+   "som": "",
+   "en": "where his arm was taken off means that my power ",
+   "pt": "braço foi arrancado, significa que a minha armadura potente não"
+  },
+  {
+   "i": 256,
+   "n": 3034,
+   "som": "",
+   "en": "armor is no longer air tight, so I'm sucking up ",
+   "pt": "é mais estanque, então estou absorvendo muito mais rads do que"
+  },
+  {
+   "i": 257,
+   "n": 3035,
+   "som": "",
+   "en": "a lot more rads than I had planned on. I'm leaking",
+   "pt": "planejei. Estou vazando fluido hidráulico em ritmo alarmante."
+  },
+  {
+   "i": 258,
+   "n": 3036,
+   "som": "",
+   "en": "hydraulics at an alarming rate. We need to get far",
+   "pt": "Precisamos nos afastar o bastante daqui antes que a minha"
+  },
+  {
+   "i": 259,
+   "n": 3037,
+   "som": "",
+   "en": "enough away from this place before my armor dies. ",
+   "pt": "armadura pare."
+  },
+  {
+   "i": 260,
+   "n": 3038,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 261,
+   "n": 3039,
+   "som": "",
+   "en": "Camarillo seemed fine physically, but he wandered",
+   "pt": "Camarillo parecia bem fisicamente, mas saiu andando sem rumo"
+  },
+  {
+   "i": 262,
+   "n": 3040,
+   "som": "",
+   "en": "off about an hour ago, mumbling something about ",
+   "pt": "há cerca de uma hora, resmungando algo sobre Geena. Aquele"
+  },
+  {
+   "i": 263,
+   "n": 3041,
+   "som": "",
+   "en": "Gehenna. That bastard has all the anti-rad. ",
+   "pt": "desgraçado ficou com todo o antirradiação."
+  },
+  {
+   "i": 264,
+   "n": 3042,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 265,
+   "n": 3043,
+   "som": "",
+   "en": "That leaves Soto and myself.  We can't make ",
+   "pt": "Sobramos Soto e eu. Sem o antirradiação"
+  },
+  {
+   "i": 266,
+   "n": 3044,
+   "som": "",
+   "en": "it far enough away from here without the ",
+   "pt": "não vamos longe, então preciso tentar"
+  },
+  {
+   "i": 267,
+   "n": 3045,
+   "som": "",
+   "en": "anti-rads, so I've got to try to find Camarillo",
+   "pt": "encontrar Camarillo antes que seja tarde"
+  },
+  {
+   "i": 268,
+   "n": 3046,
+   "som": "",
+   "en": "before it's too late.",
+   "pt": "demais."
+  },
+  {
+   "i": 269,
+   "n": 3047,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 270,
+   "n": 3048,
+   "som": "",
+   "en": "Sgt. D. Allen , United States Armed Forces.",
+   "pt": "Sgt. D. Allen, Forças Armadas dos Estados Unidos."
+  },
+  {
+   "i": 271,
+   "n": 3049,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 272,
+   "n": 4000,
+   "som": "",
+   "en": "Prototype Panimmunity Virion Project",
+   "pt": "Projeto Protótipo de Vírion de Panimunidade"
+  },
+  {
+   "i": 273,
+   "n": 4001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 274,
+   "n": 4002,
+   "som": "",
+   "en": "In the hopes of countering the current ",
+   "pt": "Na esperança de contrapor os agentes bacteriológicos"
+  },
+  {
+   "i": 275,
+   "n": 4003,
+   "som": "",
+   "en": "bacteriological and viral agents employed by the",
+   "pt": "e virais empregados atualmente pelo governo chinês,"
+  },
+  {
+   "i": 276,
+   "n": 4004,
+   "som": "",
+   "en": "Chinese government, we have manufactured a virus ",
+   "pt": "fabricamos um fragmento de vírus composto por"
+  },
+  {
+   "i": 277,
+   "n": 4005,
+   "som": "",
+   "en": "fragment consisting of ribonucleic acid (RNA) ",
+   "pt": "ácido ribonucleico (RNA) envolto em uma cápsula de"
+  },
+  {
+   "i": 278,
+   "n": 4006,
+   "som": "",
+   "en": "encased in a protein-lipid sheath. This virion ",
+   "pt": "proteína e lipídio. Esse vírion contém uma sequência"
+  },
+  {
+   "i": 279,
+   "n": 4007,
+   "som": "",
+   "en": "contains a specially arranged sequence of radiated",
+   "pt": "especialmente organizada de aminoácidos irradiados"
+  },
+  {
+   "i": 280,
+   "n": 4008,
+   "som": "",
+   "en": "amino acids (RAA) that are capable of attaching to",
+   "pt": "(RAA), capazes de se ligar a sítios de ligação"
+  },
+  {
+   "i": 281,
+   "n": 4009,
+   "som": "",
+   "en": "non-specific binding sites on deoxyribonucleic ",
+   "pt": "inespecíficos do ácido desoxirribonucleico (DNA) e"
+  },
+  {
+   "i": 282,
+   "n": 4010,
+   "som": "",
+   "en": "acid (DNA) and force a non-replicating mitosis to",
+   "pt": "forçar uma mitose sem replicação. A célula hospedeira"
+  },
+  {
+   "i": 283,
+   "n": 4011,
+   "som": "",
+   "en": "occur. The resulting host cell is left with a ",
+   "pt": "resultante fica com uma estrutura de DNA de hélice"
+  },
+  {
+   "i": 284,
+   "n": 4012,
+   "som": "",
+   "en": "quadruple-helix DNA structure.",
+   "pt": "quádrupla."
+  },
+  {
+   "i": 285,
+   "n": 4013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 286,
+   "n": 4014,
+   "som": "",
+   "en": "Early tests are promising. The virion easily ",
+   "pt": "Os primeiros testes são promissores. O vírion"
+  },
+  {
+   "i": 287,
+   "n": 4015,
+   "som": "",
+   "en": "penetrates the cell membrane and attaches directly",
+   "pt": "penetra com facilidade a membrana celular e se liga"
+  },
+  {
+   "i": 288,
+   "n": 4016,
+   "som": "",
+   "en": "to the host DNA in the nucleus. Mitosis of the ",
+   "pt": "diretamente ao DNA do hospedeiro, no núcleo. A mitose"
+  },
+  {
+   "i": 289,
+   "n": 4017,
+   "som": "",
+   "en": "structure begins almost immediately. Cytokinesis ",
+   "pt": "da estrutura começa quase de imediato. A citocinese"
+  },
+  {
+   "i": 290,
+   "n": 4018,
+   "som": "",
+   "en": "is prevented by controlling the disposition of the",
+   "pt": "é impedida controlando-se a disposição das fibras do"
+  },
+  {
+   "i": 291,
+   "n": 4019,
+   "som": "",
+   "en": "kinetochore fibers during anaphase. The entire ",
+   "pt": "cinetócoro durante a anáfase. O ciclo mitótico inteiro"
+  },
+  {
+   "i": 292,
+   "n": 4020,
+   "som": "",
+   "en": "mitotic cycle lasts approximately 2 hours, although",
+   "pt": "dura cerca de 2 horas, embora a expressão fenotípica"
+  },
+  {
+   "i": 293,
+   "n": 4021,
+   "som": "",
+   "en": "phenotypical expression of the new structure may ",
+   "pt": "da nova estrutura possa levar dias ou semanas para"
+  },
+  {
+   "i": 294,
+   "n": 4022,
+   "som": "",
+   "en": "take days or weeks to become apparent.",
+   "pt": "aparecer."
+  },
+  {
+   "i": 295,
+   "n": 4023,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 296,
+   "n": 4024,
+   "som": "",
+   "en": "In addition to an effective immunity to bacterial ",
+   "pt": "Além de uma imunidade eficaz a agentes bacterianos e virais,"
+  },
+  {
+   "i": 297,
+   "n": 4025,
+   "som": "",
+   "en": "and viral agents, the quad-helix structure is ",
+   "pt": "a estrutura de hélice quádrupla é quase totalmente imune a"
+  },
+  {
+   "i": 298,
+   "n": 4026,
+   "som": "",
+   "en": "almost entirely immune to errors introduced in ",
+   "pt": "erros no pareamento de bases durante a replicação, devido"
+  },
+  {
+   "i": 299,
+   "n": 4027,
+   "som": "",
+   "en": "base pairing during replication due to multiplicity",
+   "pt": "à multiplicidade da sequência de bases. O tecido exposto"
+  },
+  {
+   "i": 300,
+   "n": 4028,
+   "som": "",
+   "en": "of the base sequence. Radiation-exposed tissue ",
+   "pt": "à radiação não mostrou mutação na sequência de bases, e os"
+  },
+  {
+   "i": 301,
+   "n": 4029,
+   "som": "",
+   "en": "showed no mutation in the base sequence and protein",
+   "pt": "mecanismos de síntese de proteínas nos ribossomos permaneceram"
+  },
+  {
+   "i": 302,
+   "n": 4030,
+   "som": "",
+   "en": "synthesis mechanisms in the ribosomes were unimpaired.",
+   "pt": "intactos."
+  },
+  {
+   "i": 303,
+   "n": 4031,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 304,
+   "n": 4032,
+   "som": "",
+   "en": "Over 80% of the samples tissue contained quad-helix",
+   "pt": "Mais de 80% das amostras de tecido continham DNA de hélice"
+  },
+  {
+   "i": 305,
+   "n": 4033,
+   "som": "",
+   "en": "DNA. Most affected was muscle and bone tissue, as ",
+   "pt": "quádrupla. Os mais afetados foram os tecidos muscular e"
+  },
+  {
+   "i": 306,
+   "n": 4034,
+   "som": "",
+   "en": "well as secretory cells, as these cells seem most ",
+   "pt": "ósseo, além das células secretoras, pois essas células parecem"
+  },
+  {
+   "i": 307,
+   "n": 4035,
+   "som": "",
+   "en": "receptive to virion. Sensory cells are the least ",
+   "pt": "as mais receptivas ao vírion. As células sensoriais são as"
+  },
+  {
+   "i": 308,
+   "n": 4036,
+   "som": "",
+   "en": "affected. Surprisingly, even normally non-replicating",
+   "pt": "menos afetadas. Surpreendentemente, até células nervosas,"
+  },
+  {
+   "i": 309,
+   "n": 4037,
+   "som": "",
+   "en": "nerve cells and nonsomatic cell were induced to ",
+   "pt": "que normalmente não se replicam, e células não somáticas"
+  },
+  {
+   "i": 310,
+   "n": 4038,
+   "som": "",
+   "en": "begin mitosis. Further experiments will be necessary",
+   "pt": "foram induzidas a iniciar a mitose. Serão necessários mais"
+  },
+  {
+   "i": 311,
+   "n": 4039,
+   "som": "",
+   "en": "to determine the results on these cells.",
+   "pt": "experimentos para determinar os resultados nessas células."
+  },
+  {
+   "i": 312,
+   "n": 4040,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 313,
+   "n": 5000,
+   "som": "",
+   "en": "The Military has deemed it necessary for us to research",
+   "pt": "As Forças Armadas julgaram necessário que pesquisemos"
+  },
+  {
+   "i": 314,
+   "n": 5001,
+   "som": "",
+   "en": "further in depth the effects of wave technology upon",
+   "pt": "mais a fundo os efeitos da tecnologia de ondas sobre"
+  },
+  {
+   "i": 315,
+   "n": 5002,
+   "som": "",
+   "en": "living organisms.  We have taken light and sound as the",
+   "pt": "organismos vivos. Tomamos a luz e o som como base"
+  },
+  {
+   "i": 316,
+   "n": 5003,
+   "som": "",
+   "en": "basis of our studies.  By manipulating the amplitude of",
+   "pt": "dos nossos estudos. Manipulando a amplitude das ondas"
+  },
+  {
+   "i": 317,
+   "n": 5004,
+   "som": "",
+   "en": "the light waves and magnifying the frequency, we have",
+   "pt": "de luz e ampliando a frequência, conseguimos lasers"
+  },
+  {
+   "i": 318,
+   "n": 5005,
+   "som": "",
+   "en": "been able to get lasers which will cut through a few",
+   "pt": "capazes de cortar alguns metros de aço. Infelizmente,"
+  },
+  {
+   "i": 319,
+   "n": 5006,
+   "som": "",
+   "en": "feet a steel.  Unfortunately, the power to do such a",
+   "pt": "a energia para tal tarefa ainda não foi totalmente"
+  },
+  {
+   "i": 320,
+   "n": 5007,
+   "som": "",
+   "en": "task has not been fully developed.  We have other",
+   "pt": "desenvolvida. Outros cientistas estão cuidando"
+  },
+  {
+   "i": 321,
+   "n": 5008,
+   "som": "",
+   "en": "scientists looking into this.",
+   "pt": "disso."
+  },
+  {
+   "i": 322,
+   "n": 5009,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 323,
+   "n": 6000,
+   "som": "",
+   "en": "• Initial Observations",
+   "pt": "• Observações Iniciais"
+  },
+  {
+   "i": 324,
+   "n": 6001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 325,
+   "n": 6002,
+   "som": "",
+   "en": "This is truly amazing. Some of the Knights on a patrolling",
+   "pt": "Isto é realmente incrível. Alguns Cavaleiros em expedição de"
+  },
+  {
+   "i": 326,
+   "n": 6003,
+   "som": "",
+   "en": "expedition came across an unusual creature. This creature",
+   "pt": "patrulha toparam com uma criatura incomum. Ela parece humanoide"
+  },
+  {
+   "i": 327,
+   "n": 6004,
+   "som": "",
+   "en": "appears to be humanoid, and quite possibly was once of a",
+   "pt": "e, muito possivelmente, já foi humana. Porém, há muitas"
+  },
+  {
+   "i": 328,
+   "n": 6005,
+   "som": "",
+   "en": "human state. However, there are many differences in the ",
+   "pt": "diferenças na estrutura desta criatura em relação à dos humanos"
+  },
+  {
+   "i": 329,
+   "n": 6006,
+   "som": "",
+   "en": "structure of this creature than that of normal humans.",
+   "pt": "normais."
+  },
+  {
+   "i": 330,
+   "n": 6007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 331,
+   "n": 6008,
+   "som": "",
+   "en": "In the initial investigation of this creature, it is ",
+   "pt": "Na investigação inicial, constatou-se que a criatura tem uma"
+  },
+  {
+   "i": 332,
+   "n": 6009,
+   "som": "",
+   "en": "discovered to have a cellular structure akin to that of",
+   "pt": "estrutura celular semelhante à dos humanos. Antes que qualquer"
+  },
+  {
+   "i": 333,
+   "n": 6010,
+   "som": "",
+   "en": "humans. Before any possible decomposition can take ",
+   "pt": "decomposição possa ocorrer, estou registrando as estatísticas"
+  },
+  {
+   "i": 334,
+   "n": 6011,
+   "som": "",
+   "en": "place, I am taking down the statistics of this subject.",
+   "pt": "deste indivíduo."
+  },
+  {
+   "i": 335,
+   "n": 6012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 336,
+   "n": 6013,
+   "som": "",
+   "en": "• Statistics of Subject A:",
+   "pt": "• Estatísticas do Indivíduo A:"
+  },
+  {
+   "i": 337,
+   "n": 6014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 338,
+   "n": 6015,
+   "som": "",
+   "en": "Height: 3.2 meters",
+   "pt": "Altura: 3,2 metros"
+  },
+  {
+   "i": 339,
+   "n": 6016,
+   "som": "",
+   "en": "Mass:    363.21 kg",
+   "pt": "Massa:    363,21 kg"
+  },
+  {
+   "i": 340,
+   "n": 6017,
+   "som": "",
+   "en": "Gender: Indeterminate",
+   "pt": "Sexo: Indeterminado"
+  },
+  {
+   "i": 341,
+   "n": 6018,
+   "som": "",
+   "en": "Skin Colour: Predominantly gray with tints of green ",
+   "pt": "Cor da pele: Predominantemente cinza com tons de verde sob"
+  },
+  {
+   "i": 342,
+   "n": 6019,
+   "som": "",
+   "en": "under the current lighting system. Uncertain if this is",
+   "pt": "o atual sistema de iluminação. Não se sabe se é devido a"
+  },
+  {
+   "i": 343,
+   "n": 6020,
+   "som": "",
+   "en": "due to decay or exposure in the wastelands. Note: The ",
+   "pt": "decomposição ou exposição nos Ermos. Nota: A pele é extremamente"
+  },
+  {
+   "i": 344,
+   "n": 6021,
+   "som": "",
+   "en": "skin is extremely tough with respect to scalpels.",
+   "pt": "resistente a bisturis."
+  },
+  {
+   "i": 345,
+   "n": 6022,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 346,
+   "n": 6023,
+   "som": "",
+   "en": "Mass Breakdown:",
+   "pt": "Composição da Massa:"
+  },
+  {
+   "i": 347,
+   "n": 6024,
+   "som": "",
+   "en": "    Muscle Mass: 77.41% ",
+   "pt": "    Massa Muscular: 77,41% "
+  },
+  {
+   "i": 348,
+   "n": 6025,
+   "som": "",
+   "en": "    Bone Mass:   10.23%",
+   "pt": "    Massa Óssea:    10,23%"
+  },
+  {
+   "i": 349,
+   "n": 6026,
+   "som": "",
+   "en": "    Fat Mass:     3.02%",
+   "pt": "    Massa Gorda:     3,02%"
+  },
+  {
+   "i": 350,
+   "n": 6027,
+   "som": "",
+   "en": "    Tissue Mass:  9.34%",
+   "pt": "    Massa de Tecidos:  9,34%"
+  },
+  {
+   "i": 351,
+   "n": 6028,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 352,
+   "n": 6029,
+   "som": "",
+   "en": "Cellular Structure:",
+   "pt": "Estrutura Celular:"
+  },
+  {
+   "i": 353,
+   "n": 6030,
+   "som": "",
+   "en": "    Cells undergo cellular division at an increased rate.",
+   "pt": "    Células passam por divisão celular em ritmo acelerado."
+  },
+  {
+   "i": 354,
+   "n": 6031,
+   "som": "",
+   "en": "    Mitosis occurs at a rate 15% quicker than that of ",
+   "pt": "    A mitose ocorre 15% mais rápido que em humanos"
+  },
+  {
+   "i": 355,
+   "n": 6032,
+   "som": "",
+   "en": "    normal humans.",
+   "pt": "    normais."
+  },
+  {
+   "i": 356,
+   "n": 6033,
+   "som": "",
+   "en": "    Cellular structure appears to be highly similar to",
+   "pt": "    A estrutura celular parece muito semelhante à dos"
+  },
+  {
+   "i": 357,
+   "n": 6034,
+   "som": "",
+   "en": "    humans.",
+   "pt": "    humanos."
+  },
+  {
+   "i": 358,
+   "n": 6035,
+   "som": "",
+   "en": "    Genetic structure shows a strong correlation",
+   "pt": "    A estrutura genética mostra forte correlação entre o"
+  },
+  {
+   "i": 359,
+   "n": 6036,
+   "som": "",
+   "en": "    between the subject and Homo Sapiens. Possible a",
+   "pt": "    indivíduo e o Homo Sapiens. Possível mutação causada"
+  },
+  {
+   "i": 360,
+   "n": 6037,
+   "som": "",
+   "en": "    mutation from the nuclear and biochemical agents",
+   "pt": "    pelos agentes nucleares e bioquímicos remanescentes da"
+  },
+  {
+   "i": 361,
+   "n": 6038,
+   "som": "",
+   "en": "    remnant from the war.",
+   "pt": "    guerra."
+  },
+  {
+   "i": 362,
+   "n": 6039,
+   "som": "",
+   "en": "    DNA strands appear to be very complete. All recessive",
+   "pt": "    As fitas de DNA parecem muito completas. Todos os genes"
+  },
+  {
+   "i": 363,
+   "n": 6040,
+   "som": "",
+   "en": "    genes for ailments appear to have been eradicated",
+   "pt": "    recessivos de doenças parecem ter sido erradicados do"
+  },
+  {
+   "i": 364,
+   "n": 6041,
+   "som": "",
+   "en": "    from the system.",
+   "pt": "    sistema."
+  },
+  {
+   "i": 365,
+   "n": 6042,
+   "som": "",
+   "en": "    The RNA strands also appear to have been manipulated",
+   "pt": "    As fitas de RNA também parecem ter sido manipuladas para"
+  },
+  {
+   "i": 366,
+   "n": 6043,
+   "som": "",
+   "en": "    to allow for a greater transmission of signals.",
+   "pt": "    permitir maior transmissão de sinais."
+  },
+  {
+   "i": 367,
+   "n": 6044,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 368,
+   "n": 6045,
+   "som": "",
+   "en": "• Initial Hypothesis",
+   "pt": "• Hipótese Inicial"
+  },
+  {
+   "i": 369,
+   "n": 6046,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 370,
+   "n": 6047,
+   "som": "",
+   "en": "Based on the increased size of the neural transmitters",
+   "pt": "Com base no tamanho aumentado dos transmissores neurais"
+  },
+  {
+   "i": 371,
+   "n": 6048,
+   "som": "",
+   "en": "and synaptic receivers, I would hypothesize the",
+   "pt": "e receptores sinápticos, eu levantaria a hipótese de que o indivíduo"
+  },
+  {
+   "i": 372,
+   "n": 6049,
+   "som": "",
+   "en": "subject had acute reflexes and heightened senses. Based",
+   "pt": "tinha reflexos agudos e sentidos aguçados. Pelos relatos"
+  },
+  {
+   "i": 373,
+   "n": 6050,
+   "som": "",
+   "en": "on the reports the Knights gave of the area in which the",
+   "pt": "dos Cavaleiros sobre a área onde o indivíduo foi encontrado,"
+  },
+  {
+   "i": 374,
+   "n": 6051,
+   "som": "",
+   "en": "subject was discovered, barren, high radiation, extremely",
+   "pt": "árida, de alta radiação e com concentrações altíssimas de"
+  },
+  {
+   "i": 375,
+   "n": 6052,
+   "som": "",
+   "en": "high concentrations of chemical agents, it is a wonder",
+   "pt": "agentes químicos, é um milagre que tenha sobrevivido tanto"
+  },
+  {
+   "i": 376,
+   "n": 6053,
+   "som": "",
+   "en": "the subject survived as long as it did. Performing tests",
+   "pt": "tempo. Realizando testes para determinar a possível causa da"
+  },
+  {
+   "i": 377,
+   "n": 6054,
+   "som": "",
+   "en": "to determine possible cause of death.",
+   "pt": "morte."
+  },
+  {
+   "i": 378,
+   "n": 6055,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 379,
+   "n": 6056,
+   "som": "",
+   "en": "• Results from tests conducted upon Subject A:",
+   "pt": "• Resultados dos testes realizados no Indivíduo A:"
+  },
+  {
+   "i": 380,
+   "n": 6057,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 381,
+   "n": 6058,
+   "som": "",
+   "en": "Visual Inspection:",
+   "pt": "Inspeção Visual:"
+  },
+  {
+   "i": 382,
+   "n": 6059,
+   "som": "",
+   "en": "    Black powder burns near the area suggest possible ",
+   "pt": "    Queimaduras de pólvora na região sugerem possível"
+  },
+  {
+   "i": 383,
+   "n": 6060,
+   "som": "",
+   "en": "    bullet.",
+   "pt": "    projétil."
+  },
+  {
+   "i": 384,
+   "n": 6061,
+   "som": "",
+   "en": "    1.2 cm lacerations upon the calf of the right leg ",
+   "pt": "    Lacerações de 1,2 cm na panturrilha direita parecem ter"
+  },
+  {
+   "i": 385,
+   "n": 6062,
+   "som": "",
+   "en": "    appear to have been made by teeth. Will conduct",
+   "pt": "    sido feitas por dentes. Será feito teste para possível"
+  },
+  {
+   "i": 386,
+   "n": 6063,
+   "som": "",
+   "en": "    test for possible Rabies.",
+   "pt": "    raiva."
+  },
+  {
+   "i": 387,
+   "n": 6064,
+   "som": "",
+   "en": "    Skin dried out and flaking. Possible exposure.",
+   "pt": "    Pele ressecada e descamando. Possível exposição."
+  },
+  {
+   "i": 388,
+   "n": 6065,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 389,
+   "n": 6066,
+   "som": "",
+   "en": "Test Results:",
+   "pt": "Resultados:"
+  },
+  {
+   "i": 390,
+   "n": 6067,
+   "som": "",
+   "en": "    Radiation Count:  12 rads.",
+   "pt": "    Contagem de Radiação:  12 rads."
+  },
+  {
+   "i": 391,
+   "n": 6068,
+   "som": "",
+   "en": "    Rabies test:      Clean.",
+   "pt": "    Teste de raiva:        Negativo."
+  },
+  {
+   "i": 392,
+   "n": 6069,
+   "som": "",
+   "en": "    Hydrochloric Gas: Clean",
+   "pt": "    Gás Clorídrico:        Negativo"
+  },
+  {
+   "i": 393,
+   "n": 6070,
+   "som": "",
+   "en": "    Chlorine Level:   .07%",
+   "pt": "    Nível de Cloro:        0,07%"
+  },
+  {
+   "i": 394,
+   "n": 6071,
+   "som": "",
+   "en": "    Sulfuric Content: .02%",
+   "pt": "    Teor de Enxofre:       0,02%"
+  },
+  {
+   "i": 395,
+   "n": 6072,
+   "som": "",
+   "en": "    Phase Shifting Virus:    Clean",
+   "pt": "    Vírus de Mudança de Fase:    Negativo"
+  },
+  {
+   "i": 396,
+   "n": 6073,
+   "som": "",
+   "en": "    Gamma Cyclotronic Virus: Clean",
+   "pt": "    Vírus Gama Ciclotrônico:     Negativo"
+  },
+  {
+   "i": 397,
+   "n": 6074,
+   "som": "",
+   "en": "    Forced Evolutionary Virus II: Severe overdose",
+   "pt": "    Vírus de Evolução Forçada II: Overdose grave"
+  },
+  {
+   "i": 398,
+   "n": 6075,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 399,
+   "n": 6076,
+   "som": "",
+   "en": "• Hypothesis",
+   "pt": "• Hipótese"
+  },
+  {
+   "i": 400,
+   "n": 6077,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 401,
+   "n": 6078,
+   "som": "",
+   "en": "Based on my observations, I would hypothesize that the ",
+   "pt": "Com base nas minhas observações, eu levantaria a hipótese de que o"
+  },
+  {
+   "i": 402,
+   "n": 6079,
+   "som": "",
+   "en": "test subject has been killed in a severe fight of at ",
+   "pt": "indivíduo de teste foi morto numa luta violenta contra"
+  },
+  {
+   "i": 403,
+   "n": 6080,
+   "som": "",
+   "en": "least two people and three animals the size of dogs.",
+   "pt": "pelo menos duas pessoas e três animais do tamanho"
+  },
+  {
+   "i": 404,
+   "n": 6081,
+   "som": "",
+   "en": "What is truly astonishing is the extent of viral",
+   "pt": "de cachorros. O que é realmente espantoso é a extensão da"
+  },
+  {
+   "i": 405,
+   "n": 6082,
+   "som": "",
+   "en": "infection in the subject. I had read once that some",
+   "pt": "infecção viral no indivíduo. Li uma vez que alguns"
+  },
+  {
+   "i": 406,
+   "n": 6083,
+   "som": "",
+   "en": "pre-war scientists were conducting experiments with",
+   "pt": "cientistas do pré-guerra faziam experimentos com um"
+  },
+  {
+   "i": 407,
+   "n": 6084,
+   "som": "",
+   "en": "such a virus, but all of the research notes were",
+   "pt": "vírus assim, mas todas as notas de pesquisa foram"
+  },
+  {
+   "i": 408,
+   "n": 6085,
+   "som": "",
+   "en": "destroyed.",
+   "pt": "destruídas."
+  },
+  {
+   "i": 409,
+   "n": 6086,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 410,
+   "n": 6087,
+   "som": "",
+   "en": "Research into this virus has lead to many interesting ",
+   "pt": "A pesquisa sobre este vírus levou a muitas descobertas"
+  },
+  {
+   "i": 411,
+   "n": 6088,
+   "som": "",
+   "en": "discoveries. The test subject has gained many of its ",
+   "pt": "interessantes. O indivíduo de teste adquiriu muitas de"
+  },
+  {
+   "i": 412,
+   "n": 6089,
+   "som": "",
+   "en": "mutations from the overdose of the virus. This would ",
+   "pt": "suas mutações pela overdose do vírus. Isso explicaria"
+  },
+  {
+   "i": 413,
+   "n": 6090,
+   "som": "",
+   "en": "account for the enhanced muscle and bone structure. ",
+   "pt": "a estrutura muscular e óssea aprimorada. Além disso,"
+  },
+  {
+   "i": 414,
+   "n": 6091,
+   "som": "",
+   "en": "Additionally, the recessive genes which are commonly ",
+   "pt": "os genes recessivos comumente encontrados em humanos"
+  },
+  {
+   "i": 415,
+   "n": 6092,
+   "som": "",
+   "en": "found in humans have been manipulated in such a way as ",
+   "pt": "foram manipulados de modo a gerar a melhor combinação"
+  },
+  {
+   "i": 416,
+   "n": 6093,
+   "som": "",
+   "en": "to bring about the best possible combination. While",
+   "pt": "possível. Embora o processo seja incerto, ele tem"
+  },
+  {
+   "i": 417,
+   "n": 6094,
+   "som": "",
+   "en": "the process by which this happens is uncertain, it does",
+   "pt": "alguns efeitos colaterais graves. O principal deles"
+  },
+  {
+   "i": 418,
+   "n": 6095,
+   "som": "",
+   "en": "have some severe side effects. Chief among them is",
+   "pt": "é a esterilidade. O indivíduo de teste seria incapaz"
+  },
+  {
+   "i": 419,
+   "n": 6096,
+   "som": "",
+   "en": "sterility.  The test subject would have been unable to",
+   "pt": "de se reproduzir com qualquer criatura, limpa ou"
+  },
+  {
+   "i": 420,
+   "n": 6097,
+   "som": "",
+   "en": "reproduce with any creature, whether clean or mutated.",
+   "pt": "mutante."
+  },
+  {
+   "i": 421,
+   "n": 6098,
+   "som": "",
+   "en": "Other side effects include an alteration of pigment of",
+   "pt": "Outros efeitos colaterais incluem uma alteração do pigmento da"
+  },
+  {
+   "i": 422,
+   "n": 6099,
+   "som": "",
+   "en": "the epidermis.  The life expectancy is increased by 10%.",
+   "pt": "epiderme. A expectativa de vida aumenta em 10%. O intelecto é"
+  },
+  {
+   "i": 423,
+   "n": 6100,
+   "som": "",
+   "en": "Intellect is decreased by this strain by 30%.",
+   "pt": "reduzido em 30% por esta cepa."
+  },
+  {
+   "i": 424,
+   "n": 6101,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 425,
+   "n": 6102,
+   "som": "",
+   "en": "• Conclusions",
+   "pt": "• Conclusões"
+  },
+  {
+   "i": 426,
+   "n": 6103,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 427,
+   "n": 6104,
+   "som": "",
+   "en": "Based on this information, I would extrapolate that we ",
+   "pt": "Com base nessas informações, eu extrapolaria que poderíamos"
+  },
+  {
+   "i": 428,
+   "n": 6105,
+   "som": "",
+   "en": "could simply outlive these mutants. However, based on",
+   "pt": "simplesmente sobreviver a esses mutantes. Porém, dado que"
+  },
+  {
+   "i": 429,
+   "n": 6106,
+   "som": "",
+   "en": "the fact that these mutants have a super high",
+   "pt": "eles têm uma concentração altíssima do vírus, é razoável"
+  },
+  {
+   "i": 430,
+   "n": 6107,
+   "som": "",
+   "en": "concentration of the virus, it stands to reason that",
+   "pt": "supor que exista algum lugar que os esteja criando."
+  },
+  {
+   "i": 431,
+   "n": 6108,
+   "som": "",
+   "en": "there could be some place which is creating them.",
+   "pt": "Quanto a onde esse lugar pode ser, não me arrisco a um"
+  },
+  {
+   "i": 432,
+   "n": 6109,
+   "som": "",
+   "en": "As to where they could be, I cannot hazard a guess.",
+   "pt": "palpite."
+  },
+  {
+   "i": 433,
+   "n": 6110,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 434,
+   "n": 7000,
+   "som": "",
+   "en": "My father was a security guard at a secret military base",
+   "pt": "Meu pai era segurança numa base militar secreta no"
+  },
+  {
+   "i": 435,
+   "n": 7001,
+   "som": "",
+   "en": "in the desert of southern California. A typical MP, I",
+   "pt": "deserto do sul da Califórnia. Um PM típico, lembro dele"
+  },
+  {
+   "i": 436,
+   "n": 7002,
+   "som": "",
+   "en": "remember mostly his strength.  When it came time for",
+   "pt": "sobretudo pela força. Quando chegou a hora da revolução,"
+  },
+  {
+   "i": 437,
+   "n": 7003,
+   "som": "",
+   "en": "the revolution, I respected his convictions. He stayed",
+   "pt": "respeitei as convicções dele. Ele ficou para trás, para"
+  },
+  {
+   "i": 438,
+   "n": 7004,
+   "som": "",
+   "en": "behind, to help those who were disabled and wounded,",
+   "pt": "ajudar os incapacitados e feridos, até os cientistas."
+  },
+  {
+   "i": 439,
+   "n": 7005,
+   "som": "",
+   "en": "even the scis. He put the well being of myself and my",
+   "pt": "Ele pôs o bem-estar de mim e da minha mãe nas mãos de"
+  },
+  {
+   "i": 440,
+   "n": 7006,
+   "som": "",
+   "en": "mother into the hands of his best friend, and ordered",
+   "pt": "seu melhor amigo e nos mandou ao deserto com os outros"
+  },
+  {
+   "i": 441,
+   "n": 7007,
+   "som": "",
+   "en": "us into the desert with the other rebels.",
+   "pt": "rebeldes."
+  },
+  {
+   "i": 442,
+   "n": 7008,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 443,
+   "n": 7009,
+   "som": "",
+   "en": "We, very few, marched into the wastes. The only thought",
+   "pt": "Nós, bem poucos, marchamos para os Ermos. O único pensamento"
+  },
+  {
+   "i": 444,
+   "n": 7010,
+   "som": "",
+   "en": "on my mind was that I would never see my father again.",
+   "pt": "na minha cabeça era que eu nunca mais veria meu pai. Ele"
+  },
+  {
+   "i": 445,
+   "n": 7011,
+   "som": "",
+   "en": "He knew that to stay behind was death. And still, he",
+   "pt": "sabia que ficar para trás era a morte. E mesmo assim ficou."
+  },
+  {
+   "i": 446,
+   "n": 7012,
+   "som": "",
+   "en": "stayed. He respected the flag, the CIC and the badge",
+   "pt": "Respeitava a bandeira, o Comandante em Chefe e o distintivo que"
+  },
+  {
+   "i": 447,
+   "n": 7013,
+   "som": "",
+   "en": "that he wore.",
+   "pt": "usava."
+  },
+  {
+   "i": 448,
+   "n": 7014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 449,
+   "n": 7015,
+   "som": "",
+   "en": "What an idiot.",
+   "pt": "Que idiota."
+  },
+  {
+   "i": 450,
+   "n": 7016,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 451,
+   "n": 7017,
+   "som": "",
+   "en": "He died for the sins of others. That will never happen",
+   "pt": "Ele morreu pelos pecados dos outros. Isso nunca mais vai"
+  },
+  {
+   "i": 452,
+   "n": 7018,
+   "som": "",
+   "en": "again to us. We will become self-sufficient. We will",
+   "pt": "acontecer conosco. Vamos nos tornar autossuficientes. Vamos nos"
+  },
+  {
+   "i": 453,
+   "n": 7019,
+   "som": "",
+   "en": "become keepers of knowledge and lore. We will survive",
+   "pt": "tornar guardiões do conhecimento e da tradição. Vamos sobreviver"
+  },
+  {
+   "i": 454,
+   "n": 7020,
+   "som": "",
+   "en": "the end of civilization. We will take responsibility",
+   "pt": "ao fim da civilização. Vamos assumir a responsabilidade"
+  },
+  {
+   "i": 455,
+   "n": 7021,
+   "som": "",
+   "en": "for our actions, and we will hold accountable the",
+   "pt": "por nossos atos e cobrar a responsabilidade pelos atos dos"
+  },
+  {
+   "i": 456,
+   "n": 7022,
+   "som": "",
+   "en": "actions of others.",
+   "pt": "outros."
+  },
+  {
+   "i": 457,
+   "n": 7023,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 458,
+   "n": 7024,
+   "som": "",
+   "en": "This I pledge to you, Maxson, my son. The Brotherhood",
+   "pt": "Isto eu prometo a você, Maxson, meu filho. A Irmandade do Aço"
+  },
+  {
+   "i": 459,
+   "n": 7025,
+   "som": "",
+   "en": "of Steel is justly named. We are a Brotherhood. Unlike",
+   "pt": "tem um nome justo. Somos uma Irmandade. Ao contrário do meu"
+  },
+  {
+   "i": 460,
+   "n": 7026,
+   "som": "",
+   "en": "my father, we will stand back to back with those that",
+   "pt": "pai, ficaremos lado a lado com aqueles que partilham nossas"
+  },
+  {
+   "i": 461,
+   "n": 7027,
+   "som": "",
+   "en": "share our convictions and beliefs. We are Steel. We are",
+   "pt": "convicções e crenças. Somos Aço. Somos duros. Fomos afiados até"
+  },
+  {
+   "i": 462,
+   "n": 7028,
+   "som": "",
+   "en": "hard. We have been sharpened to and edge.",
+   "pt": "ter fio."
+  },
+  {
+   "i": 463,
+   "n": 7029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 464,
+   "n": 7030,
+   "som": "",
+   "en": "Always remember the fires that we were forged in.",
+   "pt": "Lembre-se sempre das chamas em que fomos forjados."
+  },
+  {
+   "i": 465,
+   "n": 7031,
+   "som": "",
+   "en": "Never forget. ",
+   "pt": "Nunca esqueça. "
+  },
+  {
+   "i": 466,
+   "n": 7032,
+   "som": "",
+   "en": "The motto from a previous time, and our motto now.",
+   "pt": "O lema de um tempo passado, e o nosso lema agora."
+  },
+  {
+   "i": 467,
+   "n": 7033,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 468,
+   "n": 8000,
+   "som": "",
+   "en": "Message sent: Base, this is Scavenger Team two come in.",
+   "pt": "Mensagem enviada: Base, aqui é a Equipe de Saqueadores dois."
+  },
+  {
+   "i": 469,
+   "n": 8001,
+   "som": "",
+   "en": "Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 470,
+   "n": 8002,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 471,
+   "n": 8003,
+   "som": "",
+   "en": "Message received: We're reading you loud an clear, go",
+   "pt": "Mensagem recebida: Estamos ouvindo alto e claro, pode falar."
+  },
+  {
+   "i": 472,
+   "n": 8004,
+   "som": "",
+   "en": "ahead. Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 473,
+   "n": 8005,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 474,
+   "n": 8006,
+   "som": "",
+   "en": "Message sent: We've collected four males, two females,",
+   "pt": "Mensagem enviada: Recolhemos da caravana quatro homens,"
+  },
+  {
+   "i": 475,
+   "n": 8007,
+   "som": "",
+   "en": "and their supplies from the caravan. They're not too ",
+   "pt": "duas mulheres e os suprimentos deles. Não estão muito"
+  },
+  {
+   "i": 476,
+   "n": 8008,
+   "som": "",
+   "en": "badly contaminated. Tell the Lieutenent that we're ",
+   "pt": "contaminados. Avisem o Tenente que vamos mandá-los na"
+  },
+  {
+   "i": 477,
+   "n": 8009,
+   "som": "",
+   "en": "sending them ahead, they might be able to survive the",
+   "pt": "frente, talvez sobrevivam ao processo. Vamos esperar aqui"
+  },
+  {
+   "i": 478,
+   "n": 8010,
+   "som": "",
+   "en": "process. We're going to wait here for a few more days",
+   "pt": "mais alguns dias para tentar interceptar outra caravana."
+  },
+  {
+   "i": 479,
+   "n": 8011,
+   "som": "",
+   "en": " to try and intercept another caravan. Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 480,
+   "n": 8011,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 481,
+   "n": 8012,
+   "som": "",
+   "en": "Message received: Roger that.  Were any casulties ",
+   "pt": "Mensagem recebida: Entendido. Houve alguma baixa durante a"
+  },
+  {
+   "i": 482,
+   "n": 8013,
+   "som": "",
+   "en": "accrued during the acquisition? Over.",
+   "pt": "aquisição? Câmbio."
+  },
+  {
+   "i": 483,
+   "n": 8014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 484,
+   "n": 8015,
+   "som": "",
+   "en": "Message sent: Negative. Another clean sweep. Base, also",
+   "pt": "Mensagem enviada: Negativo. Mais uma limpeza total. Base,"
+  },
+  {
+   "i": 485,
+   "n": 8016,
+   "som": "",
+   "en": "tell Scavenger Team one that we've run across the same",
+   "pt": "avisem também a Equipe de Saqueadores um que encontramos o mesmo"
+  },
+  {
+   "i": 486,
+   "n": 8017,
+   "som": "",
+   "en": "problem they had. One of our scouts did not return from",
+   "pt": "problema que eles tiveram. Um dos nossos batedores não voltou"
+  },
+  {
+   "i": 487,
+   "n": 8018,
+   "som": "",
+   "en": "his perimeter patrol. A few of our other scouts reported",
+   "pt": "da patrulha de perímetro. Alguns outros batedores relataram"
+  },
+  {
+   "i": 488,
+   "n": 8019,
+   "som": "",
+   "en": "that there was something big and fast seen near our",
+   "pt": "que algo grande e rápido foi visto perto do nosso acampamento"
+  },
+  {
+   "i": 489,
+   "n": 8020,
+   "som": "",
+   "en": "camp last night.  I'll be checking it out personally ",
+   "pt": "ontem à noite. Vou verificar pessoalmente às 0600 de amanhã."
+  },
+  {
+   "i": 490,
+   "n": 8021,
+   "som": "",
+   "en": "at 0600 hours tomorrow morning. Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 491,
+   "n": 8022,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 492,
+   "n": 8023,
+   "som": "",
+   "en": "Message received: Copy. We'll be awaiting your report.",
+   "pt": "Mensagem recebida: Entendido. Aguardaremos seu relatório."
+  },
+  {
+   "i": 493,
+   "n": 8024,
+   "som": "",
+   "en": "If possible, try to capture it.  The Master would be",
+   "pt": "Se possível, tente capturar a coisa. O Mestre ficaria muito"
+  },
+  {
+   "i": 494,
+   "n": 8025,
+   "som": "",
+   "en": "very pleased. Over.",
+   "pt": "satisfeito. Câmbio."
+  },
+  {
+   "i": 495,
+   "n": 8026,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 496,
+   "n": 9000,
+   "som": "",
+   "en": "• Oct 10, 2077",
+   "pt": "• 10 out. 2077"
+  },
+  {
+   "i": 497,
+   "n": 9001,
+   "som": "",
+   "en": "I, Roger Maxson, Captain, serial number 072389 have",
+   "pt": "Eu, Roger Maxson, Capitão, número de série 072389, comecei"
+  },
+  {
+   "i": 498,
+   "n": 9002,
+   "som": "",
+   "en": "started this log because it doesn't look good for any of",
+   "pt": "este registro porque a situação não está boa para nenhum de"
+  },
+  {
+   "i": 499,
+   "n": 9003,
+   "som": "",
+   "en": "us, and I'd like for people to know what really happened",
+   "pt": "nós, e quero que as pessoas saibam o que realmente aconteceu"
+  },
+  {
+   "i": 500,
+   "n": 9004,
+   "som": "",
+   "en": "here. ",
+   "pt": "aqui."
+  },
+  {
+   "i": 501,
+   "n": 9005,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 502,
+   "n": 9006,
+   "som": "",
+   "en": "All hell broke loose when we finally discovered what",
+   "pt": "O inferno se abriu quando finalmente descobrimos o que aqueles"
+  },
+  {
+   "i": 503,
+   "n": 9007,
+   "som": "",
+   "en": "those scientist bastards were up to. The Colonel has",
+   "pt": "cientistas desgraçados andavam fazendo. O Coronel se trancou"
+  },
+  {
+   "i": 504,
+   "n": 9008,
+   "som": "",
+   "en": "locked himself in his office and seems to be having",
+   "pt": "no escritório e parece estar tendo algum tipo de colapso."
+  },
+  {
+   "i": 505,
+   "n": 9009,
+   "som": "",
+   "en": "some sort of breakdown. The men are screaming for blood.",
+   "pt": "Os homens gritam por sangue. Eles olham para mim em busca de"
+  },
+  {
+   "i": 506,
+   "n": 9010,
+   "som": "",
+   "en": "They're looking to me for answers, and I'm not sure",
+   "pt": "respostas e eu não sei o que fazer. Mas alguém tem de fazer"
+  },
+  {
+   "i": 507,
+   "n": 9011,
+   "som": "",
+   "en": "what to do. Someone has to do something, though, before",
+   "pt": "alguma coisa antes que este lugar afunde num banho de sangue"
+  },
+  {
+   "i": 508,
+   "n": 9012,
+   "som": "",
+   "en": "this place sinks into an anarchistic bloodbath.",
+   "pt": "anárquico."
+  },
+  {
+   "i": 509,
+   "n": 9013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 510,
+   "n": 9014,
+   "som": "",
+   "en": "• Oct. 12 2077",
+   "pt": "• 12 out. 2077"
+  },
+  {
+   "i": 511,
+   "n": 9015,
+   "som": "",
+   "en": "Every time we get a report from higher up things get",
+   "pt": "Cada vez que recebemos um relatório de cima, as coisas pioram"
+  },
+  {
+   "i": 512,
+   "n": 9016,
+   "som": "",
+   "en": "worse here. The war is going in a very bad direction and",
+   "pt": "aqui. A guerra vai muito mal e este lugar está prestes a"
+  },
+  {
+   "i": 513,
+   "n": 9017,
+   "som": "",
+   "en": "this place is about to go into full mutiny, with all the",
+   "pt": "entrar em motim total, com todo o caos que isso traz. Hoje"
+  },
+  {
+   "i": 514,
+   "n": 9018,
+   "som": "",
+   "en": "chaos it brings. I stopped one of the men from executing",
+   "pt": "impedi um dos homens de executar um cientista e exigi que"
+  },
+  {
+   "i": 515,
+   "n": 9019,
+   "som": "",
+   "en": "a scientist today, and demanded that we interrogate",
+   "pt": "interrogássemos todos para descobrir quais eram as ordens"
+  },
+  {
+   "i": 516,
+   "n": 9020,
+   "som": "",
+   "en": "them to find out what their orders were.",
+   "pt": "deles."
+  },
+  {
+   "i": 517,
+   "n": 9021,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 518,
+   "n": 9022,
+   "som": "",
+   "en": "• Oct.13 2077 ",
+   "pt": "• 13 out. 2077 "
+  },
+  {
+   "i": 519,
+   "n": 9023,
+   "som": "",
+   "en": "I killed a man today. I was interrogating Chief",
+   "pt": "Hoje matei um homem. Eu interrogava o Cientista-Chefe"
+  },
+  {
+   "i": 520,
+   "n": 9024,
+   "som": "",
+   "en": "Scientist Anderson and he was giving me the full details",
+   "pt": "Anderson e ele me dava todos os detalhes dos experimentos"
+  },
+  {
+   "i": 521,
+   "n": 9025,
+   "som": "",
+   "en": "of their inhuman experiments. He said his orders came",
+   "pt": "desumanos deles. Disse que as ordens vinham do"
+  },
+  {
+   "i": 522,
+   "n": 9026,
+   "som": "",
+   "en": "from the government, but I didn't buy it. He started",
+   "pt": "governo, mas não acreditei. Ele começou a gritar que"
+  },
+  {
+   "i": 523,
+   "n": 9027,
+   "som": "",
+   "en": "screaming about how he was following orders, how he was",
+   "pt": "seguia ordens, que era um militar, e eu simplesmente"
+  },
+  {
+   "i": 524,
+   "n": 9028,
+   "som": "",
+   "en": "a military man, and I just shot him. I tell myself it",
+   "pt": "atirei. Digo a mim mesmo que foi para evitar um"
+  },
+  {
+   "i": 525,
+   "n": 9029,
+   "som": "",
+   "en": "was to keep him from causing a full mutiny among the",
+   "pt": "motim total entre os homens, mas não tenho tanta"
+  },
+  {
+   "i": 526,
+   "n": 9030,
+   "som": "",
+   "en": "men, but I'm not so sure.",
+   "pt": "certeza."
+  },
+  {
+   "i": 527,
+   "n": 9031,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 528,
+   "n": 9032,
+   "som": "",
+   "en": "• Oct.15 2077",
+   "pt": "• 15 out. 2077"
+  },
+  {
+   "i": 529,
+   "n": 9033,
+   "som": "",
+   "en": "I tried again to speak to the colonel through the door, ",
+   "pt": "Tentei de novo falar com o coronel pela porta, mas ele parece"
+  },
+  {
+   "i": 530,
+   "n": 9034,
+   "som": "",
+   "en": "but he seems to have completely lost touch with reality.",
+   "pt": "ter perdido totalmente o contato com a realidade. Arrombei a"
+  },
+  {
+   "i": 531,
+   "n": 9035,
+   "som": "",
+   "en": "I broke down the door with several of the men just in ",
+   "pt": "porta com vários homens, bem a tempo de vê-lo estourar a própria"
+  },
+  {
+   "i": 532,
+   "n": 9036,
+   "som": "",
+   "en": "time to watch him blow his head off. Right before he ",
+   "pt": "cabeça. Pouco antes de apertar o gatilho, ele disse que sentia"
+  },
+  {
+   "i": 533,
+   "n": 9037,
+   "som": "",
+   "en": "pulled the trigger he said he was sorry.",
+   "pt": "muito."
+  },
+  {
+   "i": 534,
+   "n": 9038,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 535,
+   "n": 9039,
+   "som": "",
+   "en": "• Oct. 18 2077",
+   "pt": "• 18 out. 2077"
+  },
+  {
+   "i": 536,
+   "n": 9040,
+   "som": "",
+   "en": "By killing the egghead, I seem to have confirmed my ",
+   "pt": "Ao matar o cabeça de ovo, parece que confirmei minha"
+  },
+  {
+   "i": 537,
+   "n": 9041,
+   "som": "",
+   "en": "position as leader of the men. They follow me without ",
+   "pt": "posição como líder dos homens. Agora eles me seguem sem"
+  },
+  {
+   "i": 538,
+   "n": 9042,
+   "som": "",
+   "en": "question now. The interrogations invariably end up being",
+   "pt": "questionar. Os interrogatórios sempre acabam em execuções."
+  },
+  {
+   "i": 539,
+   "n": 9043,
+   "som": "",
+   "en": "executions. Shellman held out the longest, but the end ",
+   "pt": "Shellman resistiu mais tempo, mas o resultado foi o mesmo."
+  },
+  {
+   "i": 540,
+   "n": 9044,
+   "som": "",
+   "en": "result was the same. Her arguments about orders were",
+   "pt": "Os argumentos dela sobre ordens eram específicos demais"
+  },
+  {
+   "i": 541,
+   "n": 9045,
+   "som": "",
+   "en": "a bit too specific to be completely made up. I'm getting",
+   "pt": "para serem inventados. Estou com uma péssima sensação no"
+  },
+  {
+   "i": 542,
+   "n": 9046,
+   "som": "",
+   "en": "a real bad feeling in my gut about how this is all going",
+   "pt": "estômago sobre como tudo isto vai acabar. Já nem minto"
+  },
+  {
+   "i": 543,
+   "n": 9047,
+   "som": "",
+   "en": "to end up. I don't even lie to myself anymore about my ",
+   "pt": "mais para mim mesmo sobre meus motivos para executar os"
+  },
+  {
+   "i": 544,
+   "n": 9048,
+   "som": "",
+   "en": "reasons for executing the scientists.",
+   "pt": "cientistas."
+  },
+  {
+   "i": 545,
+   "n": 9049,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 546,
+   "n": 9050,
+   "som": "",
+   "en": "• Oct.20 2077",
+   "pt": "• 20 out. 2077"
+  },
+  {
+   "i": 547,
+   "n": 9051,
+   "som": "",
+   "en": "I finally replied to the outside world over our radio.",
+   "pt": "Finalmente respondi ao mundo exterior pelo nosso"
+  },
+  {
+   "i": 548,
+   "n": 9052,
+   "som": "",
+   "en": "I don't know why they never sent anyone here to see",
+   "pt": "rádio. Não sei por que nunca mandaram ninguém ver o que"
+  },
+  {
+   "i": 549,
+   "n": 9053,
+   "som": "",
+   "en": "what was happening when we stopped responding to their",
+   "pt": "acontecia quando paramos de responder às transmissões."
+  },
+  {
+   "i": 550,
+   "n": 9054,
+   "som": "",
+   "en": "transmissions. It doesn't make any sense. Well, they'll",
+   "pt": "Não faz sentido. Bem, agora vão vir. Declarei que"
+  },
+  {
+   "i": 551,
+   "n": 9055,
+   "som": "",
+   "en": "come now. I declared ourselves seceded from the union.",
+   "pt": "nos separamos da União. Jefferson Davis que morra"
+  },
+  {
+   "i": 552,
+   "n": 9056,
+   "som": "",
+   "en": "Jefferson Davis, eat your heart out.",
+   "pt": "de inveja."
+  },
+  {
+   "i": 553,
+   "n": 9057,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 554,
+   "n": 9058,
+   "som": "",
+   "en": "• Oct.22 2077",
+   "pt": "• 22 out. 2077"
+  },
+  {
+   "i": 555,
+   "n": 9059,
+   "som": "",
+   "en": "What the hell is going on? We declare ourselves to be in",
+   "pt": "Que diabos está acontecendo? Declaramos deserção total"
+  },
+  {
+   "i": 556,
+   "n": 9060,
+   "som": "",
+   "en": "full desertion from the army and no longer under the",
+   "pt": "do exército e que não estamos mais sob o comando do"
+  },
+  {
+   "i": 557,
+   "n": 9061,
+   "som": "",
+   "en": "Government's command and what happens? Nothing.",
+   "pt": "Governo, e o que acontece? Nada. Algo ruim está para"
+  },
+  {
+   "i": 558,
+   "n": 9062,
+   "som": "",
+   "en": "Something bad is coming down.",
+   "pt": "vir."
+  },
+  {
+   "i": 559,
+   "n": 9063,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 560,
+   "n": 9064,
+   "som": "",
+   "en": "• Oct. 23 2077",
+   "pt": "• 23 out. 2077"
+  },
+  {
+   "i": 561,
+   "n": 9065,
+   "som": "",
+   "en": "I can't believe those bastards finally did it. Damn them",
+   "pt": "Não acredito que aqueles desgraçados finalmente fizeram"
+  },
+  {
+   "i": 562,
+   "n": 9066,
+   "som": "",
+   "en": "all to hell. They finally let the A-bombs fly. We were ",
+   "pt": "isso. Que vão todos para o inferno. Finalmente soltaram as"
+  },
+  {
+   "i": 563,
+   "n": 9067,
+   "som": "",
+   "en": "right in the middle of trying to pry the real story out ",
+   "pt": "bombas atômicas. Estávamos no meio da tentativa de arrancar"
+  },
+  {
+   "i": 564,
+   "n": 9068,
+   "som": "",
+   "en": "of von Felden when we completely lost contact.  I have a ",
+   "pt": "a verdadeira história de von Felden quando perdemos todo o"
+  },
+  {
+   "i": 565,
+   "n": 9069,
+   "som": "",
+   "en": "feeling the research center was hit hard. I don't know ",
+   "pt": "contato. Tenho a sensação de que o centro de pesquisa foi"
+  },
+  {
+   "i": 566,
+   "n": 9070,
+   "som": "",
+   "en": "why, just call it a gut feeling. It seems inconceivable ",
+   "pt": "duramente atingido. Não sei por quê, é só um pressentimento."
+  },
+  {
+   "i": 567,
+   "n": 9071,
+   "som": "",
+   "en": "that we were not targeted. I'm sure China will make up ",
+   "pt": "Parece inconcebível que não tenhamos sido alvo. Tenho certeza de"
+  },
+  {
+   "i": 568,
+   "n": 9072,
+   "som": "",
+   "en": "for that oversight real soon. Luckily, we had moved our ",
+   "pt": "que a China corrigirá esse descuido muito em breve. Por sorte,"
+  },
+  {
+   "i": 569,
+   "n": 9073,
+   "som": "",
+   "en": "families from outside into the facility the day before ",
+   "pt": "trouxemos nossas famílias de fora para dentro da instalação"
+  },
+  {
+   "i": 570,
+   "n": 9074,
+   "som": "",
+   "en": "yesterday. We do not yet know if the fallout has reached ",
+   "pt": "anteontem. Ainda não sabemos se a precipitação radioativa chegou"
+  },
+  {
+   "i": 571,
+   "n": 9075,
+   "som": "",
+   "en": "this area.",
+   "pt": "a esta área."
+  },
+  {
+   "i": 572,
+   "n": 9076,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 573,
+   "n": 9077,
+   "som": "",
+   "en": "• Oct. 25 2077",
+   "pt": "• 25 out. 2077"
+  },
+  {
+   "i": 574,
+   "n": 9078,
+   "som": "",
+   "en": "Sgt. Platner volunteered to go outside today to take ",
+   "pt": "O Sgt. Platner se ofereceu para sair hoje e fazer"
+  },
+  {
+   "i": 575,
+   "n": 9079,
+   "som": "",
+   "en": "specific readings on the atmosphere. It seems the ",
+   "pt": "leituras específicas da atmosfera. Parece que a"
+  },
+  {
+   "i": 576,
+   "n": 9080,
+   "som": "",
+   "en": "radiation has not spread this far. Since he was wearing ",
+   "pt": "radiação não chegou tão longe. Como ele usava a"
+  },
+  {
+   "i": 577,
+   "n": 9081,
+   "som": "",
+   "en": "his power armor, there was no threat to him from ",
+   "pt": "armadura potente, não havia ameaça de radiação,"
+  },
+  {
+   "i": 578,
+   "n": 9082,
+   "som": "",
+   "en": "radiation, but if he had been exposed he would have had ",
+   "pt": "mas, se tivesse sido exposto, teria de ser exilado."
+  },
+  {
+   "i": 579,
+   "n": 9083,
+   "som": "",
+   "en": "to be exiled. We don't have adequate decontamination ",
+   "pt": "Não temos instalações adequadas de descontaminação"
+  },
+  {
+   "i": 580,
+   "n": 9084,
+   "som": "",
+   "en": "facilities here.",
+   "pt": "aqui."
+  },
+  {
+   "i": 581,
+   "n": 9085,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 582,
+   "n": 9086,
+   "som": "",
+   "en": "• Oct. 26 2077",
+   "pt": "• 26 out. 2077"
+  },
+  {
+   "i": 583,
+   "n": 9087,
+   "som": "",
+   "en": "I convinced the men that we should bury the scientists. ",
+   "pt": "Convenci os homens de que devíamos enterrar os cientistas."
+  },
+  {
+   "i": 584,
+   "n": 9088,
+   "som": "",
+   "en": "I don't know why... perhaps it was to ease my conscience.",
+   "pt": "Não sei por quê... talvez para aliviar minha consciência. Só"
+  },
+  {
+   "i": 585,
+   "n": 9089,
+   "som": "",
+   "en": "I finally started to believe their stories when the last ",
+   "pt": "comecei a acreditar nas histórias deles quando o último estava"
+  },
+  {
+   "i": 586,
+   "n": 9090,
+   "som": "",
+   "en": "one was dying.  ",
+   "pt": "morrendo."
+  },
+  {
+   "i": 587,
+   "n": 9091,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 588,
+   "n": 9092,
+   "som": "",
+   "en": "My God, what have I become? ",
+   "pt": "Meu Deus, no que me tornei? "
+  },
+  {
+   "i": 589,
+   "n": 9093,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 590,
+   "n": 9094,
+   "som": "",
+   "en": "• Oct. 27 2077",
+   "pt": "• 27 out. 2077"
+  },
+  {
+   "i": 591,
+   "n": 9095,
+   "som": "",
+   "en": "We're leaving this godforsaken place today. I'm leading ",
+   "pt": "Estamos deixando este lugar amaldiçoado hoje. Estou liderando"
+  },
+  {
+   "i": 592,
+   "n": 9096,
+   "som": "",
+   "en": "the exodus to the old government bunker at Lost Hills. ",
+   "pt": "o êxodo para o antigo bunker do governo nas Colinas Perdidas. Deixo"
+  },
+  {
+   "i": 593,
+   "n": 9097,
+   "som": "",
+   "en": "I'm leaving this log behind to be buried when this place",
+   "pt": "este registro aqui para ser enterrado quando este lugar for"
+  },
+  {
+   "i": 594,
+   "n": 9098,
+   "som": "",
+   "en": "goes in the next exchange. Who knows, maybe someone",
+   "pt": "pelos ares na próxima troca. Quem sabe alguém o encontre um"
+  },
+  {
+   "i": 595,
+   "n": 9099,
+   "som": "",
+   "en": "will find it someday.....",
+   "pt": "dia....."
+  },
+  {
+   "i": 596,
+   "n": 9100,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 597,
+   "n": 10000,
+   "som": "",
+   "en": "The Exodus from the accursed base was a trying time for",
+   "pt": "O Êxodo da base maldita foi um período de provação para os"
+  },
+  {
+   "i": 598,
+   "n": 10001,
+   "som": "",
+   "en": "the men and their families. While there was no ",
+   "pt": "homens e suas famílias. Embora não houvesse precipitação"
+  },
+  {
+   "i": 599,
+   "n": 10002,
+   "som": "",
+   "en": "radioactive fallout to contend with, they were ",
+   "pt": "radioativa com que lidar, eles eram frequentemente assolados"
+  },
+  {
+   "i": 600,
+   "n": 10003,
+   "som": "",
+   "en": "frequently beset by the fallout of humanity. Roving ",
+   "pt": "pela precipitação da humanidade. Bandos errantes de invasores"
+  },
+  {
+   "i": 601,
+   "n": 10004,
+   "som": "",
+   "en": "bands of psychotic marauders attempted several attacks ",
+   "pt": "psicóticos tentaram vários ataques contra aquele nobre"
+  },
+  {
+   "i": 602,
+   "n": 10005,
+   "som": "",
+   "en": "on that noble group. ",
+   "pt": "grupo."
+  },
+  {
+   "i": 603,
+   "n": 10006,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 604,
+   "n": 10007,
+   "som": "",
+   "en": "The company itself was in no danger, for they wore the ",
+   "pt": "A companhia em si não corria perigo, pois vestia a Armadura"
+  },
+  {
+   "i": 605,
+   "n": 10008,
+   "som": "",
+   "en": "Armor of Power. Members of their families were not so ",
+   "pt": "Potente. Os membros de suas famílias não tiveram a mesma"
+  },
+  {
+   "i": 606,
+   "n": 10009,
+   "som": "",
+   "en": "lucky. Once the vermin found out they were easily ",
+   "pt": "sorte. Quando os vermes descobriram que eram repelidos"
+  },
+  {
+   "i": 607,
+   "n": 10010,
+   "som": "",
+   "en": "repelled, they began to fire on the unarmed civilians ",
+   "pt": "com facilidade, passaram a atirar nos civis desarmados à"
+  },
+  {
+   "i": 608,
+   "n": 10011,
+   "som": "",
+   "en": "from a distance. ",
+   "pt": "distância."
+  },
+  {
+   "i": 609,
+   "n": 10012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 610,
+   "n": 10013,
+   "som": "",
+   "en": "They took a great many casualties, yet for every member",
+   "pt": "Sofreram muitas baixas, mas, para cada membro do Êxodo"
+  },
+  {
+   "i": 611,
+   "n": 10014,
+   "som": "",
+   "en": "of the Exodus that was struck down in this way, our ",
+   "pt": "abatido assim, nossos nobres irmãos tiraram duas vidas dos"
+  },
+  {
+   "i": 612,
+   "n": 10015,
+   "som": "",
+   "en": "noble brethren took two lives from the wasteland.",
+   "pt": "Ermos."
+  },
+  {
+   "i": 613,
+   "n": 10016,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 614,
+   "n": 10017,
+   "som": "",
+   "en": "Finally, the forefathers came to the safety of the ",
+   "pt": "Por fim, os antepassados chegaram à segurança do bunker. O"
+  },
+  {
+   "i": 615,
+   "n": 10018,
+   "som": "",
+   "en": "bunker. Capt. Maxson, the great deliverer, decreed this",
+   "pt": "Capitão Maxson, o grande libertador, decretou que seria o nosso"
+  },
+  {
+   "i": 616,
+   "n": 10019,
+   "som": "",
+   "en": "to be our new home, and all was well.",
+   "pt": "novo lar, e tudo ficou bem."
+  },
+  {
+   "i": 617,
+   "n": 10020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 618,
+   "n": 10021,
+   "som": "",
+   "en": "In the fullness of time the bunker became our home, our",
+   "pt": "Com o tempo, o bunker se tornou nosso lar, nosso templo e"
+  },
+  {
+   "i": 619,
+   "n": 10022,
+   "som": "",
+   "en": "temple and our salvation from the terrors of the outside",
+   "pt": "nossa salvação dos terrores do mundo exterior. Começamos"
+  },
+  {
+   "i": 620,
+   "n": 10023,
+   "som": "",
+   "en": "world. We began to build and shape our fortress into ",
+   "pt": "a construir e moldar nossa fortaleza em algo glorioso,"
+  },
+  {
+   "i": 621,
+   "n": 10024,
+   "som": "",
+   "en": "something glorious, the beauty of which the ",
+   "pt": "cuja beleza o mundo desprovido de tecnologia jamais"
+  },
+  {
+   "i": 622,
+   "n": 10025,
+   "som": "",
+   "en": "technologically bereft world had never seen before.",
+   "pt": "vira."
+  },
+  {
+   "i": 623,
+   "n": 10026,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 624,
+   "n": 10027,
+   "som": "",
+   "en": "Yet there were those who sought still more. These ",
+   "pt": "Mas havia aqueles que ainda buscavam mais. Essas almas"
+  },
+  {
+   "i": 625,
+   "n": 10028,
+   "som": "",
+   "en": "restless souls demanded we look to the southeast for ",
+   "pt": "inquietas exigiram que olhássemos para o sudeste, em"
+  },
+  {
+   "i": 626,
+   "n": 10029,
+   "som": "",
+   "en": "the advanced technology that was supposedly housed ",
+   "pt": "busca da tecnologia avançada que supostamente estava"
+  },
+  {
+   "i": 627,
+   "n": 10030,
+   "som": "",
+   "en": "there.",
+   "pt": "lá."
+  },
+  {
+   "i": 628,
+   "n": 10031,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 629,
+   "n": 10032,
+   "som": "",
+   "en": "Capt. Maxson warned these impetuous youths that the",
+   "pt": "O Capitão Maxson avisou a esses jovens impetuosos que o"
+  },
+  {
+   "i": 630,
+   "n": 10033,
+   "som": "",
+   "en": "research facility was doubtlessly destroyed when we",
+   "pt": "complexo de pesquisas fora sem dúvida destruído quando fomos"
+  },
+  {
+   "i": 631,
+   "n": 10034,
+   "som": "",
+   "en": "were spared, but they would not hear his words. They",
+   "pt": "poupados, mas eles não quiseram ouvir. Vestiram suas armaduras"
+  },
+  {
+   "i": 632,
+   "n": 10035,
+   "som": "",
+   "en": "took their sanctified armor and headed off to find their",
+   "pt": "sagradas e partiram em busca do seu Santo Graal, não sem antes"
+  },
+  {
+   "i": 633,
+   "n": 10036,
+   "som": "",
+   "en": "Holy Grail, but not before they spoke the Deliverer's",
+   "pt": "pronunciar o nome do Libertador em vão, questionando sua própria"
+  },
+  {
+   "i": 634,
+   "n": 10037,
+   "som": "",
+   "en": "name in vain, questioning his very bravery!",
+   "pt": "coragem!"
+  },
+  {
+   "i": 635,
+   "n": 10038,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 636,
+   "n": 10039,
+   "som": "",
+   "en": "These men were never heard from again.",
+   "pt": "Nunca mais se teve notícia desses homens."
+  },
+  {
+   "i": 637,
+   "n": 10040,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 638,
+   "n": 11000,
+   "som": "",
+   "en": "By my orders, as active commanding officer following",
+   "pt": "Por minha ordem, como oficial comandante em exercício após"
+  },
+  {
+   "i": 639,
+   "n": 11001,
+   "som": "",
+   "en": "the untimely death of Colonel Robert Spindel during",
+   "pt": "a morte prematura do Coronel Robert Spindel neste momento de"
+  },
+  {
+   "i": 640,
+   "n": 11002,
+   "som": "",
+   "en": "this time of crisis, the full base security team has",
+   "pt": "crise, toda a equipe de segurança da base foi enviada ao bunker"
+  },
+  {
+   "i": 641,
+   "n": 11003,
+   "som": "",
+   "en": "been deployed to the security bunker at Lost Hill.",
+   "pt": "de segurança das Colinas Perdidas."
+  },
+  {
+   "i": 642,
+   "n": 11004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 643,
+   "n": 11005,
+   "som": "",
+   "en": "This directive also includes the families of the",
+   "pt": "Esta diretiva também inclui as famílias dos oficiais e"
+  },
+  {
+   "i": 644,
+   "n": 11006,
+   "som": "",
+   "en": "officers and enlisted men.",
+   "pt": "praças."
+  },
+  {
+   "i": 645,
+   "n": 11007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 646,
+   "n": 11008,
+   "som": "",
+   "en": "Unless otherwise directed, from a proper ",
+   "pt": "Salvo determinação em contrário de um representante"
+  },
+  {
+   "i": 647,
+   "n": 11009,
+   "som": "",
+   "en": "representative of the War Department, this order ",
+   "pt": "legítimo do Departamento de Guerra, esta ordem vale como"
+  },
+  {
+   "i": 648,
+   "n": 11010,
+   "som": "",
+   "en": "will stand as written.",
+   "pt": "escrita."
+  },
+  {
+   "i": 649,
+   "n": 11011,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 650,
+   "n": 11012,
+   "som": "",
+   "en": "Operative 1: All military personnel, and their ",
+   "pt": "Ordem 1: Todo o pessoal militar e suas famílias devem desocupar"
+  },
+  {
+   "i": 651,
+   "n": 11013,
+   "som": "",
+   "en": "families, are to vacate the base by 0800, 25 Oct 2077.",
+   "pt": "a base até as 0800 de 25 de outubro de 2077. Todo o pessoal,"
+  },
+  {
+   "i": 652,
+   "n": 11014,
+   "som": "",
+   "en": "All personnel, travelling under command, will make ",
+   "pt": "viajando sob comando, seguirá para a base das Colinas Perdidas. Nenhuma"
+  },
+  {
+   "i": 653,
+   "n": 11015,
+   "som": "",
+   "en": "their way to Lost Hill base. No leave has been granted.",
+   "pt": "dispensa foi concedida."
+  },
+  {
+   "i": 654,
+   "n": 11016,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 655,
+   "n": 11017,
+   "som": "",
+   "en": "Operative 2: All civilian personnel are directed to ",
+   "pt": "Ordem 2: Todo o pessoal civil deve permanecer na"
+  },
+  {
+   "i": 656,
+   "n": 11018,
+   "som": "",
+   "en": "remain at base, pending orders from their legal command",
+   "pt": "base, aguardando ordens de sua estrutura de comando"
+  },
+  {
+   "i": 657,
+   "n": 11019,
+   "som": "",
+   "en": "structure.",
+   "pt": "legal."
+  },
+  {
+   "i": 658,
+   "n": 11020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 659,
+   "n": 11021,
+   "som": "",
+   "en": "Operative 3: Equipment deemed necessary to the survival",
+   "pt": "Ordem 3: Os equipamentos considerados necessários à"
+  },
+  {
+   "i": 660,
+   "n": 11022,
+   "som": "",
+   "en": "of base military personnel is to be immediately drawn ",
+   "pt": "sobrevivência do pessoal militar da base devem ser retirados"
+  },
+  {
+   "i": 661,
+   "n": 11023,
+   "som": "",
+   "en": "from stores. Proper authorization will follow, time ",
+   "pt": "do estoque imediatamente. A autorização formal virá, se o tempo"
+  },
+  {
+   "i": 662,
+   "n": 11024,
+   "som": "",
+   "en": "permitting.",
+   "pt": "permitir."
+  },
+  {
+   "i": 663,
+   "n": 11025,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 664,
+   "n": 11026,
+   "som": "",
+   "en": "Operative 4: All codes of military justice will be ",
+   "pt": "Ordem 4: Todos os códigos de justiça militar serão aplicados"
+  },
+  {
+   "i": 665,
+   "n": 11027,
+   "som": "",
+   "en": "harsly enforced, on military personnel and civilian ",
+   "pt": "com rigor, ao pessoal militar e civil em operações militares"
+  },
+  {
+   "i": 666,
+   "n": 11028,
+   "som": "",
+   "en": "personnel in joint military operations.",
+   "pt": "conjuntas."
+  },
+  {
+   "i": 667,
+   "n": 11029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 668,
+   "n": 11030,
+   "som": "",
+   "en": "Operative 5: Until such time as consistant and ",
+   "pt": "Ordem 5: Até que se possa estabelecer comunicação"
+  },
+  {
+   "i": 669,
+   "n": 11031,
+   "som": "",
+   "en": "authorized communication can be established with the ",
+   "pt": "consistente e autorizada com o Departamento de Guerra,"
+  },
+  {
+   "i": 670,
+   "n": 11032,
+   "som": "",
+   "en": "War Department, these orders will have precendence over",
+   "pt": "estas ordens terão precedência sobre quaisquer ordens"
+  },
+  {
+   "i": 671,
+   "n": 11033,
+   "som": "",
+   "en": "any previously established orders.",
+   "pt": "anteriores."
+  },
+  {
+   "i": 672,
+   "n": 11034,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 673,
+   "n": 11035,
+   "som": "",
+   "en": "Captain Maxson",
+   "pt": "Capitão Maxson"
+  },
+  {
+   "i": 674,
+   "n": 11036,
+   "som": "",
+   "en": "24 Oct 2077",
+   "pt": "24 out. 2077"
+  },
+  {
+   "i": 675,
+   "n": 11037,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 676,
+   "n": 12000,
+   "som": "",
+   "en": "                                                    0000 - 0004",
+   "pt": "                                                    0000 - 0004"
+  },
+  {
+   "i": 677,
+   "n": 12001,
+   "som": "",
+   "en": "I'm dying. I need to get this down before the pain",
+   "pt": "Estou morrendo. Preciso registrar isto antes que a dor me"
+  },
+  {
+   "i": 678,
+   "n": 12002,
+   "som": "",
+   "en": "overwhelms me.",
+   "pt": "domine."
+  },
+  {
+   "i": 679,
+   "n": 12003,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 680,
+   "n": 12004,
+   "som": "",
+   "en": "                                                    0005 - 0020",
+   "pt": "                                                    0005 - 0020"
+  },
+  {
+   "i": 681,
+   "n": 12005,
+   "som": "",
+   "en": "I can't believe that I was finally able to drag myself",
+   "pt": "Não acredito que finalmente consegui me arrastar para"
+  },
+  {
+   "i": 682,
+   "n": 12006,
+   "som": "",
+   "en": "out of that vat. The slime did not affect me, but I",
+   "pt": "fora daquele tanque. A gosma não me afetou, mas quase"
+  },
+  {
+   "i": 683,
+   "n": 12007,
+   "som": "",
+   "en": "nearly drowned. I don't know what happened to Harold-",
+   "pt": "me afoguei. Não sei o que aconteceu com Harold, ele"
+  },
+  {
+   "i": 684,
+   "n": 12008,
+   "som": "",
+   "en": "he was standing right next to me when the crane",
+   "pt": "estava ao meu lado quando o guindaste me jogou no"
+  },
+  {
+   "i": 685,
+   "n": 12009,
+   "som": "",
+   "en": "knocked me into the vat. He must have been killed or",
+   "pt": "tanque. Ele deve ter morrido, senão teria tentado me"
+  },
+  {
+   "i": 686,
+   "n": 12010,
+   "som": "",
+   "en": "he would have tried to help me. Francine is dead, killed",
+   "pt": "ajudar. Francine está morta, morta por um daqueles"
+  },
+  {
+   "i": 687,
+   "n": 12011,
+   "som": "",
+   "en": "by one of those robots.",
+   "pt": "robôs."
+  },
+  {
+   "i": 688,
+   "n": 12012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 689,
+   "n": 12013,
+   "som": "",
+   "en": "                                                    0021 - 0027",
+   "pt": "                                                    0021 - 0027"
+  },
+  {
+   "i": 690,
+   "n": 12014,
+   "som": "",
+   "en": "I have no idea how much time has passed. I was able to",
+   "pt": "Não faço ideia de quanto tempo se passou. Consegui"
+  },
+  {
+   "i": 691,
+   "n": 12015,
+   "som": "",
+   "en": "hack the computer to turn off the robots and record",
+   "pt": "invadir o computador para desligar os robôs e gravar"
+  },
+  {
+   "i": 692,
+   "n": 12016,
+   "som": "",
+   "en": "this, but now my mind is slipping away.",
+   "pt": "isto, mas agora minha mente está se esvaindo. Há muita"
+  },
+  {
+   "i": 693,
+   "n": 12017,
+   "som": "",
+   "en": "There is much pain...",
+   "pt": "dor..."
+  },
+  {
+   "i": 694,
+   "n": 12018,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 695,
+   "n": 12019,
+   "som": "",
+   "en": "                                                    0028 - 0043",
+   "pt": "                                                    0028 - 0043"
+  },
+  {
+   "i": 696,
+   "n": 12020,
+   "som": "",
+   "en": "The green slime that I was immersed in is the source",
+   "pt": "A gosma verde em que fui imerso é a origem de todas as mutações"
+  },
+  {
+   "i": 697,
+   "n": 12021,
+   "som": "",
+   "en": "of all the mutations we traced to here. My skin is",
+   "pt": "que rastreamos até aqui. Minha pele começou a infeccionar e"
+  },
+  {
+   "i": 698,
+   "n": 12022,
+   "som": "",
+   "en": "to fester and peel. In other areas it is bubbling and",
+   "pt": "descascar. Em outras áreas ela borbulha e começa a expelir uma"
+  },
+  {
+   "i": 699,
+   "n": 12023,
+   "som": "",
+   "en": "starting expelling a green mucus-like substance. Some",
+   "pt": "substância verde parecida com muco. Em alguns dias a dor é quase"
+  },
+  {
+   "i": 700,
+   "n": 12024,
+   "som": "",
+   "en": "days the pain is almost tolerable.",
+   "pt": "tolerável."
+  },
+  {
+   "i": 701,
+   "n": 12025,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 702,
+   "n": 12026,
+   "som": "",
+   "en": "                                                    0044 - 0057",
+   "pt": "                                                    0044 - 0057"
+  },
+  {
+   "i": 703,
+   "n": 12027,
+   "som": "",
+   "en": "I can actually walk a few steps again... It seems",
+   "pt": "Consigo até andar alguns passos de novo... Parece inconcebível"
+  },
+  {
+   "i": 704,
+   "n": 12028,
+   "som": "",
+   "en": "inconceivable that I dragged myself all the way up here",
+   "pt": "que eu tenha me arrastado até aqui em cima desde a sala"
+  },
+  {
+   "i": 705,
+   "n": 12029,
+   "som": "",
+   "en": "from the vat room. Strangely, I'm actually feeling",
+   "pt": "dos tanques. Estranhamente, estou me sentindo mais forte,"
+  },
+  {
+   "i": 706,
+   "n": 12030,
+   "som": "",
+   "en": "stronger, though I'm still in a lot of pain. Everything",
+   "pt": "embora ainda sinta muita dor. Tudo parece estar ficando"
+  },
+  {
+   "i": 707,
+   "n": 12031,
+   "som": "",
+   "en": "seems to be getting smaller.",
+   "pt": "menor."
+  },
+  {
+   "i": 708,
+   "n": 12032,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 709,
+   "n": 12033,
+   "som": "",
+   "en": "                                                    0058 - 0096",
+   "pt": "                                                    0058 - 0096"
+  },
+  {
+   "i": 710,
+   "n": 12034,
+   "som": "",
+   "en": "I think I consumed one of the mutated things scurrying",
+   "pt": "Acho que consumi uma das coisas mutantes que correm"
+  },
+  {
+   "i": 711,
+   "n": 12035,
+   "som": "",
+   "en": "around here today. Before I knew what was happening,",
+   "pt": "por aqui hoje. Antes que eu percebesse, uma espécie"
+  },
+  {
+   "i": 712,
+   "n": 12036,
+   "som": "",
+   "en": "some sort of tendril had sprang from my stomach and",
+   "pt": "de tentáculo saiu do meu estômago e cobriu a pobre"
+  },
+  {
+   "i": 713,
+   "n": 12037,
+   "som": "",
+   "en": "covered the poor creature. As soon as it had sucked",
+   "pt": "criatura. Assim que sugou o roedor para dentro"
+  },
+  {
+   "i": 714,
+   "n": 12038,
+   "som": "",
+   "en": "the rodent into my gut I could actually feel its mind.",
+   "pt": "de mim, pude sentir a mente dele. Acho. Existe a"
+  },
+  {
+   "i": 715,
+   "n": 12039,
+   "som": "",
+   "en": "I think. There is the very real possibility that I'm",
+   "pt": "possibilidade bem real de que eu esteja enlouquecendo"
+  },
+  {
+   "i": 716,
+   "n": 12040,
+   "som": "",
+   "en": "going slowly insane and can no longer differentiate",
+   "pt": "devagar e não consiga mais diferenciar o que é"
+  },
+  {
+   "i": 717,
+   "n": 12041,
+   "som": "",
+   "en": "between what is real and what is a hallucination.",
+   "pt": "real do que é alucinação. Talvez eu ainda esteja"
+  },
+  {
+   "i": 718,
+   "n": 12042,
+   "som": "",
+   "en": "Maybe I'm still slowly dying in the vat and I've",
+   "pt": "morrendo lentamente no tanque e tenha imaginado tudo"
+  },
+  {
+   "i": 719,
+   "n": 12043,
+   "som": "",
+   "en": "imagined all this.",
+   "pt": "isto."
+  },
+  {
+   "i": 720,
+   "n": 12044,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 721,
+   "n": 12045,
+   "som": "",
+   "en": "                                                    0097 - 0111",
+   "pt": "                                                    0097 - 0111"
+  },
+  {
+   "i": 722,
+   "n": 12046,
+   "som": "",
+   "en": "Things are becoming more clear to me every day.",
+   "pt": "As coisas ficam mais claras para mim a cada dia. Esta"
+  },
+  {
+   "i": 723,
+   "n": 12047,
+   "som": "",
+   "en": "This toxin has actually improved my mind. I feel that",
+   "pt": "toxina melhorou mesmo a minha mente. Sinto que consigo"
+  },
+  {
+   "i": 724,
+   "n": 12048,
+   "som": "",
+   "en": "I can understand even the most complex philosophical",
+   "pt": "entender de forma simples e direta até as questões"
+  },
+  {
+   "i": 725,
+   "n": 12049,
+   "som": "",
+   "en": "questions simply and directly. It's as if all the layers",
+   "pt": "filosóficas mais complexas. É como se todas as camadas"
+  },
+  {
+   "i": 726,
+   "n": 12050,
+   "som": "",
+   "en": "of artifice have been stripped away. I wonder what",
+   "pt": "de artifício tivessem sido arrancadas. Será que ganharia"
+  },
+  {
+   "i": 727,
+   "n": 12051,
+   "som": "",
+   "en": "would happen if I submerged an animal in the vats for",
+   "pt": "consciência um animal mergulhado nos tanques por muito"
+  },
+  {
+   "i": 728,
+   "n": 12052,
+   "som": "",
+   "en": "a prolonged period of time? Would it gain awareness?",
+   "pt": "tempo?"
+  },
+  {
+   "i": 729,
+   "n": 12053,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 730,
+   "n": 12054,
+   "som": "",
+   "en": "                                                    0112 - 0134",
+   "pt": "                                                    0112 - 0134"
+  },
+  {
+   "i": 731,
+   "n": 12055,
+   "som": "",
+   "en": "The strangest thing is happening to the animals.",
+   "pt": "A coisa mais estranha está acontecendo com os"
+  },
+  {
+   "i": 732,
+   "n": 12056,
+   "som": "",
+   "en": "They actually become smarter and more aware of their",
+   "pt": "animais. Eles ficam mais inteligentes e mais cientes"
+  },
+  {
+   "i": 733,
+   "n": 12057,
+   "som": "",
+   "en": "surroundings. I dipped a dog and a rat at the same",
+   "pt": "do que os cerca. Mergulhei um cachorro e um rato ao"
+  },
+  {
+   "i": 734,
+   "n": 12058,
+   "som": "",
+   "en": "time today, and they were fused together. It's not",
+   "pt": "mesmo tempo hoje, e eles se fundiram. Já não são bem"
+  },
+  {
+   "i": 735,
+   "n": 12059,
+   "som": "",
+   "en": "quite two creatures anymore, but it's more than one.",
+   "pt": "duas criaturas, mas são mais que uma. Talvez este"
+  },
+  {
+   "i": 736,
+   "n": 12060,
+   "som": "",
+   "en": "Perhaps this is the future - a coming together of",
+   "pt": "seja o futuro: a união de criaturas diferentes numa"
+  },
+  {
+   "i": 737,
+   "n": 12061,
+   "som": "",
+   "en": "different creatures in some sort of harmonious unity.",
+   "pt": "espécie de unidade harmoniosa. Já não consumo os"
+  },
+  {
+   "i": 738,
+   "n": 12062,
+   "som": "",
+   "en": "I no longer consume the different animals I create",
+   "pt": "diferentes animais que crio só para me sustentar:"
+  },
+  {
+   "i": 739,
+   "n": 12063,
+   "som": "",
+   "en": "simply for sustenance - I have become the instrument",
+   "pt": "tornei-me o instrumento pelo qual a unidade"
+  },
+  {
+   "i": 740,
+   "n": 12064,
+   "som": "",
+   "en": "through which unity will be achieved. I am so much",
+   "pt": "será alcançada. Sou muito mais que um ser humano"
+  },
+  {
+   "i": 741,
+   "n": 12065,
+   "som": "",
+   "en": "more than a human being now.",
+   "pt": "agora."
+  },
+  {
+   "i": 742,
+   "n": 12066,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 743,
+   "n": 12067,
+   "som": "",
+   "en": "                                                    0135 - 0139",
+   "pt": "                                                    0135 - 0139"
+  },
+  {
+   "i": 744,
+   "n": 12068,
+   "som": "",
+   "en": "It is time to bring others into the glory that is the",
+   "pt": "É hora de trazer outros para a glória que é a"
+  },
+  {
+   "i": 745,
+   "n": 12069,
+   "som": "",
+   "en": "Unity.",
+   "pt": "Unidade."
+  },
+  {
+   "i": 746,
+   "n": 12070,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 747,
+   "n": 12071,
+   "som": "",
+   "en": "                                                    0140 - 0153",
+   "pt": "                                                    0140 - 0153"
+  },
+  {
+   "i": 748,
+   "n": 12072,
+   "som": "",
+   "en": "A lost soul has finally strayed into my home. I was so",
+   "pt": "Uma alma perdida finalmente vagou até minha casa. Fiquei tão"
+  },
+  {
+   "i": 749,
+   "n": 12073,
+   "som": "",
+   "en": "surprised I consumed him before dipping, a mistake I",
+   "pt": "surpreso que o consumi antes de mergulhá-lo, um erro que não"
+  },
+  {
+   "i": 750,
+   "n": 12074,
+   "som": "",
+   "en": "shall not make again. His mind was so primitive as to",
+   "pt": "cometerei de novo. A mente dele era tão primitiva que repugnava"
+  },
+  {
+   "i": 751,
+   "n": 12075,
+   "som": "",
+   "en": "be repulsive to my refined cognitive abilities.",
+   "pt": "minhas refinadas capacidades cognitivas."
+  },
+  {
+   "i": 752,
+   "n": 12076,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 753,
+   "n": 12077,
+   "som": "",
+   "en": "                                                    0154 - 0172",
+   "pt": "                                                    0154 - 0172"
+  },
+  {
+   "i": 754,
+   "n": 12078,
+   "som": "",
+   "en": "I've begun to modify myself to be more pleasing to the",
+   "pt": "Comecei a me modificar para agradar mais à Unidade, injetando"
+  },
+  {
+   "i": 755,
+   "n": 12079,
+   "som": "",
+   "en": "Unity by injecting small doses of the virus into my body.",
+   "pt": "pequenas doses do vírus no meu corpo. A gosma dos tanques é"
+  },
+  {
+   "i": 756,
+   "n": 12080,
+   "som": "",
+   "en": "The slime in the vats is a man-made virus called the",
+   "pt": "um vírus artificial chamado Vírus de Evolução Forçada. Essa"
+  },
+  {
+   "i": 757,
+   "n": 12081,
+   "som": "",
+   "en": "Forced Evolutionary Virus. This information was acquired",
+   "pt": "informação veio do meu neurolink recém-formado com o computador"
+  },
+  {
+   "i": 758,
+   "n": 12082,
+   "som": "",
+   "en": "from my newly grown neurolink with the base computer.",
+   "pt": "da base."
+  },
+  {
+   "i": 759,
+   "n": 12083,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 760,
+   "n": 12084,
+   "som": "",
+   "en": "                                                     0173 - 0198",
+   "pt": "                                                     0173 - 0198"
+  },
+  {
+   "i": 761,
+   "n": 12085,
+   "som": "",
+   "en": "The few wanderers that have found their way here have",
+   "pt": "Os poucos viajantes que chegaram até aqui foram uma"
+  },
+  {
+   "i": 762,
+   "n": 12086,
+   "som": "",
+   "en": "been a disappointment to me. They can't seem to mutate",
+   "pt": "decepção para mim. Parece que não conseguem mutar direito."
+  },
+  {
+   "i": 763,
+   "n": 12087,
+   "som": "",
+   "en": "correctly. The best I've been able to create are some",
+   "pt": "O melhor que consegui criar foram uns mutantes grandes"
+  },
+  {
+   "i": 764,
+   "n": 12088,
+   "som": "",
+   "en": "big and dumb mutants. Most can recall nothing from",
+   "pt": "e burros. A maioria não lembra nada de antes de eu"
+  },
+  {
+   "i": 765,
+   "n": 12089,
+   "som": "",
+   "en": "before I initiated them into the wondrous Unity. I only",
+   "pt": "iniciá-los na maravilhosa Unidade. Só me alimento deles"
+  },
+  {
+   "i": 766,
+   "n": 12090,
+   "som": "",
+   "en": "feed on them for fuel, now. Their minds are nothing",
+   "pt": "como combustível agora. A mente deles não vale nada para"
+  },
+  {
+   "i": 767,
+   "n": 12091,
+   "som": "",
+   "en": "to me.",
+   "pt": "mim."
+  },
+  {
+   "i": 768,
+   "n": 12092,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 769,
+   "n": 12093,
+   "som": "",
+   "en": "                                                     0199 - 0236",
+   "pt": "                                                     0199 - 0236"
+  },
+  {
+   "i": 770,
+   "n": 12094,
+   "som": "",
+   "en": "Oh glorious creator!! I have succeeded in spreading the",
+   "pt": "Ó glorioso criador!! Consegui espalhar a alegria completa da"
+  },
+  {
+   "i": 771,
+   "n": 12095,
+   "som": "",
+   "en": "complete joy of unification to another soul! Unlike the",
+   "pt": "unificação para outra alma! Diferentemente dos outros, o nível"
+  },
+  {
+   "i": 772,
+   "n": 12096,
+   "som": "",
+   "en": "others, his total radiation count was low. I believe this",
+   "pt": "total de radiação dele era baixo. Acredito que seja o fator"
+  },
+  {
+   "i": 773,
+   "n": 12097,
+   "som": "",
+   "en": "is the factor we have been overlooking all this time,",
+   "pt": "que deixamos passar todo esse tempo, pois a conversão parece"
+  },
+  {
+   "i": 774,
+   "n": 12098,
+   "som": "",
+   "en": "as it seems the conversion is more successful in the",
+   "pt": "mais bem-sucedida nos casos com menos dano por radiação. Nunca"
+  },
+  {
+   "i": 775,
+   "n": 12099,
+   "som": "",
+   "en": "cases with less radiation damage. I have never known",
+   "pt": "conheci tanta glória como a que senti ao tomar a mente dele para"
+  },
+  {
+   "i": 776,
+   "n": 12100,
+   "som": "",
+   "en": "such glory as I felt when taking his mind into our own.",
+   "pt": "dentro da nossa."
+  },
+  {
+   "i": 777,
+   "n": 12101,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 778,
+   "n": 12102,
+   "som": "",
+   "en": "                                                     0237 - 0281",
+   "pt": "                                                     0237 - 0281"
+  },
+  {
+   "i": 779,
+   "n": 12103,
+   "som": "",
+   "en": "We are beginning to create an army dedicated to",
+   "pt": "Estamos começando a criar um exército dedicado a unificar a"
+  },
+  {
+   "i": 780,
+   "n": 12104,
+   "som": "",
+   "en": "unifying the wonderful diversity of life. We have trained",
+   "pt": "maravilhosa diversidade da vida. Nós os treinamos para continuar"
+  },
+  {
+   "i": 781,
+   "n": 12105,
+   "som": "",
+   "en": "them to continue our work here while we search out",
+   "pt": "nosso trabalho aqui enquanto procuramos áreas mais povoadas"
+  },
+  {
+   "i": 782,
+   "n": 12106,
+   "som": "",
+   "en": "more populated areas to take into ourselves. We are",
+   "pt": "para absorver. Estamos começando a sentir as limitações de um"
+  },
+  {
+   "i": 783,
+   "n": 12107,
+   "som": "",
+   "en": "beginning to feel the limitations of a body that is mobile.",
+   "pt": "corpo que é móvel. Precisamos encontrar um lar permanente, com"
+  },
+  {
+   "i": 784,
+   "n": 12108,
+   "som": "",
+   "en": "We must find a permanent home, with a greater store of",
+   "pt": "um estoque maior de conhecimento e um suprimento constante de"
+  },
+  {
+   "i": 785,
+   "n": 12109,
+   "som": "",
+   "en": "knowledge, and a steady supply of bio-mass.",
+   "pt": "biomassa."
+  },
+  {
+   "i": 786,
+   "n": 12110,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 787,
+   "n": 12111,
+   "som": "",
+   "en": "                                                     0282 - 0303",
+   "pt": "                                                     0282 - 0303"
+  },
+  {
+   "i": 788,
+   "n": 12112,
+   "som": "",
+   "en": "We have stopped increasing ourself until we can find this",
+   "pt": "Paramos de nos ampliar até encontrarmos este novo centro"
+  },
+  {
+   "i": 789,
+   "n": 12113,
+   "som": "",
+   "en": "new unification center. When we have arrived we will",
+   "pt": "de unificação. Quando chegarmos, continuaremos a crescer"
+  },
+  {
+   "i": 790,
+   "n": 12114,
+   "som": "",
+   "en": "continue to grow and feed until we have brought peace",
+   "pt": "e a nos alimentar até levar paz e unidade ao mundo"
+  },
+  {
+   "i": 791,
+   "n": 12115,
+   "som": "",
+   "en": "and unity to the entire world.",
+   "pt": "inteiro."
+  },
+  {
+   "i": 792,
+   "n": 12116,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 793,
+   "n": 13000,
+   "som": "",
+   "en": "• Oct 10, 2077",
+   "pt": "• 10 out. 2077"
+  },
+  {
+   "i": 794,
+   "n": 13001,
+   "som": "",
+   "en": "I, Roger Maxson, Captain, serial number 072389 have",
+   "pt": "Eu, Roger Maxson, Capitão, número de série 072389, comecei"
+  },
+  {
+   "i": 795,
+   "n": 13002,
+   "som": "",
+   "en": "started this log because it doesn't look good for any",
+   "pt": "este registro porque a situação não está boa para nenhum"
+  },
+  {
+   "i": 796,
+   "n": 13003,
+   "som": "",
+   "en": "of us, and I'd like for people to know what really",
+   "pt": "de nós, e quero que as pessoas saibam o que realmente"
+  },
+  {
+   "i": 797,
+   "n": 13004,
+   "som": "",
+   "en": "happened here. All hell broke loose when we finally",
+   "pt": "aconteceu aqui. O inferno se abriu quando finalmente"
+  },
+  {
+   "i": 798,
+   "n": 13005,
+   "som": "",
+   "en": "discovered what those scientist bastards were up to.",
+   "pt": "descobrimos o que aqueles cientistas desgraçados andavam"
+  },
+  {
+   "i": 799,
+   "n": 13006,
+   "som": "",
+   "en": "The Colonel has locked himself in his office and seems",
+   "pt": "fazendo. O Coronel se trancou no escritório e parece"
+  },
+  {
+   "i": 800,
+   "n": 13007,
+   "som": "",
+   "en": "to be having some sort of breakdown. The men are",
+   "pt": "estar tendo algum tipo de colapso. Os homens gritam"
+  },
+  {
+   "i": 801,
+   "n": 13008,
+   "som": "",
+   "en": "screaming for blood. They're looking to me for answers,",
+   "pt": "por sangue. Eles olham para mim em busca de respostas e"
+  },
+  {
+   "i": 802,
+   "n": 13009,
+   "som": "",
+   "en": "and I'm not sure what to do. Someone has to do",
+   "pt": "eu não sei o que fazer. Mas alguém tem de fazer alguma"
+  },
+  {
+   "i": 803,
+   "n": 13010,
+   "som": "",
+   "en": "something, though, before this place sinks into an",
+   "pt": "coisa antes que este lugar afunde num banho de sangue"
+  },
+  {
+   "i": 804,
+   "n": 13011,
+   "som": "",
+   "en": "anarchistic bloodbath.",
+   "pt": "anárquico."
+  },
+  {
+   "i": 805,
+   "n": 13012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 806,
+   "n": 13013,
+   "som": "",
+   "en": "• Oct. 12 2077",
+   "pt": "• 12 out. 2077"
+  },
+  {
+   "i": 807,
+   "n": 13014,
+   "som": "",
+   "en": "Every time we get a report from higher up things get",
+   "pt": "Cada vez que recebemos um relatório de cima, as coisas pioram"
+  },
+  {
+   "i": 808,
+   "n": 13015,
+   "som": "",
+   "en": "worse here. The war is going in a very bad direction",
+   "pt": "aqui. A guerra vai muito mal e este lugar está prestes a"
+  },
+  {
+   "i": 809,
+   "n": 13016,
+   "som": "",
+   "en": "and this place is about to go into full mutiny, with all",
+   "pt": "entrar em motim total, com todo o caos que isso implica. Hoje"
+  },
+  {
+   "i": 810,
+   "n": 13017,
+   "som": "",
+   "en": "the chaos that entails. I stopped one of the men from",
+   "pt": "impedi um dos homens de executar um cientista e exigi que"
+  },
+  {
+   "i": 811,
+   "n": 13018,
+   "som": "",
+   "en": "executing a scientist today, and demanded that we",
+   "pt": "interrogássemos todos para descobrir quais eram as ordens"
+  },
+  {
+   "i": 812,
+   "n": 13019,
+   "som": "",
+   "en": "interrogate them to find out what their orders were.",
+   "pt": "deles."
+  },
+  {
+   "i": 813,
+   "n": 13020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 814,
+   "n": 13021,
+   "som": "",
+   "en": "• Oct.13 2077",
+   "pt": "• 13 out. 2077"
+  },
+  {
+   "i": 815,
+   "n": 13022,
+   "som": "",
+   "en": "I killed a man today. I was interrogating  chief scientist",
+   "pt": "Hoje matei um homem. Eu interrogava o cientista-chefe Anderson"
+  },
+  {
+   "i": 816,
+   "n": 13023,
+   "som": "",
+   "en": "Anderson  and he was giving me the full details of their",
+   "pt": "e ele me dava todos os detalhes dos experimentos desumanos"
+  },
+  {
+   "i": 817,
+   "n": 13024,
+   "som": "",
+   "en": "inhuman experiments. He said his orders came from the",
+   "pt": "deles. Disse que as ordens vinham do Gov., mas não acreditei."
+  },
+  {
+   "i": 818,
+   "n": 13025,
+   "som": "",
+   "en": "Gov't., but I didn't buy it. He started screaming about",
+   "pt": "Ele começou a gritar que seguia ordens, que era um militar,"
+  },
+  {
+   "i": 819,
+   "n": 13026,
+   "som": "",
+   "en": "how he was following orders, how he was a military man,",
+   "pt": "e eu simplesmente atirei. Digo a mim mesmo que foi para"
+  },
+  {
+   "i": 820,
+   "n": 13027,
+   "som": "",
+   "en": "and I just shot him. I tell myself it was to keep him from",
+   "pt": "evitar um motim total entre os homens, mas não tenho tanta"
+  },
+  {
+   "i": 821,
+   "n": 13028,
+   "som": "",
+   "en": "causing a full mutiny among the men, but I'm not so sure.",
+   "pt": "certeza."
+  },
+  {
+   "i": 822,
+   "n": 13029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 823,
+   "n": 13030,
+   "som": "",
+   "en": "• Oct.15 2077",
+   "pt": "• 15 out. 2077"
+  },
+  {
+   "i": 824,
+   "n": 13031,
+   "som": "",
+   "en": "I tried again to speak to the colonel through the door,",
+   "pt": "Tentei de novo falar com o coronel pela porta, mas ele parece"
+  },
+  {
+   "i": 825,
+   "n": 13032,
+   "som": "",
+   "en": "but he seems to have completely lost touch with reality.",
+   "pt": "ter perdido totalmente o contato com a realidade. Arrombei a"
+  },
+  {
+   "i": 826,
+   "n": 13033,
+   "som": "",
+   "en": "I broke down the door with several of the men just in",
+   "pt": "porta com vários homens, bem a tempo de vê-lo estourar a própria"
+  },
+  {
+   "i": 827,
+   "n": 13034,
+   "som": "",
+   "en": "time to watch him blow his head off. Right before he",
+   "pt": "cabeça. Pouco antes de apertar o gatilho, ele disse que sentia"
+  },
+  {
+   "i": 828,
+   "n": 13035,
+   "som": "",
+   "en": "pulled the trigger he said he was sorry.",
+   "pt": "muito."
+  },
+  {
+   "i": 829,
+   "n": 13036,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 830,
+   "n": 13037,
+   "som": "",
+   "en": "• Oct. 18 2077",
+   "pt": "• 18 out. 2077"
+  },
+  {
+   "i": 831,
+   "n": 13038,
+   "som": "",
+   "en": "By killing the egghead, I seem to have confirmed my",
+   "pt": "Ao matar o cabeça de ovo, parece que confirmei minha"
+  },
+  {
+   "i": 832,
+   "n": 13039,
+   "som": "",
+   "en": "position as leader of the men. They follow me without",
+   "pt": "posição como líder dos homens. Agora eles me seguem sem"
+  },
+  {
+   "i": 833,
+   "n": 13040,
+   "som": "",
+   "en": "question now. The interrogations invariably end up being",
+   "pt": "questionar. Os interrogatórios sempre acabam em execuções."
+  },
+  {
+   "i": 834,
+   "n": 13041,
+   "som": "",
+   "en": "executions. Shellman held out the longest, but the end",
+   "pt": "Shellman resistiu mais tempo, mas o resultado foi o mesmo."
+  },
+  {
+   "i": 835,
+   "n": 13042,
+   "som": "",
+   "en": "result was the same.  Her arguments about her orders",
+   "pt": "Os argumentos dela sobre as ordens eram específicos demais"
+  },
+  {
+   "i": 836,
+   "n": 13043,
+   "som": "",
+   "en": "were a bit to specific to be completely made up. I'm",
+   "pt": "para serem inventados. Estou com uma péssima sensação no"
+  },
+  {
+   "i": 837,
+   "n": 13044,
+   "som": "",
+   "en": "getting a real bad feeling in my gut about how this is",
+   "pt": "estômago sobre como tudo isto vai acabar. Já nem minto"
+  },
+  {
+   "i": 838,
+   "n": 13045,
+   "som": "",
+   "en": "all going to end up. I don't even lie to myself anymore",
+   "pt": "mais para mim mesmo sobre meus motivos para executar os"
+  },
+  {
+   "i": 839,
+   "n": 13046,
+   "som": "",
+   "en": "about my reasons for executing the scientists.",
+   "pt": "cientistas."
+  },
+  {
+   "i": 840,
+   "n": 13047,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 841,
+   "n": 13048,
+   "som": "",
+   "en": "• Oct.20 2077",
+   "pt": "• 20 out. 2077"
+  },
+  {
+   "i": 842,
+   "n": 13049,
+   "som": "",
+   "en": "I finally replied to the outside world over our radio.",
+   "pt": "Finalmente respondi ao mundo exterior pelo nosso"
+  },
+  {
+   "i": 843,
+   "n": 13050,
+   "som": "",
+   "en": "I don't know why they never sent anyone here to see",
+   "pt": "rádio. Não sei por que nunca mandaram ninguém"
+  },
+  {
+   "i": 844,
+   "n": 13051,
+   "som": "",
+   "en": "what was happening when we stopped responding to",
+   "pt": "ver o que acontecia quando paramos de responder"
+  },
+  {
+   "i": 845,
+   "n": 13052,
+   "som": "",
+   "en": "their transmissions. It doesn't make any sense.",
+   "pt": "às transmissões. Não faz sentido. Bem, agora vão"
+  },
+  {
+   "i": 846,
+   "n": 13053,
+   "som": "",
+   "en": "Well, they'll come now. I declared ourselves seceeded",
+   "pt": "vir. Declarei que nos separamos da União. Eles se"
+  },
+  {
+   "i": 847,
+   "n": 13054,
+   "som": "",
+   "en": "from the union. They remember Jefferson Davis. What",
+   "pt": "lembram de Jefferson Davis. O que a história dirá de"
+  },
+  {
+   "i": 848,
+   "n": 13055,
+   "som": "",
+   "en": "will history say about me?",
+   "pt": "mim?"
+  },
+  {
+   "i": 849,
+   "n": 13056,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 850,
+   "n": 13057,
+   "som": "",
+   "en": "• Oct.22 2077",
+   "pt": "• 22 out. 2077"
+  },
+  {
+   "i": 851,
+   "n": 13058,
+   "som": "",
+   "en": "What the hell is going on? We declare ourselves to be",
+   "pt": "Que diabos está acontecendo? Declaramos deserção total"
+  },
+  {
+   "i": 852,
+   "n": 13059,
+   "som": "",
+   "en": "in full desertion from the army and no longer under the",
+   "pt": "do exército e que não estamos mais sob o comando do"
+  },
+  {
+   "i": 853,
+   "n": 13060,
+   "som": "",
+   "en": "Government's command and what happens? Nothing.",
+   "pt": "Governo, e o que acontece? Nada. Algo ruim está para"
+  },
+  {
+   "i": 854,
+   "n": 13061,
+   "som": "",
+   "en": "Something bad is coming down.",
+   "pt": "vir."
+  },
+  {
+   "i": 855,
+   "n": 13062,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 856,
+   "n": 13063,
+   "som": "",
+   "en": "• Oct. 23 2077",
+   "pt": "• 23 out. 2077"
+  },
+  {
+   "i": 857,
+   "n": 13064,
+   "som": "",
+   "en": "I can't believe those bastards finally did it. Damn them",
+   "pt": "Não acredito que aqueles desgraçados finalmente fizeram"
+  },
+  {
+   "i": 858,
+   "n": 13065,
+   "som": "",
+   "en": "all to hell. They finally let the A-Bombs fly. We were",
+   "pt": "isso. Que vão todos para o inferno. Finalmente soltaram as"
+  },
+  {
+   "i": 859,
+   "n": 13066,
+   "som": "",
+   "en": "right in the middle of trying to pry the real story out",
+   "pt": "bombas atômicas. Estávamos no meio da tentativa de arrancar"
+  },
+  {
+   "i": 860,
+   "n": 13067,
+   "som": "",
+   "en": "of von Felden when we completely lost contact.  I have",
+   "pt": "a verdadeira história de von Felden quando perdemos todo o"
+  },
+  {
+   "i": 861,
+   "n": 13068,
+   "som": "",
+   "en": "a feeling the research center was hit hard. I don't know",
+   "pt": "contato. Tenho a sensação de que o centro de pesquisa foi"
+  },
+  {
+   "i": 862,
+   "n": 13069,
+   "som": "",
+   "en": "why, just call it a gut feeling. It seems inconceivable",
+   "pt": "duramente atingido. Não sei por quê, é só um pressentimento."
+  },
+  {
+   "i": 863,
+   "n": 13070,
+   "som": "",
+   "en": "that we were not targeted. I'm sure China will make up",
+   "pt": "Parece inconcebível que não tenhamos sido alvo. Tenho certeza de"
+  },
+  {
+   "i": 864,
+   "n": 13071,
+   "som": "",
+   "en": "for that oversite real soon. Luckily, we had moved our",
+   "pt": "que a China corrigirá esse descuido muito em breve. Por sorte,"
+  },
+  {
+   "i": 865,
+   "n": 13072,
+   "som": "",
+   "en": "families from outside into the facility the day before",
+   "pt": "trouxemos nossas famílias de fora para dentro da instalação"
+  },
+  {
+   "i": 866,
+   "n": 13073,
+   "som": "",
+   "en": "yesterday. We do not yet know if the fallout has",
+   "pt": "anteontem. Ainda não sabemos se a precipitação radioativa chegou"
+  },
+  {
+   "i": 867,
+   "n": 13074,
+   "som": "",
+   "en": "reached this area.",
+   "pt": "a esta área."
+  },
+  {
+   "i": 868,
+   "n": 13075,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 869,
+   "n": 13076,
+   "som": "",
+   "en": "• Oct. 25 2077",
+   "pt": "• 25 out. 2077"
+  },
+  {
+   "i": 870,
+   "n": 13077,
+   "som": "",
+   "en": "Sgt. Platner volunteered to go outside today to take",
+   "pt": "O Sgt. Platner se ofereceu para sair hoje e fazer"
+  },
+  {
+   "i": 871,
+   "n": 13078,
+   "som": "",
+   "en": "specific readings on the atmosphere. It seems the",
+   "pt": "leituras específicas da atmosfera. Parece que a"
+  },
+  {
+   "i": 872,
+   "n": 13079,
+   "som": "",
+   "en": "radiation has not spread this far. Since he was wearing",
+   "pt": "radiação não chegou tão longe. Como ele usava a"
+  },
+  {
+   "i": 873,
+   "n": 13080,
+   "som": "",
+   "en": "his power armor, there was no threat to him from",
+   "pt": "armadura potente, não havia ameaça de radiação,"
+  },
+  {
+   "i": 874,
+   "n": 13081,
+   "som": "",
+   "en": "radiation, but if he had been exposed he would have had",
+   "pt": "mas, se tivesse sido exposto, teria de ser exilado."
+  },
+  {
+   "i": 875,
+   "n": 13082,
+   "som": "",
+   "en": "to be exiled. We don't have adequate decontamination",
+   "pt": "Não temos instalações adequadas de descontaminação"
+  },
+  {
+   "i": 876,
+   "n": 13083,
+   "som": "",
+   "en": "facilities here.",
+   "pt": "aqui."
+  },
+  {
+   "i": 877,
+   "n": 13084,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 878,
+   "n": 13085,
+   "som": "",
+   "en": "• Oct. 26 2077",
+   "pt": "• 26 out. 2077"
+  },
+  {
+   "i": 879,
+   "n": 13086,
+   "som": "",
+   "en": "I convinced the men that we should bury the scientists.",
+   "pt": "Convenci os homens de que devíamos enterrar os cientistas. Não"
+  },
+  {
+   "i": 880,
+   "n": 13087,
+   "som": "",
+   "en": "I don't know why... perhaps it was to ease my conscience.",
+   "pt": "sei por quê... talvez para aliviar minha consciência. Só comecei"
+  },
+  {
+   "i": 881,
+   "n": 13088,
+   "som": "",
+   "en": "I finally started to believe their stories when the last",
+   "pt": "a acreditar nas histórias deles quando o último estava morrendo."
+  },
+  {
+   "i": 882,
+   "n": 13089,
+   "som": "",
+   "en": "one was dying. My God, what have I become?",
+   "pt": "Meu Deus, no que me tornei?"
+  },
+  {
+   "i": 883,
+   "n": 13090,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 884,
+   "n": 13091,
+   "som": "",
+   "en": "• Oct. 27 2077",
+   "pt": "• 27 out. 2077"
+  },
+  {
+   "i": 885,
+   "n": 13092,
+   "som": "",
+   "en": "We're leaving this godforsaken place today. I'm leading",
+   "pt": "Estamos deixando este lugar amaldiçoado hoje. Estou liderando"
+  },
+  {
+   "i": 886,
+   "n": 13093,
+   "som": "",
+   "en": "the exodus to the old government bunker at Lost Hills.",
+   "pt": "o êxodo para o antigo bunker do governo nas Colinas Perdidas. Deixo"
+  },
+  {
+   "i": 887,
+   "n": 13094,
+   "som": "",
+   "en": "I'm leaving this log behind to be buried when this place",
+   "pt": "este registro aqui para ser enterrado quando este lugar for"
+  },
+  {
+   "i": 888,
+   "n": 13095,
+   "som": "",
+   "en": "goes in the next exchange. Who knows, maybe someone",
+   "pt": "pelos ares na próxima troca. Quem sabe alguém o encontre um"
+  },
+  {
+   "i": 889,
+   "n": 13096,
+   "som": "",
+   "en": "will find it someday.....",
+   "pt": "dia....."
+  },
+  {
+   "i": 890,
+   "n": 13097,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 891,
+   "n": 14000,
+   "som": "",
+   "en": "FEV Summary Digest:",
+   "pt": "Resumo do FEV:"
+  },
+  {
+   "i": 892,
+   "n": 14001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 893,
+   "n": 14002,
+   "som": "",
+   "en": "2073. As China became increasingly aggressive with",
+   "pt": "2073. Com a China cada vez mais agressiva no uso de"
+  },
+  {
+   "i": 894,
+   "n": 14003,
+   "som": "",
+   "en": "their use of biological weapons, the United States",
+   "pt": "armas biológicas, o governo dos Estados Unidos julgou"
+  },
+  {
+   "i": 895,
+   "n": 14004,
+   "som": "",
+   "en": "government felt that a countermeasure was needed. ",
+   "pt": "necessária uma contramedida. O Projeto Vírion de"
+  },
+  {
+   "i": 896,
+   "n": 14005,
+   "som": "",
+   "en": "The Pan-Immunity Virion Project (PVP) was officially",
+   "pt": "Pan-Imunidade (PVP) foi formalizado em 15 de setembro de"
+  },
+  {
+   "i": 897,
+   "n": 14006,
+   "som": "",
+   "en": "formed September 15, 2073. ",
+   "pt": "2073."
+  },
+  {
+   "i": 898,
+   "n": 14007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 899,
+   "n": 14008,
+   "som": "",
+   "en": "2075. It became clear that the best way to combat the",
+   "pt": "2075. Ficou claro que a melhor forma de combater as armas"
+  },
+  {
+   "i": 900,
+   "n": 14009,
+   "som": "",
+   "en": "newly created biological weapons was to alter ",
+   "pt": "biológicas recém-criadas era alterar o DNA não infectado,"
+  },
+  {
+   "i": 901,
+   "n": 14010,
+   "som": "",
+   "en": "uninfected DNA so that it was no longer susceptible ",
+   "pt": "para que deixasse de ser suscetível à infecção viral"
+  },
+  {
+   "i": 902,
+   "n": 14011,
+   "som": "",
+   "en": "to standard viral infection.",
+   "pt": "comum."
+  },
+  {
+   "i": 903,
+   "n": 14012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 904,
+   "n": 14013,
+   "som": "",
+   "en": "2076. Unforseen side effects began surfacing in early",
+   "pt": "2076. Efeitos colaterais imprevistos começaram a"
+  },
+  {
+   "i": 905,
+   "n": 14014,
+   "som": "",
+   "en": "2076 with the PVP. Animal test subjects began showing",
+   "pt": "surgir no início de 2076 com o PVP. Os animais de"
+  },
+  {
+   "i": 906,
+   "n": 14015,
+   "som": "",
+   "en": "an abnormal growth rate accompanied by increased ",
+   "pt": "teste passaram a mostrar taxa de crescimento anormal e"
+  },
+  {
+   "i": 907,
+   "n": 14016,
+   "som": "",
+   "en": "brain activity. The U.S. government took notice of ",
+   "pt": "maior atividade cerebral. O governo dos EUA tomou nota"
+  },
+  {
+   "i": 908,
+   "n": 14017,
+   "som": "",
+   "en": "these discoveries, and in the interests of national ",
+   "pt": "dessas descobertas e, em nome da segurança nacional,"
+  },
+  {
+   "i": 909,
+   "n": 14018,
+   "som": "",
+   "en": "security, moved a team on-site to secure and oversee ",
+   "pt": "enviou uma equipe para proteger e supervisionar o"
+  },
+  {
+   "i": 910,
+   "n": 14019,
+   "som": "",
+   "en": "the project, which was now dubbed the FEV (Forced ",
+   "pt": "projeto, agora chamado de projeto FEV (Vírus de Evolução"
+  },
+  {
+   "i": 911,
+   "n": 14020,
+   "som": "",
+   "en": "Evolutionary Virus) project.",
+   "pt": "Forçada)."
+  },
+  {
+   "i": 912,
+   "n": 14021,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 913,
+   "n": 14022,
+   "som": "",
+   "en": "2077. FEV nears completion. Test on lab animals are at ",
+   "pt": "2077. O FEV está perto da conclusão. Os testes em animais"
+  },
+  {
+   "i": 914,
+   "n": 14023,
+   "som": "",
+   "en": "a near 100% success rate. Size and muscle density ",
+   "pt": "de laboratório têm taxa de sucesso próxima de 100%. O"
+  },
+  {
+   "i": 915,
+   "n": 14024,
+   "som": "",
+   "en": "increase approximately 60%, and the protential ",
+   "pt": "tamanho e a densidade muscular aumentam cerca de 60%, e"
+  },
+  {
+   "i": 916,
+   "n": 14025,
+   "som": "",
+   "en": "intelligence increase by 200%. Effects upon human ",
+   "pt": "a inteligência potencial, em 200%. Os efeitos em seres"
+  },
+  {
+   "i": 917,
+   "n": 14026,
+   "som": "",
+   "en": "subjects remain unknown; although they are theoretically",
+   "pt": "humanos continuam desconhecidos, embora teoricamente"
+  },
+  {
+   "i": 918,
+   "n": 14027,
+   "som": "",
+   "en": "promising. The military, wishing to continue further ",
+   "pt": "promissores. As Forças Armadas, desejando continuar os"
+  },
+  {
+   "i": 919,
+   "n": 14028,
+   "som": "",
+   "en": "testing, builds a large facility at the Mariposa ",
+   "pt": "testes, constroem uma grande instalação na base militar de"
+  },
+  {
+   "i": 920,
+   "n": 14029,
+   "som": "",
+   "en": "military installation in central California. At this ",
+   "pt": "Mariposa, no centro da Califórnia. Nessa nova instalação,"
+  },
+  {
+   "i": 921,
+   "n": 14030,
+   "som": "",
+   "en": "new facility, testing of the FEV virus continues on ",
+   "pt": "os testes do vírus FEV continuam com voluntários"
+  },
+  {
+   "i": 922,
+   "n": 14031,
+   "som": "",
+   "en": "volunteer subjects from the military.",
+   "pt": "militares."
+  },
+  {
+   "i": 923,
+   "n": 14032,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 924,
+   "n": 15000,
+   "som": "",
+   "en": "The T-51b Powered Infantry Armor is designed with the",
+   "pt": "A Armadura de Infantaria Potente T-51b foi projetada com os"
+  },
+  {
+   "i": 925,
+   "n": 15001,
+   "som": "",
+   "en": "latest passive defense features for both civilian and",
+   "pt": "mais recentes recursos de defesa passiva, tanto para distúrbios"
+  },
+  {
+   "i": 926,
+   "n": 15002,
+   "som": "",
+   "en": "military disturbances. The back-mounted TX-28",
+   "pt": "civis quanto militares. O Pacote de Microfusão TX-28, montado"
+  },
+  {
+   "i": 927,
+   "n": 15003,
+   "som": "",
+   "en": "MicroFusion Pack generates 60,000 Watts to power the",
+   "pt": "nas costas, gera 60.000 Watts para alimentar os sistemas"
+  },
+  {
+   "i": 928,
+   "n": 15004,
+   "som": "",
+   "en": "HiFlo hydraulic systems built into the frame of the suit.",
+   "pt": "hidráulicos HiFlo embutidos na estrutura da armadura. Feita"
+  },
+  {
+   "i": 929,
+   "n": 15005,
+   "som": "",
+   "en": "Made of the latest poly-laminate composite, the T-51b",
+   "pt": "do mais recente compósito polilaminado, a carcaça da T-51b"
+  },
+  {
+   "i": 930,
+   "n": 15006,
+   "som": "",
+   "en": "shell is lightweight and capable of absorbing over 2500",
+   "pt": "é leve e capaz de absorver mais de 2500 Joules de impacto"
+  },
+  {
+   "i": 931,
+   "n": 15007,
+   "som": "",
+   "en": "Joules of kinetic impact. The 10 micron silver ablative",
+   "pt": "cinético. O revestimento ablativo de prata de 10 mícrons"
+  },
+  {
+   "i": 932,
+   "n": 15008,
+   "som": "",
+   "en": "coating can reflect laser and radiation emissions without",
+   "pt": "reflete emissões de laser e radiação sem danos ao subsolo de"
+  },
+  {
+   "i": 933,
+   "n": 15009,
+   "som": "",
+   "en": "damage to the composite subsurface.",
+   "pt": "compósito."
+  },
+  {
+   "i": 934,
+   "n": 15010,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 935,
+   "n": 16000,
+   "som": "",
+   "en": "Robert Anderson",
+   "pt": "Robert Anderson"
+  },
+  {
+   "i": 936,
+   "n": 16001,
+   "som": "",
+   "en": "Research Assistant",
+   "pt": "Assistente de Pesquisa"
+  },
+  {
+   "i": 937,
+   "n": 16002,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 938,
+   "n": 16003,
+   "som": "",
+   "en": "Stationed: Mariposa Military Base",
+   "pt": "Lotação: Base Militar de Mariposa"
+  },
+  {
+   "i": 939,
+   "n": 16004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 940,
+   "n": 16005,
+   "som": "",
+   "en": "Nick Davis",
+   "pt": "Nick Davis"
+  },
+  {
+   "i": 941,
+   "n": 16006,
+   "som": "",
+   "en": "Director of NBC Division of West Tech Research",
+   "pt": "Diretor da Divisão NBC de Pesquisa da West Tek"
+  },
+  {
+   "i": 942,
+   "n": 16007,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 943,
+   "n": 16008,
+   "som": "",
+   "en": "Stationed: West Tech Research Facility",
+   "pt": "Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 944,
+   "n": 16009,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 945,
+   "n": 16010,
+   "som": "",
+   "en": "John Isaac",
+   "pt": "John Isaac"
+  },
+  {
+   "i": 946,
+   "n": 16011,
+   "som": "",
+   "en": "Research Assistant",
+   "pt": "Assistente de Pesquisa"
+  },
+  {
+   "i": 947,
+   "n": 16012,
+   "som": "",
+   "en": "Security Clearance: Red",
+   "pt": "Autorização de Segurança: Vermelha"
+  },
+  {
+   "i": 948,
+   "n": 16013,
+   "som": "",
+   "en": "Stationed: West Tech Research Facility",
+   "pt": "Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 949,
+   "n": 16014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 950,
+   "n": 16015,
+   "som": "",
+   "en": "Steve Remco",
+   "pt": "Steve Remco"
+  },
+  {
+   "i": 951,
+   "n": 16016,
+   "som": "",
+   "en": "Research Assistant",
+   "pt": "Assistente de Pesquisa"
+  },
+  {
+   "i": 952,
+   "n": 16017,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 953,
+   "n": 16018,
+   "som": "",
+   "en": "Stationed: Mariposa Military Base",
+   "pt": "Lotação: Base Militar de Mariposa"
+  },
+  {
+   "i": 954,
+   "n": 16019,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 955,
+   "n": 16020,
+   "som": "",
+   "en": "Charles Rignhold",
+   "pt": "Charles Rignhold"
+  },
+  {
+   "i": 956,
+   "n": 16021,
+   "som": "",
+   "en": "Research Head of Laser Development",
+   "pt": "Chefe de Pesquisa em Desenvolvimento de Laser"
+  },
+  {
+   "i": 957,
+   "n": 16022,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 958,
+   "n": 16023,
+   "som": "",
+   "en": "Stationed: West Tech Research Facility",
+   "pt": "Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 959,
+   "n": 16024,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 960,
+   "n": 16025,
+   "som": "",
+   "en": "Michele Santose",
+   "pt": "Michele Santose"
+  },
+  {
+   "i": 961,
+   "n": 16026,
+   "som": "",
+   "en": "Lab Technician",
+   "pt": "Técnica de Lab."
+  },
+  {
+   "i": 962,
+   "n": 16027,
+   "som": "",
+   "en": "Security Clearance: Red",
+   "pt": "Autorização de Segurança: Vermelha"
+  },
+  {
+   "i": 963,
+   "n": 16028,
+   "som": "",
+   "en": "Stationed: West Tech Research Facility",
+   "pt": "Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 964,
+   "n": 16029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 965,
+   "n": 16030,
+   "som": "",
+   "en": "Erin Shellman",
+   "pt": "Erin Shellman"
+  },
+  {
+   "i": 966,
+   "n": 16031,
+   "som": "",
+   "en": "Lab Technician",
+   "pt": "Técnica de Lab."
+  },
+  {
+   "i": 967,
+   "n": 16032,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 968,
+   "n": 16033,
+   "som": "",
+   "en": "Stationed: Mariposa Military Base",
+   "pt": "Lotação: Base Militar de Mariposa"
+  },
+  {
+   "i": 969,
+   "n": 16034,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 970,
+   "n": 16035,
+   "som": "",
+   "en": "Leon VonFelden",
+   "pt": "Leon VonFelden"
+  },
+  {
+   "i": 971,
+   "n": 16036,
+   "som": "",
+   "en": "Research Head of FEV",
+   "pt": "Chefe de Pesquisa do FEV"
+  },
+  {
+   "i": 972,
+   "n": 16037,
+   "som": "",
+   "en": "Security Clearance: Blue",
+   "pt": "Autorização de Segurança: Azul"
+  },
+  {
+   "i": 973,
+   "n": 16038,
+   "som": "",
+   "en": "Stationed: Mariposa Military Base",
+   "pt": "Lotação: Base Militar de Mariposa"
+  },
+  {
+   "i": 974,
+   "n": 16039,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 975,
+   "n": 17000,
+   "som": "",
+   "en": "Vault Locations v34.129 Revision C (Western USA)",
+   "pt": "Locais dos Refúgios v34.129 Revisão C (Oeste dos EUA)"
+  },
+  {
+   "i": 976,
+   "n": 17001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 977,
+   "n": 17002,
+   "som": "",
+   "en": "Hello, and welcome to the latest edition of the Western",
+   "pt": "Olá e boas-vindas à mais recente edição do Folheto de"
+  },
+  {
+   "i": 978,
+   "n": 17003,
+   "som": "",
+   "en": "United States Vault Location Pamphlet.  We hope you",
+   "pt": "Localização dos Refúgios do Oeste dos Estados Unidos. Esperamos"
+  },
+  {
+   "i": 979,
+   "n": 17004,
+   "som": "",
+   "en": "enjoy the pamphlet, and remember Vaults are not just",
+   "pt": "que aproveite o folheto, e lembre-se: os Refúgios não são só para"
+  },
+  {
+   "i": 980,
+   "n": 17005,
+   "som": "",
+   "en": "for the upwardly mobile, but for everyone.",
+   "pt": "quem está subindo na vida, mas para todos."
+  },
+  {
+   "i": 981,
+   "n": 17006,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 982,
+   "n": 17007,
+   "som": "",
+   "en": "Vault 12",
+   "pt": "Refúgio 12"
+  },
+  {
+   "i": 983,
+   "n": 17008,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 984,
+   "n": 17009,
+   "som": "",
+   "en": "Under the sprawling metropolis of Bakersfield, lies the",
+   "pt": "Sob a metrópole de Bakersfield, que se espalha sem fim,"
+  },
+  {
+   "i": 985,
+   "n": 17010,
+   "som": "",
+   "en": "technological magnificence of Vault 12.  Built with every",
+   "pt": "encontra-se a magnificência tecnológica do Refúgio 12."
+  },
+  {
+   "i": 986,
+   "n": 17011,
+   "som": "",
+   "en": "amenity in mind for the prospective Vault Dweller,",
+   "pt": "Construído com todas as comodidades em mente para o futuro"
+  },
+  {
+   "i": 987,
+   "n": 17012,
+   "som": "",
+   "en": "Vault 12 was given the \"Pressed Vault Suit\"",
+   "pt": "Habitante do Refúgio, o Refúgio 12 recebeu o prêmio \"Traje de"
+  },
+  {
+   "i": 988,
+   "n": 17013,
+   "som": "",
+   "en": "award for attention to preparedness.  Buried far",
+   "pt": "Refúgio Passado a Ferro\" pela atenção ao preparo. Enterrado"
+  },
+  {
+   "i": 989,
+   "n": 17014,
+   "som": "",
+   "en": "underground, the protection that Vault Dwellers will",
+   "pt": "bem fundo, a proteção que os Habitantes do Refúgio receberão"
+  },
+  {
+   "i": 990,
+   "n": 17015,
+   "som": "",
+   "en": "receive will be unprecedented.  Much like all other",
+   "pt": "será sem precedentes. Como todos os outros Refúgios, o Refúgio"
+  },
+  {
+   "i": 991,
+   "n": 17016,
+   "som": "",
+   "en": "Vaults, Vault 12 has been fitted with the newest in",
+   "pt": "12 foi equipado com o que há de mais novo em Sistemas de"
+  },
+  {
+   "i": 992,
+   "n": 17017,
+   "som": "",
+   "en": "Vault Water Purification Systems.  Able to take even",
+   "pt": "Purificação de Água de Refúgio. Capaz de tratar até os dejetos"
+  },
+  {
+   "i": 993,
+   "n": 17018,
+   "som": "",
+   "en": "the waste located in the sewers of Bakersfield, this",
+   "pt": "dos esgotos de Bakersfield, esse sistema fornece mais de"
+  },
+  {
+   "i": 994,
+   "n": 17019,
+   "som": "",
+   "en": "system is able to deliver over 15,000 gallons of pure,",
+   "pt": "15.000 galões de água potável, pura e refrescante, todos os"
+  },
+  {
+   "i": 995,
+   "n": 17020,
+   "som": "",
+   "en": "refreshing drinking water every day.",
+   "pt": "dias."
+  },
+  {
+   "i": 996,
+   "n": 17021,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 997,
+   "n": 17022,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 998,
+   "n": 17023,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 999,
+   "n": 17024,
+   "som": "",
+   "en": "Located in a scenic mountainous region northwest of",
+   "pt": "Localizado numa região montanhosa e pitoresca a noroeste"
+  },
+  {
+   "i": 1000,
+   "n": 17025,
+   "som": "",
+   "en": "Vault 12, this Vault offers an endless supply of pure",
+   "pt": "do Refúgio 12, este Refúgio oferece suprimento infinito de água"
+  },
+  {
+   "i": 1001,
+   "n": 17026,
+   "som": "",
+   "en": "water to the inhabitants.  The rumors that the water",
+   "pt": "pura aos habitantes. Os boatos de que o lençol freático"
+  },
+  {
+   "i": 1002,
+   "n": 17027,
+   "som": "",
+   "en": "table in the area could easily be contaminated in the",
+   "pt": "da região poderia ser facilmente contaminado em caso de"
+  },
+  {
+   "i": 1003,
+   "n": 17028,
+   "som": "",
+   "en": "event of a Nuclear War have been found by the",
+   "pt": "Guerra Nuclear foram considerados totalmente infundados"
+  },
+  {
+   "i": 1004,
+   "n": 17029,
+   "som": "",
+   "en": "Department of Water and Power to be completely",
+   "pt": "pelo Departamento de Água e Energia. Caso a água da região"
+  },
+  {
+   "i": 1005,
+   "n": 17030,
+   "som": "",
+   "en": "unfounded.  In the event that the water in the area",
+   "pt": "venha a ficar contaminada, por mais remoto que seja, o"
+  },
+  {
+   "i": 1006,
+   "n": 17031,
+   "som": "",
+   "en": "were to become tainted, remote even though it may be,",
+   "pt": "Refúgio 13 foi equipado com o Sistema de Purificação de"
+  },
+  {
+   "i": 1007,
+   "n": 17032,
+   "som": "",
+   "en": "Vault 13 has been fitted with the government approved",
+   "pt": "Água de Refúgio aprovado pelo governo. Com vida útil nominal"
+  },
+  {
+   "i": 1008,
+   "n": 17033,
+   "som": "",
+   "en": "Vault Water Purification System.  Rated to work without",
+   "pt": "de mais de 250.000 horas sem perda significativa de"
+  },
+  {
+   "i": 1009,
+   "n": 17034,
+   "som": "",
+   "en": "significant loss of output for over 250,000 hours,",
+   "pt": "rendimento, os futuros Habitantes do Refúgio não têm nada a"
+  },
+  {
+   "i": 1010,
+   "n": 17035,
+   "som": "",
+   "en": "prospective Vault Dwellers should  have nothing to fear.",
+   "pt": "temer."
+  },
+  {
+   "i": 1011,
+   "n": 17036,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1012,
+   "n": 17037,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 1013,
+   "n": 17038,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1014,
+   "n": 17039,
+   "som": "",
+   "en": "Due east from Vault 13, construction on this Vault has",
+   "pt": "A leste do Refúgio 13, a construção deste Refúgio correu de"
+  },
+  {
+   "i": 1015,
+   "n": 17040,
+   "som": "",
+   "en": "gone extremely smoothly.  Much work was done to",
+   "pt": "forma extremamente tranquila. Muito trabalho foi feito"
+  },
+  {
+   "i": 1016,
+   "n": 17041,
+   "som": "",
+   "en": "reinforce the walls of the third level of this Vault, to",
+   "pt": "para reforçar as paredes do terceiro nível deste Refúgio,"
+  },
+  {
+   "i": 1017,
+   "n": 17042,
+   "som": "",
+   "en": "make all the future Vault Dwellers more secure in the",
+   "pt": "para que todos os futuros Habitantes do Refúgio tenham"
+  },
+  {
+   "i": 1018,
+   "n": 17043,
+   "som": "",
+   "en": "knowledge that in the event of even a major earthquake,",
+   "pt": "mais segurança, sabendo que, mesmo num grande terremoto,"
+  },
+  {
+   "i": 1019,
+   "n": 17044,
+   "som": "",
+   "en": "the regulatory computers of the Vault would continue",
+   "pt": "os computadores reguladores do Refúgio continuariam a"
+  },
+  {
+   "i": 1020,
+   "n": 17045,
+   "som": "",
+   "en": "to function.  Recent tours of the newly constructed",
+   "pt": "funcionar. Visitas recentes ao Refúgio recém-construído"
+  },
+  {
+   "i": 1021,
+   "n": 17046,
+   "som": "",
+   "en": "Vault, have had many a potential Vault Dweller walking",
+   "pt": "deixaram muitos potenciais Habitantes do Refúgio admirados"
+  },
+  {
+   "i": 1022,
+   "n": 17047,
+   "som": "",
+   "en": "away with a new found awe of the improvements done to",
+   "pt": "com as melhorias feitas neste já impressionante"
+  },
+  {
+   "i": 1023,
+   "n": 17048,
+   "som": "",
+   "en": "this already impressive Vault.",
+   "pt": "Refúgio."
+  },
+  {
+   "i": 1024,
+   "n": 17049,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 1025,
+   "n": 18000,
+   "som": "",
+   "en": "Regulator's radio transmission log:",
+   "pt": "Registro de transmissão de rádio dos Regulators:"
+  },
+  {
+   "i": 1026,
+   "n": 18001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1027,
+   "n": 18002,
+   "som": "",
+   "en": "Message sent: Regulator patrol to Regulator base come",
+   "pt": "Mensagem enviada: Patrulha dos Regulators para a base dos"
+  },
+  {
+   "i": 1028,
+   "n": 18003,
+   "som": "",
+   "en": "in. Do you copy? Over.",
+   "pt": "Regulators, responda. Está me ouvindo? Câmbio."
+  },
+  {
+   "i": 1029,
+   "n": 18004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1030,
+   "n": 18005,
+   "som": "",
+   "en": "Message received: This is Regulator base, Principle",
+   "pt": "Mensagem recebida: Aqui é a base dos Regulators, Regulator"
+  },
+  {
+   "i": 1031,
+   "n": 18006,
+   "som": "",
+   "en": "Regulator Caleb responding. Report? Over.",
+   "pt": "Principal Caleb falando. Relatório? Câmbio."
+  },
+  {
+   "i": 1032,
+   "n": 18007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1033,
+   "n": 18008,
+   "som": "",
+   "en": "Message sent: Sir, yes sir! Regulator Second Class",
+   "pt": "Mensagem enviada: Senhor, sim, senhor! Regulator de Segunda"
+  },
+  {
+   "i": 1034,
+   "n": 18009,
+   "som": "",
+   "en": "Cravotta reporting. We've apprehended the Zimmerman",
+   "pt": "Classe Cravotta se reportando. Detivemos o garoto Zimmerman"
+  },
+  {
+   "i": 1035,
+   "n": 18010,
+   "som": "",
+   "en": "boy trying to infiltrate our perimeter again, sir.",
+   "pt": "tentando infiltrar nosso perímetro de novo, senhor. Ordens?"
+  },
+  {
+   "i": 1036,
+   "n": 18011,
+   "som": "",
+   "en": "Orders? Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 1037,
+   "n": 18012,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1038,
+   "n": 18013,
+   "som": "",
+   "en": "Message received: Shit! Again! Well that's the last time",
+   "pt": "Mensagem recebida: Merda! De novo! Bem,"
+  },
+  {
+   "i": 1039,
+   "n": 18014,
+   "som": "",
+   "en": "that's going to happen. Eliminate him and make it look",
+   "pt": "essa foi a última vez. Elimine-o e faça"
+  },
+  {
+   "i": 1040,
+   "n": 18015,
+   "som": "",
+   "en": "like the Blades did it.",
+   "pt": "parecer que foram os Blades. Entendido?"
+  },
+  {
+   "i": 1041,
+   "n": 18016,
+   "som": "",
+   "en": "Understand? Over.",
+   "pt": "Câmbio."
+  },
+  {
+   "i": 1042,
+   "n": 18017,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1043,
+   "n": 18018,
+   "som": "",
+   "en": "Message sent: Sir? Uh... did I copy correctly, sir?",
+   "pt": "Mensagem enviada: Senhor? Hã... entendi direito, senhor?"
+  },
+  {
+   "i": 1044,
+   "n": 18019,
+   "som": "",
+   "en": "Kill him? Over.",
+   "pt": "Matá-lo? Câmbio."
+  },
+  {
+   "i": 1045,
+   "n": 18020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1046,
+   "n": 18021,
+   "som": "",
+   "en": "Message received: : That's affirmative, Regulator.",
+   "pt": "Mensagem recebida: : Afirmativo, Regulator. E quero"
+  },
+  {
+   "i": 1047,
+   "n": 18022,
+   "som": "",
+   "en": "And I want it messy. Impale him on the guard posts",
+   "pt": "que seja sujo. Empale-o nos postes da guarda lá"
+  },
+  {
+   "i": 1048,
+   "n": 18023,
+   "som": "",
+   "en": "out front- oh, and cut out his tongue so he ",
+   "pt": "na frente, ah, e corte a língua dele para que não"
+  },
+  {
+   "i": 1049,
+   "n": 18024,
+   "som": "",
+   "en": "can't talk while we \"attempt\" to save his sorry ass.",
+   "pt": "possa falar enquanto \"tentamos\" salvar o couro dele."
+  },
+  {
+   "i": 1050,
+   "n": 18025,
+   "som": "",
+   "en": "Over?",
+   "pt": "Câmbio?"
+  },
+  {
+   "i": 1051,
+   "n": 18026,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1052,
+   "n": 18027,
+   "som": "",
+   "en": "Message sent: It shall be done, sir, Over.",
+   "pt": "Mensagem enviada: Será feito, senhor. Câmbio."
+  },
+  {
+   "i": 1053,
+   "n": 18028,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1054,
+   "n": 18029,
+   "som": "",
+   "en": "End transmission.",
+   "pt": "Fim da transmissão."
+  },
+  {
+   "i": 1055,
+   "n": 18030,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  }
+ ]
+}

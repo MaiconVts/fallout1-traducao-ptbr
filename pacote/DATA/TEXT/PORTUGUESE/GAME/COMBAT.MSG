@@ -1,0 +1,802 @@
+#
+# This is all of the combat messages used by combat.c
+# Note: all %d values will be filled with a number greater than 1
+#
+# Truly Generic strings (no need for gender/number issues)
+#
+{100}{}{Você precisa de %d pontos de ação.}
+{101}{}{Sem munição.}
+{102}{}{Alvo fora de alcance.}
+{103}{}{O combate não pode terminar com criaturas hostis por perto.}
+{104}{}{A sua mira está bloqueada.}
+{105}{}{Você não pode usar armas com os dois braços aleijados.}
+{106}{}{Você não pode usar armas de duas mãos com um braço aleijado.}
+{107}{}{Você não tem força suficiente para usar esta arma direito.}
+{108}{}{ e }
+#
+# Combat Flag Strings (all of these happen to you, the MALE player)
+#
+{200}{}{perdeu os sentidos}
+{201}{}{caiu no chão}
+{202}{}{teve a perna esquerda aleijada}
+{203}{}{teve a perna direita aleijada}
+{204}{}{teve o braço esquerdo aleijado}
+{205}{}{teve o braço direito aleijado}
+{206}{}{perdeu a visão}
+{207}{}{morreu}
+{208}{}{acertou}
+{209}{}{crítico}
+{210}{}{pegou fogo}
+{211}{}{teve a armadura ignorada}
+{212}{}{a sua arma explodiu}
+{213}{}{a sua arma foi destruída}
+{214}{}{a sua arma caiu}
+{215}{}{perdeu o próximo turno}
+{216}{}{se acertou}
+{217}{}{perdeu o resto da munição}
+{218}{}{deu um tiro falho}
+{219}{}{se feriu}
+{220}{}{acertou ao acaso}
+{221}{}{aleijou um membro ao acaso}
+{222}{}{levou uma saraivada de fragmentos}
+#
+# Combat Flag Strings (all of these happen to you, the FEMALE player)
+#
+{250}{}{perdeu os sentidos}
+{251}{}{caiu no chão}
+{252}{}{teve a perna esquerda aleijada}
+{253}{}{teve a perna direita aleijada}
+{254}{}{teve o braço esquerdo aleijado}
+{255}{}{teve o braço direito aleijado}
+{256}{}{perdeu a visão}
+{257}{}{morreu}
+{258}{}{acertou}
+{259}{}{crítico}
+{260}{}{pegou fogo}
+{261}{}{teve a armadura ignorada}
+{262}{}{a sua arma explodiu}
+{263}{}{a sua arma foi destruída}
+{264}{}{a sua arma caiu}
+{265}{}{perdeu o próximo turno}
+{266}{}{se acertou}
+{267}{}{perdeu o resto da munição}
+{268}{}{deu um tiro falho}
+{269}{}{se feriu}
+{270}{}{acertou ao acaso}
+{271}{}{aleijou um membro ao acaso}
+{272}{}{levou uma saraivada de fragmentos}
+#
+# Combat Flag Strings (all of these happen to a male)
+#
+{300}{}{foi nocauteado}
+{301}{}{foi derrubado}
+{302}{}{teve a perna esquerda aleijada}
+{303}{}{teve a perna direita aleijada}
+{304}{}{teve o braço esquerdo aleijado}
+{305}{}{teve o braço direito aleijado}
+{306}{}{ficou cego}
+{307}{}{foi morto}
+{308}{}{acertou}
+{309}{}{crítico}
+{310}{}{pegou fogo}
+{311}{}{teve a armadura ignorada}
+{312}{}{a arma dele explodiu}
+{313}{}{a arma dele foi destruída}
+{314}{}{a arma dele caiu}
+{315}{}{perdeu o próximo turno}
+{316}{}{se acertou}
+{317}{}{perdeu o resto da munição}
+{318}{}{deu um tiro falho}
+{319}{}{se feriu}
+{320}{}{acertou ao acaso}
+{321}{}{aleijou um membro ao acaso}
+{322}{}{foi crivado de fragmentos}
+#
+# Combat Flag Strings (all of these happen to a female)
+#
+{400}{}{foi nocauteada}
+{401}{}{foi derrubada}
+{402}{}{teve a perna esquerda aleijada}
+{403}{}{teve a perna direita aleijada}
+{404}{}{teve o braço esquerdo aleijado}
+{405}{}{teve o braço direito aleijado}
+{406}{}{ficou cega}
+{407}{}{foi morta}
+{408}{}{acertou}
+{409}{}{crítico}
+{410}{}{pegou fogo}
+{411}{}{teve a armadura ignorada}
+{412}{}{a arma dela explodiu}
+{413}{}{a arma dela foi destruída}
+{414}{}{a arma dela caiu}
+{415}{}{perdeu o próximo turno}
+{416}{}{se acertou}
+{417}{}{perdeu o resto da munição}
+{418}{}{deu um tiro falho}
+{419}{}{se feriu}
+{420}{}{acertou ao acaso}
+{421}{}{aleijou um membro ao acaso}
+{422}{}{foi crivada de fragmentos}
+#
+# Miscellaneous combat messages (all of these happen to you, the male player)
+# Note: the first %s will be replaced by the value of line 506, which
+#          should be the language's equivalent to 2nd person male singular,
+#          which is "You" in English. The first letter of line 506 should
+#          be capitalized, since it will start a sentence.
+#       the second %s (if there is one) is the hit location, which
+#          will be a string from the section Hit Locations starting
+#          in the 1000's in this file, with the exception of line 509
+#          where the second %s is the name of another creature
+{506}{}{Você}
+{509}{}{Ops! %s levou o golpe no lugar de %s!}
+{511}{}{%s levou um acerto crítico %s e perdeu %d pontos de vida}
+{512}{}{%s levou um acerto %s e perdeu %d pontos de vida}
+{513}{}{%s levou um acerto e perdeu %d pontos de vida}
+{514}{}{%s errou feio}
+{515}{}{%s errou}
+{520}{}{%s levou um acerto crítico e perdeu %d pontos de vida}
+{521}{}{%s levou um acerto crítico %s e perdeu 1 ponto de vida}
+{522}{}{%s levou um acerto %s e perdeu 1 ponto de vida}
+{523}{}{%s levou um acerto e perdeu 1 ponto de vida}
+{524}{}{%s levou um acerto crítico e perdeu 1 ponto de vida}
+{525}{}{%s levou um acerto crítico %s sem sofrer dano}
+{526}{}{%s levou um acerto %s sem sofrer dano}
+{527}{}{%s levou um acerto sem sofrer dano}
+{528}{}{%s levou um acerto crítico sem sofrer dano}
+{533}{}{%s errou feio e perdeu 1 ponto de vida}
+{534}{}{%s errou feio e perdeu %d pontos de vida}
+#
+# Miscellaneous combat messages (all of these happen to you, the female player)
+# Note: the first %s will be replaced by the value of line 556, which
+#          should be the language's equivalent to 2nd person female singular,
+#          which is "You" in English. The first letter of line 556 should
+#          be capitalized, since it will start a sentence.
+#       the second %s (if there is one) is the hit location, which
+#          will be a string from the section Hit Locations starting
+#          in the 1000's in this file, with the exception of line 559
+#          where the second %s is the name of another creature
+{556}{}{Você}
+{559}{}{Ops! %s levou o golpe no lugar de %s!}
+{561}{}{%s levou um acerto crítico %s e perdeu %d pontos de vida}
+{562}{}{%s levou um acerto %s e perdeu %d pontos de vida}
+{563}{}{%s levou um acerto e perdeu %d pontos de vida}
+{564}{}{%s errou feio}
+{565}{}{%s errou}
+{570}{}{%s levou um acerto crítico e perdeu %d pontos de vida}
+{571}{}{%s levou um acerto crítico %s e perdeu 1 ponto de vida}
+{572}{}{%s levou um acerto %s e perdeu 1 ponto de vida}
+{573}{}{%s levou um acerto e perdeu 1 ponto de vida}
+{574}{}{%s levou um acerto crítico e perdeu 1 ponto de vida}
+{575}{}{%s levou um acerto crítico %s sem sofrer dano}
+{576}{}{%s levou um acerto %s sem sofrer dano}
+{577}{}{%s levou um acerto sem sofrer dano}
+{578}{}{%s levou um acerto crítico sem sofrer dano}
+{583}{}{%s errou feio e perdeu 1 ponto de vida}
+{584}{}{%s errou feio e perdeu %d pontos de vida}
+#
+# Miscellaneous combat messages (all of these happen to a male)
+# Note: the first %s is the name of the male creature
+#       the second %s (if there is one) is the hit location, which
+#          will be a string from the section Hit Locations starting
+#          in the 1000's in this file, with the exception of line 609
+#          where the second %s is the name of another creature
+#
+{608}{}{Ops! %s levou o golpe no seu lugar!}
+{609}{}{Ops! %s levou o golpe no lugar de %s!}
+{611}{}{%s levou um acerto crítico %s e perdeu %d pontos de vida}
+{612}{}{%s levou um acerto %s e perdeu %d pontos de vida}
+{613}{}{%s levou um acerto e perdeu %d pontos de vida}
+{614}{}{%s errou feio}
+{615}{}{%s errou}
+{620}{}{%s levou um acerto crítico e perdeu %d pontos de vida}
+{621}{}{%s levou um acerto crítico %s e perdeu 1 ponto de vida}
+{622}{}{%s levou um acerto %s e perdeu 1 ponto de vida}
+{623}{}{%s levou um acerto e perdeu 1 ponto de vida}
+{624}{}{%s levou um acerto crítico e perdeu 1 ponto de vida}
+{625}{}{%s levou um acerto crítico %s sem sofrer dano}
+{626}{}{%s levou um acerto %s sem sofrer dano}
+{627}{}{%s levou um acerto sem sofrer dano}
+{628}{}{%s levou um acerto crítico sem sofrer dano}
+{633}{}{%s errou feio e perdeu 1 ponto de vida}
+{634}{}{%s errou feio e perdeu %d pontos de vida}
+#
+# Miscellaneous combat messages (all of these happen to a female)
+# Note: the first %s is the name of the female creature
+#       the second %s (if there is one) is the hit location, which
+#          will be a string from the section Hit Locations starting
+#          in the 1000's in this file, with the exception of line 709
+#          where the second %s is the name of another creature
+#
+{708}{}{Ops! %s levou o golpe no seu lugar!}
+{709}{}{Ops! %s levou o golpe no lugar de %s!}
+{711}{}{%s levou um acerto crítico %s e perdeu %d pontos de vida}
+{712}{}{%s levou um acerto %s e perdeu %d pontos de vida}
+{713}{}{%s levou um acerto e perdeu %d pontos de vida}
+{714}{}{%s errou feio}
+{715}{}{%s errou}
+{720}{}{%s levou um acerto crítico e perdeu %d pontos de vida}
+{721}{}{%s levou um acerto crítico %s e perdeu 1 ponto de vida}
+{722}{}{%s levou um acerto %s e perdeu 1 ponto de vida}
+{723}{}{%s levou um acerto e perdeu 1 ponto de vida}
+{724}{}{%s levou um acerto crítico e perdeu 1 ponto de vida}
+{725}{}{%s levou um acerto crítico %s sem sofrer dano}
+{726}{}{%s levou um acerto %s sem sofrer dano}
+{727}{}{%s levou um acerto sem sofrer dano}
+{728}{}{%s levou um acerto crítico sem sofrer dano}
+{733}{}{%s errou feio e perdeu 1 ponto de vida}
+{734}{}{%s errou feio e perdeu %d pontos de vida}
+#
+# Hit Locations (by art_num alias)
+#
+# regular humans
+#
+{1110}{}{na cabeça}
+{1111}{}{no braço esquerdo}
+{1112}{}{no braço direito}
+{1113}{}{no torso}
+{1114}{}{na perna direita}
+{1115}{}{na perna esquerda}
+{1116}{}{nos olhos}
+{1117}{}{na virilha}
+{1118}{}{em um ponto qualquer}
+#
+# Brahmin (Mutant 2-Headed Cows)
+#
+{1150}{}{na cabeça}
+{1151}{}{na pata traseira esquerda}
+{1152}{}{na pata traseira direita}
+{1153}{}{no torso}
+{1154}{}{na pata dianteira direita}
+{1155}{}{na pata dianteira esquerda}
+{1156}{}{nos olhos}
+{1157}{}{no úbere}
+{1158}{}{em um ponto qualquer}
+#
+# dogs
+#
+{1160}{}{na cabeça}
+{1161}{}{na pata traseira}
+{1162}{}{na pata traseira}
+{1163}{}{no corpo}
+{1164}{}{na pata dianteira}
+{1165}{}{na pata dianteira}
+{1166}{}{nos olhos}
+{1167}{}{na virilha}
+{1168}{}{em um ponto qualquer}
+#
+# Mr. Handy
+#
+{1170}{}{na CPU}
+{1171}{}{no manipulador}
+{1172}{}{no manipulador}
+{1173}{}{na estrutura}
+{1174}{}{no motivador}
+{1175}{}{no motivador}
+{1176}{}{nos sensores}
+{1177}{}{no regulador}
+{1178}{}{em um ponto qualquer}
+#
+# Super Mutants
+#
+{1180}{}{na cabeça}
+{1181}{}{no braço esquerdo}
+{1182}{}{no braço direito}
+{1183}{}{no torso}
+{1184}{}{na perna direita}
+{1185}{}{na perna esquerda}
+{1186}{}{nos olhos}
+{1187}{}{na virilha}
+{1188}{}{em um ponto qualquer}
+#
+# Mole-Rat
+#
+{1190}{}{na cabeça}
+{1191}{}{na pata esquerda}
+{1192}{}{na pata direita}
+{1193}{}{no corpo}
+{1194}{}{na perna direita}
+{1195}{}{na perna esquerda}
+{1196}{}{nos olhos}
+{1197}{}{na virilha}
+{1198}{}{em um ponto qualquer}
+#
+# big humans and mutants
+#
+{1210}{}{na cabeça}
+{1211}{}{no braço esquerdo}
+{1212}{}{no braço direito}
+{1213}{}{no torso}
+{1214}{}{na perna direita}
+{1215}{}{na perna esquerda}
+{1216}{}{nos olhos}
+{1217}{}{na virilha}
+{1218}{}{em um ponto qualquer}
+#
+# Radscorpion
+#
+{1220}{}{na cabeça}
+{1221}{}{na cauda}
+{1222}{}{na garra}
+{1223}{}{na carapaça}
+{1224}{}{nas patas dianteiras}
+{1225}{}{nas patas traseiras}
+{1226}{}{nos olhos}
+{1227}{}{no cérebro}
+{1228}{}{em um ponto qualquer}
+#
+# Floater
+#
+{1230}{}{na cabeça}
+{1231}{}{na boca}
+{1232}{}{na boca frontal}
+{1233}{}{no corpo}
+{1234}{}{na bolsa de flutuação}
+{1235}{}{na cauda}
+{1236}{}{no gânglio}
+{1237}{}{no ovipositor}
+{1238}{}{em um ponto qualquer}
+#
+# masrat? a rat perhaps?
+#
+{1240}{}{na cabeça}
+{1241}{}{na pata esquerda}
+{1242}{}{na pata direita}
+{1243}{}{no corpo}
+{1244}{}{na perna direita}
+{1245}{}{na perna esquerda}
+{1246}{}{nos olhos}
+{1247}{}{na virilha}
+{1248}{}{em um ponto qualquer}
+#
+# Centaur
+#
+{1250}{}{na cabeça}
+{1251}{}{no braço esquerdo}
+{1252}{}{no braço direito}
+{1253}{}{no corpo}
+{1254}{}{na perna direita}
+{1255}{}{na perna esquerda}
+{1256}{}{nos olhos}
+{1257}{}{na virilha}
+{1258}{}{em um ponto qualquer}
+#
+# human midgets and children
+#
+{1270}{}{na cabeça}
+{1271}{}{no braço esquerdo}
+{1272}{}{no braço direito}
+{1273}{}{no torso}
+{1274}{}{na perna direita}
+{1275}{}{na perna esquerda}
+{1276}{}{nos olhos}
+{1277}{}{na virilha}
+{1278}{}{em um ponto qualquer}
+#
+# Overseer
+#
+{1460}{}{na cabeça}
+{1461}{}{no braço esquerdo}
+{1462}{}{no braço direito}
+{1463}{}{no torso}
+{1464}{}{na perna direita}
+{1465}{}{na perna esquerda}
+{1466}{}{nos olhos}
+{1467}{}{na virilha}
+{1468}{}{em um ponto qualquer}
+#
+# Gizmo
+#
+{1490}{}{na cabeça}
+{1491}{}{no braço esquerdo}
+{1492}{}{no braço direito}
+{1493}{}{no torso}
+{1494}{}{na perna direita}
+{1495}{}{na perna esquerda}
+{1496}{}{nos olhos}
+{1497}{}{na virilha}
+{1498}{}{em um ponto qualquer}
+#
+# The Master!
+#
+{1500}{}{na cabeça}
+{1501}{}{???}
+{1502}{}{???}
+{1503}{}{na estrutura}
+{1504}{}{???}
+{1505}{}{???}
+{1506}{}{nos olhos}
+{1507}{}{na CPU}
+{1508}{}{em um ponto qualquer}
+#
+# Death Claw
+#
+{1510}{}{na cabeça}
+{1511}{}{no braço esquerdo}
+{1512}{}{no braço direito}
+{1513}{}{no torso}
+{1514}{}{na perna direita}
+{1515}{}{na perna esquerda}
+{1516}{}{nos olhos}
+{1517}{}{na virilha}
+{1518}{}{em um ponto qualquer}
+#
+# Mantis
+#
+{1520}{}{na cabeça}
+{1521}{}{na pata raptora}
+{1522}{}{na pata raptora}
+{1523}{}{no abdômen}
+{1524}{}{nas patas}
+{1525}{}{nas asas}
+{1526}{}{nos olhos}
+{1527}{}{no metatórax}
+{1528}{}{em um ponto qualquer}
+#
+# Robobrain
+#
+{1530}{}{na CPU}
+{1531}{}{no manipulador}
+{1532}{}{no manipulador}
+{1533}{}{na estrutura}
+{1534}{}{no motivador}
+{1535}{}{no motivador}
+{1536}{}{nos sensores}
+{1537}{}{no regulador}
+{1538}{}{em um ponto qualquer}
+#
+# Eyeball (Robot)
+#
+{1540}{}{na CPU}
+{1541}{}{no manipulador}
+{1542}{}{no manipulador}
+{1543}{}{na estrutura}
+{1544}{}{no motivador}
+{1545}{}{no motivador}
+{1546}{}{nos sensores}
+{1547}{}{no regulador}
+{1548}{}{em um ponto qualquer}
+#
+# Mutant Pig Rat (small Mole-Rat)
+#
+{1550}{}{na cabeça}
+{1551}{}{na pata esquerda}
+{1552}{}{na pata direita}
+{1553}{}{no corpo}
+{1554}{}{na perna direita}
+{1555}{}{na perna esquerda}
+{1556}{}{nos olhos}
+{1557}{}{na virilha}
+{1558}{}{em um ponto qualquer}
+#
+# Deathclaw Egg
+#
+{1580}{}{na carapaça}
+{1581}{}{na carapaça}
+{1582}{}{na carapaça}
+{1583}{}{na carapaça}
+{1584}{}{na carapaça}
+{1585}{}{na carapaça}
+{1586}{}{na carapaça}
+{1587}{}{na carapaça}
+{1588}{}{em um ponto qualquer}
+
+#
+# Critical Hit Messages
+#
+# 5000 series - men (including generics)
+#
+{5000}{}{ e dói muito}
+{5001}{}{. Um ferimento grave é infligido}
+{5002}{}{ sem nenhuma defesa de armadura}
+{5003}{}{. O ataque devastador o deixa inconsciente}
+{5004}{}{. O golpe o derruba no chão}
+{5005}{}{. O golpe forte na cabeça o nocauteia}
+{5006}{}{. O ataque esmaga a têmpora. Boa noite, Cinderela}
+{5007}{}{, a morte é instantânea}
+{5008}{}{, causando um sério caso de cotovelo de tenista}
+{5009}{}{, empurrando o braço para fora do caminho}
+{5010}{}{, deixando um belo hematoma}
+{5011}{}{, aleijando o braço esquerdo}
+{5012}{}{, deixando o braço esquerdo pendurado só pela pele}
+{5013}{}{. Aquele braço agora parece um toco sangrento}
+{5014}{}{, deixando o braço direito aleijado}
+{5015}{}{. O braço direito dele é pulverizado por este golpe poderoso}
+{5016}{}{ num golpe violento}
+{5017}{}{, atravessando a armadura}
+{5018}{}{, causando uma dose extra de dano}
+{5019}{}{ sem armadura, derrubando o combatente no chão}
+{5020}{}{, tirando o ar dele, que desaba no chão, fora da luta}
+{5021}{}{. Infelizmente, a espinha dele agora está bem visível pela frente}
+{5022}{}{, machucando feio a perna dele}
+{5023}{}{, derrubando-o no chão como um pino de boliche em dia de campeonato}
+{5024}{}{, derrubando-o e aleijando aquela perna}
+{5025}{}{, mandando o joelho para a cidade vizinha. Ele cai}
+{5026}{}{. A dor intensa de ter uma perna arrancada o faz desistir}
+{5027}{}{, causando um pouco mais de dor}
+{5028}{}{, causando cegueira, azar o dele}
+{5029}{}{, e, sem proteção ali, causando muita dor}
+{5030}{}{, e cegando-o com um golpe atordoante}
+{5031}{}{. A perda de um olho é demais para ele, que cai no chão}
+{5032}{}{, e, coitado, ele está ocupado demais sentindo o vento no cérebro para notar a morte se aproximando}
+{5033}{}{. Ai! Isso deve ter doído}
+{5034}{}{, e ele nem está usando protetor}
+{5035}{}{ e, sem proteção, ele cai gemendo de agonia}
+{5036}{}{. A dor é demais para ele, que desaba como um trapo}
+{5037}{}{. Ele murmura "Mamãe", enquanto os olhos reviram para trás}
+#
+# series 5100 - women
+#
+{5100}{}{ e dói muito}
+{5101}{}{. Um ferimento grave é infligido}
+{5102}{}{ sem armadura}
+{5103}{}{. O ataque devastador a deixa inconsciente}
+{5104}{}{. O golpe a derruba no chão}
+{5105}{}{. O golpe forte na cabeça a nocauteia}
+{5106}{}{. O ataque esmaga a têmpora dela. Boa noite, Cinderela}
+{5107}{}{, a morte é instantânea}
+{5108}{}{, causando um sério caso de cotovelo de tenista}
+{5109}{}{, empurrando o braço para fora do caminho}
+{5110}{}{, deixando um belo hematoma}
+{5111}{}{, aleijando o braço esquerdo}
+{5112}{}{. O braço esquerdo mal está preso ao ombro dela}
+{5113}{}{. Aquele braço agora parece um toco sangrento}
+{5114}{}{, deixando o braço direito aleijado}
+{5115}{}{. O braço direito dela vira carne moída com o golpe}
+{5116}{}{ num golpe violento}
+{5117}{}{, rompendo as defesas dela}
+{5118}{}{, causando uma dose extra de dano}
+{5119}{}{ sem armadura, derrubando a lutadora no chão}
+{5120}{}{, tirando o ar dela, que desaba no chão}
+{5121}{}{. Infelizmente, os órgãos vitais dela foram expostos à luz}
+{5122}{}{, machucando feio a perna dela}
+{5123}{}{, derrubando-a como um péssimo encontro às cegas}
+{5124}{}{, derrubando-a e aleijando aquela perna}
+{5125}{}{, mandando o joelho para a cidade vizinha. Ela vai ao chão num instante}
+{5126}{}{. Ela grita de dor com a perna quebrada}
+{5127}{}{, causando um pouco mais de dor}
+{5128}{}{, causando cegueira. Ela faz uma careta}
+{5129}{}{, e, sem proteção ali, causando muita dor}
+{5130}{}{. O ferimento causa cegueira severa, como se existisse outro tipo}
+{5131}{}{. Ela desmaia com o ataque ofuscante}
+{5132}{}{, e, coitada, ela não chega a rezar aos seus deuses antes de encontrá-los}
+{5133}{}{. Ela aguenta como um homem. Ou seja, dói}
+{5134}{}{, derrubando-a no chão}
+{5135}{}{. Os planos dela de ter filhos correm perigo enquanto ela desaba num monte mole}
+#
+# series 5200 - children
+#
+{5200}{}{. A criancinha começa a chorar}
+{5201}{}{. Inconsciente, a criança pequena cai}
+{5202}{}{. Ai, ai!}
+{5203}{}{. O golpe é certeiro, e a criança fica inconsciente}
+{5204}{}{, arremessando a criança pequena como um trapo mole}
+{5205}{}{. O braço esquerdo desta criança agora tem um dodói}
+{5206}{}{, jogando a criança pequena fora de equilíbrio}
+{5207}{}{, quebrando aquele braço com um estalo alto. Começam a rolar lágrimas de verdade}
+{5208}{}{, partindo aquele braço com facilidade, como um docinho}
+{5209}{}{. O braço direito começa a inchar, como um balão}
+{5210}{}{, e começa a chorar}
+{5211}{}{ num ponto sensível}
+{5212}{}{. O ataque a um órgão vital derruba a criança}
+{5213}{}{, derrubando a criancinha como um brinquedo}
+{5214}{}{. Agora esta criança jamais conhecerá a vida de verdade}
+{5215}{}{, abrindo um corte profundo}
+{5216}{}{. O ataque derruba a criança e quebra a perna}
+{5217}{}{, causando grande dano à criança pequena}
+{5218}{}{. A criança pequena olha para cima e começa a chorar}
+{5219}{}{, cegando a criança}
+{5220}{}{, esmagando o narizinho de aparência jovem}
+{5221}{}{. Um corte aparece acima dos olhos e o sangue começa a escorrer à vontade}
+{5222}{}{, abrindo um olho como uma uva que explode. A criança fica perplexa}
+{5223}{}{ causando cegueira. A criança pequena cai no chão}
+{5224}{}{, e o golpe segue até o cérebro pequenino}
+{5225}{}{. A criança parece confusa e abalada}
+{5226}{}{, derrubando este alvo jovem no chão}
+#
+# series 5300 - Super Mutants
+#
+{5300}{}{, ferindo o poderoso mutante}
+{5301}{}{, acertando um ponto vital}
+{5302}{}{, acertando um ponto vital e derrubando o gigante no chão}
+{5303}{}{. O mutante gigante olha ao redor por um instante e depois desaba no chão}
+{5304}{}{. A cabeça explode como uma melancia gigante e sangrenta}
+{5305}{}{, ferindo gravemente o poderoso mutante}
+{5306}{}{, fazendo o gigante gastar um instante xingando o universo}
+{5307}{}{, acertando um nervo e forçando o gigante a agarrar o braço de dor}
+{5308}{}{. O golpe quebra o cotovelo e provavelmente não foi nada agradável}
+{5309}{}{, quebrando o braço grosso e espirrando sangue de mutante pelo chão}
+{5310}{}{, fazendo o gigante cambalear por um instante e desabar como uma árvore derrubada}
+{5311}{}{, e galões de vísceras esguicham no chão}
+{5312}{}{, mandando o gigante voando para o chão}
+{5313}{}{. O mutante tropeça e cai, com a perna mal conseguindo sustentá-lo}
+{5314}{}{, acertando um ponto vital. O mutante desaba com a perna quebrada}
+{5315}{}{. A dor da perna quebrada domina o poderoso gigante}
+{5316}{}{, quase cegando o mutante}
+{5317}{}{, cegando o mutante, agora furioso}
+{5318}{}{, quase cegando o mutante, mas desequilibrando-o}
+{5319}{}{. O mutante cego cambaleia para trás, despreparado para o próximo ataque}
+{5320}{}{, cegando o mutante, agora inconsciente}
+{5321}{}{. Os olhos do mutante brilham por um instante, e então a luz se apaga - para sempre}
+#
+# series 5400 - Ghouls
+#
+{5400}{}{. O necrótico é pego de surpresa e não consegue se defender deste ataque}
+{5401}{}{. Este golpe enterra este necrótico}
+{5402}{}{. A mão do necrótico atordoado se abre de repente}
+{5403}{}{, passando pela armadura dele e acertando uma articulação crítica}
+{5404}{}{, passando pela armadura dele e decepando o braço}
+{5405}{}{. O necrótico se mexe para o lado errado na hora errada e perde um olho}
+{5406}{}{. O necrótico não está usando armadura ali}
+{5407}{}{, e, sem armadura, o necrótico fica cego}
+{5408}{}{, fazendo o necrótico parecer perplexo em seus últimos momentos}
+#
+# series 5500 - Brahmin
+#
+{5500}{}{, derrubando o grande animal no chão}
+{5501}{}{, atordoando os dois cérebros e abatendo o animal gigante}
+{5502}{}{. A vaca mutante solta um grito alto, assustada}
+{5503}{}{, quebrando uma das pernas do Brahmin}
+{5504}{}{, ferindo gravemente a vaca mutante}
+{5505}{}{, penetrando com facilidade o couro grosso da besta gigante}
+{5506}{}{, atravessando os dois corações da vaca mutante}
+{5507}{}{, cegando os dois pares de olhos com um único golpe}
+{5508}{}{, cegando as duas cabeças e atordoando a vaca mutante}
+{5509}{}{, cegando por completo o Brahmin e o nocauteando}
+{5510}{}{, o grande bovino mutante cambaleia por um instante}
+{5511}{}{. O Brahmin treme de raiva}
+{5512}{}{. O Brahmin bufa de dor}
+{5513}{}{. O Brahmin está furioso com este ataque absolutamente devastador, de arrepiar o úbere}
+#
+# series 5600 - Radscorpions
+#
+{5600}{}{, mandando o Escorpião Radioativo voando de costas}
+{5601}{}{, separando a cabeça da carapaça}
+{5602}{}{, danificando gravemente a cauda}
+{5603}{}{, machucando feio as garras dele}
+{5604}{}{. O golpe passa pelas frestas da carapaça resistente do Escorpião Radioativo}
+{5605}{}{, atravessando a carapaça resistente sem nem pausar}
+{5606}{}{, passando pela armadura natural e derrubando o Escorpião Radioativo}
+{5607}{}{. O Escorpião Radioativo não sabe lidar com uma sensação nova, como estar sem órgãos internos}
+{5608}{}{, mandando o escorpião voando e aleijando algumas das patas}
+{5609}{}{. O ataque corta uma articulação desprotegida da pata, decepando-a}
+{5610}{}{, ferindo gravemente e cegando a criatura mutante}
+{5611}{}{, penetrando quase até o cérebro. Isso é que é esmagar um bicho}
+{5612}{}{, quase penetrando até o cérebro, mas cegando a criatura}
+{5613}{}{. O ataque é diabólico, e sofisticado demais para esta criatura simples}
+{5614}{}{. Se fosse humana, você juraria que ela está bem furiosa}
+{5615}{}{, deixando a pobre criatura sem sentidos}
+{5616}{}{, cravando o cérebro no chão}
+#
+# series 5700 - Rats
+#
+{5700}{}{. O crânio do roedor faz vários barulhos pouco saudáveis}
+{5701}{}{, esmagando o crânio do roedor como um saco de papel molhado}
+{5702}{}{, e a pata esquerda agora parece um pouco achatada}
+{5703}{}{. A pata esquerda do rato é arrancada}
+{5704}{}{. A pata direita fica bem danificada}
+{5705}{}{, arrancando a pata direita}
+{5706}{}{. O rato é gravemente ferido por este ataque}
+{5707}{}{, ferindo gravemente o rato e o jogando de um lado para o outro}
+{5708}{}{, espalhando o rato pelo chão}
+{5709}{}{, aleijando a perna direita}
+{5710}{}{, abrindo um buraco enorme na perna esquerda}
+{5711}{}{, causando dano extra por causa do local sensível}
+{5712}{}{, enviando esta criatura para o grande caçador de ratos no céu}
+#
+# series 5800 - Floaters
+#
+{5800}{}{, o flutuador cai no chão}
+{5801}{}{, o flutuador cai no chão, aparentemente sem vida}
+{5802}{}{, com sérias consequências para a continuidade da existência da criatura}
+{5803}{}{, atordoando a criatura imunda}
+{5804}{}{, acertando um ponto sensível ali e atordoando o flutuador}
+{5805}{}{. O golpe faz o flutuador estremecer violentamente num jato carmesim}
+{5806}{}{, e o golpe causa uma espécie de reação violenta na criatura}
+{5807}{}{. O flutuador de repente pega fogo}
+{5808}{}{ e então se contorce descontrolado e treme como um pudim surpresa}
+{5809}{}{, com o golpe atingindo um ponto sensível}
+{5810}{}{. A criatura está obviamente agitada}
+#
+# series 5900 - Centaurs
+#
+{5900}{}{, empurrado como um mau hábito, o centauro cai e fica atordoado}
+{5901}{}{ quando o golpe acerta um ponto crítico}
+{5902}{}{, causando uma falha neurológica maciça}
+{5903}{}{, atordoando-o com o seu ataque violento}
+{5904}{}{, aleijando o braço}
+{5905}{}{ acertando um ponto crítico e aleijando o braço}
+{5906}{}{, derrubando a criatura e aleijando a perna}
+{5907}{}{, atordoando o centauro, que cai com a perna aleijada}
+{5908}{}{, cegando uma cabeça}
+{5909}{}{, surpreendendo o centauro. Ele cambaleia às cegas por um instante}
+{5910}{}{, surpreendendo o centauro. Ele desaba num monte}
+{5911}{}{, surpreendendo o centauro. Ele desaba numa poça de gosma}
+{5912}{}{. O ataque não foi tão eficaz quanto poderia ter sido}
+#
+# series 6000 - Robots
+#
+{6000}{}{, causando alguns danos estruturais}
+{6001}{}{, faíscas voam e o robô perde o controle por um instante}
+{6002}{}{, acertando um componente crítico e fazendo o robô perder o controle}
+{6003}{}{, acertando um componente crítico e causando um defeito enorme}
+{6004}{}{. O robô tenta compensar}
+{6005}{}{. O robô se esforça para compensar}
+{6006}{}{, acertando uma peça-chave e causando danos pesados}
+{6007}{}{, causando danos estruturais pesados}
+{6008}{}{, acertando um componente crítico e causando danos graves}
+{6009}{}{. O robô estremece sob este ataque intenso}
+{6010}{}{, desmontando o robô}
+{6011}{}{. O robô tenta compensar, mas falha, e cai no chão}
+{6012}{}{. O robô se esforça sob a pressão e cai no chão}
+{6013}{}{, quebrando as lentes dos sensores}
+#
+# series 6100 - Dogs
+#
+{6100}{}{, derrubando o cachorrinho no chão}
+{6101}{}{, bem no focinho}
+{6102}{}{. O cachorro cai, mas ainda está respirando}
+{6103}{}{, o animal tosse e cospe um jato de sangue}
+{6104}{}{, aleijando a perna}
+{6105}{}{, aleijando a perna. O animal tenta continuar de pé, mas não consegue}
+{6106}{}{. O animal cego uiva de dor}
+{6107}{}{, castrando o pobre animal}
+#
+# series 6200 - Manti
+#
+{6200}{}{, derrubando este inseto mutante}
+{6201}{}{, que desaba}
+{6202}{}{. A mantis pondera se deve continuar vivendo}
+{6203}{}{, aleijando o membro}
+{6204}{}{, fazendo a mantis lamber as feridas. Ela segura o membro de um jeito estranho}
+{6205}{}{, ignorando a armadura quitinosa}
+{6206}{}{. A mantis guincha e se contorce de um jeito bem pouco humano}
+{6207}{}{, o que faz a mantis cair. Um membro fica dobrado num ângulo estranho}
+{6208}{}{, rasgando as asas}
+{6209}{}{, ignorando a armadura quitinosa e arremessando a mantis de um lado para o outro}
+{6210}{}{, cegando o inseto com um golpe preciso}
+#
+# series 6300 - Deathclaw
+#
+{6300}{}{. Até esta fera parece abalada com esse ataque atordoante}
+{6301}{}{, passando pelas garras enormes para acertar o monstro. O Destroçador sacode o corpo e rosna}
+{6302}{}{. O resultado é um dano enorme aos olhos do Destroçador}
+#
+# series 6400 - The Master
+#
+{6400}{}{, rompendo as defesas bioorgânicas}
+{6401}{}{, causando ao Mestre um sofrimento sério}
+{6402}{}{, rompendo as defesas bioorgânicas e pressionando o Mestre}
+{6403}{}{, atordoando o Mestre com um sólido plano ofensivo}
+{6404}{}{, causando uma sobrecarga de proporções cataclísmicas nos sistemas do Mestre}
+{6405}{}{. O ataque contra o Mestre parece causar menos dano do que deveria}
+{6406}{}{. O golpe passa pelas defesas bioorgânicas e chega a cegar o Mestre}
+#
+# series 6500 - The Player
+#
+{6500}{}{. Você vai ficar com dor de cabeça amanhã, se viver até lá}
+{6501}{}{. A sua armadura não oferece nenhuma proteção contra este golpe bem mirado}
+{6502}{}{. Você sente a dor por apenas um instante, e então a escuridão leva você...}
+{6503}{}{, ignorando a sua armadura. O golpe derruba você}
+{6504}{}{, o choque escurece a sua visão. Depois de um momento, você percebe que ela não voltou}
+{6505}{}{. Você tem uma bela vista do seu corpo enquanto a sua cabeça voa pelo ar}
+{6506}{}{. Surpreendentemente, o dano não parece pior que o normal}
+{6507}{}{, atordoando você por um instante}
+{6508}{}{. Sinta a dor}
+{6509}{}{. O ataque deixa o seu braço inútil}
+{6510}{}{, passando pela sua armadura. O golpe racha os ossos do seu braço como madeira seca}
+{6511}{}{, ignorando a sua armadura. O seu braço agora pende mole ao lado do corpo}
+{6512}{}{. O hematoma vai ficar bonito, e talvez as cicatrizes rendam bons assuntos de festa}
+{6513}{}{, esmagando os seus órgãos internos. Tudo o que você consegue é gorgolejar sangue}
+{6514}{}{, fazendo você dar uma cambalhota}
+{6515}{}{, mandando você pelos ares e quebrando a sua perna}
+{6516}{}{, derretendo a sua armadura. O golpe derruba você e fere seriamente o seu joelho}
+{6517}{}{. A dor da perna quebrada faz você perder a consciência}
+{6518}{}{. O golpe doloroso faz você se encolher, mas pouco mais que isso}
+{6519}{}{. Azar o seu, também causa perda imediata da visão}
+{6520}{}{. Você leva um instante para limpar o sangue dos olhos}
+{6521}{}{, passando pela sua armadura. Você paralisa ao perceber que não enxerga mais}
+{6522}{}{. Você sente uma sensação estranha na cabeça. Você percebe que é morte cerebral iminente}
+{6523}{}{, fazendo você se encolher de dor}
+{6524}{}{. Você protege a virilha e cai no chão de dor}
+{6525}{}{. A dor é suficiente para nocautear você. Ai}
+{6526}{}{. Não existem palavras suficientes no universo para descrever a dor que você sente neste momento}

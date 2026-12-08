@@ -1,0 +1,432 @@
+{
+ "arquivo": "DIALOG/THOMAS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Brother Thomas.",
+   "pt": "Você vê o Irmão Thomas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Okay children. Today we will be going over some martial arts.",
+   "pt": "Muito bem, crianças. Hoje vamos ver um pouco de artes marciais."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "In close combat the technique you use depends on your\r\n opponents size, reach, and quickness.",
+   "pt": "No combate corpo a corpo, a técnica que você usa depende do tamanho, do alcance e da rapidez do oponente."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "If given the opportunity test your opponent.",
+   "pt": "Se tiver a chance, teste o seu oponente."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't rush the attack.",
+   "pt": "Não se precipite no ataque."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "All right my little one, try to hurt poor old gramps.",
+   "pt": "Muito bem, pequeno, tente machucar o pobre vovô aqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ah!",
+   "pt": "Ah!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uhh.",
+   "pt": "Uhh."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well that's all for now, so let's review.",
+   "pt": "Bom, por hoje é só, então vamos revisar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see how he lost his balance?",
+   "pt": "Viram como ele perdeu o equilíbrio?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Overextending yourself leaves you open for a counter attack.",
+   "pt": "Exagerar no golpe deixa você aberto a um contra-ataque."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "When you attack be sure not to overextend.",
+   "pt": "Ao atacar, cuide para não exagerar no golpe."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Why is overextending so bad?",
+   "pt": "Por que exagerar no golpe é tão ruim?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "If you have the opportunity for a kill, shouldn't you go for it?",
+   "pt": "Se você tem a chance de matar, não deveria aproveitar?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "That's a lot to risk your life over.",
+   "pt": "É muita coisa para arriscar a própria vida."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Overextending leaves your inside vulnerable to a counter attack\r\n and puts you off balance.",
+   "pt": "Exagerar no golpe deixa o seu flanco vulnerável a um contra-ataque e tira você do equilíbrio."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "One little shove will land you right on your ass.",
+   "pt": "Um empurrãozinho e você vai parar de bunda no chão."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Okay, let's give another young punk a try at gramps.",
+   "pt": "Certo, vamos dar a outro pivete a chance de enfrentar o vovô."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Let's see if you've learned from the previous example.",
+   "pt": "Vamos ver se você aprendeu com o exemplo anterior."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Not bad, that last move almost got me.",
+   "pt": "Nada mal, esse último movimento quase me pegou."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Are you sure you want to be a Scribe Initiate?",
+   "pt": "Tem certeza de que quer ser Escriba Iniciante?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Those talents would be a shame to waste.",
+   "pt": "Seria uma pena desperdiçar esses talentos."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "We'll just keep you in reserve. Okay?",
+   "pt": "Vamos deixar você na reserva. Está bem?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm just fooling with ya.",
+   "pt": "Estou só brincando com você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You may want to reconsider a career as a Knight.",
+   "pt": "Talvez você queira reconsiderar uma carreira como Cavaleiro."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Just think about it.",
+   "pt": "Pense no assunto."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thank you Brother Thomas.",
+   "pt": "Agradeço, Irmão Thomas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I hope you all noticed how Brother Anthony did not overextend\r\n himself.",
+   "pt": "Espero que todos tenham notado como o Irmão Anthony não exagerou no golpe."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "He also tried to use my weight and bulkiness against me.",
+   "pt": "Ele também tentou usar o meu peso e o meu tamanho contra mim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Martial arts have their good and bad sides.",
+   "pt": "As artes marciais têm seus lados bons e ruins."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "We will be learning many different styles to better understand\r\n their strengths and weaknesses.",
+   "pt": "Vamos aprender vários estilos diferentes para entender melhor os seus pontos fortes e fracos."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Okay. Show me what you've got.",
+   "pt": "Certo. Mostre o que você sabe."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Very good. You lasted much longer than I thought you would.",
+   "pt": "Muito bem. Você durou bem mais do que eu esperava."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You can go back to the line.",
+   "pt": "Pode voltar para a fila."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, I hope you kids were able to catch what was going on.",
+   "pt": "Bom, espero que vocês, crianças, tenham entendido o que aconteceu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "He's a natural fighter.",
+   "pt": "Ele é um lutador nato."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Let's have one more.",
+   "pt": "Vamos fazer mais um."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Pay close attention...",
+   "pt": "Prestem bastante atenção..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "and remember to always punch through your targets.",
+   "pt": "e lembrem-se de sempre socar através do alvo."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Pretend your target is a few inches beyond were the impact is\r\n going to be.",
+   "pt": "Imagine que o alvo está umas polegadas além de onde o golpe vai acertar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Um, Brother Thomas?",
+   "pt": "Hã, Irmão Thomas?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yes, my little piece of clay.",
+   "pt": "Sim, meu pedacinho de argila."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Shouldn't we do that for kicking too?",
+   "pt": "Não deveríamos fazer isso também nos chutes?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Of, course.",
+   "pt": "Claro."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Very good. I think we'll let you live.",
+   "pt": "Muito bem. Acho que vamos deixar você viver."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Just kidding, try to smile once in a while.",
+   "pt": "Brincadeira, tente sorrir de vez em quando."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "This isn't a life and death situation.",
+   "pt": "Isto não é uma situação de vida ou morte."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "There'll be plenty of time for that later on.",
+   "pt": "Vai haver tempo de sobra para isso mais tarde."
+  },
+  {
+   "i": 48,
+   "n": 200,
+   "som": "",
+   "en": "Not bad.",
+   "pt": "Nada mal."
+  },
+  {
+   "i": 49,
+   "n": 201,
+   "som": "",
+   "en": "That was pretty good.",
+   "pt": "Foi muito bom."
+  },
+  {
+   "i": 50,
+   "n": 202,
+   "som": "",
+   "en": "Okay, you're learning.",
+   "pt": "Certo, você está aprendendo."
+  },
+  {
+   "i": 51,
+   "n": 203,
+   "som": "",
+   "en": "Stay focused.",
+   "pt": "Mantenha o foco."
+  },
+  {
+   "i": 52,
+   "n": 204,
+   "som": "",
+   "en": "Keep your eyes on me.",
+   "pt": "Olhe para mim."
+  },
+  {
+   "i": 53,
+   "n": 205,
+   "som": "",
+   "en": "Don't overextend.",
+   "pt": "Não exagere no golpe."
+  },
+  {
+   "i": 54,
+   "n": 206,
+   "som": "",
+   "en": "Never look away from your opponent.",
+   "pt": "Nunca desvie o olhar do oponente."
+  },
+  {
+   "i": 55,
+   "n": 207,
+   "som": "",
+   "en": "Work on your blocks.",
+   "pt": "Trabalhe as suas defesas."
+  },
+  {
+   "i": 56,
+   "n": 208,
+   "som": "",
+   "en": "Keep your center of gravity low.",
+   "pt": "Mantenha o centro de gravidade baixo."
+  },
+  {
+   "i": 57,
+   "n": 209,
+   "som": "",
+   "en": "Excellent!",
+   "pt": "Excelente!"
+  },
+  {
+   "i": 58,
+   "n": 210,
+   "som": "",
+   "en": "Perfect form.",
+   "pt": "Forma perfeita."
+  },
+  {
+   "i": 59,
+   "n": 211,
+   "som": "",
+   "en": "I'm impressed.",
+   "pt": "Estou impressionado."
+  },
+  {
+   "i": 60,
+   "n": 300,
+   "som": "",
+   "en": "You gain 500 experience points from watching the training.",
+   "pt": "Você ganha 500 pontos de experiência por assistir ao treinamento."
+  }
+ ]
+}

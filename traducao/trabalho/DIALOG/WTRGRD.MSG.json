@@ -1,0 +1,257 @@
+{
+ "arquivo": "DIALOG/WTRGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the water guard.",
+   "pt": "Você vê o guarda da água."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": ". ",
+   "pt": ". "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello. How are you doing?",
+   "pt": "Olá. Como vai você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Gahh!",
+   "pt": "Gahh!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Well Gahh! back to you . . . I'm sorry that you never learned\r\n to speak. We might have been good friends.",
+   "pt": "Pois Gahh! para você também... Que pena que você nunca aprendeu a falar. Poderíamos ter sido bons amigos."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ouph.",
+   "pt": "Ouph."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm not feeling very well. Someone cracked my head\r\n with a big pipe. I went to the medic but my head still\r\n hurts. Sure hope someone catches the jerk that hit me.",
+   "pt": "Não estou me sentindo muito bem. Alguém me acertou a cabeça com um cano grande. Fui ao médico, mas a minha cabeça ainda dói. Espero que alguém pegue o desgraçado que me bateu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why did they do that?",
+   "pt": "Por que fizeram isso?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Guck.",
+   "pt": "Guck."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, they attacked me while I was here pretty late one night. Usually I go\r\n home by eight or so, but I was staying late since someone had some water stolen and\r\n I was checking our supplies. Next thing I know, I wake up in the med-lab with a\r\n big bump on my head. Things are getting crazy around here.\r\n Someone is going to get killed for water soon and I don't know what\r\n we can do about it.",
+   "pt": "Bem, me atacaram quando eu ainda estava aqui, bem tarde numa noite. Normalmente vou para casa por volta das oito, mas fiquei até mais tarde porque tinham roubado a água de alguém e eu estava conferindo os nossos suprimentos. Quando dei por mim, acordei no laboratório médico com um galo enorme na cabeça. As coisas estão ficando loucas por aqui. Logo alguém vai ser morto por causa de água, e não sei o que podemos fazer."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que posso fazer."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sorry. I hope you feel better soon.",
+   "pt": "Sinto muito. Espero que você melhore logo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Here's your water.",
+   "pt": "Aqui está a sua água."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Here's your ration for today.",
+   "pt": "Aqui está a sua ração de hoje."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hey! What do you think you're doing?!?",
+   "pt": "Ei! O que você pensa que está fazendo?!?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Please don't take so many supplies. We need those.",
+   "pt": "Por favor, não pegue tantos suprimentos. Precisamos deles."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You log your reports in the library computer system. You should\r\n return to the overseer to finalize your progress.",
+   "pt": "Você registra os seus relatórios no sistema de computador da biblioteca. Volte ao Supervisor para finalizar o seu progresso."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Good day, ",
+   "pt": "Bom dia, "
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hi. How have things been lately?",
+   "pt": "Oi. Como andam as coisas ultimamente?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Say, what are you doing here?",
+   "pt": "Ei, o que você está fazendo aqui?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, everyone's pretty nervous, of course, but we haven't had too much\r\n trouble. I hope you find a new chip soon.",
+   "pt": "Bem, todo mundo está bem nervoso, claro, mas não tivemos muitos problemas. Espero que você encontre logo um chip novo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I hand out the water rations, of course. And I make sure that nobody tries\r\n to take more water than their share, though I don't think we'll have any trouble.",
+   "pt": "Eu distribuo as rações de água, claro. E garanto que ninguém tente pegar mais água do que a sua parte, embora eu ache que não teremos problema."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hmm. Well, keep up the good work.",
+   "pt": "Hmm. Bem, continue com o bom trabalho."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You too. I hope you find that chip soon so we can all go back to a normal\r\n life.",
+   "pt": "Você também. Espero que encontre logo aquele chip para que todos possamos voltar a uma vida normal."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You're welcome to take supplies if you need them, since your job is so\r\n important, but please don't take too much. We don't have much left.",
+   "pt": "Você pode pegar suprimentos se precisar, já que o seu trabalho é tão importante, mas por favor não pegue demais. Não temos muito sobrando."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Can I take some supplies?",
+   "pt": "Posso pegar alguns suprimentos?"
+  },
+  {
+   "i": 28,
+   "n": 1000,
+   "som": "",
+   "en": "Ration",
+   "pt": "Ração"
+  },
+  {
+   "i": 29,
+   "n": 1001,
+   "som": "",
+   "en": "Rations",
+   "pt": "Rações"
+  },
+  {
+   "i": 30,
+   "n": 1002,
+   "som": "",
+   "en": "Supplies",
+   "pt": "Suprimentos"
+  },
+  {
+   "i": 31,
+   "n": 1003,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 32,
+   "n": 1100,
+   "som": "",
+   "en": "I hand out water rations in the morning. You shouldn't need them, now that\r\n you are going to be Outside.",
+   "pt": "Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora."
+  },
+  {
+   "i": 33,
+   "n": 1101,
+   "som": "",
+   "en": "I hand out water rations in the morning. You shouldn't need them, now that\r\n you are going to be Outside.",
+   "pt": "Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora."
+  },
+  {
+   "i": 34,
+   "n": 1102,
+   "som": "",
+   "en": "We only have a few supplies left. You can take some if you need them for\r\n your mission, but please don't take too much.",
+   "pt": "Só restam alguns suprimentos. Você pode pegar alguns se precisar para a sua missão, mas por favor não pegue demais."
+  },
+  {
+   "i": 35,
+   "n": 1103,
+   "som": "",
+   "en": "I hand out water rations in the morning. You shouldn't need them, now that\r\n you are going to be Outside.",
+   "pt": "Eu distribuo as rações de água de manhã. Você não deve precisar delas, agora que vai estar lá fora."
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "arquivo": "DIALOG/GPWRTERM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "System:\r\n                                                         Primary Power:                  OFF-LINE\r\n                           Secondary Power:               ON-LINE",
+   "pt": "Sistema:\r\n                                                         Energia Primária:               OFFLINE\r\n                           Energia Secundária:            ONLINE"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Power Management",
+   "pt": "Gerenciamento de Energia"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "P*w*r*M*n*g*m*nt",
+   "pt": "G*r*nc***n*rg**"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Power Systems Management",
+   "pt": "Gerenciamento dos Sistemas de Energia"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Primary Power",
+   "pt": "Energia Primária"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Emergency Power",
+   "pt": "Energia de Emergência"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Primary Power Management:       OFF-LINE",
+   "pt": "Gerenciamento da Energia Primária:  OFFLINE"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Reinitialize Primary Power",
+   "pt": "Reinicializar a Energia Primária"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Primary Power Management:\r\n                                          ERROR! ERROR! ERROR!\r\n                                               Primary System Initialization Failed",
+   "pt": "Gerenciamento da Energia Primária:\r\n                                          ERRO! ERRO! ERRO!\r\n                                               Falha na Inicialização do Sistema Primário"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Diagnose",
+   "pt": "Diagnosticar"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Failure:        Generator Level 6\r\n                                       0 Feed Return:  Inoperable\r\n                                          Service Needed",
+   "pt": "Falha:          Gerador Nível 6\r\n                                       0 Retorno de Alimentação:  Inoperante\r\n                                          Manutenção Necessária"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Emergency Power Management:     ON-LINE",
+   "pt": "Gerenciamento da Energia de Emergência:  ONLINE"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Disable Emergency Power",
+   "pt": "Desativar a Energia de Emergência"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "System:\r\n                                                         Primary Power:                  ON-LINE\r\n                           Emergency Power:                ON STANDBY",
+   "pt": "Sistema:\r\n                                                         Energia Primária:               ONLINE\r\n                           Energia de Emergência:          EM ESPERA"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Power Management",
+   "pt": "Gerenciamento de Energia"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Primary Power Management:       ON-LINE",
+   "pt": "Gerenciamento da Energia Primária:  ONLINE"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Disable Primary Power",
+   "pt": "Desativar a Energia Primária"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "System:\r\n                                                         Primary Power:                  ON-LINE",
+   "pt": "Sistema:\r\n                                                         Energia Primária:               ONLINE"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "d*s*bl* pr*m*ry p*w*r",
+   "pt": "d*s*t*v*r * *n*rg** pr*m*r**"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Disable Primary Power",
+   "pt": "Desativar a Energia Primária"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "P*w*r S*st*ms M*n*g*m*nt",
+   "pt": "G*r*nc**m*nt* d*s S*st*m*s d* *n*rg**"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "pr*m*ry p*w*r",
+   "pt": "*n*rg** pr*m*r**"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "*m*rg*ncy p**er",
+   "pt": "*n*rg** d* *m*rg*nc**"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "pr*m*r p*w*r m*n*g*m*n*",
+   "pt": "g*r*nc**m*nt* d* *n*rg** pr*m*r**"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "r**n*t**l*z* pr*m*ry p*w*r",
+   "pt": "r**n*c**l*z*r * *n*rg** pr*m*r**"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "pr*m*r* p*w*r m*n*g*m*nt:\r\n                                          *RR*R! *RR*R! *RR*R*!\r\n                                              g*n*r*t*r n**ds r*p**r",
+   "pt": "g*r*nc**m*nt* d* *n*rg** pr*m*r**:\r\n                                          *RR*! *RR*! *RR*!\r\n                                              g*r*d*r pr*c*s* d* r*p*r*"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "*m*rg*nc* p*w*r m*n*g*m*nt:     *N-L*N*",
+   "pt": "g*r*nc**m*nt* d* *n*rg** d* *m*rg*nc**:  *NL*N*"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "System:\r\n                                                         Primary Power:                  OFF-LINE\r\n                           Emergency Power:               OFF-LINE",
+   "pt": "Sistema:\r\n                                                         Energia Primária:               OFFLINE\r\n                           Energia de Emergência:         OFFLINE"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Enable Emergency Power",
+   "pt": "Ativar a Energia de Emergência"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "d**gn*s* pr*m*r* p*w*r",
+   "pt": "d**gn*st*c*r * *n*rg** pr*m*r**"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "pr*m*r* p*w*r *v*l**t**n",
+   "pt": "*v*l**c** d* *n*rg** pr*m*r**"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "*n*bl* *m*rg*nc* p*w*r",
+   "pt": "*t*v*r * *n*rg** d* *m*rg*nc**"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "p*w*r m*n*g*m*nt r*s*rc*",
+   "pt": "r*c*rs*s d* g*r*nc**m*nt* d* *n*rg**"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "S*st*m *rr*r!\r\n                                                         *nv*l*d *s*r. n*t*f* *dm*n*str*t**n.\r\n                          S*st*m h*lt*d.",
+   "pt": "*rr* d* S*st*m*!\r\n                                                         *s**r** *nv*l*d*. N*t*f*c*nd* * *dm*n*str*c**.\r\n                          S*st*m* *nt*rr*mp*d*."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "d*s*bl* *m*rg*nc* p*w*r",
+   "pt": "d*s*t*v*r * *n*rg** d* *m*rg*nc**"
+  },
+  {
+   "i": 49,
+   "n": 200,
+   "som": "",
+   "en": "Grant me access to the Mainframe.",
+   "pt": "Me dê acesso ao Mainframe."
+  },
+  {
+   "i": 50,
+   "n": 201,
+   "som": "",
+   "en": "Access denied. Terminating input.",
+   "pt": "Acesso negado. Encerrando a entrada."
+  },
+  {
+   "i": 51,
+   "n": 202,
+   "som": "",
+   "en": "Access Granted.",
+   "pt": "Acesso Concedido."
+  },
+  {
+   "i": 52,
+   "n": 203,
+   "som": "",
+   "en": "Main Menu",
+   "pt": "Menu Principal"
+  },
+  {
+   "i": 53,
+   "n": 204,
+   "som": "",
+   "en": "Exit Mainframe",
+   "pt": "Sair do Mainframe"
+  },
+  {
+   "i": 54,
+   "n": 205,
+   "som": "",
+   "en": "Terminate Program",
+   "pt": "Encerrar Programa"
+  },
+  {
+   "i": 55,
+   "n": 206,
+   "som": "",
+   "en": "Select Option",
+   "pt": "Selecione uma Opção"
+  },
+  {
+   "i": 56,
+   "n": 207,
+   "som": "",
+   "en": "Base Information",
+   "pt": "Informações da Base"
+  },
+  {
+   "i": 57,
+   "n": 208,
+   "som": "",
+   "en": "Security Information",
+   "pt": "Informações de Segurança"
+  },
+  {
+   "i": 58,
+   "n": 209,
+   "som": "",
+   "en": "Research Information",
+   "pt": "Informações de Pesquisa"
+  },
+  {
+   "i": 59,
+   "n": 210,
+   "som": "",
+   "en": "Power Terminus",
+   "pt": "Terminal de Energia"
+  },
+  {
+   "i": 60,
+   "n": 211,
+   "som": "",
+   "en": "West Tech Research Facility:\r\n                                             Founded in 2002 as a private contractor for the\r\n United States government, the company initially consisted of two divisions--\r\nthe Advanced Weapons Research and the Biomedical Sciences divisions.",
+   "pt": "Complexo de Pesquisas da West Tek:\r\n                                             Fundada em 2002 como empreiteira privada do\r\n governo dos Estados Unidos, a empresa era formada inicialmente por duas divisões:\r\nPesquisa Avançada de Armamentos e Ciências Biomédicas."
+  },
+  {
+   "i": 61,
+   "n": 241,
+   "som": "",
+   "en": " In 2069,\r\n West Tech was the single largest contractor for the United States government;\r\n its largest contract being Powered Infantry Armor Model T-51b. ",
+   "pt": " Em 2069, a West Tek era a maior empreiteira do governo dos Estados Unidos; seu maior contrato era a Armadura Potente de Infantaria Modelo T-51b. "
+  },
+  {
+   "i": 62,
+   "n": 242,
+   "som": "",
+   "en": "In light of\r\n significant advances in 2076 by the NBC on the Pan-Immunity Virion Project,\r\n the United States Defense Department, in fear of international espionage,",
+   "pt": "Diante dos avanços significativos obtidos em 2076 pela divisão NBC no Projeto Viral de Pan-imunidade, o Departamento de Defesa dos Estados Unidos, temendo espionagem internacional,"
+  },
+  {
+   "i": 63,
+   "n": 243,
+   "som": "",
+   "en": " moved a team onto the site to secure and oversee the project, now dubbed the\r\n FEV (Forced Evolutionary Virus) project.",
+   "pt": " enviou uma equipe ao local para proteger e supervisionar o projeto, agora chamado de projeto FEV (Vírus de Evolução Forçada)."
+  },
+  {
+   "i": 64,
+   "n": 212,
+   "som": "",
+   "en": "Security:\r\n                                                     Security Robots: Active",
+   "pt": "Segurança:\r\n                                                     Robôs de Segurança: Ativos"
+  },
+  {
+   "i": 65,
+   "n": 213,
+   "som": "",
+   "en": "Security:\r\n                                                     Security Robots: Inactive",
+   "pt": "Segurança:\r\n                                                     Robôs de Segurança: Inativos"
+  },
+  {
+   "i": 66,
+   "n": 214,
+   "som": "",
+   "en": "Deactivate Security Robots",
+   "pt": "Desativar os Robôs de Segurança"
+  },
+  {
+   "i": 67,
+   "n": 215,
+   "som": "",
+   "en": "Activate Security Robots",
+   "pt": "Ativar os Robôs de Segurança"
+  },
+  {
+   "i": 68,
+   "n": 216,
+   "som": "",
+   "en": "Research:\r\n                                                     Records most current at West Tech Research Facility",
+   "pt": "Pesquisa:\r\n                                                     Registros mais recentes do Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 69,
+   "n": 217,
+   "som": "",
+   "en": "Research Division Employees Records",
+   "pt": "Registros dos Funcionários da Divisão de Pesquisa"
+  },
+  {
+   "i": 70,
+   "n": 218,
+   "som": "",
+   "en": "Power Armor. Status: Complete",
+   "pt": "Armadura Potente. Situação: Concluída"
+  },
+  {
+   "i": 71,
+   "n": 219,
+   "som": "",
+   "en": "FEV (Force Evolutionary Virus). Status: Pending ",
+   "pt": "FEV (Vírus de Evolução Forçada). Situação: Pendente "
+  },
+  {
+   "i": 72,
+   "n": 220,
+   "som": "",
+   "en": "Research Personnel Records",
+   "pt": "Registros do Pessoal de Pesquisa"
+  },
+  {
+   "i": 73,
+   "n": 221,
+   "som": "",
+   "en": "Robert Anderson\r\n                                                     Research Assistant\r\n                                                 Security Clearance: Blue\r\n                                    Stationed: Mariposa Military Base",
+   "pt": "Robert Anderson\r\n                                                     Assistente de Pesquisa\r\n                                                 Autorização de Segurança: Azul\r\n                                    Lotação: Base Militar Mariposa"
+  },
+  {
+   "i": 74,
+   "n": 222,
+   "som": "",
+   "en": "Nick Davis\r\n                                                     Director of NBC Division of West Tech Research\r\n               Security Clearance: Blue\r\n                                            Stationed: West Tech Research Facility",
+   "pt": "Nick Davis\r\n                                                     Diretor da Divisão NBC de Pesquisa da West Tek\r\n               Autorização de Segurança: Azul\r\n                                            Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 75,
+   "n": 223,
+   "som": "",
+   "en": "John Isaac\r\n                                                     Research Assistant\r\n                                             Security Clearance: Red\r\n                                    Stationed: West Tech Research Facility",
+   "pt": "John Isaac\r\n                                                     Assistente de Pesquisa\r\n                                             Autorização de Segurança: Vermelha\r\n                                    Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 76,
+   "n": 224,
+   "som": "",
+   "en": "Steve Remco\r\n                                                     Research Assistant\r\n                                             Security Clearance: Blue\r\n                                    Stationed: Mariposa Military Base",
+   "pt": "Steve Remco\r\n                                                     Assistente de Pesquisa\r\n                                             Autorização de Segurança: Azul\r\n                                    Lotação: Base Militar Mariposa"
+  },
+  {
+   "i": 77,
+   "n": 225,
+   "som": "",
+   "en": "Charles Rignhold\r\n                                                     Research Head of Laser Development\r\n                           Security Clearance: Blue\r\n                                       Stationed: West Tech Research Facility",
+   "pt": "Charles Rignhold\r\n                                                     Chefe de Pesquisa em Desenvolvimento de Laser\r\n                           Autorização de Segurança: Azul\r\n                                       Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 78,
+   "n": 226,
+   "som": "",
+   "en": "Michele Santose\r\n                                                     Lab Technician\r\n                                                     Security Clearance: Red\r\n                                        Stationed: West Tech Research Facility",
+   "pt": "Michele Santose\r\n                                                     Técnica de Laboratório\r\n                                                     Autorização de Segurança: Vermelha\r\n                                        Lotação: Complexo de Pesquisas da West Tek"
+  },
+  {
+   "i": 79,
+   "n": 227,
+   "som": "",
+   "en": "Erin Shellman\r\n                                                           Lab Technician\r\n                                                     Security Clearance: Blue\r\n                                        Stationed: Mariposa Military Base",
+   "pt": "Erin Shellman\r\n                                                           Técnico de Laboratório\r\n                                                     Autorização de Segurança: Azul\r\n                                        Lotação: Base Militar Mariposa"
+  },
+  {
+   "i": 80,
+   "n": 228,
+   "som": "",
+   "en": "Leon VonFelden\r\n                                                     Research Head of FEV\r\n                                       Security Clearance: Blue\r\n                                       Stationed: Mariposa Military Base",
+   "pt": "Leon VonFelden\r\n                                                     Chefe de Pesquisa do FEV\r\n                                       Autorização de Segurança: Azul\r\n                                       Lotação: Base Militar Mariposa"
+  },
+  {
+   "i": 81,
+   "n": 229,
+   "som": "",
+   "en": "Download Records to PIPBoy",
+   "pt": "Baixar Registros para o Pip-Boy"
+  },
+  {
+   "i": 82,
+   "n": 230,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 83,
+   "n": 231,
+   "som": "",
+   "en": "Power Armor Specs:\r\n                                                     The T-51b Powered Infantry\r\n Armor is designed with the latest passive defense features for both civilian and\r\n military disturbances. ",
+   "pt": "Especificações da Armadura Potente:\r\n                                                     A Armadura Potente de Infantaria T-51b foi projetada com os mais recentes recursos de defesa passiva\r\n para distúrbios civis e militares. "
+  },
+  {
+   "i": 84,
+   "n": 250,
+   "som": "",
+   "en": "The back-mounted TX-28 MircoFusion Pack generates 60,000 Watts to power\r\n the HiFlo hydraulic systems built into the frame of the suit. ",
+   "pt": "O Núcleo de Microfusão TX-28, montado nas costas, gera 60.000 Watts para alimentar os sistemas hidráulicos HiFlo embutidos na estrutura do traje. "
+  },
+  {
+   "i": 85,
+   "n": 251,
+   "som": "",
+   "en": "Made of the latest poly-laminate composite, the T-51b shell is lightweight\r\n and capable of absorbing over 2500 Joules of kinetic impact. ",
+   "pt": "Feita do mais recente compósito de polilaminado, a carcaça do T-51b é leve e capaz de absorver mais de 2500 Joules de impacto cinético. "
+  },
+  {
+   "i": 86,
+   "n": 252,
+   "som": "",
+   "en": "The 10 micron silver ablative coating can reflect laser and radiation\r\n emissions without damage to the composite subsurface.",
+   "pt": "O revestimento ablativo de prata de 10 mícrons consegue refletir emissões de laser e radiação sem danificar a subsuperfície composta."
+  },
+  {
+   "i": 87,
+   "n": 232,
+   "som": "",
+   "en": "FEV Summary Digest:\r\n                                                     2073. As China became increasingly aggressive with their use of\r\n biological weapons, the United States government felt that a countermeasure was needed. The\r\n Pan-Immunity Virion Project (PVP) was officially formed September 15, 2073. ",
+   "pt": "Resumo do FEV:\r\n                                                     2073. Com a China cada vez mais agressiva no uso de armas biológicas, o governo dos Estados Unidos sentiu que era\r\n preciso uma contramedida. O Projeto Viral de Pan-imunidade (PVP) foi formado oficialmente em 15 de setembro de 2073. "
+  },
+  {
+   "i": 88,
+   "n": 233,
+   "som": "",
+   "en": "2075. It became clear that the best way to combat the newly created\r\n biological weapons was to alter uninfected DNA so that it was no longer susceptible to standard\r\n viral infection.",
+   "pt": "2075. Ficou claro que a melhor forma de combater as armas biológicas recém-criadas era alterar o DNA não infectado, para que deixasse de ser suscetível à infecção viral comum."
+  },
+  {
+   "i": 89,
+   "n": 234,
+   "som": "",
+   "en": "2076. Unforseen side effects began surfacing in early 2076 with the\r\n PVP. Animal test subjects began showing an abnormal growth rate accompanied by increased brain\r\n activity. ",
+   "pt": "2076. Efeitos colaterais imprevistos começaram a surgir no início de 2076 com o PVP. Animais de teste passaram a apresentar uma taxa de crescimento anormal, acompanhada de maior atividade cerebral. "
+  },
+  {
+   "i": 90,
+   "n": 235,
+   "som": "",
+   "en": "The U.S. government took notice of these discoveries, and in the interests of national\r\n security, moved a team on-site to secure and oversee the project, which was now dubbed the FEV\r\n (Forced Evolutionary Virus) project.",
+   "pt": "O governo dos EUA tomou nota dessas descobertas e, no interesse da segurança nacional, enviou uma equipe ao local para proteger e supervisionar o projeto, agora chamado de projeto FEV (Vírus de Evolução Forçada)."
+  },
+  {
+   "i": 91,
+   "n": 236,
+   "som": "",
+   "en": "2077. FEV nears completion. Test on lab animals are at a near 100%\r\n success rate. Size and muscle density increase approximately 60%, and the protential intelligence\r\n increase by 200%. ",
+   "pt": "2077. O FEV está perto da conclusão. Os testes em animais de laboratório têm uma taxa de sucesso próxima de 100%. O tamanho e a densidade muscular aumentam cerca de 60%, e a inteligência potencial, 200%. "
+  },
+  {
+   "i": 92,
+   "n": 237,
+   "som": "",
+   "en": "Effects upon human subjects remain unknown; although they are theoretically\r\n promising. ",
+   "pt": "Os efeitos em seres humanos continuam desconhecidos, embora teoricamente promissores. "
+  },
+  {
+   "i": 93,
+   "n": 238,
+   "som": "",
+   "en": "The military, wishing to continue further testing, builds a large facility at the\r\n Mariposa military installation in central California. At this new facility, testing of the FEV\r\n virus continues on volunteer subjects from the military.",
+   "pt": "As Forças Armadas, desejando continuar os testes, constroem uma grande instalação na base militar de Mariposa, no centro da Califórnia. Nessa nova instalação, os testes do vírus FEV continuam com voluntários das Forças Armadas."
+  },
+  {
+   "i": 94,
+   "n": 239,
+   "som": "",
+   "en": "Command Received:\r\n                           Command Executed",
+   "pt": "Comando Recebido:                            Comando Executado"
+  },
+  {
+   "i": 95,
+   "n": 240,
+   "som": "",
+   "en": "Access Denied",
+   "pt": "Acesso Negado"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GENDISK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you a Holodisk.",
+   "pt": "Você vê diante de si um Holodisco."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pip Boy displays: Downloading data from disk.",
+   "pt": "O Pip-Boy mostra: Baixando dados do disco."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This seems to have been a disk with some type of entertainment upon it.",
+   "pt": "Parece que este era um disco com algum tipo de entretenimento."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The disk has been damaged too horribly to allow you to read anything on it.",
+   "pt": "O disco está danificado demais para que você consiga ler qualquer coisa nele."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This disk seems to talk about some pass code on another disk.",
+   "pt": "Este disco parece falar de um código de acesso que está em outro disco."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a small display appear and show the remnants of some World War\r\n II movie.",
+   "pt": "Um pequeno visor aparece e mostra o que restou de algum filme da Segunda Guerra Mundial."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This disk seems empty.",
+   "pt": "Este disco parece vazio."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You discard this worthless disk.",
+   "pt": "Você descarta este disco sem valor."
+  }
+ ]
+}

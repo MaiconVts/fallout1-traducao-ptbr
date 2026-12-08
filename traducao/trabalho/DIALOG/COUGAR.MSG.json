@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/COUGAR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Doc Morbid's assistant, Cougar.",
+   "pt": "Assistente do Doc Morbid, Cougar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "How's it going?",
+   "pt": "Como vai?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good, and you?",
+   "pt": "Bem, e você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I need to see the Doc.",
+   "pt": "Preciso ver o Doc."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ung.",
+   "pt": "Ung."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The Cougar is always fine.",
+   "pt": "O Cougar está sempre bem."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hey, I gotta know . . .",
+   "pt": "Ei, preciso saber..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You need to talk to my man, Flash, here. He can help you out.",
+   "pt": "Você precisa falar com o meu parceiro, o Flash, aqui. Ele pode ajudar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yow! Don't talk too fast man. You give the Cougar a headhurt.\r\n Talk to Flash instead.",
+   "pt": "Ai! Não fala tão rápido, cara. Você dá dor de cabeça no Cougar. Fala com o Flash."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It's you, again. The Cougar got nothing more to say.",
+   "pt": "De novo você. O Cougar não tem mais nada a dizer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The Cougar is watching you, man!",
+   "pt": "O Cougar está de olho em você, cara!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nice outfit, you scavenge that yourself?",
+   "pt": "Belas roupas, foi você que catou isso?"
+  }
+ ]
+}

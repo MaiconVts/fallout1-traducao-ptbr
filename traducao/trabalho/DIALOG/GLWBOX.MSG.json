@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GLWBOX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks to be the footlocker of some guards.",
+   "pt": "Este parece ser o armário de alguns guardas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You pick the lock on the box.",
+   "pt": "Você arromba a fechadura do armário."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You failed to pick the lock on the lockbox.",
+   "pt": "Você não conseguiu arrombar a fechadura do cofre."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This item is useless on the lockbox.",
+   "pt": "Este item é inútil no cofre."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The box is locked.",
+   "pt": "O armário está trancado."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You pick the lock on the box.",
+   "pt": "Você arromba a fechadura do armário."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You failed to pick the lock on the box.",
+   "pt": "Você não conseguiu arrombar a fechadura do armário."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This skill is useless on the box.",
+   "pt": "Esta perícia é inútil no armário."
+  }
+ ]
+}

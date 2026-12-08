@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/BVAIRL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You notice that there is a wall locker on the east wall,\r\n just like in your own vault.",
+   "pt": "Você nota que há um armário de parede na parede leste, igualzinho ao do seu Refúgio."
+  }
+ ]
+}

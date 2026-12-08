@@ -1,0 +1,292 @@
+{
+ "arquivo": "DIALOG/CARGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Caravan Guard.",
+   "pt": "Você vê um Guarda de Caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I can't believe we lost the boss. Do you want to come back with us?\r\n We can still pay you the 400 scripts.",
+   "pt": "Não acredito que perdemos o chefe. Quer voltar com a gente? Ainda podemos pagar os 400 Hub Scripts."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It's a shame we lost the Driver; Rutger won't like that one bit.\r\n If you want, we can still pay you the same to come back with us to\r\n the Hub.",
+   "pt": "É uma pena termos perdido o Motorista; o Rutger não vai gostar nada disso. Se quiser, ainda podemos pagar o mesmo para você voltar com a gente para o Hub."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You coming back with us? I'll drive this thing. The pay'll be the\r\n same.",
+   "pt": "Vai voltar com a gente? Eu dirijo isto aqui. O pagamento é o mesmo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Well, I don't know about you, but I think I'll wait around for another\r\n caravan. I don't want to go back alone. If you want to go back I'll go\r\n with you, but if I don't make it you won't get paid the 400 scripts.",
+   "pt": "Bom, não sei você, mas acho que vou esperar outra caravana. Não quero voltar sozinho. Se quiser voltar, eu vou com você, mas se eu não sobreviver, você não recebe os 400 Hub Scripts."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That was pretty nasty. If you really want, I can get you another\r\n 400 scripts if you come back to the Hub with me. It's dangerous for one\r\n person.",
+   "pt": "Foi feio, hein. Se você quiser mesmo, consigo mais 400 Hub Scripts para você se voltar ao Hub comigo. É perigoso demais para uma pessoa só."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You'll get another 400 scripts if you can get me and the caravan\r\n back safely to the Hub, but only if I make it. You've got to cover\r\n me if we get in a fight.",
+   "pt": "Você ganha mais 400 Hub Scripts se me levar de volta ao Hub em segurança, junto com a caravana, mas só se eu chegar vivo. Tem que me dar cobertura se houver briga."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Okay, I'll go with you.",
+   "pt": "Está bem, eu vou com você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "No thanks. I've had enough guard duty.",
+   "pt": "Não, valeu. Já fiz guarda demais."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Tuk.",
+   "pt": "Tuk."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Great! Let's get out of here!",
+   "pt": "Ótimo! Vamos sair daqui!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Okay, I understand.",
+   "pt": "Tudo bem, eu entendo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'll make due.",
+   "pt": "Eu me viro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "All right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Are you all right?",
+   "pt": "Você está bem?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I think you need some rest.",
+   "pt": "Acho que você precisa descansar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Uh, I think you should see the Brotherhood's Doctor.",
+   "pt": "Hã, acho melhor você ver o Médico da Irmandade."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We lost the boss. Can you come back with us? We can still pay you\r\n the 400 scripts.",
+   "pt": "Perdemos o chefe. Você pode voltar com a gente? Ainda podemos pagar os 400 Hub Scripts."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Our Driver was a good person . . . a terrible loss. I can still pay\r\n you the 400 scripts if you want to come back with us to the Hub.",
+   "pt": "O nosso Motorista era uma boa pessoa... uma perda terrível. Ainda posso pagar os 400 Hub Scripts se você quiser voltar com a gente para o Hub."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'll get us back if you want to come with us. The pay'll be the\r\n same.",
+   "pt": "Eu levo a gente de volta, se você quiser vir. O pagamento é o mesmo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Wow, I can't believe we're the only two left. I'll go with you,\r\n but if I don't make it you won't get paid the 400 scripts.",
+   "pt": "Uau, não acredito que só sobramos nós dois. Eu vou com você, mas se eu não sobreviver, você não recebe os 400 Hub Scripts."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "That was pretty nasty. If you really want, I can get you\r\n another 400 scripts if you come back to the Hub with me. It's too\r\n dangerous for one person.",
+   "pt": "Foi feio, hein. Se você quiser mesmo, consigo mais 400 Hub Scripts para você se voltar ao Hub comigo. É perigoso demais para uma pessoa só."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You'll get another 400 scripts if you can get me and the caravan\r\n back safely to the Hub, but only if I make it. You've got to cover\r\n me if we get in a fight.",
+   "pt": "Você ganha mais 400 Hub Scripts se me levar de volta ao Hub em segurança, junto com a caravana, mas só se eu chegar vivo. Tem que me dar cobertura se houver briga."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "So, did you change your mind?",
+   "pt": "Então, mudou de ideia?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yes, I'll take the job.",
+   "pt": "Sim, eu aceito o trabalho."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hra?",
+   "pt": "Hra?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry, we're not going back to the Hub today.",
+   "pt": "Desculpe, hoje a gente não volta para o Hub."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Um, sorry. I don't think we need you for the return trip.",
+   "pt": "Hum, desculpe. Acho que não precisamos de você na viagem de volta."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Talk to our Caravan Driver if you want to hire on.",
+   "pt": "Fale com o nosso Motorista da Caravana se quiser ser contratado."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hi there. If you're looking for some work, see our Caravan\r\n Driver.",
+   "pt": "Olá. Se está procurando trabalho, fale com o nosso Motorista da Caravana."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why, hello.",
+   "pt": "Ora, olá."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sorry, can't talk.",
+   "pt": "Desculpe, não posso conversar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Coming back to the Hub with us?",
+   "pt": "Vai voltar para o Hub com a gente?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I love Caravan duty, lots of action and caps.",
+   "pt": "Eu adoro trabalhar em caravana: muita ação e muitas Tampas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "The Far Go Traders are great to work for.",
+   "pt": "Os Far Go Traders são ótimos para quem trabalha com eles."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I like working for the Far Go Traders; they don't take stupid risks.",
+   "pt": "Eu gosto de trabalhar para os Far Go Traders; eles não correm riscos idiotas."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The Crimson Caravan's caravans are the best.",
+   "pt": "As caravanas da Crimson Caravan são as melhores."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "The Crimson Caravan pays so well, I'll retire in a year.",
+   "pt": "A Crimson Caravan paga tão bem que eu me aposento em um ano."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Talk to the other guard if you want to come back with us.",
+   "pt": "Fale com o outro guarda se quiser voltar com a gente."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Here're your caps. We could use a hand getting back if you can.",
+   "pt": "Aqui estão as suas Tampas. Uma ajuda para voltar cairia bem, se você puder."
+  }
+ ]
+}

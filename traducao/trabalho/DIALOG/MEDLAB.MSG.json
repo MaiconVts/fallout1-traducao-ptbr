@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/MEDLAB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This area has been previously looted. There\r\n is a large amount of damage to the delicate equipment.",
+   "pt": "Esta área já foi saqueada. O equipamento delicado sofreu muitos danos."
+  }
+ ]
+}

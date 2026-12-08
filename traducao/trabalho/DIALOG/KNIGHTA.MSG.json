@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/KNIGHTA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Knight",
+   "pt": "Cavaleiro"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I love working on new prototypes.",
+   "pt": "Adoro trabalhar em protótipos novos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "When our supplies are limited it can really be a challenge\r\n to find a way to use what we've got.",
+   "pt": "Quando os suprimentos são limitados, pode ser um verdadeiro desafio achar um jeito de usar o que temos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I can't figure out why my last prototype didn't work.",
+   "pt": "Não consigo entender por que o meu último protótipo não funcionou."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, I can't talk right now.",
+   "pt": "Desculpe, não posso conversar agora."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Vree's over there.",
+   "pt": "A Vree está ali."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Now where did I put that file?",
+   "pt": "Agora, onde foi que eu pus aquele arquivo?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Where's that schematic?",
+   "pt": "Cadê aquele esquema?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, the computer says it should work. Now what did I\r\n do wrong?",
+   "pt": "Bom, o computador diz que deveria funcionar. Então o que foi que eu fiz de errado?"
+  }
+ ]
+}

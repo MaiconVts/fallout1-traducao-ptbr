@@ -1,0 +1,8 @@
+{100}{}{A estante de livros está cheia de livros religiosos e de filosofia. Está muito empoeirada.}
+{101}{}{Você pega um livro, o examina e o devolve rapidamente à prateleira. A prateleira em si parece muito firme.}
+{102}{}{Você encontra uma trava escondida.}
+{103}{}{Isso não faz nada.}
+{104}{}{A parede ao lado da estante de livros desliza silenciosamente para o lado.}
+{105}{}{Você mexe na estante de livros por um momento, mas não consegue nada.}
+{200}{}{A estante de livros está cheia de livros religiosos e de filosofia.}
+{201}{}{A trava não se move.}

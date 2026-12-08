@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/HIGHTOWR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Daren Hightower.",
+   "pt": "Você vê Daren Hightower."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Who are you?!?  And who let you in?",
+   "pt": "Quem é você?!? E quem deixou você entrar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I have a message from a friend.",
+   "pt": "Tenho uma mensagem de um amigo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Your life is in danger, and I need to speak with you.",
+   "pt": "A sua vida está em perigo, e eu preciso falar com você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ".  Leon let me in.",
+   "pt": ". O Leon me deixou entrar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "My name?... Death!",
+   "pt": "Meu nome?... Morte!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm your worst nightmare.",
+   "pt": "Sou o seu pior pesadelo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "BoBo?",
+   "pt": "BoBo?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I have no friends.  What is your message?",
+   "pt": "Não tenho amigos. Qual é a mensagem?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Decker sends his regards.",
+   "pt": "O Decker mandou lembranças."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Um... Bob sent me... ah... he said you overpaid him 100 caps and sent me to give it to you.",
+   "pt": "Hum... O Bob me mandou... ah... disse que você pagou 100 Tampas a mais e me mandou devolver."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "There is no message really, I was just trying to talk my way out of this.",
+   "pt": "Na verdade não tem mensagem nenhuma, eu só estava tentando me safar na conversa."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I love you.",
+   "pt": "Eu te amo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Tell me somthing I don't know, you moron!",
+   "pt": "Me diga alguma coisa que eu não saiba, idiota!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Moron?  I was trying to help you.  You can go to Hell.",
+   "pt": "Idiota? Eu estava tentando ajudar. Vá para o inferno."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Decker wants you dead and he hired me to do it.",
+   "pt": "O Decker quer você morto e me contratou para fazer isso."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You obviously don't know that you're about to die!",
+   "pt": "É óbvio que você não sabe que está prestes a morrer!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Forget it.  I was just trying to help.",
+   "pt": "Esqueça. Eu só estava tentando ajudar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "It's been a pleasure meeting you ",
+   "pt": "Foi um prazer conhecer "
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": ".  Now my assistant Leon will see you out of my home.",
+   "pt": ". Agora o meu assistente Leon vai acompanhar você até a saída da minha casa."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I don't know any Bob, but I'll take the 100 caps and you can leave.",
+   "pt": "Não conheço nenhum Bob, mas fico com as 100 Tampas e você pode ir embora."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Go to hell!",
+   "pt": "Vá para o inferno!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "OK, here you go.  Thanks for your time.",
+   "pt": "Certo, aqui está. Agradeço pelo seu tempo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Uhh...  That BASTARD Bob didn't give me enough caps!  I'll get 'em for you Mr. Hightower, honest I will!",
+   "pt": "Uhh... Aquele DESGRAÇADO do Bob não me deu Tampas suficientes! Eu pego essas Tampas para o senhor, Sr. Hightower, juro que pego!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Think nothing of it.  I always enjoy strangers coming into my home and giving me money.  Leon, show this fool the door!\r\n Come back again, and my guards will have your head!",
+   "pt": "Não foi nada. Eu sempre gosto quando estranhos entram na minha casa e me dão dinheiro. Leon, mostre a porta a essa figura! Volte aqui de novo, e os meus guardas vão ficar com a sua cabeça!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Leon, show this fool the door!  Come back again, and my guards will have your head!",
+   "pt": "Leon, mostre a porta a essa figura! Volte aqui de novo, e os meus guardas vão ficar com a sua cabeça!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Guards!  Assassin!",
+   "pt": "Guardas! Alguém veio me matar!"
+  }
+ ]
+}

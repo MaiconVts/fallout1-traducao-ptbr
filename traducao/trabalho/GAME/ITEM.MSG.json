@@ -1,0 +1,75 @@
+{
+ "arquivo": "GAME/ITEM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "",
+   "en": "You gained %d %s.",
+   "pt": "Você ganhou %d %s."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "",
+   "en": "You lost %d %s.",
+   "pt": "Você perdeu %d %s."
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "",
+   "en": "You feel better.",
+   "pt": "Você se sente melhor."
+  },
+  {
+   "i": 3,
+   "n": 4,
+   "som": "",
+   "en": "You suffer a fatal heart attack from chem overdose.",
+   "pt": "Você sofre um ataque cardíaco fulminante por overdose de narcos."
+  },
+  {
+   "i": 4,
+   "n": 5,
+   "som": "",
+   "en": "%s has no charges left.",
+   "pt": "%s não tem mais cargas."
+  },
+  {
+   "i": 5,
+   "n": 6,
+   "som": "",
+   "en": "%s is on.",
+   "pt": "%s está ligado."
+  },
+  {
+   "i": 6,
+   "n": 7,
+   "som": "",
+   "en": "%s is off.",
+   "pt": "%s está desligado."
+  },
+  {
+   "i": 7,
+   "n": 8,
+   "som": "",
+   "en": "You pass the Geiger counter over your body. The rem counter reads: %d",
+   "pt": "Você passa o contador Geiger sobre o seu corpo. O contador de rem marca: %d"
+  },
+  {
+   "i": 8,
+   "n": 9,
+   "som": "",
+   "en": "This item can only be used from the interface bar.",
+   "pt": "Este item só pode ser usado pela barra de interface."
+  },
+  {
+   "i": 9,
+   "n": 10,
+   "som": "",
+   "en": "Nothing happens.",
+   "pt": "Nada acontece."
+  }
+ ]
+}

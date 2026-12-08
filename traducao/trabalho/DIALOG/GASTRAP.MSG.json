@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GASTRAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Uh oh.",
+   "pt": "Ih."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You set off a gas trap and take a point of damage.",
+   "pt": "Você ativa uma armadilha de gás e sofre 1 ponto de dano."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You set off a gas trap and take ",
+   "pt": "Você ativa uma armadilha de gás e sofre "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  }
+ ]
+}

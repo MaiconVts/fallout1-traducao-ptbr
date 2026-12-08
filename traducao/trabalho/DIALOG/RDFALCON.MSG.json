@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/RDFALCON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a drunk.",
+   "pt": "Você vê um bêbado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a customer.",
+   "pt": "Você vê um cliente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a very pretty lady.",
+   "pt": "Você vê uma moça muito bonita."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a strange looking man.",
+   "pt": "Você vê um homem de aparência estranha."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a gambler.",
+   "pt": "Você vê um apostador."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a woman, see seems to be busy.",
+   "pt": "Você vê uma mulher, que parece ocupada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see a woman.",
+   "pt": "Você vê uma mulher."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see a man.",
+   "pt": "Você vê um homem."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see a very upset gambler.",
+   "pt": "Você vê um apostador muito chateado."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see a mercenary.",
+   "pt": "Você vê um mercenário."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Leave me to my sorrows.",
+   "pt": "Deixe-me com as minhas mágoas."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yer my bestest friend.",
+   "pt": "Cê é minha pessoa favorita, sabia?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Why you're . . . (hic) where am I?",
+   "pt": "Ora, você é... (hic) onde eu estou?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Do I know you?",
+   "pt": "Eu conheço você?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I feel a little queasy.",
+   "pt": "Estou meio enjoado."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Drinks are on me, I mean you.",
+   "pt": "A rodada é por minha conta, quer dizer, sua."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Why are there two of you?",
+   "pt": "Por que tem dois de você?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Stand still laddy!",
+   "pt": "Fique parado, rapaz!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Stand still girl!",
+   "pt": "Fique parada, moça!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Beat it skag!",
+   "pt": "Cai fora, skag!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yer droppin' the class of this joint.",
+   "pt": "Você está rebaixando o nível deste lugar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Get away, you'll jinx me!",
+   "pt": "Sai daí, você vai me dar azar!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Don't break my concentration.",
+   "pt": "Não quebre a minha concentração."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'll beat this damn game yet!",
+   "pt": "Ainda vou vencer esse maldito jogo!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You any good at this?",
+   "pt": "Você manda bem nisso?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Did you see that? That was impossible!",
+   "pt": "Viu aquilo? Foi impossível!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I think they're cheating.",
+   "pt": "Acho que estão trapaceando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Now those are good odds.",
+   "pt": "Agora sim, são boas probabilidades."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "It's a sure thing.",
+   "pt": "É barbada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What? How could I have lost?",
+   "pt": "O quê? Como pude perder?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "This table's jinxed!",
+   "pt": "Esta mesa é azarada!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'm busy.",
+   "pt": "Estou ocupado."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Can't you see I'm playing a game here?",
+   "pt": "Não vê que estou jogando aqui?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Bet it or beat it.",
+   "pt": "Aposte ou caia fora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Leave us alone or I'll call the guards.",
+   "pt": "Deixe-nos em paz ou eu chamo os guardas."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Watch it, I'm a close friend of Deputy Fry.",
+   "pt": "Cuidado, o Agente Fry é meu grande amigo."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Do you mind?",
+   "pt": "Com licença?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No peep shows!",
+   "pt": "Nada de espiar!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I don't do groups.",
+   "pt": "Eu não faço em grupo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I'm to tired for another one.",
+   "pt": "Estou cansada demais para mais um."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You're dreaming pal, beat it!",
+   "pt": "Está sonhando, camarada, cai fora!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Get the hell out!",
+   "pt": "Saia daqui!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What the hell do you think you're doing?",
+   "pt": "Mas o que você pensa que está fazendo?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Mind your manners!",
+   "pt": "Tenha modos!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I'll call the cops!",
+   "pt": "Vou chamar a polícia!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Don't even think about it!",
+   "pt": "Nem pense nisso!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Get out!",
+   "pt": "Saia!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Beat it!",
+   "pt": "Cai fora!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What are you staring at?",
+   "pt": "Está olhando o quê?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Do you mind?",
+   "pt": "Com licença?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Get the hell out of our room!",
+   "pt": "Saia do nosso quarto!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Get out!",
+   "pt": "Saia!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Are you part of the combo?",
+   "pt": "Você faz parte do pacote?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Beat it pervert!",
+   "pt": "Cai fora, figura pervertida!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "What's your problem?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Beat it before I get angry.",
+   "pt": "Cai fora antes que eu me irrite."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Get your own.",
+   "pt": "Arranje a sua."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "She's mine.",
+   "pt": "Ela é minha."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Damn!",
+   "pt": "Droga!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Are you cheating?",
+   "pt": "Está trapaceando?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "That should have been mine.",
+   "pt": "Essa devia ter sido minha."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Almost!",
+   "pt": "Quase!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Just missled it.",
+   "pt": "Por pouco."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What're the rules again?",
+   "pt": "Quais eram as regras mesmo?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I used to be good at this.",
+   "pt": "Eu era bom nisso."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Thanks for nothing.",
+   "pt": "Valeu por nada."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I don't believe it!",
+   "pt": "Não acredito!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I meant to do that.",
+   "pt": "Era isso mesmo que eu queria fazer."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Place your bets.",
+   "pt": "Façam suas apostas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Keep you hands away sir.",
+   "pt": "Tire as mãos daí, senhor."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Winner!",
+   "pt": "Ganhou!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Sorry folks, maybe next time.",
+   "pt": "Sinto muito, pessoal, quem sabe da próxima."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Another winner!",
+   "pt": "Mais uma vitória!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Hands off!",
+   "pt": "Tire as mãos!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You're turn sir.",
+   "pt": "Sua vez, senhor."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sorry, that's an invalid bet.",
+   "pt": "Desculpe, essa aposta é inválida."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "That's it.",
+   "pt": "É isso."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Anyone else?",
+   "pt": "Mais alguém?"
+  }
+ ]
+}

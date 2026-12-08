@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FARMPART.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hydropressurization pump, electro-fibrous coil wire, magnetic vacuum\r\n seal, power strip, three-pin to three-pin adapters . . . quite a collection of\r\n parts.",
+   "pt": "Bomba de hidropressurização, fio de bobina eletrofibrosa, vedação magnética a vácuo, régua de tomadas, adaptadores de três pinos para três pinos... uma bela coleção de peças."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "These parts could probably be used by Miles to fix the hydroponics farms.",
+   "pt": "O Miles provavelmente poderia usar essas peças para consertar as fazendas hidropônicas."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/GLOBLELV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an elevator door with blue markings on it.",
+   "pt": "Você vê uma porta de elevador com marcas azuis."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You are shocked by the security system, but sustain no damage.\r\n Perhaps you should try using something to bypass the security system.",
+   "pt": "Você leva um choque do sistema de segurança, mas não sofre dano. Talvez devesse tentar usar algo para contornar o sistema de segurança."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are shocked by the security system, and sustain a point of damage.\r\n Perhaps you should try using something to bypass the security system.",
+   "pt": "Você leva um choque do sistema de segurança e sofre 1 ponto de dano. Talvez devesse tentar usar algo para contornar o sistema de segurança."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You are shocked by the security system, and sustain ",
+   "pt": "Você leva um choque do sistema de segurança e sofre "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": " points of damage. Perhaps you should try using something\r\n to bypass the security system.",
+   "pt": " pontos de dano. Talvez devesse tentar usar algo para contornar o sistema de segurança."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You disarm the security system on the door.",
+   "pt": "Você desativa o sistema de segurança da porta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "That item has no effect on the door.",
+   "pt": "Esse item não tem efeito sobre a porta."
+  }
+ ]
+}

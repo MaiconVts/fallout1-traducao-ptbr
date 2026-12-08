@@ -1,0 +1,177 @@
+{100}{}{Você vê um bandido.}
+{101}{}{Ei, você não é o desgraçado que anda nos sacaneando? Cara, você veio ao lugar errado!}
+{102}{}{Ei, você não é a desgraçada que anda nos sacaneando? Você veio ao lugar errado, moça, e vai pagar caro!}
+{103}{}{Agora estou do seu lado. Então saia do meu caminho!}
+{104}{}{Você se enganou. Todo mundo parece igual lá nos Ermos.}
+{105}{}{Lugar errado? Pra mim parece o certo!}
+{106}{}{Se quer começar alguma coisa, eu garanto que você cai antes de tentar qualquer coisa. Vamos, otário, comece! Vamos ver se tem coragem!}
+{107}{}{Lugar errado? Eu não perdido!}
+{108}{}{É. O que você quer?}
+{109}{}{Cara, só quero falar com um ser humano de verdade. Esses zumbis estão me dando arrepios.}
+{110}{}{Irmão, você não vai louvar o Mestre comigo?}
+{111}{}{Ei, só estou procurando um rosto amigável.}
+{112}{}{Quero ver o Mestre.}
+{113}{}{Ver um vale cheio das cabeças dos meus inimigos fincadas em lanças. Um vale silencioso, só com o vento assobiando por entre os ouvidos deles.}
+{114}{}{Comida! Eu querer comida!}
+{115}{}{Ei, eu não ouvi falar de você? Você matou um monte de coisas, não foi? O que traz você aqui?}
+{116}{}{Ouvi falar de umas coisas estranhas que acontecem por aqui. O que está havendo?}
+{117}{}{Paz, unidade, esse tipo de coisa.}
+{118}{}{Onde está o Mestre?}
+{119}{}{Só procurando um amigo. Alguém para conversar.}
+{120}{}{Ouvi dizer que a bebida daqui é muito boa.}
+{121}{}{Meus pés.}
+{122}{}{Se quer conversar, é melhor tirar essa arma da minha cara! Abaixe agora!}
+{123}{}{É força do hábito. Se você abaixar a marra, eu abaixo a arma.}
+{124}{}{Eu ainda não morri, então não vou abaixar.}
+{125}{}{Qual é o problema? Só quero conversar.}
+{126}{}{Estou de guarda.}
+{127}{}{O que você disse?}
+{128}{}{Se tem algo a dizer, diga logo.}
+{129}{}{O que está acontecendo por aqui?}
+{130}{}{Quero falar com o Mestre.}
+{131}{}{Quero falar com quem manda aqui.}
+{132}{}{Isso! I-i-i-i-i-i-isso!}
+{133}{}{Um monte de merda. Paz. Unidade. Amor. Um bando de idiotas andando por aí feito zumbis. O Morpheus lá em cima contando as Tampas dele. O Lasher fazendo jus ao nome. Quer uma parte disso? Fique à vontade!}
+{134}{}{Ouvi dizer que vocês andam fazendo muita coisa que não é bem paz e amor.}
+{135}{}{O que está havendo com o Morpheus?}
+{136}{}{Quem é esse tal de Lasher?}
+{137}{}{Tá bom. O que você quer?}
+{138}{}{Notou alguma coisa fora do comum por aqui?}
+{139}{}{O que está acontecendo por aqui?}
+{140}{}{Onde está o Mestre?}
+{141}{}{Só procurando um amigo.}
+{142}{}{Para terminar o que a bomba começou.}
+{143}{}{Cara, fique longe dele! Ele é completamente... não sei se consigo descrever. Imagine a única pessoa no planeta que você não quer conhecer. O Lasher é pior.}
+{144}{}{Ele e o Morpheus se dão bem?}
+{145}{}{E o que ele fez? O que o torna tão ruim?}
+{146}{}{Você ainda não me conheceu.}
+{147}{}{Fale com o Morpheus e torça para ele não te matar por perguntar.}
+{148}{}{Acho que ele não vai querer. Tenho uma informação importante.}
+{149}{}{Por que ele ia querer isso?}
+{150}{}{O que é isso sobre o Morpheus?}
+{151}{}{Bem, este mundo é "mate ou morra", e eu ainda estou aqui!}
+{152}{}{É? Que tipo de informação?}
+{153}{}{Tem um espião aqui. Preciso ver quem manda aqui imediatamente.}
+{154}{}{Eu poderia te contar, mas teria que te matar.}
+{155}{}{Hã... bem... não posso falar disso.}
+{156}{}{Alguém na Catedral vai morrer em breve. Talvez muita gente.}
+{157}{}{Tá bom. Não me importo mesmo com quem você é. Agora saia da minha frente!}
+{158}{}{Todo mundo! Acabem com essa peste agora!}
+{159}{}{Cara, você é doido! Por que não dá o fora daqui?}
+{160}{}{Moça, você é doida! Por que não dá o fora daqui?}
+{161}{}{Porque estou me divertindo muito. Qual é o seu problema? Ainda não estripei você... por enquanto. Cadê a sua coragem?}
+{162}{}{Porque ainda não matei você!}
+{163}{}{É, eu adoro a sua companhia. Como adorei da última vez! Suma!}
+{164}{}{Olá. Belo armamento. Agora experimente abaixar.}
+{165}{}{É força do hábito. Se você abaixar a marra, eu abaixo a arma.}
+{166}{}{Eu ainda não morri, então não vou abaixar.}
+{167}{}{Qual é o problema? Só quero conversar.}
+{168}{}{Estou de guarda.}
+{169}{}{Valeu pelo elogio. Idiota.}
+{170}{}{O que você disse?}
+{171}{}{Tá bom. O que você quer?}
+{172}{}{Notou alguma coisa fora do comum por aqui?}
+{173}{}{O que está acontecendo por aqui?}
+{174}{}{Onde está o Mestre?}
+{175}{}{Só procurando um amigo.}
+{176}{}{Ver a sua cabeça cair dos ombros, para eu poder chutá-la pela sala como uma bola de futebol até o seu crânio virar pó!}
+{177}{}{Se você não estivesse usando essas túnicas, eu mataria você. Do jeito que está, eu quero matar você. Saia de perto de mim. Agora.}
+{178}{}{Você não é Nightkin. Guardas! Temos alguém nos espionando...}
+{179}{}{De que buraco desenterraram você? E por que não volta para o lugar de onde veio? Dê o fora daqui!}
+{180}{}{Estamos nos preparando para a guerra! Vamos salvar o mundo! Para depois encher ele de toda essa besteira de Paz e Unidade.}
+{181}{}{Guerra? Onde será o primeiro golpe?}
+{182}{}{Besteira? Diga que está brincando! Só pode ser verdade! [piscando]}
+{183}{}{Besteira? Diga que está brincando! Só pode ser verdade! [sério]}
+{184}{}{Se é besteira, por que você está aqui?}
+{185}{}{Desde que eu tenha a chance de matar alguma coisa.}
+{186}{}{Não sei! A única pessoa que o viu é o Morpheus, e ele está lá na torre. Cara, você está me dando arrepios!}
+{187}{}{Às vezes tenho esse efeito. Continue cooperando e não terá motivo para ter medo.}
+{188}{}{Fale mais sobre o Morpheus!}
+{189}{}{Quem mais é importante neste antro?}
+{190}{}{Você ajudou. Valeu pela ajuda.}
+{191}{}{Você precisa ser mais sociável. Sabe onde guardam a bebida?}
+{192}{}{Que pena. Eu esperava que vocês, mortos-vivos, tivessem coragem.}
+{193}{}{E eu achando que era doido! É melhor sair daqui antes que alguém mate você!}
+{194}{}{Por favor, não me mate! Eu conto o que você quer saber.}
+{195}{}{O que está acontecendo por aqui?}
+{196}{}{Onde está o Mestre?}
+{197}{}{Quem manda aqui?}
+{198}{}{Quem diabos quer saber de alguma coisa? Eu só gosto de sentir o cheiro do medo de alguém antes de matar. Cara, que barato!}
+{199}{}{Ouvi dizer que vamos para o Norte, ou que vamos em breve. Eles não nos contam muita coisa além da besteira de sempre. Mas o que estamos fazendo falando disso em campo aberto? Você perdeu o juízo!}
+{200}{}{[Ri] Eu prefiro foder alguém a ser fodido. Mas não devíamos falar assim em campo aberto. Os zumbis não gostam.}
+{201}{}{Sabe, tem muita gente por aqui que pensa assim. Vá incomodar eles.}
+{202}{}{Não vou falar nada para você. Vá para o inferno.}
+{203}{}{O cara se veste de preto, faz o showzinho de pregador, depois sobe e conta os Hub Scripts dele. Cara, queria ter uma vida assim tão fácil! Mas é melhor eu parar de falar dele pelas costas, ou os Nightkin podem ouvir.}
+{204}{}{Do que você tem medo?}
+{205}{}{Quero saber mais.}
+{206}{}{Onde estão as Tampas por aqui?}
+{207}{}{O que ele prega?}
+{208}{}{Podem vir! Eu bem que queria um pouco de ação!}
+{209}{}{Aí está o Lasher. Cara, fique longe dele! Ele é completamente... não sei se consigo descrever. Imagine a única pessoa no planeta que você não quer conhecer. O Lasher é pior.}
+{210}{}{Ele e o Morpheus se dão bem?}
+{211}{}{Qual é o papel dele no esquema todo?}
+{212}{}{E o que ele fez? O que o torna tão ruim?}
+{213}{}{Ei, você ainda não me conheceu!}
+{214}{}{Da próxima vez, ache outra pessoa para encher.}
+{215}{}{Cara, eu queria ter um pouco dessa coisa! Depois de horas ouvindo "Louvado seja isso" e "Paz", "Unidade" e o Caminho da Besteira, eu também quero encher a cara!}
+{216}{}{Está brincando. Isto aqui é uma Igreja! Tem que ter bebida!}
+{217}{}{Sem bebida? Merda!}
+{218}{}{Se eu não tomo bebida suficiente, começo a beber sangue.}
+{219}{}{Aquele é o Morpheus. Nosso líder. Está lá na torre, acho.}
+{220}{}{Líder? Para onde ele está levando vocês?}
+{221}{}{Qual é, cara. Isso não me diz nada. Conte as fofocas!}
+{222}{}{Quem mais é importante neste antro?}
+{223}{}{Você ajudou. Valeu pela ajuda.}
+{224}{}{Ele tem bebida aí? Tem algum trago neste lugar?}
+{225}{}{Hmm, um lugar reservado bacana, ninguém para me incomodar quando eu matá-lo.}
+{226}{}{Você só pode estar brincando. Os Nightkin são assassinos. Se você olha torto para eles, cortam pedaços do seu corpo, cozinham e dão para você comer um a um. Eles não morrem. São os capangas do Mestre e vão rasgar o mundo ao meio por ele. E não vou dizer mais nada!}
+{227}{}{Não há mais nada para contar, e se você for esperto, não vai querer saber!}
+{228}{}{Não sei. Eu mesmo procurei! Ouvi dizer que o Morpheus tem um estoque, mas os Nightkin vigiam o principal. Conheci uns caras que foram procurar passagens secretas e nunca mais foram vistos. Parei de procurar faz tempo, e se você for esperto, não vai começar! Não vale a pena!}
+{229}{}{Você só pode estar brincando. Fale com os zumbis, cara!}
+{230}{}{Talvez vocês combinem mesmo!}
+{231}{}{Não tem bebida nenhuma, cara! A vida é mais cruel que o Lasher! Agora por que não vai achar outra pessoa para falar com você, sua pestinha? Suma daqui!}
+{232}{}{Não me venha com besteira. O que você realmente quer?}
+{233}{}{Notou alguma coisa fora do comum por aqui?}
+{234}{}{O que está acontecendo por aqui?}
+{235}{}{Onde está o Mestre?}
+{236}{}{Só procurando um amigo.}
+{237}{}{Tudo o que eu quero é bebida. Talvez um pouco de suco de Escorpião Radioativo?}
+{238}{}{Quero algum moleque com marra para me irritar a ponto de eu arrancar a língua dele, conservar e usar num colar, para lembrar como as pessoas podem ser burras.}
+{239}{}{O Mestre pode beijar a minha bunda. Desde que eu acabe do lado vencedor, não ligo a mínima. Entendeu, zumbi!}
+{240}{}{Finalmente! Achei um ser humano de verdade neste lugar!}
+{241}{}{Por que a sua vida é tão cheia de dor e sofrimento? Abra o seu coração para o Mestre!}
+{242}{}{Como você sobrevive por aqui com essa atitude?}
+{243}{}{É, você deixou isso bem claro.}
+{244}{}{Eu ligo. Se alguém se chamasse de "Mestre" e tentasse beijar a minha bunda, eu mataria.}
+{245}{}{Porque eu faço bem o meu trabalho. Matei três escórias do Apocalipse no último mês. Ninguém me enche. Quer tentar?}
+{246}{}{Impressionante. Um cara como você deve saber a história real do que está acontecendo por aqui...}
+{247}{}{Apocalipse, é? Eles deviam ser durões?}
+{248}{}{Três? Só isso? Você devia ver o meu número de mortos!}
+{249}{}{Não.}
+{250}{}{Aposto que os seus não gritaram tão alto quanto os meus. Eu gosto quando gritam.}
+{251}{}{Ei! Um cara armado ainda é um cara armado! Acha que consegue fazer melhor?}
+{252}{}{Não, meu amigo. Eu me dedico à paz, ao amor e à unidade.}
+{253}{}{Um cara com uma arma é perigoso. Um cara ou uma mulher com uma arma E um cérebro é letal.}
+{254}{}{Um cara com uma arma é perigoso. Um cara com uma arma E um cérebro é letal.}
+{255}{}{É, eu consigo fazer melhor.}
+{256}{}{Não tem como saber. Quer partir para o pau e descobrir?}
+{257}{}{Pensar? Quem precisa pensar? Vou só mostrar o que eu sei fazer. Morra, babaca!}
+{258}{}{Não ouvi nada sobre você, então corte a besteira e saia da minha frente.}
+{259}{}{Imaginei. Por que não volta para os seus cantos de zumbi e deixa o trabalho de verdade para caras como eu?}
+{260}{}{É. Ouvi isso sobre você. Pode ter matado a sua cota de Escorpiões Radioativos, mas eu sou mais perigoso! Qual é a sua? Por que está aqui?}
+{261}{}{Notou alguma coisa fora do comum por aqui?}
+{262}{}{O que está acontecendo por aqui?}
+{263}{}{Onde está o Mestre?}
+{264}{}{Só procurando um amigo.}
+{265}{}{Ouvi dizer que a bebida daqui é muito boa.}
+{266}{}{Espere aí, você não é aquele cara que... ah, merda, estou fora!}
+{267}{}{Espere aí, você não é aquela mulher que... ah, merda, estou fora!}
+{268}{}{Eu não sou amigo de ninguém. Não sou desse tipo. [pausa longa] Sugiro que saia do meu caminho, agora.}
+{269}{}{Se tentarmos alguma coisa aqui, os Nightkin nos despedaçam. Talvez possamos nos encontrar lá fora depois.}
+{270}{}{Talvez. Ou talvez a gente possa largar a marra e só conversar. Sobre o que está acontecendo por aqui, por exemplo.}
+{271}{}{Covarde!}
+{272}{}{Claro. Pode ser divertido.}
+{273}{}{Vamos fazer isso agora.}
+{274}{}{Babaca!}
+{275}{}{Porque quem cai nas más graças dele não fica vivo por muito tempo!}
+{276}{}{[Pronto]}

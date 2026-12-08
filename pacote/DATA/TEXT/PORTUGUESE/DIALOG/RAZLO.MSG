@@ -1,0 +1,131 @@
+{100}{}{Você vê Razlo.}
+{101}{}{Sinto muito, mas não posso ajudar você.}
+{102}{}{Não pode ou não quer?}
+{103}{}{Razlo olha para você por um instante e depois se vira.}
+{104}{}{Parece que algo aflige você. Precisa de ajuda?}
+{105}{}{Tandi foi sequestrada.}
+{106}{}{Hng, Tani bu.}
+{107}{}{Tandi desapareceu? Que coisa terrível. Espero que a encontrem.}
+{108}{}{Hmm, Tandi desapareceu? Acho difícil de acreditar, mas talvez ela tenha fugido com Seth. Sei que os dois andam se olhando ultimamente. Aradesh sempre foi um pouco puritano, talvez tenha sido demais para ela, enfim.}
+{109}{}{Hmm, não pensei nisso.}
+{110}{}{Acho que não, acho que ela foi sequestrada.}
+{111}{}{Talvez. Vou falar com outras pessoas.}
+{112}{}{Que horror! Se for isso, espero que ela não esteja ferida. Quem está procurando por ela?}
+{113}{}{Quase todo mundo.}
+{114}{}{Muita gente, inclusive eu.}
+{115}{}{Espero que a encontrem antes que seja tarde demais.}
+{116}{}{Se ela estiver ferida, pode ser grave. Tome, leve estes... Espero que você não precise deles.}
+{117}{}{Espero que Tandi volte logo. Aradesh deve estar se sentindo péssimo agora.}
+{118}{}{Soube que você ajudou a salvar Tandi. Parabéns e obrigado. Sempre que precisar de cura, venha aqui.}
+{119}{}{A minha dor não tem fim. Tandi, a única filha do meu bom amigo, se foi. Não consigo trabalhar agora.}
+{120}{}{Sou Razlo. Posso ajudar?}
+{121}{}{Agora não, mas foi um prazer conhecer você.}
+{122}{}{Preciso de cura.}
+{123}{}{Hnngh!}
+{124}{}{Hmmm. Acho que já vi Brahmin com mais células cerebrais do que você. Bem, vamos ver se tem algum ferimento.}
+{125}{}{Bem, você me parece bem. Talvez mais tarde, então?}
+{126}{}{Vejamos.}
+{127}{}{Já dei a você tudo o que podia. Boa sorte.}
+{128}{}{Hmmm, não gosto da sua cara. Espero que tenha vindo a negócios e logo siga o seu caminho...}
+{129}{}{Não precisa ficar na defensiva, só estou dando uma olhada.}
+{130}{}{Socorro, preciso de cura.}
+{131}{}{Olá de novo. Em que posso ser útil?}
+{132}{}{Olá de novo. Só passei por aqui.}
+{133}{}{Preciso de cura.}
+{134}{}{Ug!}
+{135}{}{Foi bom ver você de novo. Tenha um bom dia.}
+{136}{}{Mas é claro. É você de novo. O que será agora?}
+{137}{}{Nada.}
+{138}{}{Preciso de cura.}
+{139}{}{Oiá!}
+{140}{}{Mas é claro que precisa.}
+{141}{}{Posso ajudar?}
+{142}{}{Não.}
+{143}{}{Preciso de cura.}
+{144}{}{Estou com veneno no corpo!}
+{145}{}{O que você sabe sobre os Escorpiões Radioativos?}
+{146}{}{Tenho uma amostra do veneno de Escorpião Radioativo. Você consegue fazer algo com ela?}
+{147}{}{Oiá!}
+{148}{}{Sinto muito, não consigo curar venenos. Não tenho os ingredientes certos para fazer um antiveneno decente.}
+{149}{}{Venha, vejamos.}
+{150}{}{Sim, como eu imaginava. Deixe-me buscar a cura.}
+{151}{}{Você parece bem agora. Tenha cuidado daqui para a frente.}
+{152}{}{Volte aqui, mas fique saudável da próxima vez.}
+{153}{}{Não muito. Parecem versões enormes do escorpião-imperador norte-americano. Ao contrário do que o meu conhecimento médico diria, o veneno deles ficou mais potente, e não diluído, como eu esperaria. Seth tem caçado esses bichos, o que ajuda em alguns dos meus testes.}
+{154}{}{E como uma criatura tão grande pode existir por evolução natural, ou mesmo por mutação induzida por radiação, está além da minha compreensão.}
+{155}{}{Valeu.}
+{156}{}{Você parece ter boa instrução. O que faz aqui?}
+{157}{}{Mais alguma coisa?}
+{158}{}{Parecem ser sensíveis à luz. Noturnos. Se eu conseguisse uma amostra do veneno deles, principalmente da bolsa de veneno na cauda, poderia criar um antiveneno.}
+{159}{}{Valeu.}
+{160}{}{O Doc Morbid, de Junktown, me ensinou um pouco. E só porque moramos em cabanas de pedra não significa que somos menos inteligentes ou instruídos. Tenha um bom dia.}
+{161}{}{Deixe-me ver a bolsa! Sim, posso fazer algo com isto.}
+{162}{}{Tome, leve isto como amostra grátis. Parece funcionar bem contra ferroadas de Escorpião Radioativo, claro, mas mostra muito potencial como antiveneno geral e cura para venenos.}
+{163}{}{Está tarde. Volte de manhã.}
+{164}{}{Mas preciso da sua ajuda.}
+{165}{}{Estou tentando matar alguns Escorpiões Radioativos. Você tem algo que ajude?}
+{166}{}{Estou procurando Tandi. Pode ajudar?}
+{167}{}{Hnn.}
+{168}{}{Hnn?! O que é isso? Ótimo, fui acordado pela grande fera resmungona do norte. Volte de manhã.}
+{169}{}{Você se machucou?}
+{170}{}{Sim.}
+{171}{}{Não.}
+{172}{}{Vai ficar, se continuar me privando do sono. Agora volte de manhã.}
+{173}{}{Grande Brahmin! Por que não disse logo?}
+{174}{}{Uhhh. Eu disse...}
+{175}{}{Você mal se machucou. Sugiro uma boa noite de sono e descanso; vai se curar naturalmente com o tempo.}
+{176}{}{Você mal se machucou, molenga. Volte de manhã.}
+{177}{}{Ai, isso parece mesmo doloroso. Vai custar $25.}
+{178}{}{Certo, aqui está.}
+{179}{}{Não tenho dinheiro suficiente.}
+{180}{}{Ó, Grande Brahmin! Isso é muito, muito sério. Vai custar $50.}
+{181}{}{Certo, aqui está.}
+{182}{}{Não tenho dinheiro suficiente.}
+{183}{}{Como você ainda consegue andar?! Isso parece extremamente sério. Vamos precisar de algumas orações especiais e de muita sorte. Sem falar de $100.}
+{184}{}{Certo, aqui está.}
+{185}{}{Não tenho dinheiro suficiente.}
+{186}{}{Você não tem dinheiro suficiente! Sinto muito, mas a minha ética de trabalho não permite curar de graça, sabe. Volte quando tiver o bastante.}
+{187}{}{Aceita alguma coisa em troca?}
+{188}{}{Valeu por nada.}
+{189}{}{Desculpe, hoje não.}
+{190}{}{Por que eu poderia ajudar você a matar Escorpiões Radioativos? Sou médico, não guerreiro. Para isso, procure Aradesh, ou até Tandi, ou o namorado dela, Seth. Deixe-me em paz.}
+{191}{}{Preciso de algo para o veneno deles.}
+{192}{}{Se eu tivesse uma amostra do veneno deles, poderia criar uma cura.}
+{194}{}{Acho que não, acho que ela foi sequestrada.}
+{195}{}{Talvez. Vou falar com outras pessoas.}
+{196}{}{Isso vai levar um tempo. Venha, relaxe nos fundos. Talvez você sinta uma leve dor de cabeça por causa do suco de junja também. Venha, venha...}
+{197}{}{Já dei a você tudo o que podia. Boa sorte.}
+{300}{}{Você ganha 250 pontos de experiência por ajudar a fazer o antídoto.}
+{301}{}{K, eu dar?}
+{302}{}{Nunga.}
+{303}{}{Escorpion, escorpion?}
+{304}{}{Eu dar isso?}
+{305}{}{Que tal uma cauda de Escorpião Radioativo, então?}
+{306}{}{Deixe-me ver a bolsa! Sim, posso fazer algo com isto, e também curar você por esse grande presente.}
+{307}{}{Isso vai levar um tempo. Venha, relaxe nos fundos, enquanto eu trabalho com a bolsa. Talvez você sinta uma leve dor de cabeça por causa do suco de junja também. Venha, venha...}
+{308}{}{Por favor, não mexa nas minhas coisas.}
+
+
+{1000}{}{Khans}
+{1001}{}{Garl}
+{1002}{}{Junktown}
+{1003}{}{Shady}
+{1004}{}{Hub}
+{1005}{}{Água}
+{1006}{}{Tandi}
+{1007}{}{Aradesh}
+{1008}{}{Seth}
+{1009}{}{Razlo}
+{1010}{}{Sands}
+
+{1100}{}{Eles são um grupo sem lei que finge ser gente de um passado distante.}
+{1101}{}{Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Governa os clãs de invasores com mão pesada.}
+{1102}{}{São 4 a 6 dias a sudoeste. Às vezes o comércio é bom, mas na maioria das vezes tentam passar a perna na gente.}
+{1103}{}{Você está pisando nela.}
+{1104}{}{Fica muito mais ao sul que Junktown. O Hub é a maior cidade de que já ouvi falar. Deve ter mil pessoas lá, no mínimo.}
+{1105}{}{Desculpe, não posso ajudar.}
+{1106}{}{Ela é a filha de Aradesh. Um dia poderá nos liderar, mas precisa aprender a moderar o jeito dela.}
+{1107}{}{Ele é o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunitário.}
+{1108}{}{Ele trabalha com Aradesh para garantir a nossa segurança.}
+{1109}{}{Sou eu. Sou o médico de Shady Sands.}
+{1110}{}{Você está pisando nela.}

@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/MVCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This computer is labeled Atomic Access Computer.",
+   "pt": "Este computador está identificado como Computador de Acesso Atômico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There are cables running from the access computer to\r\n the warhead behind it.",
+   "pt": "Há cabos ligando o computador de acesso à ogiva atrás dele."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You have armed the warhead. A timer with four minutes\r\n has started a countdown.",
+   "pt": "Você armou a ogiva. Um cronômetro de quatro minutos iniciou a contagem regressiva."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You have disarmed the nuclear warhead.",
+   "pt": "Você desarmou a ogiva nuclear."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "BOOOOOOOOOM! [You have set off the nuke!]",
+   "pt": "BUUUUUUUUUM! [Você detonou a bomba nuclear!]"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That doesn't seem to be working.",
+   "pt": "Isso parece não estar funcionando."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The countdown is still going . . . maybe you should cut that red wire.",
+   "pt": "A contagem regressiva continua... talvez você deva cortar aquele fio vermelho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Maybe you need to use the key also.",
+   "pt": "Talvez você precise usar a chave também."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "This computer is equipped with a hardware locking device that prevents\r\n the arming of the bomb without the proper key.",
+   "pt": "Este computador tem um dispositivo de trava de hardware que impede o armamento da bomba sem a chave correta."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It is impossible the lockpick this heavily secure lock.",
+   "pt": "É impossível arrombar esta fechadura tão bem protegida."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This computer cannot be repaired.",
+   "pt": "Este computador não pode ser consertado."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You cannot use the traps skill on this computer.",
+   "pt": "Você não pode usar a perícia Armadilhas neste computador."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You are not skilled enough to defeat the security mechanism.",
+   "pt": "Você não tem habilidade suficiente para vencer o mecanismo de segurança."
+  }
+ ]
+}

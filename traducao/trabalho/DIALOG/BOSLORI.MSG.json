@@ -1,0 +1,530 @@
+{
+ "arquivo": "DIALOG/BOSLORI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Brotherhood's Doctor.",
+   "pt": "Você vê a Médica da Irmandade."
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "Hello, how can I help you?",
+   "pt": "Olá, em que posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "I'm injured.",
+   "pt": "Estou com ferimentos."
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "I'm radiated.",
+   "pt": "Estou com radiação."
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Do you do operations?",
+   "pt": "Você faz operações?"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Tell me about the operations again.",
+   "pt": "Fale das operações de novo."
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "Ug!",
+   "pt": "Ugh!"
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Are you injured? Let's see...",
+   "pt": "Está com algum ferimento? Vamos ver..."
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "That was the problem. There you go. Be more careful out there.",
+   "pt": "Era esse o problema. Pronto. Tome mais cuidado lá fora."
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "Sorry, I can't help you if you won't tell me what's wrong.",
+   "pt": "Desculpe, não posso ajudar se você não disser o que está errado."
+  },
+  {
+   "i": 10,
+   "n": 111,
+   "som": "",
+   "en": " You seem fine.",
+   "pt": " Você parece estar bem."
+  },
+  {
+   "i": 11,
+   "n": 112,
+   "som": "",
+   "en": "There you are. I hope you feel better.",
+   "pt": "Pronto. Espero que você se sinta melhor."
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "There you go, but stop getting into fights.",
+   "pt": "Pronto, mas pare de se meter em brigas."
+  },
+  {
+   "i": 13,
+   "n": 114,
+   "som": "",
+   "en": "That should've fixed you up.",
+   "pt": "Isso deve ter resolvido."
+  },
+  {
+   "i": 14,
+   "n": 115,
+   "som": "",
+   "en": "Good as new.",
+   "pt": "Em perfeito estado."
+  },
+  {
+   "i": 15,
+   "n": 116,
+   "som": "",
+   "en": "All healed up.",
+   "pt": "Tudo curado."
+  },
+  {
+   "i": 16,
+   "n": 117,
+   "som": "",
+   "en": "Radiation is very dangerous; you should be more careful.",
+   "pt": "A radiação é muito perigosa; você deveria ter mais cuidado."
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "I don't have the time for games.",
+   "pt": "Não tenho tempo para joguinhos."
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "But of course, but it's very costly and time consuming.",
+   "pt": "Mas claro, só que é muito caro e demorado."
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "Details?",
+   "pt": "Detalhes?"
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Okay, never mind.",
+   "pt": "Ok, deixa pra lá."
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Well, I can help make you stronger, more perceptive, increase\r\n your endurance, help improve your learning process, and\r\n increase your dexterity. Which would you like more\r\n information on? I can only do each operation once.",
+   "pt": "Bem, posso aumentar a sua força, a sua percepção e a sua resistência, melhorar o seu processo de aprendizado e aumentar a sua destreza. Sobre qual você quer mais informações? Só posso fazer cada operação uma vez."
+  },
+  {
+   "i": 22,
+   "n": 126,
+   "som": "",
+   "en": "Okay, which operation did you want to talk about?",
+   "pt": "Ok, sobre qual operação você queria falar?"
+  },
+  {
+   "i": 23,
+   "n": 127,
+   "som": "",
+   "en": "Strength.",
+   "pt": "Força."
+  },
+  {
+   "i": 24,
+   "n": 128,
+   "som": "",
+   "en": "Perception.",
+   "pt": "Percepção."
+  },
+  {
+   "i": 25,
+   "n": 129,
+   "som": "",
+   "en": "Endurance.",
+   "pt": "Resistência."
+  },
+  {
+   "i": 26,
+   "n": 130,
+   "som": "",
+   "en": "Intelligence.",
+   "pt": "Inteligência."
+  },
+  {
+   "i": 27,
+   "n": 131,
+   "som": "",
+   "en": "Agility.",
+   "pt": "Agilidade."
+  },
+  {
+   "i": 28,
+   "n": 132,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 29,
+   "n": 133,
+   "som": "",
+   "en": "That's easy to do but there's a long recovery time. It only\r\n costs 2000 scripts but takes 3 weeks to heal.",
+   "pt": "É fácil de fazer, mas a recuperação é longa. Custa só 2000 Hub Scripts, mas leva 3 semanas para curar."
+  },
+  {
+   "i": 30,
+   "n": 135,
+   "som": "",
+   "en": "I'll do it!",
+   "pt": "Eu faço!"
+  },
+  {
+   "i": 31,
+   "n": 136,
+   "som": "",
+   "en": "I'll pass.",
+   "pt": "Vou deixar passar."
+  },
+  {
+   "i": 32,
+   "n": 137,
+   "som": "",
+   "en": "Now that's a difficult operation. It costs 4000 scripts, but\r\n the recovery from this operation is only a week.",
+   "pt": "Essa sim é uma operação difícil. Custa 4000 Hub Scripts, mas a recuperação é de apenas uma semana."
+  },
+  {
+   "i": 33,
+   "n": 139,
+   "som": "",
+   "en": "This one's not that difficult. It takes about a week and\r\n will cost 3000 scripts.",
+   "pt": "Esta não é tão difícil. Leva cerca de uma semana e custa 3000 Hub Scripts."
+  },
+  {
+   "i": 34,
+   "n": 141,
+   "som": "",
+   "en": "This is the most complex and dangerous! It'll take 3 weeks\r\n and costs 6000 scripts.",
+   "pt": "Esta é a mais complexa e perigosa! Leva 3 semanas e custa 6000 Hub Scripts."
+  },
+  {
+   "i": 35,
+   "n": 143,
+   "som": "",
+   "en": "This isn't that tough of an operation but it is very costly\r\n and time consuming. It will take 3 weeks and cost 5000\r\n scripts.",
+   "pt": "Esta operação não é tão difícil, mas é muito cara e demorada. Leva 3 semanas e custa 5000 Hub Scripts."
+  },
+  {
+   "i": 36,
+   "n": 146,
+   "som": "",
+   "en": "Okay, there you go. I hope the foam didn't irritate your skin.",
+   "pt": "Pronto, está feito. Espero que a espuma não tenha irritado a sua pele."
+  },
+  {
+   "i": 37,
+   "n": 147,
+   "som": "",
+   "en": "I'm sorry I can't help you if you don't have the money.",
+   "pt": "Sinto muito, não posso ajudar se você não tiver o dinheiro."
+  },
+  {
+   "i": 38,
+   "n": 148,
+   "som": "",
+   "en": "I'm sorry, but you are an outsider. After you're in the\r\n Brotherhood for ten years or so I'll be able to do the\r\n operation for free, but we have expenses and you're not a\r\n regular working member of the Brotherhood, yet.",
+   "pt": "Sinto muito, mas você é de fora. Depois de uns dez anos na Irmandade, poderei fazer a operação de graça, mas temos despesas e você ainda não é um membro regular da Irmandade."
+  },
+  {
+   "i": 39,
+   "n": 149,
+   "som": "",
+   "en": "Let me know when you have the funds.",
+   "pt": "Avise quando tiver os fundos."
+  },
+  {
+   "i": 40,
+   "n": 153,
+   "som": "",
+   "en": "Did you want to ask about another one?",
+   "pt": "Quer perguntar sobre outra?"
+  },
+  {
+   "i": 41,
+   "n": 154,
+   "som": "",
+   "en": "Okay, here goes nothing . . . Just kidding. We can start right\r\n away. (She gases you and you slowly slip away.)",
+   "pt": "Ok, lá vamos nós... Brincadeira. Podemos começar agora mesmo. (Ela aplica um gás em você e você vai apagando devagar.)"
+  },
+  {
+   "i": 42,
+   "n": 156,
+   "som": "",
+   "en": "So how are we feeling? (You can already tell the difference.)\r\n You're quite a talkative person in your sleep. You're free\r\n to go! Good day.",
+   "pt": "Então, como estamos nos sentindo? (Você já nota a diferença.) Você é bem tagarela quando dorme. Está liberado! Bom dia."
+  },
+  {
+   "i": 43,
+   "n": 159,
+   "som": "",
+   "en": "Out with the old and in with the new . . . (You drop like a rock\r\n into an abyss.)",
+   "pt": "Fora com o velho e dentro com o novo... (Você despenca como uma pedra num abismo.)"
+  },
+  {
+   "i": 44,
+   "n": 161,
+   "som": "",
+   "en": "You look exactly the same, but how do you feel? (All of your\r\n senses feel much sharper.) Well, you're taking up valuable\r\n bed space. Get going!",
+   "pt": "Por fora está tudo igual, mas como se sente? (Todos os seus sentidos parecem muito mais aguçados.) Bem, você está ocupando uma cama valiosa. Pode ir!"
+  },
+  {
+   "i": 45,
+   "n": 164,
+   "som": "",
+   "en": "I hope you have a heart . . . (She winks at you as you fall\r\n under.)",
+   "pt": "Espero que você tenha coração... (Ela pisca para você enquanto você apaga.)"
+  },
+  {
+   "i": 46,
+   "n": 166,
+   "som": "",
+   "en": "Well, you look a little bulkier. (You feel great!) Well, let\r\n me know if there are any problems.",
+   "pt": "Bem, a sua constituição parece um pouco mais robusta. (Você se sente muito bem!) Qualquer problema, me avise."
+  },
+  {
+   "i": 47,
+   "n": 168,
+   "som": "",
+   "en": "Now where's the brain again? What's this thing supposed to do?\r\n (You try to fight the chems but it's a losing battle.)",
+   "pt": "Agora, onde fica o cérebro mesmo? Para que serve esta coisa? (Você tenta lutar contra os narcos, mas é uma batalha perdida.)"
+  },
+  {
+   "i": 48,
+   "n": 170,
+   "som": "",
+   "en": "Well, it looks like I got it all back in and everything's\r\n running great. (It's as if the pathways of your thoughts\r\n have direct links to everywhere in your head and your\r\n memories are much crisper.) Take it easy.",
+   "pt": "Bem, parece que coloquei tudo de volta e está tudo funcionando bem. (É como se os caminhos dos seus pensamentos tivessem ligações diretas com todos os cantos da sua cabeça e as suas lembranças estivessem muito mais nítidas.) Vá com calma."
+  },
+  {
+   "i": 49,
+   "n": 174,
+   "som": "",
+   "en": "All right, let's give it a spin. (The chems, are so . . .\r\n friendly. Your slumber comes quickly.)",
+   "pt": "Muito bem, vamos testar. (Os narcos são tão... amigáveis. O sono chega rápido.)"
+  },
+  {
+   "i": 50,
+   "n": 176,
+   "som": "",
+   "en": "Okay you're ready for duty. (You flex your muscles and can\r\n feel the increased speed and control.) All I ask of you is\r\n to please not damage my masterpiece.",
+   "pt": "Ok, está tudo pronto para você voltar ao serviço. (Você flexiona os músculos e sente o aumento de velocidade e controle.) Só peço que você não estrague a minha obra-prima."
+  },
+  {
+   "i": 51,
+   "n": 200,
+   "som": "",
+   "en": "You see the Doctor's assistant.",
+   "pt": "Você vê a assistente da Médica."
+  },
+  {
+   "i": 52,
+   "n": 279,
+   "som": "",
+   "en": "You should see the Doctor.",
+   "pt": "Você deveria ver a Médica."
+  },
+  {
+   "i": 53,
+   "n": 280,
+   "som": "",
+   "en": "She's the Doctor, not me.",
+   "pt": "Ela é a Médica, não eu."
+  },
+  {
+   "i": 54,
+   "n": 281,
+   "som": "",
+   "en": "I'm only in training.",
+   "pt": "Eu só estou em treinamento."
+  },
+  {
+   "i": 55,
+   "n": 282,
+   "som": "",
+   "en": "I can't help you, officially.",
+   "pt": "Não posso ajudar você, oficialmente."
+  },
+  {
+   "i": 56,
+   "n": 283,
+   "som": "",
+   "en": "Lori's the Doctor.",
+   "pt": "A Lori é a Médica."
+  },
+  {
+   "i": 57,
+   "n": 284,
+   "som": "",
+   "en": "You have to ask the Doctor.",
+   "pt": "Você precisa perguntar à Médica."
+  },
+  {
+   "i": 58,
+   "n": 285,
+   "som": "",
+   "en": "Don't worry, she's just a kidder.",
+   "pt": "Não se preocupe, ela só gosta de brincar."
+  },
+  {
+   "i": 59,
+   "n": 286,
+   "som": "",
+   "en": "She just likes to tease, don't worry.",
+   "pt": "Ela só gosta de provocar, não se preocupe."
+  },
+  {
+   "i": 60,
+   "n": 300,
+   "som": "",
+   "en": "I'm sorry but this operation will not help you.",
+   "pt": "Sinto muito, mas esta operação não vai ajudar você."
+  },
+  {
+   "i": 61,
+   "n": 400,
+   "som": "",
+   "en": "Hmmm. If anyone here needs an Intelligence Enhancement, it\r\n would be you. In fact, I'll do it for 3000 caps instead of the 6000\r\n you would normally need for the operation. I can't guarantee that it\r\n will help you, but I think it would be worth a try. It will also\r\n take 3 weeks of recovery time. You probably don't understand this\r\n though, do you?",
+   "pt": "Hmmm. Se alguém aqui precisa de um Aprimoramento de Inteligência, é você. Na verdade, eu faço por 3000 Tampas em vez das 6000 que normalmente seriam necessárias para a operação. Não posso garantir que vai ajudar, mas acho que vale a tentativa. Também são 3 semanas de recuperação. Você provavelmente não entende isso, não é?"
+  },
+  {
+   "i": 62,
+   "n": 401,
+   "som": "",
+   "en": "Me want smart.",
+   "pt": "Eu querer inteligente."
+  },
+  {
+   "i": 63,
+   "n": 402,
+   "som": "",
+   "en": "No want.",
+   "pt": "Não querer."
+  },
+  {
+   "i": 64,
+   "n": 403,
+   "som": "",
+   "en": "Are you radiated or hurt? I'll help you if I can.",
+   "pt": "Você está com radiação ou com ferimentos? Eu ajudo se puder."
+  },
+  {
+   "i": 65,
+   "n": 404,
+   "som": "",
+   "en": "mE hUrt.",
+   "pt": "eU tÁ cOm dOr."
+  },
+  {
+   "i": 66,
+   "n": 405,
+   "som": "",
+   "en": "hAir faLl ouT.",
+   "pt": "cAbElo cAiNdO."
+  },
+  {
+   "i": 67,
+   "n": 406,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 68,
+   "n": 407,
+   "som": "",
+   "en": "Ok. You're awake. Let's see here. Do you feel any smarter?",
+   "pt": "Ok. Você acordou. Vejamos aqui. Você se sente mais inteligente?"
+  },
+  {
+   "i": 69,
+   "n": 408,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 70,
+   "n": 409,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 71,
+   "n": 410,
+   "som": "",
+   "en": "Damn! It was a failure. Well I didn't have much to work with.\r\n Sorry, you're just an idiot and will most likely remain an idiot. We\r\n can only do the operation once, sorry to say.",
+   "pt": "Droga! Foi um fracasso. Bem, eu não tinha muito com o que trabalhar. Sinto muito, você é idiota e provavelmente vai continuar assim. Só dá para fazer a operação uma vez, infelizmente."
+  },
+  {
+   "i": 72,
+   "n": 411,
+   "som": "",
+   "en": "It was a success! I was able to increase your IQ to an acceptable\r\n level. How does it feel to have half a brain?",
+   "pt": "Foi um sucesso! Consegui aumentar o seu QI para um nível aceitável. Como é ter meio cérebro?"
+  },
+  {
+   "i": 73,
+   "n": 412,
+   "som": "",
+   "en": "It's great. Thanks, Doc. Bye.",
+   "pt": "É ótimo. Valeu, Doc. Tchau."
+  },
+  {
+   "i": 74,
+   "n": 413,
+   "som": "",
+   "en": "There you go. All better",
+   "pt": "Pronto. Tudo melhor."
+  }
+ ]
+}

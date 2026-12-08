@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/FGTGARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard for the Far Go Traders.",
+   "pt": "Você vê um guarda dos Far Go Traders."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Those damn Water Merchants are ripp'n us all off.",
+   "pt": "Aqueles malditos Water Merchants estão roubando todos nós."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Be sure to pay the FLC on time, they're a deadly lot.",
+   "pt": "Pague a FLC em dia, eles são gente perigosa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You'll want to talk to Rutger.",
+   "pt": "Você vai querer falar com o Rutger."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Far Go Traders are the best.",
+   "pt": "Os Far Go Traders são os melhores."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The Crimson Caravan are a bunch of idiots and lunatics.",
+   "pt": "A Crimson Caravan é um bando de idiotas e lunáticos."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hmm, I've a craving for some iguana on a stick.",
+   "pt": "Hmm, estou com vontade de comer iguana no espeto."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who the hell is stealing our caravans?",
+   "pt": "Quem diabos está roubando as nossas caravanas?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "My brother was on the last caravan that disappeared.",
+   "pt": "O meu irmão estava na última caravana que desapareceu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Those water misers are responsible, I know it.",
+   "pt": "Aqueles sovinas da água são os responsáveis, eu sei."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Mutants took the caravans I hear. Terrible thing.",
+   "pt": "Ouvi dizer que os mutantes levaram as caravanas. Coisa terrível."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Heard you say some Mutants.  Hope you made'em pay.",
+   "pt": "Ouvi você falar de uns mutantes. Espero que tenha feito eles pagarem."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I thought the Death Claw was responsible, damn mutants.",
+   "pt": "Achei que o Destroçador fosse o responsável, malditos mutantes."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "We're closed. Come back in the morning.",
+   "pt": "Estamos fechados. Volte de manhã."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hey, this isn't the Falcon. Get the hell out.",
+   "pt": "Ei, aqui não é o Falcon. Dê o fora."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What are you? Some kind of a Skag? Get the hell out.",
+   "pt": "O que você é? Algum tipo de skag? Dê o fora."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Beat it!",
+   "pt": "Suma!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We're only open during the day.",
+   "pt": "Só abrimos durante o dia."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Are you on chems? Get lost.",
+   "pt": "Está usando Narcos? Suma."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You need to come back in the morning.",
+   "pt": "Você precisa voltar de manhã."
+  }
+ ]
+}

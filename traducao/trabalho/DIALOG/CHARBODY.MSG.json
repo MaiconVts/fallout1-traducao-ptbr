@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/CHARBODY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This person must have been very close to the blast.",
+   "pt": "Esta pessoa deve ter estado muito perto da explosão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This body is so charred, you cannot even guess what it once was.",
+   "pt": "Este corpo está tão carbonizado que você nem consegue imaginar o que ele foi um dia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The shifting winds have caused some of the ashes to drift away.",
+   "pt": "O vento inconstante levou embora parte das cinzas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The nuclear blast must have done this damage.",
+   "pt": "A explosão nuclear deve ter causado este dano."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ashes fall through your fingers.",
+   "pt": "As cinzas escorrem entre os seus dedos."
+  }
+ ]
+}

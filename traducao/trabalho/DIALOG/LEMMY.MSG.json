@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/LEMMY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a shifty looking character.",
+   "pt": "Você vê um sujeito de aparência suspeita."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pssst! Come 'ere.",
+   "pt": "Psiu! Chega aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "So'a, whatcha doin' in the Hub?",
+   "pt": "Então, o que cê tá fazendo no Hub?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't really see where that is any of your business.",
+   "pt": "Eu não vejo como isso é da sua conta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Looking for something that I need.",
+   "pt": "Procurando uma coisa de que preciso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Where my Mommie?!?",
+   "pt": "Cadê minha mamãe?!?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Not really sure big fella.  I'll see ya around.",
+   "pt": "Não tenho muita certeza, chefia. A gente se vê por aí."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ahh.",
+   "pt": "Ahh."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No sweat off my back.  Just seein' if I could be neighborly like. [Lemmy turns away]",
+   "pt": "Sem problema. Só queria ser meio que um bom vizinho. [Lemmy se vira]"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, you look like a businessman.  And I'm a businessman, and I thought we could, ah, discuss, ah, business.",
+   "pt": "Bom, você parece um homem de negócios. E eu sou um homem de negócios, e pensei que a gente podia, hã, discutir, hã, negócios."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, what do you do around here?",
+   "pt": "E o que você faz por aqui?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I think I'm just going to give you the business!",
+   "pt": "Acho que eu vou é te dar uma lição de negócios!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I don't think I want to have anything to do with your \"business\".",
+   "pt": "Acho que não quero me meter nos seus \"negócios\"."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, we all got needs.  I might be able to help with some of 'em.  So what sort of needs do you got?",
+   "pt": "Bom, todo mundo tem necessidades. Talvez eu possa ajudar com algumas. Então, que tipo de necessidades cê tem?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, I'm really looking for a Water Chip.  I need to get one back to my people.",
+   "pt": "Bom, na verdade estou procurando um chip de água. Preciso levar um de volta para o meu povo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Needs, huh?  I understand needs, but what might you know about satiating these needs?",
+   "pt": "Necessidades, é? Eu entendo de necessidades, mas o que cê sabe sobre satisfazer essas necessidades?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I have need of some information.",
+   "pt": "Preciso de umas informações."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I certainly don't need anything you might be talking about.",
+   "pt": "Com certeza eu não preciso de nada do que você possa estar falando."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I do a little bit of this, and a little bit of that.  I get things and information for people,\r\n whatever they might need or be lookin' for.",
+   "pt": "Eu faço um pouco disso e um pouco daquilo. Consigo coisas e informações pras pessoas, o que elas precisarem ou estiverem procurando."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, I do need some things.",
+   "pt": "Bom, eu preciso de algumas coisas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Anything you can tell me about specifically?",
+   "pt": "Pode me falar de algo em especial?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm looking for a Water Chip.  You wouldn't happen to have one, would you?",
+   "pt": "Estou procurando um chip de água. Por acaso você não teria um, teria?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'll see you later.",
+   "pt": "A gente se vê."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Water Chip, hmmmm.  Don't think I've heard of one of those things.  If I's was you,\r\n I'd try the Water Merchants.  They got a grip on all the water around here.",
+   "pt": "Chip de água, hmmmm. Acho que nunca ouvi falar disso. Se eu fosse você, tentava os Water Merchants. Eles controlam toda a água por aqui."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "So what do you do around here?",
+   "pt": "Então o que você faz por aqui?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "So what else might you know about?",
+   "pt": "Então o que mais você pode saber?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Not a problem.  If there's anything else you might be wanting, you come and talk to Lemmy first.",
+   "pt": "De nada. Se precisar de mais alguma coisa, venha falar com o Lemmy primeiro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "So, you're lookin' for information, huh?  Being a respectable businessman, I gots overhead, so I'll\r\n need a few caps to tell you what you need to know.  Now that we got that straight, whattcha' wanna' know about?",
+   "pt": "Então, cê quer informação, é? Sendo um homem de negócios respeitável, eu tenho despesas, então vou precisar de umas Tampas pra contar o que cê precisa saber. Agora que isso tá acertado, o que cê quer saber?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "So, you think I might know a little more about those Water Chip things, huh?  Well, you might be right.\r\n  It's gonna' cost you, though.  I think 500 bottle caps oughta' do it.",
+   "pt": "Então, cê acha que eu posso saber um pouco mais sobre esses chips de água, é? Bom, talvez cê tenha razão. Mas vai custar. Acho que 500 Tampas resolvem."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Alright, what's the info?",
+   "pt": "Certo, qual é a informação?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'll give you 400 instead.",
+   "pt": "Eu dou 400 em vez disso."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I think you need to tell me, right now, and without the freakin' caps!",
+   "pt": "Acho que você precisa me contar, agora mesmo, e sem essas malditas Tampas!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Too rich for my blood.",
+   "pt": "Caro demais pro meu bolso."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Now, now.  I wouldn't be the man I am if I gave information away for less than it's\r\n worth.  Come back when you've got the caps.",
+   "pt": "Calma, calma. Eu não seria quem eu sou se desse informação por menos do que ela vale. Volte quando tiver as Tampas."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Trying to intimidate poor old Lemmy, huh?  Well, I's not afraid of the likes of you.\r\n I'll just be seein' you around.",
+   "pt": "Tentando intimidar o pobre do Lemmy, é? Bom, eu não tenho medo de gente como cê. A gente se vê por aí."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "[Lemmy takes your money]",
+   "pt": "[Lemmy pega o seu dinheiro]"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, that's fair enough.  I'll take that instead.",
+   "pt": "Bom, é justo. Fico com isso, então."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Ok, Ok, Ok, see I was just kidding about paying for the info.  Good joke, huh?",
+   "pt": "Tá bom, tá bom, tá bom, é que eu tava só brincando sobre pagar pela informação. Boa piada, né?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well, so here's what I know about the Water Chips.  The thing I've heard is that they all used\r\n to come from the Vaults.  So if I was lookin' for one, I'd find out where the rest of these Vaults were.\r\n I'm not sure where all the Vaults are exactly, but I've heard that there are about 4 around here somewhere's.",
+   "pt": "Bom, então é isso que eu sei sobre os chips de água. O que ouvi é que todos vinham dos Refúgios. Então, se eu tivesse procurando um, descobria onde ficam os outros Refúgios. Não sei direito onde ficam todos os Refúgios, mas ouvi dizer que tem uns 4 por aqui em algum lugar."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I want to ask you a few more questions.",
+   "pt": "Quero fazer mais algumas perguntas."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sure, what else do you want to know about?",
+   "pt": "Claro, o que mais cê quer saber?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Anything you know about Water Chips that you can tell me?",
+   "pt": "Tem alguma coisa sobre chips de água que você possa me contar?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What do you know about Decker?",
+   "pt": "O que você sabe sobre o Decker?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Do you know anything about the missing caravans?",
+   "pt": "Você sabe alguma coisa sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, I'm looking for a certain commodity, if you know what I mean.",
+   "pt": "Bom, estou procurando uma certa mercadoria, se é que você me entende."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Nothing right now.",
+   "pt": "Nada agora."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Now, normally I don't mind selling information, but you're not gonna' get anything outta' Lemmy about Mr. Decker.",
+   "pt": "Agora, normalmente eu não me importo de vender informação, mas cê não vai tirar nada do Lemmy sobre o Sr. Decker."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Ok, but can I ask you about some other things?",
+   "pt": "Certo, mas posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Missing caravans, huh?  Well, I might be knowin' a bit about those.  It's gonna cost you 300 caps, though.",
+   "pt": "Caravanas desaparecidas, é? Bom, talvez eu saiba um pouco sobre isso. Mas vai custar 300 Tampas."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Alright, what do you know?",
+   "pt": "Certo, o que você sabe?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'll give you 240.",
+   "pt": "Eu dou 240."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I think you need to tell me, right now, and without the freakin' caps!",
+   "pt": "Acho que você precisa me contar, agora mesmo, e sem essas malditas Tampas!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Too rich for my blood.",
+   "pt": "Caro demais pro meu bolso."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well, I'm not really that sure, but what I's heard is that it ain't what everybody thinks.\r\n Some new guy is getting into the action with some kind of mutants or something.  But don't quote\r\n me on that.",
+   "pt": "Bom, eu não tenho muita certeza, mas o que ouvi é que não é o que todo mundo pensa. Um cara novo tá entrando na jogada com uns mutantes ou coisa assim. Mas não me cite nessa."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Figures.  Is there anything I can quote you on, Lemmy?",
+   "pt": "Tá bom. Tem alguma coisa em que eu possa citar você, Lemmy?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Now, you might be insinuating that Lemmy ain't a stand-up guy.  Well, you's right.  But Lemmy\r\n is an ALIVE type of guy.",
+   "pt": "Agora, cê pode estar insinuando que o Lemmy não é um cara honesto. Bom, cê tá certo. Mas o Lemmy é um cara VIVO."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Ok, forget about it.  Can I ask you another question?",
+   "pt": "Certo, esqueça. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, I'm going to make you a lying down and not breathing type of guy!",
+   "pt": "Bom, eu vou fazer de você um cara deitado e sem respirar!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Forget about it.  See ya'.",
+   "pt": "Esqueça. A gente se vê."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Stuff for needs, huh?  Well, I knows a guy over in Old Town that can probably fix you up\r\n with some stuff like that.  But you know what?  He needs to know who you are before you show up\r\n at his doorstep.",
+   "pt": "Coisa pra necessidades, é? Bom, eu conheço um cara lá em Old Town que provavelmente arruma umas coisas assim pra cê. Mas sabe de uma coisa? Ele precisa saber quem cê é antes de cê aparecer na porta dele."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Let me guess.  This \"invite\" is going to \"costs\" me?",
+   "pt": "Deixe-me adivinhar. Esse \"convite\" vai me \"custar\"?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I can see where this is going.  I'll find him on my own.",
+   "pt": "Já vi aonde isso vai dar. Eu mesmo o encontro."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Exactly.  So I'm thinking... only for you of course... 1000 caps so youse can talks to this guy\r\n without him blowing your head off first.",
+   "pt": "Exatamente. Então eu tô pensando... só pra você, claro... 1000 Tampas pra cê poder falar com esse cara sem ele estourar a sua cabeça antes."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Alright, I'll pay your price.",
+   "pt": "Certo, pago o seu preço."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "How about 800 caps instead?",
+   "pt": "Que tal 800 Tampas?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Because you like me so much Lemmy, why don't you just do it for free? [As you flex your muscles]",
+   "pt": "Já que cê gosta tanto do Lemmy, por que não faz isso de graça? [Enquanto você flexiona os músculos]"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Can't afford that.",
+   "pt": "Não posso pagar isso."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Well, what you gotta' do is find your way over to Old Town.  Over there is a guy\r\n named Vance.  Just talk to him.  Like I said, I'll let him know you're coming.",
+   "pt": "Bom, o que cê tem que fazer é ir até Old Town. Lá tem um cara chamado Vance. É só falar com ele. Como eu disse, vou avisar que cê tá indo."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You're all heart.  Can I ask you a few more things?",
+   "pt": "Você é todo coração. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sorry man, got things to do.  Nice chattin' with you, though.",
+   "pt": "Desculpe, cara, tenho coisas pra fazer. Foi bom conversar com cê, mesmo assim."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Well, you've come back to talk to your old firend Lemmy, huh?  What's it I can\r\n help you with?",
+   "pt": "Bom, cê voltou pra conversar com o seu velho amigo Lemmy, é? No que posso ajudar?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Well, you look like a businesswoman.  And I'm a in business, so I thought we could, ah, discuss, ah, business.",
+   "pt": "Bom, você parece uma mulher de negócios. E eu tô nos negócios, então pensei que a gente podia, hã, discutir, hã, negócios."
+  }
+ ]
+}

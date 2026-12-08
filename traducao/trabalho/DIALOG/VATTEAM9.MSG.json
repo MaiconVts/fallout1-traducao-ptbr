@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VATTEAM9.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a soldier of the Nightkin.",
+   "pt": "Você vê um soldado dos Nightkin."
+  }
+ ]
+}

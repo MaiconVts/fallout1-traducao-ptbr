@@ -1,0 +1,138 @@
+{100}{}{Você vê Talus.}
+{101}{}{Olá, então você é a pessoa de fora que virou Iniciante. Prazer em conhecer. O que posso fazer por você?}
+{102}{}{Quem é o líder da sua organização?}
+{103}{}{Então, é você quem manda por aqui?}
+{104}{}{Como eu consigo armas e equipamentos melhores?}
+{105}{}{Chagga!}
+{106}{}{Seria o conselho de Anciões. Mais especificamente, o Alto Ancião, Maxson. Os Anciões tomam todas as decisões importantes por aqui. Se precisar falar com eles, você os encontra no quarto andar.}
+{107}{}{E o que você faz?}
+{108}{}{Não, nós somos dirigidos pelo conselho de Anciões. Maxson, o Alto Ancião, é quem manda. Se precisar falar com ele, você o encontra no quarto andar.}
+{109}{}{Eu realmente preciso de um poder de fogo melhor.}
+{110}{}{Sou o Paladino Sênior, o braço direito de Rhombus. Nós comandamos os Paladinos e os Cavaleiros. No momento estou supervisionando os exercícios de treinamento. Estamos nos preparando... para qualquer coisa.}
+{111}{}{Estão se preparando para o quê?}
+{112}{}{Como eu consigo armas e equipamentos?}
+{113}{}{Há boatos de uma grande força se movimentando nas montanhas e no deserto. Com as caravanas desaparecidas e esses boatos, estamos apenas sendo cautelosos.}
+{115}{}{É mesmo? Certo, valeu.}
+{116}{}{Com pressa, é? Como Iniciante, você tem direito a algumas coisas. Vou providenciar uma autorização para armadura de combate e três pedidos de munição, com as balas que você preferir. É só falar com Michael na sala ao lado para pegar os suprimentos.}
+{117}{}{Agradeço muito, mas por acaso você teria uma arma sobrando que pudesse aumentar as minhas chances de sobreviver lá fora?}
+{118}{}{Valeu, e que tal algumas armas de alta tecnologia?}
+{119}{}{Só isso? Você deve estar brincando!}
+{120}{}{Entendo, mas estou com muita pressa e preciso mesmo de um poder de fogo melhor.}
+{121}{}{Ótimo! O que eu tenho que fazer agora? Escalar a montanha mais alta?}
+{122}{}{Parece ótimo. Por que não começa agora?}
+{123}{}{Bem, talvez eu possa abrir uma exceção. É evidente que você tem um bom treinamento. Se não tivesse, não teria conseguido concluir aquela missão maluca em que o Alto Ancião mandou você.}
+{124}{}{Às vezes eu não sei se ele está tentando conseguir ajuda de fora ou eliminar os tolos. Sem ofensa. Vou lhe dizer uma coisa: estou numa situação meio apertada, porque os batedores que mandei há um tempo nunca voltaram.}
+{125}{}{Foi ideia minha, e estou levando bronca por causa disso. Se você descobrir o que aconteceu com eles, eu faço isso valer o seu esforço.}
+{126}{}{Vou pensar no assunto.}
+{127}{}{Com licença, Iniciante. Não fique agitando a sua arma por aí. Guarde-a, a não ser que pretenda usá-la.}
+{128}{}{Guarde a sua arma, Iniciante. Isto não é um exercício de treinamento, guarde-a.}
+{129}{}{Quer parar de ficar balançando a sua arma desse jeito? Você deveria... ah, deixa pra lá.}
+{130}{}{Olá de novo, Irmão }
+{131}{}{. Como posso ajudar você?}
+{132}{}{Quem são as pessoas importantes por aqui?}
+{133}{}{Pode me falar de novo sobre essas pessoas importantes?}
+{134}{}{Como eu consigo equipamentos e armas melhores?}
+{135}{}{Posso pegar mais munição?}
+{136}{}{Nada, valeu.}
+{137}{}{Posso ajudar com isso. Como Iniciante, você tem direito a algumas coisas. Vou providenciar uma autorização para armadura de combate e três pedidos de munição, com as balas que você preferir.}
+{138}{}{É só falar com Michael na sala ao lado para pegar os suprimentos.}
+{139}{}{E essa armadura de metal que você está usando?}
+{140}{}{Valeu, e que tal algumas armas de alta tecnologia?}
+{141}{}{Bem, todos nós somos importantes, mas sei a quem você se refere.}
+{142}{}{Sem problema. É bom você conhecer bem os seus Irmãos. Sei que somos muitos e que pode ser difícil para alguns lembrarem de todos nós.}
+{143}{}{Tem Rhombus. Ele é o nosso Paladino-Chefe, também conhecido como Mestre Cavaleiro. Tem Vree; ela é a Mestre Escriba. E, claro, não podemos esquecer o nosso ilustre Alto Ancião, Maxson.}
+{144}{}{Me fale sobre Rhombus.}
+{145}{}{Me fale sobre Vree.}
+{146}{}{Me fale sobre Maxson.}
+{147}{}{Rhombus é o meu melhor amigo, mentor, ídolo e figura paterna, tudo numa pessoa só. Ele é meio bruto, mas precisa ser, na posição em que está.}
+{148}{}{Se precisar falar com ele, ele normalmente está no escritório dele... quer dizer, no quarto. Fica do outro lado deste andar, em frente à sala da guarda.}
+{149}{}{Claro que sim. Ela fica no segundo andar. Ao lado da sala de estudos.}
+{150}{}{Valeu, tchau.}
+{151}{}{Agradeço. Era só isso que eu queria saber.}
+{152}{}{Vree é uma das pessoas mais inteligentes que já conheci. Acho que ela nasceu com um entendimento natural de física e química.}
+{153}{}{Ela passa cada momento acordada fazendo pesquisa ou analisando e reanalisando tudo em que consegue pôr as mãos. Se precisar falar com ela, normalmente a encontra no quarto dela, no terceiro andar.}
+{154}{}{Ela fica no segundo andar. É só descer até o segundo andar e virar à esquerda. Você vai ver logo depois da sala de estudos. Preciso voltar ao trabalho. Se tiver outras perguntas, é só dizer.}
+{155}{}{Como eu disse, ela fica no segundo andar. Não tem como errar. É a única outra sala grande do segundo andar, além da sala de estudos.}
+{156}{}{Certo, até mais.}
+{157}{}{Maxson é um velho durão. Ele é trisneto... ou será que é tetraneto? Bem, enfim. Ele é descendente de um dos nossos pais fundadores. E, claro, é o Alto Ancião.}
+{158}{}{Você construiu uma bela reputação. As pessoas com quem conversei têm muito apreço por você. Acho que não precisa de ajuda, parece bastante capaz. Porém, se você me ajudar com um probleminha, talvez eu possa recompensar você com alguma coisa.}
+{159}{}{Valeu demais, tchau.}
+{160}{}{É isso, valeu.}
+{161}{}{Você está me tirando do sério, criança. O que você quer agora?}
+{162}{}{Nada, só queria ouvir a sua voz agradável.}
+{163}{}{Desculpe, não vi você aí.}
+{164}{}{Cha Toh Weh Lo!}
+{165}{}{Ug.}
+{166}{}{Pare de perder o meu tempo!}
+{167}{}{Como foi que você entrou aqui? Saia da minha frente.}
+{168}{}{Posso dar um pouco mais de munição se você realmente precisar. Vou deixar autorizado até você conseguir falar com Michael.}
+{169}{}{Acabei de lhe dar um pouco. Você deveria aprender a economizar mais a sua munição.}
+{170}{}{Desculpe, você já recebeu mais do que a sua parte esta semana. Vai ter que se virar com o que tem. Nós não temos um estoque infinito de munição.}
+{171}{}{Fiquei sabendo de algumas coisas que você fez, e nós não toleramos assassinos de crianças. Os Anciões parecem achar que você pode oferecer alguma coisa, mas eu não quero ter nada a ver com você.}
+{172}{}{Eu matei só uma.}
+{173}{}{Você não conhece a história toda.}
+{174}{}{Não tenho que dar satisfação a você.}
+{175}{}{Você construiu uma bela reputação. Acho que não precisa de ajuda, parece bastante capaz. Porém, há uma coisa que precisa ser investigada, e talvez eu possa ajudar você se você me ajudar.}
+{176}{}{Claro. Qual é o problema?}
+{177}{}{Não, valeu, e valeu por nada.}
+{178}{}{Desculpe, não posso. Mas valeu pela armadura.}
+{179}{}{Já que você conseguiu sobreviver aos Ermos sem ajuda, acho que é bem capaz. Porém, tenho um problema em que eu poderia usar uma ajuda, e talvez possa recompensar você por ela.}
+{180}{}{Não. Acho melhor você ir embora.}
+{181}{}{Mandei um dos nossos Iniciantes ao Hub há pouco tempo e não tivemos mais notícias dele. Se você descobrir o que aconteceu com ele, ficarei muito agradecido.}
+{182}{}{Vou dar uma olhada.}
+{183}{}{Vou tentar, mas não prometo nada.}
+{184}{}{Já mandei você ir embora.}
+{185}{}{Só uma? Acho que a nossa ordem não vai poder ajudar você. Bom dia.}
+{186}{}{Não preciso saber a história toda. Bom dia.}
+{187}{}{Obrigado. Vou me lembrar disso e, quando eu vir que você ganhou experiência suficiente, talvez eu possa lhe dar algo especial da nossa ordem.}
+{188}{}{É mesmo? O quê?}
+{189}{}{Me dê isso agora!}
+{190}{}{Parece bom. Tchau.}
+{191}{}{Eu não deveria dizer, mas não é uma arma. É uma coisa que só a elite da nossa ordem pode ter, mas, como você é de fora e precisa mais dela, talvez eu possa abrir uma exceção.}
+{192}{}{Não pode me contar?}
+{193}{}{Certo, tchau.}
+{194}{}{Acho que você provavelmente já tem uma ideia. Vamos deixar assim.}
+{195}{}{Não, não estou, e acho melhor você ir embora, 'iniciante'.}
+{196}{}{Só os Paladinos usam Armadura Potente; um dia você poderá conquistar o direito de vestir uma.}
+{197}{}{Valeu, e que tal algumas armas de alta tecnologia?}
+{198}{}{Pois é, parece que afinal ganhamos um brilhante novo membro para a nossa ordem... [Talus lança um olhar malicioso para você.] Não me venha com arrogância, Iniciante. Não estou com humor nem com paciência!}
+{199}{}{Eu achava que você fosse mais inteligente do que isso. Não tenho que lhe dar nada. Você tem sorte de eu não expulsar você daqui agora mesmo. Acho melhor você ir embora antes que eu mude de ideia.}
+{200}{}{Tudo bem. Qualquer coisa que você encontrar já ajuda.}
+{201}{}{Irmão }
+{202}{}{! Recebi notícias do Irmão Jonathan. Obrigado por tê-lo resgatado.}
+{203}{}{Fiquei sabendo que Decker está morto. Você tem mais talento do que eu pensava, e isso quer dizer muita coisa.}
+{204}{}{Vamos fazer Decker pagar pelo que fez, tem a minha palavra.}
+{205}{}{De nada.}
+{206}{}{Lup?}
+{207}{}{Olá, viajante! Soube que foi você quem trouxe de volta, são e salvo, o meu Iniciante desaparecido.}
+{208}{}{Também soube que Decker está morto. Você é uma grande aquisição para a nossa Irmandade.}
+{209}{}{Não toleramos usuários de Narcos por aqui. Sugiro que você procure o médico e se limpe.}
+{210}{}{Quanto à sua recompensa, deixo você escolher uma das seguintes:}
+{211}{}{Então, qual você prefere?}
+{212}{}{Lança-Foguetes.}
+{213}{}{Pistola Laser.}
+{214}{}{Super Marreta.}
+{215}{}{Deixa eu pensar a respeito.}
+{216}{}{Vou registrar a sua autorização agora mesmo. Vá buscar com Michael.}
+{217}{}{, chegou a hora de você vestir a sua própria Armadura Potente. É um privilégio muito especial para alguém tão novo na nossa ordem. Vista a nossa Armadura Potente como símbolo de esperança enquanto percorre os Ermos, pois um dia, quando o mundo estiver pronto, voltaremos à superfície e restauraremos a nossa Terra arruinada. Parabéns, você deixou todos nós muito orgulhosos. Vou enviar a autorização para Michael.}
+{218}{}{Vejo que alguém já lhe deu a sua Armadura Potente. Eu esperava entregá-la a você pessoalmente, mas tudo bem. Espero que ela ajude na sua missão.}
+{219}{}{Cuidado com a postura!}
+{220}{}{Prestem atenção, pessoal.}
+{221}{}{Nada de moleza!}
+{222}{}{Comportem-se aí, ou vão acabar na patrulha noturna do perímetro.}
+{223}{}{Silêncio, não me obriguem a trazer Rhombus aqui. Ele vai arrebentar a bunda de todos vocês.}
+{300}{}{Por favor, se precisar de alguma coisa, fale comigo de manhã.}
+{301}{}{Vou estar no salão de treinamento de manhã. Fale comigo lá.}
+{302}{}{O que você está fazendo aqui? Estes não são os seus alojamentos.}
+{303}{}{Boa noite, Iniciante, fale comigo de manhã. Não deve ser tão urgente assim.}
+{304}{}{Estou cansado e quero ir dormir, por favor, saia.}
+{305}{}{Você costuma incomodar as pessoas nos alojamentos delas?}
+{400}{}{Você sempre pode... espere um minuto. Olhe bem nos meus olhos... Foi o que pensei. Você devia pegar mais leve com os Narcos, eles podem acabar com você. Se não tomar cuidado, vai acabar como os Skags do Hub. Então, do que você precisava?}
+{401}{}{Vocês têm um médico? Eu me machuquei.}
+{402}{}{Vocês têm um médico?}
+{403}{}{Já terminei de escalar aquela montanha.}
+{404}{}{Onde fica o seu médico?}
+{406}{}{Hmmm, não sei. Você pode ter provado que merece ser Iniciante, mas isso não quer dizer que a gente vá sair entregando armas para alguém que talvez não esteja qualificado, ainda mais uma pessoa de fora, sem ofensa.}
+{407}{}{Armadura Potente.}
+{408}{}{Você ganhou }
+{409}{}{ pontos de experiência por resgatar o Iniciante.}

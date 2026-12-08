@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/SPECTATR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "I could do that.",
+   "pt": "Eu conseguiria fazer isso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "That's easy.",
+   "pt": "É fácil."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Let me show you how it's done.",
+   "pt": "Deixa eu mostrar como se faz."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nice.",
+   "pt": "Boa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ah, I see.",
+   "pt": "Ah, entendo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Oh, not a bad move.",
+   "pt": "Oh, nada mal."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "So that's how it's done.",
+   "pt": "Então é assim que se faz."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I could never do that.",
+   "pt": "Eu nunca conseguiria fazer isso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good form.",
+   "pt": "Boa forma."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Quite.",
+   "pt": "De fato."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Pay attention.",
+   "pt": "Preste atenção."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Don't be rude.",
+   "pt": "Sem grosseria."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Listen.",
+   "pt": "Escute."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Shhhh!",
+   "pt": "Shhhh!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please move out of my way.",
+   "pt": "Por favor, saia da minha frente."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  }
+ ]
+}

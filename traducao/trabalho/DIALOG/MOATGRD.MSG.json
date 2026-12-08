@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/MOATGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard.",
+   "pt": "Você vê um guarda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What is your business here?",
+   "pt": "Qual é o seu assunto aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Urr?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou dando uma olhada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I want to buy some weapons.",
+   "pt": "Quero comprar algumas armas."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I have no patience for jokes. If you do not leave\r\n this area now I will shoot you!",
+   "pt": "Não tenho paciência para piadas. Se você não deixar esta área agora, vou atirar!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We don't like nosy people. Go away now and I won't shoot you.",
+   "pt": "Não gostamos de enxeridos. Vá embora agora e eu não atiro."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You smell like a brahma but I bet you're not as intelligent.",
+   "pt": "Você fede como um Brahmin, mas aposto que não é tão inteligente."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ahh, very good. Customers are always welcome.\r\n Come in but please keep your weapons holstered.\r\n Go find Zack, he can set you up with anything you need.",
+   "pt": "Ah, muito bem. Clientes são sempre bem-vindos. Entre, mas mantenha as armas no coldre. Vá procurar o Zack, ele pode providenciar tudo de que você precisar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I need to speak to your boss.  It is very important.",
+   "pt": "Preciso falar com o seu chefe. É muito importante."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh, ok. Gabriel will talk to you. Go on in.",
+   "pt": "Ah, certo. O Gabriel vai falar com você. Pode entrar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yeah, I remember you.  Go on in.",
+   "pt": "É, eu me lembro de você. Pode entrar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I need to speak to Gabriel.  It is very important.",
+   "pt": "Preciso falar com o Gabriel. É muito importante."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I want to buy weapons from Zack.",
+   "pt": "Quero comprar armas do Zack."
+  }
+ ]
+}

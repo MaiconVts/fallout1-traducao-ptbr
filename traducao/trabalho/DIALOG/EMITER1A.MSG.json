@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/EMITER1A.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You do not see a control panel on this emitter. Perhaps there is another\r\n way to lower this force field.",
+   "pt": "Você não vê um painel de controle neste emissor. Talvez haja outra forma de baixar este campo de força."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You temporarily disable the force field with the damage to the emitter.",
+   "pt": "Você desativa temporariamente o campo de força com o dano ao emissor."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You completely destroy the force field emitter and the force field dissapates.",
+   "pt": "Você destrói completamente o emissor do campo de força e o campo de força se dissipa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You temporarily disable the force field emitter.",
+   "pt": "Você desativa temporariamente o emissor do campo de força."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You fail to do anything with the force field emitter.",
+   "pt": "Você não consegue fazer nada com o emissor do campo de força."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You enable the force field emitter.",
+   "pt": "Você ativa o emissor do campo de força."
+  }
+ ]
+}

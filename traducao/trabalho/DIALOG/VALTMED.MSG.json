@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTMED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Vault Emergency Medical Lab--EML. It\r\n is here so that all serious injuries and ailments\r\n might be treated. There should be a medic on duty 24 hours a day.",
+   "pt": "Este é o Laboratório Médico de Emergência do Refúgio (EML). Fica aqui para que todos os ferimentos e doenças graves possam ser tratados. Deveria haver um médico de plantão 24 horas por dia."
+  }
+ ]
+}

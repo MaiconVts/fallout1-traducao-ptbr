@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/FARLI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Paladin Farli.",
+   "pt": "Você vê o Paladino Farli."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings.",
+   "pt": "Saudações."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Chad'ra chu ka?",
+   "pt": "Chad'ra chu ka?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Katja chu nee ka Chak'ra Farli.",
+   "pt": "Katja chu nee ka Chak'ra Farli."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Farli, nee ko ",
+   "pt": "Farli, nee ko "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": " mat'chak o Drake.",
+   "pt": " mat'chak o Drake."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ah, Drake ko mat'chak.",
+   "pt": "Ah, Drake ko mat'chak."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Say hello to our mutual friend if you see him again.",
+   "pt": "Mande um abraço ao nosso amigo em comum, se o encontrar de novo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The Brotherhood reminds me of home.",
+   "pt": "A Irmandade me lembra a minha terra."
+  }
+ ]
+}

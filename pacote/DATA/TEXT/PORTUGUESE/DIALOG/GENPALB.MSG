@@ -1,0 +1,55 @@
+{100}{}{Morra, cachorro!}
+{101}{}{A minha derrota será vingada!}
+{102}{}{Alto, Iniciante! O que você tem a relatar?}
+{103}{}{Sem novidades na frente oeste.}
+{104}{}{Escorpiões Radioativos e um calor insuportável. Hã... senhor.}
+{105}{}{Na verdade, eu queria saber se você ouviu alguma coisa.}
+{106}{}{Nada a relatar, senhor!}
+{107}{}{Ruh?}
+{108}{}{Alto! Eu reconheço você, você já visitou a Irmandade. Alguns podem confiar em você, mas eu não. Diga o que veio fazer!}
+{109}{}{Os meus assuntos são meus, assim como os seus pertencem a você.}
+{110}{}{Eu queria ver um rosto amigo.}
+{111}{}{Vagando pelos Ermos, tentando sobreviver.}
+{112}{}{Estou matando pragas do deserto. Você desaprova?}
+{113}{}{Só vou dizer isso ao líder da sua ordem. Leve-me à Irmandade.}
+{114}{}{Biz?}
+{115}{}{Alto! Eu reconheço você e não confio em você. Aviso justo: se causar problemas para nós, vai levar um tiro fatal. Agora circule!}
+{116}{}{Alto! Quem vem lá! Diga o seu nome e o que veio fazer!}
+# TRANSLATION NOTES
+# The player-character's name is inserted after line 117, and then has
+# line 118, 119, 120, or 121 appended.
+{117}{}{Eu sou  }
+{118}{}{ e procuro um chip de água para o meu Refúgio. Pode me ajudar?}
+{119}{}{ e estou tentando encontrar a origem dos ataques dos mutantes.}
+{120}{}{ e isso não é da sua conta!}
+{121}{}{ e estou em busca de aventura.}
+{122}{}{Vá se ferrar, soldadinho.}
+{123}{}{Runk!}
+{124}{}{Alto! Estas terras pertencem à Irmandade do Aço. Saia agora, ou atiraremos em você por invadir o nosso território.}
+{125}{}{Muito bem. Continue, Iniciante.}
+{126}{}{Entendo. Continue, Iniciante.}
+{127}{}{Há relatos de humanos mutantes enormes atacando viajantes, então estamos redobrando a vigilância. Fique de olho na área e recue para o complexo se for necessário. Iniciante, dispensado!}
+{128}{}{Os tempos são difíceis, Iniciante! Os mutantes estão em marcha, atacando caravanas! Precisamos de informações, e precisamos agora! Nada a relatar não é bom o bastante!}
+{129}{}{Tire a sua carcaça daqui e traga para nós informações úteis! Iniciante, dispensado!}
+{130}{}{Ah, sim, ouvi falar de você. Pouco QI, mas luta muito bem. Que pena.}
+{131}{}{Esta terra é nossa, e aqui os seus assuntos são assuntos nossos. Repito, diga o que veio fazer.}
+{132}{}{Procuro um chip de água para o meu Refúgio. Pode me ajudar?}
+{133}{}{Estou tentando encontrar a origem dos ataques dos mutantes.}
+{134}{}{Esta pode ser a sua terra, mas eu não obedeço a você.}
+{135}{}{Estou vagando pelos Ermos há muito tempo. Queria saber se você tem notícias.}
+{136}{}{Um rosto amigo? Não será o meu. Recomendo que vá embora.}
+{137}{}{Assim como todos nós. Enquanto você não agir contra a Irmandade, não sofrerá nenhum mal, mas ande com cuidado.}
+{138}{}{Depende de você nos considerar ou não pragas. Se atacar os nossos inimigos, terá permissão para viajar pelo nosso território. Se nos ofender, morrerá. Considere isto um aviso.}
+{139}{}{É um pedido razoável. Alinhe-se.}
+{140}{}{Chip de água? Espero que não esteja falando sério! Seria melhor lutar na superfície do que se escravizar a um único pedaço de máquina.}
+{141}{}{Nós também. A teoria mais comum é que eles vêm do Glow, mas duvido que até mutantes sobrevivam lá por muito tempo. Se descobrir algo, avise-nos.}
+{142}{}{Como ousa me acusar de uma coisa dessas! A Irmandade do Aço nunca obrigou ninguém a nos servir contra a vontade. Isso vai contra tudo em que acreditamos. Saia da minha frente!}
+{143}{}{Encontramos uma caravana destruída a cerca de um dia de viagem a oeste. Encontramos uma sobrevivente, pobre moça. Ela afirmou que foram atacados por humanos mutantes com uma força incrível.}
+{144}{}{Já ouvimos relatos suficientes para ficarmos... preocupados. Eu andaria com cautela, se fosse você.}
+{145}{}{Vou ter que lhe ensinar uns modos, garoto. Isto vai ser um bom divertimento.}
+{146}{}{Vou ter que lhe ensinar uns modos, garota. Isto vai ser um bom divertimento.}
+{147}{}{A sua mente se foi por completo. Pobre criatura.}
+{148}{}{Pare de perder o meu tempo, cabeça-oca!}
+{149}{}{O que você quer?}
+{150}{}{Nada.}
+{151}{}{Então sugiro que vá embora.}

@@ -1,0 +1,586 @@
+{
+ "arquivo": "GAME/SKILL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Small Guns",
+   "pt": "Armas Pequenas"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Big Guns",
+   "pt": "Armas Pesadas"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Energy Weapons",
+   "pt": "Armas de Energia"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Unarmed",
+   "pt": "Desarmado"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Melee Weapons",
+   "pt": "Armas Brancas"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Throwing",
+   "pt": "Arremesso"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "First aid",
+   "pt": "Prim. Socorros"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Doctor",
+   "pt": "Médico"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sneak",
+   "pt": "Furtividade"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Lockpick",
+   "pt": "Arrombamento"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Steal",
+   "pt": "Roubar"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Traps",
+   "pt": "Armadilhas"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Science",
+   "pt": "Ciência"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Repair",
+   "pt": "Consertar"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Speech",
+   "pt": "Oratória"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Barter",
+   "pt": "Negociação"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Gambling",
+   "pt": "Apostas"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Outdoorsman",
+   "pt": "Natureba"
+  },
+  {
+   "i": 18,
+   "n": 200,
+   "som": "",
+   "en": "The use, care and general knowledge of small firearms.  Pistols, SMGs and rifles.",
+   "pt": "O uso, o cuidado e o conhecimento geral de armas de fogo pequenas.  Pistolas, submetralhadoras e fuzis."
+  },
+  {
+   "i": 19,
+   "n": 201,
+   "som": "",
+   "en": "The operation and maintenance of really big guns.  Miniguns, Rocket Launchers, Flamethrowers and such.",
+   "pt": "A operação e a manutenção de armas realmente grandes.  Miniguns, Lança-Foguetes, Lança-Chamas e coisas do tipo."
+  },
+  {
+   "i": 20,
+   "n": 202,
+   "som": "",
+   "en": "The care and feeding of energy-based weapons.  How to arm and operate weapons that use laser or plasma technology.",
+   "pt": "O cuidado e o manuseio de armas baseadas em energia.  Como armar e operar armas que usam tecnologia laser ou de plasma."
+  },
+  {
+   "i": 21,
+   "n": 203,
+   "som": "",
+   "en": "A combination of martial arts, boxing and other hand-to-hand martial arts.  Combat with your hands and feet.",
+   "pt": "Uma combinação de artes marciais, boxe e outras lutas corpo a corpo.  O combate com as mãos e os pés."
+  },
+  {
+   "i": 22,
+   "n": 204,
+   "som": "",
+   "en": "Using non-ranged weapons in hand-to-hand, or melee, combat. Knives, sledgehammers, spears, clubs and so on.",
+   "pt": "O uso de armas sem alcance no combate corpo a corpo.  Facas, marretas, lanças, clavas e assim por diante."
+  },
+  {
+   "i": 23,
+   "n": 205,
+   "som": "",
+   "en": "The skill of muscle-propelled ranged weapons.  Throwing knives, spears and grenades.",
+   "pt": "A habilidade com armas de alcance movidas pela força dos músculos.  Arremessar facas, lanças e granadas."
+  },
+  {
+   "i": 24,
+   "n": 206,
+   "som": "",
+   "en": "General healing skill.  Used to heal small cuts, abrasions and other minor ills.  In game terms, the use of first aid can heal more hit points over time than just rest.",
+   "pt": "Habilidade geral de cura.  Usada para tratar pequenos cortes, arranhões e outros males leves.  No jogo, usar primeiros socorros cura mais pontos de vida ao longo do tempo do que só descansar."
+  },
+  {
+   "i": 25,
+   "n": 207,
+   "som": "",
+   "en": "The healing of major wounds and crippled limbs.  Without this skill, it will take a much longer period of time to restore crippled limbs to use.",
+   "pt": "O tratamento de ferimentos graves e membros inutilizados.  Sem esta perícia, leva muito mais tempo para recuperar o uso de membros inutilizados."
+  },
+  {
+   "i": 26,
+   "n": 208,
+   "som": "",
+   "en": "Quiet movement, and the ability to remain unnoticed.  If successful, you will be much harder to locate.  You cannot run and sneak at the same time.",
+   "pt": "Movimento silencioso e a capacidade de passar despercebido.  Se der certo, será muito mais difícil localizar você.  Você não pode correr e andar furtivamente ao mesmo tempo."
+  },
+  {
+   "i": 27,
+   "n": 209,
+   "som": "",
+   "en": "The skill of opening locks without the proper key.  The use of lockpicks or electronic lockpicks will greatly enhance this skill.",
+   "pt": "A habilidade de abrir fechaduras sem a chave certa.  O uso de gazuas ou gazuas eletrônicas melhora muito esta perícia."
+  },
+  {
+   "i": 28,
+   "n": 210,
+   "som": "",
+   "en": "The ability to make the things of others your own.  Can be used to steal from people or places.",
+   "pt": "A capacidade de tornar seu o que é dos outros.  Pode ser usada para roubar de pessoas ou lugares."
+  },
+  {
+   "i": 29,
+   "n": 211,
+   "som": "",
+   "en": "The finding and removal of traps.  Also the setting of explosives for demolition purposes.",
+   "pt": "Encontrar e remover armadilhas.  Também inclui instalar explosivos para demolição."
+  },
+  {
+   "i": 30,
+   "n": 212,
+   "som": "",
+   "en": "Covers a variety of hi-technology skills, such as computers, biology, physics and geology.",
+   "pt": "Abrange várias habilidades de alta tecnologia, como computadores, biologia, física e geologia."
+  },
+  {
+   "i": 31,
+   "n": 213,
+   "som": "",
+   "en": "The practical application of the Science skill.  The fixing of broken equipment, machinery and electronics.",
+   "pt": "A aplicação prática da perícia de Ciência.  O conserto de equipamentos, máquinas e eletrônicos quebrados."
+  },
+  {
+   "i": 32,
+   "n": 214,
+   "som": "",
+   "en": "The ability to communicate in a practical and efficient manner.  The skill of convincing others that your position is correct.  The ability to lie and not get caught.",
+   "pt": "A capacidade de se comunicar de forma prática e eficiente.  A habilidade de convencer os outros de que a sua posição é a certa.  A capacidade de mentir sem ser pego."
+  },
+  {
+   "i": 33,
+   "n": 215,
+   "som": "",
+   "en": "Trading and trade-related tasks.  The ability to get better prices for items you sell, and lower prices for items you buy.",
+   "pt": "Comércio e tarefas ligadas a ele.  A capacidade de conseguir preços melhores pelos itens que você vende e preços menores pelos que você compra."
+  },
+  {
+   "i": 34,
+   "n": 216,
+   "som": "",
+   "en": "The knowledge and practical skills related to wagering.  The skill at cards, dice and other games.",
+   "pt": "O conhecimento e as habilidades práticas ligados a apostas.  A habilidade com cartas, dados e outros jogos."
+  },
+  {
+   "i": 35,
+   "n": 217,
+   "som": "",
+   "en": "Practical knowledge of the outdoors, and the ability to live off the land.  The knowledge of plants and animals.",
+   "pt": "O conhecimento prático da natureza e a capacidade de viver da terra.  O conhecimento de plantas e animais."
+  },
+  {
+   "i": 36,
+   "n": 300,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 37,
+   "n": 301,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 38,
+   "n": 302,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 39,
+   "n": 303,
+   "som": "",
+   "en": "+ (AG + ST)/2",
+   "pt": "+ (AGI + FOR)/2"
+  },
+  {
+   "i": 40,
+   "n": 304,
+   "som": "",
+   "en": "+ (AG + ST)/2",
+   "pt": "+ (AGI + FOR)/2"
+  },
+  {
+   "i": 41,
+   "n": 305,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 42,
+   "n": 306,
+   "som": "",
+   "en": "+ (PE + IN)",
+   "pt": "+ (PER + INT)"
+  },
+  {
+   "i": 43,
+   "n": 307,
+   "som": "",
+   "en": "+ (PE + IN)/2",
+   "pt": "+ (PER + INT)/2"
+  },
+  {
+   "i": 44,
+   "n": 308,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 45,
+   "n": 309,
+   "som": "",
+   "en": "+ (PE + AG)/2",
+   "pt": "+ (PER + AGI)/2"
+  },
+  {
+   "i": 46,
+   "n": 310,
+   "som": "",
+   "en": "+ AG",
+   "pt": "+ AGI"
+  },
+  {
+   "i": 47,
+   "n": 311,
+   "som": "",
+   "en": "+ (PE + AG)/2",
+   "pt": "+ (PER + AGI)/2"
+  },
+  {
+   "i": 48,
+   "n": 312,
+   "som": "",
+   "en": "+ (2 x IN)",
+   "pt": "+ (2 x INT)"
+  },
+  {
+   "i": 49,
+   "n": 313,
+   "som": "",
+   "en": "+ IN",
+   "pt": "+ INT"
+  },
+  {
+   "i": 50,
+   "n": 314,
+   "som": "",
+   "en": "+ (2 x CH)",
+   "pt": "+ (2 x CAR)"
+  },
+  {
+   "i": 51,
+   "n": 315,
+   "som": "",
+   "en": "+ (2 x CH)",
+   "pt": "+ (2 x CAR)"
+  },
+  {
+   "i": 52,
+   "n": 316,
+   "som": "",
+   "en": "+ (3 x LK)",
+   "pt": "+ (3 x SOR)"
+  },
+  {
+   "i": 53,
+   "n": 317,
+   "som": "",
+   "en": "+ (EN + IN)/2",
+   "pt": "+ (RES + INT)/2"
+  },
+  {
+   "i": 54,
+   "n": 500,
+   "som": "",
+   "en": "You heal %d hit points.",
+   "pt": "Você cura %d pontos de vida."
+  },
+  {
+   "i": 55,
+   "n": 501,
+   "som": "",
+   "en": "You look healthy already.",
+   "pt": "Você já parece saudável."
+  },
+  {
+   "i": 56,
+   "n": 502,
+   "som": "",
+   "en": "%s looks healthy already.",
+   "pt": "%s já parece saudável."
+  },
+  {
+   "i": 57,
+   "n": 503,
+   "som": "",
+   "en": "You fail to do any healing.",
+   "pt": "Você não consegue curar nada."
+  },
+  {
+   "i": 58,
+   "n": 505,
+   "som": "",
+   "en": "You earn %d XP for honing your skills.",
+   "pt": "Você ganha %d XP por aprimorar as suas perícias."
+  },
+  {
+   "i": 59,
+   "n": 510,
+   "som": "",
+   "en": "\\nskill_use: invalid skill used.",
+   "pt": "\\nskill_use: perícia inválida usada."
+  },
+  {
+   "i": 60,
+   "n": 512,
+   "som": "",
+   "en": "You can't heal the dead.",
+   "pt": "Você não pode curar os mortos."
+  },
+  {
+   "i": 61,
+   "n": 513,
+   "som": "",
+   "en": "Let the dead rest in peace.",
+   "pt": "Deixe os mortos descansarem em paz."
+  },
+  {
+   "i": 62,
+   "n": 514,
+   "som": "",
+   "en": "It's dead, get over it.",
+   "pt": "Já morreu, supere."
+  },
+  {
+   "i": 63,
+   "n": 520,
+   "som": "",
+   "en": "You heal your %s.",
+   "pt": "Você cura: %s."
+  },
+  {
+   "i": 64,
+   "n": 521,
+   "som": "",
+   "en": "You heal the %s.",
+   "pt": "Você cura: %s."
+  },
+  {
+   "i": 65,
+   "n": 525,
+   "som": "",
+   "en": "You fail to heal your %s.",
+   "pt": "Você falha ao curar: %s."
+  },
+  {
+   "i": 66,
+   "n": 526,
+   "som": "",
+   "en": "You fail to heal the %s.",
+   "pt": "Você falha ao curar: %s."
+  },
+  {
+   "i": 67,
+   "n": 530,
+   "som": "",
+   "en": "damaged eye",
+   "pt": "olho ferido"
+  },
+  {
+   "i": 68,
+   "n": 531,
+   "som": "",
+   "en": "crippled left arm",
+   "pt": "braço esq. inutilizado"
+  },
+  {
+   "i": 69,
+   "n": 532,
+   "som": "",
+   "en": "crippled right arm",
+   "pt": "braço dir. inutilizado"
+  },
+  {
+   "i": 70,
+   "n": 533,
+   "som": "",
+   "en": "crippled right leg",
+   "pt": "perna dir. inutilizada"
+  },
+  {
+   "i": 71,
+   "n": 534,
+   "som": "",
+   "en": "crippled left leg",
+   "pt": "perna esq. inutilizada"
+  },
+  {
+   "i": 72,
+   "n": 550,
+   "som": "",
+   "en": "You fail to pick the lock.",
+   "pt": "Você não consegue arrombar a fechadura."
+  },
+  {
+   "i": 73,
+   "n": 551,
+   "som": "",
+   "en": "You fail to find any traps.",
+   "pt": "Você não encontra nenhuma armadilha."
+  },
+  {
+   "i": 74,
+   "n": 552,
+   "som": "",
+   "en": "You fail to learn anything.",
+   "pt": "Você não aprende nada."
+  },
+  {
+   "i": 75,
+   "n": 553,
+   "som": "",
+   "en": "You cannot repair that.",
+   "pt": "Você não pode consertar isso."
+  },
+  {
+   "i": 76,
+   "n": 570,
+   "som": "",
+   "en": "You're caught stealing the %s.",
+   "pt": "Pegaram você roubando: %s."
+  },
+  {
+   "i": 77,
+   "n": 571,
+   "som": "",
+   "en": "You steal the %s.",
+   "pt": "Você rouba: %s."
+  },
+  {
+   "i": 78,
+   "n": 572,
+   "som": "",
+   "en": "You're caught planting the %s.",
+   "pt": "Pegaram você plantando: %s."
+  },
+  {
+   "i": 79,
+   "n": 573,
+   "som": "",
+   "en": "You plant the %s.",
+   "pt": "Você planta: %s."
+  },
+  {
+   "i": 80,
+   "n": 590,
+   "som": "",
+   "en": "You've taxed your ability with that skill.  Wait a while.",
+   "pt": "Você exigiu demais da sua capacidade com essa perícia.  Espere um pouco."
+  },
+  {
+   "i": 81,
+   "n": 591,
+   "som": "",
+   "en": "You're too tired.",
+   "pt": "Você não aguenta mais."
+  },
+  {
+   "i": 82,
+   "n": 592,
+   "som": "",
+   "en": "The strain might kill you.",
+   "pt": "O esforço pode matar você."
+  }
+ ]
+}

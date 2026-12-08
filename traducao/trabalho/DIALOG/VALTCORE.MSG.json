@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTCORE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Central Core. This is the heart of\r\n the computer system.",
+   "pt": "Este é o Núcleo Central. É o coração do sistema de computadores."
+  }
+ ]
+}

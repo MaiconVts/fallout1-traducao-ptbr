@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/TOLYA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Tolya, a desert bandit.",
+   "pt": "Você vê Tolya, um bandido do deserto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello, I am Tolya. Looks like you just wandered in from\r\n the desert. Who are you?",
+   "pt": "Olá, eu sou Tolya. Parece que você acabou de aparecer vindo do deserto. Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ". What do you do?",
+   "pt": ". O que você faz?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Can you tell me about your camp?",
+   "pt": "Pode me falar do seu acampamento?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Urgh?",
+   "pt": "Urgh?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "As a raider, I explore the lands in search of new supplies. There have been\r\n some towns which have been graced by our presence.",
+   "pt": "Como Invasor, eu exploro as terras em busca de novos suprimentos. Algumas cidades já foram agraciadas com a nossa presença."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "In other words, you steal from the people you visit.",
+   "pt": "Em outras palavras, você rouba das pessoas que visita."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hey, that's really great of you. I'm sure that Garl is pleased with you.",
+   "pt": "Ei, que ótimo da sua parte. Tenho certeza de que Garl está satisfeito com você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What places have you been to?",
+   "pt": "Em quais lugares você já esteve?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Come now, Garl tells me never to talk to strangers. You should\r\n at least be willing to tell me your name.",
+   "pt": "Ora, Garl me manda nunca falar com estranhos. No mínimo, diga o seu nome."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You're right. I'm ",
+   "pt": "Tem razão. Eu sou "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": ".\r\n Will you tell me something about your band?",
+   "pt": ". Pode me contar algo sobre o seu bando?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Look you idiot, I don't have to say anything to you.",
+   "pt": "Olha aqui, idiota, não tenho que dizer nada a você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Go away, moron.",
+   "pt": "Suma daqui, imbecil."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "We never steal. We just take the extra that others have and redistribute it\r\n among our hungry people.",
+   "pt": "Nós nunca roubamos. Só pegamos o que sobra dos outros e redistribuímos entre o nosso povo faminto."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "So, basically, you steal it.",
+   "pt": "Então, no fim das contas, você rouba."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That sounds like a really great idea.",
+   "pt": "Parece uma ótima ideia."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I've been to many places in the wastelands. The closest places that I've\r\n been to are Shady Sands and Junktown. They are very grateful\r\n for the trips we make to them.",
+   "pt": "Já estive em muitos lugares dos Ermos. Os mais próximos são Shady Sands e Junktown. Eles ficam muito agradecidos pelas visitas que fazemos."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You visit Shady Sands?",
+   "pt": "Você visita Shady Sands?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Where's Junktown?",
+   "pt": "Onde fica Junktown?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You are starting to become annoying now. I think I will end\r\n that slight problem.",
+   "pt": "Você está começando a ficar irritante. Acho que vou acabar com esse pequeno problema."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "We are the Khan, and our leader is Garl. We are the most feared\r\n group in the wasteland, and with good reason. We take\r\n what we want, and those who get in our way pay the price.",
+   "pt": "Somos os Khans, e o nosso líder é Garl. Somos o grupo mais temido dos Ermos, e com razão. Pegamos o que queremos, e quem entra no nosso caminho paga o preço."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Yes, we go to Shady Sands from time to time. It adds a little\r\n excitement to the lives of everyone concerned.",
+   "pt": "Sim, vamos a Shady Sands de vez em quando. Dá um pouco de emoção à vida de todos os envolvidos."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What about Junktown?",
+   "pt": "E Junktown?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Why, Junktown is just a little bit to the south of here.\r\n Go a few miles, turn right at the dying cactus. You can't miss it!",
+   "pt": "Ora, Junktown fica um pouquinho ao sul daqui. Ande umas milhas, vire à direita no cacto moribundo. Não tem como errar!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You also said you visit Shady Sands.",
+   "pt": "Você também disse que visita Shady Sands."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Do not bother me right now. I am preparing for the next raid.",
+   "pt": "Não me incomode agora. Estou me preparando para o próximo ataque."
+  }
+ ]
+}

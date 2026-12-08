@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/GENGRDB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Your arrival was timely, friend. Best wishes for a safe journey.",
+   "pt": "A sua chegada foi oportuna. Boa viagem e que seja segura."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We could use your assistance!",
+   "pt": "Precisamos da sua ajuda!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I am going to kill you!",
+   "pt": "Eu vou matar você!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixe em paz!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Protect the caravan!",
+   "pt": "Protejam a caravana!"
+  }
+ ]
+}

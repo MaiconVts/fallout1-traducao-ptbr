@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/BVLIB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the library. You've seen all this equipment\r\n before in your vault library.",
+   "pt": "Esta é a biblioteca. Você já viu todo esse equipamento antes, na biblioteca do seu Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There looks to be little of value left in this room.",
+   "pt": "Parece haver pouca coisa de valor nesta sala."
+  }
+ ]
+}

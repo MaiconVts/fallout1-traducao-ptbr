@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FREEZER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A heavy military refrigerator.",
+   "pt": "Um pesado refrigerador militar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "A faded paper on the freezer reads:\r\n Federal Bureau of Investigation,\r\n Special Projects, Classified: Security Terminus.",
+   "pt": "Um papel desbotado no refrigerador diz: Departamento Federal de Investigação, Projetos Especiais, Confidencial: Terminal de Segurança."
+  }
+ ]
+}

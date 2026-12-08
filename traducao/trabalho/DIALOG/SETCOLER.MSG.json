@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/SETCOLER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "That skill won't help here.",
+   "pt": "Essa perícia não ajuda aqui."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You find a crude explosive device connected to the footlocker.",
+   "pt": "Você encontra um dispositivo explosivo rudimentar ligado ao armário."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You set off an explosive trap!",
+   "pt": "Você aciona uma armadilha explosiva!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You disarm the trap.",
+   "pt": "Você desarma a armadilha."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You did not disarm the trap.",
+   "pt": "Você não desarmou a armadilha."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You accidentally set off the explosive!",
+   "pt": "Você aciona o explosivo sem querer!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You accidentally set off the explosive, because you were smart enough\r\n to find it, but not smart enough to leave it alone.",
+   "pt": "Você aciona o explosivo sem querer: teve esperteza para achá-lo, mas não o bastante para deixá-lo em paz."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ooof!",
+   "pt": "Ooof!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Aaargh!",
+   "pt": "Aaargh!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Set's lockbox.",
+   "pt": "Você vê o cofre do Set."
+  }
+ ]
+}

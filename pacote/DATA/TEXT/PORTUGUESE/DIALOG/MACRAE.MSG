@@ -1,0 +1,43 @@
+{100}{}{Você vê um homem forte e robusto, de barba espessa.}
+{101}{}{Você vê MacRae.}
+{102}{}{Olá, rapaz. O que veio procurar hoje?}
+{103}{}{Olá, moça. O que veio procurar hoje?}
+{104}{}{Ai, o que mais você quer saber?}
+{105}{}{Quem é você?}
+{106}{}{O que pode me dizer sobre os Blades?}
+{107}{}{Nada, valeu.}
+{108}{}{Bem, sou MacRae. Ajudo os Blades contra os Destroçadores e aquele bando de Regulators. Ensino um pouco a eles como se proteger daquelas pragas.}
+{109}{}{Que tipo de coisa você ensina a eles?}
+{110}{}{Você já viu os Destroçadores?}
+{111}{}{Qual é o problema com os Regulators?}
+{112}{}{Posso perguntar outra coisa?}
+{113}{}{Bem, minha especialidade é lutar com os punhos e aguentar um soco ou dois a mais que o sujeito que os joga em mim.}
+{114}{}{Parece uma ideia idiota, prefiro usar uma arma.}
+{115}{}{Acha que poderia me ensinar alguma coisa?}
+{116}{}{Posso perguntar outra coisa?}
+{117}{}{Bem, se é assim que pensa, pode dar meia-volta e ir embora.}
+{118}{}{Você parece boa gente, mas meu tempo anda ocupado em manter os Blades bem ensinados. Se as coisas se ajeitarem, talvez eu tenha tempo.}
+{119}{}{Certo, posso perguntar outra coisa?}
+{120}{}{Valeu pela informação.}
+{121}{}{Já vi, sim. Corri feito o diabo. Se está procurando por eles, vai achá-los ali. [MacRae aponta para o leste]}
+{122}{}{Eu achava que os Destroçadores eram cria de um ato antinatural, mas aqueles Regulators são maus. Aparecem mais ou menos uma vez por mês, mostram as caras feias e arrastam um pai para longe dos seus pequenos.}
+{123}{}{Posso fazer alguma coisa para ajudar?}
+{124}{}{Que coisa ruim. Posso fazer outra pergunta?}
+{125}{}{Valeu pela informação.}
+{126}{}{Você vai querer falar com a Razor. Uma moça de ouro, se é que já existiu uma.}
+{127}{}{Gente boa, é o que são os Blades. Presos aqui entre os malditos Regulators e os Destroçadores, não é a vida mais feliz para eles, mas sobrevivem.}
+{128}{}{[MacRae dá um tapa nas suas costas] Graças a você, os Blades vão ter uma vida melhor. Então, o que um velho escocês pode fazer por você?}
+{129}{}{Você disse antes que, se tivesse tempo livre, poderia me ensinar umas coisas.}
+{130}{}{O que anda fazendo ultimamente?}
+{131}{}{O que você faz por aqui?}
+{132}{}{Sem problema.}
+{133}{}{Bem, anda tudo meio quieto desde que os Blades ajudaram Adytum contra os Regulators. Meus serviços de ensino não têm sido tão procurados.}
+{134}{}{O que você ensina?}
+{135}{}{Sinto muito. Espero que as coisas fiquem mais interessantes.}
+{136}{}{Poderia me ensinar?}
+{137}{}{Parece interessante, mas preciso ir.}
+{138}{}{Bem, acho que tenho tempo, sim. Podemos começar agora mesmo. [MacRae começa a mostrar algumas posições de luta e jeitos de aguentar socos como um verdadeiro escocês.]}
+{139}{}{Você aprende rápido. Espero que ajude nas suas viagens.}
+{140}{}{Bem, eu costumava ajudar os Blades ensinando umas coisas sobre como se proteger dos Destroçadores e dos Regulators. Agora, com você cuidando de tudo isso, as coisas têm andado um pouquinho entediantes.}
+{141}{}{Bom ver você.}
+

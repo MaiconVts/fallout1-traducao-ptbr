@@ -1,0 +1,600 @@
+{
+ "arquivo": "DIALOG/MARCELLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Marcelles.",
+   "pt": "Você vê a Marcelle."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a tough-looking woman.",
+   "pt": "Você vê uma mulher de aparência durona."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Thank god you're here! Some crazy guy has Sinthia held\r\n hostage. He's threatening to kill her! You've got to help.",
+   "pt": "Graças a Deus que você chegou! Um maluco está mantendo a Sinthia como refém. Ele está ameaçando matá-la! Você tem que ajudar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nah, don't bother me.",
+   "pt": "Nah, não me incomode."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hmm. I'll check it out.",
+   "pt": "Hmm. Vou dar uma olhada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Dung!",
+   "pt": "Dung!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Oh, geez, I hope you can do it. He's in her room. Help her!",
+   "pt": "Ai, meu Deus, espero que você consiga. Ele está no quarto dela. Ajude-a!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You are an incredibly cold person. She could die without your help.",
+   "pt": "Você é uma pessoa incrivelmente fria. Ela pode morrer sem a sua ajuda."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Tough. That's life.",
+   "pt": "Que pena. É a vida."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "All right, don't harp on me. I'll look into it.",
+   "pt": "Tá bom, não me encha. Vou ver isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Help Sinthia. She's in trouble.",
+   "pt": "Ajude a Sinthia. Ela está em apuros."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Thank you for helping Sinthia. She's usually not a problem.\r\n You deserve a good night's sleep. On me. But don't ask\r\n for another freebie.",
+   "pt": "Obrigada por ajudar a Sinthia. Ela normalmente não dá problema. Você merece uma boa noite de sono. Por minha conta. Mas não peça outra de graça."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hnn. Thug.",
+   "pt": "Hnn. Bandido."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No problem. Room #1. Follow me.",
+   "pt": "Sem problema. Quarto #1. Siga-me."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Enjoy your stay. Don't be a pain.",
+   "pt": "Aproveite a estadia. Não dê trabalho."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You should have saved Sinthia. It's your fault she died. I\r\n hope you are happy with yourself.",
+   "pt": "Você devia ter salvado a Sinthia. A culpa é sua por ela ter morrido. Espero que isso te deixe feliz."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yeah, whatever.",
+   "pt": "É, tanto faz."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Welcome to the Crash House. How can I help you, stranger?",
+   "pt": "Boas-vindas ao Crash House. Em que posso ajudar, viajante?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm looking for some water.",
+   "pt": "Estou procurando água."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I need a good night's sleep.",
+   "pt": "Preciso de uma boa noite de sono."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm looking for some info.",
+   "pt": "Estou procurando umas informações."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yeah, we serve your kind, too. It'll be $25 for the night.\r\n A week will cost you $150.",
+   "pt": "É, nós atendemos o seu tipo também. Vai ser $25 a noite. Uma semana sai por $150."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nah.",
+   "pt": "Nãn."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Ahkay.",
+   "pt": "Tá-bom."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Ahkay. Weeeka.",
+   "pt": "Tá-bom. Se-ma-na."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yeah, you too. Have a good day.",
+   "pt": "É, você também. Tenha um bom dia."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Okay, thanks. Your room is room #1. Follow me. Don't be\r\n shooting any guns in here, okay?",
+   "pt": "Certo, valeu. O seu quarto é o #1. Siga-me. Nada de dar tiro aqui dentro, tá?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Have a good stay.",
+   "pt": "Boa estadia."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You need some money before I can rent you a room.",
+   "pt": "Você precisa de algum dinheiro antes que eu possa alugar um quarto."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Then you should try the Skum Pitt. I heard you can get a lot\r\n of water in your booze there.",
+   "pt": "Então tente o Skum Pitt. Ouvi dizer que lá dá para ter bastante água na bebida."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I don't know about that, but I will rent you a room. It's a good place\r\n to rest and heal up. $25 for a day, or a week is $150. Most people go for\r\n the weekly rate. You should, if you ask me.",
+   "pt": "Disso eu não sei, mas posso alugar um quarto para você. É um bom lugar para descansar e se recuperar. $25 o dia, ou $150 a semana. A maioria das pessoas fica com a semana. Se quer saber, você também devia."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay. A week.",
+   "pt": "Certo. Uma semana."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Just one night.",
+   "pt": "Só uma noite."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm just a hotel manager, bub. Don't ask too much of me.",
+   "pt": "Sou só uma gerente de hotel. Não peça demais de mim."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Here's $50, tell me what you know.",
+   "pt": "Aqui estão $50, me conte o que você sabe."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I know you're $50 poorer. I don't do the gossip thing, okay?\r\n Come back if you want a room.",
+   "pt": "Sei que você está $50 mais pobre. Eu não faço fofoca, tá? Volte se quiser um quarto."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What do you think I am? A fool? If you're gonna bribe me,\r\n have enough money.",
+   "pt": "Pensa que eu sou o quê? Idiota? Se vai me subornar, tenha dinheiro suficiente."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Welcome back, what can I do for you?",
+   "pt": "Que bom ver você de novo, o que posso fazer por você?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I want to rent a room.",
+   "pt": "Quero alugar um quarto."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You're already renting room #1 from me. Do you want me to show\r\n you where it is?",
+   "pt": "Você já está alugando o quarto #1 comigo. Quer que eu mostre onde fica?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Nah.",
+   "pt": "Nãn."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yah.",
+   "pt": "É-é."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Nah.",
+   "pt": "Nãn."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "And this is still your room. Have a good stay.",
+   "pt": "E este continua sendo o seu quarto. Boa estadia."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You know the drill. One day is $25. One week is $150.",
+   "pt": "Você já sabe como é. Um dia custa $25. Uma semana, $150."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Nah.",
+   "pt": "Nãn."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Da.",
+   "pt": "Si."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Wee.",
+   "pt": "Uí."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sure. It's $25 a day, or $150 for the entire week.",
+   "pt": "Claro. São $25 o dia, ou $150 pela semana inteira."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Okay. A week.",
+   "pt": "Certo. Uma semana."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Just one night.",
+   "pt": "Só uma noite."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay. Room #1 is yours. Have a nice stay.",
+   "pt": "Certo. O quarto #1 é seu. Tenha uma boa estadia."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Yeah, what do you want?",
+   "pt": "É, o que você quer?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I want to rent a room.",
+   "pt": "Quero alugar um quarto."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No. Go away.",
+   "pt": "Não. Vá embora."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I don't like your face. I don't think I'll be renting you a room.",
+   "pt": "Não gosto da sua cara. Acho que não vou alugar um quarto para você."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I really need a place to stay.",
+   "pt": "Eu realmente preciso de um lugar para ficar."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No. Have a good night.",
+   "pt": "Não. Tenha uma boa noite."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Okay. One night. $100.",
+   "pt": "Certo. Uma noite. $100."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What! That's outrageous!",
+   "pt": "O quê! Isso é um absurdo!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Deal with it. Yes or no.",
+   "pt": "Aceite e pronto. Sim ou não."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Good. Here you go. Room #1. Have a nice night, check out\r\n time is 11 o' clock.",
+   "pt": "Ótimo. Aqui está. Quarto #1. Tenha uma boa noite, o horário de saída é às 11 horas."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You killed Killian, didn't you?",
+   "pt": "Você matou o Killian, não foi?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Yep, sure did.",
+   "pt": "Sim, matei mesmo."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Nah, wasn't me. Really it wasn't.",
+   "pt": "Nah, não fui eu. De verdade, não fui."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Get out! You're too dumb to realize what you did, but my\r\n life is hell now!",
+   "pt": "Saia! Você não tem cérebro nem para perceber o que fez, mas a minha vida virou um inferno!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You son of a bitch. I can't believe you killed him. He was\r\n a good man, and now I get all sorts of hell . . .\r\n get out, and don't come back.",
+   "pt": "Desgraça de gente. Não acredito que você o matou. Ele era um bom homem, e agora eu levo o maior inferno... saia, e não volte mais."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Yeah, whatever you say, but that's not what I heard.\r\n You'd better behave around here, or I'll get out ol' Betsy\r\n and ram some buckshot up your ass.",
+   "pt": "É, tanto faz o que você diz, mas não foi isso que eu ouvi. É melhor se comportar por aqui, ou eu pego a velha Betsy e enfio chumbo grosso na sua bunda."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "It's late. I hope you aren't wasting my time.",
+   "pt": "Está tarde. Espero que não esteja me fazendo perder tempo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Hey! That fridge is for customers only!",
+   "pt": "Ei! Esse refrigerador é só para clientes!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Marcelles charges in to confront the raider!",
+   "pt": "A Marcelle avança para enfrentar o invasor!"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Uh, nothing. Never mind.",
+   "pt": "Hã, nada. Esqueça."
+  }
+ ]
+}

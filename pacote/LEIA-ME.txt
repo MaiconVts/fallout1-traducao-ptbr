@@ -1,0 +1,38 @@
+FALLOUT 1 EM PORTUGUÊS DO BRASIL: TRADUÇÃO E DUBLAGEM
+=====================================================
+
+O pacote traz:
+- todo o texto do jogo em português (diálogos, itens, interface, legendas, finais e créditos);
+- 21 personagens e o Narrador dublados em português, com a boca sincronizada à fala;
+- os dois vídeos com fala (a abertura e o recado do Supervisor) com a voz em português;
+- 36 telas e botões da interface com o texto em português.
+
+INSTALAR
+1. Descompacte o ZIP inteiro em qualquer pasta.
+2. Windows: dois cliques em INSTALAR.bat.
+   Linux ou macOS: num terminal aberto nesta pasta, rode   bash instalar.sh
+3. Abra o jogo normalmente.
+
+O instalador procura o jogo sozinho (Steam, GOG, Wine/Proton, Heroic, Lutris, CrossOver e
+fallout1-ce). Se não encontrar, ou se encontrar mais de um, ele pergunta. Para indicar a pasta:
+   INSTALAR.bat -Jogo "C:\caminho\do\Fallout"
+   bash instalar.sh --jogo "/caminho/do/Fallout"
+
+O QUE MUDA NA PASTA DO JOGO
+- backup-ptbr: cópia do fallout.cfg e dos arquivos do jogo que foram substituídos;
+- DATA: recebe os arquivos da tradução (nada dentro do MASTER.DAT ou do CRITTER.DAT é alterado);
+- ptbr-instalados.txt: lista de tudo o que foi copiado;
+- fallout.cfg: language=english passa a language=portuguese.
+
+DESINSTALAR
+Windows: dois cliques em DESINSTALAR.bat.   Linux ou macOS:   bash desinstalar.sh
+O jogo volta exatamente ao que era antes da instalação.
+
+Trocar o idioma de volta para english no fallout.cfg devolve só o texto ao inglês; as vozes, os
+vídeos e as telas continuam em português. Para voltar ao original, use o desinstalador.
+
+Instalação manual, problemas comuns e a história do projeto:
+https://github.com/MaiconVts/fallout1-traducao-ptbr
+
+Projeto de fã, sem fins lucrativos. Fallout pertence à Bethesda Softworks; é preciso ter o jogo
+original. Tradução e dublagem sob a licença CC BY-NC-SA 4.0; instaladores sob a licença MIT.

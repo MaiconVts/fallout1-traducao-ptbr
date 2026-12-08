@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/JUNKPEAS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 101,
+   "som": "",
+   "en": "I'm busy. Leave me alone.",
+   "pt": "Estou ocupado. Me deixe em paz."
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "Where did I put that thing . . .",
+   "pt": "Onde foi que eu coloquei aquilo..."
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Ain't Junktown a sight for sore eyes?",
+   "pt": "Junktown não é um colírio pros olhos cansados?"
+  }
+ ]
+}

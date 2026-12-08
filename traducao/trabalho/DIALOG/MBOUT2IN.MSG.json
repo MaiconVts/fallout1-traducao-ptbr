@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/MBOUT2IN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The door is locked. A security code is required to unlock it.",
+   "pt": "A porta está trancada. É necessário um código de segurança para destrancá-la."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You enter the code from the tape, and unlock the door.",
+   "pt": "Você digita o código da fita e destranca a porta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The door is not locked.",
+   "pt": "A porta não está trancada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You bypass the security code and unlock the door.",
+   "pt": "Você contorna o código de segurança e destranca a porta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You are unable to unlock the door.",
+   "pt": "Você não consegue destrancar a porta."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You are unable to unlock the door. This might be easier if you\r\n used a set of electronic lockpicking tools on it.",
+   "pt": "Você não consegue destrancar a porta. Seria mais fácil com uma Gazua Eletrônica."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The explosion is powerful, but did not even dent or mark the\r\n security door.",
+   "pt": "A explosão é poderosa, mas nem sequer amassou ou marcou a porta de segurança."
+  }
+ ]
+}

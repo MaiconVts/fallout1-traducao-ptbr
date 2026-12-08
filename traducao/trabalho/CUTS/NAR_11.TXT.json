@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_11.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "You managed to destroy the Vats, then you killed the Master before he could realize his twisted plans.",
+   "pt": "Você conseguiu destruir os Tanques e depois matou o Mestre, antes que ele pudesse realizar os seus planos distorcidos."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "With the Master gone, his armies flee to the east in fear of retribution from the remaining normals.",
+   "pt": "Sem o Mestre, os exércitos dele fogem para o leste, com medo da vingança dos humanos que restaram."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/GIZMO.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "gizmo_1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mexa essa bunda pra cá e sente. Temos negócios a discutir."
+  },
+  {
+   "som": "gizmo_1b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Some daqui, idiota!"
+  },
+  {
+   "som": "gizmo_2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você beija sua mãe com essa boca? Mostre respeito."
+  },
+  {
+   "som": "gizmo_4",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo bufa",
+   "texto": "Muito bem, aqui está o trato. Junktown não é mais o que era. O único motivo de ainda existir é o meu estabelecimento de jogos. Mesmo assim, o Killian anda no meu cangote, e estou começando a levar para o lado pessoal. E é aí que você entra, figura."
+  },
+  {
+   "som": "gizmo_4a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Engraçadinho."
+  },
+  {
+   "som": "gizmo_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que eu acho é que você vai eliminar ele pra mim, sabe? Sem testemunhas, só entra, resolve e sai."
+  },
+  {
+   "som": "gizmo_6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu mandaria, mas não pode haver nenhuma ligação entre mim e o lamentável falecimento do Killian."
+  },
+  {
+   "som": "gizmo_7",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo chia",
+   "texto": "Eu sabia que você ia ver as coisas do meu jeito. Como prova, quero as Plaquetas que o Killian usa no pescoço. Traga elas, leve seu dinheiro. Agora, some. E não me passe a perna. Ainda tenho as rótulas do último que tentou."
+  },
+  {
+   "som": "gizmo_8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mil Tampas. Nem mais, nem menos."
+  },
+  {
+   "som": "gizmo_9",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo ri e tosse",
+   "texto": "Talvez você tenha razão. Acho que você vale mais. Mil e quinhentos."
+  },
+  {
+   "som": "gizmo_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sinto que pense assim. Mas não tanto quanto você vai sentir. Não posso deixar isso vazar. Izo, mostre ao nosso novo amigo o que fazemos com quem diz não pra mim."
+  },
+  {
+   "som": "gizmo_11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um é aceitável. Dois é demais. E esse foi o segundo. Izo, me arranje um par de rótulas."
+  },
+  {
+   "som": "gizmo_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Terminou o serviço?"
+  },
+  {
+   "som": "gizmo_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vamos ver as plaquetas."
+  },
+  {
+   "som": "gizmo_15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é. Ah, é! O Izo tem o seu dinheiro. Ah, isso é bom! Ei, ei, hã... você devia sair da cidade por um tempo. Sabe, só por precaução."
+  },
+  {
+   "som": "gizmo_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem não sai da cidade acaba debaixo dela. Entendeu?"
+  },
+  {
+   "som": "gizmo_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então me dê as Plaquetas?"
+  },
+  {
+   "som": "gizmo_18",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo ri",
+   "texto": "Sabe, você mente muito mal. Agora vá buscar as plaquetas. Não quero ver sua cara até você ter eliminado o Killian."
+  },
+  {
+   "som": "gizmo_19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sem problema, eu tiro do seu cadáver."
+  },
+  {
+   "som": "gizmo_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sem Plaquetas, sem dinheiro. Volte sem as Plaquetas de novo e o Izo vai ser criativo com a sua anatomia. Agora fora!"
+  },
+  {
+   "som": "gizmo_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer? Sou um homem ocupado."
+  },
+  {
+   "som": "gizmo_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei do que você está falando."
+  },
+  {
+   "som": "gizmo_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei quem é você, mas não gosto de estranhos entrando no meu escritório e me acusando de coisas sobre as quais não sabem nada."
+  },
+  {
+   "som": "gizmo_24",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo ri baixinho",
+   "texto": "Sério? Ele vai me ajudar? Que tipo de ajuda estamos falando?"
+  },
+  {
+   "som": "gizmo_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Deixa eu adivinhar. Você é esse alguém?"
+  },
+  {
+   "som": "gizmo_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, como posso confiar em você?"
+  },
+  {
+   "som": "gizmo_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmm... tudo bem. Dá pra fazer. Mas se você trabalha pra mim, é bom saber que ninguém passa a perna no Gizmo e vive pra contar. Entendeu?"
+  },
+  {
+   "som": "gizmo_28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hm. Fácil. Quero ele morto porque atrapalha os meus negócios. Então, vai acabar com ele pra mim?"
+  },
+  {
+   "som": "gizmo_29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom. Volte com as Plaquetas que ele usa no pescoço como prova. E nós nunca tivemos esta conversa, você não comenta com ninguém. Ninguém me passa a perna. Ninguém."
+  },
+  {
+   "som": "gizmo_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ou você é burrice em pessoa... ou é espionagem burra. Tanto faz, porque agora o Izo vai acabar com você de vez."
+  },
+  {
+   "som": "gizmo_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não gosto de gente que me faz perder tempo. Não volte tão cedo!"
+  },
+  {
+   "som": "gizmo_33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tal como?"
+  },
+  {
+   "som": "gizmo_34",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo suspira",
+   "texto": "Sabe, não gosto que me insultem no meu próprio lugar. Izo, acompanhe nossa visita até a saída... pela janela."
+  },
+  {
+   "som": "gizmo_35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você voltou. Sabe, tive que contratar outra pessoa para fazer o seu trabalho. Isso não me deixou feliz. Na verdade, o Izo vai mostrar o quanto estou infeliz. Espero que tenha tido um bom dia. Foi o último."
+  },
+  {
+   "som": "gizmo36a",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo grunhe",
+   "texto": "Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, vamos ver o quanto ele sabe, não é?"
+  },
+  {
+   "som": "gizmo_37",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo tosse",
+   "texto": "Sou eu, idiota. Eu administro o... estabelecimento de jogos daqui."
+  },
+  {
+   "som": "gizmo_38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É o lugar do Killian, no extremo norte da cidade. Ele vende porcaria."
+  },
+  {
+   "som": "gizmo_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  },
+  {
+   "som": "gizmo_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Gostaria de saber, né?"
+  },
+  {
+   "som": "gizmo_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não precisa se preocupar com isso."
+  },
+  {
+   "som": "gizmo_44",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gizmo funga",
+   "texto": "Eu, hã... não estou a fim de falar sobre isso agora."
+  },
+  {
+   "som": "gizmo45m",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dele!"
+  },
+  {
+   "som": "gizmo45f",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dela!"
+  },
+  {
+   "som": "gizmo_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tem cera no ouvido? Eu disse..."
+  },
+  {
+   "som": "gizmo_48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, não vou repetir de novo!"
+  }
+ ]
+}

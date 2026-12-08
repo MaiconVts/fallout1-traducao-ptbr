@@ -1,0 +1,17 @@
+{100}{}{Você vê Alex, o Regulator da guarda noturna.}
+# TRANSLATION NOTE
+# The player-character's name is inserted after line 101.
+{101}{}{Pode entrar, }
+{102}{}{Desculpe, não posso deixar você entrar. Volte de manhã.}
+{103}{}{Alto! Quem vem lá?}
+{104}{}{Sou só alguém de passagem. Gostaria de entrar.}
+{105}{}{Não é da sua conta.}
+{106}{}{Hã, desculpe. Já estou indo.}
+{107}{}{Forasteiros não são permitidos dentro dos muros de Adytum, por ordem do prefeito.}
+{108}{}{Só preciso de um lugar para dormir esta noite.}
+{109}{}{Sinto muito, mas não posso deixar você entrar. Dê meia-volta e vá embora, ou serei obrigado a atirar.}
+{110}{}{Olhe, é o meu dever e a minha honra servir como guarda noturno de Adytum, então é da minha conta, sim. Dê meia-volta e vá embora, ou vou ter que ficar sério.}
+{111}{}{Sai da minha frente, seu xerife.}
+{112}{}{Tente voltar de manhã.}
+{113}{}{Ah, chega. Agora acabou a brincadeira!}
+{114}{}{Nghgh.}

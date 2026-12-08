@@ -1,0 +1,264 @@
+{
+ "arquivo": "DIALOG/HUNTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a burly bounty hunter with a button that\r\n reads, 'I'm Christopher and you're meat.'",
+   "pt": "Você vê um caça-recompensas troncudo com um botton que diz: \"Eu sou o Christopher e você é carne.\""
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A donut.",
+   "pt": "Uma rosquinha."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Just looking around.",
+   "pt": "Só dando uma olhada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "We don't appreciate wise guys here. Buzz off.",
+   "pt": "Aqui a gente não gosta de espertinhos. Cai fora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That joke wasn't even funny the first time. You're about\r\n to discover why I'm one of the most fearsome bounty hunters\r\n in the wasteland. And I won't even get paid for it.",
+   "pt": "Essa piada nem teve graça da primeira vez. Você está prestes a descobrir por que eu sou um dos caça-recompensas mais temidos dos Ermos. E nem vou ser pago por isso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, go poke around somewhere else.",
+   "pt": "Bem, vá xeretar em outro lugar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Did you know that there's a bounty of 1,500 caps on your head\r\n for killing children? Time to collect!",
+   "pt": "Você sabia que há uma recompensa de 1.500 Tampas pela sua cabeça por matar crianças? Hora de cobrar!"
+  },
+  {
+   "i": 11,
+   "n": 1000,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 12,
+   "n": 1001,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 13,
+   "n": 1002,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 14,
+   "n": 1003,
+   "som": "",
+   "en": "Rippers",
+   "pt": "Rippers"
+  },
+  {
+   "i": 15,
+   "n": 1004,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 16,
+   "n": 1005,
+   "som": "",
+   "en": "Gun",
+   "pt": "Gun"
+  },
+  {
+   "i": 17,
+   "n": 1006,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 18,
+   "n": 1007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 19,
+   "n": 1008,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 20,
+   "n": 1009,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 21,
+   "n": 1010,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 22,
+   "n": 1011,
+   "som": "",
+   "en": "Runners",
+   "pt": "Runners"
+  },
+  {
+   "i": 23,
+   "n": 1012,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 24,
+   "n": 1100,
+   "som": "",
+   "en": "A small town to the south. Occasionally some of them visit.",
+   "pt": "Uma cidadezinha ao sul. De vez em quando alguns deles aparecem por aqui."
+  },
+  {
+   "i": 25,
+   "n": 1101,
+   "som": "",
+   "en": "Those are the peace loving freaks who live near us.",
+   "pt": "Esses são os malucos pacifistas que vivem perto de nós."
+  },
+  {
+   "i": 26,
+   "n": 1102,
+   "som": "",
+   "en": "A strange cult south of Adytum and the rest of the Boneyard. Nicole\r\n says that they are up to something.",
+   "pt": "Um culto estranho ao sul de Adytum e do resto do Boneyard. Nicole diz que eles estão tramando alguma coisa."
+  },
+  {
+   "i": 27,
+   "n": 1103,
+   "som": "",
+   "en": "An ultra-violent gang to our west.",
+   "pt": "Uma gangue ultraviolenta a oeste de nós."
+  },
+  {
+   "i": 28,
+   "n": 1104,
+   "som": "",
+   "en": "A gang to the east. They use vibro-knives.",
+   "pt": "Uma gangue a leste. Eles usam facas vibratórias."
+  },
+  {
+   "i": 29,
+   "n": 1105,
+   "som": "",
+   "en": "A gang that came from the Hub, and sells guns. They are north of here.",
+   "pt": "Uma gangue que veio do Hub e vende armas. Ficam ao norte daqui."
+  },
+  {
+   "i": 30,
+   "n": 1106,
+   "som": "",
+   "en": "The Hub is a large city of traders and businesses, to the east.",
+   "pt": "O Hub é uma grande cidade de comerciantes e negócios, a leste."
+  },
+  {
+   "i": 31,
+   "n": 1107,
+   "som": "",
+   "en": "Junktown is a small city just north of the Hub.",
+   "pt": "Junktown é uma pequena cidade logo ao norte do Hub."
+  },
+  {
+   "i": 32,
+   "n": 1108,
+   "som": "",
+   "en": "I can't help you with that.",
+   "pt": "Não posso ajudar com isso."
+  },
+  {
+   "i": 33,
+   "n": 1109,
+   "som": "",
+   "en": "She's the leader of the Followers.",
+   "pt": "Ela é a líder dos Seguidores."
+  },
+  {
+   "i": 34,
+   "n": 1110,
+   "som": "",
+   "en": "This place is the Angel's Boneyard, the remnants of the old city of\r\n Los Angeles.",
+   "pt": "Este lugar é o Angel's Boneyard, o que restou da antiga cidade de Los Angeles."
+  },
+  {
+   "i": 35,
+   "n": 1111,
+   "som": "",
+   "en": "A gang that came from the Hub, and sells guns. They are north of here.",
+   "pt": "Uma gangue que veio do Hub e vende armas. Ficam ao norte daqui."
+  },
+  {
+   "i": 36,
+   "n": 1112,
+   "som": "",
+   "en": "I can't help you with that.",
+   "pt": "Não posso ajudar com isso."
+  }
+ ]
+}

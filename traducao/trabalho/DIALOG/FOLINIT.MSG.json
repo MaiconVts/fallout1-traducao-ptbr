@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/FOLINIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Initiate Walter of the Followers.",
+   "pt": "Você vê o Iniciante Walter dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Initiate Nicolas of the Followers.",
+   "pt": "Você vê o Iniciante Nicolas dos Seguidores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Initiate William of the Followers.",
+   "pt": "Você vê o Iniciante William dos Seguidores."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Initiate Matthew of the Followers.",
+   "pt": "Você vê o Iniciante Matthew dos Seguidores."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Initiate John of the Followers.",
+   "pt": "Você vê o Iniciante John dos Seguidores."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Initiate Mellenie of the Followers.",
+   "pt": "Você vê a Iniciante Mellenie dos Seguidores."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Initiate Jeanne of the Followers.",
+   "pt": "Você vê a Iniciante Jeanne dos Seguidores."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Initiate Lori of the Followers.",
+   "pt": "Você vê a Iniciante Lori dos Seguidores."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Initiate Sarah of the Followers.",
+   "pt": "Você vê a Iniciante Sarah dos Seguidores."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Initiate Christine of the Followers.",
+   "pt": "Você vê a Iniciante Christine dos Seguidores."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "May peace be your guide in this horrid wasteland.",
+   "pt": "Que a paz seja o seu guia nestes Ermos horríveis."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I can't wait to fight the Children",
+   "pt": "Mal posso esperar para lutar contra a Prole."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "If I can't be a Scholar, then I want to be a Scribe.",
+   "pt": "Se eu não puder ser Erudito, quero ser Escriba."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I want to be a Scholar eventually.",
+   "pt": "Um dia quero ser Erudito."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Those gangs out there really should stop fighting",
+   "pt": "Aquelas gangues lá fora deveriam mesmo parar de brigar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I wonder what the world would be like with peace.",
+   "pt": "Fico imaginando como seria o mundo em paz."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I hear that someone has been taking our knowledge to the Children.",
+   "pt": "Ouvi dizer que alguém anda levando o nosso conhecimento para a Prole."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Those Nightkin scare me.",
+   "pt": "Esses Nightkin me dão medo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Only scouts are allowed out after sunset.",
+   "pt": "Só os batedores podem sair depois do pôr do sol."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I wonder where the Scholars get their new books.",
+   "pt": "Fico imaginando de onde os Eruditos tiram os livros novos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "We have lost a lot of people because of that spy.",
+   "pt": "Perdemos muita gente por causa daquele espião."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I overhead Neil say that the spy was probably one of the new people.",
+   "pt": "Ouvi o Neil dizer que o espião provavelmente era um dos novatos."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Please find the spy soon.",
+   "pt": "Por favor, encontre logo o espião."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I wonder if Nicole will let us actually use this fighting technique.",
+   "pt": "Fico me perguntando se a Nicole vai deixar a gente usar mesmo essa técnica de luta."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "If Amber saw us now, she'd be furious.",
+   "pt": "Se a Amber nos visse agora, ficaria furiosa."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Neil was very happy that you were willing to teach us.",
+   "pt": "O Neil ficou muito feliz por você ter aceitado nos ensinar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Now I can take on all the Children by myself!",
+   "pt": "Agora posso enfrentar a Prole inteira por conta própria!"
+  }
+ ]
+}

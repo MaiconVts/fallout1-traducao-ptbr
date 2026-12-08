@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/HWMHOST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Hub guard.",
+   "pt": "Você vê um guarda do Hub."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes.  Could you tell me where I am?",
+   "pt": "Sim. Poderia me dizer onde estou?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uhhhhhhh.  Huh huh.  Uhhhhh.  Huh.",
+   "pt": "Uhhhhhhh. Huh huh. Uhhhhh. Huh."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Man, you're dumber than a bag of hammers, aren't you?  Get outta' here",
+   "pt": "Cara, você tem menos cérebro que um saco de martelos, não é? Saia daqui"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You're in the south end of the Hub.  If you look around you'll find the Water Merchants and a small hospital.",
+   "pt": "Você está no extremo sul do Hub. Se olhar em volta, vai achar os Water Merchants e um pequeno hospital."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are the Water Merchants?",
+   "pt": "Quem são os Water Merchants?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "A hospital?",
+   "pt": "Um hospital?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thank you.  Bye.",
+   "pt": "Agradeço. Tchau."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Those bastards.  They think they own the damn Hub just because they have control of the Water Tower.",
+   "pt": "Aqueles desgraçados. Acham que são donos do maldito Hub só porque controlam a Torre d'Água."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "A hospital?",
+   "pt": "Um hospital?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thank you.  Bye.",
+   "pt": "Agradeço. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "The Children of the Cathedral run a small hospital here in the Hub.  They seem like a decent bunch.",
+   "pt": "A Prole da Catedral mantém um pequeno hospital aqui no Hub. Parecem gente decente."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Who are the Water Merchants?",
+   "pt": "Quem são os Water Merchants?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thank you.  Bye.",
+   "pt": "Agradeço. Tchau."
+  }
+ ]
+}

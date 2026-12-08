@@ -1,0 +1,115 @@
+{100}{}{O batente desta porta de segurança tem restos de tinta azul.}
+{101}{}{Você leva um choque leve do campo elétrico da porta e sofre 1 ponto de dano.}
+{102}{}{Você leva um choque forte do campo elétrico da porta. Você sofre }
+{103}{}{ pontos de dano.}
+{104}{}{Você força a porta e a abre.}
+{105}{}{A porta está trancada.}
+{106}{}{Autorização concedida. Desativando o campo elétrico.}
+{107}{}{Você não tem autorização para entrar nesta sala.}
+{108}{}{Este item não afeta os sistemas de segurança.}
+{109}{}{Você arromba a fechadura da porta de segurança.}
+{110}{}{Parece haver algum tipo de medida de segurança nesta porta.}
+{111}{}{Você não conseguiu arrombar a fechadura da porta.}
+{112}{}{Esta perícia não tem efeito sobre a porta.}
+{113}{}{Você desativa o campo elétrico da porta.}
+{114}{}{Você intensificou a potência do campo elétrico.}
+{115}{}{Você não conseguiu desativar o campo elétrico.}
+{116}{}{Você arromba a fechadura da porta sem disparar o sistema de segurança.}
+{117}{}{Você falha ao arrombar a fechadura e sofre dano grave do sistema de segurança.}
+{118}{}{Você falha ao arrombar a fechadura e sofre dano do sistema de segurança.}
+{119}{}{Você leva um choque do sistema de segurança e perde a concentração para arrombar a fechadura.}
+{120}{}{Você leva um choque intenso do sistema de segurança e perde a concentração para arrombar a fechadura.}
+{121}{}{Você fracassa por completo ao tentar arrombar esta fechadura e destrói as suas gazuas.}
+{122}{}{Você não conseguiu arrombar esta fechadura.}
+{123}{}{Você vê uma porta resistente e enferrujada.}
+
+{124}{}{Você vê uma porta destrancada pintada de verde.}
+{125}{}{Você vê uma porta destrancada pintada de verde.}
+{126}{}{Você vê uma porta destrancada com um campo verde em movimento à frente.}
+{127}{}{Você vê uma porta destrancada com um sistema de segurança de alta tensão armado.}
+{128}{}{Você vê uma porta pintada de verde.}
+{129}{}{Você vê uma porta pintada de verde.}
+{130}{}{Você vê uma porta com um campo verde em movimento à frente.}
+{131}{}{Você vê uma porta com um sistema de segurança de alta tensão armado.}
+{132}{}{Você vê uma porta trancada pintada de verde.}
+{133}{}{Você vê uma porta trancada pintada de verde.}
+{134}{}{Você vê uma porta trancada com um campo verde em movimento à frente.}
+{135}{}{Você vê uma porta trancada com um sistema de segurança de alta tensão armado.}
+{136}{}{A fechadura desta porta verde parece precisar de uma chave de acesso especial.}
+{137}{}{A fechadura desta porta verde parece precisar de uma chave de acesso especial.}
+{138}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo verde cintilante diante da porta.}
+{139}{}{A fechadura desta porta parece precisar de uma chave de acesso verde especial. Além disso, você nota um sistema de segurança de alta tensão armado nela.}
+
+{140}{}{Você vê uma porta destrancada.}
+{141}{}{Você vê uma porta destrancada.}
+{142}{}{Você vê uma porta destrancada com um campo em movimento à frente.}
+{143}{}{Você vê uma porta destrancada com um sistema de segurança de alta tensão armado.}
+{144}{}{Você vê uma porta.}
+{145}{}{Você vê uma porta.}
+{146}{}{Você vê uma porta com um campo em movimento à frente.}
+{147}{}{Você vê uma porta com um sistema de segurança de alta tensão armado.}
+{148}{}{Você vê uma porta trancada.}
+{149}{}{Você vê uma porta trancada.}
+{150}{}{Você vê uma porta trancada com um campo em movimento à frente.}
+{151}{}{Você vê uma porta trancada com um sistema de segurança de alta tensão armado.}
+{152}{}{A fechadura desta porta parece precisar de uma chave de acesso especial.}
+{153}{}{A fechadura desta porta parece precisar de uma chave de acesso especial.}
+{154}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo cintilante diante da porta.}
+{155}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um sistema de segurança de alta tensão armado nela.}
+
+{156}{}{Você vê uma porta destrancada pintada de amarelo.}
+{157}{}{Você vê uma porta destrancada pintada de amarelo.}
+{158}{}{Você vê uma porta destrancada com um campo amarelo em movimento à frente.}
+{159}{}{Você vê uma porta destrancada com um sistema de segurança de alta tensão armado.}
+{160}{}{Você vê uma porta pintada de amarelo.}
+{161}{}{Você vê uma porta pintada de amarelo.}
+{162}{}{Você vê uma porta com um campo amarelo em movimento à frente.}
+{163}{}{Você vê uma porta com um sistema de segurança de alta tensão armado.}
+{164}{}{Você vê uma porta trancada pintada de amarelo.}
+{165}{}{Você vê uma porta trancada pintada de amarelo.}
+{166}{}{Você vê uma porta trancada com um campo amarelo em movimento à frente.}
+{167}{}{Você vê uma porta trancada com um sistema de segurança de alta tensão armado.}
+{168}{}{A fechadura desta porta amarela parece precisar de uma chave de acesso especial.}
+{169}{}{A fechadura desta porta amarela parece precisar de uma chave de acesso especial.}
+{170}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo amarelo cintilante diante da porta.}
+{171}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um sistema de segurança de alta tensão armado nela.}
+
+{172}{}{Você vê uma porta destrancada pintada de amarelo.}
+{173}{}{Você vê uma porta destrancada pintada de amarelo.}
+{174}{}{Você vê uma porta destrancada com um campo amarelo em movimento à frente.}
+{175}{}{Você vê uma porta destrancada com um sistema de segurança de alta tensão armado.}
+{176}{}{Você vê uma porta pintada de amarelo.}
+{177}{}{Você vê uma porta pintada de amarelo.}
+{178}{}{Você vê uma porta com um campo amarelo em movimento à frente.}
+{179}{}{Você vê uma porta com um sistema de segurança de alta tensão armado.}
+{180}{}{Você vê uma porta trancada pintada de amarelo.}
+{181}{}{Você vê uma porta trancada pintada de amarelo.}
+{182}{}{Você vê uma porta trancada com um campo amarelo em movimento à frente.}
+{183}{}{Você vê uma porta trancada com um sistema de segurança de alta tensão armado.}
+{184}{}{A fechadura desta porta amarela parece precisar de uma chave de acesso especial.}
+{185}{}{A fechadura desta porta amarela parece precisar de uma chave de acesso especial.}
+{186}{}{A fechadura desta porta parece precisar de uma chave de acesso especial. Além disso, você nota um campo amarelo cintilante diante da porta.}
+{187}{}{A fechadura desta porta parece precisar de uma chave de acesso amarela especial. Além disso, você nota um sistema de segurança de alta tensão armado nela.}
+
+{188}{}{Você vê uma porta pintada de verde.}
+{189}{}{Você vê uma porta com um campo verde em movimento à frente.}
+{190}{}{Você vê um sistema de segurança de alta tensão nesta porta verde.}
+{191}{}{Você vê um sistema de segurança de alta tensão nesta porta verde. Você se pergunta se existe uma chave de acesso para contorná-lo.}
+
+{192}{}{Você vê uma porta.}
+{193}{}{Você vê uma porta com um campo em movimento à frente.}
+{194}{}{Você vê um sistema de segurança de alta tensão nesta porta.}
+{195}{}{Você vê um sistema de segurança de alta tensão nesta porta. Você se pergunta se existe uma chave de acesso para contorná-lo.}
+
+{196}{}{Você vê uma porta pintada de amarelo.}
+{197}{}{Você vê uma porta com um campo amarelo em movimento à frente.}
+{198}{}{Você vê um sistema de segurança de alta tensão nesta porta amarela.}
+{199}{}{Você vê um sistema de segurança de alta tensão nesta porta amarela. Você se pergunta se existe uma chave de acesso para contorná-lo.}
+
+{200}{}{Você vê uma porta pintada de amarelo.}
+{201}{}{Você vê uma porta com um campo amarelo em movimento à frente.}
+{202}{}{Você vê um sistema de segurança de alta tensão nesta porta amarela.}
+{203}{}{Você vê um sistema de segurança de alta tensão nesta porta amarela. Você se pergunta se existe uma chave de acesso para contorná-lo.}
+
+{204}{}{Você nota que há uma armadilha nesta porta.}
+{205}{}{O elevador não funciona. Parece precisar de energia.}

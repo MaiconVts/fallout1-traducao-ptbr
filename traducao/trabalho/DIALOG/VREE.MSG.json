@@ -1,0 +1,1048 @@
+{
+ "arquivo": "DIALOG/VREE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Vree.",
+   "pt": "Você vê Vree."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "Vree00",
+   "en": "I'm sorry, you're disrupting my meditation.  Please leave.",
+   "pt": "Desculpe, você está atrapalhando a minha meditação. Por favor, retire-se."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm sorry.  I'll come back another time.",
+   "pt": "Desculpe. Volto outra hora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'll be back.",
+   "pt": "Eu volto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "How could I know your schedule?",
+   "pt": "Como eu poderia saber a sua agenda?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uhhh?.",
+   "pt": "Hã?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "Vree01",
+   "en": "Don't raise your voice to me.  Do I have to have one of\r\n the Brothers teach you some manners.",
+   "pt": "Não levante a voz para mim. Preciso pedir a um dos Irmãos que lhe ensine boas maneiras?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpe."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yeah, ok.  Whatever.",
+   "pt": "É, tá bom. Tanto faz."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Oh, I'm scared.",
+   "pt": "Ah, que medo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "Vree02",
+   "en": "Greetings. It's a fine day for learning. Can I help you?",
+   "pt": "Saudações. É um ótimo dia para aprender. Posso ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I know you're the Master Scribe, but what does that mean?",
+   "pt": "Sei que você é a Mestre Escriba, mas o que isso significa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I need some technical information.",
+   "pt": "Preciso de algumas informações técnicas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Uhh . . .",
+   "pt": "Hã..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "Vree03",
+   "en": "I record the knowledge of our ancestors for future generations.",
+   "pt": "Eu registro o conhecimento dos nossos ancestrais para as gerações futuras."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Interesting.  That means you know stuff.",
+   "pt": "Interessante. Então você sabe das coisas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Vree03a",
+   "en": "Yes. I guess you could say I know, 'stuff.'",
+   "pt": "Sim. Acho que dá para dizer que eu sei 'coisas'."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "Vree17",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "Vree17a",
+   "en": "Go ahead.",
+   "pt": "Pode falar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I need a water-chip repaired. Can you help me?",
+   "pt": "Preciso consertar um chip de água. Você pode me ajudar?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'd like to know more about the weapons we make here.",
+   "pt": "Gostaria de saber mais sobre as armas que fabricamos aqui."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I heard something about holo-discs, how can I read them?",
+   "pt": "Ouvi falar de uns holodiscos. Como posso lê-los?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How can I prevent radiation poisoning?",
+   "pt": "Como posso evitar o envenenamento por radiação?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What's causing all the mutations?",
+   "pt": "O que está causando todas as mutações?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "Vree18",
+   "en": "Speak to the knights.  Ask them to show you one of\r\n the latest laser pistols I designed.",
+   "pt": "Fale com os Cavaleiros. Peça que lhe mostrem uma das pistolas laser mais recentes que projetei."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I've got another question . . .",
+   "pt": "Tenho outra pergunta..."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "Vree19",
+   "en": "You are not yet capable of properly using the sacred knowledge.",
+   "pt": "Você ainda não é capaz de usar corretamente o conhecimento sagrado."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "Vree21",
+   "en": "Use your Pip-Boy 2000 to read the discs. Insert the disc into the\r\n reader. If you have the proper computer skills, you should be able\r\n to scan the data.",
+   "pt": "Use o seu Pip-Boy 2000 para ler os discos. Insira o disco no leitor. Se tiver as habilidades de informática adequadas, deve conseguir examinar os dados."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Where can I learn the computer skills?",
+   "pt": "Onde posso aprender essas habilidades de informática?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Can I ask another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Vree22",
+   "en": "The Brotherhood has some automated courses that you can take.\r\n Here, I'll show you.",
+   "pt": "A Irmandade tem alguns cursos automatizados que você pode fazer. Venha, vou lhe mostrar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "Vree23",
+   "en": "Use this terminal to learn the basics of computer operations.",
+   "pt": "Use este terminal para aprender o básico de operação de computadores."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "Vree24",
+   "en": "You're not very bright, are you?  You're wearing a holo disc\r\n reader on your arm.",
+   "pt": "Você não é lá muito brilhante, não é? Está usando um leitor de holodisco no braço."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "Vree25",
+   "en": "You would need some anti-radiation chems. I have some. Take\r\n these immediately if you think you are near radiation.",
+   "pt": "Você precisaria de alguns Narcos antirradiação. Eu tenho alguns. Tome estes imediatamente se achar que está perto de radiação."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "Vree26",
+   "en": "Don't drink the glowing water.",
+   "pt": "Não beba a água que brilha."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "Vree27",
+   "en": "Between the nuclear and biogenetic weapons used in the War, it's\r\n surprising we don't have more mutations. However, if we can hold\r\n out, everything will be ok.",
+   "pt": "Entre as armas nucleares e biogenéticas usadas na Grande Guerra, é surpreendente que não tenhamos mais mutações. No entanto, se conseguirmos resistir, tudo vai ficar bem."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que você diz isso?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You're right. We'll be fine.",
+   "pt": "Você tem razão. Vamos ficar bem."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I've got another question . . .",
+   "pt": "Tenho outra pergunta..."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Vree28",
+   "en": "All the mutants I've studied have been sterile - they can't breed with\r\n another creature.  If we could clean up the mutation sources, we\r\n should be able to simply outlive the mutants.",
+   "pt": "Todos os mutantes que estudei são estéreis: não conseguem se reproduzir com outra criatura. Se conseguirmos eliminar as fontes de mutação, poderemos simplesmente sobreviver aos mutantes."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Sounds like a plan.",
+   "pt": "Parece um bom plano."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Interesting theory. Any proof?",
+   "pt": "Teoria interessante. Alguma prova?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I've got another question . . .",
+   "pt": "Tenho outra pergunta..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "Vree29",
+   "en": "Here, take this holo-disc, it's got copies of my autopsies on mutant\r\n corpses.  It clearly shows that no mutant could possibly reproduce successfully.",
+   "pt": "Tome, leve este holodisco. Ele tem cópias das minhas autópsias de cadáveres de mutantes. Mostra claramente que nenhum mutante poderia se reproduzir com sucesso."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Can I ask something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "Vree30",
+   "en": "I don't think I should tell you anything.  Perhaps later, if you\r\n prove yourself to the Brotherhood's cause. ",
+   "pt": "Acho que não devo lhe dizer nada. Talvez mais tarde, se você provar o seu valor para a causa da Irmandade."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "Vree31",
+   "en": "I'm quite certain you're in the wrong place. Please leave, I'm rather\r\n busy.",
+   "pt": "Tenho quase certeza de que você está no lugar errado. Por favor, retire-se, estou bastante ocupada."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "Vree32",
+   "en": "You will destroy the knowledge that can save the world!",
+   "pt": "Você vai destruir o conhecimento que pode salvar o mundo!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yeah, starting with you.",
+   "pt": "É, começando por você."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No. I'm stopping those who could bring about another nuclear war.",
+   "pt": "Não. Estou detendo aqueles que poderiam provocar outra guerra nuclear."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "Vree33",
+   "en": "Never! The Brotherhood will see that it never happens again!",
+   "pt": "Jamais! A Irmandade vai garantir que isso nunca mais aconteça!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That's what they all say . . . except you. You'll be dead.",
+   "pt": "É o que todos dizem... menos você. Você vai estar morta."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Vree34",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I've got some important news to tell you about Kedrick. He's a traitor.",
+   "pt": "Tenho notícias importantes para lhe contar sobre Kedrick. Ele é um traidor."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "What you would do if there was corruption within the Brotherhood.",
+   "pt": "O que você faria se houvesse corrupção dentro da Irmandade."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Nuhh. Nuh-uh-nuh!",
+   "pt": "Nããão. Nã-nã-nã!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "Vree35",
+   "en": "Very good. I really can tell the lessons have helped.",
+   "pt": "Muito bem. Dá para ver mesmo que as lições ajudaram."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "Vree36",
+   "en": "Kedrick? He's been a loyal member of the Brotherhood forever. I\r\n doubt you would even know what that means.",
+   "pt": "Kedrick? Ele é um membro leal da Irmandade desde sempre. Duvido que você sequer saiba o que isso significa."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yeah, I do. Kedrick is a traitor and planning to overthrow your\r\n leaders.",
+   "pt": "Sei, sim. Kedrick é um traidor e está planejando derrubar os seus líderes."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Maybe so.",
+   "pt": "Talvez."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Vree37",
+   "en": "You're certain of this? Perhaps we should go talk to the High Elder.",
+   "pt": "Você tem certeza disso? Talvez devêssemos ir falar com o Alto Ancião."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "Vree38",
+   "en": "Do not bother me with innuendo. Bring proof to the High Elder, or\r\n say nothing of this.",
+   "pt": "Não me incomode com insinuações. Leve provas ao Alto Ancião ou não diga nada sobre isso."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "Vree39",
+   "en": "Do what must be done. Stamp out the heresy and remove those\r\n responsible for the stain.",
+   "pt": "Faça o que precisa ser feito. Acabe com a heresia e afaste os responsáveis pela mancha."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Even if it was a trusted member of the Brotherhood.",
+   "pt": "Mesmo que seja um membro de confiança da Irmandade."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "And who would do the removal?",
+   "pt": "E quem faria essa remoção?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Vree40",
+   "en": "Even so.  But proof would have to be offered.",
+   "pt": "Mesmo assim. Mas seria preciso apresentar provas."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Kedrick is a traitor. He is planning on killing the Elders.",
+   "pt": "Kedrick é um traidor. Ele está planejando matar os Anciões."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'll get the proof.",
+   "pt": "Vou conseguir as provas."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "Vree41",
+   "en": "Then we must go to the High Elder. Bring your proof and we'll go\r\n talk to him.",
+   "pt": "Então devemos ir ao Alto Ancião. Traga as suas provas e iremos conversar com ele."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "Vree42",
+   "en": "The High Elder and Rhombus, of course.",
+   "pt": "O Alto Ancião e Rhombus, é claro."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "Vree43",
+   "en": "Did you hear about the missing Initiate? This is terrible!",
+   "pt": "Você ficou sabendo do Iniciante desaparecido? É terrível!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I agree.",
+   "pt": "Concordo."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Nuh-huh.",
+   "pt": "Nã-não."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "Vree44",
+   "en": "If you can help him, I would be most grateful.",
+   "pt": "Se você puder ajudá-lo, ficarei muito agradecida."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Vree45",
+   "en": "Good deeds should be rewarded. For helping the Initiate, please take\r\n these.",
+   "pt": "Boas ações devem ser recompensadas. Por ter ajudado o Iniciante, por favor, aceite isto."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Vree46",
+   "en": "Oh, it's you. What do you want?",
+   "pt": "Ah, é você. O que você quer?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I came to apologize.",
+   "pt": "Vim pedir desculpas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sorry, wrong room.",
+   "pt": "Desculpe, quarto errado."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "Vree47",
+   "en": "Thank you for your apology. ",
+   "pt": "Agradeço pelo seu pedido de desculpas."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "Vree47a",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "Vree48",
+   "en": "That sounds like a manufacturing problem. We handle theory and design\r\n only. Have one of the knights help you out.",
+   "pt": "Isso parece um problema de fabricação. Nós cuidamos apenas de teoria e projeto. Peça a um dos Cavaleiros que ajude você."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Thanks anyway.",
+   "pt": "Valeu mesmo assim."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Can I ask something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "Vree201",
+   "en": "I don't know anything about that. But it sounds like something I\r\n should research.",
+   "pt": "Não sei nada sobre isso. Mas parece algo que eu deveria pesquisar."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "Vree202",
+   "en": "Sorry, not one of my specialties. Maybe one of the other Brothers\r\n would know.",
+   "pt": "Sinto muito, não é uma das minhas especialidades. Talvez um dos outros Irmãos saiba."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "Vree203",
+   "en": "Guards! Guards!",
+   "pt": "Guardas! Guardas!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Vree204",
+   "en": "You've destroyed my room!",
+   "pt": "Você destruiu o meu quarto!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Vree205",
+   "en": "What do you think you're doing with my things?",
+   "pt": "O que você pensa que está fazendo com as minhas coisas?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "Vree300)",
+   "en": "Who? Wait, that name sounds a familiar. Perhaps he is a leader\r\n of some of the mutants.",
+   "pt": "Quem? Espere, esse nome me soa familiar. Talvez seja um líder de alguns dos mutantes."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "Vree301",
+   "en": "I assume you're referring to the last nuclear war. The Brotherhood is doing\r\n everything it can to restore that which was lost.",
+   "pt": "Presumo que você esteja se referindo à última guerra nuclear. A Irmandade está fazendo tudo o que pode para restaurar o que foi perdido."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "Vree302",
+   "en": "They are high-density, laser-readable, manufactured-crystal storage devices.\r\n  Each one holds over 4,000 gigabytes of information.",
+   "pt": "São dispositivos de armazenamento de cristal fabricado, de alta densidade, legíveis por laser. Cada um guarda mais de 4.000 gigabytes de informação."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "Vree303",
+   "en": "The only salvation this tortured planet and its people have.\r\n Without us, humanity is sure to perish.",
+   "pt": "A única salvação que este planeta torturado e o seu povo têm. Sem nós, a humanidade certamente perecerá."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "Vree304",
+   "en": "I don't know. Ask Manufacturing about it.",
+   "pt": "Não sei. Pergunte à Fabricação sobre isso."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "Vree305",
+   "en": "He makes sure the Brotherhood stays on the path of righteousness.",
+   "pt": "Ele garante que a Irmandade continue no caminho da retidão."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "Vree306",
+   "en": "He enforces the High Elder's wishes. With force, if necessary.",
+   "pt": "Ele faz cumprir os desejos do Alto Ancião. Com força, se necessário."
+  },
+  {
+   "i": 101,
+   "n": 300,
+   "som": "",
+   "en": "Interesting.",
+   "pt": "Interessante."
+  },
+  {
+   "i": 102,
+   "n": 301,
+   "som": "",
+   "en": "Okay, that should do it.",
+   "pt": "Certo, isso deve resolver."
+  },
+  {
+   "i": 103,
+   "n": 302,
+   "som": "",
+   "en": "This should correct that.",
+   "pt": "Isto deve corrigir o problema."
+  },
+  {
+   "i": 104,
+   "n": 303,
+   "som": "",
+   "en": "Good.",
+   "pt": "Bom."
+  },
+  {
+   "i": 105,
+   "n": 304,
+   "som": "",
+   "en": "I knew that was going to work.",
+   "pt": "Eu sabia que isso ia funcionar."
+  },
+  {
+   "i": 106,
+   "n": 305,
+   "som": "",
+   "en": "What was the formula again.",
+   "pt": "Qual era mesmo a fórmula?"
+  },
+  {
+   "i": 107,
+   "n": 306,
+   "som": "",
+   "en": "The algorithm is wrong, that can't be. Something must be wrong with\r\n the computer.",
+   "pt": "O algoritmo está errado, isso não pode ser. Deve haver algo de errado com o computador."
+  },
+  {
+   "i": 108,
+   "n": 307,
+   "som": "",
+   "en": "Here we are.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 109,
+   "n": 308,
+   "som": "",
+   "en": "Okay, so if we do this... yes, I think it will work.",
+   "pt": "Certo, então, se fizermos isso... sim, acho que vai funcionar."
+  },
+  {
+   "i": 110,
+   "n": 400,
+   "som": "",
+   "en": "You can use this terminal to increase your Computer Skills.",
+   "pt": "Você pode usar este terminal para aumentar as suas habilidades de informática."
+  },
+  {
+   "i": 111,
+   "n": 401,
+   "som": "",
+   "en": "The lesson finishes six hours later. You feel exhausted.",
+   "pt": "A lição termina seis horas depois. A exaustão toma conta de você."
+  },
+  {
+   "i": 112,
+   "n": 980,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 113,
+   "n": 1000,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 114,
+   "n": 1001,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 115,
+   "n": 1002,
+   "som": "",
+   "en": "Discs",
+   "pt": "Discos"
+  },
+  {
+   "i": 116,
+   "n": 1003,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 117,
+   "n": 1004,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 118,
+   "n": 1005,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 119,
+   "n": 1006,
+   "som": "",
+   "en": "Rhombus",
+   "pt": "Rhombus"
+  },
+  {
+   "i": 120,
+   "n": 1007,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 121,
+   "n": 1008,
+   "som": "",
+   "en": "Strange Army",
+   "pt": "Exército Estranho"
+  },
+  {
+   "i": 122,
+   "n": 1009,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 123,
+   "n": 1010,
+   "som": "",
+   "en": "Missing Caravans",
+   "pt": "Caravanas Desaparecidas"
+  },
+  {
+   "i": 124,
+   "n": 1011,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 125,
+   "n": 1012,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 126,
+   "n": 1013,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 127,
+   "n": 1014,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 128,
+   "n": 1015,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 129,
+   "n": 1016,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 130,
+   "n": 1017,
+   "som": "",
+   "en": "Holo",
+   "pt": "Holo"
+  },
+  {
+   "i": 131,
+   "n": 1100,
+   "som": "Vree300",
+   "en": "Who? Wait, that name sounds a familiar. Perhaps he is a leader\r\n of some of the mutants.",
+   "pt": "Quem? Espere, esse nome me soa familiar. Talvez seja um líder de alguns dos mutantes."
+  },
+  {
+   "i": 132,
+   "n": 1101,
+   "som": "Vree301",
+   "en": "I assume you're refering to the last nuclear war. The Brotherhood is doing\r\n everything it can to restore that which was lost.",
+   "pt": "Presumo que você esteja se referindo à última guerra nuclear. A Irmandade está fazendo tudo o que pode para restaurar o que foi perdido."
+  },
+  {
+   "i": 133,
+   "n": 1102,
+   "som": "Vree302",
+   "en": "They are high-density, laser-readable, manufactured-crystal storage devices.\r\n  Each one holds over 4,000 gigabytes of information.",
+   "pt": "São dispositivos de armazenamento de cristal fabricado, de alta densidade, legíveis por laser. Cada um guarda mais de 4.000 gigabytes de informação."
+  },
+  {
+   "i": 134,
+   "n": 1103,
+   "som": "Vree303",
+   "en": "The only salvation this tortured planet and its people have.\r\n Without us, humanity is sure to perish.",
+   "pt": "A única salvação que este planeta torturado e o seu povo têm. Sem nós, a humanidade certamente perecerá."
+  },
+  {
+   "i": 135,
+   "n": 1104,
+   "som": "Vree304",
+   "en": "I don't know. Ask Manufacturing about it.",
+   "pt": "Não sei. Pergunte à Fabricação sobre isso."
+  },
+  {
+   "i": 136,
+   "n": 1105,
+   "som": "Vree305",
+   "en": "He makes sure the Brotherhood stays on the path of righteousness.",
+   "pt": "Ele garante que a Irmandade continue no caminho da retidão."
+  },
+  {
+   "i": 137,
+   "n": 1106,
+   "som": "Vree306",
+   "en": "He enforces the High Elder's wishes. With force, if necessary.",
+   "pt": "Ele faz cumprir os desejos do Alto Ancião. Com força, se necessário."
+  },
+  {
+   "i": 138,
+   "n": 1107,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 139,
+   "n": 1108,
+   "som": "Vree201",
+   "en": "I don't know anything about that. But it sounds like something I\r\n should research.",
+   "pt": "Não sei nada sobre isso. Mas parece algo que eu deveria pesquisar."
+  },
+  {
+   "i": 140,
+   "n": 1109,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 141,
+   "n": 1110,
+   "som": "Vree201",
+   "en": "I don't know anything about that. But it sounds like something I\r\n should research.",
+   "pt": "Não sei nada sobre isso. Mas parece algo que eu deveria pesquisar."
+  },
+  {
+   "i": 142,
+   "n": 1111,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 143,
+   "n": 1112,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 144,
+   "n": 1113,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 145,
+   "n": 1114,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 146,
+   "n": 1115,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 147,
+   "n": 1116,
+   "som": "Vree200",
+   "en": "Please talk to one of the other scribes. I'm trying to finish up\r\n reports for the other Elders.",
+   "pt": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "i": 148,
+   "n": 1117,
+   "som": "Vree302",
+   "en": "They are high-density, laser-readable, manufactured-crystal storage devices.\r\n  Each one holds over 4,000 gigabytes of information.",
+   "pt": "São dispositivos de armazenamento de cristal fabricado, de alta densidade, legíveis por laser. Cada um guarda mais de 4.000 gigabytes de informação."
+  }
+ ]
+}

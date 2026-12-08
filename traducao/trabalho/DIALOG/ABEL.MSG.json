@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/ABEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Abel.",
+   "pt": "Você vê Abel."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a large mutant.",
+   "pt": "Você vê um grande mutante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are not supposed to be here.",
+   "pt": "Você não deveria estar aqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Of course not. I'm here to kill you!",
+   "pt": "Claro que não. Vim aqui para matar você!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que você diz isso?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Oh, yeah? Your momma!",
+   "pt": "Ah, é? E a sua mãe!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Pik!",
+   "pt": "Pik!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm gonna kick yer ass if you say that again!",
+   "pt": "Eu chutar sua bunda se você dizer isso de novo!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Pik! Pik!",
+   "pt": "Pik! Pik!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, you gonna get it now!",
+   "pt": "Ah, agora você vai levar!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You human. Me mutant. Mutant kill human.",
+   "pt": "Você humano. Eu mutante. Mutante matar humano."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "How can you do that? What about the force field?",
+   "pt": "Como você pode fazer isso? E o campo de força?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Abel take care of that. Then Abel kick yer ass!",
+   "pt": "Abel cuidar disso. Depois Abel chutar sua bunda!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Children are not allowed here. This mutant place. Go away.",
+   "pt": "Prole não permitida aqui. Este lugar de mutante. Vá embora."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I have to get through this force field. Please lower it.",
+   "pt": "Preciso atravessar este campo de força. Por favor, desligue-o."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You again. Abel kick yer ass!",
+   "pt": "Você de novo. Abel chutar sua bunda!"
+  },
+  {
+   "i": 19,
+   "n": 970,
+   "som": "",
+   "en": "Me Abel.",
+   "pt": "Eu Abel."
+  },
+  {
+   "i": 20,
+   "n": 980,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 21,
+   "n": 981,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que você diz isso?"
+  }
+ ]
+}

@@ -1,0 +1,1349 @@
+{
+ "arquivo": "DIALOG/HAROLD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Harold.",
+   "pt": "Você vê Harold."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "HROLD0",
+   "en": "\r\nSpare change, old friend, old pal?  Can you help a poor mutant down on his luck? [Cough]",
+   "pt": "Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yeah, here's $25. Good luck to you.",
+   "pt": "Claro, aqui estão $25. Boa sorte."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "How about $5.",
+   "pt": "Que tal $5?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, don't have any money on me.",
+   "pt": "Desculpe, estou sem dinheiro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Keep away from me!",
+   "pt": "Fique longe de mim!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Uhhh?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "HROLD1",
+   "en": "\r\nGeez. You're worse off than I am, friend. Luck to you.",
+   "pt": "Nossa. Você está pior do que eu. Boa sorte."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "HROLD2",
+   "en": "\r\nOh, kind of ya, friend. Very kind. You know, if I could clear the gunk out of there, you, just might find a tear in Old Harold's eye.",
+   "pt": "Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Why is that?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You're welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "HROLD3",
+   "en": "\r\n[Cough] Rest of the Hubbers' been picking on me like a bad booger since I came back to town.  I can't leave, though.  When the deals are done [wheez] it's still my home.",
+   "pt": "[Tosse] O resto do pessoal do Hub, os Hubbers, vive pegando no meu pé como meleca grudada desde que voltei para a cidade. Mas não posso ir embora. Quando os negócios acabam [chiado], ainda é o meu lar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What happened to you?",
+   "pt": "O que aconteceu com você?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Who are the Hubbers?",
+   "pt": "Quem são os Hubbers?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hope things get better. See you around.",
+   "pt": "Espero que as coisas melhorem. Até mais."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "HROLD4",
+   "en": "\r\nWell, after the Great War, my Vault was one of the first to open. [Takes a deep breath] Whew.  Long time.",
+   "pt": "Bem, depois da Grande Guerra, o meu Refúgio foi um dos primeiros a abrir. [Respira fundo] Ufa. Faz tempo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Tell me more about those days.",
+   "pt": "Conte mais sobre aqueles dias."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No, no. I meant what happened to change you?",
+   "pt": "Não, não. Eu quis dizer: o que aconteceu para mudar você?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "HROLD5",
+   "en": "\r\nAll started with the sirens.  I was young, but ohh, I do remember that.  Lotta terrible years followed.  And I remember walking outta the Vault late one morning.",
+   "pt": "Tudo começou com as sirenes. Eu era jovem, mas ah, disso eu me lembro. Vieram muitos anos terríveis. E me lembro de sair do Refúgio numa manhã, já tarde."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What did you do then?",
+   "pt": "O que você fez depois?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Where was your Vault located?",
+   "pt": "Onde ficava o seu Refúgio?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Do you realize how old that makes you?",
+   "pt": "Você tem ideia da idade que isso lhe dá?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "HROLD6",
+   "en": "\r\nYou know, [cough] I'm not real sure anymore.  West, I think.  Uh wait - east?  Ooh I don't know.  [Hacking cough]",
+   "pt": "Sabe, [tosse] não tenho mais muita certeza. Oeste, acho. Ah, espera, leste? Ih, não sei. [Tosse seca]"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What did you do then?",
+   "pt": "O que você fez depois?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "HROLD7",
+   "en": "\r\nWell, I was a trader.  Did pretty good making a circuit between survivors.  Lost a lotta good people, though. [Coughs]",
+   "pt": "Bom, eu era comerciante. Ia bem fazendo o circuito entre os sobreviventes. Mas perdi muita gente boa. [Tosse]"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "How?",
+   "pt": "Como?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "HROLD8",
+   "en": "\r\nGangers got'em.  Scavengers attacking the caravans.  And mutants, son of a dog, if they weren't springing up like rabbits with a mission. [cough] Had to have an army of guards with, just to do a deal.",
+   "pt": "As gangues pegaram. Saqueadores atacando as caravanas. E os mutantes, filho da mãe, brotavam feito coelhos em missão. [Tosse] Era preciso um exército de guardas só para fechar um negócio."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Didn't the guards help?",
+   "pt": "Os guardas não ajudavam?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Where were the mutants coming from?",
+   "pt": "De onde vinham os mutantes?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "HROLD9",
+   "en": "\r\nCourse they helped, ya bonehead!  Just too damn many to handle!",
+   "pt": "Claro que ajudavam, cabeça-oca! Eram demais, droga!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "How did you survive the mutant attacks?",
+   "pt": "Como você sobreviveu aos ataques dos mutantes?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "HROLD9A",
+   "en": "\r\nDidn't.  Got killed. [Laughing cough] Love that joke.",
+   "pt": "Não sobrevivi. Fui morto. [Tosse com riso] Adoro essa piada."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Uh, yeah.",
+   "pt": "Hã, é."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "HROLD10",
+   "en": "\r\nEverywhere!  Hell, seemed like you couldn't fart without hitting one.  But mostly in the northwest.",
+   "pt": "Em toda parte! Puxa, parecia que não dava para soltar um pum sem acertar um. Mas principalmente no noroeste."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Did you explore that area?",
+   "pt": "Você explorou essa área?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Why didn't you just avoid the area?",
+   "pt": "Por que não simplesmente evitou a área?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You farted northwest?",
+   "pt": "Você soltou um pum a noroeste?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "hrold10a",
+   "en": "[Laughs] Pretty good...Noo...",
+   "pt": "[Ri] Boa... Nãoo..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "HROLD11",
+   "en": "\r\nWe mounted an expedition.  God, Richard.  Richard Grey.  Led a small group of us up there.",
+   "pt": "Montamos uma expedição. Meu Deus, o Richard. Richard Grey. Ele liderou um pequeno grupo de nós até lá."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Richard Grey?",
+   "pt": "Richard Grey?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Where exactly did you go?",
+   "pt": "Aonde exatamente vocês foram?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "HROLD12",
+   "en": "\r\nNeeded to see what was there.  Maybe stop whatever was churnin them boogers out.  We thought we were prepared.  Were we wrong.",
+   "pt": "Precisávamos ver o que havia lá. Quem sabe parar o que estivesse despejando aquelas melecas. Achávamos que estávamos preparados. Que nada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What did you do?",
+   "pt": "O que vocês fizeram?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "HROLD13",
+   "en": "\r\nI can't remember the route or anything.  But I am damn sure it was northwest, though...I think.",
+   "pt": "Não me lembro do caminho nem de nada. Mas tenho certeza de que era noroeste... acho."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Is there a shorter version of this story?",
+   "pt": "Tem uma versão mais curta dessa história?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What about your leader?",
+   "pt": "E o seu líder?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "HROLD14",
+   "en": "\r\nRichard Grey was a doctor.  Little older than me, and friend was he smart.  He found the source.",
+   "pt": "Richard Grey era médico. Um pouco mais velho que eu, e como era inteligente. Ele achou a origem."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "And what was that?",
+   "pt": "E qual era?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "HROLD15",
+   "en": "\r\nI like telling it my way.  Short version will cost you 25 extra, friend.  Which will it be?",
+   "pt": "Gosto de contar do meu jeito. A versão curta custa 25 a mais. Qual vai ser?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Ok, long it is.",
+   "pt": "Tá, vai a longa."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Short.",
+   "pt": "A curta."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Short, but I don't have the cash.",
+   "pt": "A curta, mas não tenho o dinheiro."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "How about neither, you old fart?",
+   "pt": "Que tal nenhuma das duas, seu velho peidão?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "HROLD16",
+   "en": "\r\nWell, you seem like an okay sort.  I'll speed it up a bit.",
+   "pt": "Bem, você parece gente boa. Vou acelerar um pouco."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "hrold16a",
+   "en": "Lying to a poor old mutant.  What's the world coming to? [cough]",
+   "pt": "Mentir para um pobre mutante velho. Aonde o mundo vai parar? [Tosse]"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "hrold17",
+   "en": "Little light on funds, huh?",
+   "pt": "Meio curto de grana, é?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "hrold17a",
+   "en": "My way or walk away.  Your choice, friend.",
+   "pt": "Do meu jeito ou vá embora. Você escolhe."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Walking.",
+   "pt": "Vou embora."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "OK. Long it is.",
+   "pt": "Certo. Vai a longa."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "HROLD18",
+   "en": "\r\nSome sort of old military base.  We lost a lotta folks getting in there.",
+   "pt": "Uma espécie de velha base militar. Perdemos um monte de gente para entrar lá."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "How did you know this base was the cause?",
+   "pt": "Como vocês souberam que a base era a causa?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "What were you running up against?",
+   "pt": "O que vocês enfrentaram?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "HROLD19",
+   "en": "\r\nRobots and such.  Lot of'em.  Damn surprised they was still running after all this time, what with the war and all.  Whooa boy they tore us a good one.",
+   "pt": "Robôs e tal. Um monte deles. Fiquei muito surpreso de ainda funcionarem depois de todo esse tempo, com a guerra e tudo. Nossa, como nos arrebentaram."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What did you do once you got past the robots?",
+   "pt": "O que vocês fizeram depois de passar pelos robôs?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "HROLD20",
+   "en": "\r\nBecause it was like someone went bargain shopping at mutantland!  Geez!  Cheaper by the dozens!  Can't figure any other reason except that being the factory.",
+   "pt": "Porque parecia que alguém tinha ido fazer compras em promoção na terra dos mutantes! Caramba! Mais barato por dúzia! Não consigo pensar em outra razão além de ser a fábrica."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Did you examine the base closely?",
+   "pt": "Vocês examinaram bem a base?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "HROLD21",
+   "en": "\r\nWe got pretty far inside.  Wasn't a lot of us left by then.  Grey, me and couple of others.",
+   "pt": "Chegamos bem longe lá dentro. Já não restavam muitos de nós. Grey, eu e mais uns poucos."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "And then?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "HROLD22",
+   "en": "\r\nOne of them robots got Francine.  Mark was wounded, sent him back to the surface.  Then it was just me and Grey.",
+   "pt": "Um dos robôs pegou a Francine. Mark estava ferido, mandamos ele de volta à superfície. Aí ficamos só eu e o Grey."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "What ever happened to Mark?",
+   "pt": "O que aconteceu com o Mark?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "What happened then?",
+   "pt": "E depois, o que aconteceu?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "HROLD23",
+   "en": "\r\nTo this day, I don't know.  He never made it back here, and...well I...couldn't face the wasteland again, so I...I never looked.",
+   "pt": "Até hoje não sei. Ele nunca voltou para cá, e... bem, eu... não consegui encarar os Ermos de novo, então eu... nunca fui procurar."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What about you and Grey?",
+   "pt": "E você e o Grey?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "HROLD24",
+   "en": "\r\nWe made it to some sort of central core, like a plant of some sort.  That's when it happened.",
+   "pt": "Chegamos a uma espécie de núcleo central, como uma usina. Foi aí que aconteceu."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "HROLD25",
+   "en": "\r\nA robot crane crashed into us.  Last I saw of Grey, he was flying through the air in-into some sort of acid bath.  I was in bad shape and...well I passed out.",
+   "pt": "Um guindaste robô se chocou contra nós. A última coisa que vi do Grey foi ele voando pelo ar até cair numa espécie de banho de ácido. Eu estava mal e... bem, desmaiei."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "How did you survive?",
+   "pt": "Como você sobreviveu?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "And you never saw Grey again?",
+   "pt": "E nunca mais viu o Grey?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "hrold25a",
+   "en": "Didn't.  Got killed...[Laughs then coughs] God, I love that joke.",
+   "pt": "Não sobrevivi. Fui morto... [Ri e tosse] Meu Deus, como eu adoro essa piada."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Yeah, I can tell.",
+   "pt": "É, dá para notar."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "HROLD26",
+   "en": "\r\nWell, I have no idea.  Woke up in the wasteland, barely hanging on.  Got lucky and some traders I knew found me days later.  Good thing, since I was already changing.  They brought me here, and here I've been since.",
+   "pt": "Bom, não faço ideia. Acordei nos Ermos, por um fio. Tive sorte, e uns comerciantes que eu conhecia me acharam dias depois. Ainda bem, porque eu já estava mudando. Me trouxeram para cá, e aqui estou desde então."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "How did you mutate?",
+   "pt": "Como você sofreu a mutação?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Quite a great story.  Thanks.",
+   "pt": "Uma história e tanto. Valeu."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "hrold26a",
+   "en": "Well...Thanks for letting me tell it.",
+   "pt": "Bem... Obrigado por me deixar contar."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "So that was the short version?",
+   "pt": "Então essa foi a versão curta?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "hrold26a",
+   "en": "Well . . . thanks for letting me tell it.",
+   "pt": "Bem... obrigado por me deixar contar."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "hrold26b",
+   "en": "For me it was.",
+   "pt": "Para mim foi."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "HROLD27",
+   "en": "\r\nNo, you idiot!  I just said I never saw him again, didn't I?",
+   "pt": "Não, cabeça-oca! Acabei de dizer que nunca mais o vi, não foi?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "How did you survive?",
+   "pt": "Como você sobreviveu?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "HROLD28",
+   "en": "\r\nAll's I know, is it was something inside that base.",
+   "pt": "Só sei que era alguma coisa dentro daquela base."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Do you think it could have been radiation?",
+   "pt": "Acha que pode ter sido radiação?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Sorry, tough break. Thanks for the story.",
+   "pt": "Sinto muito, que azar. Valeu pela história."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "HROLD29",
+   "en": "\r\nHow the hell should I know?  Grey would've known if anybody could. [sigh] Anyway, that's how the deal went down.",
+   "pt": "E eu lá sei? O Grey saberia, se alguém soubesse. [Suspiro] Enfim, foi assim que o negócio rolou."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Thanks for the story.",
+   "pt": "Valeu pela história."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "HROLD30",
+   "en": "\r\nYeah, about a century or two in dog years.",
+   "pt": "É, uns cem ou duzentos anos em anos de cachorro."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "HROLD31",
+   "en": "\r\nNevermind, that was from my time.  I'm cranky, old and I've been that way ever since I changed.",
+   "pt": "Esquece, isso era do meu tempo. Sou rabugento e velho, e estou assim desde que mudei."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "What did you do before this happened to you?",
+   "pt": "O que você fazia antes de isso acontecer?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "HROLD32",
+   "en": "\r\nWell, I got mutated.  Sure wasn't born this ugly.  Happened when we tried to find out where all the mutants were coming from.",
+   "pt": "Bem, eu sofri mutação. Com certeza não nasci tão feio. Aconteceu quando tentamos descobrir de onde vinham todos os mutantes."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "What happened?",
+   "pt": "O que aconteceu?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "HROLD33",
+   "en": "\r\nIt's in the past.  Probably should stay that way.",
+   "pt": "Isso é passado. Melhor que continue assim."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Please tell me what happened, it may help me now.",
+   "pt": "Por favor, conte o que aconteceu, pode me ajudar agora."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Have it your way.",
+   "pt": "Como quiser."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "HROLD34",
+   "en": "\r\nWell, if you put it that way.  I guess it couldn't hurt.",
+   "pt": "Bem, se você coloca assim. Acho que não faz mal."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "HROLD35",
+   "en": "\r\nNo, no.  It's too painful, even now.  Thanks for the help, friend.  Good luck to you.",
+   "pt": "Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "HROLD36",
+   "en": "\r\nYou're in the Hub, right?  People who live in the Hub?  Hubbers.  Get it? [cough] Sheesh!  Thanks for the help and good luck...think you're gonna need it.",
+   "pt": "Você está no Hub, certo? Gente que mora no Hub? Hubbers. Entendeu? [Tosse] Puxa! Obrigado pela ajuda e boa sorte... acho que vai precisar."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "HROLD37",
+   "en": "\r\nYou're as bad as the rest of them. [Wheezing cough]",
+   "pt": "Você é tão ruim quanto o resto deles. [Tosse chiada]"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "HROLD38",
+   "en": "\r\nOh well, thanks anyway. [cough]",
+   "pt": "Ah, tudo bem, obrigado mesmo assim. [Tosse]"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "HROLD39",
+   "en": "\r\nHey, can you help me out, friend?",
+   "pt": "Ei, pode me ajudar?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Yeah, here's $25.",
+   "pt": "Claro, aqui estão $25."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Take $5.",
+   "pt": "Tome $5."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Don't bug me.",
+   "pt": "Não me amole."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Uhhh?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "HROLD40",
+   "en": "\r\nHey, 'preciate it!  Gotta admit, when I first saw you, [cough] I figured you might hassle me.",
+   "pt": "Ei, agradeço! Tenho que admitir, quando vi você pela primeira vez, [tosse] achei que fosse me importunar."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que diz isso?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Nah, not me!  Have a good one.",
+   "pt": "Nada disso, eu não! Tenha um bom dia."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "HROLD41",
+   "en": "\r\nOh, hey, it's you again.",
+   "pt": "Ah, ei, é você de novo."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Here's $20, if you need it.",
+   "pt": "Aqui estão $20, se precisar."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Uhh?",
+   "pt": "Uhh?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "hrold42",
+   "en": "Just putting me on, huh?",
+   "pt": "Está de brincadeira comigo, né?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "HROLD43",
+   "en": "\r\nAnything I can do for you?",
+   "pt": "Posso fazer alguma coisa por você?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Heard any good words recently?",
+   "pt": "Ouviu alguma novidade ultimamente?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "I need info on the Deathclaw, and I hear you're the man.",
+   "pt": "Preciso de informações sobre o Destroçador, e me disseram que você é o cara."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "What's your story?",
+   "pt": "Qual é a sua história?"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Nope",
+   "pt": "Não"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "hrold43a",
+   "en": "The whole thing?  Well...",
+   "pt": "A coisa toda? Bem..."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "HROLD44",
+   "en": "\r\nOooh, well thanks.  Hope it wasn't too much of a strain. [coughs]",
+   "pt": "Ooh, bem, obrigado. Espero que não tenha sido esforço demais. [Tosse]"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "HROLD45",
+   "en": "Oooh, that thing.  Friend, that is nightmare city.  Why the hell you asking about that?",
+   "pt": "Ooh, aquilo. Isso é pura cidade do pesadelo. Por que diabos você quer saber?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Gonna kill it.",
+   "pt": "Vou matá-lo."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "If it catches up with me, I want to know what to do.",
+   "pt": "Se ele me alcançar, quero saber o que fazer."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "HROLD47",
+   "en": "Okay.  Well, it's like a damn big man, is what it is.  Got spikes and claws that can cut through the heaviest armor.  But don't let the size fool ya, it's quick.",
+   "pt": "Certo. Bem, é tipo um homem enorme, é isso. Tem espinhos e garras que cortam a armadura mais pesada. Mas não se engane com o tamanho, é rápido."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Any weaknesses?",
+   "pt": "Algum ponto fraco?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "HROLD49",
+   "en": "Well, from what I've heard, maybe whack it in the head?  I'd try the eyes.  'Course, there's a problem there.",
+   "pt": "Bem, pelo que ouvi, talvez uma pancada na cabeça? Eu tentaria os olhos. Claro, tem um problema aí."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "What kind of problem?",
+   "pt": "Que tipo de problema?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "HROLD50",
+   "en": "You can't look at 'em!  It is said the Death Claw can hypnotize just by lookin'.  Then it walks up and \"boom\", you're et!",
+   "pt": "Você não pode olhar nos olhos dele! Dizem que o Destroçador hipnotiza só de olhar. Aí ele chega perto e \"bum\", você virou comida!"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Great, thanks.",
+   "pt": "Ótimo, valeu."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "HROLD51",
+   "en": "Good luck to you...you're gonna need it.",
+   "pt": "Boa sorte... vai precisar."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Could be.",
+   "pt": "Pode ser."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "HROLD52",
+   "en": "You don't want to know about the Death Claw, and I ain't gonna be the one to tell ya.",
+   "pt": "Você não quer saber sobre o Destroçador, e eu não vou ser quem vai contar."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "HROLD53",
+   "en": "Well, heard one of Decker's men has somebody from the Brotherhood of Steel trapped in Old Town.",
+   "pt": "Bem, ouvi dizer que um dos homens do Decker prendeu em Old Town alguém da Irmandade do Aço."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "HROLD54",
+   "en": "I don't believe this one, but some say an army of mutants is on the way. [cough]",
+   "pt": "Não acredito nessa, mas alguns dizem que um exército de mutantes está a caminho. [Tosse]"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "HROLD55",
+   "en": "Leave me alone. [cough]",
+   "pt": "Me deixe em paz. [Tosse]"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "I want to talk to you.",
+   "pt": "Quero falar com você."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Here's some cash.",
+   "pt": "Aqui está um dinheiro."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "HROLD56",
+   "en": "Well, I don't wanta talk to you.  Go away!",
+   "pt": "Bem, eu não quero falar com você. Vá embora!"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "HROLD57",
+   "en": "Don't want your money.  Go away. [cough]",
+   "pt": "Não quero o seu dinheiro. Vá embora. [Tosse]"
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "hrold200",
+   "en": "As much as I love trading, I don't have anything to exchange. [cough]",
+   "pt": "Por mais que eu adore negociar, não tenho nada para trocar. [Tosse]"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "hrold201",
+   "en": "I need to sleep for a while.  I'm kinda tired.",
+   "pt": "Preciso dormir um pouco. Estou meio cansado."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "hrold202",
+   "en": "You might want to be more careful. [cough] I've heard that you've wasted several people recently.",
+   "pt": "Talvez seja bom ter mais cuidado. [Tosse] Ouvi dizer que você apagou várias pessoas recentemente."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "hrold203",
+   "en": "Umm...Decker's looking for you.  He wants to talk. [cough]",
+   "pt": "Hum... O Decker está procurando você. Quer conversar. [Tosse]"
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "hrold204",
+   "en": "All I got is clothes and freedom, and the latter's debatable.",
+   "pt": "Só tenho roupa e liberdade, e a segunda é discutível."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "hrold300",
+   "en": "Brilliant guy.  A doctor and philosopher.  Long ago he lead the expedition where I got changed into a mutant.",
+   "pt": "Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "hrold301",
+   "en": "Who?  Is he some sort of sex therapist?  I could use one, you know.",
+   "pt": "Quem? É algum tipo de terapeuta sexual? Eu bem que precisava de um, sabe."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "hrold302",
+   "en": "Mutants.  Doesn't matter what they call themselves.",
+   "pt": "Mutantes. Não importa como se chamem."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "hrold303",
+   "en": "Oh, him.  He leads the Thieves Circle.  Thinks he's Robin Hood. [cough] He's alright, I guess.",
+   "pt": "Ah, ele. Lidera o Círculo dos Ladrões. Acha que é o Robin Hood. [Tosse] É bom sujeito, acho."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "hrold304",
+   "en": "I've seen religions come and religions go, and I hope this one goes.  Soon.",
+   "pt": "Já vi religiões virem e religiões irem, e espero que essa vá. Logo."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "hrold305",
+   "en": "Yeah, I came from a Vault.  Too many people, not enough food and water.  But you wouldn't know anything about that, would you?",
+   "pt": "É, vim de um Refúgio. Gente demais, comida e água de menos. Mas você não sabe nada sobre isso, sabe?"
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "hrold306",
+   "en": "Horrible.  The world just went insane.  Long ago, but I'll never forget it.  Never.",
+   "pt": "Horrível. O mundo simplesmente enlouqueceu. Faz muito tempo, mas nunca vou esquecer. Nunca."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "hrold307",
+   "en": "[Cough] Trouble.  Nothing but trouble.",
+   "pt": "[Tosse] Encrenca. Nada além de encrenca."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "hrold400",
+   "en": "Well, like I said...",
+   "pt": "Bem, como eu disse..."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "HROLD0",
+   "en": "Spare change, old friend, old pal? Can you help a poor mutant\r\n down on his luck? [Cough]",
+   "pt": "Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "HROLD0",
+   "en": "Spare change, old friend, old pal? Can you help a poor mutant\r\n down on his luck? [Cough]",
+   "pt": "Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "HROLD2",
+   "en": "Oh, kind of ya, friend. Very kind. You know, if I could\r\n clear the gunk out of there, you, just might find a tear in Old Harold's eye.",
+   "pt": "Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "HROLD2",
+   "en": "Oh, kind of ya, friend. Very kind. You know, if I could\r\n clear the gunk out of there, you, just might find a tear in Old Harold's eye.",
+   "pt": "Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "HROLD35",
+   "en": "No, no. It's too painful, even now. Thanks for the help, friend.\r\n Good luck to you.",
+   "pt": "Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "HROLD35",
+   "en": "No, no. It's too painful, even now. Thanks for the help, friend.\r\n Good luck to you.",
+   "pt": "Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "HROLD39",
+   "en": "Hey, can you help me out, friend?",
+   "pt": "Ei, pode me ajudar?"
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "HROLD39",
+   "en": "Hey, can you help me out, friend?",
+   "pt": "Ei, pode me ajudar?"
+  },
+  {
+   "i": 174,
+   "n": 1000,
+   "som": "",
+   "en": "Richard",
+   "pt": "Richard"
+  },
+  {
+   "i": 175,
+   "n": 1001,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 176,
+   "n": 1002,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 177,
+   "n": 1003,
+   "som": "",
+   "en": "Loxley",
+   "pt": "Loxley"
+  },
+  {
+   "i": 178,
+   "n": 1004,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 179,
+   "n": 1005,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 180,
+   "n": 1006,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 181,
+   "n": 1007,
+   "som": "",
+   "en": "Decker",
+   "pt": "Decker"
+  },
+  {
+   "i": 182,
+   "n": 1008,
+   "som": "",
+   "en": "Grey",
+   "pt": "Grey"
+  },
+  {
+   "i": 183,
+   "n": 1100,
+   "som": "hrold300",
+   "en": "Brilliant guy.  A doctor and philosopher.  Long ago he lead the expedition where I got changed into a mutant.",
+   "pt": "Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante."
+  },
+  {
+   "i": 184,
+   "n": 1101,
+   "som": "hrold301",
+   "en": "Who?  Is he some sort of sex therapist?  I could use one, you know.",
+   "pt": "Quem? É algum tipo de terapeuta sexual? Eu bem que precisava de um, sabe."
+  },
+  {
+   "i": 185,
+   "n": 1102,
+   "som": "hrold302",
+   "en": "Mutants.  Doesn't matter what they call themselves.",
+   "pt": "Mutantes. Não importa como se chamem."
+  },
+  {
+   "i": 186,
+   "n": 1103,
+   "som": "hrold303",
+   "en": "Oh, him.  He leads the Thieves Circle.  Thinks he's Robin Hood. [cough] He's alright, I guess.",
+   "pt": "Ah, ele. Lidera o Círculo dos Ladrões. Acha que é o Robin Hood. [Tosse] É bom sujeito, acho."
+  },
+  {
+   "i": 187,
+   "n": 1104,
+   "som": "hrold304",
+   "en": "I've seen religions come and religions go, and I hope this one goes.  Soon.",
+   "pt": "Já vi religiões virem e religiões irem, e espero que essa vá. Logo."
+  },
+  {
+   "i": 188,
+   "n": 1105,
+   "som": "hrold305",
+   "en": "Yeah, I came from a Vault.  Too many people, not enough food and water.  But you wouldn't know anything about that, would you?",
+   "pt": "É, vim de um Refúgio. Gente demais, comida e água de menos. Mas você não sabe nada sobre isso, sabe?"
+  },
+  {
+   "i": 189,
+   "n": 1106,
+   "som": "hrold306",
+   "en": "Horrible.  The world just went insane.  Long ago, but I'll never forget it.  Never.",
+   "pt": "Horrível. O mundo simplesmente enlouqueceu. Faz muito tempo, mas nunca vou esquecer. Nunca."
+  },
+  {
+   "i": 190,
+   "n": 1107,
+   "som": "hrold307",
+   "en": "[Cough] Trouble.  Nothing but trouble.",
+   "pt": "[Tosse] Encrenca. Nada além de encrenca."
+  },
+  {
+   "i": 191,
+   "n": 1108,
+   "som": "hrold300",
+   "en": "Brilliant guy.  A doctor and philosopher.  Long ago he lead the expedition where I got changed into a mutant.",
+   "pt": "Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/ROPE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The elevator shaft is not easily climbed without a rope.",
+   "pt": "O poço do elevador não é fácil de escalar sem uma corda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You successfully sling a rope in the elevator shaft.",
+   "pt": "Você prende uma corda no poço do elevador com sucesso."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You cannot climb down the pit using just the metal beam.",
+   "pt": "Você não consegue descer pelo fosso usando só a viga de metal."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You successfully attach the rope to the metal beam.",
+   "pt": "Você amarra a corda na viga de metal com sucesso."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The elevator shaft is not easily descended without a rope.",
+   "pt": "O poço do elevador não é fácil de descer sem uma corda."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You successfully sling a rope down into the elevator shaft.",
+   "pt": "Você lança uma corda para dentro do poço do elevador com sucesso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "There is no need to secure another rope in the elevator shaft.",
+   "pt": "Não é preciso prender outra corda no poço do elevador."
+  }
+ ]
+}

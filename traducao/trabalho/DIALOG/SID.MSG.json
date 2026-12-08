@@ -1,0 +1,222 @@
+{
+ "arquivo": "DIALOG/SID.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sid, Beth's assistant.",
+   "pt": "Você vê Sid, o assistente da Beth."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Good morning.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Afternoon, sir!",
+   "pt": "Boa tarde, senhor!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Afternoon, ma'am!",
+   "pt": "Boa tarde, senhora!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Good Evening.",
+   "pt": "Boa noite."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I know, I know . . . [whisper] she talks an awful lot doesn't she.",
+   "pt": "Eu sei, eu sei... [sussurro] ela fala demais, não é?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Welcome to Beth's Weapon Shop & Rumor Mill.",
+   "pt": "Boas-vindas à Loja de Armas & Fábrica de Boatos da Beth."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Beth, someone's here to see you.",
+   "pt": "Beth, tem alguém aqui para ver você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Welcome to Beth's Palace of Pleasure.",
+   "pt": "Boas-vindas ao Beth's Palace of Pleasure."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Do you come bearing gifts?",
+   "pt": "Veio trazer presentes?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "[whisper] Don't tell her anything you don't want the whole city to know.",
+   "pt": "[sussurro] Não conte nada que você não queira que a cidade inteira saiba."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Again?",
+   "pt": "De novo?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Free weapons! Come and get them!",
+   "pt": "Armas de graça! Venham pegar!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Blue light special on aisle three.",
+   "pt": "Promoção relâmpago no corredor três."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "She's mine, don't even think of it!",
+   "pt": "Ela é minha, nem pense nisso!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "She likes playing hard to get.",
+   "pt": "Ela gosta de se fazer de difícil."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Breakfast Break.",
+   "pt": "Intervalo do café da manhã."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Lunch break!",
+   "pt": "Hora do almoço!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Good Evening.",
+   "pt": "Boa noite."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nice blue suit, heh. 13 your lucky number?",
+   "pt": "Que roupa azul bonita, hehe. O 13 é o seu número da sorte?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh, it's mysterious man!",
+   "pt": "Ah, um homem misterioso!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh, it's a mysterious woman!",
+   "pt": "Ah, uma mulher misteriosa!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Do you read palms?",
+   "pt": "Você lê mãos?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh, Beth just loves leather!",
+   "pt": "Ah, a Beth adora couro!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hey honey, buy his leather jacket for me.",
+   "pt": "Ei, benzinho, compre a jaqueta de couro dele para mim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Hey honey, buy her leather jacket for me.",
+   "pt": "Ei, benzinho, compre a jaqueta de couro dela para mim."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Nice spikey armor!",
+   "pt": "Que armadura de espinhos mais bonita!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "It's camouflage, you blend so well. Wait! Where'd you go?",
+   "pt": "É camuflagem, você se mistura tão bem. Espera! Para onde você foi?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hey that is one sharp looking outfit.",
+   "pt": "Ei, que roupa mais elegante."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Am not!",
+   "pt": "Não sou!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hey! It's the metal can! How are you doing?",
+   "pt": "Ei! É a lata de metal! Como vai?"
+  }
+ ]
+}

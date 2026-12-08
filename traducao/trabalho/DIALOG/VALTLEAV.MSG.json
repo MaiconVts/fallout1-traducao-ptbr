@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/VALTLEAV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "To the west, you can see a natural light. For the first time\r\n in your life, you are looking at the outside world.",
+   "pt": "A oeste, você vê uma luz natural. Pela primeira vez na vida, você está olhando para o mundo lá fora."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "To the west, you can see stars in an open sky. For the first time in your\r\n life, you are looking at the outside world.",
+   "pt": "A oeste, você vê estrelas em um céu aberto. Pela primeira vez na vida, você está olhando para o mundo lá fora."
+  }
+ ]
+}

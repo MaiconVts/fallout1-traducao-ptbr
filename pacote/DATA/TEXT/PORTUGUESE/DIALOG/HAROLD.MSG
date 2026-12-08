@@ -1,0 +1,207 @@
+{100}{}{Você vê Harold.}
+{101}{HROLD0}{Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]}
+{102}{}{Claro, aqui estão $25. Boa sorte.}
+{103}{}{Que tal $5?}
+{104}{}{Desculpe, estou sem dinheiro.}
+{105}{}{Fique longe de mim!}
+{106}{}{Uhhh?}
+{107}{HROLD1}{Nossa. Você está pior do que eu. Boa sorte.}
+{108}{HROLD2}{Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold.}
+{109}{}{Por quê?}
+{110}{}{De nada.}
+{111}{HROLD3}{[Tosse] O resto do pessoal do Hub, os Hubbers, vive pegando no meu pé como meleca grudada desde que voltei para a cidade. Mas não posso ir embora. Quando os negócios acabam [chiado], ainda é o meu lar.}
+{112}{}{O que aconteceu com você?}
+{113}{}{Quem são os Hubbers?}
+{114}{}{Espero que as coisas melhorem. Até mais.}
+{115}{HROLD4}{Bem, depois da Grande Guerra, o meu Refúgio foi um dos primeiros a abrir. [Respira fundo] Ufa. Faz tempo.}
+{116}{}{Conte mais sobre aqueles dias.}
+{117}{}{Não, não. Eu quis dizer: o que aconteceu para mudar você?}
+{118}{HROLD5}{Tudo começou com as sirenes. Eu era jovem, mas ah, disso eu me lembro. Vieram muitos anos terríveis. E me lembro de sair do Refúgio numa manhã, já tarde.}
+{119}{}{O que você fez depois?}
+{120}{}{Onde ficava o seu Refúgio?}
+{121}{}{Você tem ideia da idade que isso lhe dá?}
+{122}{HROLD6}{Sabe, [tosse] não tenho mais muita certeza. Oeste, acho. Ah, espera, leste? Ih, não sei. [Tosse seca]}
+{123}{}{O que você fez depois?}
+{124}{HROLD7}{Bom, eu era comerciante. Ia bem fazendo o circuito entre os sobreviventes. Mas perdi muita gente boa. [Tosse]}
+{125}{}{Como?}
+{126}{HROLD8}{As gangues pegaram. Saqueadores atacando as caravanas. E os mutantes, filho da mãe, brotavam feito coelhos em missão. [Tosse] Era preciso um exército de guardas só para fechar um negócio.}
+{127}{}{Os guardas não ajudavam?}
+{128}{}{De onde vinham os mutantes?}
+{129}{HROLD9}{Claro que ajudavam, cabeça-oca! Eram demais, droga!}
+{130}{}{Como você sobreviveu aos ataques dos mutantes?}
+{131}{HROLD9A}{Não sobrevivi. Fui morto. [Tosse com riso] Adoro essa piada.}
+{132}{}{Hã, é.}
+{133}{HROLD10}{Em toda parte! Puxa, parecia que não dava para soltar um pum sem acertar um. Mas principalmente no noroeste.}
+{134}{}{Você explorou essa área?}
+{135}{}{Por que não simplesmente evitou a área?}
+{136}{}{Você soltou um pum a noroeste?}
+{137}{hrold10a}{[Ri] Boa... Nãoo...}
+{138}{HROLD11}{Montamos uma expedição. Meu Deus, o Richard. Richard Grey. Ele liderou um pequeno grupo de nós até lá.}
+{139}{}{Richard Grey?}
+{140}{}{Aonde exatamente vocês foram?}
+{141}{HROLD12}{Precisávamos ver o que havia lá. Quem sabe parar o que estivesse despejando aquelas melecas. Achávamos que estávamos preparados. Que nada.}
+{142}{}{O que vocês fizeram?}
+{143}{HROLD13}{Não me lembro do caminho nem de nada. Mas tenho certeza de que era noroeste... acho.}
+{144}{}{Tem uma versão mais curta dessa história?}
+{145}{}{E o seu líder?}
+{146}{HROLD14}{Richard Grey era médico. Um pouco mais velho que eu, e como era inteligente. Ele achou a origem.}
+{147}{}{E qual era?}
+{148}{HROLD15}{Gosto de contar do meu jeito. A versão curta custa 25 a mais. Qual vai ser?}
+{149}{}{Tá, vai a longa.}
+{150}{}{A curta.}
+{151}{}{A curta, mas não tenho o dinheiro.}
+{152}{}{Que tal nenhuma das duas, seu velho peidão?}
+{153}{HROLD16}{Bem, você parece gente boa. Vou acelerar um pouco.}
+{154}{}{Valeu.}
+{155}{hrold16a}{Mentir para um pobre mutante velho. Aonde o mundo vai parar? [Tosse]}
+{156}{hrold17}{Meio curto de grana, é?}
+{157}{hrold17a}{Do meu jeito ou vá embora. Você escolhe.}
+{158}{}{Vou embora.}
+{159}{}{Certo. Vai a longa.}
+{160}{HROLD18}{Uma espécie de velha base militar. Perdemos um monte de gente para entrar lá.}
+{161}{}{Como vocês souberam que a base era a causa?}
+{162}{}{O que vocês enfrentaram?}
+{163}{HROLD19}{Robôs e tal. Um monte deles. Fiquei muito surpreso de ainda funcionarem depois de todo esse tempo, com a guerra e tudo. Nossa, como nos arrebentaram.}
+{164}{}{O que vocês fizeram depois de passar pelos robôs?}
+{165}{HROLD20}{Porque parecia que alguém tinha ido fazer compras em promoção na terra dos mutantes! Caramba! Mais barato por dúzia! Não consigo pensar em outra razão além de ser a fábrica.}
+{166}{}{Vocês examinaram bem a base?}
+{167}{HROLD21}{Chegamos bem longe lá dentro. Já não restavam muitos de nós. Grey, eu e mais uns poucos.}
+{168}{}{E depois?}
+{169}{HROLD22}{Um dos robôs pegou a Francine. Mark estava ferido, mandamos ele de volta à superfície. Aí ficamos só eu e o Grey.}
+{170}{}{O que aconteceu com o Mark?}
+{171}{}{E depois, o que aconteceu?}
+{172}{HROLD23}{Até hoje não sei. Ele nunca voltou para cá, e... bem, eu... não consegui encarar os Ermos de novo, então eu... nunca fui procurar.}
+{173}{}{E você e o Grey?}
+{174}{HROLD24}{Chegamos a uma espécie de núcleo central, como uma usina. Foi aí que aconteceu.}
+{175}{}{O quê?}
+{176}{HROLD25}{Um guindaste robô se chocou contra nós. A última coisa que vi do Grey foi ele voando pelo ar até cair numa espécie de banho de ácido. Eu estava mal e... bem, desmaiei.}
+{177}{}{Como você sobreviveu?}
+{178}{}{E nunca mais viu o Grey?}
+{179}{hrold25a}{Não sobrevivi. Fui morto... [Ri e tosse] Meu Deus, como eu adoro essa piada.}
+{180}{}{É, dá para notar.}
+{181}{HROLD26}{Bom, não faço ideia. Acordei nos Ermos, por um fio. Tive sorte, e uns comerciantes que eu conhecia me acharam dias depois. Ainda bem, porque eu já estava mudando. Me trouxeram para cá, e aqui estou desde então.}
+{182}{}{Como você sofreu a mutação?}
+{183}{}{Uma história e tanto. Valeu.}
+{184}{hrold26a}{Bem... Obrigado por me deixar contar.}
+{185}{}{Então essa foi a versão curta?}
+{186}{hrold26a}{Bem... obrigado por me deixar contar.}
+{187}{hrold26b}{Para mim foi.}
+{188}{HROLD27}{Não, cabeça-oca! Acabei de dizer que nunca mais o vi, não foi?}
+{189}{}{Como você sobreviveu?}
+{190}{HROLD28}{Só sei que era alguma coisa dentro daquela base.}
+{191}{}{Acha que pode ter sido radiação?}
+{192}{}{Sinto muito, que azar. Valeu pela história.}
+{193}{HROLD29}{E eu lá sei? O Grey saberia, se alguém soubesse. [Suspiro] Enfim, foi assim que o negócio rolou.}
+{194}{}{Valeu pela história.}
+{195}{HROLD30}{É, uns cem ou duzentos anos em anos de cachorro.}
+{196}{}{O quê?}
+{197}{HROLD31}{Esquece, isso era do meu tempo. Sou rabugento e velho, e estou assim desde que mudei.}
+{198}{}{O que você fazia antes de isso acontecer?}
+{199}{HROLD32}{Bem, eu sofri mutação. Com certeza não nasci tão feio. Aconteceu quando tentamos descobrir de onde vinham todos os mutantes.}
+{200}{}{O que aconteceu?}
+{201}{HROLD33}{Isso é passado. Melhor que continue assim.}
+{202}{}{Por favor, conte o que aconteceu, pode me ajudar agora.}
+{203}{}{Como quiser.}
+{204}{HROLD34}{Bem, se você coloca assim. Acho que não faz mal.}
+{205}{}{Valeu.}
+{206}{HROLD35}{Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte.}
+{207}{HROLD36}{Você está no Hub, certo? Gente que mora no Hub? Hubbers. Entendeu? [Tosse] Puxa! Obrigado pela ajuda e boa sorte... acho que vai precisar.}
+{208}{HROLD37}{Você é tão ruim quanto o resto deles. [Tosse chiada]}
+{209}{HROLD38}{Ah, tudo bem, obrigado mesmo assim. [Tosse]}
+{210}{HROLD39}{Ei, pode me ajudar?}
+{211}{}{Claro, aqui estão $25.}
+{212}{}{Tome $5.}
+{213}{}{Não me amole.}
+{214}{}{Uhhh?}
+{215}{HROLD40}{Ei, agradeço! Tenho que admitir, quando vi você pela primeira vez, [tosse] achei que fosse me importunar.}
+{216}{}{Por que diz isso?}
+{217}{}{Nada disso, eu não! Tenha um bom dia.}
+{218}{HROLD41}{Ah, ei, é você de novo.}
+{219}{}{Aqui estão $20, se precisar.}
+{220}{}{Oi.}
+{221}{}{Uhh?}
+{222}{hrold42}{Está de brincadeira comigo, né?}
+{223}{HROLD43}{Posso fazer alguma coisa por você?}
+{224}{}{Ouviu alguma novidade ultimamente?}
+{225}{}{Preciso de informações sobre o Destroçador, e me disseram que você é o cara.}
+{226}{}{Qual é a sua história?}
+{227}{}{Não}
+{228}{hrold43a}{A coisa toda? Bem...}
+{229}{HROLD44}{Ooh, bem, obrigado. Espero que não tenha sido esforço demais. [Tosse]}
+{230}{HROLD45}{Ooh, aquilo. Isso é pura cidade do pesadelo. Por que diabos você quer saber?}
+{231}{}{Vou matá-lo.}
+{232}{}{Se ele me alcançar, quero saber o que fazer.}
+{233}{HROLD47}{Certo. Bem, é tipo um homem enorme, é isso. Tem espinhos e garras que cortam a armadura mais pesada. Mas não se engane com o tamanho, é rápido.}
+{234}{}{Algum ponto fraco?}
+{235}{HROLD49}{Bem, pelo que ouvi, talvez uma pancada na cabeça? Eu tentaria os olhos. Claro, tem um problema aí.}
+{236}{}{Que tipo de problema?}
+{237}{HROLD50}{Você não pode olhar nos olhos dele! Dizem que o Destroçador hipnotiza só de olhar. Aí ele chega perto e "bum", você virou comida!}
+{238}{}{Ótimo, valeu.}
+{239}{HROLD51}{Boa sorte... vai precisar.}
+{240}{}{Pode ser.}
+{241}{HROLD52}{Você não quer saber sobre o Destroçador, e eu não vou ser quem vai contar.}
+{242}{HROLD53}{Bem, ouvi dizer que um dos homens do Decker prendeu em Old Town alguém da Irmandade do Aço.}
+{243}{}{Valeu.}
+{244}{HROLD54}{Não acredito nessa, mas alguns dizem que um exército de mutantes está a caminho. [Tosse]}
+{245}{}{Valeu.}
+{246}{HROLD55}{Me deixe em paz. [Tosse]}
+{247}{}{Quero falar com você.}
+{248}{}{Aqui está um dinheiro.}
+{249}{HROLD56}{Bem, eu não quero falar com você. Vá embora!}
+{250}{HROLD57}{Não quero o seu dinheiro. Vá embora. [Tosse]}
+{251}{hrold200}{Por mais que eu adore negociar, não tenho nada para trocar. [Tosse]}
+{252}{hrold201}{Preciso dormir um pouco. Estou meio cansado.}
+{253}{hrold202}{Talvez seja bom ter mais cuidado. [Tosse] Ouvi dizer que você apagou várias pessoas recentemente.}
+{254}{hrold203}{Hum... O Decker está procurando você. Quer conversar. [Tosse]}
+{255}{hrold204}{Só tenho roupa e liberdade, e a segunda é discutível.}
+{256}{hrold300}{Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante.}
+{257}{hrold301}{Quem? É algum tipo de terapeuta sexual? Eu bem que precisava de um, sabe.}
+{258}{hrold302}{Mutantes. Não importa como se chamem.}
+{259}{hrold303}{Ah, ele. Lidera o Círculo dos Ladrões. Acha que é o Robin Hood. [Tosse] É bom sujeito, acho.}
+{260}{hrold304}{Já vi religiões virem e religiões irem, e espero que essa vá. Logo.}
+{261}{hrold305}{É, vim de um Refúgio. Gente demais, comida e água de menos. Mas você não sabe nada sobre isso, sabe?}
+{262}{hrold306}{Horrível. O mundo simplesmente enlouqueceu. Faz muito tempo, mas nunca vou esquecer. Nunca.}
+{263}{hrold307}{[Tosse] Encrenca. Nada além de encrenca.}
+{264}{hrold400}{Bem, como eu disse...}
+{265}{}{Nada, valeu.}
+
+#
+# TRANSLATION NOTE: The following groups of  lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{266}{HROLD0}{Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]}
+{267}{HROLD0}{Um trocado aí? Pode ajudar um pobre mutante sem sorte? [Tosse]}
+{268}{HROLD2}{Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold.}
+{269}{HROLD2}{Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold.}
+{270}{HROLD35}{Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte.}
+{271}{HROLD35}{Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte.}
+{272}{HROLD39}{Ei, pode me ajudar?}
+{273}{HROLD39}{Ei, pode me ajudar?}
+
+#
+# Harold's Tell-Me-Abouts
+#
+
+
+{1000}{}{Richard}
+{1001}{}{Mestre}
+{1002}{}{Necróticos}
+{1003}{}{Loxley}
+{1004}{}{Catedral}
+{1005}{}{Refúgio}
+{1006}{}{Guerra}
+{1007}{}{Decker}
+{1008}{}{Grey}
+
+{1100}{hrold300}{Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante.}
+{1101}{hrold301}{Quem? É algum tipo de terapeuta sexual? Eu bem que precisava de um, sabe.}
+{1102}{hrold302}{Mutantes. Não importa como se chamem.}
+{1103}{hrold303}{Ah, ele. Lidera o Círculo dos Ladrões. Acha que é o Robin Hood. [Tosse] É bom sujeito, acho.}
+{1104}{hrold304}{Já vi religiões virem e religiões irem, e espero que essa vá. Logo.}
+{1105}{hrold305}{É, vim de um Refúgio. Gente demais, comida e água de menos. Mas você não sabe nada sobre isso, sabe?}
+{1106}{hrold306}{Horrível. O mundo simplesmente enlouqueceu. Faz muito tempo, mas nunca vou esquecer. Nunca.}
+{1107}{hrold307}{[Tosse] Encrenca. Nada além de encrenca.}
+{1108}{hrold300}{Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante.}

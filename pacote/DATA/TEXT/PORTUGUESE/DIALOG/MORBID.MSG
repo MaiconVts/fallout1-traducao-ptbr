@@ -1,0 +1,144 @@
+{100}{}{Você vê Doc Morbid.}
+{101}{}{Sou o Doc Morbid, posso ajudar?}
+{102}{}{Sim, preciso de ajuda.}
+{103}{}{Preciso de assistência médica.}
+{104}{}{Não, hoje não.}
+{105}{}{Nng.}
+{106}{}{Aham.}
+{107}{}{Bem, tudo bem, então. Volte sempre.}
+{108}{}{Bem, se não hoje, talvez num futuro próximo.}
+{109}{}{Espero que não. Tchau.}
+{110}{}{Vamos ter que ver, não é? Mas duvido.}
+{111}{}{Hmm, vejamos.}
+{112}{}{Você parece estar em saúde quase perfeita. Serão $10 pelo exame.}
+{113}{}{Dez Tampas só para me dizer isso? Só pode ser brincadeira.}
+{114}{}{Aqui está. Pegue seu dinheiro.}
+{115}{}{Eu nunca brinco. Principalmente quando se trata de trauma físico. Você vai pagar ou terei que recorrer a outras formas de compensação, muitas delas bem mais dolorosas do que simplesmente pagar meus honorários.}
+{116}{}{Tudo bem, aqui está o seu dinheiro.}
+{117}{}{Vá catar coquinho. Estou indo embora.}
+{118}{}{Como quiser. Cougar, Flash. Levem nosso 'paciente' ao laboratório.}
+{119}{}{Obrigado pela preferência. Volte sempre.}
+{120}{}{Você não tem dinheiro suficiente. Tenho um jeito muito especial de lidar com devedores - não lido. Flash e Cougar, levem nossa nova fonte de renda ao laboratório para processamento.}
+{121}{}{Certo, tenho os resultados dos seus exames:}
+{122}{}{Você está }
+{123}{}{O custo total será de $}
+{124}{}{. O pagamento é adiantado, antes do tratamento. Sem exceções. Vai pagar?}
+{125}{}{Sim, vou pagar.}
+{126}{}{Não, não tenho o dinheiro. Pode me adiantar?}
+{127}{}{Não.}
+{128}{}{Aham.}
+{129}{}{Nã.}
+{130}{}{Não. Não faço empréstimo a ninguém, e digo ninguém, de valor nenhum. Vá embora, miserável.}
+{131}{}{A vida é sua. Adeus.}
+{132}{}{Excelente. Vamos começar. Pode doer um pouquinho...}
+{133}{}{Pronto. Volte sempre!}
+{134}{}{Ah, de volta tão cedo. Em que posso ajudar?}
+{135}{}{Preciso de cura.}
+{136}{}{Nada, só puxando conversa.}
+{137}{}{Uóc!}
+{138}{}{Por favor, faça isso em outro lugar, estou ocupado.}
+{139}{}{Hmmm. Não gosto da sua cara, viajante. Mas o que posso fazer por você? Eu nunca, jamais, recuso um cliente que paga.}
+{140}{}{Preciso de ajuda.}
+{141}{}{Preciso de assistência médica.}
+{142}{}{Nada hoje, valeu.}
+{143}{}{Ép.}
+{144}{}{Ah, é você de novo. Gosto do seu estilo, mesmo não gostando de você. Em que posso ajudar agora?}
+{145}{}{Preciso de cura.}
+{146}{}{Nada, só puxando conversa.}
+{147}{}{Uóc!}
+{148}{}{Ah, um cliente! Em que posso ajudar?}
+{149}{}{Preciso de cura.}
+{150}{}{Nada, só puxando conversa.}
+{151}{}{Você parece muito feliz em me ver. Por quê?}
+{152}{}{Uóc!}
+{153}{}{Meu movimento caiu ultimamente. Fico feliz em ver qualquer cliente hoje em dia. Não que eu me importe com a sua companhia, é claro.}
+{154}{}{Excelente, preciso de cura.}
+{155}{}{Por que seu movimento caiu?}
+{156}{}{Claro, entendo. Tenha um bom dia.}
+{157}{}{Bem, se precisar de alguma coisa, passe por aqui. Ninguém supera o meu atendimento!}
+{158}{}{Caso não tenha notado, tenho concorrência.}
+{159}{}{ Reclamar com o Killian não vai adiantar nada. Ele não vê nada de errado com os recém-chegados.}
+{160}{}{ Esses malditos da Prole se mudaram para a porta ao lado, e todo, hã, boa parte do meu movimento foi para eles. Não gosto disso, mas não posso baixar meus preços para igualar os deles. Só posso oferecer um serviço melhor.}
+{161}{}{Ahh, eu preciso mesmo de cura.}
+{162}{}{Hmm, preços melhores, interessante. Valeu.}
+{163}{}{Ahh, um cliente que volta. Excelente nestes tempos! Em que posso ajudar?}
+{164}{}{Preciso de cura.}
+{165}{}{Nada, só puxando conversa.}
+{166}{}{Uóc!}
+{167}{}{Espero que tenha um bom motivo para me incomodar. Meu tempo é extremamente valioso.}
+{168}{}{Estou morrendo aqui! Por favor, ajude!}
+{169}{}{Desculpe incomodar, mas preciso de ajuda.}
+{170}{}{Aaagh!}
+{171}{}{Não acho graça no seu humor. Por favor, saia para eu voltar ao trabalho.}
+{172}{}{Hmm. Bem, você me parece bem. Talvez precise de descanso. Tente a Crash House, virando a esquina. Boa noite.}
+{173}{}{Desculpe, não trato idiotas a esta hora da noite. Algo sobre lua cheia e loucura, suponho. Tenha uma boa noite.}
+{174}{}{Você de novo. Espero que tenha outro bom motivo para me incomodar...}
+{175}{}{Estou morrendo aqui! Por favor, ajude!}
+{176}{}{Desculpe incomodar, mas preciso de ajuda.}
+{177}{}{Aaagh!}
+# TRANSLATION NOTES
+# When the player gets help from the Doctor, it will build a diagnosis report
+# from the lines below. First, it uses one of lines 178-182 to report
+# the character's status. Second, it adds on one of lines 183-186.
+# If the player is poisoned, it appends one of lines 187-190; if
+# the player is irradiated, it adds a line from 191-194 depending on
+# the severity of the radiation, and then adds line 195 as well.
+{178}{}{perfeitamente saudável,}
+{179}{}{com ferimentos leves,}
+{180}{}{com ferimentos moderados,}
+{181}{}{com ferimentos graves,}
+{182}{}{à beira da morte,}
+{183}{}{ na minha opinião médica.}
+{184}{}{ de acordo com os meus exames.}
+{185}{}{ sem dúvida.}
+{186}{}{ na minha humilde opinião.}
+{187}{}{ Você definitivamente está sofrendo de envenenamento.}
+{188}{}{ Há veneno no seu organismo.}
+{189}{}{ Sabia que há veneno no seu corpo?}
+{190}{}{ Há uma toxina mortal na sua corrente sanguínea.}
+{191}{}{ Você tem um envenenamento por radiação leve.}
+{192}{}{ Você tem um envenenamento por radiação grave.}
+{193}{}{ Seu corpo absorveu uma quantidade incrível de radiação.}
+{194}{}{ Nunca vi essas leituras no meu scanner de radiação. Acho que você está prestes a morrer. Dou duas a três semanas.}
+{195}{}{ Não há muito que eu possa fazer a respeito.}
+{196}{}{Espero que tenha um bom motivo para me incomodar. Meu tempo é extremamente valioso.}
+{197}{}{Estou morrendo aqui! Por favor, ajude!}
+{198}{}{Desculpe incomodar, mas preciso de ajuda.}
+{199}{}{Aaagh!}
+{200}{}{Não acho graça no seu humor. Por favor, saia para eu voltar ao trabalho.}
+{201}{}{Hmm. Bem, você me parece bem. Talvez precise de descanso. Tente a Crash House, virando a esquina. Boa noite.}
+{202}{}{Desculpe, não trato idiotas à noite. Algo sobre lua cheia e loucura, suponho. Tenha uma boa noite.}
+{203}{}{Você de novo. Espero que tenha outro bom motivo para me incomodar...}
+{204}{}{Entrada proibida! Este é um quarto privado!}
+{205}{}{}
+{206}{}{}
+{207}{}{Lute, açougueiro!}
+{208}{}{Espere!}
+{209}{}{Argh!}
+{210}{}{Não tente se safar com conversa!}
+{211}{}{Por que eu deveria?}
+{212}{}{Não represento perigo para você!}
+{213}{}{Vou pôr fim à sua operação, aqui e agora!}
+{214}{}{Não! Não vou deixar você fechar a minha operação! Gretch, pegue }
+{215}{}{Por quê?!}
+{216}{}{Sei o que você está fazendo aqui e não vou impedir.}
+{217}{}{É evidente que você tem muito mais poder do que eu.}
+{218}{}{Isso é verdade. Infelizmente, você viu demais. Hmm.}
+{219}{}{ Terei que lidar com você. Sinto muito.}
+{220}{}{ Você precisa provar sua sinceridade. E talvez eu consiga um pequeno lucro com este acordo.}
+{221}{}{O que quer dizer?}
+{222}{}{Nada de acordos, de jeito nenhum.}
+{223}{}{Ótimo. Como quiser!}
+{224}{}{Vou tirar algo de você. E então ficaremos quites.}
+{225}{}{Tudo bem.}
+{226}{}{De jeito nenhum.}
+{227}{}{Excelente!}
+{228}{}{Doc Morbid levanta um instrumento cirúrgico e, antes que você possa reagir, arranca um dos seus olhos. É extremamente doloroso.}
+{229}{}{Agora, metade do que você acabou de ver é minha de novo.}
+{230}{}{VOCÊ ARRANCOU MEU OLHO! SEU FILHO DA... }
+{231}{}{Calma, calma. Olhe a linguagem.}
+{232}{}{O médico saiu.}
+{233}{}{Sei sobre você e o Iguana Bob, seu açougueiro nojento.}
+{234}{}{O... o que você poderia querer dizer?}
+{235}{}{Tive uma conversinha com o seu brutamontes...}
+{236}{}{[Ele olha de um lado para o outro, desconfiado] Isso não prova nada. O Gretch é um pouco... lento da cabeça. Ninguém dá ouvidos a ele por aqui. É melhor você ir embora.}

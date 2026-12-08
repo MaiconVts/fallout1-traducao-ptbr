@@ -1,0 +1,45 @@
+
+#
+#	Mountain area random encounter text
+#
+
+{100}{}{Um grande pedregulho numa avalanche quase esmaga você.}
+{101}{}{Você escapa sem nenhum dano.}
+{102}{}{A rocha deslocada traz consigo os restos de um viajante morto há muito tempo.}
+{103}{}{Sua perna sofre um dano crítico com a queda de pedras.}
+{104}{}{Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo.}
+{105}{}{Escorpiões Radioativos!}
+{106}{}{Um Escorpião Radioativo particularmente furtivo parece estar tentando emboscar você.}
+{107}{}{Do nada, um Escorpião Radioativo ataca de repente!}
+{108}{}{Você se deparou com uma família de Ratos-Toupeira.}
+{109}{}{Um grande pedregulho numa avalanche quase esmaga você.}
+{110}{}{Você escapa sem nenhum dano.}
+{111}{}{Você escapa sem nenhum dano. A rocha deslocada revela uma jazida de ouro.}
+{112}{}{Sua perna sofre um dano crítico com a queda de pedras.}
+{113}{}{Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo.}
+#
+{114}{}{Você viaja por penhascos íngremes e terreno acidentado.}
+{115}{}{Felizmente, as suas habilidades de escalada estão à altura.}
+{116}{}{Você encontra uma caverna com uma pequena nascente e consegue ter a sua primeira boa noite de sono em muito tempo.}
+#
+{117}{}{Você cai de uma saliência e aterrissa em várias pedras afiadas.}
+{118}{}{Você cai de um penhasco no chão rochoso lá embaixo.}
+{119}{}{Você tropeça numa grande matilha de Escorpiões Radioativos.}
+{120}{}{Você encontra vários ratos remexendo por aqui.}
+{121}{}{Você vê um viajante solitário ao longe.}
+{122}{}{O chão adiante está coberto de destroços e corpos. Parece uma antiga zona de batalha.}
+{123}{}{Um grande pedregulho numa avalanche quase esmaga você.}
+{124}{}{Você escapa sem nenhum dano.}
+{125}{}{Você escapa sem nenhum dano. A rocha deslocada revela uma jazida de ouro.}
+{126}{}{Sua perna sofre um dano crítico com a queda de pedras.}
+{127}{}{Alguns estilhaços de pedra cortam o seu rosto e as suas mãos, mas você escapa com dano mínimo.}
+{128}{}{Você vê um Escorpião Radioativo solitário, correndo de um lado para o outro.}
+{129}{}{Enormes Ratos-Toupeira fuçam por aqui.}
+{130}{}{Você encontra vários ratos remexendo por aqui.}
+{131}{}{Você quase tropeça num terreno acidentado. Bem que precisavam de um pouco de manejo ambiental por aqui.}
+{132}{}{Você tropeça num terreno acidentado e torce o tornozelo, com dor.}
+{133}{}{Você tropeça num terreno acidentado e esfola a pele.}
+{134}{}{Você vê vários ratos correndo na sua direção.}
+{135}{}{Você encontra os ossos de algum viajante morto há muito tempo.}
+{136}{}{Você tropeça numa matilha de Escorpiões Radioativos hostis.}
+

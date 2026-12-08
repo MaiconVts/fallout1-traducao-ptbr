@@ -1,0 +1,57 @@
+{100}{}{Você vê o Cavaleiro Paul.}
+{101}{}{Ahhh, então foi você que entrou agora como iniciante. Boas-vindas a bordo. O que posso fazer por você?}
+{102}{}{Quem é você e o que faz aqui?}
+{103}{}{Onde posso conseguir umas armas?}
+{104}{}{A Vree disse que eu poderia ver uma arma nova.}
+{105}{}{Você tem um chip de água?}
+{106}{}{Você tem alguma peça de Armadura Potente?}
+{107}{}{Quêdá?}
+{108}{}{Nada, valeu.}
+{109}{}{Eu sou o Paul, chefe do Desenvolvimento de Armas de Energia.}
+{110}{}{Que tipo de Armas de Energia?}
+{111}{}{Você tem a Pistola Laser que a Vree projetou?}
+{112}{}{Laser, Plasma... o que você pedir, eu já construí... ou pelo menos reconstruí.}
+{113}{}{Será que eu consigo uma?}
+{114}{}{Ótimo. Continue com o bom trabalho. Tchau.}
+{115}{}{Você teria que falar com o Michael para receber uma arma. Mas ele não pode autorizar você, para isso você teria que falar com o Talus.}
+{116}{}{Certo, onde posso encontrá-los?}
+{117}{}{Ok. Valeu pela informação, tchau.}
+{118}{}{Os dois ficam no primeiro andar da base. O Talus costuma ficar na sala de treinamento e o Michael faz o serviço dele bem na frente do depósito.}
+{119}{}{Valeu. Posso fazer mais algumas perguntas?}
+{120}{}{Valeu. Já vou indo.}
+{121}{}{Claro. Em que posso ajudar?}
+{122}{}{Onde posso conseguir umas armas novas?}
+{123}{}{Você tem um chip de água?}
+{124}{}{Você tem alguma peça para Armadura Potente?}
+{125}{}{Posso ver a nova pistola laser?}
+{126}{}{Na verdade, preciso ir. Tchau.}
+{127}{}{Sim. O que há de mais novo em tecnologia laser de mão. [Ele pega uma pequena pistola de uma bancada de trabalho e entrega a você]}
+{128}{}{Que legal, posso ficar com esta?}
+{129}{}{Que tipo de dano isto causa numa pessoa?}
+{130}{}{Essa não vai ser muito útil para você. Ainda faltam as lentes e o amplificador. [Ele pega a pistola de volta e a coloca na bancada] Se você quer mesmo uma, fale com o Talus ou com o Michael.}
+{131}{}{Valeu, onde posso encontrá-los?}
+{132}{}{Valeu, preciso ir agora.}
+{133}{}{Posso fazer mais algumas perguntas?}
+{134}{}{Um chip de água? Aqueles dos antigos Refúgios da Vault-Tec?}
+{135}{}{Sim!... Você tem um?}
+{136}{}{Não. Aquelas coisas eram lixo, davam defeito com facilidade. Aqui nós não cuidamos de purificar a nossa própria água. A água chega entregue por caravanas vindas do Hub.}
+{137}{}{Ok. Valeu. Bom, preciso continuar procurando por um. Tchau.}
+{138}{}{Posso fazer mais algumas perguntas?}
+{139}{}{Nas mãos de um guerreiro habilidoso, ela poderia cortar uma pessoa ao meio. O feixe corta a carne mais rápido do que você passa o dedo pela areia.}
+{140}{}{Posso ficar com esta?}
+{141}{}{Não. Eu só trabalho com armas de energia. Você deveria falar com o Kyle se tiver dúvidas sobre Armadura Potente.}
+{142}{}{Na verdade, o Kyle não tem as peças, por isso estou procurando por elas.}
+{143}{}{Valeu. Tchau.}
+{144}{}{Bom, não posso ajudar com isso. Sinto muito.}
+{145}{}{Valeu. Preciso ir. Tchau.}
+{146}{}{Posso fazer mais algumas perguntas?}
+{147}{}{Olá de novo, Iniciante }
+{148}{}{. Em que posso ajudar?}
+{149}{}{Quem é você e o que faz aqui?}
+{150}{}{Onde posso conseguir umas armas?}
+{151}{}{A Vree disse que eu poderia ver uma arma nova.}
+{152}{}{Você tem um chip de água?}
+{153}{}{Você tem alguma peça de Armadura Potente?}
+{154}{}{Quêdá?}
+{155}{}{Nada, valeu.}
+{156}{}{Hm... por favor, saia antes que você babe em alguma coisa importante.}

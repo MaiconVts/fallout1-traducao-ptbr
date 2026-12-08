@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/SDRESSER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This dresser looks well cared for.",
+   "pt": "Esta cômoda parece bem cuidada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This dresser looks well cared for.",
+   "pt": "Esta cômoda parece bem cuidada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "All you see are some thread bare clothes here.",
+   "pt": "Tudo o que você vê são algumas roupas puídas."
+  }
+ ]
+}

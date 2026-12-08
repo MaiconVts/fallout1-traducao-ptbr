@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/FISHRMAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a weary fisherman.",
+   "pt": "Você vê um pescador cansado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Sir, I've heard about you, and I'd appreciate it if you left me and my\r\n boy in peace.",
+   "pt": "Senhor, ouvi falar de você, e eu agradeceria se deixasse eu e o meu garoto em paz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Ma'am, I've heard about you, and I'd appreciate it if you left me and my\r\n boy in peace.",
+   "pt": "Senhora, ouvi falar de você, e eu agradeceria se deixasse eu e o meu garoto em paz."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Howdy sir. I don't often see strangers in this spot. Is there something\r\n I can do for you?",
+   "pt": "Opa, senhor. Não vejo muitos forasteiros neste ponto. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Howdy ma'am. I don't often see strangers in this spot. Is there something\r\n I can do for you?",
+   "pt": "Opa, senhora. Não vejo muitos forasteiros neste ponto. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You wouldn't happen to know where I could find a water chip, would you?",
+   "pt": "Por acaso você sabe onde eu posso encontrar um chip de água?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You wouldn't know anything about mutant armies, would you?",
+   "pt": "Você não sabe nada sobre exércitos de mutantes, sabe?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Where do you come from?",
+   "pt": "De onde você vem?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How's the fishing?",
+   "pt": "Como está a pesca?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Give me everything you've got or I'll kill you!",
+   "pt": "Me dê tudo o que você tem ou eu mato você!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Runk!",
+   "pt": "Runk!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Wait a minute, aren't you that fella who wanders the wastes and kicks the\r\n monsters' butts? Can I help you?",
+   "pt": "Peraí, você não é aquele sujeito que anda pelos Ermos dando uma surra nos monstros? Posso ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What a minute, aren't you that filly who wanders the wastes and kicks the\r\n monsters' butts? Can I help you?",
+   "pt": "Peraí, você não é aquela moça que anda pelos Ermos dando uma surra nos monstros? Posso ajudar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm running a little low on supplies . . .",
+   "pt": "Estou com os suprimentos meio baixos..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No man's ever called me inhospitable, and I don't want to repeat what\r\n women call me, but I am trying to fish and I need absolute quiet to catch the\r\n damn things, so please try to keep quiet.",
+   "pt": "Nunca nenhum homem me chamou de inospitaleiro, e não quero repetir o que as mulheres me chamam, mas estou tentando pescar e preciso de silêncio absoluto pra pegar esses desgraçados, então faça o favor de fazer silêncio."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Has anyone ever told you that you ramble on?",
+   "pt": "Alguém já te disse que você fala demais?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm looking for information.",
+   "pt": "Estou atrás de informações."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Do I look like a scavenger to you? Well, maybe I do, but that's because I\r\n spend a lot of time in the Wastes trying to teach my boy to fish and be a man.",
+   "pt": "Por acaso eu tenho cara de saqueador? Bom, talvez tenha, mas é porque passo muito tempo nos Ermos tentando ensinar o meu garoto a pescar e a ser homem."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I haven't done any scavenging in six years. Too many Rad Scorpions.\r\n A fella could get killed out there with all them varmints running around.",
+   "pt": "Faz seis anos que eu não saqueio nada. Escorpiões Radioativos demais. Um sujeito pode morrer lá fora com todos esses bichos soltos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "About eight years ago, I sold some chips in Junktown. I don't know what\r\n they did. One of them could have been a water chip, though I wouldn't bet on it.",
+   "pt": "Uns oito anos atrás, eu vendi uns chips em Junktown. Não sei pra que serviam. Um deles podia ser um chip de água, mas eu não apostaria nisso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Anyhow, I need quiet for my fishing, so I'd appreciate it if you'd keep\r\n quiet and let me get back to work before me and my boy starve.",
+   "pt": "De qualquer jeito, eu preciso de silêncio pra pescar, então agradeço se você fizer silêncio e me deixar voltar ao trabalho antes que eu e o meu garoto morramos de fome."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Mutant armies? Not in this spot. Just regular armies would be bad enough,\r\n heh heh.",
+   "pt": "Exércitos de mutantes? Neste ponto, não. Só exércitos normais já seriam ruins o bastante, he he."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You know there's too much politics in the world. I keep telling my boy\r\n that these politicians can't wait to blow up the world again. That's why I'm\r\n living off the land, to avoid the politicians! Only way to live.",
+   "pt": "Sabe, tem política demais no mundo. Eu vivo dizendo ao meu garoto que esses políticos não veem a hora de explodir o mundo de novo. É por isso que eu vivo da terra, pra fugir dos políticos! Único jeito de viver."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Now that's rather personal information there. I've killed men for asking\r\n less, just ask the boy. But I think you look like an honest person, so\r\n I'll let it slide this time.",
+   "pt": "Essa é uma informação bem pessoal. Já matei homem por perguntar menos, pergunte ao garoto. Mas você me parece uma pessoa honesta, então vou deixar passar desta vez."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Well, I've fished this place for the last five years and it keeps\r\n getting worse and worse. I think it's Skunk, the three-eyed giant catfish, that\r\n keeps scaring everything away from my spot.",
+   "pt": "Bom, faz cinco anos que eu pesco neste lugar e só piora. Acho que é o Skunk, o bagre gigante de três olhos, que fica espantando tudo do meu ponto."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "But I'm gonna get that fish, just you wait. It's getting personal\r\n between us, and only one of us is gonna walk away, believe me. I'm more serious\r\n than the Brotherhood of Steel about this.",
+   "pt": "Mas eu vou pegar esse peixe, pode esperar. A coisa ficou pessoal entre nós, e só um dos dois vai sair daqui andando, acredite. Estou mais decidido do que a Irmandade do Aço nisso."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Now you'll probably kill me, but if I don't stand up to you, I'll be\r\n setting a bad example for the boy. See my dilemma? Why don't you just walk\r\n away and make it easier for both of us!",
+   "pt": "Agora você provavelmente vai me matar, mas se eu não enfrentar você, vou dar mau exemplo pro garoto. Está vendo o meu dilema? Por que você não vai embora e facilita as coisas pra nós dois?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm not walking away, and you won't be walking at all unless you do\r\n what I say.",
+   "pt": "Eu não vou embora, e você não vai andar mais nunca se não fizer o que eu mandar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Shut up and die!",
+   "pt": "Cale a boca e morra!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Fine. I'll leave you in peace.",
+   "pt": "Está bem. Vou deixar você em paz."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Son, I think you've been wandering the wastes a little too long.",
+   "pt": "Filho, acho que você andou vagando pelos Ermos tempo demais."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Miss, I think you've been wandering the wastes a little too long.",
+   "pt": "Moça, acho que você andou vagando pelos Ermos tempo demais."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Try some of this.",
+   "pt": "Experimente um pouco disto."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Try some of . . . oh damn, where did I put it . . .",
+   "pt": "Experimente um pouco de... ah, droga, onde foi que eu pus isso..."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, I heard about a big Vault way to the East, and reports of a secret\r\n Vault somewhere down south. And there may be some chips in Junktown and the Hub.\r\n Hope that helps.",
+   "pt": "Bom, ouvi falar de um Refúgio enorme bem longe, a leste, e de boatos sobre um Refúgio secreto em algum lugar ao sul. E pode ser que tenha uns chips em Junktown e no Hub. Espero que ajude."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I hate to be inhospitable, but I need quiet for my fishing, so I'd\r\n appreciate it if you'd keep quiet and let me get back to work before me and my\r\n boy starve. And good luck killing those varmints.",
+   "pt": "Odeio ser inospitaleiro, mas preciso de silêncio pra pescar, então agradeço se você fizer silêncio e me deixar voltar ao trabalho antes que eu e o meu garoto morramos de fome. E boa sorte matando esses bichos."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Mutant armies? Just plain armies would be bad enough. I heard tell that\r\n someone's been harassing the ghouls over in Necropolis, but that was a while\r\n ago.",
+   "pt": "Exércitos de mutantes? Só exércitos normais já seriam ruins o bastante. Ouvi dizer que alguém andou atormentando os Necróticos lá em Necropolis, mas faz um tempo."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Now that's a personal question. My mother's womb, of course, but that's\r\n a little too flip. I don't have a home no more. Me and my boy just wander and\r\n try to survive.",
+   "pt": "Essa é uma pergunta pessoal. Do ventre da minha mãe, claro, mas isso seria meio debochado. Eu não tenho mais casa. Eu e o meu garoto só andamos por aí tentando sobreviver."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I do know where some caches are stored, but that's my secret.",
+   "pt": "Eu sei onde tem uns esconderijos de suprimentos, mas isso é segredo meu."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well, it's kill or be killed - the Law of the Wastes - out here, but I'll\r\n tell you what. You keep killing monsters and I'll give you some supplies.",
+   "pt": "Bom, é matar ou morrer, a Lei dos Ermos, aqui fora, mas vou te dizer uma coisa. Continue matando monstros e eu te dou uns suprimentos."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yeah you are. But what the hell does 'runk' mean? Whatever it is, I\r\n hope it's friendly.",
+   "pt": "É, você é. Mas o que diabos quer dizer \"runk\"? Seja o que for, espero que seja amigável."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Now I'm hurt. Here I go, out of my way to be neighborly, and you accuse\r\n me of rambling! Well! I don't offend easy, but you just gone and made me mad\r\n enough to nuke someone.",
+   "pt": "Agora eu me ofendi. Aqui estou eu, saindo do meu caminho pra ser gentil, e você me acusa de falar demais! Pois bem! Eu não me ofendo fácil, mas você acabou de me deixar com raiva o bastante pra explodir alguém."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Anyhow, why don't you just get outta here. Git!",
+   "pt": "De qualquer forma, por que você não dá o fora daqui? Fora!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you kindly.",
+   "pt": "Muito obrigado."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What do you want to talk about?",
+   "pt": "Sobre o que você quer conversar?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'm trying to find a water chip.",
+   "pt": "Estou tentando encontrar um chip de água."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'm trying to find out about some mutant armies.",
+   "pt": "Estou tentando descobrir algo sobre uns exércitos de mutantes."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What can you tell me about the Brotherhood?",
+   "pt": "O que você pode me dizer sobre a Irmandade?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What can you tell me about the Boneyard?",
+   "pt": "O que você pode me dizer sobre o Boneyard?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I'm sorry friend, I don't think I can help you.",
+   "pt": "Sinto muito, acho que não posso ajudar você."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "'Runk' ain't the same as keeping quiet. Now shut yer yap and get outta here.",
+   "pt": "\"Runk\" não é a mesma coisa que ficar quieto. Agora feche essa matraca e dê o fora daqui."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Fine. Take what you want and get out.",
+   "pt": "Tudo bem. Pegue o que quiser e vá embora."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You really aren't very friendly, are you?",
+   "pt": "Você não é muito gentil, não é?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "You'll forgive me if I ain't more appreciative, but I think you should\r\n just leave.",
+   "pt": "Me perdoe se não sou mais agradecido, mas acho que você devia simplesmente ir embora."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I try to avoid them if I can. Their patrols can be pretty nasty if they\r\n decide not to take a liking to you.",
+   "pt": "Eu tento evitá-los se puder. As patrulhas deles podem ser bem desagradáveis se resolverem não ir com a sua cara."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That's down on the coast. I hear stories about gangs running amok and all\r\n sorts of things that I don't want the boy to see, so I'm staying away from that\r\n place!",
+   "pt": "Fica lá na costa. Ouço histórias de gangues descontroladas e todo tipo de coisa que eu não quero que o garoto veja, então estou longe daquele lugar!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Now put that thing away before you hurt someone. A man can't have a civil\r\n conversation when there are weapons drawn.",
+   "pt": "Agora guarde essa coisa antes que alguém se machuque. Um homem não consegue ter uma conversa civilizada com armas apontadas."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Son, there's nothing like a battle between a fish and a man.",
+   "pt": "Filho, não há nada como uma batalha entre um peixe e um homem."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Son, did I ever tell you about the time I caught the giant eel . . .",
+   "pt": "Filho, eu já contei a vez que eu peguei a enguia gigante..."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Son, don't talk back to your father!",
+   "pt": "Filho, não responda ao seu pai!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Maybe this time I'll catch that three-eyed catfish.",
+   "pt": "Talvez desta vez eu pegue aquele bagre de três olhos."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Dinner's coming right up!",
+   "pt": "O jantar já vai sair!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "There's nothing like the taste of a juicy fish on an open fire.",
+   "pt": "Não há nada como o gosto de um peixe suculento na fogueira."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Quiet son, you're scaring away the fish.",
+   "pt": "Silêncio, filho, você está espantando os peixes."
+  }
+ ]
+}

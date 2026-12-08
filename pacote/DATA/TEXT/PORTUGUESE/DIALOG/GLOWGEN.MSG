@@ -1,0 +1,7 @@
+{100}{}{Você vê um gerador.}
+{101}{}{Os geradores estão ligados.}
+{102}{}{Estes geradores parecem estar offline. Você se pergunta se consegue reiniciá-los.}
+{103}{}{Os geradores já estão ligados.}
+{104}{}{Você liga os geradores e todos os sistemas parecem voltar a ficar online.}
+{105}{}{Você não conseguiu ligar os geradores.}
+{106}{}{Você não tem o conhecimento necessário para consertar este sistema.}

@@ -1,0 +1,9 @@
+{100}{}{É um caça-níquel com a imagem de uma explosão nuclear na lateral. Custa $20 para jogar.}
+{101}{}{Você põe $20 no caça-níquel e puxa a alavanca engordurada.}
+{102}{}{DING! DING! DING!}
+{103}{}{Você tira três bombas nucleares. Excelente! $}
+{104}{}{ caem na bandeja e você os recolhe depressa.}
+{105}{}{Ding! Ding! Ding!}
+{106}{}{Você tira três bombas. Ganhou! $30 caem na bandeja e você os recolhe depressa.}
+{107}{}{Ah, que pena! Você perdeu.}
+{108}{}{Você não tem dinheiro suficiente para jogar.}

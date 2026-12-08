@@ -1,0 +1,292 @@
+{
+ "arquivo": "DIALOG/RADIO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "radio",
+   "pt": "rádio"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "[There is a squeal of static, then you hear a deep voice over the\r\n radio.] Command to patrol, command to patrol. What is your status?\r\n Over.",
+   "pt": "[Há um chiado de estática, e então você ouve uma voz grave pelo rádio.] Comando para patrulha, comando para patrulha. Qual é a sua situação? Câmbio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Eek!",
+   "pt": "Ai!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Uh, nothing is wrong here. We're fine, uh, how are you?",
+   "pt": "Hã, não há nada de errado aqui. Estamos bem, hã, e vocês?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Command, we are under attack by a large group of armed\r\n humans. Request assistance. Over.",
+   "pt": "Comando, estamos sob ataque de um grande grupo de humanos armados. Solicitamos reforços. Câmbio."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Help! Unknown attackers! Heavy damage! Coordinates follow: 10 . . . Argh!",
+   "pt": "Socorro! Atacantes desconhecidos! Danos pesados! Coordenadas a seguir: 10... Argh!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Understood, patrol. We are sending assistance now. Over.",
+   "pt": "Entendido, patrulha. Estamos enviando reforços agora. Câmbio."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who is this? What is your purpose?",
+   "pt": "Quem fala? Qual é o seu propósito?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "My purpose is to shut the hell up.",
+   "pt": "O meu propósito é calar a boca de uma vez."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm, uh, oh, never mind. I'm just going to kill you all anyways.",
+   "pt": "Eu sou, hã, ah, deixa para lá. Eu vou matar todos vocês de qualquer jeito."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This is, hmm, Fred. My purpose is patrol. I guess I'm a, uh,\r\n little dazed after that fall.",
+   "pt": "Aqui é, hmm, o Fred. O meu propósito é a patrulha. Acho que estou meio, hã, tonto depois daquela queda."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Understood, patrol. What are your coordinates?",
+   "pt": "Entendido, patrulha. Quais são as suas coordenadas?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "224 by 104.",
+   "pt": "224 por 104."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Four miles, south-southwest.",
+   "pt": "Quatro milhas ao sul-sudoeste."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Gamma sector, at Omicron-Delta-Beta.",
+   "pt": "Setor Gama, em Ômicron-Delta-Beta."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Understood, patrol. Command, out.",
+   "pt": "Entendido, patrulha. Comando, desligo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Understood, patrol. We are sending reinforcements.",
+   "pt": "Entendido, patrulha. Estamos enviando reforços."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Ah, that explains it. We are sending help now.",
+   "pt": "Ah, isso explica. Estamos enviando ajuda agora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Roger, patrol. We're sending help now! Hold on!",
+   "pt": "Entendido, patrulha. Estamos enviando ajuda agora! Aguentem firmes!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "There is only static on the radio.",
+   "pt": "Só há estática no rádio."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You hear some chatter on the radio. You listen for a\r\n while, and discover nothing of importance.",
+   "pt": "Você ouve uma conversa no rádio. Escuta por um tempo e não descobre nada importante."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "The radio has a red blinking light. You hear a high\r\n pitched squealing over the radio speaker.",
+   "pt": "O rádio tem uma luz vermelha piscando. Você ouve um chiado agudo no alto-falante do rádio."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "It sounds like encrypted audio.",
+   "pt": "Parece áudio criptografado."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You send the command code to toggle the force field\r\n settings.",
+   "pt": "Você envia o código de comando para alternar as configurações do campo de força."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "There is only quiet static on the radio channel.",
+   "pt": "Há apenas uma estática baixa no canal do rádio."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "The radio is not functioning.",
+   "pt": "O rádio não está funcionando."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "This radio is in perfect condition. The source\r\n of the problem must be external.",
+   "pt": "Este rádio está em perfeito estado. A origem do problema deve ser externa."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "There is nothing but the squeal of encrypted data\r\n over the radio.",
+   "pt": "Não há nada além do chiado de dados criptografados no rádio."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "[Squeal-snick-pop] Command here, go ahead patrol.",
+   "pt": "[Chiado-estalo-pop] Aqui é o Comando, prossiga, patrulha."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Ack!",
+   "pt": "Aah!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, sorry, Command. I hit the talk button by mistake.",
+   "pt": "Hã, desculpe, Comando. Apertei o botão de falar sem querer."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Intruders in the base! Sound the alert!",
+   "pt": "Intrusos na base! Soar o alerta!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Roger Patrol, Command out.",
+   "pt": "Entendido, patrulha. Comando, desligo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "[You dial the frequency of the radio to the security control\r\n channel] [Click!] Enter access number. [Click!]",
+   "pt": "[Você sintoniza o rádio no canal de controle de segurança] [Clique!] Digite o número de acesso. [Clique!]"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Uh, 69.",
+   "pt": "Hã, 69."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "5566534571",
+   "pt": "5566534571"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "End access.",
+   "pt": "Encerrar acesso."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Automatic security channel shutdown.",
+   "pt": "Desligamento automático do canal de segurança."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You gain 1,500 experience points for tricking the mutant guards.",
+   "pt": "Você ganha 1.500 pontos de experiência por enganar os guardas mutantes."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You gain 2,000 experience points for sneaking into the depths of the\r\n military base without getting caught (yet) . . .",
+   "pt": "Você ganha 2.000 pontos de experiência por se infiltrar nas profundezas da base militar sem chamar atenção (ainda)..."
+  }
+ ]
+}

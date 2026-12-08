@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/CORECOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This computer monitors the machines maintaining the Vault.",
+   "pt": "Este computador monitora as máquinas que mantêm o Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Most of your computer access has been removed by order\r\n of the Vault AI system.",
+   "pt": "Boa parte do seu acesso aos computadores foi removida por ordem do sistema de IA do Refúgio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This is the Vault 13 Central Computer Core.\r\n It controls most of the workstations you\r\n find in the Vault.",
+   "pt": "Este é o Núcleo Central de Computação do Refúgio 13. Ele controla a maioria das estações de trabalho que você encontra no Refúgio."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fiddle with the computer but don't really find out anything else\r\n about it.",
+   "pt": "Você mexe no computador, mas não descobre mais nada sobre ele."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There are lots of blinking lights on this thing.",
+   "pt": "Há muitas luzes piscando nesta coisa."
+  }
+ ]
+}

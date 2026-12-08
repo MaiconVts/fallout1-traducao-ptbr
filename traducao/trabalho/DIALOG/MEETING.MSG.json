@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/MEETING.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You know this to be the meeting room for the Vault.\r\n Where the emergency supply cabinet would be is\r\n buried under tons of rock.",
+   "pt": "Você sabe que esta é a sala de reuniões do Refúgio. O lugar onde ficaria o armário de suprimentos de emergência está soterrado sob toneladas de rocha."
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "arquivo": "DIALOG/JTRAIDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a raider who seems crazed.",
+   "pt": "Você vê um invasor que parece enlouquecido."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "That's it! Don't come any closer. I'll off her. I swear.",
+   "pt": "Chega! Não chegue mais perto. Eu mato ela. Juro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Nung!",
+   "pt": "Nung!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Don't do it!",
+   "pt": "Não faça isso!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "If you don't let her go, I'm gonna kill you.",
+   "pt": "Se você não soltar ela, eu mato você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "There is no need for violence. Let's talk about this.",
+   "pt": "Não há necessidade de violência. Vamos conversar sobre isso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What? You just want to kill me, don't you?\r\n Just remember, this is your fault.",
+   "pt": "O quê? Você só quer me matar, não é? Só lembre que a culpa é sua."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Any why not? She's just a whore.",
+   "pt": "E por que não? Ela é só uma puta."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "She has as much right to live as you do.",
+   "pt": "Ela tem tanto direito de viver quanto você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No. No way. Not this bitch.",
+   "pt": "Não. De jeito nenhum. Essa vadia não."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What world do you live in? Out here in the real world, blood flows, man.\r\n Blood flows, and it's gonna spill all over this room if you don't get out of here.",
+   "pt": "Em que mundo você vive? Aqui no mundo real o sangue corre. O sangue corre, e vai se espalhar por todo este quarto se você não sair daqui."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "We can talk this over. What can I do to help?",
+   "pt": "Podemos conversar sobre isso. O que posso fazer para ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ok, ok. I'm backing off. You don't have to worry about me.",
+   "pt": "Tá, tá. Estou recuando. Você não precisa se preocupar comigo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Geez, that's funny. Who says I want help?",
+   "pt": "Nossa, que engraçado. Quem disse que eu quero ajuda?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You do. By holding this woman hostage, you're asking\r\n for help. I can help.",
+   "pt": "Você. Ao manter essa mulher como refém, você está pedindo ajuda. Eu posso ajudar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I gotta think about this. Give me a moment.",
+   "pt": "Preciso pensar sobre isso. Me dê um momento."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yeah. Don't try anything, or she gets it.",
+   "pt": "É. Não tente nada, ou ela paga."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "man",
+   "pt": "homem"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "woman",
+   "pt": "mulher"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Oh, big man. Let's see you try. But first . . .",
+   "pt": "Ah, grandalhão. Vamos ver você tentar. Mas antes..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh, big woman. Let's see you try. But first . . .",
+   "pt": "Ah, grandalhona. Vamos ver você tentar. Mas antes..."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Stay back . . . I don't want to hurt her, but I will.",
+   "pt": "Fique longe... Eu não quero machucar ela, mas vou machucar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Don't, or I'll have to hurt you.",
+   "pt": "Não faça isso, ou vou ter que machucar você."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Why do you want to hurt her?",
+   "pt": "Por que você quer machucar ela?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Try it, and she dies first. Now, what were you saying?",
+   "pt": "Tente, e ela morre primeiro. Agora, o que você estava dizendo?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "It'll be hard to hurt her with that hole in your head.",
+   "pt": "Vai ser difícil machucar ela com esse buraco na sua cabeça."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Ok, but you got to keep talking to me.",
+   "pt": "Tá, mas você tem que continuar falando comigo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What hole?",
+   "pt": "Que buraco?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "The one I'm gonna put there right now.",
+   "pt": "O que eu vou fazer aí agora mesmo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'll keep talking as long as you do,\r\n but try anything tricky, and she'll take the fall.",
+   "pt": "Eu continuo falando enquanto você falar, mas tente qualquer coisa esperta e ela paga o pato."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I don't have to do anything. You got to do it, and\r\n you ain't doing so hot.",
+   "pt": "Eu não tenho que fazer nada. Você é que tem que fazer, e não está indo nada bem."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "She laughed at me. They all laughed at me. I'll make 'em pay, I swear.",
+   "pt": "Ela riu de mim. Todos riram de mim. Eu faço eles pagarem, juro."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I trust you. Let's work through this, ok?",
+   "pt": "Eu confio em você. Vamos resolver isso, tá?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Maybe. I dunno.",
+   "pt": "Talvez. Sei lá."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "guy",
+   "pt": "cara"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "gal",
+   "pt": "moça"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You sound like an all right kind of guy. No one ever wanted to help me before. I think we can talk some more.",
+   "pt": "Você parece um cara legal. Ninguém nunca quis me ajudar antes. Acho que podemos conversar mais um pouco."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You sound like an all right kind of gal. No one ever wanted to help me before. I think we can talk some more.",
+   "pt": "Você parece uma moça legal. Ninguém nunca quis me ajudar antes. Acho que podemos conversar mais um pouco."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Just leave me alone. I hate you! You are the devil.\r\n I won't listen to you.",
+   "pt": "Me deixe em paz. Eu odeio você! Você é o diabo. Eu não vou ouvir você."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Have it your way.",
+   "pt": "Como quiser."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You have to hear me out. Your life, and the life of the\r\n girl, depend on it.",
+   "pt": "Você tem que me ouvir. A sua vida e a vida da garota dependem disso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Just relax. I won't harm you. I just want to listen\r\n to what you have to say.",
+   "pt": "Relaxe. Não vou te fazer mal. Só quero ouvir o que você tem a dizer."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "There you go again, threatening me. Die!!",
+   "pt": "Lá vem você ameaçando de novo. Morra!!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I won't listen to you. You're just going to trick me with\r\n your words. I don't believe you. Go away.",
+   "pt": "Eu não vou ouvir você. Você só vai me enganar com suas palavras. Eu não acredito em você. Vá embora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You might have a point. Prove it to me.",
+   "pt": "Talvez você tenha razão. Prove isso para mim."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Where do we go from here?",
+   "pt": "E agora, para onde vamos?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You tell me. You're in charge.",
+   "pt": "Você que me diga. Você é quem manda."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I want some money, and I want to get out of here peacefully.\r\n No one follows me.",
+   "pt": "Quero dinheiro, e quero sair daqui em paz. Ninguém me segue."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sorry, we can't do that.",
+   "pt": "Desculpe, não podemos fazer isso."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "No money, but you can just walk away.\r\n No one will do anything. I promise.",
+   "pt": "Nada de dinheiro, mas você pode simplesmente ir embora. Ninguém vai fazer nada. Prometo."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Ok, but you have to let the girl go first.\r\n Show me some trust, and I'll trust you.",
+   "pt": "Tá, mas você tem que soltar a garota primeiro. Mostre um pouco de confiança, e eu confio em você."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You lied to me!",
+   "pt": "Você mentiu para mim!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Ok. I want $100. Then we walk out of here.\r\n No one follows me, and I'll let her go when we get to the edge of town.",
+   "pt": "Tá. Quero $100. Depois a gente sai daqui. Ninguém me segue, e eu solto ela quando chegarmos à beira da cidade."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Here's your money.",
+   "pt": "Aqui está o seu dinheiro."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I don't have that kind of cash on me.",
+   "pt": "Eu não tenho essa grana comigo."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Then I guess she gets it.",
+   "pt": "Então acho que ela paga."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That's ok, I guess.",
+   "pt": "Tudo bem, acho."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I don't like it. What stops you from just shooting me in the back\r\n when I walk out of here?",
+   "pt": "Não gostei. O que impede você de simplesmente atirar nas minhas costas quando eu sair daqui?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I won't shoot you. Trust me.",
+   "pt": "Eu não vou atirar em você. Confie em mim."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Nothing, you'll just have to believe what I say.",
+   "pt": "Nada, você só vai ter que acreditar no que eu digo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "No way! I don't trust you!",
+   "pt": "De jeito nenhum! Eu não confio em você!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "All right. We'll see what happens, won't we.",
+   "pt": "Tá bom. Vamos ver o que acontece, não é."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Here's $100. Have a good day.",
+   "pt": "Aqui estão $100. Tenha um bom dia."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You can leave peacefully.",
+   "pt": "Você pode ir embora em paz."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I want my money. I want $200.",
+   "pt": "Quero o meu dinheiro. Quero $200."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I don't have enough money.",
+   "pt": "Eu não tenho dinheiro suficiente."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You seem like a liar and a cheat to me.",
+   "pt": "Você me parece do tipo que mente e trapaceia."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Feeling's mutual bud. Let the girl go.",
+   "pt": "O sentimento é mútuo. Solte a garota."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "man",
+   "pt": "homem"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "woman",
+   "pt": "mulher"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Why don't you pick on me instead of her?\r\n See what a real man can do.",
+   "pt": "Por que não se mete comigo em vez dela? Veja o que um homem de verdade faz."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Why don't you pick on me instead of her?\r\n See what a real woman can do.",
+   "pt": "Por que não se mete comigo em vez dela? Veja o que uma mulher de verdade faz."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "No! Don't tell me what to do! You can't tell me what to do!",
+   "pt": "Não! Não me diga o que fazer! Você não pode me dizer o que fazer!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Yeah, I'm gonna show you.",
+   "pt": "É, eu vou te mostrar."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You just cost this whore her life!",
+   "pt": "Você acabou de condenar esta puta à morte!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Leave me alone, dammit!",
+   "pt": "Me deixe em paz, droga!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "The raider, intent upon his business, ignores you.",
+   "pt": "O invasor, concentrado no que está fazendo, ignora você."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Hmmm . . .",
+   "pt": "Hmmm..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Hey, let's get it on, baby. I got the cash if you've got the time.",
+   "pt": "Ei, vamos nessa, gata. Eu tenho a grana se você tiver tempo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You don't talk to me like that, bitch! Nobody talks to me like that!",
+   "pt": "Não fale assim comigo, vadia! Ninguém fala assim comigo!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "That just cost you your life!",
+   "pt": "Isso acabou de custar a sua vida!"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Your carefully-placed blow knocks the raider unconscious. He collapses\r\n like a rag doll.",
+   "pt": "Seu golpe bem calculado nocauteia o invasor. Ele desaba como um boneco de pano."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "You might be able to sneak up on the raider if you're careful.",
+   "pt": "Você talvez consiga chegar de mansinho no invasor, se tomar cuidado."
+  }
+ ]
+}

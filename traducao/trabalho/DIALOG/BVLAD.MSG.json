@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/BVLAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You begin climbing the ladder.",
+   "pt": "Você começa a subir a escada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You slip off the ladder and plummet into the darkness below.\r\n You land with a crash, but take no damage.",
+   "pt": "Você escorrega da escada e despenca na escuridão lá embaixo. Você cai com estrondo, mas não sofre nenhum dano."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You slip off the ladder and plummet into\r\n the darkness below. You land with a crash and take ",
+   "pt": "Você escorrega da escada e despenca na escuridão lá embaixo. Você cai com estrondo e sofre "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " damage.",
+   "pt": " de dano."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You fall off the ladder near the bottom.",
+   "pt": "Você cai da escada perto do fim."
+  }
+ ]
+}

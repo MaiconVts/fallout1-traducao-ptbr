@@ -1,0 +1,12 @@
+{100}{}{Esta é uma ogiva nuclear.}
+{101}{}{Há cabos ligando o computador de acesso à ogiva atrás dele.}
+{102}{}{Você armou a ogiva. Um cronômetro de quatro minutos iniciou a contagem regressiva.}
+{103}{}{Você desarmou a ogiva nuclear.}
+{104}{}{BUUUUUUUUUM! [Você detonou a bomba nuclear!]}
+{105}{}{Isso parece não estar funcionando.}
+{106}{}{A contagem regressiva continua... talvez você deva cortar aquele fio vermelho.}
+{107}{}{Talvez você precise usar a chave também.}
+{108}{}{Esta é uma ogiva nuclear. Ela é controlada pelo computador ligado a ela pelos cabos.}
+{109}{}{Não há nada nesta ogiva nuclear que precise de conserto.}
+{110}{}{Não há nada nesta ogiva nuclear que possa ser arrombado.}
+{111}{}{Esta é uma armadilha enorme que não pode ser desarmada nem armada daqui.}

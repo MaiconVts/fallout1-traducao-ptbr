@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/HUBSMITY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Smitty.",
+   "pt": "Você vê Smitty."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You wanna talk after what you've pulled? Screw you!",
+   "pt": "Quer conversar depois do que você aprontou? Dane-se!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The boss said get lost, so get lost!",
+   "pt": "O chefe mandou sumir, então suma!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We don't talk to no outsiders!",
+   "pt": "Não falamos com forasteiros!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi yourself. Go blow smoke somewhere else.",
+   "pt": "Oi pra você também. Vá soprar fumaça em outro lugar."
+  }
+ ]
+}

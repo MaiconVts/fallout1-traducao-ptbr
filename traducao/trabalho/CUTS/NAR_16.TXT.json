@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_16.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The Followers of the Apocalypse rise to become a major influence in New California.",
+   "pt": "Os Seguidores do Apocalipse se tornam uma grande influência em Nova Califórnia."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "With your help, they gain control of the LA Boneyard.",
+   "pt": "Com a sua ajuda, eles assumem o controle do Boneyard de LA."
+  }
+ ]
+}

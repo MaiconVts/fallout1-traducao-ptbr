@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/ZACK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Zack.",
+   "pt": "Você vê Zack."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Gun Runner.",
+   "pt": "Você vê um Gun Runner."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi, I'm Zack. You want to buy weapons? Let me see what you have to trade.",
+   "pt": "Oi, sou o Zack. Quer comprar armas? Deixe-me ver o que você tem para trocar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Certo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Can you give me a discount?",
+   "pt": "Pode me dar um desconto?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You want to buy weapons? Let me see what you have to trade.",
+   "pt": "Quer comprar armas? Deixe-me ver o que você tem para trocar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sorry to bother you.",
+   "pt": "Desculpe o incômodo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nice doing business with you.",
+   "pt": "Foi bom fazer negócio com você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ok. Come back if you need anything.",
+   "pt": "Certo. Volte se precisar de alguma coisa."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You'd better make up your mind fast. Are you here to\r\n buy equipment, or did you just come here to get shot?",
+   "pt": "É melhor se decidir logo. Você veio comprar equipamento ou só veio aqui para levar um tiro?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You have a real attitude problem.",
+   "pt": "Você tem um sério problema de atitude."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sorry, maybe I could use some equipment after all.",
+   "pt": "Desculpe, talvez eu até precise de algum equipamento, afinal."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What the hell are you doing here then?",
+   "pt": "Então que diabos você está fazendo aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yeah, well until Gabriel says so, you've gotta pay\r\n full price like everybody else.",
+   "pt": "É, bom, até o Gabriel dizer o contrário, você paga o preço cheio como todo mundo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I don't know about that.",
+   "pt": "Não sei não."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Show me what you have anyway.",
+   "pt": "Mostre o que você tem mesmo assim."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Great! Show me what you got.",
+   "pt": "Ótimo! Mostre o que você tem."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll stop by later for that discount.",
+   "pt": "Passo aqui depois para pegar esse desconto."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Can I get a better discount?",
+   "pt": "Posso conseguir um desconto melhor?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry.  I've given you the best discount I can.",
+   "pt": "Desculpe. Já dei o melhor desconto que posso."
+  }
+ ]
+}

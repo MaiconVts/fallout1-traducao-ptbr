@@ -1,0 +1,236 @@
+{
+ "arquivo": "DIALOG/GANGER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul gang member.",
+   "pt": "Você vê um membro de gangue necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What are you doing here? Answer wisely - this could be your\r\n only chance . . .",
+   "pt": "O que você está fazendo aqui? Responda com cuidado, essa pode ser a sua única chance..."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm looking for the boss.",
+   "pt": "Estou procurando o chefe."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This building is condemned - I've come to serve final notice.",
+   "pt": "Este prédio foi condenado. Vim entregar o aviso final."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, just looking around.",
+   "pt": "Foi mal, só estou dando uma olhada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Duh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Set ain't here, so git.",
+   "pt": "O Set não tá aqui, então some."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Oh, OK. Bye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, when I find that son of a bitch, I'm gonna make it\r\n so no one can find him.",
+   "pt": "Bem, quando eu encontrar aquele filho da puta, vou fazer com que ninguém mais o encontre."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, you'll just have to be my punching bag, then.",
+   "pt": "Bem, então você vai ter que ser o meu saco de pancada."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You gots some mental problems to work out. Set's not gonna\r\n let some loser like you take 'em down. He's got the guards\r\n and he's got the guns.",
+   "pt": "Cê tem uns problemas na cabeça pra resolver. O Set não vai deixar um perdedor como você derrubar ele. Ele tem os guardas e tem as armas."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "How many guards?",
+   "pt": "Quantos guardas?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Set keeps at least two guards around him at all times,\r\n but he can call on more then ten if he needs it. And\r\n when he's in his throne room, those ten guards are seconds\r\n away.",
+   "pt": "O Set mantém pelo menos dois guardas por perto o tempo todo, mas pode chamar mais de dez se precisar. E quando ele tá no salão do trono, esses dez guardas tão a segundos de distância."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "So what are you doing here?",
+   "pt": "Então o que você está fazendo aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I ain't telling ya' that. Whadda ya' think I am, stupid?\r\n Now git . . .",
+   "pt": "Isso eu num falo. Cê acha que eu sou burro? Agora some..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm supposed to make sure no one goes by. Dis is Zombie house.",
+   "pt": "Eu tenho que garantir que ninguém passe. Aqui é a casa dos Zumbis."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What's a Zombie?",
+   "pt": "O que é um Zumbi?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, you have a nice day.",
+   "pt": "Bem, tenha um bom dia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Not a what . . . A WHO. We are the Zombies. If we do good, Set'll make\r\n us one of his guards. Now that's all I'm gonna tell you.",
+   "pt": "Não é \"o quê\"... é \"QUEM\". Nós somos os Zumbis. Se a gente se der bem, o Set faz da gente guarda dele. Isso é tudo que eu vou falar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Why do you want to be one of his guards?",
+   "pt": "Por que você quer ser um dos guardas dele?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I said dat's all I'm gonna tell ya'. Now git.",
+   "pt": "Já falei que é só isso que eu vou falar. Agora some."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You crazy. What do you think dis is? You better leave.",
+   "pt": "Cê tá maluco. O que cê acha que é isso aqui? Melhor ir embora."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Nah, I want to go in.",
+   "pt": "Não, eu quero entrar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "OK, I'm out of here.",
+   "pt": "Tá, já tô saindo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I don't think so. Get out before I call the boyz over and\r\n dance on your face.",
+   "pt": "Acho que não. Vaza antes que eu chame a rapaziada e dance na sua cara."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Is that a threat?",
+   "pt": "Isso é uma ameaça?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "It was. Now it's a fact. ZOMBIES!",
+   "pt": "Era. Agora é um fato. ZUMBIS!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Stay away from dis place if you value yer life.",
+   "pt": "Fique longe desse lugar se dá valor à sua vida."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "HEY, ZOMBIES, WE GOT US A PUNCHIN' BAG!",
+   "pt": "EI, ZUMBIS, ACHAMOS UM SACO DE PANCADA!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You should git.",
+   "pt": "Cê devia sumir."
+  }
+ ]
+}

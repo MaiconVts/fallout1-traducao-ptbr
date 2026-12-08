@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/VASQUEZ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Vasquez, the mercenary desperado.",
+   "pt": "Você vê Vasquez, o mercenário foragido."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a seedy-looking gunman.",
+   "pt": "Você vê um pistoleiro de aparência suspeita."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I do not work for the weak of mind. You leave now.",
+   "pt": "Eu não trabalho para gente de mente fraca. Vá embora agora."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You have not heard of me? I am hurt! My name is Vasquez\r\n Villanova Hernandez Ortega. I am a famous desperado,\r\n my friend. And, if you have need, I am a gun for hire.",
+   "pt": "Nunca ouviu falar de mim? Estou ferido! Meu nome é Vasquez Villanova Hernandez Ortega. Sou um famoso foragido, meu amigo. E, se precisar, sou uma arma de aluguel."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Really? How much do you cost?",
+   "pt": "É mesmo? Quanto você cobra?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "See you around, maybe . . . good luck. Heh.",
+   "pt": "A gente se vê por aí, talvez... boa sorte. Hê."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Ahh, straight to the point, my friend. Excellent. I will help\r\n you around town for a measly $500 a week. My services are\r\n not cheap, but then again, I am worth it.",
+   "pt": "Ahh, direto ao ponto, meu amigo. Excelente. Ajudarei você pela cidade por meros $500 por semana. Meus serviços não são baratos, mas, por outro lado, eu valho a pena."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Great, I'll hire you. Here's $500.",
+   "pt": "Ótimo, eu contrato você. Aqui estão $500."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Sorry to bother you, but I don't think I need your\r\n services.",
+   "pt": "Desculpe incomodar, mas acho que não preciso dos seus serviços."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I am sorry, my friend, but I do not work for\r\n imaginary money. I need cold, hard cash.",
+   "pt": "Sinto muito, meu amigo, mas não trabalho por dinheiro imaginário. Preciso de dinheiro vivo, em espécie."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Excellent. I am yours. Let us go, this place bores me.",
+   "pt": "Excelente. Sou seu. Vamos, este lugar me entedia."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Lead on, I am yours to command!",
+   "pt": "Pode ir na frente, estou às suas ordens!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Let us get something to drink!",
+   "pt": "Vamos beber alguma coisa!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Where shall we go first?",
+   "pt": "Aonde vamos primeiro?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "As long as you stay in Junktown, I am yours. I do not\r\n like leaving this town.",
+   "pt": "Enquanto você ficar em Junktown, sou seu. Não gosto de sair desta cidade."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Did you know that I have a bounty on my head?\r\n It is too small, however.",
+   "pt": "Sabia que há uma recompensa pela minha cabeça? É pequena demais, porém."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Ah, my friend. It is good to see you again.",
+   "pt": "Ah, meu amigo. É bom ver você de novo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I want to hire you for a week.",
+   "pt": "Quero contratar você por uma semana."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Nice meeting you again.",
+   "pt": "Foi bom reencontrar você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Well, maybe it is not so good to see you again. Have\r\n a good day.",
+   "pt": "Bem, talvez não seja tão bom ver você de novo. Tenha um bom dia."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Of course you do. My bill is small, and my worth is\r\n so large. $500, please.",
+   "pt": "Claro que sim. Minha conta é pequena, e o meu valor é tão grande. $500, por favor."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You should not have done that, my soon to be dead\r\n friend.",
+   "pt": "Você não devia ter feito isso, meu futuro defunto amigo."
+  }
+ ]
+}

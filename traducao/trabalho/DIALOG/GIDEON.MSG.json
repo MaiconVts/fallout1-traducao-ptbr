@@ -1,0 +1,656 @@
+{
+ "arquivo": "DIALOG/GIDEON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Gideon, a normal looking human. He is wearing a crown.",
+   "pt": "Você vê Gideon, um humano de aparência normal. Ele usa uma coroa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Jason is a living god! Only the nullified may pass!",
+   "pt": "Jason é um deus vivo! Só os anulados podem passar!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Nullified? Are they somehow restricting your psychic powers by those\r\n devices you are wearing?",
+   "pt": "Anulados? Esses aparelhos que você está usando restringem os seus poderes psíquicos de alguma forma?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who's Jason?",
+   "pt": "Quem é Jason?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you mean by nullified?",
+   "pt": "O que você quer dizer com anulados?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I just killed him, so he must be a dead god, now. Would you like to\r\n join him?",
+   "pt": "Eu acabei de matá-lo, então ele deve ser um deus morto agora. Quer se juntar a ele?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The walls also have minds . . . I saw you . . . tomorrow?",
+   "pt": "As paredes também têm mentes... Eu vi você... amanhã?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Others like you are in the wall?",
+   "pt": "Outros como você estão na parede?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'd like to kill you now. Could you open this force field?",
+   "pt": "Eu gostaria de matar você agora. Pode abrir este campo de força?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Open the forcefield and I'll let you out.",
+   "pt": "Abra o campo de força e eu deixo você sair."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Uh, yeah. Are you the 'experiments' I'm looking for?",
+   "pt": "Ah, sim. Vocês são os \"experimentos\" que eu procuro?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Jason? Who's Jason?",
+   "pt": "Jason? Quem é Jason?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You just said . . . nevermind.",
+   "pt": "Você acabou de dizer... deixa pra lá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Stup.",
+   "pt": "Estúp."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yes, the walls are alive with those that have gone before.",
+   "pt": "Sim, as paredes vivem com aqueles que se foram antes."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What happened to them?",
+   "pt": "O que aconteceu com eles?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh, I've got to go.",
+   "pt": "Ah, preciso ir."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Meeting of the soul . . . melded with, to protect, the Master of all.",
+   "pt": "Encontro da alma... fundida, para proteger, o Mestre de todos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I see. How do I protect myself from the protectors of the Master?",
+   "pt": "Entendo. Como eu me protejo dos protetores do Mestre?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What about the dogs of war?",
+   "pt": "E os cachorros de guerra?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I need to protect the Master. How do I get to him?",
+   "pt": "Preciso proteger o Mestre. Como chego até ele?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I can kill anyone or anything. Open this forcefield and I'll\r\n demonstrate.",
+   "pt": "Eu posso matar qualquer um ou qualquer coisa. Abra este campo de força e eu faço uma demonstração."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "There is only peace and joining . . . the price . . . the pain . . . one must be\r\n blind . . . nulled.",
+   "pt": "Só existe paz e união... o preço... a dor... é preciso ser cego... anulado."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, I need to join. Where can I pick up one of those snazzy nullifiers?",
+   "pt": "Bem, eu preciso me unir. Onde posso arranjar um desses anuladores bacanas?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Great! How do I join?",
+   "pt": "Ótimo! Como eu me uno?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'd like to join my gun with your head!",
+   "pt": "Eu gostaria de unir a minha arma com a sua cabeça!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I don't have time for this. Goodbye.",
+   "pt": "Não tenho tempo para isso. Adeus."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I will anoint you . . . I must give what I must not.",
+   "pt": "Eu vou ungir você... devo dar o que não devo dar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "No one's anointing me, you insane bastard!",
+   "pt": "Ninguém vai me ungir, seu louco desgraçado!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Anoint? Anoint me with what?",
+   "pt": "Ungir? Me ungir com o quê?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You cannot kill the genius of . . . the all . . .  you . . . hehf!",
+   "pt": "Você não pode matar o gênio do... tudo... você... hehf!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah, but I can cause it one hell of a lot of pain.",
+   "pt": "Pode ser, mas eu posso causar a ele um inferno de dor."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I don't want to kill. I want to worship.",
+   "pt": "Eu não quero matar. Eu quero adorar."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Obviously. Goodbye.",
+   "pt": "Está na cara. Adeus."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Phlegm! Insubstantial development . . . communication, null . . . end of death.",
+   "pt": "Catarro! Desenvolvimento insubstancial... comunicação, nula... fim da morte."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "The walls also have minds . . . I saw you . . . tomorrow was it?",
+   "pt": "As paredes também têm mentes... Eu vi você... amanhã, não era?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'll take that as a yes.",
+   "pt": "Vou tomar isso como um sim."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Great! How do I join?",
+   "pt": "Ótimo! Como eu me uno?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The blasphemous . . . decompose . . . death will be . . . salvation . . . strong!",
+   "pt": "Os blasfemos... decompor... a morte será... salvação... forte!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "The minds . . . the walls . . . before the great one.",
+   "pt": "As mentes... as paredes... diante do grande."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Those who have gone before . . . must stop your journey.",
+   "pt": "Aqueles que se foram antes... precisam deter a sua jornada."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I need to change that.",
+   "pt": "Preciso mudar isso."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I must complete my journey -- the master wills it.",
+   "pt": "Eu preciso completar a minha jornada -- o Mestre assim deseja."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Who? Did what?",
+   "pt": "Quem? Fez o quê?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yeah, but I can cause them a whole lot of pain.",
+   "pt": "Pode ser, mas eu posso causar a eles um inferno de dor."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sorry to disturb you again. Goodbye.",
+   "pt": "Desculpe incomodar de novo. Adeus."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I'd like to help you escape.",
+   "pt": "Eu gostaria de ajudar você a fugir."
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "You see Moore, a scruffy looking fellow. He is wearing a crown.",
+   "pt": "Você vê Moore, um sujeito de aparência desleixada. Ele usa uma coroa."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "You see a scruffy looking fellow.",
+   "pt": "Você vê um sujeito de aparência desleixada."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "The asphalt shall run red! I will crush!",
+   "pt": "O asfalto correrá vermelho! Eu vou esmagar!"
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "Exactly.",
+   "pt": "Exatamente."
+  },
+  {
+   "i": 56,
+   "n": 204,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 57,
+   "n": 205,
+   "som": "",
+   "en": "Yeah, it'll be red with your blood.",
+   "pt": "É, vai ficar vermelho com o seu sangue."
+  },
+  {
+   "i": 58,
+   "n": 206,
+   "som": "",
+   "en": "Uh, yeah. Goodbye.",
+   "pt": "Ah, sim. Adeus."
+  },
+  {
+   "i": 59,
+   "n": 207,
+   "som": "",
+   "en": "Urgh!",
+   "pt": "Urgh!"
+  },
+  {
+   "i": 60,
+   "n": 208,
+   "som": "",
+   "en": "I will stop the motor! The master gave me the power . . .",
+   "pt": "Eu vou parar o motor! O Mestre me deu o poder..."
+  },
+  {
+   "i": 61,
+   "n": 209,
+   "som": "",
+   "en": "Okay, Hank. I'd like to meet the Master, how do I get there?",
+   "pt": "Certo, Hank. Eu gostaria de conhecer o Mestre. Como chego lá?"
+  },
+  {
+   "i": 62,
+   "n": 210,
+   "som": "",
+   "en": "What motor?",
+   "pt": "Que motor?"
+  },
+  {
+   "i": 63,
+   "n": 211,
+   "som": "",
+   "en": "Of course! I understand completely . . .",
+   "pt": "Claro! Eu entendo perfeitamente..."
+  },
+  {
+   "i": 64,
+   "n": 212,
+   "som": "",
+   "en": "I'd like to split your head open, you blithering idiot.",
+   "pt": "Eu gostaria de rachar a sua cabeça ao meio, seu idiota tagarela."
+  },
+  {
+   "i": 65,
+   "n": 213,
+   "som": "",
+   "en": "Oh, not you again. Goodbye.",
+   "pt": "Ah, você de novo, não. Adeus."
+  },
+  {
+   "i": 66,
+   "n": 214,
+   "som": "",
+   "en": "Only the powerful can pass, but they will be kept from passing.",
+   "pt": "Só os poderosos podem passar, mas serão impedidos de passar."
+  },
+  {
+   "i": 67,
+   "n": 215,
+   "som": "",
+   "en": "Open this force field, I want to show you my power.",
+   "pt": "Abra este campo de força, quero mostrar o meu poder a você."
+  },
+  {
+   "i": 68,
+   "n": 216,
+   "som": "",
+   "en": "But I have to see the Master!",
+   "pt": "Mas eu preciso ver o Mestre!"
+  },
+  {
+   "i": 69,
+   "n": 217,
+   "som": "",
+   "en": "Can you show me how?",
+   "pt": "Pode me mostrar como?"
+  },
+  {
+   "i": 70,
+   "n": 218,
+   "som": "",
+   "en": "Gideon . . . Gideon speaks the way.",
+   "pt": "Gideon... Gideon indica o caminho."
+  },
+  {
+   "i": 71,
+   "n": 219,
+   "som": "",
+   "en": "Exactly.",
+   "pt": "Exatamente."
+  },
+  {
+   "i": 72,
+   "n": 300,
+   "som": "",
+   "en": "You see Lucy, a normal looking human female. She is wearing a crown.",
+   "pt": "Você vê Lucy, uma humana de aparência normal. Ela usa uma coroa."
+  },
+  {
+   "i": 73,
+   "n": 301,
+   "som": "",
+   "en": "You see a human female. She is staring at your shoes.",
+   "pt": "Você vê uma humana. Ela está encarando os seus sapatos."
+  },
+  {
+   "i": 74,
+   "n": 302,
+   "som": "",
+   "en": "There is no place like home, no place like home, no place like home . . .\r\n [pacing back and forth]",
+   "pt": "Não há lugar como o lar, não há lugar como o lar, não há lugar como o lar... [andando de um lado para o outro]"
+  },
+  {
+   "i": 75,
+   "n": 303,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 76,
+   "n": 304,
+   "som": "",
+   "en": "Stop that!",
+   "pt": "Pare com isso!"
+  },
+  {
+   "i": 77,
+   "n": 305,
+   "som": "",
+   "en": "What about this place? Isn't this your home?",
+   "pt": "E este lugar? Não é o seu lar?"
+  },
+  {
+   "i": 78,
+   "n": 306,
+   "som": "",
+   "en": "I agree. Completely and utterly. You're right . . . [she pauses for a\r\n moment.] What did you say? Oh, never you mind.",
+   "pt": "Concordo. Completa e absolutamente. Você tem razão... [ela faz uma pausa.] O que você disse? Ah, esqueça."
+  },
+  {
+   "i": 79,
+   "n": 307,
+   "som": "",
+   "en": "[looking at you intensely] I will slay you for that! I will make your\r\n blood run red. Wait a minute. Blood is red, how can I make it run red? I\r\n can't very well do that. Hmmm. I need to think about this. Go away!",
+   "pt": "[olhando para você intensamente] Eu vou matar você por isso! Vou fazer o seu sangue correr vermelho. Espere um minuto. Sangue é vermelho, como posso fazê-lo correr vermelho? Não dá para fazer isso. Hmmm. Preciso pensar nisso. Vá embora!"
+  },
+  {
+   "i": 80,
+   "n": 308,
+   "som": "",
+   "en": "My home is, uh, yeah. Here. Yeah, it's here. This is my home! [she\r\n jumps up and down] I am so happy! You can't believe how happy this makes me.\r\n I think I'm going to go punch the wall for a while.",
+   "pt": "O meu lar é, ah, é. Aqui. É, é aqui. Este é o meu lar! [ela pula de alegria] Estou tão feliz! Você não imagina como isso me deixa feliz. Acho que vou socar a parede por um tempo."
+  },
+  {
+   "i": 81,
+   "n": 309,
+   "som": "",
+   "en": "I'm busy. I almost have the solution to the environmental problems\r\n fucking this world over, but I can't stop thinking about purple dinosaurs.\r\n Is this a problem?",
+   "pt": "Estou ocupada. Estou quase chegando à solução dos problemas ambientais que estão fodendo este mundo, mas não consigo parar de pensar em dinossauros roxos. Isso é um problema?"
+  },
+  {
+   "i": 82,
+   "n": 310,
+   "som": "",
+   "en": "Stop bugging me, I'm thinking . . .",
+   "pt": "Pare de me encher, estou pensando..."
+  },
+  {
+   "i": 83,
+   "n": 400,
+   "som": "",
+   "en": "You see Wiggum, a complete loser. He is wearing a crown.",
+   "pt": "Você vê Wiggum, um perdedor completo. Ele usa uma coroa."
+  },
+  {
+   "i": 84,
+   "n": 401,
+   "som": "",
+   "en": "You see what looks to be a complete loser.",
+   "pt": "Você vê o que parece ser um perdedor completo."
+  },
+  {
+   "i": 85,
+   "n": 402,
+   "som": "",
+   "en": "I'm tired.",
+   "pt": "Estou cansado."
+  },
+  {
+   "i": 86,
+   "n": 403,
+   "som": "",
+   "en": "My life is Hell.",
+   "pt": "A minha vida é um inferno."
+  },
+  {
+   "i": 87,
+   "n": 404,
+   "som": "",
+   "en": "I'm tired of living.",
+   "pt": "Estou cansado de viver."
+  },
+  {
+   "i": 88,
+   "n": 405,
+   "som": "",
+   "en": "Darkness comes.",
+   "pt": "A escuridão vem."
+  },
+  {
+   "i": 89,
+   "n": 406,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 90,
+   "n": 500,
+   "som": "",
+   "en": "A sign on the wall reads: 'Warning! Do not Disturb!'",
+   "pt": "Uma placa na parede diz: \"Cuidado! Não perturbe!\""
+  },
+  {
+   "i": 91,
+   "n": 501,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 92,
+   "n": 502,
+   "som": "",
+   "en": " experience points for convincing the psyker to give\r\n you a Nullifier.",
+   "pt": " pontos de experiência por convencer o psíquico a lhe dar um Anulador."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{100}{}{Você vê um invasor que parece enlouquecido.}
+{101}{}{Chega! Não chegue mais perto. Eu mato ela. Juro.}
+{102}{}{Nung!}
+{103}{}{Não faça isso!}
+{104}{}{Se você não soltar ela, eu mato você.}
+{105}{}{Não há necessidade de violência. Vamos conversar sobre isso.}
+{106}{}{O quê? Você só quer me matar, não é? Só lembre que a culpa é sua.}
+{107}{}{E por que não? Ela é só uma puta.}
+{108}{}{Ela tem tanto direito de viver quanto você.}
+{109}{}{Não. De jeito nenhum. Essa vadia não.}
+{110}{}{Em que mundo você vive? Aqui no mundo real o sangue corre. O sangue corre, e vai se espalhar por todo este quarto se você não sair daqui.}
+{111}{}{Podemos conversar sobre isso. O que posso fazer para ajudar?}
+{112}{}{Tá, tá. Estou recuando. Você não precisa se preocupar comigo.}
+{113}{}{Nossa, que engraçado. Quem disse que eu quero ajuda?}
+{114}{}{Você. Ao manter essa mulher como refém, você está pedindo ajuda. Eu posso ajudar.}
+{115}{}{Preciso pensar sobre isso. Me dê um momento.}
+{116}{}{É. Não tente nada, ou ela paga.}
+{117}{}{homem}
+{118}{}{mulher}
+{119}{}{Ah, grandalhão. Vamos ver você tentar. Mas antes...}
+{120}{}{Ah, grandalhona. Vamos ver você tentar. Mas antes...}
+{121}{}{Fique longe... Eu não quero machucar ela, mas vou machucar.}
+{122}{}{Não faça isso, ou vou ter que machucar você.}
+{123}{}{Por que você quer machucar ela?}
+{124}{}{Tente, e ela morre primeiro. Agora, o que você estava dizendo?}
+{125}{}{Vai ser difícil machucar ela com esse buraco na sua cabeça.}
+{126}{}{Tá, mas você tem que continuar falando comigo.}
+{127}{}{Que buraco?}
+{128}{}{O que eu vou fazer aí agora mesmo.}
+{129}{}{Eu continuo falando enquanto você falar, mas tente qualquer coisa esperta e ela paga o pato.}
+{130}{}{Eu não tenho que fazer nada. Você é que tem que fazer, e não está indo nada bem.}
+{131}{}{Ela riu de mim. Todos riram de mim. Eu faço eles pagarem, juro.}
+{132}{}{Eu confio em você. Vamos resolver isso, tá?}
+{133}{}{Talvez. Sei lá.}
+{134}{}{cara}
+{135}{}{moça}
+{136}{}{Você parece um cara legal. Ninguém nunca quis me ajudar antes. Acho que podemos conversar mais um pouco.}
+{137}{}{Você parece uma moça legal. Ninguém nunca quis me ajudar antes. Acho que podemos conversar mais um pouco.}
+{138}{}{Me deixe em paz. Eu odeio você! Você é o diabo. Eu não vou ouvir você.}
+{139}{}{Como quiser.}
+{140}{}{Você tem que me ouvir. A sua vida e a vida da garota dependem disso.}
+{141}{}{Relaxe. Não vou te fazer mal. Só quero ouvir o que você tem a dizer.}
+{142}{}{Lá vem você ameaçando de novo. Morra!!}
+{143}{}{Eu não vou ouvir você. Você só vai me enganar com suas palavras. Eu não acredito em você. Vá embora.}
+{144}{}{Talvez você tenha razão. Prove isso para mim.}
+{145}{}{E agora, para onde vamos?}
+{146}{}{Você que me diga. Você é quem manda.}
+{147}{}{Quero dinheiro, e quero sair daqui em paz. Ninguém me segue.}
+{148}{}{Desculpe, não podemos fazer isso.}
+{149}{}{Claro.}
+{150}{}{Nada de dinheiro, mas você pode simplesmente ir embora. Ninguém vai fazer nada. Prometo.}
+{151}{}{Tá, mas você tem que soltar a garota primeiro. Mostre um pouco de confiança, e eu confio em você.}
+{152}{}{Você mentiu para mim!}
+{153}{}{Tá. Quero $100. Depois a gente sai daqui. Ninguém me segue, e eu solto ela quando chegarmos à beira da cidade.}
+{154}{}{Aqui está o seu dinheiro.}
+{155}{}{Eu não tenho essa grana comigo.}
+{156}{}{Então acho que ela paga.}
+{157}{}{Tudo bem, acho.}
+{158}{}{Não gostei. O que impede você de simplesmente atirar nas minhas costas quando eu sair daqui?}
+{159}{}{Eu não vou atirar em você. Confie em mim.}
+{160}{}{Nada, você só vai ter que acreditar no que eu digo.}
+{161}{}{De jeito nenhum! Eu não confio em você!}
+{162}{}{Tá bom. Vamos ver o que acontece, não é.}
+{163}{}{Aqui estão $100. Tenha um bom dia.}
+{164}{}{Você pode ir embora em paz.}
+{165}{}{Quero o meu dinheiro. Quero $200.}
+{166}{}{Eu não tenho dinheiro suficiente.}
+{167}{}{Aqui está.}
+{168}{}{Você me parece do tipo que mente e trapaceia.}
+{169}{}{O sentimento é mútuo. Solte a garota.}
+{170}{}{homem}
+{171}{}{mulher}
+{172}{}{Por que não se mete comigo em vez dela? Veja o que um homem de verdade faz.}
+{173}{}{Por que não se mete comigo em vez dela? Veja o que uma mulher de verdade faz.}
+{174}{}{Não! Não me diga o que fazer! Você não pode me dizer o que fazer!}
+{175}{}{É, eu vou te mostrar.}
+{176}{}{Você acabou de condenar esta puta à morte!}
+{177}{}{Me deixe em paz, droga!}
+{178}{}{O invasor, concentrado no que está fazendo, ignora você.}
+{179}{}{Hmmm...}
+{180}{}{Ei, vamos nessa, gata. Eu tenho a grana se você tiver tempo.}
+{181}{}{Não fale assim comigo, vadia! Ninguém fala assim comigo!}
+{182}{}{Isso acabou de custar a sua vida!}
+{183}{}{Seu golpe bem calculado nocauteia o invasor. Ele desaba como um boneco de pano.}
+{184}{}{Você talvez consiga chegar de mansinho no invasor, se tomar cuidado.}

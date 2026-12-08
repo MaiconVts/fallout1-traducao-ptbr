@@ -1,0 +1,178 @@
+{
+ "rhombus": {
+  "filtro": "rubberband=pitch=0.94387:formant=shifted",
+  "lufs_antes": -19.0,
+  "lufs": -15.5,
+  "pico_dbfs": -1.1,
+  "duracao_bruto": 194.64,
+  "duracao": 194.64
+ },
+ "master": {
+  "filtro": "[0:a]asplit=3[a][b][c];[a]volume='0.35+0.45*(0.5+0.5*sin(2*PI*t/5.3))':eval=frame[a2];[b]rubberband=pitch=0.66742:formant=shifted,adelay=7,volume='0.35+0.45*(0.5+0.5*sin(2*PI*t/5.3+2.1))':eval=frame[b2];[c]rubberband=pitch=0.50000:formant=shifted,flanger=delay=2:depth=2:speed=0.6:regen=-60,adelay=13,volume='0.25+0.35*(0.5+0.5*sin(2*PI*t/5.3+4.2))':eval=frame[c2];[a2][b2][c2]amix=inputs=3:normalize=0,aecho=0.8:0.6:35|60:0.22|0.12[s]",
+  "lufs_antes": -26.1,
+  "lufs": -16.0,
+  "pico_dbfs": -0.7,
+  "duracao_bruto": 577.76,
+  "duracao": 577.833
+ },
+ "set": {
+  "filtro": "volume=11dB,asoftclip=type=tanh,volume=-11dB,equalizer=f=7000:t=h:w=4000:g=4,highpass=f=110",
+  "lufs_antes": -20.1,
+  "lufs": -14.4,
+  "pico_dbfs": 0.2,
+  "duracao_bruto": 672.56,
+  "duracao": 672.56
+ },
+ "aradesh": {
+  "filtro": "anull",
+  "lufs_antes": -18.7,
+  "lufs": -16.6,
+  "pico_dbfs": -0.3,
+  "duracao_bruto": 586.29,
+  "duracao": 586.29
+ },
+ "butch": {
+  "filtro": "anull",
+  "lufs_antes": -17.2,
+  "lufs": -15.8,
+  "pico_dbfs": -0.2,
+  "duracao_bruto": 661.53,
+  "duracao": 661.53
+ },
+ "cabbot": {
+  "filtro": "anull",
+  "lufs_antes": -19.3,
+  "lufs": -16.2,
+  "pico_dbfs": -1.8,
+  "duracao_bruto": 364.84,
+  "duracao": 364.84
+ },
+ "decker": {
+  "filtro": "anull",
+  "lufs_antes": -18.4,
+  "lufs": -16.2,
+  "pico_dbfs": -0.8,
+  "duracao_bruto": 523.19,
+  "duracao": 523.19
+ },
+ "gizmo": {
+  "filtro": "rubberband=pitch=0.94387:formant=shifted,bass=g=2:f=150",
+  "lufs_antes": -17.6,
+  "lufs": -15.7,
+  "pico_dbfs": -0.6,
+  "duracao_bruto": 367.47,
+  "duracao": 367.47
+ },
+ "harold": {
+  "filtro": "rubberband=pitch=0.94387:formant=shifted,volume=8dB,asoftclip=type=atan,volume=-8dB,lowpass=f=4200",
+  "lufs_antes": -23.6,
+  "lufs": -14.5,
+  "pico_dbfs": -2.8,
+  "duracao_bruto": 563.76,
+  "duracao": 563.76
+ },
+ "harry": {
+  "filtro": "rubberband=pitch=0.79370:formant=shifted,bass=g=5:f=120",
+  "lufs_antes": -18.7,
+  "lufs": -15.8,
+  "pico_dbfs": -1.1,
+  "duracao_bruto": 266.69,
+  "duracao": 266.69
+ },
+ "jain": {
+  "filtro": "anull",
+  "lufs_antes": -15.4,
+  "lufs": -14.8,
+  "pico_dbfs": -0.2,
+  "duracao_bruto": 299.87,
+  "duracao": 299.87
+ },
+ "killian": {
+  "filtro": "anull",
+  "lufs_antes": -19.3,
+  "lufs": -16.1,
+  "pico_dbfs": 0.1,
+  "duracao_bruto": 603.74,
+  "duracao": 603.74
+ },
+ "laura": {
+  "filtro": "anull",
+  "lufs_antes": -18.3,
+  "lufs": -15.4,
+  "pico_dbfs": -0.5,
+  "duracao_bruto": 387.41,
+  "duracao": 387.41
+ },
+ "lieutenant": {
+  "filtro": "rubberband=pitch=0.89090:formant=shifted,bass=g=4:f=120",
+  "lufs_antes": -17.3,
+  "lufs": -15.4,
+  "pico_dbfs": -0.1,
+  "duracao_bruto": 852.7,
+  "duracao": 852.7
+ },
+ "loxley": {
+  "filtro": "anull",
+  "lufs_antes": -16.9,
+  "lufs": -15.6,
+  "pico_dbfs": 0.0,
+  "duracao_bruto": 896.53,
+  "duracao": 896.53
+ },
+ "maxson": {
+  "filtro": "rubberband=pitch=0.94387:formant=shifted,bass=g=2:f=140,tremolo=f=5:d=0.04",
+  "lufs_antes": -15.4,
+  "lufs": -15.1,
+  "pico_dbfs": -0.4,
+  "duracao_bruto": 678.49,
+  "duracao": 678.49
+ },
+ "morpheus": {
+  "filtro": "anull",
+  "lufs_antes": -17.2,
+  "lufs": -15.5,
+  "pico_dbfs": 0.6,
+  "duracao_bruto": 423.64,
+  "duracao": 423.64
+ },
+ "narrador": {
+  "filtro": "anull",
+  "lufs_antes": -19.6,
+  "lufs": -16.0,
+  "pico_dbfs": -0.1,
+  "duracao_bruto": 665.56,
+  "duracao": 665.56
+ },
+ "nicole": {
+  "filtro": "anull",
+  "lufs_antes": -15.0,
+  "lufs": -14.9,
+  "pico_dbfs": 0.4,
+  "duracao_bruto": 588.47,
+  "duracao": 588.47
+ },
+ "overseer": {
+  "filtro": "anull",
+  "lufs_antes": -18.1,
+  "lufs": -15.6,
+  "pico_dbfs": 0.3,
+  "duracao_bruto": 899.33,
+  "duracao": 899.33
+ },
+ "tandi": {
+  "filtro": "anull",
+  "lufs_antes": -13.4,
+  "lufs": -14.4,
+  "pico_dbfs": 0.2,
+  "duracao_bruto": 354.98,
+  "duracao": 354.98
+ },
+ "vree": {
+  "filtro": "anull",
+  "lufs_antes": -16.0,
+  "lufs": -15.1,
+  "pico_dbfs": 0.3,
+  "duracao_bruto": 274.15,
+  "duracao": 274.15
+ }
+}

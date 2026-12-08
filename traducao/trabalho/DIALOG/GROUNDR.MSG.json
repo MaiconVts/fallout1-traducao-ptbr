@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GROUNDR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul undergrounder.",
+   "pt": "Você vê um necrótico do subsolo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We just want to be left alone.",
+   "pt": "Só queremos ficar em paz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Set is an incompetent fool who will get us killed.",
+   "pt": "O Set é um tolo incompetente que vai acabar matando todos nós."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The super mutants are going to kill us some day and\r\n Set does not help.",
+   "pt": "Os Supermutantes vão nos matar um dia e o Set não ajuda."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We're hiding here; please don't tell anyone where we are.",
+   "pt": "Estamos nos escondendo aqui; por favor, não conte a ninguém onde estamos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I don't like your looks.",
+   "pt": "Não gosto da sua cara."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Go away and leave us alone.",
+   "pt": "Vá embora e nos deixe em paz."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I've heard bad things about you. Are they all true?",
+   "pt": "Ouvi coisas ruins sobre você. São todas verdadeiras?"
+  }
+ ]
+}

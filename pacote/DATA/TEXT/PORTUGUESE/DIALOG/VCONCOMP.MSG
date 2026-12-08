@@ -1,0 +1,84 @@
+{100}{}{Você vê o Computador de Controle dos Tanques.}
+{101}{}{Acesso negado.}
+{102}{}{Acesso concedido. Comando?}
+{103}{}{Exibir códigos de segurança.}
+{104}{}{Pesquisar registros.}
+{105}{}{Conectar aos computadores médicos.}
+{106}{}{Colocar a base em estado de alerta.}
+{107}{}{17652-1028-1285362}
+{108}{}{67209-5574-7805564}
+{109}{}{55658-8678-1251533}
+{110}{}{31914-1041-1251514}
+{111}{}{53478-2565-7763929}
+{112}{}{44309-3674-1254730}
+{113}{}{[Tentar invadir o firewall para obter mais dados] Exibir a tabela de criptografia dos códigos de segurança.}
+{114}{}{Executando 17652-1028-1285362}
+{115}{}{Executando 67209-5574-7805564}
+{116}{}{Executando 55658-8678-1251533}
+{117}{}{Executando 31914-1041-1251514}
+{118}{}{Executando 53478-2565-7763929}
+{119}{}{Executando 44309-3674-1254730}
+{120}{}{[Você invadiu a tabela de criptografia com sucesso.] Comando?}
+{121}{}{17652-1028-1285362 iniciar sequência silenciosa de autodestruição de 1 minuto}
+{122}{}{67209-5574-7805564 iniciar sequência de autodestruição de 30 segundos e colocar a base em alerta}
+{123}{}{55658-8678-1251533 colocar a base em estado de alerta}
+{124}{}{31914-1041-1251514 iniciar sequência silenciosa de autodestruição de 3 minutos}
+{125}{}{53478-2565-7763929 iniciar sequência de autodestruição de 3 minutos e colocar a base em alerta}
+{126}{}{44309-3674-1254730 autodestruição imediata}
+{127}{}{Comando inválido. Encerrar sessão de entrada.}
+{128}{}{Especifique o registro que deseja revisar.}
+{129}{}{Grey}
+{130}{}{Boyarsky}
+{131}{}{Maxson}
+{132}{}{Anderson}
+{133}{}{Baixar o registro de Richard Grey?}
+{134}{}{Sim.}
+{135}{}{Voltar ao menu principal.}
+{136}{}{Baixar o registro do Capitão Maxson?}
+{137}{}{Sim.}
+{138}{}{Voltar ao menu principal.}
+{139}{}{Fim de linha inesperado. Dados inválidos encontrados. Comando?}
+{140}{}{Comando?}
+{141}{}{Conexão estabelecida. Qual é o seu comando?}
+{142}{}{Qual é o estado atual dos pacientes?}
+{143}{}{Estado atual dos pacientes: o lote de FEV #23872-A é composto por quatro unidades masculinas e duas femininas. Todos os indivíduos sofrem de exposição ao FEV. Os sinais vitais estão dentro dos parâmetros normais. O processo de FEV em todos os sujeitos está aproximadamente 50% concluído. Previsão de transformação total pelo FEV em 12 horas.}
+{144}{}{Acho que algo está acontecendo com um dos pacientes. Posso fazer alguma coisa?}
+{145}{}{Paciente com arritmia. Exibir os registros de estado do paciente.}
+{146}{}{Opções disponíveis:}
+{147}{}{Relatório de estado dos pacientes individuais.}
+{148}{}{Desligar os sistemas de suporte de vida.}
+{149}{}{Aumentar a dosagem das fitas de DNA original dos sujeitos para 100%.}
+{150}{}{Sair.}
+{151}{}{Insira o código de autorização.}
+{152}{}{Autorização 3578X287A.}
+{153}{}{Z876342BCD}
+{154}{}{Alfa Delta 287 Foxtrot}
+{155}{}{[Tentar invadir o computador]}
+{156}{}{Código de autorização inválido. Comando?}
+{157}{}{Código de autorização aceito. Aguarde. Acessando dados. Pronto para processar a solicitação.}
+{158}{}{Encerrar os sistemas de suporte de vida do lote de FEV #23872-A.}
+{159}{}{Aumentar a dosagem das fitas de DNA original para 100% em todos os sujeitos.}
+{160}{}{Acesso concedido. Qual ficha de paciente deseja examinar?}
+{161}{}{Ficha do paciente #23869.}
+{162}{}{Ficha do paciente #23870.}
+{163}{}{Ficha do paciente #23871.}
+{164}{}{Ficha do paciente #23872.}
+{165}{}{Ficha do paciente #23869. Sujeito: masculino. Idade: 25. Contagem de radiação: 40. Exposição ao FEV: 50%. Fitas de DNA original restantes: 50%. Os sinais vitais estão altos, mas dentro dos parâmetros normais.}
+{166}{}{Gostaria de examinar outra ficha de paciente.}
+{167}{}{Ficha do paciente #23870. Sujeito: masculino. Idade: 23. Contagem de radiação: 15. Exposição ao FEV: 60%. Fitas de DNA original restantes: 40%. Os sinais vitais estão dentro dos parâmetros normais.}
+{168}{}{Ficha do paciente #23781. Sujeito: feminino. Idade: 20. Contagem de radiação: 10. Exposição ao FEV: 55%. Fitas de DNA original restantes: 45%. Os sinais vitais estão dentro dos parâmetros normais.}
+{169}{}{Ficha do paciente #23782. Sujeito: masculino. Idade: 26. Contagem de radiação: 35. Exposição ao FEV: 60%. Fitas de DNA original restantes: 40%. Os sinais vitais estão acima do normal, mas dentro dos parâmetros aceitáveis.}
+{170}{}{Tem certeza de que deseja encerrar os sistemas de suporte de vida do lote de FEV #23872-A?}
+{171}{}{Lote de FEV #23872-A encerrado. Comando?}
+{172}{}{Sim.}
+{173}{}{Não.}
+{174}{}{Tem certeza de que deseja aumentar a dosagem? A autocorreção será desativada se você fizer isso.}
+{175}{}{Aumentando a dosagem do DNA original para 100%. AVISO: a autocorreção foi desativada.}
+{176}{}{Você consegue extrair uma tela de interface do computador de controle dos tanques.}
+{177}{}{Você tenta usar o computador, mas não consegue obter nenhuma informação útil dele.}
+{178}{}{Você tenta usar o computador, mas o sistema é complexo demais para entender com facilidade. Vai ter que continuar tentando.}
+{179}{}{A explosão destrói o sistema de controle dos tanques. Sem regulação, ele certamente sairá de controle em questão de minutos.}
+{180}{}{Você passa o cartão de segurança pelo leitor do terminal. O terminal clica e zumbe, e uma tela sem criptografia aparece.}
+{181}{}{[Sair do sistema]}
+
+{200}{}{Você nota que o painel de manutenção foi removido, expondo os frágeis componentes do computador.}

@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/CHANTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Chanter of the Children.",
+   "pt": "Você vê um Cantor da Prole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The Master will forgive your sins! Join us and be free! Praise to\r\n the Master and his mercy!",
+   "pt": "O Mestre perdoará os seus pecados! Una-se a nós e seja livre! Louvado seja o Mestre e a sua misericórdia!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello, friend! The Master's vision has made me truly alive for the\r\n first time. May I share my wonderful story with you?",
+   "pt": "Olá! A visão do Mestre me fez viver de verdade pela primeira vez. Posso compartilhar com você a minha maravilhosa história?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where might I meet this Master?",
+   "pt": "Onde eu poderia encontrar esse Mestre?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Go ahead.",
+   "pt": "Pode falar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Master's Vision? Is it better than Rad Scorpion Juice?",
+   "pt": "A Visão do Mestre? É melhor que suco de Escorpião Radioativo?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Does it end in death? If not, I can change that!",
+   "pt": "Ela termina em morte? Se não, eu posso dar um jeito!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Me like story!",
+   "pt": "Eu gostar história!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The Master looks above! The Master sits below! Watch the Peace and\r\n the Unity grow!",
+   "pt": "O Mestre olha lá de cima! O Mestre se senta lá embaixo! Veja a Paz e a Unidade crescerem!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "There was once a man who was so full of hate that he nearly died.\r\n But now . . . Praise the Master! Praise the Holy Flame! Praise the Vineyard\r\n of Life! Whee!",
+   "pt": "Era uma vez um homem tão cheio de ódio que quase morreu. Mas agora... Louvado seja o Mestre! Louvada seja a Chama Sagrada! Louvado seja o Vinhedo da Vida! Uhuu!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You are in charge, friend, but the Master is your guide. Praise\r\n the Master! Praise the Holy Flame that lights our way!",
+   "pt": "Quem manda é você, mas o Mestre é o seu guia. Louvado seja o Mestre! Louvada seja a Chama Sagrada que ilumina o nosso caminho!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "The Master's vision is much better than any drink, or even sex!\r\n Ohhhh! He transcends both vice and virtue! Ahhhh! The Master is both\r\n father and lover to us all!",
+   "pt": "A visão do Mestre é muito melhor que qualquer bebida, ou até que sexo! Ohhhh! Ele transcende o vício e a virtude! Ahhhh! O Mestre é pai e amante de todos nós!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No story ends in death, as long as the Master is here to protect us!",
+   "pt": "Nenhuma história termina em morte, enquanto o Mestre estiver aqui para nos proteger!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "But I must praise the Master! Farewell, my friend! I'll tell\r\n the story later!",
+   "pt": "Mas eu preciso louvar o Mestre! Adeus! Conto a história depois!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "But I must praise the Master! Farewell, my friend! I'll tell\r\n the story later!",
+   "pt": "Mas eu preciso louvar o Mestre! Adeus! Conto a história depois!"
+  }
+ ]
+}

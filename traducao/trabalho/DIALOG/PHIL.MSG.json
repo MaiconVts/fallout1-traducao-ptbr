@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/PHIL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a peasant.",
+   "pt": "Você vê um camponês."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Phil.",
+   "pt": "Você vê Phil."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It ain't my dog!",
+   "pt": "Esse cachorro não é meu!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Damn right, shoot that beast!",
+   "pt": "Isso mesmo, atira nessa fera!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I wouldn't trust that beast, if I was you. That thing is a killer.",
+   "pt": "Eu não confiaria nessa fera, se fosse você. Esse bicho é um assassino."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Mister,",
+   "pt": "Senhor,"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ma'am,",
+   "pt": "Senhora,"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " I would be really happy if you were to get rid of that damn dog.",
+   "pt": " eu ficaria muito feliz se você se livrasse daquele maldito cachorro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nah, I only deal with important stuff.",
+   "pt": "Nada, eu só cuido de coisa importante."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where did it come from?",
+   "pt": "De onde ele veio?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Mebbe you can talk it to death.",
+   "pt": "Vai ver você consegue matar o bicho de tanto falar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "It won't let us back into our house, that's why.",
+   "pt": "Ele não deixa a gente entrar em casa, por isso."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Isn't it your dog?",
+   "pt": "Ele não é o seu cachorro?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It was the 'pet' of a traveller. When the traveller died, this\r\n damn dog just plopped its furry ass down on my doorstep\r\n and wouldn't leave. It's been there for days.",
+   "pt": "Era o \"bichinho\" de um viajante. Quando o viajante morreu, esse maldito cachorro simplesmente sentou o rabo peludo na minha porta e não saiu mais. Tá lá há dias."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Who was this traveller?",
+   "pt": "Quem era esse viajante?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What did the traveller look like?",
+   "pt": "Como era o viajante?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I don't know. Some guy. He came from the east, he said.\r\n Like anyone could get past the deadlands to the east.\r\n He ran afoul of Gizmo, trying to interfere with Gizmo's\r\n business.",
+   "pt": "Não sei. Um sujeito qualquer. Disse que veio do leste. Como se alguém conseguisse atravessar as terras mortas do leste. Se meteu com o Gizmo, tentando atrapalhar os negócios dele."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "So, Gizmo had a couple of boys beat him up and throw him from\r\n the casino roof. The traveller broke his damnfool neck and\r\n died. The dog was pissed.",
+   "pt": "Aí o Gizmo mandou uns rapazes darem uma surra nele e jogarem do telhado do cassino. O viajante quebrou o pescoço de bobo e morreu. O cachorro ficou furioso."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What did the traveller look like?",
+   "pt": "Como era o viajante?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh, the guy was tall, dark-haired with a little graying\r\n around the edges. He was dressed all in black leather,\r\n like that's a good idea in the desert, and carried\r\n a shotgun.",
+   "pt": "Ah, o sujeito era alto, de cabelo escuro com um pouco de grisalho nas laterais. Vestia tudo de couro preto, como se isso fosse boa ideia no deserto, e carregava uma escopeta."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "He had some funny accent. The dog was his constant companion,\r\n followed him everywhere.",
+   "pt": "Tinha um sotaque engraçado. O cachorro era o companheiro de todas as horas dele, seguia o homem por toda parte."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Appreciate the gossip.",
+   "pt": "Valeu pela fofoca."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I hate that dog.",
+   "pt": "Eu odeio esse cachorro."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Help us!",
+   "pt": "Ajudem a gente!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "We are being attacked!",
+   "pt": "Estamos sendo atacados!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Thank you for helping us defend against those damn drunken raiders. For helping us we award you these ",
+   "pt": "Agradecemos por nos ajudar a defender a cidade daqueles malditos invasores bêbados. Em recompensa, damos a você "
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": " caps.",
+   "pt": " Tampas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "We thank you for your help! We pooled these ",
+   "pt": "Agradecemos a ajuda! Juntamos "
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": " caps together and award them to you for help in defending us against that scum.",
+   "pt": " Tampas e damos a você como recompensa por nos ajudar a nos defender contra aquela escória."
+  }
+ ]
+}

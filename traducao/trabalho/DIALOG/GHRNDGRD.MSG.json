@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GHRNDGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul gang guard.",
+   "pt": "Você vê um guarda de gangue de necróticos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't like your kind.",
+   "pt": "Não gosto do seu tipo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Leave now!",
+   "pt": "Saia já!"
+  }
+ ]
+}

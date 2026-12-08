@@ -1,0 +1,530 @@
+{
+ "arquivo": "DIALOG/TRISH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Trish, a waitress from the Skum Pitt.",
+   "pt": "Você vê a Trish, garçonete do Skum Pitt."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What the hell are you doing in my room?",
+   "pt": "Que diabos você está fazendo no meu quarto?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Gug!",
+   "pt": "Gug!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Whoops, sorry. I thought this was my room.",
+   "pt": "Opa, desculpe. Achei que fosse o meu quarto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry. Bye.",
+   "pt": "Desculpe. Tchau."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No way! I'm not into that! Go talk to Sinthia down the hall. She might\r\n be available, but she is never free.",
+   "pt": "Nem pensar! Eu não sou dessas! Vá falar com a Sinthia, no fim do corredor. Ela pode estar disponível, mas nunca de graça."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yeah, right. Whatever. This is my room. Get the hell out.",
+   "pt": "Sei, claro. Tanto faz. Este é o meu quarto. Dê o fora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What the hell are you doing in my room?",
+   "pt": "Que diabos você está fazendo no meu quarto?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Grub!",
+   "pt": "Grub!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Whoops, sorry. I thought this was my room.",
+   "pt": "Opa, desculpe. Achei que fosse o meu quarto."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Do you know a guy named Saul?",
+   "pt": "Você conhece um cara chamado Saul?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I used to think so. Now, I'm not so sure.",
+   "pt": "Eu achava que sim. Agora não tenho tanta certeza."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "He really cares about you.",
+   "pt": "Ele se importa muito com você."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I think you should dump him.",
+   "pt": "Acho que você devia largar dele."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "So he says. If he did, he wouldn't be doing what he is doing.",
+   "pt": "É o que ele diz. Se importasse, não estaria fazendo o que faz."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What's that?",
+   "pt": "O que ele faz?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "His boxing, right?",
+   "pt": "O boxe, certo?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You would say that. you want to take his place right?",
+   "pt": "Claro que você diria isso. Quer ocupar o lugar dele, né?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Nah. You're too shanky.",
+   "pt": "Nah. Você é magricela demais."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Just leave me alone.",
+   "pt": "Só me deixe em paz."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Maybe you're right. Maybe I need to understand what he does and leave it\r\n at that.",
+   "pt": "Talvez você tenha razão. Talvez eu precise entender o que ele faz e deixar por isso mesmo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "His fighting, of course. I don't get it.",
+   "pt": "As lutas, claro. Eu não entendo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "It's a man thing.",
+   "pt": "É coisa de homem."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Of course not, dearie.",
+   "pt": "Claro que não, meu bem."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Of course it's his boxing. He's a really nice guy, but he needs\r\n to get out of it before it kills him.",
+   "pt": "Claro que é o boxe. Ele é um cara muito legal, mas precisa largar isso antes que acabe matando ele."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Maybe that's what he wants to do.",
+   "pt": "Talvez seja isso que ele quer fazer."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Hey, I met you at the Skum Pitt. What the hell are you doing in my room?",
+   "pt": "Ei, eu conheci você no Skum Pitt. Que diabos você está fazendo no meu quarto?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Plato",
+   "pt": "Plato"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I wanted to get a closer look at you.",
+   "pt": "Queria dar uma olhada mais de perto em você."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I wanted to get some info from you, and I didn't want to do it in front\r\n of that bartender.",
+   "pt": "Queria arrancar umas informações de você, e não queria fazer isso na frente daquele barman."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Just leave me the hell alone, you loser. Sinthia might be your kind\r\n of woman, but I sure as hell ain't.",
+   "pt": "Me deixe em paz, você é um fracasso. A Sinthia pode ser o seu tipo de mulher, mas eu com certeza não sou."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You should leave me alone. I really don't want to talk to you.",
+   "pt": "É melhor você me deixar em paz. Eu realmente não quero conversar com você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Sorry to disturb you.",
+   "pt": "Desculpe incomodar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Get out of my room!",
+   "pt": "Saia do meu quarto!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'm gonna get Marcelles, and she'll clean your clock.",
+   "pt": "Vou chamar a Marcelle, e ela vai acabar com você."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "My boyfriend could beat you up.",
+   "pt": "Meu namorado poderia dar uma surra em você."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Look, this is my room. Please leave.",
+   "pt": "Olhe, este é o meu quarto. Por favor, saia."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks for helping out with Saul. He's really a neat guy.",
+   "pt": "Obrigada por ajudar com o Saul. Ele é mesmo um cara bacana."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You got my boyfriend killed. I should hate you, but I knew it was going\r\n to happen sooner or later. Please leave me alone.",
+   "pt": "Você fez meu namorado ser morto. Eu devia te odiar, mas eu sabia que isso ia acontecer mais cedo ou mais tarde. Por favor, me deixe em paz."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Hey, thanks for helping me out when those Skulz jumped me. There aren't many\r\n people willing to do that sort of thing these days.",
+   "pt": "Ei, obrigada por me ajudar quando aqueles Skulz me atacaram. Não tem muita gente disposta a fazer esse tipo de coisa hoje em dia."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You're welcome. See you around.",
+   "pt": "De nada. A gente se vê."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You're welcome. Could I ask you a few questions?",
+   "pt": "De nada. Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I guess so.",
+   "pt": "Acho que sim."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Who owns the bar?",
+   "pt": "Quem é o dono do bar?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Who is Gizmo?",
+   "pt": "Quem é o Gizmo?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Why did you scream about Saul?",
+   "pt": "Por que você gritou pelo Saul?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Neal owns the bar. He's a good guy, always treated me right. We\r\n used to date, but he got a little too serious for my liking. I don't want\r\n to be a widow.",
+   "pt": "O Neal é o dono do bar. Ele é um cara legal, sempre me tratou bem. A gente já namorou, mas ele ficou sério demais para o meu gosto. Não quero ser viúva."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Oh! Saul, where are you?!?",
+   "pt": "Ah! Saul, onde você está?!?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Zzzz",
+   "pt": "Zzzz"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sorry, we're closed. Come back later.",
+   "pt": "Desculpe, estamos fechados. Volte mais tarde."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Gizmo runs the Casino. He would like to take over Neal's bar, but Neal\r\n doesn't want to sell.",
+   "pt": "O Gizmo toca o Casino. Ele gostaria de tomar o bar do Neal, mas o Neal não quer vender."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": " Killian and Gizmo do not like each other. One of them will either have\r\n to leave town or be buried beneath it.",
+   "pt": " O Killian e o Gizmo não se gostam. Um dos dois vai ter que deixar a cidade ou ser enterrado debaixo dela."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Welcome to the Skum Pitt. Can I get you something to drink?",
+   "pt": "Boas-vindas ao Skum Pitt. Posso trazer algo para beber?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Yes, what do you have?",
+   "pt": "Sim, o que vocês têm?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Saul is my boyfriend. He's really good to me.",
+   "pt": "O Saul é meu namorado. Ele é muito bom para mim."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Actually, can I ask you some questions?",
+   "pt": "Na verdade, posso fazer algumas perguntas?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No, as a matter of fact, you can't. If you aren't going to order a drink,\r\n then you're in the wrong place.",
+   "pt": "Não, na verdade, não pode. Se não vai pedir uma bebida, está no lugar errado."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What would you like?",
+   "pt": "O que vai querer?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Gizmo, well, Gizmo means to take over the bar. And if Neal won't sell,\r\n I bet some bad things will happen.",
+   "pt": "O Gizmo, bem, o Gizmo pretende tomar o bar. E se o Neal não vender, aposto que coisas ruins vão acontecer."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "One day, some punk is going to kill Neal for a glass of friggin' water\r\n or something stupid like that. In case you haven't noticed, running a bar\r\n is tough work these days.",
+   "pt": "Um dia desses, algum desocupado vai matar o Neal por um copo d'água ou alguma bobagem assim. Caso não tenha notado, tocar um bar está difícil hoje em dia."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Nuka-cola, 3 caps.",
+   "pt": "Nuka-Cola, 3 Tampas."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Beer, 5 caps.",
+   "pt": "Cerveja, 5 Tampas."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "The hard stuff, 20 caps.",
+   "pt": "Bebida forte, 20 Tampas."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You see a waitress.",
+   "pt": "Você vê uma garçonete."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Still, working for Gizmo is going to kill him.",
+   "pt": "Mesmo assim, trabalhar para o Gizmo vai acabar com ele."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "No, but you can't change him, and he can't change you. If you don't like\r\n what he does, then you should look elsewhere.",
+   "pt": "Não, mas você não pode mudar ele, e ele não pode mudar você. Se você não gosta do que ele faz, então devia procurar outro lugar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Hnnngh! Hoo!",
+   "pt": "Hnnngh! Hoo!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Sorry, it looks like you're already a little gone.",
+   "pt": "Desculpe, parece que você já bebeu o bastante."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You gain 300 experience points for helping to defeat the Skulz in the\r\n bar fight.",
+   "pt": "Você ganha 300 pontos de experiência por ajudar a derrotar os Skulz na briga do bar."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You gain 250 experience points for saving Saul and Trish's relationship.",
+   "pt": "Você ganha 250 pontos de experiência por salvar o relacionamento do Saul e da Trish."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Here you go. Enjoy.",
+   "pt": "Aqui está. Aproveite."
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/PRISONR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul prisoner.",
+   "pt": "Você vê um prisioneiro necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Wha-what do you want.",
+   "pt": "O-o que você quer."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Uh, nothing.",
+   "pt": "Ah, nada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm here to let you out.",
+   "pt": "Vim tirar você daqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What'd you expect.",
+   "pt": "O que você esperava."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hey, I don't care about that, just get me outta here!",
+   "pt": "Ei, não me importo com isso, só me tire daqui!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Great! Do it!",
+   "pt": "Ótimo! Faça isso!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I stole some water. Hey, I was thirsty! It wasn't like I hurt somebody.",
+   "pt": "Roubei um pouco de água. Ei, eu estava com sede! Não é como se eu tivesse machucado alguém."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You took more than your rightful share.",
+   "pt": "Você pegou mais do que a sua parte por direito."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ah, that's nothing. I'll get you out.",
+   "pt": "Ah, isso não é nada. Vou tirar você daqui."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I would've died without the water. It was only a cupful.\r\n Just enough to keep me alive. You gotta get me out of here!\r\n I'm going insane.",
+   "pt": "Eu teria morrido sem a água. Foi só uma xícara. O bastante para me manter vivo. Você tem que me tirar daqui! Estou enlouquecendo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ok, hold on a moment.",
+   "pt": "Tá bom, espere um momento."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I think I'll let the authorities deal with you.",
+   "pt": "Acho que vou deixar as autoridades lidarem com você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please let me go.",
+   "pt": "Por favor, me deixe ir."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thanks for letting me out.",
+   "pt": "Obrigado por me soltar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No prob.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Where does the water come from?",
+   "pt": "De onde vem a água?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ya.",
+   "pt": "É."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "They pump it up from the wells below. There is a manhole\r\n in the cell next door that leads to the old vault. This is\r\n the source of the water. If it wasn't for those\r\n ones below, we would be a lot better off.",
+   "pt": "Eles bombeiam dos poços lá de baixo. Tem um bueiro na cela ao lado que leva ao antigo Refúgio. É a fonte da água. Se não fossem aqueles lá de baixo, a gente estaria bem melhor."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "O que você quer dizer?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "It's difficult to make the old tech work properly, sometimes.\r\n The glowing ones lash out whenever we go down there. Us ghouls\r\n just leave them alone. And the big mutants don't seem to care one bit.",
+   "pt": "É difícil fazer a tecnologia antiga funcionar direito, às vezes. Os resplandecentes atacam sempre que a gente desce lá. Nós, necróticos, deixamos eles em paz. E os mutantes grandes parecem não ligar nem um pouco."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Good luck. Bye.",
+   "pt": "Boa sorte. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You gained ",
+   "pt": "Você ganhou "
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": " experience points for freeing the ghoul prisoner.",
+   "pt": " pontos de experiência por libertar o prisioneiro necrótico."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Obrigado de novo."
+  }
+ ]
+}

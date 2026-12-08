@@ -1,0 +1,264 @@
+{
+ "arquivo": "DIALOG/SLAPPY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Slappy.",
+   "pt": "Você vê Slappy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Boogie, Boogie, Boogie.",
+   "pt": "Boogie, Boogie, Boogie."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It's a bitty spider, smashin', smashin'.",
+   "pt": "É uma aranhinha, esmagando, esmagando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Let's play Global Thermo-Nuclear War.",
+   "pt": "Vamos jogar Guerra Termonuclear Global."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Where's my blankie!?!",
+   "pt": "Cadê a minha mantinha!?!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Da... Da... Da...",
+   "pt": "Da... Da... Da..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The Moon is out there.",
+   "pt": "A Lua está lá fora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Gimme' the Sugar Baby.",
+   "pt": "Me dá o Sugar Baby."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Oooh, pretty, pretty stuff.  Why is the moon?",
+   "pt": "Oooh, coisa bonita, bonita. Por que a lua?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh, I talked with Harold.  The Deathclaw sounds pretty nasty.  What can you tell me about it?",
+   "pt": "Hã, eu falei com o Harold. O Destroçador parece bem perigoso. O que você pode me contar sobre ele?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Beth told me to talk to you about the Deathclaw.",
+   "pt": "A Beth me disse para falar com você sobre o Destroçador."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What do you do around here?",
+   "pt": "O que você faz por aqui?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What's your problem?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Moon Big, me like Moon!",
+   "pt": "Lua Grande, eu gosta Lua!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "All bright, it's all bright, the bright comes down, and then we are doomed.",
+   "pt": "Tudo brilha, tudo brilha, o brilho desce, e aí estamos condenados."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Ahh.",
+   "pt": "Ahh."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Deathclaw, Deathclaw, Dah Dah Deathclaw.",
+   "pt": "Destroçador, Destroçador, Da Da Destroçador."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Come on, what do you know about the Deathclaw?",
+   "pt": "Fala sério, o que você sabe sobre o Destroçador?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What's your problem?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Don't make me pound it out of you!",
+   "pt": "Não me obrigue a arrancar isso de você na porrada!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Do, I, do, then you do, then we all do.",
+   "pt": "Eu faz, eu faz, aí você faz, aí nós tudo faz."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No really, what do you do.",
+   "pt": "Não, sério, o que você faz?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You're a loony.",
+   "pt": "Você é maluco."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Problems are like Soup Bowls, wide and shallow.",
+   "pt": "Problemas são como tigelas de sopa, largos e rasos."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "That's more like your mind.",
+   "pt": "Isso é mais a sua cabeça."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Deathclaw scary, really scary.  Looks neat though.  Wanna' see it?",
+   "pt": "Destroçador assustador, muito assustador. Mas é legal de ver. Quer ver?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You can take me to the Deathclaw?",
+   "pt": "Você pode me levar até o Destroçador?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Hell no!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yeah, Deathclaw, Deathclaw, going to see the Deathclaw.",
+   "pt": "É, Destroçador, Destroçador, vai ver o Destroçador."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Just shut up and take me there.",
+   "pt": "Cale a boca e me leve lá."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ah, nevermind.  You take care, now.",
+   "pt": "Ah, deixa pra lá. Se cuide."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I do this, then I do that.  You see Harold?  Harold's fun, his hair falls out, falls in the wind.  There it\r\n goes... wind, wind.",
+   "pt": "Eu faço isso, depois faço aquilo. Você viu o Harold? O Harold é divertido, o cabelo dele cai, cai no vento. Lá vai... vento, vento."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Pound and Pound, and Pound and Pound.",
+   "pt": "Soca e soca, e soca e soca."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Why is the wind?  Why why why why why.",
+   "pt": "Por que o vento? Por que por que por que por que."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Beth, Beth, shoo sha Beth.  Like Harold, you talk Harold.  Harold tell you story.  Slappy help then.",
+   "pt": "Beth, Beth, xô xa Beth. Que nem o Harold, você fala com Harold. Harold te conta história. Aí Slappy ajuda."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "OK, I'll go talk to Harold first.",
+   "pt": "Certo, vou falar com o Harold primeiro."
+  }
+ ]
+}

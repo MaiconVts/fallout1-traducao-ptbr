@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/VCONDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks like the door to the Vats Control Room.",
+   "pt": "Parece a porta da Sala de Controle dos Tanques."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door is electronically locked.",
+   "pt": "A porta está trancada eletronicamente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You short out the electronic lock, fusing it shut. So much for that.",
+   "pt": "Você causa um curto-circuito na trava eletrônica, selando a porta. Fazer o quê."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door is already unlocked.",
+   "pt": "A porta já está destrancada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No luck. You'll need to use electronic lockpicks here.",
+   "pt": "Sem sorte. Você precisará usar Gazuas Eletrônicas aqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You fiddle with the lock but can't yet bypass the code. Gotta keep trying!",
+   "pt": "Você mexe na fechadura, mas ainda não consegue contornar o código. É preciso continuar tentando!"
+  }
+ ]
+}

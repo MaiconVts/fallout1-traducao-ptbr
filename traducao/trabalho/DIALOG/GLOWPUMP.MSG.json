@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/GLOWPUMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a water pump.",
+   "pt": "Você vê uma bomba de água."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The design of this pump looks very different from the one\r\n in your Vault.",
+   "pt": "O projeto desta bomba parece muito diferente da bomba do seu Refúgio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You realize that the pump's parts will be incompatible\r\n with those of your Vault.",
+   "pt": "Você percebe que as peças desta bomba serão incompatíveis com as do seu Refúgio."
+  }
+ ]
+}

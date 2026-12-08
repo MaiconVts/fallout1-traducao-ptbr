@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/DEMODOG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dog. He seems to be following you.",
+   "pt": "Você vê um cachorro. Ele parece estar te seguindo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a dog.",
+   "pt": "Você vê um cachorro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Grrr!",
+   "pt": "Grrr!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It seems that you have made a friend of this dog.",
+   "pt": "Parece que você fez amizade com este cachorro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You earn 550 experience points for befriending the dog.",
+   "pt": "Você ganha 550 pontos de experiência por fazer amizade com o cachorro."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You earn 335 experience points for defeating the dog and letting Phil back into his house.",
+   "pt": "Você ganha 335 pontos de experiência por derrotar o cachorro e deixar o Phil voltar para casa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You earn 35 experience points for killing the dog.",
+   "pt": "Você ganha 35 pontos de experiência por matar o cachorro."
+  }
+ ]
+}

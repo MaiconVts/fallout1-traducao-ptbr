@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/V13COMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You use the door computer. The computer does not recognize your access code.",
+   "pt": "Você usa o computador da porta. O computador não reconhece o seu código de acesso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You use the door computer. A speaker crackles to life.",
+   "pt": "Você usa o computador da porta. Um alto-falante estala e ganha vida."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Sorry, but we can't let you back in right now. Uh,\r\n technical problems. Try again later.",
+   "pt": "Desculpe, mas não podemos deixar você entrar agora. Hã, problemas técnicos. Tente de novo mais tarde."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see the Vault-13 door entry computer.",
+   "pt": "Você vê o computador de entrada da porta do Refúgio 13."
+  }
+ ]
+}

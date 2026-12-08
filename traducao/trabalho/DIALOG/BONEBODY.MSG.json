@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/BONEBODY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Whatever attacked this person cleaned them down to the bones.",
+   "pt": "O que quer que tenha atacado esta pessoa deixou só os ossos limpos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The wind has bleached these bones clean.",
+   "pt": "O vento deixou estes ossos branqueados e limpos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "These corpses appear to have been here for quite some time.",
+   "pt": "Estes cadáveres parecem estar aqui há bastante tempo."
+  }
+ ]
+}

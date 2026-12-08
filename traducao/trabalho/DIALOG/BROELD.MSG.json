@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/BROELD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an Elder of the Brotherhood.",
+   "pt": "Você vê um Ancião da Irmandade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings Initiate.",
+   "pt": "Saudações, Iniciante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Maxson seems a bit stressed lately.",
+   "pt": "O Maxson parece um pouco estressado ultimamente."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Vree has been making some very distrubing discoveries.",
+   "pt": "A Vree tem feito algumas descobertas muito perturbadoras."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I wonder if Maxson is right about that army in the north.",
+   "pt": "Será que o Maxson está certo sobre aquele exército no norte?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Good day Initiate",
+   "pt": "Bom dia, Iniciante"
+  }
+ ]
+}

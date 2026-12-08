@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/MACHIV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Before you is a Mach IV Computer.",
+   "pt": "À sua frente há um Computador Mach IV."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It seems as though the system is in a reboot status.",
+   "pt": "O sistema parece estar reiniciando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The system seems to have locked up.",
+   "pt": "O sistema parece ter travado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The monitor flickers.",
+   "pt": "O monitor pisca."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The screen is showing odd color patterns.",
+   "pt": "A tela está exibindo padrões de cores estranhos."
+  }
+ ]
+}

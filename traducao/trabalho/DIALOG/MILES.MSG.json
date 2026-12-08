@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/MILES.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Miles, the chemist of Adytum.",
+   "pt": "Você vê Miles, o químico de Adytum."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a thin man in a white smock.",
+   "pt": "Você vê um homem magro de jaleco branco."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't believe we've met. I'm Miles. What can I do for you?",
+   "pt": "Acho que ainda não nos conhecemos. Sou Miles. Em que posso ajudar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm just looking around, thanks.",
+   "pt": "Só estou dando uma olhada, valeu."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That smock makes you look like a scientist. What are you studying?",
+   "pt": "Com esse jaleco, você parece um cientista. O que você estuda?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Well, enjoy your stay in our little town.",
+   "pt": "Bem, aproveite a estadia na nossa cidadezinha."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm a chemist. Mostly, I make primer and powder so that we can re-use\r\n the brass casings from bullets. But I also dabble with some other chemicals.",
+   "pt": "Sou químico. Eu faço principalmente espoleta e pólvora, para podermos reaproveitar os cartuchos de latão das balas. Mas também me aventuro com outros produtos químicos."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "So you make bullets for Adytum.",
+   "pt": "Então você faz as balas de Adytum."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Where do you get the sulfur, potassium nitrate, and other chemicals?",
+   "pt": "Onde você consegue enxofre, nitrato de potássio e os outros produtos químicos?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What other chemicals do you work with?",
+   "pt": "Com que outros produtos químicos você trabalha?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yes, although Smitty is the one who actually casts the bullets.\r\n I just refill the brass casings.",
+   "pt": "Sim, embora quem de fato molda as balas seja o Smitty. Eu só recarrego os cartuchos de latão."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "But the Hub merchants make a profit off of you and the town.",
+   "pt": "Mas os comerciantes do Hub lucram em cima de vocês e da cidade."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "It's unusual to find someone who can appreciate chemistry!\r\n But to answer your question, some of the materials we get from Hub merchants;\r\n others I manufacture or just find in the area. For instance, the dung heaps\r\n from the Brahmin are a good source, as well as some of the strains of fungus\r\n that I cultivate.",
+   "pt": "É raro encontrar alguém que aprecie química! Mas, respondendo à sua pergunta, parte dos materiais vem dos comerciantes do Hub. Outros eu mesmo produzo ou simplesmente encontro por aqui. Por exemplo, o esterco dos Brahmin é uma boa fonte, assim como algumas linhagens de fungos que eu cultivo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, I've been trying to get some strong acids so that Smitty can use\r\n them for etching. I also have been trying to make some permanent dyes and inks.\r\n But without access to natural inks, it's difficult.",
+   "pt": "Bem, venho tentando arranjar ácidos fortes para o Smitty usar em gravuras. Também estou tentando fazer alguns corantes e tintas permanentes. Mas sem tintas naturais, é difícil."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Any time.",
+   "pt": "Quando quiser."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Oh dear. I'm afraid I can't help you.",
+   "pt": "Ah, meu Deus. Receio que não possa ajudar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hello again. Can I help you?",
+   "pt": "Olá de novo. Posso ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes, well, we have to make a living. Since the hydroponic farms aren't\r\n functioning, we have to buy food from the merchants, and bullets are the only\r\n thing we have to sell.",
+   "pt": "Sim, bem, temos que ganhar a vida. Como as fazendas hidropônicas não estão funcionando, temos que comprar comida dos comerciantes, e as balas são a única coisa que temos para vender."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I could try to get the parts to fix the hydroponic farms.",
+   "pt": "Eu poderia tentar conseguir as peças para consertar as fazendas hidropônicas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh. Well, that's too bad.",
+   "pt": "Ah. Que pena."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Really? That would be wonderful! We're just missing a few parts, but\r\n I'm sure that  if you could scrounge up the right pieces, we could be\r\n self-sufficient! Sammael might be able to give you some help.",
+   "pt": "Sério? Seria maravilhoso! Falta só um punhado de peças, mas tenho certeza de que, se você conseguir juntar as peças certas, poderemos ser autossuficientes! Sammael talvez possa ajudar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Have you found the parts yet?",
+   "pt": "Já achou as peças?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yes, here they are.",
+   "pt": "Sim, aqui estão."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Not yet, who did you say I should ask about them?",
+   "pt": "Ainda não. Com quem mesmo eu devia falar sobre elas?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You'll need to talk to Sammael. You'll usually find him in\r\n a tent down by the farms during the day.",
+   "pt": "Você precisa falar com o Sammael. Durante o dia, costuma encontrá-lo numa tenda perto das fazendas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "[Miles looks over the parts] Those are them, but it looks like\r\n Smitty is going to have to do a little work on them.\r\n Can you take them over to him?",
+   "pt": "[Miles examina as peças] São elas, mas parece que o Smitty vai ter que trabalhar um pouco nelas. Pode levá-las até ele?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I've got other things to deal with.  Can you do it yourself?",
+   "pt": "Tenho outras coisas para resolver. Você mesmo não pode fazer isso?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sure, I'll be back after he's fixed them.",
+   "pt": "Claro, volto depois que ele consertar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sure, I appreciate you finding them for us.",
+   "pt": "Claro, agradeço por tê-las encontrado para nós."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "And . . .",
+   "pt": "E..."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Not a problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh. I almost forgot. Here is some stuff, for your trouble.\r\n [Miles hands you some caps and some stimpacks.]",
+   "pt": "Ah. Quase esqueci. Aqui está uma coisinha pelo seu trabalho. [Miles entrega algumas Tampas e alguns Stimpaks.]"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Were you able to take the parts over to Smitty?",
+   "pt": "Conseguiu levar as peças até o Smitty?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "[Miles takes the fixed parts from you] Looks like Smitty did a great job on\r\n these. Thanks for the help, and here's some stuff for your trouble.",
+   "pt": "[Miles pega de você as peças consertadas] Parece que o Smitty fez um ótimo trabalho nelas. Obrigado pela ajuda, e aqui está uma coisinha pelo seu trabalho."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "[Miles hands you some caps and some stimpacks.]",
+   "pt": "[Miles entrega algumas Tampas e alguns Stimpaks.]"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "If you ever get back this way, you might want to look me and Smitty up.\r\n We might be able to help you out with some adjustments to some of your equipment.\r\n Smitty can work wonders with certain weapons, and I can help out with\r\n certain sorts of armor.",
+   "pt": "Se um dia voltar por aqui, procure a mim e ao Smitty. Talvez possamos ajudar com alguns ajustes no seu equipamento. O Smitty faz maravilhas com certas armas, e eu posso ajudar com certos tipos de armadura."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Looks like you found some Power Armor. I've heard of a chemical process\r\n that I could use to harden the surface of the armor. However, I'm missing some\r\n information which could give me the last few clues to the formula and\r\n reagents necessary.  I've heard the Librarian in the Hub, Mrs. Stapleton,\r\n has some journals and books that might be of use.\r\n If you could get those from there, I could probably test the process\r\n on your armor.",
+   "pt": "Parece que você encontrou uma Armadura Potente. Já ouvi falar de um processo químico que eu poderia usar para endurecer a superfície da armadura. Só que me faltam algumas informações que me dariam as últimas pistas sobre a fórmula e os reagentes necessários. Ouvi dizer que a bibliotecária do Hub, a Sra. Stapleton, tem alguns diários e livros que podem ser úteis. Se você conseguisse trazê-los de lá, eu provavelmente poderia testar o processo na sua armadura."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Sounds good. I'll go talk to Mrs. Stapleton.",
+   "pt": "Parece bom. Vou falar com a Sra. Stapleton."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I got better things to do then fetch something else for you.",
+   "pt": "Tenho coisa melhor a fazer do que buscar mais uma coisa para você."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Well, if you ever change your mind, just go see Mrs. Stapleton\r\n and then head on back here.",
+   "pt": "Bem, se mudar de ideia, é só ir ver a Sra. Stapleton e depois voltar aqui."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Had a chance to get to the Hub yet and visit Mrs. Stapleton?",
+   "pt": "Já teve a chance de ir ao Hub e visitar a Sra. Stapleton?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Yeah, here are the books.",
+   "pt": "Sim, aqui estão os livros."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "[Miles takes the books from you, and starts flipping through them.] Hmmmm.\r\n Yes, hmmmm. [He mumbles to himself for a few more minutes.]\r\n Well, I think I can figure it out, but it will take a full day\r\n for the bonding to occur. Is that acceptable?",
+   "pt": "[Miles pega os livros e começa a folheá-los.] Hmmmm. Sim, hmmmm. [Ele murmura sozinho por mais alguns minutos.] Bem, acho que consigo decifrar, mas a ligação leva um dia inteiro para acontecer. Tudo bem?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Not a problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Sorry, don't have the time.",
+   "pt": "Desculpe, não tenho tempo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Well, when you have the time, come back and I'll do the process\r\n on your armor.",
+   "pt": "Bem, quando tiver tempo, volte e eu faço o processo na sua armadura."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "[Miles takes your armor from you.]",
+   "pt": "[Miles pega a sua armadura.]"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "[Miles hands your armor back to you, it seems to glint a\r\n little more than it did before.] Well, I think it worked! Hope it helps you out.",
+   "pt": "[Miles devolve a sua armadura, que parece reluzir um pouco mais do que antes.] Bem, acho que funcionou! Espero que ajude."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What happened to your power armor? I can only help you out\r\n if you have power armor.",
+   "pt": "O que aconteceu com a sua Armadura Potente? Só posso ajudar se você tiver uma Armadura Potente."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Nice to see you, but I'm right in the middle of some research.",
+   "pt": "Prazer em ver você, mas estou bem no meio de uma pesquisa."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Nothing I can do with that type of armor. Sorry.",
+   "pt": "Não há nada que eu possa fazer com esse tipo de armadura. Desculpe."
+  }
+ ]
+}

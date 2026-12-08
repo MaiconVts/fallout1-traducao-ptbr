@@ -1,0 +1,47 @@
+{100}{}{Oferecemos a cura do corpo para curar o espírito. Posso ajudar?}
+{101}{}{Sim. Me ajude.}
+{102}{}{Quem são vocês?}
+{103}{}{O que aconteceu com as pessoas que estavam aqui antes de vocês?}
+{104}{}{Uhn}
+{105}{}{Tudo bem, minha criança. Vamos examinar você agora.}
+{106}{}{Bem-aventurados os humildes de espírito. Não há nada de errado com você, minha criança. Vá brincar.}
+{107}{}{A cura foi feita. Tome mais cuidado de agora em diante.}
+{108}{}{Há ferimentos em você.}
+{109}{}{Vejo que há veneno no seu corpo.}
+{110}{}{Hmm, um pouco de envenenamento por radiação. Infelizmente, não podemos curar isso.}
+{111}{}{Exigimos uma doação de $}
+{112}{}{ antes de podermos curar você. Isso é aceitável?}
+{113}{}{Sim.}
+{114}{}{Não.}
+{115}{}{Mas eu não tenho esse dinheiro!}
+{116}{}{Você aceita $}
+{117}{}{?}
+{118}{}{A Prole não pechincha. Agora, você aceita o nosso preço?}
+{119}{}{Sim. Claro que aceito}
+{120}{}{Pode me morder!}
+{121}{}{Agradecemos, meu filho. Vamos rezar pela sua cura}
+{122}{}{Agradecemos, minha filha. Vamos rezar pela sua cura.}
+{123}{}{Pronto. A paz e as bênçãos da Prole estejam com você.}
+{124}{}{Você não tem dinheiro suficiente. Se doar tudo o que puder, nós curaremos você. Isso é aceitável?}
+{125}{}{Sim.}
+{126}{}{Não.}
+{127}{}{Se doar tudo o que puder, nós curaremos você. Isso é aceitável?}
+{128}{}{Sim.}
+{129}{}{Não.}
+{130}{}{Você tem mais do que o suficiente para fazer a doação. Está precisando de aulas de matemática, minha criança.}
+{131}{}{Somos a Prole da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam os Ermos. Se algum dia chegar ao Boneyard, passe pela Catedral.}
+{132}{}{Valeu.}
+{133}{}{O que vocês fazem?}
+{134}{}{Somos os curandeiros e os mestres da paz. Curamos o corpo para curar o espírito. Pedimos apenas uma pequena doação para pagar os suprimentos de cura.}
+{135}{}{Parece uma boa ideia pra mim.}
+{136}{}{Parece um monte de besteira pra mim.}
+{137}{}{Não perguntamos a você. Percebemos que se cansou de ouvir as nossas crenças. Se precisar de mais alguma coisa, estaremos aqui.}
+{138}{}{É a mais sagrada das ideias. Trabalhamos pela paz suprema nos Ermos. Todas as criaturas viverão como uma só.}
+{139}{}{Agradeço. Bom dia.}
+{140}{}{Eles nos doaram esta casa, para que pudéssemos espalhar a palavra e cumprir o nosso dever como curandeiros.}
+{141}{}{O Doc Morbid não ficou chateado com isso?}
+{142}{}{Foi muita gentileza deles. Valeu.}
+{143}{}{O que quer que essa alma pagã sinta não é problema da Prole. Estamos aqui para cumprir o nosso dever, e ele será cumprido.}
+{144}{}{Hã, nossa, valeu. Tchau.}
+{145}{}{Por que você está fazendo isso? Não faremos mal a você!}
+{146}{}{Você não tem nenhum problema que precise de cura.}

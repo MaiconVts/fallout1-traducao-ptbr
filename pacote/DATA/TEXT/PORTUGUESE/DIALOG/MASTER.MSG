@@ -1,0 +1,131 @@
+{100}{}{Você vê o Mestre dos Supermutantes.}
+{101}{Mast00}{Então, qual será? Você se junta à Unidade ou morre aqui? Juntar! Morrer! Juntar! Morrer!}
+{102}{}{Não posso vencer. Vou me juntar a você.}
+{103}{}{Se você puder me provar que a sua Unidade é o melhor caminho para a humanidade, então eu ajudo.}
+{104}{}{Que tal você morrer e eu ir embora?}
+{105}{}{Ah, haverá morte hoje, mas não a minha. Eu tenho um plano.}
+{106}{}{Ugh. Lee.}
+{107}{Mast01}{Excelente. Os seus talentos serão úteis. Mas primeiro você deve me contar tudo sobre o seu Refúgio.}
+{108}{}{Por quê?}
+{109}{}{Tá bom. Conto tudo o que você quiser saber.}
+{110}{Mast02}{Vou conquistá-lo e transformar todos aqueles humanos de linhagem pura em mutantes. Eles me darão o exército de que preciso para trazer a paz a todos os Ermos.}
+{111}{}{Desculpe, mas não gosto muito desse plano.}
+{112}{}{Parece razoável. Vamos fazer isso.}
+{113}{Mast03}{Que seja. Você cavou a sua própria cova. Cova! Cova!}
+{114}{Mast04}{Eu não preciso provar nada a você! Provar.}
+{115}{}{O seu ego exige que você me conte. Todos os vilões têm essa estranha vontade de explicar tudo.}
+{116}{}{Não tenho como saber se você representa o melhor futuro, a menos que prove isso para mim.}
+{117}{Mast05}{Muito exigente para alguém na sua posição frágil. Mas posso respeitar as suas necessidades.}
+{118}{}{Então me conte.}
+{119}{Mast06}{A Unidade trará a raça superior. Superior! Superior! Uma capaz de sobreviver, ou até prosperar, nos Ermos. Enquanto houver diferenças, vamos nos despedaçar brigando uns com os outros. Precisamos de uma só raça. Raça! Raça! Um só objetivo. Objetivo! Objetivo! Um só povo... para avançar rumo ao nosso destino. Destino.}
+{120}{}{Essa raça sendo os mutantes, é claro.}
+{121}{}{Espero que a gente não acabe parecido com você.}
+{122}{Mast07}{Claro. Os mutantes são os mais bem equipados para lidar com o mundo de hoje. Quem mais? Os Necróticos? Por favor. Os Normais? Eles trouxeram a morte nuclear para todos nós. Esta será a era dos mutantes. Mutantes.}
+{123}{}{Você pretende transformar todos os outros em mutantes também.}
+{124}{}{Você é muito intolerante.}
+{125}{}{E quanto aos que se opõem a você?}
+{126}{Mast08}{Todos os que resistirem, sim. Todos os que forem necessários para a Unidade também. Os demais poderão viver o resto dos seus dias, mas sob o controle e a proteção da Unidade. Mas nenhum poderá se reproduzir, pois serão os últimos da sua raça.}
+{127}{}{O seu plano mestre tem um problema.}
+{128}{}{Parece que você tem tudo sob controle. Vou me juntar a vocês.}
+{129}{}{Acho que você, que vocês todos, são loucos e que preciso detê-los agora.}
+{130}{Mast09}{E que problema é esse?}
+{131}{}{Você não me levou em conta! Vou deter você aqui e agora!}
+{132}{}{Você não pode enfrentar o mundo inteiro.}
+{133}{}{Por acaso sei que os seus mutantes são estéreis.}
+{134}{Mast10}{Ainda não estou atrás do mundo. Quando eu transformar os seus companheiros habitantes do Refúgio em mutantes, as minhas forças serão fortes demais para qualquer um enfrentar! Mas não se preocupe, você não vai se importar. Importar! Importar!}
+{135}{Mast11}{Absurdo! O vírus FEV-2 não destrói os órgãos reprodutivos de quem ele transforma.}
+{136}{}{Talvez o vírus antes não esterilizasse as pessoas, mas agora esteriliza.}
+{137}{}{Você já conversou com algum dos seus mutantes sobre isso?}
+{138}{}{Talvez seja toda aquela radiação extra.}
+{139}{Mast12}{Você tem provas?}
+{140}{}{Claro que tenho! Aqui está...}
+{141}{}{Acredite na minha palavra, isso acontece.}
+{142}{}{Pergunte aos seus próprios mutantes.}
+{143}{Mast13}{Isso não prova nada! Você pagará pela sua insolência. Pagar!}
+{144}{}{Preciso digerir esta informação. Um momento.}
+{145}{Mast14}{Preciso digerir esta informação. Um momento... Entendi agora. Você fez uma falsificação inteligente. Inventou isto para me enganar. Enganar! A mim!}
+{146}{}{O quê!? Não entendo, achei que estava correto!}
+{147}{}{Você está mentindo! Está negando os fatos diante de você!}
+{148}{Mast16}{Você pagará pelo que fez! Pagar! Feito.}
+{149}{Mast17}{Mas não pode ser. Isso significaria que todo o meu trabalho foi em vão. Tudo o que tentei... um fracasso! Não pode ser. Ser. Ser. Ser.}
+{150}{}{Desculpe, mas isso não é uma opção para você. A sua raça vai se extinguir depois desta geração.}
+{151}{}{Talvez haja algo que possa ser feito. Talvez você precise de mais cobaias.}
+{152}{Mast18}{Sim. Mais cobaias. Acho que vou começar por você. Começar! Começar!}
+{153}{Mast19}{Eu... acho que não consigo continuar. Continuar? Depois de ter feito o que fiz em nome do progresso e da cura. Foi loucura. Vejo isso agora. Loucura. Loucura? Não há esperança. Vá embora agora, vá enquanto ainda tem esperança...}
+{154}{Mast20}{Acho que sim. Não se mexa.}
+{155}{Mast21}{Os meus cientistas me garantem que não há nada de errado. O que você me diz disso? Dizer! Dizer!}
+{156}{}{Você pensou em perguntar a uma mutante?}
+{157}{}{Pergunte a um dos seus Tenentes.}
+{158}{}{Eles têm medo de você. Acha que vão lhe dizer a verdade?}
+{159}{Mast22}{Um momento. Ele não responde. Deve estar morto, e posso imaginar quem o matou. Matou! Matar!}
+{160}{Mast23}{Ele nega tudo. E diz que sabe quem começou este boato...}
+{161}{Mast24}{Acho que sei quem é o mentiroso. Mentiroso!}
+{162}{Mast25}{Razoável. Um momento. Tem certeza? E as outras mulheres? Não pode ser. Ser.}
+{163}{}{Sinto muito, a sua raça está condenada.}
+{164}{}{Com licença enquanto eu me gabo... Eu avisei!}
+{165}{Mast26}{Sem nenhuma prova, receio não poder acreditar em você. Agora, você se juntará ao meu exército como mutante ou morrerá! Morrer! Juntar!}
+{166}{}{Prefiro a morte a ser como você.}
+{167}{}{Significa abrir mão de tudo o que conheço, mas vou me juntar.}
+{168}{Mast27}{O seu humor não vai salvar você agora. Você aceita a minha oferta ou não? Não! Aceitar!}
+{169}{}{Não.}
+{170}{}{Tá bom, é melhor do que morrer...}
+{171}{Mast28}{A radiação não tem efeito sobre nós. O vírus FEV nos torna imunes. O seu argumento é fraco, assim como você.}
+{172}{Mast29}{Ah, acho que há um engano. Mas, só para ter certeza, mandarei pesquisar o assunto. Depois que eu cuidar de você. Cuidar. Cuidar!}
+{173}{Mast30}{O meu único problema é você. Agora, você vai trabalhar para a Unidade ou não?}
+{174}{}{Não.}
+{175}{}{Claro.}
+{176}{Mast31}{Eles serão punidos pela sua insolência.}
+{177}{}{Você pretende matar todos eles?}
+{178}{}{Então preciso deter você agora!}
+{179}{Mast32}{Claro que não. A maioria receberá a chance de se tornar mutante. Os que recusarem a oportunidade serão esterilizados e soltos. Os que resistirem serão executados.}
+{180}{}{Você é doente da cabeça. Hora de sacrificar você.}
+{181}{}{Hmm, não sou fã de execuções... Vou me juntar.}
+{182}{Mast33}{Somos todos parciais, não somos? Cada um se importa mais com a própria comunidade do que com os outros. Nós não mudamos, e vou dizer mais uma coisa...}
+{183}{}{O que é?}
+{184}{Mast34}{Não vamos mudar. Não a menos que sejamos um só povo. Um. Um. Um. Uma só raça. Um. Um. Um. A Unidade nos permitirá ir além dessas preocupações mesquinhas e lidar com os grandes problemas que temos diante de nós. Você quer fazer parte disso, não quer? Parte. Não.}
+{185}{}{Você me convenceu. Vou me juntar à Unidade.}
+{186}{}{Quero uma parte de você... a sua cabeça!}
+{187}{Mast35}{Claro! Os mutantes sobreviverão! Os mutantes reconstruirão este mundo! E só como mutante você terá permissão para viver! Viver. Morrer!}
+{188}{}{Viver!}
+{189}{}{Morrer!}
+{190}{}{Você só se importa com os seus mutantes e com a Unidade deles.}
+{191}{Mast36}{Eu não sou um vilão. Você não faz ideia do que eu, ou a Unidade, representamos.}
+{192}{}{Então me diga o que vocês representam.}
+{193}{}{Você é um vilão. Só está negando os seus sentimentos mais profundos.}
+{194}{Mast37}{Não preciso me provar a você. Usando a sua lógica, isso deve provar que não sou um vilão. Seria uma causa perdida explicar isso a você.}
+{195}{Mast38}{Ah, é? Por favor, que tipo de plano seria esse?}
+{196}{}{Vou detonar um artefato nuclear neste Refúgio. Ele vai explodir em breve, mandando todos vocês para o inferno!}
+{197}{}{Vou matar você, e isso vai dificultar a sua continuação, certo?}
+{198}{}{Convenci a Irmandade do Aço a invadir este lugar se me capturassem e não me libertassem. Eles chegarão a qualquer momento.}
+{199}{Mast39}{Talvez você esteja dizendo a verdade. Não importa, mas deixarei você ir por enquanto.}
+{200}{Mast40}{Você está mentindo. Essa será a última mentira que você contará.}
+{201}{Mast41}{Um momento enquanto verifico a sua história. Talvez você esteja dizendo a verdade. Guardas! Levem este ser humano ao núcleo do reator. Resolvam o problema antes que seja tarde demais.}
+{202}{Mast42}{Duvido que até o FEV ajude você. Por que estou falando? É improvável que você sequer entenda...}
+{203}{Mast43}{Você só pode estar brincando.}
+{204}{Mast44}{A minha paciência com você está quase no fim. Agora, você se juntará à Unidade ou não? Juntar-se. Não!}
+{205}{}{Sim.}
+{206}{}{Não.}
+{207}{Mast45}{Muito bem. Então você pode morrer aqui e agora!}
+{208}{Mast46}{Você desarmou o dispositivo. Excelente. Diga-me, há algo que você queria dizer antes que eu mate você?}
+{209}{}{Sim, posso me juntar a você agora?}
+{210}{}{Até depois de morrer, vou ficar com a aparência melhor que a sua.}
+{211}{Mast47}{Não. Não. Não. Não.}
+{212}{Mast200}{Eu sou o Mestre. Não tenho que responder a você.}
+{213}{Mast201}{Não estou aqui para responder às suas perguntas. Você está aqui para responder às minhas.}
+{214}{Mast202}{Assim que eu tiver a localização do seu Refúgio, cumprirei o meu destino! Destino! Destino! Destino!}
+{215}{Mast203}{Você acha que pode me destruir!? Destruir! A mim?}
+{300}{}{Hã!}
+
+
+# Master Tell-Me-Abouts generic response
+{980}{Mast200}{Eu sou o Mestre. Não tenho que responder a você.}
+
+#
+# Master Tell-Me-Abouts
+#
+
+
+{1000}{}{Unidade}
+{1001}{}{Mestre}
+{1100}{Mast200}{Eu sou o Mestre. Não tenho que responder a você.}
+{1101}{Mast201}{Não estou aqui para responder às suas perguntas. Você está aqui para responder às minhas.}

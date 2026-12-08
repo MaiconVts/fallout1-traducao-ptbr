@@ -1,0 +1,208 @@
+{
+ "arquivo": "DIALOG/PETROX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Petrox, a desert bandit.",
+   "pt": "Você vê Petrox, um bandido do deserto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings! I am Petrox. I am one of Garl's lead raiders. Who are you?",
+   "pt": "Saudações! Eu sou Petrox, um dos principais Invasores de Garl. Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ". What do you do as a raider?",
+   "pt": ". O que você faz como Invasor?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "My name is unimportant at the moment. Can you tell me something about your camp?",
+   "pt": "Meu nome não importa agora. Pode me falar do seu acampamento?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hroo?",
+   "pt": "Hroo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "As a raider, I get to travel to many parts of the wasteland. In my\r\n travels, I get supplies for the camp.",
+   "pt": "Como Invasor, eu viajo por várias partes dos Ermos. Nessas viagens, consigo suprimentos para o acampamento."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "In other words, you steal from the people you go to.",
+   "pt": "Em outras palavras, você rouba das pessoas que visita."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hey, that's really great of you. I'm sure that Garl is pleased with you.",
+   "pt": "Ei, que ótimo da sua parte. Tenho certeza de que Garl está satisfeito com você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What places have you been to?",
+   "pt": "Em quais lugares você já esteve?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, it's nice that you think that you are so important that you don't need a\r\n name to go around here. But, I will at least tell you a little about us. We\r\n are the toughest people in the wastelands. No one can stand against us. Not\r\n even those wimps from Shady Sands or Junktown.",
+   "pt": "Bem, é bonito você se achar tão importante a ponto de não precisar de nome por aqui. Mas pelo menos vou contar um pouco sobre nós. Somos o povo mais durão dos Ermos. Ninguém consegue nos enfrentar. Nem aqueles fracotes de Shady Sands ou de Junktown."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What about Shady Sands?",
+   "pt": "E Shady Sands?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What is Junktown?",
+   "pt": "O que é Junktown?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I am sorry, but I don't have time to waste on those who are slow. Good bye.",
+   "pt": "Sinto muito, mas não tenho tempo a perder com quem é lento. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "We never steal. We just take the extra that others have and redistribute it\r\n among our hungry people.",
+   "pt": "Nós nunca roubamos. Só pegamos o que sobra dos outros e redistribuímos entre o nosso povo faminto."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "So, basically, you steal it.",
+   "pt": "Então, no fim das contas, você rouba."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That sounds like a really great idea.",
+   "pt": "Parece uma ideia muito boa."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I've been to many places in the wastelands. The closest places that I've\r\n been to are Shady Sands and Junktown. Not much happens in those places, but\r\n they are always full of information and supplies.",
+   "pt": "Já estive em muitos lugares dos Ermos. Os mais próximos são Shady Sands e Junktown. Não acontece muita coisa por lá, mas estão sempre cheios de informação e suprimentos."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Tell me about Shady Sands.",
+   "pt": "Fale sobre Shady Sands."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Tell me about Junktown.",
+   "pt": "Fale sobre Junktown."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You are starting to become annoying now. I think I will\r\n end that slight problem.",
+   "pt": "Você está começando a ficar irritante. Acho que vou acabar com esse pequeno problema."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Shady Sands is a fertile community. They are happy to, um,\r\n share their bounty with us.",
+   "pt": "Shady Sands é uma comunidade fértil. Eles ficam felizes em, hã, dividir a fartura deles com a gente."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What can you tell me about Junktown?",
+   "pt": "O que você pode me dizer sobre Junktown?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Junktown is a little bit south of here. They have many good women.",
+   "pt": "Junktown fica um pouco ao sul daqui. Tem muita mulher bonita lá."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Junktown is a little bit south of here. They have many good women.\r\n Say . . . I can show you around sometime, maybe we can\r\n get to know each other better . . . whaddya say?",
+   "pt": "Junktown fica um pouco ao sul daqui. Tem muita mulher bonita lá. Olha... posso te mostrar a cidade qualquer dia, quem sabe a gente se conhece melhor... o que me diz?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No thanks, maybe some other time.",
+   "pt": "Não, valeu. Talvez outra hora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sure, maybe later.",
+   "pt": "Claro, talvez mais tarde."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Well, maybe later.",
+   "pt": "Bem, talvez mais tarde."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I have told you all that I am permitted. Please go.",
+   "pt": "Já falei tudo o que me é permitido. Pode ir."
+  }
+ ]
+}

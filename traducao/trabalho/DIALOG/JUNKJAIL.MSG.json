@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/JUNKJAIL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You have broken out of the jail. You're now definitely a fugitive in\r\n Junktown!",
+   "pt": "Você fugiu da cadeia. Agora você é, sem dúvida, uma pessoa foragida em Junktown!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door looks solid, and has a stout lock. Still, locks can be picked, and\r\n doors can be destroyed.",
+   "pt": "A porta parece sólida e tem uma tranca robusta. Mesmo assim, trancas podem ser arrombadas e portas podem ser destruídas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You lock the door.",
+   "pt": "Você tranca a porta."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fail to unlock the door.",
+   "pt": "Você não consegue destrancar a porta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You fail to lock the door.",
+   "pt": "Você não consegue trancar a porta."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You gain 250 experience points for busting out of jail!",
+   "pt": "Você ganha 250 pontos de experiência por fugir da cadeia!"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/COVER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You close the manhole cover.",
+   "pt": "Você fecha a tampa do bueiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You open the manhole cover and peer down\r\n into the darkness. You see a ladder that\r\n leads into the sewers.",
+   "pt": "Você abre a tampa do bueiro e espia a escuridão lá embaixo. Você vê uma escada que leva aos esgotos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You strain your muscles, but the heavy iron\r\n disc is too much for your weak physique. You\r\n can feel something pop in your back.",
+   "pt": "Você força os músculos, mas o pesado disco de ferro é demais para o seu físico fraco. Você sente algo estalar nas costas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The manhole cover is heavy and awkward to lift.",
+   "pt": "A tampa do bueiro é pesada e difícil de levantar."
+  }
+ ]
+}

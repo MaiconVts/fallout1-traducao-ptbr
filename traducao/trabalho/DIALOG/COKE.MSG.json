@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/COKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It's broken.",
+   "pt": "Está quebrado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You find some old bottlecaps.",
+   "pt": "Você encontra algumas tampas de garrafa velhas."
+  }
+ ]
+}

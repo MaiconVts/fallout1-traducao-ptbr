@@ -1,0 +1,218 @@
+{100}{}{Você vê Aradesh.}
+{101}{Ara_1g}{Saudações, viajante. Não se ofenda se o povo daqui parecer rude. Como dizia Dharma: "Tempos duros curtem a pele do homem." E o seu assunto em Shady Sands seria...?}
+{102}{Ara_1n}{Saudações. E o seu assunto em Shady Sands seria...?}
+{103}{Ara_1b}{Não costumamos receber bem estranhos. Qual é o seu assunto em Shady Sands?}
+{104}{}{Venho de uma pequena vila a oeste daqui. Só estou explorando e não quero fazer mal a ninguém.}
+{105}{}{E o que você tem com isso?}
+{106}{}{Meus motivos são só meus.}
+{107}{}{Venho de um Refúgio a oeste. O meu povo está morrendo de sede e preciso achar um chip purificador de água para que sobreviva.}
+{108}{}{Estou salvando um povo inteiro da destruição!}
+{109}{}{Shady Sands? Ops, me perdi! Já estou indo embora.}
+{110}{}{Hã?}
+{111}{Ara_2}{Não conheço nenhuma vila a oeste.}
+{112}{}{Você já atravessou as montanhas a oeste daqui?}
+{113}{}{E daí?}
+{114}{}{Está dizendo que conhece todos os lugares daqui até o oceano?}
+{115}{}{Tenho certeza de que você já esteve em muitos lugares, mas deve ter deixado passar a minha pequena vila.}
+{116}{Ara_3}{Ah, pois lamento, mas não. O que levanta a pergunta: como você fez essa travessia?}
+{117}{}{Foi bem difícil, mas consegui.}
+{118}{}{E o que você tem com isso?}
+{119}{}{Olha, eu só queria alguns suprimentos e coisas assim, mas vou com prazer para outro lugar.}
+{120}{}{Não preciso responder a você.}
+{121}{Ara_4}{Hmm, sim, sim, sim. Vou acreditar em você... por enquanto. Mas nós não confiamos com facilidade, ainda mais em quem pode ser perigoso. Saiba que Seth e eu estaremos de olho em você.}
+{122}{Ara_5}{A cidade é minha, viajante. Você responde às minhas perguntas ou vai embora. Não é questão de escolha.}
+{123}{}{Não tenho que contar nada para você.}
+{124}{}{Não quero fazer mal a ninguém, de verdade.}
+{125}{}{Pode deixar, já estou indo embora.}
+{126}{Ara_6}{Você é muito insolente. Acho melhor ir embora. Não volte. Ninguém aqui vai receber você bem.}
+{127}{Ara_7}{Que seja assim, viajante. Seth vai acompanhar você até a saída.}
+{128}{Ara_8}{Você deve me achar muito ingênuo, viajante. Atravessou as montanhas sem companhia?}
+{129}{}{Não importa o que você pensa. É verdade que vim das montanhas.}
+{130}{}{Não, só burrice mesmo.}
+{131}{Ara_9}{Como dizia Dharma: "Cautela é vida em tempos difíceis." De onde você veio não é a questão. O que você pretende, é.}
+{132}{}{Tudo bem.}
+{133}{Ara_9A}{Vou deixar você passar, mas saiba: Seth e eu vamos vigiar você muito, muito de perto. Nem pense em trazer problemas para cá.}
+{134}{Ara_10}{Pode ficar com elas, sim. Mas esta não é uma cidade de hospitalidade aberta. Se é isso que você quer, vá para Junktown. Pode entrar, mas saiba que estamos de olho em você.}
+{135}{Ara_11}{Um Refúgio. Como vou confiar em você, viajante, se você não fala a verdade comigo?}
+{136}{}{Não, sério, eu venho de um Refúgio!}
+{137}{}{O Refúgio é... o nome da minha vila.}
+{138}{}{Você tem razão, eu estava mentindo.}
+{139}{Ara_12}{Hmmm, sim, sim, sim. Então me fale desse Refúgio.}
+{140}{}{Bom... o Refúgio, na verdade, é o nome da minha cidade. Damos esse nome porque fica entre dois grandes penhascos.}
+{141}{}{É um lugar enorme, construído dentro de uma montanha, bem longe a oeste. O meu povo vive lá há 80 anos.}
+{142}{}{Por que você quer saber?}
+{143}{Ara_13}{Viajante, vou acreditar em você... por enquanto. Pode entrar em Shady Sands, mas saiba que cada movimento seu será vigiado.}
+{144}{Ara_14}{Não vou aceitar mentiras, viajante.}
+{145}{}{Não tenho que contar nada para você.}
+{146}{}{Não quero fazer mal a ninguém, de verdade.}
+{147}{}{Pode deixar, já estou indo embora.}
+{148}{Ara_15}{Hmmm. Pode entrar. Mas fique longe de encrenca.}
+{149}{}{O que você pode me contar sobre as outras cidades daqui?}
+{150}{}{O que está acontecendo por aqui?}
+{151}{}{Valeu. Tchau.}
+{152}{Ara_17}{Saudações de novo, jovem viajante. Espero que a sua estadia aqui tenha sido agradável.}
+{153}{}{Foi ótima. Posso fazer algumas perguntas?}
+{154}{}{Foi, sim. Mas preciso correr.}
+{155}{}{Se você gosta de esgoto.}
+{156}{}{Nã-nã.}
+{157}{Ara_18n}{Saudações. Em que posso ajudar neste belo dia?}
+{158}{Ara_18b}{Quer alguma coisa?}
+{159}{}{Pode me falar sobre Shady Sands?}
+{160}{}{Será que eu poderia fazer algumas perguntas?}
+{161}{}{Nada, na verdade. Eu já estava de saída.}
+{162}{}{Nã-ã.}
+{163}{Ara_19}{Claro. O que você deseja saber?}
+{164}{Ara_19b}{Pode perguntar, mas por favor, depressa. Tenho usos mais importantes para o meu tempo.}
+{165}{}{O que você pode me contar sobre as outras cidades daqui?}
+{166}{}{O que está acontecendo por aqui?}
+{167}{}{Valeu. Tchau.}
+{168}{Ara_20g}{Ah. Boa viagem, viajante.}
+{169}{Ara_20n}{Até logo.}
+{170}{Ara_20b}{Assim espero.}
+{171}{Ara_21}{Dharma dizia: "O homem e a língua desgovernada logo se separam." Volte quando tiver aprendido boas maneiras.}
+{172}{Ara_22}{Já chega, viajante. Seth vai acompanhar você para fora da cidade. Não volte. A sua recepção não será agradável.}
+{173}{Ara_23g}{Shady Sands é como uma família, uma que vive para si mesma.}
+{174}{Ara_23b}{Somos uma comunidade muito protetora. Como dizia Dharma: "Muitos gravetos se quebram. Um feixe, não."}
+{175}{}{Que tipo de coisa vocês têm por aqui?}
+{176}{}{Interessante. Há outras cidades por aqui?}
+{177}{}{Que fofo. Bom, é melhor eu ir.}
+{178}{Ara_24}{As Hortas ficam ao sul. Os Currais de Brahmin ficam ao norte, embora o cheiro, receio, esteja bem forte nesta época do ano.}
+{179}{}{Mais alguma coisa?}
+{180}{Ara_24a}{Somos pequenos e nos bastamos, então há pouco mais a contar.}
+{181}{}{Valeu. Posso fazer mais algumas perguntas?}
+{182}{}{Valeu. Tchau.}
+{183}{Ara_24b}{É um lugar pequeno. Você tem pés.}
+{184}{}{Valeu. Posso fazer mais algumas perguntas?}
+{185}{Ara_25b}{Dharma dizia: "Não dê ouvidos ao chamado do lobo quando a raposa ataca o galinheiro."}
+{186}{Ara_25g}{Junktown fica ao sul daqui, embora quase ninguém vá até lá. Pelo que contam, tenho certeza de que há cidades mais ao sul.}
+{187}{}{Valeu. Eu... Posso fazer mais algumas perguntas?}
+{188}{Ara_26}{É um tempo tranquilo, graças a Deus.}
+{189}{}{Parece... chato.}
+{190}{}{Bom, então, posso fazer mais algumas perguntas?}
+{191}{}{Que bom. Tomara que continue assim por um bom tempo.}
+{192}{Ara_27}{Sim. Gostamos assim.}
+{193}{}{O que você pode me contar sobre as outras cidades daqui?}
+{194}{}{O que está acontecendo por aqui?}
+{195}{}{Valeu. Tchau.}
+{196}{Ara_28}{Ah, e como! Grandes bandos de Escorpiões Radioativos estão matando os nossos rebanhos. Não sabemos de onde vêm, e por mais que a gente mate, sempre aparecem mais!}
+{197}{}{Continue.}
+{198}{Ara_28a}{E agora os monstros estão atacando o meu povo! Razlo está tentando achar a cura para o veneno deles, mas não sei bem como vai indo.}
+{199}{}{Bom, eu ajudo vocês a se livrarem dessas coisas!}
+{200}{}{Posso ajudar vocês, por um preço.}
+{201}{}{Que terrível. Posso fazer mais algumas perguntas?}
+{202}{Ara_29}{Hmmm, sim, sim, sim, sim, sim! Por favor, fale com Razlo. Ele sabe muito mais sobre essas criaturas do que eu.}
+{203}{Ara_30}{Como dizia Dharma: "Quem cuida do próprio rebanho conhece o pastor."}
+{204}{}{Sei que é difícil para você confiar, mas eu gostaria de ajudar.}
+{205}{}{A escolha é sua. Posso fazer mais algumas perguntas?}
+{206}{Ara_30a}{Por favor, depressa, livre a gente desses Escorpiões Radioativos!}
+{207}{Ara_31}{As coisas estão bem mais calmas agora. Razlo vem trabalhando numa cura para o veneno dos Escorpiões Radioativos e, com ela, devemos conseguir enfrentar o que sobrou deles.}
+{208}{}{Não foi nada. Posso fazer mais algumas perguntas?}
+{209}{}{Você não precisa mais se preocupar. Eu destruí o Ninho.}
+{210}{Ara_32}{O que você fez foi heroico! Saiba que o povo de Shady Sands é muito grato.}
+{211}{}{Valeu. Mas posso fazer mais algumas perguntas?}
+{212}{}{Valeu. Tchau!}
+{213}{Ara_33}{Se você consegue me entender, por favor, tente encontrar a minha filha.}
+{214}{Ara_35}{Desde que você trouxe a minha Tandi de volta, as coisas estão muito bem. A minha eterna gratidão, viajante.}
+{215}{}{O que você pode me contar sobre as outras cidades daqui?}
+{216}{}{O que está acontecendo por aqui?}
+{217}{}{Valeu. Tchau.}
+{218}{Ara_36}{Sim, sim. Hmm. Tenha uma boa estadia.}
+{219}{Ara_37}{Ah, viajante. Como vai a busca pela minha filha?}
+{220}{}{Sinto muito, mas não a encontrei. Mas vou encontrar.}
+{221}{}{Sinto muito, mas ela está morta.}
+{222}{}{Dunada.}
+{223}{}{Sinto muito, mas não a encontrei. Mas vou encontrar.}
+{224}{}{Devagar, mas estou progredindo. Posso fazer mais algumas perguntas?}
+{225}{}{Guunngggg!}
+{226}{Ara_37a}{Obrigado por tentar. Por favor, deixe-me com a minha dor.}
+{227}{Ara_38}{Que os meus pensamentos sejam asas nos seus pés. Por favor, depressa.}
+{228}{Ara_39}{Graças a Deus você veio! Preciso desesperadamente de ajuda. A minha filha, Tandi, desapareceu. Não sei o que fazer!}
+{229}{}{Você já tentou salvá-la?}
+{230}{}{Hã?}
+{231}{Ara_39a}{O meu povo não tem prática nisso. Três patrulhas já saíram para procurar, e nenhuma voltou. Você vai nos ajudar?}
+{232}{}{Tudo bem. Quem poderia tê-la levado?}
+{233}{}{Eu faço isso... mediante pagamento.}
+{234}{}{Sinto muito, mas tenho outras coisas a fazer.}
+{235}{Ara_40}{Seth e eu acreditamos que um dos clãs de invasores é o responsável, uma retaliação pela nossa resistência a eles. Pegue esta lança. Foi encontrada onde a minha filha foi vista pela última vez.}
+{236}{}{Tudo bem, vou dar uma olhada.}
+{237}{Ara_40A}{Por favor, fale com Seth. Ele sabe muito sobre esses invasores. E que Deus acompanhe você, viajante.}
+{238}{Ara_41}{Claro que vou recompensar você. Traga-a de volta e receberá quinhentos em Hub Scripts. Você vai nos ajudar?}
+{239}{}{Tudo bem. Quem poderia tê-la levado?}
+{240}{}{Ah... não, valeu. Tenho outras coisas para resolver.}
+{241}{Ara_42}{Como dizia Dharma: "Enquanto caça os lobos, não leve o leão para a sua toca." Se não vai ajudar, precisa deixar este lugar.}
+{242}{Ara_43}{Serei eternamente grato pela sua coragem e bravura, viajante. Aqui está a sua recompensa.}
+{243}{}{Valeu. Posso fazer mais algumas perguntas antes?}
+{244}{}{Valeu.}
+{245}{Ara_44}{Até nos encontrarmos de novo, viajante. Que a água que você achar no deserto não brilhe para você no escuro.}
+{246}{Ara_45}{O que você está fazendo? Ponha isso de volta agora mesmo!}
+{247}{Ara_46}{Isso não é seu. Por favor, não pegue.}
+{248}{Ara_47}{Pare com isso agora mesmo!}
+{249}{Ara_48}{O que você faz aqui? Estou descansando, volte de manhã!}
+{250}{Ara_49}{Sou eu. Eu lidero esta humilde cidade de Shady Sands.}
+{251}{Ara_49A}{Dharma foi um grande homem, e religioso. Faria bem em ouvir com atenção os ditos dele.}
+{252}{Ara_50}{Ela é minha filha. É ela que faz esta vida dura valer a pena.}
+{253}{Ara_51}{Hmm, sim, sim. Razlo é o nosso médico. Se você está doente, ele cura. Aposto que ele está um pouco ao norte daqui agora.}
+{254}{Ara_52}{Um bom rapaz, o Seth. Capitão da nossa guarda. Provavelmente está no Posto da Guarda.}
+{255}{Ara_53}{Uma mulher maravilhosa. Acabou de fazer sessenta anos! Passa muito tempo com Razlo, enchendo os ouvidos dele com o seu verdadeiro tesouro de histórias.}
+{256}{Ara_54}{Hmm, hum, hum. Muito ruim. Há dois bandos de invasores que conhecemos. Eles se chamam Vipers e Khans.}
+{257}{Ara_55}{Tenha muito cuidado com gente assim. Invasores fanaticamente religiosos podem ser muito perigosos. Ninguém aqui sabe onde fica a base deles.}
+{258}{Ara_56}{Hmm, sim, sim. Os Khans são mais cruéis que os Vipers, pode acreditar. Esses bárbaros atacam pelo sudeste.}
+{259}{Ara_57}{Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado.}
+{260}{Ara_58}{Sim, sim, sim. É um boato sobre um monstro criado durante a Guerra.}
+{262}{Ara_60}{Junktown fica ao sul daqui. Os mercadores de lá vêm trocar de vez em quando, mas não com frequência.}
+{263}{Ara_61}{Os Vipers e os Khans usam lanças. Sabemos disso pelos ataques deles.}
+{264}{Ara_62}{Você vai encontrar na entrada da cidade. Seth provavelmente está lá.}
+{265}{Ara_63}{Ninguém sabe com certeza, mas os bandos parecem vir do nordeste.}
+{266}{Ara_64}{Não sei.}
+{267}{Ara_65}{Não posso dizer que já ouvi falar disso.}
+{268}{Ara_66}{Hm, não. Não, nunca ouvi falar disso.}
+{269}{Ara_67}{Como eu disse...}
+{270}{Ara_68}{Como mencionei antes...}
+{271}{Ara_69}{Como eu disse...}
+{272}{Ara_70}{Como eu já tinha dito...}
+{273}{Ara_71}{Não vou me repetir tantas vezes a ponto de parecer tolo. Por favor, ouça da próxima vez.}
+{274}{Ara_72}{Não vou ficar aqui parado, chiando como uma vela, só porque você não sabe ouvir.}
+{275}{Ara_73}{Converse com Seth sobre isso. Ele sabe mais do que eu.}
+{276}{}{}
+{277}{}{Não vou perder o meu tempo com forasteiros traiçoeiros.}
+
+# tell me about generic responses
+{980}{Ara_64}{Não sei.}
+{981}{Ara_65}{Não posso dizer que já ouvi falar disso.}
+{982}{Ara_66}{Hm, não. Não, nunca ouvi falar disso.}
+
+{1000}{}{Aradesh}
+{1001}{}{Dharma}
+{1002}{}{Tandi}
+{1003}{}{Razlo}
+{1004}{}{Invasores}
+{1005}{}{Vipers}
+{1006}{}{Khans}
+{1007}{}{Escorpiões Radioativos}
+{1008}{}{Destroçador}
+{1009}{}{Junktown}
+{1010}{}{Lança}
+{1011}{}{Posto}
+{1012}{}{Covil}
+{1013}{}{Escorpião Radioativo}
+{1014}{}{Torre}
+{1015}{}{Seth}
+
+
+
+{1100}{Ara_49}{Sou eu. Eu lidero esta humilde cidade de Shady Sands.}
+{1101}{Ara_49A}{Dharma foi um grande homem, e religioso. Faria bem em ouvir com atenção os ditos dele.}
+{1102}{Ara_50}{Ela é minha filha. É ela que faz esta vida dura valer a pena.}
+{1103}{Ara_51}{Hmm, sim, sim. Razlo é o nosso médico. Se você está doente, ele cura. Aposto que ele está um pouco ao norte daqui agora.}
+{1104}{Ara_54}{Hmm, hum, hum. Muito ruim. Há dois bandos de invasores que conhecemos. Eles se chamam Vipers e Khans.}
+{1105}{Ara_55}{Tenha muito cuidado com gente assim. Invasores fanaticamente religiosos podem ser muito perigosos. Ninguém aqui sabe onde fica a base deles.}
+{1106}{Ara_56}{Hmm, sim, sim. Os Khans são mais cruéis que os Vipers, pode acreditar. Esses bárbaros atacam pelo sudeste.}
+{1107}{Ara_57}{Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado.}
+{1108}{Ara_58}{Sim, sim, sim. É um boato sobre um monstro criado durante a Guerra.}
+{1109}{Ara_60}{Junktown fica ao sul daqui. Os mercadores de lá vêm trocar de vez em quando, mas não com frequência.}
+{1110}{Ara_61}{Os Vipers e os Khans usam lanças. Sabemos disso pelos ataques deles.}
+{1111}{Ara_62}{Você vai encontrar na entrada da cidade. Seth provavelmente está lá.}
+{1112}{Ara_63}{Ninguém sabe com certeza, mas os bandos parecem vir do nordeste.}
+{1113}{Ara_57}{Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado.}
+{1114}{Ara_62}{Você vai encontrar na entrada da cidade. Seth provavelmente está lá.}
+{1115}{Ara_52}{Um bom rapaz, o Seth. Capitão da nossa guarda. Provavelmente está no Posto da Guarda.}

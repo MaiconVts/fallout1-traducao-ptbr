@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/MINE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You spot a cleverly-laid land mine.",
+   "pt": "Você avista uma mina terrestre habilmente camuflada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You step on a land mine. BOOM!",
+   "pt": "Você pisa em uma mina terrestre. BUM!"
+  }
+ ]
+}

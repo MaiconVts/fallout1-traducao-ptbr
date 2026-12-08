@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/HIGHELD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an Elder of the Brotherhood.",
+   "pt": "Você vê um Ancião da Irmandade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings Initiate. I need to speak with you. (He motions for you to come closer.)",
+   "pt": "Saudações, Iniciante. Preciso falar com você. (Ele faz um gesto para você se aproximar.)"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "About what?",
+   "pt": "Sobre o quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't have time right now.",
+   "pt": "Não tenho tempo agora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Err?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "There is an urgent matter I need you to help me\r\n with. It's Maxson. We are pretty sure he's gone off the\r\n deep end. He keeps babbling about an army massing to the\r\n north.",
+   "pt": "Preciso da sua ajuda num assunto urgente. É o Maxson. Temos quase certeza de que ele enlouqueceu de vez. Ele não para de falar sobre um exército se reunindo ao norte."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": " I'm not willing to send our troops up there into\r\n possibly radiated areas, unless I've got absolute proof\r\n that this \"army\" exists.",
+   "pt": "Não estou disposto a enviar as nossas tropas para lá, possivelmente para áreas radioativas, a menos que eu tenha prova absoluta de que esse \"exército\" existe."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " I need someone who isn't a friend of the old man.\r\n Someone I can get an honest report from. Are you willing to check\r\n the northern region?",
+   "pt": "Preciso de alguém que não seja amigo do velho. Alguém de quem eu possa receber um relatório honesto. Você aceita verificar a região norte?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'll do it.",
+   "pt": "Eu faço isso."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I can't do it right now. I've got other things I need to deal with.",
+   "pt": "Não posso fazer isso agora. Tenho outras coisas para resolver."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I've already seen a base to the north run by an army of mutants.",
+   "pt": "Eu já vi uma base ao norte comandada por um exército de mutantes."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Good. First go talk to Maxson if you haven't already. Report back\r\n to me when you've checked the northern territory. After that, we'll decide\r\n what to do with Maxson.",
+   "pt": "Ótimo. Primeiro vá falar com Maxson, se ainda não falou. Volte e me informe quando tiver verificado o território norte. Depois decidiremos o que fazer com Maxson."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Wish me luck.",
+   "pt": "Deseje-me sorte."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Have you explored the entire northern territory?",
+   "pt": "Você explorou todo o território norte?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "And what do you have to report?",
+   "pt": "E o que você tem a relatar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I've found a base guarded by heavily armed mutants. It looks pretty bad.",
+   "pt": "Encontrei uma base guardada por mutantes fortemente armados. A situação parece bem ruim."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I didn't think so. You weren't gone for very long. Now, get back out there and\r\n don't come back until you have a FULL report.",
+   "pt": "Imaginei que não. Você não ficou fora por muito tempo. Agora volte lá e só retorne quando tiver um relatório COMPLETO."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes, sir.",
+   "pt": "Sim, senhor."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I will inform the Elders. We will wait for Maxson's word on what to do.\r\n Go inform him on what you've found. Thanks for your help, Initiate.",
+   "pt": "Vou informar os Anciãos. Esperaremos a palavra de Maxson sobre o que fazer. Vá informá-lo do que você encontrou. Agradeço a ajuda, Iniciante."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You're welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Then you will make time to hear me out.",
+   "pt": "Então você arranjará tempo para me ouvir."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You've got my attention.",
+   "pt": "Tem a minha atenção."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You can go to hell old man.",
+   "pt": "Vá para o inferno, velho."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Forget it. I've got more important things to do.",
+   "pt": "Esqueça. Tenho coisas mais importantes a fazer."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I understand. If you do travel up into that area and find anything, please, let me know.",
+   "pt": "Entendo. Se for àquela região e encontrar alguma coisa, por favor, me avise."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "If I find anything that resembles an army up north, I will let you know.",
+   "pt": "Se eu encontrar qualquer coisa que se pareça com um exército ao norte, avisarei."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Good work with the mutants. We already heard that you destroyed their\r\n production facility. Thanks for taking care of that problem for us.",
+   "pt": "Bom trabalho com os mutantes. Já soubemos que você destruiu a instalação de produção deles. Agradeço por resolver esse problema para nós."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Err? What kind of response is Err? Leave! Now!",
+   "pt": "Hã? Que tipo de resposta é \"Hã?\" Saia! Agora!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "If it was up to me, you would be out of here.",
+   "pt": "Se dependesse de mim, você já estaria fora daqui."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I have nothing to say to you.",
+   "pt": "Não tenho nada a dizer a você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You should learn some respect.",
+   "pt": "Você deveria aprender a ter respeito."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "The meeting will come to order. All Elders are present and have\r\n agreed to hear out the claims of Brother ",
+   "pt": "A reunião está aberta. Todos os Anciãos estão presentes e concordaram em ouvir as alegações do Irmão "
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": ". We shall determine what actions will be taken. Brother ",
+   "pt": ". Vamos determinar quais medidas serão tomadas. Irmão "
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": ", tell us what you have seen to the north.",
+   "pt": ", conte-nos o que viu ao norte."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "During my explorations, I found a military installation being used\r\n by mutants. It is heavily guarded and patrolled regularly.",
+   "pt": "Durante as minhas explorações, encontrei uma instalação militar sendo usada por mutantes. Ela é fortemente guardada e patrulhada com regularidade."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Norfa?",
+   "pt": "Norfa?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "And what did these mutants look like?",
+   "pt": "E qual era a aparência desses mutantes?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "They are large humanoids. Their muscle mass is well beyond what a\r\n regular human could ever gain. There appear to be several of them guarding the\r\n gate in organized troops.",
+   "pt": "São humanoides grandes. A massa muscular deles está muito além do que um humano comum poderia ter. Parece haver vários deles guardando o portão, em tropas organizadas."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "They were big, greenish, and carrying weapons.",
+   "pt": "Eles eram grandes, meio esverdeados e carregavam armas."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "As you may know, our Head Scribe, Vree, has done an autopsy on a\r\n creature very similar to what you have just described. Do you believe these\r\n are the same?",
+   "pt": "Como você talvez saiba, a nossa Escriba-Chefe, Vree, fez uma autópsia numa criatura muito parecida com o que você acabou de descrever. Você acredita que sejam as mesmas?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Yes. The description of the creature is nearly identical.",
+   "pt": "Sim. A descrição da criatura é quase idêntica."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What threat do you assume these \"mutants\" pose?",
+   "pt": "Que ameaça você supõe que esses \"mutantes\" representem?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Just as the Brotherhood has been gearing up for battle, this \"mutant\r\n army\" has been preparing for something big.",
+   "pt": "Assim como a Irmandade vem se preparando para a batalha, esse \"exército mutante\" vem se preparando para algo grande."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Frankly, your report has not shown us any proof that they are a\r\n threat to us. What proof can you give that they have hostile intentions.",
+   "pt": "Francamente, o seu relatório não nos mostrou nenhuma prova de que eles sejam uma ameaça para nós. Que prova você pode dar de que eles têm intenções hostis?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "They have invaded Necropolis. They won't stop there. ",
+   "pt": "Eles invadiram Necropolis. Não vão parar por aí."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "They are gathering an army. A heavily armed army. They certainly aren't\r\n going to just parade around. They intend to use it.",
+   "pt": "Eles estão reunindo um exército. Um exército fortemente armado. Com certeza não vão apenas desfilar por aí. Eles pretendem usá-lo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "So, by these actions they are taking, it is feasable that they will eventually\r\n come here?",
+   "pt": "Então, pelo que estão fazendo, é plausível que eles acabem vindo para cá?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "It is possible that they are already on their way here. The Brotherhood is\r\n the only real opposition they could have.",
+   "pt": "É possível que eles já estejam a caminho. A Irmandade é a única oposição real que eles poderiam ter."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I don't believe that shows hostility. They could simply be protecting themselves\r\n from attack. Even we have to deal with the occasional attack.",
+   "pt": "Não creio que isso demonstre hostilidade. Eles podem estar apenas se protegendo de ataques. Até nós temos que lidar com um ataque de vez em quando."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "If they attack, it will be NOTHING like the occasional attack you get from\r\n the raiders. This will be a slaughter. ",
+   "pt": "Se eles atacarem, NÃO será nada parecido com os ataques ocasionais que vocês sofrem dos invasores. Será um massacre."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Since they are coming out of that old military installation, I would imagine\r\n that they would have weapons comparable to your own.",
+   "pt": "Como eles estão saindo daquela velha instalação militar, imagino que tenham armas comparáveis às nossas."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What do you suggest? A preemptive strike at their military base?",
+   "pt": "O que você sugere? Um ataque preventivo à base militar deles?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yes. I don't want them to know we are coming though.  A small team would\r\n stand a better chance of getting into their perimeter without being detected. ",
+   "pt": "Sim. Mas não quero que eles saibam que estamos indo. Uma equipe pequena teria mais chance de entrar no perímetro deles sem ser detectada."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That will only take care of one part of the problem. They're being led by a\r\n group coming out of the Boneyard Cathedral.",
+   "pt": "Isso resolverá só uma parte do problema. Eles são liderados por um grupo que sai da Catedral do Boneyard."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "So be it. You shall have three Paladins of my choosing to meet you at the Military\r\n Base to help you get inside. Elders, thank you for your time. Best of luck to you Initiate.",
+   "pt": "Que seja. Você terá três Paladinos da minha escolha que irão ao seu encontro na Base Militar para ajudar você a entrar. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "If they are being led by a group out of the Boneyard Cathdral, then chances are\r\n they have a small army down there as well. ",
+   "pt": "Se eles são liderados por um grupo que sai da Catedral do Boneyard, é provável que tenham um pequeno exército lá também."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "If we take them out in the north, then it leaves our south side vulnerable.\r\n I can only spare a few men on this endeavor.",
+   "pt": "Se os eliminarmos no norte, o nosso lado sul ficará vulnerável. Só posso dispensar alguns homens para essa empreitada."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Give me a few Paladins to take out their base to the north.",
+   "pt": "Me dê alguns Paladinos para destruir a base deles ao norte."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Give me a few Paladins to take out their base to the south.",
+   "pt": "Me dê alguns Paladinos para destruir a base deles ao sul."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "So be it. You shall have two Paladins of my choosing to meet you at the Boneyard\r\n Cathedral. Elders, thank you for your time. Best of luck to you Initiate.",
+   "pt": "Que seja. Você terá dois Paladinos da minha escolha que irão ao seu encontro na Catedral do Boneyard. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "So be it. You shall have three Paladins of my choosing to meet you at the Military\r\n Base to help you get inside. Elders, thank you for your time. Best of luck to you Initiate.",
+   "pt": "Que seja. Você terá três Paladinos da minha escolha que irão ao seu encontro na Base Militar para ajudar você a entrar. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Obviously we made a mistake. Elders, I am sorry for wasting your time. Would someone\r\n please remove this mental abomination?",
+   "pt": "Obviamente cometemos um erro. Anciãos, peço desculpas por desperdiçar o tempo de vocês. Alguém poderia, por favor, retirar esta abominação mental?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I am too busy planning a defensive strategy.",
+   "pt": "Estou ocupado demais planejando uma estratégia de defesa."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": " experience points for convincing the Brotherhood to help.",
+   "pt": " pontos de experiência por convencer a Irmandade a ajudar."
+  }
+ ]
+}

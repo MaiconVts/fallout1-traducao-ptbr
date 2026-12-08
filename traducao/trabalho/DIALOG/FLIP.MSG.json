@@ -1,0 +1,180 @@
+{
+ "arquivo": "DIALOG/FLIP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Flip.",
+   "pt": "Você vê Flip."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a huge mutant.",
+   "pt": "Você vê um mutante enorme."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Arrrghhh! Die, infidel!",
+   "pt": "Arrrghhh! Morra, infiel!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You should be in the control room. Do not tarry.",
+   "pt": "Você deveria estar na sala de controle. Não perca tempo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "So, a human. This is very interesting. You will come with\r\n me to the Lieutenant, or you will perish right here.",
+   "pt": "Então, um humano. Isto é muito interessante. Você virá comigo até o Tenente, ou perecerá aqui mesmo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Never!",
+   "pt": "Jamais!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Okay, I give up. Let's go.",
+   "pt": "Tá bom, eu desisto. Vamos."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Lop!",
+   "pt": "Lop!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Excellent. Come with me if you want to live.",
+   "pt": "Excelente. Venha comigo se quiser viver."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "OK. Let's go.",
+   "pt": "Tá bom. Vamos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "After you.",
+   "pt": "Depois de você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You think me moronic, like many of my kind. You are sadly\r\n mistaken. It is a terminal problem, I understand.",
+   "pt": "Você me acha estúpido, como muitos da minha espécie. Esse é um engano lamentável. É um problema terminal, pelo que entendo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "We meet again. You will not escape me this time.",
+   "pt": "Nos encontramos de novo. Desta vez você não escapará de mim."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Don't you come near her! I'll kill you first!",
+   "pt": "Não chegue perto dela! Eu mato você primeiro!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Flip, when will I get out of here?",
+   "pt": "Flip, quando vou sair daqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Soon. Very soon. Your time is near.",
+   "pt": "Em breve. Muito em breve. Sua hora está próxima."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I can't wait to be together again.",
+   "pt": "Mal posso esperar para ficarmos juntos de novo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You will not regret your decision, dearest. The dipping is painful . . .",
+   "pt": "Você não se arrependerá da sua decisão, querida. O mergulho é doloroso..."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Not too much, I hope.",
+   "pt": "Não muito, espero."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "The FEV is very painful, but you will live.",
+   "pt": "O FEV é muito doloroso, mas você viverá."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "And you will join us. In body and soul.",
+   "pt": "E você se juntará a nós. De corpo e alma."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "We will be together again?",
+   "pt": "Vamos ficar juntos de novo?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yes, dearest. Yes.",
+   "pt": "Sim, querida. Sim."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I love you.",
+   "pt": "Eu te amo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "And I you.",
+   "pt": "E eu a você."
+  }
+ ]
+}

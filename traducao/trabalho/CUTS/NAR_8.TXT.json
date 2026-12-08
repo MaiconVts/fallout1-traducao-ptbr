@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_8.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "You fought valiantly, but to no avail.  ",
+   "pt": "Você lutou com bravura, mas em vão."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Your twisted and ruined body goes down in a hail of bullets, and thus ends your life in the wasteland.",
+   "pt": "Seu corpo, retorcido e arruinado, cai sob uma chuva de balas, e assim termina a sua vida nos Ermos."
+  }
+ ]
+}

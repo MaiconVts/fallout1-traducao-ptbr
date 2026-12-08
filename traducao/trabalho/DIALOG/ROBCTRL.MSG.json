@@ -1,0 +1,691 @@
+{
+ "arquivo": "DIALOG/ROBCTRL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks like a robot control terminal.",
+   "pt": "Parece um terminal de controle de robôs."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There is no response.",
+   "pt": "Não há resposta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Reprogramming complete. Initializing voice communication subsystems.\r\n Initializing personality subsystem. [Click!] How may this terminal\r\n be of service?",
+   "pt": "Reprogramação concluída. Inicializando subsistemas de comunicação por voz. Inicializando subsistema de personalidade. [Clique!] Em que este terminal pode ser útil?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Who or what are you?",
+   "pt": "Quem ou o que é você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What is your function?",
+   "pt": "Qual é a sua função?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Display list of programs.",
+   "pt": "Exibir lista de programas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Input error. Command not in set. Please restate.",
+   "pt": "Erro de entrada. Comando fora do conjunto. Reformule."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "La-la.",
+   "pt": "Lá-lá."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Brai!",
+   "pt": "Cére!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Niggle!",
+   "pt": "Nigle!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "End communication subsystem. End process.",
+   "pt": "Encerrar subsistema de comunicação. Encerrar processo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "This terminal is an Artificial Intelligence. This terminal\r\n is part of a WLAN matrix network to optimize remote unit\r\n operations.",
+   "pt": "Este terminal é uma Inteligência Artificial. Este terminal faz parte de uma rede matricial WLAN para otimizar as operações das unidades remotas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Thanks. Uh, end input.",
+   "pt": "Valeu. Ah, fim da entrada."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What are the remote units that you control?",
+   "pt": "Quais são as unidades remotas que você controla?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What programs are running?",
+   "pt": "Quais programas estão em execução?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "This terminal is responsible for the operation of all General\r\n Atomics International industrial robots in this facility.",
+   "pt": "Este terminal é responsável pela operação de todos os robôs industriais da General Atomics International nesta instalação."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Please be more specific.",
+   "pt": "Especifique melhor."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What programs are running?",
+   "pt": "Quais programas estão em execução?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "The style of industrial robots are commonly referred to as\r\n 'Robobrain'. [Click!] General Atomics International has the\r\n finest industrial robots in the world. Buy two or more GAI\r\n robots and save! Special deal on 'Mr. Handy' models! [Click!]\r\n Advertising applet terminated.",
+   "pt": "O modelo de robô industrial é comumente chamado de \"Robomente\". [Clique!] A General Atomics International tem os melhores robôs industriais do mundo. Compre dois ou mais robôs GAI e economize! Oferta especial nos modelos \"Mr. Handy\"! [Clique!] Applet publicitário encerrado."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What programs are running?",
+   "pt": "Quais programas estão em execução?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Current applications are: Facility Maintenance v2.1, Movement\r\n v4.8b, Repair v0.8a, Pest Control v1.4, Hearts v1.0 and Sensors '76.",
+   "pt": "Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Terminate Movement.",
+   "pt": "Encerrar Movimento."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Terminate Sensors.",
+   "pt": "Encerrar Sensores."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Terminate Pest Control.",
+   "pt": "Encerrar Controle de Pragas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Terminate Hearts.",
+   "pt": "Encerrar Copas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thanks. End input.",
+   "pt": "Valeu. Fim da entrada."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Attempting to terminate. [Click!] System error. Failure to\r\n terminate application. Delete rights not available.",
+   "pt": "Tentando encerrar. [Clique!] Erro de sistema. Falha ao encerrar o aplicativo. Direitos de exclusão indisponíveis."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hmm, adjust parameters on Movement.",
+   "pt": "Hmm, ajustar os parâmetros de Movimento."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Adjust parameters on Sensors.",
+   "pt": "Ajustar os parâmetros de Sensores."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Modify Pest Control.",
+   "pt": "Modificar Controle de Pragas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Play Hearts.",
+   "pt": "Jogar Copas."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Thanks. End input.",
+   "pt": "Valeu. Fim da entrada."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Current application: Movement v4.8b. Current setting:\r\n [maximum/half rate/minimum]. Change to: maximum, half rate,\r\n or minimum.",
+   "pt": "Aplicativo atual: Movimento v4.8b. Configuração atual: [máximo/metade da taxa/mínimo]. Alterar para: máximo, metade da taxa ou mínimo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Maximum movement.",
+   "pt": "Movimento máximo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Half rate movement.",
+   "pt": "Movimento na metade da taxa."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Minimum movement.",
+   "pt": "Movimento mínimo."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Current application: Sensors '76. Current setting:\r\n [full/minimum]. Change to: full, or minimum.",
+   "pt": "Aplicativo atual: Sensores '76. Configuração atual: [completo/mínimo]. Alterar para: completo ou mínimo."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Full sensors.",
+   "pt": "Sensores completos."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Minimal sensors.",
+   "pt": "Sensores mínimos."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Current application: Pest Control v1.4. Current setting:\r\n [Click!] unauthorized. Change to: [Click!] all, none, small\r\n living, large living, or unauthorized.",
+   "pt": "Aplicativo atual: Controle de Pragas v1.4. Configuração atual: [Clique!] não autorizadas. Alterar para: [Clique!] todas, nenhuma, vivas pequenas, vivas grandes ou não autorizadas."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "All pests.",
+   "pt": "Todas as pragas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No pests.",
+   "pt": "Nenhuma praga."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Small living pests.",
+   "pt": "Pragas vivas pequenas."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Large living pests.",
+   "pt": "Pragas vivas grandes."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Unauthorized pests.",
+   "pt": "Pragas não autorizadas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Application Hearts running. User Wins. [Click!] Thank you for the game.",
+   "pt": "Aplicativo Copas em execução. O usuário vence. [Clique!] Obrigado pela partida."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Application Hearts running. This terminal wins. [Click!] Thank you\r\n for the game.",
+   "pt": "Aplicativo Copas em execução. Este terminal vence. [Clique!] Obrigado pela partida."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Program parameter changed. Current applications are: Facility\r\n Maintenance v2.1, Movement v4.8b, Repair v0.8a, Pest Control\r\n v1.4, Hearts v1.0 and Sensors '76.",
+   "pt": "Parâmetro do programa alterado. Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Adjust parameters on Movement.",
+   "pt": "Ajustar os parâmetros de Movimento."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Adjust Sensor parameters.",
+   "pt": "Ajustar os parâmetros de Sensores."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Modify Pest Control.",
+   "pt": "Modificar Controle de Pragas."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Play Hearts.",
+   "pt": "Jogar Copas."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks. End input.",
+   "pt": "Valeu. Fim da entrada."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Current applications are: Facility Maintenance v2.1, Movement\r\n v4.8b, Repair v0.8a, Pest Control v1.4, Hearts v1.0 and\r\n Sensors '76.",
+   "pt": "Aplicativos atuais: Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Adjust parameters on Movement.",
+   "pt": "Ajustar os parâmetros de Movimento."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Adjust Sensor parameters.",
+   "pt": "Ajustar os parâmetros de Sensores."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Modify Pest Control.",
+   "pt": "Modificar Controle de Pragas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Play Hearts.",
+   "pt": "Jogar Copas."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thanks. End input.",
+   "pt": "Valeu. Fim da entrada."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Initializing voice communication subsystems. Initializing personality\r\n subsystems. [Click!] How may this terminal be of service?",
+   "pt": "Inicializando subsistemas de comunicação por voz. Inicializando subsistemas de personalidade. [Clique!] Em que este terminal pode ser útil?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Hnng.",
+   "pt": "Hnng."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Show me your programs.",
+   "pt": "Mostre os seus programas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Shut down all force fields.",
+   "pt": "Desligue todos os campos de força."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Do you know what this location is?",
+   "pt": "Você sabe que lugar é este?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Initiate emergency shutdown.",
+   "pt": "Iniciar desligamento de emergência."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "End input.",
+   "pt": "Fim da entrada."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "This terminal cannot perform that function. Request denied.",
+   "pt": "Este terminal não pode executar essa função. Pedido negado."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Show me your programs.",
+   "pt": "Mostre os seus programas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Do you know what this location is?",
+   "pt": "Você sabe que lugar é este?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Initiate emergency shutdown.",
+   "pt": "Iniciar desligamento de emergência."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "End input.",
+   "pt": "Fim da entrada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "This is the -- classified [click!] [click!]",
+   "pt": "Este é o -- confidencial [clique!] [clique!]"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Abort request. Show programs.",
+   "pt": "Cancelar pedido. Mostrar programas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Override, continue request.",
+   "pt": "Anular, continuar pedido."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "[Click!] This is the FEV production control facility. This\r\n terminal online 2074. Final pre-production process 2075. It\r\n is currently under final construction, and is due to open\r\n 2078. [Click!]",
+   "pt": "[Clique!] Esta é a instalação de controle de produção de FEV. Este terminal ativado em 2074. Processo final de pré-produção em 2075. No momento, está em construção final e deve ser inaugurada em 2078. [Clique!]"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Do you know what FEV is?",
+   "pt": "Você sabe o que é FEV?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Do you know what date it is?",
+   "pt": "Você sabe que data é hoje?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "FEV is Forced [click!] Evolutionary Virus, a product of the\r\n Livermore/Broansoun Laboratories. It is designed to increase\r\n the genetic complexity of a DNA/RNA series in a shorter period\r\n of time.",
+   "pt": "FEV é o Vírus de [clique!] Evolução Forçada, um produto dos Laboratórios Livermore/Broansoun. Foi projetado para aumentar a complexidade genética de uma série de DNA/RNA em um período de tempo mais curto."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Show programs.",
+   "pt": "Mostrar programas."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "End input.",
+   "pt": "Fim da entrada."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Affirmative. Terminal date is February 2, 2077.",
+   "pt": "Afirmativo. A data do terminal é 2 de fevereiro de 2077."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Show programs.",
+   "pt": "Mostrar programas."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "End input.",
+   "pt": "Fim da entrada."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "That date is incorrect. Please recalibrate.",
+   "pt": "Essa data está incorreta. Recalibre."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Correcting. [Click!] Error. Attempting self-diagnostics.\r\n[Click! CLICK!] ERROR! FATAL SYSTEM ERROR. SYSTEM CORRUPTED,\r\n ATTEMPTING RECOMPILATION. [Long pause.]",
+   "pt": "Corrigindo. [Clique!] Erro. Tentando autodiagnóstico. [Clique! CLIQUE!] ERRO! ERRO FATAL DE SISTEMA. SISTEMA CORROMPIDO, TENTANDO RECOMPILAÇÃO. [Pausa longa.]"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Terminal?",
+   "pt": "Terminal?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "[click] Error in recompilation . . . [click]",
+   "pt": "[clique] Erro na recompilação... [clique]"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Cannot process request. Terminating dialogue.",
+   "pt": "Não é possível processar o pedido. Encerrando o diálogo."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Confirm emergency codescram.",
+   "pt": "Confirmar embaralhamento de códigos de emergência."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Confirmed.",
+   "pt": "Confirmado."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Terminate shutdown procedure.",
+   "pt": "Encerrar procedimento de desligamento."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "[Click!]",
+   "pt": "[Clique!]"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Processing request. Terminating dialogue.",
+   "pt": "Processando pedido. Encerrando o diálogo."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "This computer is not compatible with your radio. It uses a special high-\r\nfrequency band for robotic use only.",
+   "pt": "Este computador não é compatível com o seu rádio. Ele usa uma faixa especial de alta frequência, apenas para uso robótico."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You press some buttons but the computer seems to be damaged. It will take\r\n some work to operate it.",
+   "pt": "Você aperta alguns botões, mas o computador parece estar danificado. Vai dar trabalho para operá-lo."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "The computer is not physically damaged, but instead seems to have corrupted\r\n data.",
+   "pt": "O computador não está fisicamente danificado, mas parece ter dados corrompidos."
+  }
+ ]
+}

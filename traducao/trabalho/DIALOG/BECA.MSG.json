@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/BECA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jade.",
+   "pt": "Você vê Jade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Beca.",
+   "pt": "Você vê Beca."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You think that might be Books.",
+   "pt": "Você acha que pode ser o Books."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think that might be Scars.",
+   "pt": "Você acha que pode ser o Scars."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You think that might be Gunner.",
+   "pt": "Você acha que pode ser o Gunner."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You think that might be Twitch.",
+   "pt": "Você acha que pode ser o Twitch."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You think that might be Hammer.",
+   "pt": "Você acha que pode ser o Hammer."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You think that might be Razor.",
+   "pt": "Você acha que pode ser a Razor."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "These are sleeping quarters. Now get out of here before I\r\n kick your butt.",
+   "pt": "Aqui são os dormitórios. Agora saia daqui antes que eu chute o seu traseiro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Try it.",
+   "pt": "Tente."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sorry about that. Goodbye.",
+   "pt": "Desculpe por isso. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Can I crash here?",
+   "pt": "Posso dormir aqui?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No. These are for real Blades, not some wuss.",
+   "pt": "Não. Isto aqui é para Blades de verdade, não para qualquer molenga."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hey, homie! Wazzup? Crash here if you need a safe place.",
+   "pt": "Fala, parceiro! E aí? Pode dormir aqui se precisar de um lugar seguro."
+  }
+ ]
+}

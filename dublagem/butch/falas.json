@@ -1,0 +1,615 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/BUTCH.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "BUTCH01",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer?"
+  },
+  {
+   "som": "BUTCH02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tempo é dinheiro. Papo furado não é dinheiro. Veio pelo trabalho ou o quê?"
+  },
+  {
+   "som": "BUTCH03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Caramba, alguém com coragem! Feito e feito. Fale com o meu braço direito, o Rutger, e pegue os detalhes."
+  },
+  {
+   "som": "BUTCH04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, não estrague a graça! Seja rápido."
+  },
+  {
+   "som": "BUTCH05",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... o Rutger cuida disso. Ele faz todo o serviço chato dos Far Go Traders. Agora some daqui, que eu tenho trabalho!"
+  },
+  {
+   "som": "butch06",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só uma."
+  },
+  {
+   "som": "BUTCH07",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como é que é... você topou um trabalho sem saber qual é? Caramba, deve estar desesperado. Gostei disso!"
+  },
+  {
+   "som": "BUTCH08",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, ultimamente umas caravanas andam sumindo. E ninguém consegue descobrir o que aconteceu com elas, maldição."
+  },
+  {
+   "som": "BUTCH09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Simples. Descubra quem está fazendo isso e me conte. Ou elimine-os. Pra mim tanto faz, maldição. Só faça o serviço!"
+  },
+  {
+   "som": "BUTCH10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nah. Só o de sempre."
+  },
+  {
+   "som": "butch11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute, eu não tenho tempo de ficar trocando histórias com você."
+  },
+  {
+   "som": "butch12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem uh... alguma coisa, mas eu nunca dou ouvido a esses boatos."
+  },
+  {
+   "som": "BUTCH13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você uh... quer mesmo ouvir, é? Bom, tem gente que diz que é o Destroçador, mas... mas eu não sei nada sobre isso."
+  },
+  {
+   "som": "butch13a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como é que você... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "som": "BUTCH14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute aqui, eu não tenho medo. Eu sou... cauteloso. Seria burrice não ser, com o Destroçador por aí. Fale com a Beth, ela te conta mais."
+  },
+  {
+   "som": "BUTCH15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Cansei dos seus insultos, seu... seu cabeça-oca! Nem volte! Rutger, tire esse inseto chato daqui!"
+  },
+  {
+   "som": "BUTCH16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Feito e feito. Agora saia daqui, mas volte e fale comigo quando tiver descoberto alguma coisa."
+  },
+  {
+   "som": "BUTCH17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Seja rápido."
+  },
+  {
+   "som": "BUTCH18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então que diabos eu ainda estou fazendo olhando pra você? Fora!"
+  },
+  {
+   "som": "butch19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... o que você disse?"
+  },
+  {
+   "som": "BUTCH20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sabe, eu não gosto de você. Mas isso não importa. Quer o trabalho ou não?"
+  },
+  {
+   "som": "BUTCH22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, ontem! Vá logo!"
+  },
+  {
+   "som": "BUTCH23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmmm. O que você quer saber?"
+  },
+  {
+   "som": "BUTCH24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, eu comando os Far Go Traders faz uns cinco anos. Antes disso eu estava em Adytum. E antes, perto do Glow."
+  },
+  {
+   "som": "BUTCH25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Na verdade, não."
+  },
+  {
+   "som": "BUTCH26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, bom, eu não gosto de ficar falando da minha vida pessoal e essas coisas."
+  },
+  {
+   "som": "BUTCH27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu tenho cara de quê, de um... um... uma dessas coisas de turista? Nossa."
+  },
+  {
+   "som": "BUTCH28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Valeu. Agora, mais alguma coisa?"
+  },
+  {
+   "som": "BUTCH29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem Old Town e Heights, mas aquilo é só casa. Downtown é que tem as lojas e tal."
+  },
+  {
+   "som": "BUTCH30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só umas coisas. Se quer conhecer a cidade, vá dar uma volta por conta própria!"
+  },
+  {
+   "som": "BUTCH32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem o Maltese Falcon, um lugar ótimo pra comer, pode acreditar. E depois... deixe ver, a All-N-One Store, a Loja de Armas... e, claro, o Bob's Iguana Bits."
+  },
+  {
+   "som": "BUTCH33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tem o hospital da Prole da Catedral no lado oeste de Downtown. E depois, claro, tem os Water Merchants ao sul e a Crimson Caravan a oeste."
+  },
+  {
+   "som": "BUTCH34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem Junktown ao norte e a Irmandade do Aço a noroeste. E, claro, o Boneyard ao sul."
+  },
+  {
+   "som": "butch35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, Necropolis fica a leste. Mas uh... eu não cuspiria lá nem que saísse ouro, se é que me entende. Aqueles necróticos comem a cara de um homem mais rápido que velhinha em dia de liquidação."
+  },
+  {
+   "som": "butch35a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Puhh. Talvez pra você! Se você gosta disso, então o Glow fica ao sul. É um buraco radioativo."
+  },
+  {
+   "som": "BUTCH36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só um monte de lugares diferentes. Vá descobrir por conta própria!"
+  },
+  {
+   "som": "BUTCH37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o que você tem?"
+  },
+  {
+   "som": "BUTCH38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sério? Quem?"
+  },
+  {
+   "som": "BUTCH39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que... o que mutantes iam querer com as nossas caravanas?"
+  },
+  {
+   "som": "BUTCH40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê, eu tenho cara de quem está com uma caixa a menos no carregamento? Você chegou a ver o Destroçador?"
+  },
+  {
+   "som": "BUTCH41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você... você matou? Bom... eu uh... hum... uh, de onde esses mutantes vieram?"
+  },
+  {
+   "som": "BUTCH42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um posto avançado? Bom... hum... bom, uh. Vou ter que falar com o Comitê. É... é, eles vão saber o que fazer. Feito e feito. Saia daqui, porque eu tenho coisa pra fazer... tá?"
+  },
+  {
+   "som": "BUTCH43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Mestre? E-ele é mais mito que o Destroçador. Você... você não acha que ele é real, acha?"
+  },
+  {
+   "som": "BUTCH44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, feito e... é, faça isso! Uh, preciso falar com o Comitê. Eles vão saber o que fazer. A-A-Agora saia! Eu tenho muita coisa pra fazer... tá?"
+  },
+  {
+   "som": "BUTCH45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê! Bom... bom... eu não tenho medo! Rutger! Eu tenho armas! Rutger!"
+  },
+  {
+   "som": "BUTCH46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tá bom, então não foi o Destroçador. Mas o que os mutantes de Old Town iam querer com as nossas caravanas? A não ser que seja algum tipo de conspiração."
+  },
+  {
+   "som": "BUTCH47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê? Fora! Preciso contar ao Comitê sobre isso. Vamos, fora!"
+  },
+  {
+   "som": "BUTCH48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vamos lá. Você pode fazer melhor que isso."
+  },
+  {
+   "som": "BUTCH49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tenho tempo pra isso. Fora, e só volte quando tiver descoberto algo útil!"
+  },
+  {
+   "som": "BUTCH50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então, o que é?"
+  },
+  {
+   "som": "BUTCH51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ratos? Só pode estar brincando comigo."
+  },
+  {
+   "som": "BUTCH52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom... tá. Vou contar ao Comitê, mas acho que eles não vão acreditar. Embora eu tenha visto uns ratos bem grandes por aí..."
+  },
+  {
+   "som": "BUTCH53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como você sabe? Você viu o Destroçador?"
+  },
+  {
+   "som": "butch54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você... você matou?"
+  },
+  {
+   "som": "butch54a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, então, quem está roubando as minhas caravanas?"
+  },
+  {
+   "som": "BUTCH55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uhh, faça isso. E volte e me conte... tá?"
+  },
+  {
+   "som": "butch55a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uhh, faça isso. E volte e me conte... tá?"
+  },
+  {
+   "som": "BUTCH56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem diabos é Ralph?"
+  },
+  {
+   "som": "BUTCH57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Você está zombando de mim, não está? Rutger, mostre a rua pra esse idiota! E não volte sem informação de verdade!"
+  },
+  {
+   "som": "BUTCH58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sei, claro. Como se eu fosse acreditar nisso. Fora daqui até você achar algo útil."
+  },
+  {
+   "som": "BUTCH59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o que você tem pra mim?"
+  },
+  {
+   "som": "BUTCH60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Me deixe em paz! Você já recebeu a recompensa, agora fora!"
+  },
+  {
+   "som": "BUTCH61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, largue isso!"
+  },
+  {
+   "som": "BUTCH62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chega. O Rutger vai arrancar o seu couro!"
+  },
+  {
+   "som": "BUTCH63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare com isso agora mesmo!"
+  },
+  {
+   "som": "butch63a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Pare com isso!"
+  },
+  {
+   "som": "BUTCH64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o que você está fazendo aqui? Fora!"
+  },
+  {
+   "som": "butch65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Oh... bom, não é assim que se manda alguém sair!"
+  },
+  {
+   "som": "BUTCH66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Rutger vai te transformar num pretzel humano. Divirta-se. RUTGER!"
+  },
+  {
+   "som": "BUTCH67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, você é esperto, hein? Eis o trabalho: descubra quem está roubando as minhas caravanas. Dinheiro, muito. Falhar, dor, muita. Entendeu? Agora saia daqui!"
+  },
+  {
+   "som": "butch67a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nossa, que burrice. Não tenho tempo pra isso. Fale com o Rutger."
+  },
+  {
+   "som": "BUTCH68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com o Rutger. Ele te conta mais dessa porcaria."
+  },
+  {
+   "som": "butch69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu te falei..."
+  },
+  {
+   "som": "butch69a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu te falei..."
+  },
+  {
+   "som": "butch70a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "butch70b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "BUTCH71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não vou repetir de novo!"
+  },
+  {
+   "som": "BUTCH72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute, eu não vou dizer de novo!"
+  },
+  {
+   "som": "BUTCH73",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o dono do Maltese Falcon, no lado oeste. Eu ficaria longe dele; ele não é honesto, que nem eu."
+  },
+  {
+   "som": "BUTCH74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, não. Hã, não, a gente não fala disso."
+  },
+  {
+   "som": "BUTCH75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Maltese Falcon é uma casa noturna no lado oeste. A Hope canta lá. Que boneca."
+  },
+  {
+   "som": "BUTCH76",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que praga eles são. A gente acha que o esconderijo deles fica em Old Town, mas não dá pra provar."
+  },
+  {
+   "som": "BUTCH77",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, ele é o xerife. Mas se você vir um crime, avise a mim. O Justin não manda por aqui."
+  },
+  {
+   "som": "BUTCH78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O velho Harold? O que você quer com aquele velho mutante? Ele está em Old Town. Pergunte por lá."
+  },
+  {
+   "som": "BUTCH79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aqueles desgraçados. O Daren Hightower acha que é dono do Hub inteiro, só por causa da Torre d'Água."
+  },
+  {
+   "som": "BUTCH80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele comanda os Water Merchants. Um desgraçado nojento e ganancioso, isso sim."
+  },
+  {
+   "som": "BUTCH81",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você os encontra no extremo noroeste de Downtown. Eles controlavam o hospital antes da Prole chegar. Trocar o estranho pelo esquisito, como se diz."
+  },
+  {
+   "som": "BUTCH82",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o chefe da Crimson Caravan. Se quer saber, é maluco."
+  },
+  {
+   "som": "BUTCH83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não sabe nem onde estão os seus próprios pés?"
+  },
+  {
+   "som": "BUTCH84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sou eu. Tem algum problema de vista?"
+  },
+  {
+   "som": "BUTCH85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, a Beth é a gerente da Loja de Armas. Ela ouve um monte de boatos, se você gosta dessas coisas."
+  },
+  {
+   "som": "BUTCH86",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Rutger é o meu assistente."
+  },
+  {
+   "som": "BUTCH87",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fica ao sul do Merchant Market. A única fonte de água daqui e de boa parte da região em volta. Os Water Merchants são donos dessa porcaria."
+  },
+  {
+   "som": "BUTCH88",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Três das minhas caravanas desapareceram no último mês. No começo achei que fossem os Water Merchants ou a Crimson Caravan, mas eles também tiveram desaparecimentos."
+  },
+  {
+   "som": "BUTCH89",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É onde todo mundo negocia. Bem no meio da cidade."
+  },
+  {
+   "som": "BUTCH90",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, não, eu n-não... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "som": "BUTCH91",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Glow é um buraco radioativo bem, bem ao sul. Radiação demais pra alguém viver lá."
+  },
+  {
+   "som": "BUTCH92",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Old Town fica no lado leste. Os skags ficam por lá."
+  },
+  {
+   "som": "butch93",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fica no lado oeste."
+  },
+  {
+   "som": "BUTCH94",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Junktown? É, já fui lá no norte algumas vezes. Tem uma bebida ótima."
+  },
+  {
+   "som": "BUTCH95",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Junktown? Fica ao norte. Ouvi dizer que eles estão com problemas, com o prefeito Killian morto e tudo."
+  },
+  {
+   "som": "BUTCH96",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o prefeito de Junktown, é só isso que eu sei."
+  },
+  {
+   "som": "BUTCH97",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ouvi dizer que ele morreu. O que mais você precisa saber?"
+  },
+  {
+   "som": "BUTCH98",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é um bando de loucos por armas lá no noroeste. Bem esquisitos. Mas fazem uma arma muito boa, isso fazem."
+  },
+  {
+   "som": "BUTCH99",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele lidera a Irmandade. É quase tudo o que eu sei."
+  },
+  {
+   "som": "butch100",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, é uma cidade grande em ruínas ao sul. A Prole, os Seguidores e Adytum estão lá, junto com todas as gangues e tal."
+  },
+  {
+   "som": "butch101",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por quê? O que você ouviu? Ouvi dizer que foi saqueado, mas ninguém sabe quem foi. Mas uh, eu não estou preocupado. Ninguém toma o Hub."
+  },
+  {
+   "som": "butch102",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, é o lugar onde todo mundo vai negociar no Boneyard. É o único lugar civilizado o bastante pra isso."
+  },
+  {
+   "som": "butch103",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pelo que ouvi, ele é o prefeito de Adytum."
+  },
+  {
+   "som": "butch104",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, eles tocam um hospital enorme e velho no sudoeste de Downtown. Um bando de fanáticos religiosos, se quer saber."
+  },
+  {
+   "som": "butch105",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele comanda a Prole da Catedral lá no Boneyard."
+  },
+  {
+   "som": "buth105a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Jain é a Suma Sacerdotisa da Prole da Catedral e montou o hospital aqui no Hub."
+  },
+  {
+   "som": "buth105b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não faço ideia do que você está falando."
+  },
+  {
+   "som": "butch106",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu uh... ouvi histórias, só isso. Não têm nada de verdade."
+  },
+  {
+   "som": "butch107",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "som": "butch108",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aí sim é boa comida. O Bob's tem a melhor iguana grelhada deste lado do deserto."
+  },
+  {
+   "som": "butch109",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, você... uh... você não quer ir lá. Os preços são altíssimos e a qualidade é ruim."
+  },
+  {
+   "som": "butch110",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer com esses malucos? Nossa, toda essa pregação de paz e abraço em árvore. Me dá enjoo."
+  },
+  {
+   "som": "butch111",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei nada sobre isso."
+  },
+  {
+   "som": "butch112",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu... uh... acho que não quero te contar. É, é isso."
+  },
+  {
+   "som": "butch113",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca ouvi falar. Você deve ter inventado isso ou algo assim."
+  },
+  {
+   "som": "butch114",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, pelo que ouvi, alguém destruiu o lugar. Não sei quem, porém."
+  }
+ ]
+}

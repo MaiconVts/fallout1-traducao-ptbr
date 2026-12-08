@@ -1,0 +1,1321 @@
+{
+ "arquivo": "DIALOG/MORPH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Morpheus.",
+   "pt": "Você vê Morpheus."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "MORP02",
+   "en": "I don't remember inviting anyone to my room?  And yet I have a\r\n visitor. Why?",
+   "pt": "Não me lembro de ter convidado ninguém para o meu quarto? E, no entanto, tenho uma visita. Por quê?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Oh, I'm sorry. I seem to be lost.",
+   "pt": "Ah, desculpe. Parece que me perdi."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Because I have such a deal for you...",
+   "pt": "Porque tenho uma proposta e tanto para você..."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ". What's yours?",
+   "pt": ". E o seu?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "One of the Brothers sent me up here.",
+   "pt": "Um dos Irmãos me mandou subir até aqui."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "MORP02A",
+   "en": "No.  I'm Father Death...",
+   "pt": "Não. Sou o Padre Morte..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "MORP03",
+   "en": "Well, my child, it's quite dangerous to explore\r\n places where you do not belong.  Where were you heading that you ended up in\r\n my private chambers?",
+   "pt": "Bem, minha criança, é bastante perigoso explorar lugares aos quais você não pertence. Para onde você ia, que acabou nos meus aposentos particulares?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm new, and I was looking for the bathroom. One of\r\n the other High Priests sent me up here.",
+   "pt": "Cheguei há pouco e estava procurando o banheiro. Um dos outros Sumos Sacerdotes me mandou subir até aqui."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I was looking for the confessional, and one of the\r\n High Priests sent me up here. I'm really sorry I\r\n ended up here!",
+   "pt": "Eu estava procurando o confessionário, e um dos Sumos Sacerdotes me mandou subir até aqui. Sinto muito mesmo por ter ido parar aqui!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, I'm not really lost.",
+   "pt": "Bem, na verdade eu não me perdi."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I was heading up here to kill you.",
+   "pt": "Eu vinha até aqui para matar você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I forget. I'll just go.",
+   "pt": "Esqueci. Vou embora."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "MORP04",
+   "en": " Ahh...Heh, heh heh. That would be Lasher.  He so loves getting the worshipers\r\n in trouble.  This is your lucky day, my ignorant little friend.  You may leave\r\n now without incident. ",
+   "pt": "Ahh... Hê, hê, hê. Isso seria obra do Lasher. Ele adora meter os fiéis em encrenca. Este é o seu dia de sorte, pequena criatura ignorante. Você pode ir embora agora sem incidentes."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "MORP04A",
+   "en": " You were warned.  Guards! ",
+   "pt": "Eu avisei. Guardas!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "MORP05A",
+   "en": " You are a pathetic liar.  Tell me the real reason you\r\n are here now...before I have you skinned alive. ",
+   "pt": "Você mente de forma patética. Diga-me agora o verdadeiro motivo de estar aqui... antes que eu mande esfolar você vivo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No really! I'm lost!",
+   "pt": "Sério mesmo! Eu me perdi!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "All right, you got me. I'm here to offer you a deal.",
+   "pt": "Certo, você me pegou. Vim lhe oferecer um trato."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou dando uma olhada."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "MORP06",
+   "en": " I suspect you\r\n are a spy, sent by the Followers.  I may be wrong, but I do not take chances.\r\n You must be eliminated. ",
+   "pt": "Suspeito que você tenha vindo espionar a mando dos Seguidores. Posso estar enganado, mas não corro riscos. Preciso eliminar você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "MORP07",
+   "en": " What could you possibly offer me? ",
+   "pt": "O que você poderia me oferecer?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm from a Vault. You know what that is, right?",
+   "pt": "Venho de um Refúgio. Você sabe o que é isso, não sabe?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'd like to offer you some information about your enemies.",
+   "pt": "Gostaria de lhe oferecer algumas informações sobre os seus inimigos."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I was sent here by the Master. He wants me to spy on you.",
+   "pt": "O Mestre me enviou aqui. Ele quer que eu espione você."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "morp08",
+   "en": "Go on.",
+   "pt": "Prossiga."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I'd like to give your master a bit of information\r\n about my Vault.",
+   "pt": "Gostaria de dar ao seu mestre algumas informações sobre o meu Refúgio."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I have some information for the Master about my Vault.",
+   "pt": "Tenho algumas informações para o Mestre sobre o meu Refúgio."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Not so fast. I want to know what I can get for my information.",
+   "pt": "Calma lá. Quero saber o que ganho em troca das minhas informações."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "MORP09",
+   "en": " I do not have a master, you imbecile! ",
+   "pt": "Eu não tenho mestre, seu imbecil!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Then what do you call the Master? Doesn't he control you?",
+   "pt": "Então como você chama o Mestre? Ele não controla você?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "It sure looks like the Master controls you.",
+   "pt": "Com certeza parece que o Mestre controla você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey. Watch it with the insults!!",
+   "pt": "Ei. Cuidado com os insultos!!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I seem to have hit a nerve.",
+   "pt": "Parece que toquei num nervo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "MORP10",
+   "en": " No one\r\n controls me.  He and I are...partners. ",
+   "pt": "Ninguém me controla. Ele e eu somos... parceiros."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah, right.  You're a puppy on a short leash.",
+   "pt": "Sei. Você é um cachorrinho de coleira curta."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "It doesn't matter. I have information about a Vault he\r\n would want.",
+   "pt": "Não importa. Tenho informações sobre um Refúgio que ele gostaria de ter."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "He gives commands, right? And you follow them, no\r\n questions asked.",
+   "pt": "Ele dá as ordens, certo? E você obedece, sem fazer perguntas."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "MORP11",
+   "en": " I do not tolerate\r\n insults. Guards! ",
+   "pt": "Não tolero insultos. Guardas!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "MORP12",
+   "en": " Fine. I will take you to the Master. But if\r\n you are lying, he will know. ",
+   "pt": "Muito bem. Levarei você ao Mestre. Mas, se estiver mentindo, ele saberá."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Okay, fine.",
+   "pt": "Tá bom, certo."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You're not taking me anywhere!",
+   "pt": "Você não vai me levar a lugar nenhum!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "MORP13",
+   "en": " That is none of your concern.  But\r\n if you are truly from a Vault, the Master will find out.  Guards!  Come along.",
+   "pt": "Isso não é da sua conta. Mas, se você realmente vem de um Refúgio, o Mestre descobrirá. Guardas! Venham."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "MORP14",
+   "en": "You may keep your life.  Now, tell me what you know. ",
+   "pt": "Você pode ficar com a sua vida. Agora, diga-me o que sabe."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I'm from a Vault, and I'm willing to give the\r\n Master the location.",
+   "pt": "Venho de um Refúgio e posso dar ao Mestre a localização."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Or what?",
+   "pt": "Ou o quê?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I won't tell you anything.",
+   "pt": "Não vou contar nada."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "MORP15",
+   "en": " No? Then I will take the information from you.  Guards! ",
+   "pt": "Não? Então eu arranco a informação de você. Guardas!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "MORP16",
+   "en": " And who might my enemies be? ",
+   "pt": "E quem seriam os meus inimigos?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Well, the Followers, for one.",
+   "pt": "Bem, os Seguidores, por exemplo."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "From where I stand, it looks like everyone.",
+   "pt": "Do lugar onde estou, parece que todo mundo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "MORP17",
+   "en": " Tell me what you know. ",
+   "pt": "Diga-me o que você sabe."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I don't think so. Take me to the Master. Him, I'll tell.",
+   "pt": "Acho que não. Leve-me ao Mestre. A ele eu conto."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Let's just say I know something to help you out against them.",
+   "pt": "Digamos apenas que sei de algo que ajuda você contra eles."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "MORP18",
+   "en": " Give me the information or die a slow...lingering...death. ",
+   "pt": "Dê-me a informação ou morra uma morte lenta... e demorada..."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Think the Master would be happy if you killed a Vault dweller?",
+   "pt": "Acha que o Mestre ficaria feliz se você matasse um habitante do Refúgio?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'm only talking to the Master.",
+   "pt": "Só converso com o Mestre."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "MORP19",
+   "en": " Ahh...So you are the Vault dweller I've been hearing about.\r\n Surprised?  I have my sources. Now, I will take you as a gift to the Master.\r\n He'll be very pleased. ",
+   "pt": "Ahh... Então é você quem vem do Refúgio de que ando ouvindo falar. Isso é novidade? Tenho as minhas fontes. Agora, levarei você como um presente ao Mestre. Ele ficará muito satisfeito."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How about we take you out in a bag, instead?",
+   "pt": "Que tal levarmos você embora dentro de um saco, então?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "And so will I.",
+   "pt": "E eu também."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "MORP20",
+   "en": " A spy? Very foolish of you.  It will be\r\n difficult to report to him when you are dead, won't it? ",
+   "pt": "Espionagem? Muita tolice a sua. Vai ser difícil reportar a ele depois que você morrer, não é?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "MORP21",
+   "en": " You are\r\n a bad liar. Now, tell me what you want. ",
+   "pt": "Você mente muito mal. Agora, diga-me o que quer."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I'm from a Vault. You do know what that is, right?",
+   "pt": "Venho de um Refúgio. Você sabe o que é isso, não sabe?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I'd like to offer you some information about your enemies.",
+   "pt": "Gostaria de lhe oferecer algumas informações sobre os seus inimigos."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "MORP23",
+   "en": " How surprising.  Now\r\n tell me why you are here. ",
+   "pt": "Que surpresa. Agora diga-me por que está aqui."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm from a Vault, and I'm willing to give the Master the location.",
+   "pt": "Venho de um Refúgio e posso dar ao Mestre a localização."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I'd like to offer you some information about your enemies.",
+   "pt": "Gostaria de lhe oferecer algumas informações sobre os seus inimigos."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You're not very intimidating.",
+   "pt": "Você não é lá muito intimidador."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I won't tell you anything.",
+   "pt": "Não vou contar nada."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "MORP24",
+   "en": " Oh, really?  And how do you plan to do\r\n that? With your stunning wit and sharp tongue? ",
+   "pt": "Ah, é mesmo? E como pretende fazer isso? Com o seu espírito brilhante e a sua língua afiada?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "No, with this . . .",
+   "pt": "Não, com isto..."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "That would be too easy against you. I'll go the more challenging route.",
+   "pt": "Seria fácil demais contra você. Vou pelo caminho mais desafiador."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I think a bullet to the head will do.",
+   "pt": "Acho que uma bala na cabeça resolve."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "MORP26",
+   "en": " Here's your deal.\r\n Tell me what you know, and you'll be able to walk out of here on both legs.",
+   "pt": "Eis o seu trato. Diga-me o que sabe e você poderá sair daqui com as duas pernas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm from a Vault, and I'm willing to give the Master the location.",
+   "pt": "Venho de um Refúgio e posso dar ao Mestre a localização."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I'd like to offer you some information about your enemies.",
+   "pt": "Gostaria de lhe oferecer algumas informações sobre os seus inimigos."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You're not very intimidating.",
+   "pt": "Você não é lá muito intimidador."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I won't tell you anything.",
+   "pt": "Não vou contar nada."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "MORP27",
+   "en": " I ask the questions, not you.  Now, tell me what you are doing\r\n here. ",
+   "pt": "Eu faço as perguntas, não você. Agora, diga-me o que está fazendo aqui."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I'm just lost.",
+   "pt": "Só me perdi."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I'm here to make you a deal.",
+   "pt": "Vim fazer um trato com você."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "morp28",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hi. I'm new to the Children and was wondering if\r\n I could ask you a few questions.",
+   "pt": "Oi. Cheguei há pouco à Prole e queria saber se posso lhe fazer algumas perguntas."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Nuhhh?",
+   "pt": "Hããã?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "morp29",
+   "en": "Of course, my child.",
+   "pt": "Claro, minha criança."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks . . .",
+   "pt": "Valeu..."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "What are the Children's plans?",
+   "pt": "Quais são os planos da Prole?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Changed my mind. No more questions.",
+   "pt": "Mudei de ideia. Chega de perguntas."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "What you say if I told you I'm from a Vault?",
+   "pt": "O que você dizer se eu dizer que eu ser de um Refúgio?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "MORP31",
+   "en": " Our plans?  We are the messengers of evolution, my child.\r\n We follow the Master in his endless quest to heal the land and the people.",
+   "pt": "Os nossos planos? Somos os mensageiros da evolução, minha criança. Seguimos o Mestre na sua busca sem fim para curar a terra e as pessoas."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Really? Just what kind of evolution are you teaching?",
+   "pt": "Sério? Que tipo de evolução vocês ensinam?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "What kind of healing?",
+   "pt": "Que tipo de cura?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "MORP32",
+   "en": " We know there is a higher level, a glorious place humanity\r\n should strive to reach.  Ours is the goal to find the life better, more\r\n fulfilling, than the present one, marred by hardship and strife. ",
+   "pt": "Sabemos que existe um nível superior, um lugar glorioso que a humanidade deve se esforçar para alcançar. Nossa meta é encontrar uma vida melhor, mais plena do que a presente, marcada por dificuldades e conflitos."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You're kidding, right?",
+   "pt": "Você está brincando, né?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "And have you found this higher level ?",
+   "pt": "E vocês já encontraram esse nível superior?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "MORP33",
+   "en": "[Angry]Why you!...[Calmly]You are forgiven. Not everyone is\r\n capable of seeing the light. But, tell me my child, why did you join us? ",
+   "pt": "[Com raiva]Seu...![Calmamente]Eu perdoo você. Nem todos são capazes de ver a luz. Mas diga-me, minha criança, por que se juntou a nós?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I had to see if this was as much of a joke as I'd heard. Now I know.",
+   "pt": "Eu precisava ver se isto era mesmo a piada de que me falaram. Agora eu sei."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Sorry. I guess I was out of line.",
+   "pt": "Desculpe. Acho que passei dos limites."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "morp34",
+   "en": "You know nothing.",
+   "pt": "Você não sabe de nada."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "MORP35",
+   "en": " Yes, you\r\n were, but you are forgiven.  Now, if there are no more questions, I have work\r\n to do. ",
+   "pt": "Sim, passou, mas eu perdoo você. Agora, se não há mais perguntas, tenho trabalho a fazer."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Actually, there are some more.",
+   "pt": "Na verdade, há mais algumas."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Nope, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "MORP36",
+   "en": " Of course. Please.  Continue.",
+   "pt": "Claro. Por favor. Continue."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "MORP37",
+   "en": " Yes, but you\r\n are...forgiven.  Go in peace, my child. ",
+   "pt": "Sim, mas eu... perdoo você. Vá em paz, minha criança."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "MORP38",
+   "en": " No, but with faith and\r\n hope, we're certain to find it. But all this should be known to you, my\r\n child.",
+   "pt": "Não, mas com fé e esperança, temos certeza de que vamos encontrá-lo. Mas tudo isso você já deveria saber, minha criança."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I know, but just a few more questions, please.",
+   "pt": "Eu sei, mas só mais algumas perguntas, por favor."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I know. Goodbye.",
+   "pt": "Eu sei. Adeus."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "MORP39",
+   "en": " We cure the physical body to start.  You've certainly\r\n seen our hospitals.  Then we offer hope and healing for the spirit. ",
+   "pt": "Primeiro, curamos o corpo físico. Você certamente já viu os nossos hospitais. Depois oferecemos esperança e cura para o espírito."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Wow. I almost believed that. You're good!",
+   "pt": "Uau. Quase acreditei nisso. Você é bom!"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Where are these hospitals?",
+   "pt": "Onde ficam esses hospitais?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "MORP40",
+   "en": " Our glorious effort has just reached Adytum and, of course, the\r\n Hub shines with our efforts there.  But, I have a feeling there's more you\r\n wish to ask. ",
+   "pt": "O nosso glorioso esforço acaba de chegar a Adytum e, claro, o Hub brilha com os nossos esforços lá. Mas tenho a impressão de que você quer perguntar mais."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "MORP41",
+   "en": " These are wondrous days.  Junktown now joins in\r\n Adytum and the Hub in our quest to save body and soul.  Is there more you wish\r\n to know, my child? ",
+   "pt": "São dias maravilhosos. Junktown agora se junta a Adytum e ao Hub na nossa busca para salvar o corpo e a alma. Há mais alguma coisa que você deseja saber, minha criança?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "As a matter of fact . . .",
+   "pt": "Na verdade..."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Nothing. I gotta go.",
+   "pt": "Nada. Preciso ir."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "MORP42",
+   "en": " The Children's vision now stretches from Adytum, to the Hub, Junktown, and now\r\n gently caresses Shady Sands.  Why do you ask? ",
+   "pt": "A visão da Prole agora se estende de Adytum ao Hub, a Junktown, e agora acaricia suavemente Shady Sands. Por que pergunta?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Just wondering. Can I ask you a few more questions?",
+   "pt": "Só curiosidade. Posso lhe fazer mais algumas perguntas?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Nothing. I gotta go.",
+   "pt": "Nada. Preciso ir."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "MORP42A",
+   "en": " You are what? ",
+   "pt": "Você é o quê?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "You heard me. Take me to see the Master, now!",
+   "pt": "Você ouviu. Leve-me para ver o Mestre, agora!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "MORP42B",
+   "en": " Uh, yes.\r\n Well.  Please follow me. ",
+   "pt": "Hã, sim. Bem. Por favor, siga-me."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "MORP42C",
+   "en": " Oh, my child, you make no sense\r\n whatsoever.  please, find one of our physicians and get help. ",
+   "pt": "Ah, minha criança, o que você diz não faz o menor sentido. Por favor, procure um dos nossos médicos e peça ajuda."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "MORP45",
+   "en": " My child, talk to\r\n Lasher.  He'll help you with that. ",
+   "pt": "Minha criança, fale com o Lasher. Ele ajudará você com isso."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "MORP46",
+   "en": " I said... ",
+   "pt": "Eu disse..."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "MORP47",
+   "en": " Are\r\n you deaf?  I said...",
+   "pt": "Não ouviu? Eu disse..."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "MORP48",
+   "en": " I will not repeat myself again! ",
+   "pt": "Não vou repetir de novo!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "MORP49",
+   "en": " I will not say it again! ",
+   "pt": "Não vou dizer outra vez!"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "MORP50",
+   "en": "The Nightkin came to us a while ago.  They might be hideous\r\n mutants but they are extremely loyal to the Children.  As we all are.",
+   "pt": "Os Nightkin vieram até nós há algum tempo. Podem ser mutantes hediondos, mas são extremamente leais à Prole. Como todos nós."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "MORP51",
+   "en": "It is he who brought me the\r\n vision of the Unity and it is he who will bring peace to this troubled land.",
+   "pt": "Foi ele quem me trouxe a visão da Unidade e é ele quem trará a paz a esta terra conturbada."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "MORP52",
+   "en": "My child, you should know the Auditorium.  I give my sermons\r\n there. ",
+   "pt": "Minha criança, você deveria conhecer o Auditório. É lá que faço os meus sermões."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "MORP53",
+   "en": "Don't concern yourself with that.  Only the High Priests may enter. ",
+   "pt": "Não se preocupe com isso. Somente os Sumos Sacerdotes podem entrar."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "MORP54",
+   "en": "I am but a humble servant of the Unity. ",
+   "pt": "Sou apenas um humilde servo da Unidade."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "MORP55",
+   "en": "We are the high priests of the great Dark God. Thirteen of us\r\n are so blessed to pass his mighty words to the rest of the Children. ",
+   "pt": "Somos os sumos sacerdotes do grande Deus Sombrio. Treze de nós têm a bênção de transmitir as suas palavras poderosas ao restante da Prole."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "MORP56",
+   "en": "I've no idea what you're talking about. ",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "MORP57",
+   "en": "The Children of the Cathedral hospitals provide the best care\r\n in all of this blasted, torn land. This care is vital to the Unity.",
+   "pt": "Os hospitais da Prole da Catedral oferecem o melhor atendimento de toda esta terra arrasada e dilacerada. Esse atendimento é vital para a Unidade."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "MORP58",
+   "en": "The Unity is our search for a higher level of life, and unity with our fellow man. ",
+   "pt": "A Unidade é a nossa busca por um nível mais elevado de vida e pela união com os nossos semelhantes."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "MORP59",
+   "en": "He is another High Priest.  He spends much of his time in the studies. ",
+   "pt": "Ele é outro Sumo Sacerdote. Passa grande parte do tempo nos estudos."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "MORP60",
+   "en": "My heart bleeds for them.  Led down a false path.  They don't\r\n know their efforts will bring only pain and suffering to their fellow beings.",
+   "pt": "Meu coração sangra por eles. Conduzidos por um falso caminho. Não sabem que os seus esforços trarão apenas dor e sofrimento aos seus semelhantes."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "MORP61",
+   "en": "Nicole is the unfortunate, confused leader of the Followers of\r\n the Apocalypse. ",
+   "pt": "Nicole é a infeliz e confusa líder dos Seguidores do Apocalipse."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "MORP62",
+   "en": "Adytum is the city to the northeast of us. ",
+   "pt": "Adytum é a cidade a nordeste daqui."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "MORP63",
+   "en": "That's not important. ",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "MORP64",
+   "en": "That's nothing.  You may ask something else. ",
+   "pt": "Isso não é nada. Você pode perguntar outra coisa."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Master, I believe you will enjoy this . . .",
+   "pt": "Mestre, acho que você vai gostar disto..."
+  },
+  {
+   "i": 146,
+   "n": 500,
+   "som": "",
+   "en": "You gain 1000 experience points for destroying the leader of the Children of the Cathedral.",
+   "pt": "Você ganhou 1000 pontos de experiência por destruir o líder da Prole da Catedral."
+  },
+  {
+   "i": 147,
+   "n": 980,
+   "som": "MORP63",
+   "en": "That's not important. ",
+   "pt": "Isso não é importante."
+  },
+  {
+   "i": 148,
+   "n": 981,
+   "som": "MORP64",
+   "en": "That's nothing.  You may ask something else. ",
+   "pt": "Isso não é nada. Você pode perguntar outra coisa."
+  },
+  {
+   "i": 149,
+   "n": 982,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  },
+  {
+   "i": 150,
+   "n": 1000,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 151,
+   "n": 1001,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 152,
+   "n": 1002,
+   "som": "",
+   "en": "Auditorium",
+   "pt": "Auditório"
+  },
+  {
+   "i": 153,
+   "n": 1003,
+   "som": "",
+   "en": "Sanctum",
+   "pt": "Santuário"
+  },
+  {
+   "i": 154,
+   "n": 1004,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 155,
+   "n": 1005,
+   "som": "",
+   "en": "Order",
+   "pt": "Ordem"
+  },
+  {
+   "i": 156,
+   "n": 1006,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 157,
+   "n": 1007,
+   "som": "",
+   "en": "Hospitals",
+   "pt": "Hospitais"
+  },
+  {
+   "i": 158,
+   "n": 1008,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 159,
+   "n": 1009,
+   "som": "",
+   "en": "Lasher",
+   "pt": "Lasher"
+  },
+  {
+   "i": 160,
+   "n": 1010,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 161,
+   "n": 1011,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 162,
+   "n": 1012,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 163,
+   "n": 1013,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 164,
+   "n": 1014,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 165,
+   "n": 1015,
+   "som": "",
+   "en": "Holy Flame",
+   "pt": "Chama Sagrada"
+  },
+  {
+   "i": 166,
+   "n": 1016,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 167,
+   "n": 1017,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 168,
+   "n": 1018,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 169,
+   "n": 1100,
+   "som": "MORP50",
+   "en": "The Nightkin came to us a while ago.  They might be hideous\r\n mutants but they are extremely loyal to the Children.  As we all are.",
+   "pt": "Os Nightkin vieram até nós há algum tempo. Podem ser mutantes hediondos, mas são extremamente leais à Prole. Como todos nós."
+  },
+  {
+   "i": 170,
+   "n": 1101,
+   "som": "MORP51",
+   "en": "It is he who brought me the\r\n vision of the Unity and it is he who will bring peace to this troubled land.",
+   "pt": "Foi ele quem me trouxe a visão da Unidade e é ele quem trará a paz a esta terra conturbada."
+  },
+  {
+   "i": 171,
+   "n": 1102,
+   "som": "MORP52",
+   "en": "My child, you should know the Auditorium.  I give my sermons\r\n there. ",
+   "pt": "Minha criança, você deveria conhecer o Auditório. É lá que faço os meus sermões."
+  },
+  {
+   "i": 172,
+   "n": 1103,
+   "som": "MORP53",
+   "en": "Don't concern yourself with that.  Only the High Priests may enter. ",
+   "pt": "Não se preocupe com isso. Somente os Sumos Sacerdotes podem entrar."
+  },
+  {
+   "i": 173,
+   "n": 1104,
+   "som": "MORP54",
+   "en": "I am but a humble servant of the Unity. ",
+   "pt": "Sou apenas um humilde servo da Unidade."
+  },
+  {
+   "i": 174,
+   "n": 1105,
+   "som": "MORP55",
+   "en": "We are the high priests of the great Dark God. Thirteen of us\r\n are so blessed to pass his mighty words to the rest of the Children. ",
+   "pt": "Somos os sumos sacerdotes do grande Deus Sombrio. Treze de nós têm a bênção de transmitir as suas palavras poderosas ao restante da Prole."
+  },
+  {
+   "i": 175,
+   "n": 1106,
+   "som": "MORP56",
+   "en": "I've no idea what you're talking about. ",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 176,
+   "n": 1107,
+   "som": "MORP57",
+   "en": "The Children of the Cathedral hospitals provide the best care\r\n in all of this blasted, torn land. This care is vital to the Unity.",
+   "pt": "Os hospitais da Prole da Catedral oferecem o melhor atendimento de toda esta terra arrasada e dilacerada. Esse atendimento é vital para a Unidade."
+  },
+  {
+   "i": 177,
+   "n": 1108,
+   "som": "MORP58",
+   "en": "The Unity is our search for a higher level of life, and unity with our fellow man. ",
+   "pt": "A Unidade é a nossa busca por um nível mais elevado de vida e pela união com os nossos semelhantes."
+  },
+  {
+   "i": 178,
+   "n": 1109,
+   "som": "MORP59",
+   "en": "He is another High Priest.  He spends much of his time in the studies. ",
+   "pt": "Ele é outro Sumo Sacerdote. Passa grande parte do tempo nos estudos."
+  },
+  {
+   "i": 179,
+   "n": 1110,
+   "som": "MORP60",
+   "en": "My heart bleeds for them.  Led down a false path.  They don't\r\n know their efforts will bring only pain and suffering to their fellow beings.",
+   "pt": "Meu coração sangra por eles. Conduzidos por um falso caminho. Não sabem que os seus esforços trarão apenas dor e sofrimento aos seus semelhantes."
+  },
+  {
+   "i": 180,
+   "n": 1111,
+   "som": "MORP61",
+   "en": "Nicole is the unfortunate, confused leader of the Followers of\r\n the Apocalypse. ",
+   "pt": "Nicole é a infeliz e confusa líder dos Seguidores do Apocalipse."
+  },
+  {
+   "i": 181,
+   "n": 1112,
+   "som": "MORP62",
+   "en": "Adytum is the city to the northeast of us. ",
+   "pt": "Adytum é a cidade a nordeste daqui."
+  },
+  {
+   "i": 182,
+   "n": 1113,
+   "som": "MORP60",
+   "en": "My heart bleeds for them.  Led down a false path.  They don't\r\n know their efforts will bring only pain and suffering to their fellow beings.",
+   "pt": "Meu coração sangra por eles. Conduzidos por um falso caminho. Não sabem que os seus esforços trarão apenas dor e sofrimento aos seus semelhantes."
+  },
+  {
+   "i": 183,
+   "n": 1114,
+   "som": "MORP50",
+   "en": "The Nightkin came to us a while ago.  They might be hideous\r\n mutants but they are extremely loyal to the Children.  As we all are.",
+   "pt": "Os Nightkin vieram até nós há algum tempo. Podem ser mutantes hediondos, mas são extremamente leais à Prole. Como todos nós."
+  },
+  {
+   "i": 184,
+   "n": 1015,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  },
+  {
+   "i": 185,
+   "n": 1016,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  },
+  {
+   "i": 186,
+   "n": 1017,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  },
+  {
+   "i": 187,
+   "n": 1018,
+   "som": "morp65",
+   "en": "Nothing to be concerned with.",
+   "pt": "Nada com que se preocupar."
+  }
+ ]
+}

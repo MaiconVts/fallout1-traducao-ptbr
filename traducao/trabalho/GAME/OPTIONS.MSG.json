@@ -1,0 +1,404 @@
+{
+ "arquivo": "GAME/OPTIONS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "SAVE GAME",
+   "pt": "SALVAR JOGO"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "LOAD GAME",
+   "pt": "CARREGAR JOGO"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "PREFERENCES",
+   "pt": "PREFERÊNCIAS"
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "EXIT GAME",
+   "pt": "SAIR DO JOGO"
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 5,
+   "n": 100,
+   "som": "",
+   "en": "GAME PREFERENCES",
+   "pt": "PREFERÊNCIAS DO JOGO"
+  },
+  {
+   "i": 6,
+   "n": 101,
+   "som": "",
+   "en": "GAME DIFFICULTY",
+   "pt": "DIFICULDADE DO JOGO"
+  },
+  {
+   "i": 7,
+   "n": 102,
+   "som": "",
+   "en": "COMBAT DIFFICULTY",
+   "pt": "DIFICULDADE DO COMBATE"
+  },
+  {
+   "i": 8,
+   "n": 103,
+   "som": "",
+   "en": "VIOLENCE LEVEL",
+   "pt": "NÍVEL DE VIOLÊNCIA"
+  },
+  {
+   "i": 9,
+   "n": 104,
+   "som": "",
+   "en": "TARGET HIGHLIGHT",
+   "pt": "DESTAQUE DO ALVO"
+  },
+  {
+   "i": 10,
+   "n": 105,
+   "som": "",
+   "en": "BURNING GUYS",
+   "pt": "PESSOAS EM CHAMAS"
+  },
+  {
+   "i": 11,
+   "n": 106,
+   "som": "",
+   "en": "COMBAT MESSAGES",
+   "pt": "MENSAGENS DE COMBATE"
+  },
+  {
+   "i": 12,
+   "n": 107,
+   "som": "",
+   "en": "COMBAT TAUNTS",
+   "pt": "PROVOCAÇÕES"
+  },
+  {
+   "i": 13,
+   "n": 108,
+   "som": "",
+   "en": "LANGUAGE FILTER",
+   "pt": "FILTRO DE LINGUAGEM"
+  },
+  {
+   "i": 14,
+   "n": 109,
+   "som": "",
+   "en": "RUNNING",
+   "pt": "CORRIDA"
+  },
+  {
+   "i": 15,
+   "n": 110,
+   "som": "",
+   "en": "SUBTITLES",
+   "pt": "LEGENDAS"
+  },
+  {
+   "i": 16,
+   "n": 111,
+   "som": "",
+   "en": "ITEM HIGHLIGHT",
+   "pt": "DESTAQUE DE ITENS"
+  },
+  {
+   "i": 17,
+   "n": 112,
+   "som": "",
+   "en": "COMBAT SPEED",
+   "pt": "VELOC. DO COMBATE"
+  },
+  {
+   "i": 18,
+   "n": 113,
+   "som": "",
+   "en": "TEXT DELAY",
+   "pt": "TEMPO DO TEXTO"
+  },
+  {
+   "i": 19,
+   "n": 114,
+   "som": "",
+   "en": "MASTER AUDIO VOLUME",
+   "pt": "VOLUME GERAL"
+  },
+  {
+   "i": 20,
+   "n": 115,
+   "som": "",
+   "en": "MUSIC/MOVIE VOLUME",
+   "pt": "VOLUME DE MÚSICA/VÍDEO"
+  },
+  {
+   "i": 21,
+   "n": 116,
+   "som": "",
+   "en": "SOUND EFFECTS VOLUME",
+   "pt": "VOLUME DOS EFEITOS"
+  },
+  {
+   "i": 22,
+   "n": 117,
+   "som": "",
+   "en": "SPEECH VOLUME",
+   "pt": "VOLUME DAS VOZES"
+  },
+  {
+   "i": 23,
+   "n": 118,
+   "som": "",
+   "en": "BRIGHTNESS LEVEL",
+   "pt": "BRILHO"
+  },
+  {
+   "i": 24,
+   "n": 119,
+   "som": "",
+   "en": "MOUSE SENSITIVITY",
+   "pt": "SENSIBILIDADE DO MOUSE"
+  },
+  {
+   "i": 25,
+   "n": 120,
+   "som": "",
+   "en": "DEFAULT",
+   "pt": "PADRÃO"
+  },
+  {
+   "i": 26,
+   "n": 121,
+   "som": "",
+   "en": "CANCEL",
+   "pt": "CANCELAR"
+  },
+  {
+   "i": 27,
+   "n": 122,
+   "som": "",
+   "en": "Affect player speed",
+   "pt": "Afeta a vel. do jogador"
+  },
+  {
+   "i": 28,
+   "n": 123,
+   "som": "",
+   "en": "Pipboy speech",
+   "pt": "Voz do Pip-Boy"
+  },
+  {
+   "i": 29,
+   "n": 201,
+   "som": "",
+   "en": "On",
+   "pt": "Ligado"
+  },
+  {
+   "i": 30,
+   "n": 202,
+   "som": "",
+   "en": "Off",
+   "pt": "Desligado"
+  },
+  {
+   "i": 31,
+   "n": 203,
+   "som": "",
+   "en": "Easy",
+   "pt": "Fácil"
+  },
+  {
+   "i": 32,
+   "n": 204,
+   "som": "",
+   "en": "Normal",
+   "pt": "Normal"
+  },
+  {
+   "i": 33,
+   "n": 205,
+   "som": "",
+   "en": "Hard",
+   "pt": "Difícil"
+  },
+  {
+   "i": 34,
+   "n": 206,
+   "som": "",
+   "en": "Wimpy",
+   "pt": "Suave"
+  },
+  {
+   "i": 35,
+   "n": 207,
+   "som": "",
+   "en": "Normal",
+   "pt": "Normal"
+  },
+  {
+   "i": 36,
+   "n": 208,
+   "som": "",
+   "en": "Rough",
+   "pt": "Pesado"
+  },
+  {
+   "i": 37,
+   "n": 209,
+   "som": "",
+   "en": "Normal",
+   "pt": "Normal"
+  },
+  {
+   "i": 38,
+   "n": 210,
+   "som": "",
+   "en": "Fastest",
+   "pt": "Mais Rápido"
+  },
+  {
+   "i": 39,
+   "n": 211,
+   "som": "",
+   "en": "Verbose",
+   "pt": "Detalhado"
+  },
+  {
+   "i": 40,
+   "n": 212,
+   "som": "",
+   "en": "Brief",
+   "pt": "Breve"
+  },
+  {
+   "i": 41,
+   "n": 213,
+   "som": "",
+   "en": "Targeting Only",
+   "pt": "Só Mira"
+  },
+  {
+   "i": 42,
+   "n": 214,
+   "som": "",
+   "en": "None",
+   "pt": "Nenhum"
+  },
+  {
+   "i": 43,
+   "n": 215,
+   "som": "",
+   "en": "Minimal",
+   "pt": "Mínimo"
+  },
+  {
+   "i": 44,
+   "n": 216,
+   "som": "",
+   "en": "Maximum Blood",
+   "pt": "Sangue Máximo"
+  },
+  {
+   "i": 45,
+   "n": 217,
+   "som": "",
+   "en": "Slow",
+   "pt": "Lento"
+  },
+  {
+   "i": 46,
+   "n": 218,
+   "som": "",
+   "en": "Faster",
+   "pt": "Rápido"
+  },
+  {
+   "i": 47,
+   "n": 219,
+   "som": "",
+   "en": "Always",
+   "pt": "Sempre"
+  },
+  {
+   "i": 48,
+   "n": 220,
+   "som": "",
+   "en": "Lots",
+   "pt": "Muito"
+  },
+  {
+   "i": 49,
+   "n": 221,
+   "som": "",
+   "en": "Quiet",
+   "pt": "Baixo"
+  },
+  {
+   "i": 50,
+   "n": 222,
+   "som": "",
+   "en": "Loud",
+   "pt": "Alto"
+  },
+  {
+   "i": 51,
+   "n": 223,
+   "som": "",
+   "en": "Brighter",
+   "pt": "Mais Claro"
+  },
+  {
+   "i": 52,
+   "n": 224,
+   "som": "",
+   "en": "Wide",
+   "pt": "Amplo"
+  },
+  {
+   "i": 53,
+   "n": 300,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 54,
+   "n": 301,
+   "som": "",
+   "en": "PAUSED",
+   "pt": "PAUSADO"
+  },
+  {
+   "i": 55,
+   "n": 1000,
+   "som": "",
+   "en": "Sorry, the preferences menu is not",
+   "pt": "Desculpe, o menu de preferências não está"
+  },
+  {
+   "i": 56,
+   "n": 1001,
+   "som": "",
+   "en": "available in the demo version.",
+   "pt": "disponível na versão demo."
+  }
+ ]
+}

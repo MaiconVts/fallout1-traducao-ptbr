@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/BVLIVE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the tip of a key in a crack in the chair.",
+   "pt": "Você vê a ponta de uma chave numa fresta da cadeira."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Something catches your eye when you look at the chair.",
+   "pt": "Algo chama a sua atenção quando você olha para a cadeira."
+  }
+ ]
+}

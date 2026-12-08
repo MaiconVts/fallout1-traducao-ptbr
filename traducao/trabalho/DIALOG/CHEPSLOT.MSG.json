@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/CHEPSLOT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is a poorly repaired slot machine. It costs $10 to play.",
+   "pt": "Este é um caça-níquel mal consertado. Custa $10 para jogar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You drop $10 in the slot machine and pull the handle.",
+   "pt": "Você põe $10 no caça-níquel e puxa a alavanca."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "DING! DING! DING!",
+   "pt": "DING! DING! DING!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You get three grenades. Excellent! $",
+   "pt": "Você tira três granadas. Excelente! $"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": " drops into the tray and you snatch it up.",
+   "pt": " caem na bandeja e você os recolhe depressa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ding! Ding! Ding!",
+   "pt": "Ding! Ding! Ding!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You get three bullets. Winner! $15 drops into the tray and you snatch it up.",
+   "pt": "Você tira três balas. Ganhou! $15 caem na bandeja e você os recolhe depressa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ahh shucks! You lose.",
+   "pt": "Ah, que pena! Você perdeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You don't have enough money to play.",
+   "pt": "Você não tem dinheiro suficiente para jogar."
+  }
+ ]
+}

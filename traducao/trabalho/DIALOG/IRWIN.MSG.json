@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/IRWIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Irwin.",
+   "pt": "Você vê Irwin."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Oh boy, can't you leave me alone? I have enough problems on my hands already.",
+   "pt": "Ai, meu Deus, será que não pode me deixar em paz? Já tenho problemas demais."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Problems? Maybe I can help you.",
+   "pt": "Problemas? Talvez eu possa ajudar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Like you are the only one with problems.",
+   "pt": "Como se só você tivesse problemas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Okay, okay. No reason to yell at me.",
+   "pt": "Está bem, está bem. Não precisa gritar comigo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hmm... I don't know. It takes a different caliber of hero than you. Listen, why don't you come back when you have a little more experience under your belt?",
+   "pt": "Hum... Não sei. Precisa de alguém de calibre diferente do seu. Escute, por que não volta quando tiver um pouco mais de experiência?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This is a tragedy, believe me. Nothing is the way it used to be. I have a small farm outside town and a few days ago a bunch of Raiders appeared out of nowhere and now use my home as their camp. They killed Pugsley, my donkey and they threatened to kill me if I ever dare to come back.",
+   "pt": "Isto é uma tragédia, acredite. Nada é como antigamente. Tenho um sítio pequeno fora da cidade e, há alguns dias, um bando de Invasores apareceu do nada e agora usa a minha casa como acampamento. Mataram o Pugsley, o meu burro, e ameaçaram me matar se eu ousar voltar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Just tell me where and I'll take care of the rest.",
+   "pt": "Diga só onde fica e eu cuido do resto."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry Irwin, but I have more important things to do.",
+   "pt": "Sinto muito, Irwin, mas tenho coisas mais importantes a fazer."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Really, you would do that? You know, I don't dare to go there any more. Why don't you come back and let me know when it is safe to go back home again?",
+   "pt": "Sério, você faria isso? Sabe, eu não ouso mais ir lá. Por que não volta para me avisar quando for seguro voltar para casa?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Listen freak, I told you to let me alone in the first place. Now beat it!",
+   "pt": "Escute, figura, eu falei para me deixar em paz desde o começo. Agora, rua!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I knew you would chicken out. Everyone does when it comes to the Raiders.",
+   "pt": "Eu sabia que você ia amarelar. Todo mundo amarela quando se trata dos Invasores."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "So, have you been able to teach those Raiders a lesson? Is my home safe again?",
+   "pt": "E aí, conseguiu dar uma lição naqueles Invasores? A minha casa está segura de novo?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "It sure is, buddy.",
+   "pt": "Com certeza, amigo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I didn't have the time yet to take care of it.",
+   "pt": "Ainda não tive tempo de resolver isso."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Oh, thank you so much. I am sorry I don't have any riches to give to you, but here, take this rifle for saving my home.",
+   "pt": "Ah, muito obrigado. Sinto muito não ter riquezas para lhe dar, mas aqui, fique com este fuzil por salvar a minha casa."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You're trying to fool me, right? Please don't play with me. Come back and let me know when it is really safe to get back into my home, will you?",
+   "pt": "Você está tentando me enganar, não é? Por favor, não brinque comigo. Volte e me avise quando for mesmo seguro voltar para casa, está bem?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Thank you so much for helping me.",
+   "pt": "Muito obrigado por me ajudar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Grunk?",
+   "pt": "Grunk?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Look, I don't have time for idiots.  Come back when you've got some smarts.",
+   "pt": "Olha, não tenho tempo para idiotas. Volte quando tiver mais inteligência."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Uh Huh, Uh Huh, Uh Huh.  I dood it.",
+   "pt": "Ãhã, ãhã, ãhã. Eu fazeu isso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Me no fix yet.",
+   "pt": "Eu não consertar ainda."
+  },
+  {
+   "i": 22,
+   "n": 300,
+   "som": "",
+   "en": "Meet your maker!",
+   "pt": "Conheça o seu criador!"
+  },
+  {
+   "i": 23,
+   "n": 301,
+   "som": "",
+   "en": "Get him... dead!",
+   "pt": "Pegar ele... morto!"
+  },
+  {
+   "i": 24,
+   "n": 302,
+   "som": "",
+   "en": "You have just had your last cheesebread!",
+   "pt": "Você acabou de comer o seu último pão de queijo!"
+  },
+  {
+   "i": 25,
+   "n": 303,
+   "som": "",
+   "en": "I'll perforate you like some swiss cheese!",
+   "pt": "Vou te furar como queijo suíço!"
+  }
+ ]
+}

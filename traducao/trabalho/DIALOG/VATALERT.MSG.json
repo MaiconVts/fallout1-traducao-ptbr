@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/VATALERT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There is something odd about that part of the floor.",
+   "pt": "Há algo estranho nessa parte do chão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You notice nothing special.",
+   "pt": "Você não nota nada de especial."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "An alarm sounds in the distance.",
+   "pt": "Um alarme soa ao longe."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "There is some sort of sensor at your feet.",
+   "pt": "Há algum tipo de sensor aos seus pés."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You disarm the sensor.",
+   "pt": "Você desarma o sensor."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You fail to disarm the sensor.",
+   "pt": "Você não consegue desarmar o sensor."
+  }
+ ]
+}

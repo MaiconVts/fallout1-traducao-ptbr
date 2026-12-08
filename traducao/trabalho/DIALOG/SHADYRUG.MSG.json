@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/SHADYRUG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tattered rug.",
+   "pt": "Você vê um tapete esfarrapado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You wonder at what type of material could have been used to produce this rug.",
+   "pt": "Você se pergunta que tipo de material poderia ter sido usado para fazer este tapete."
+  }
+ ]
+}

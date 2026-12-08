@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/LEON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Leone.",
+   "pt": "Você vê Leone."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "If you want company, rent a hooker. I'm busy.",
+   "pt": "Se quer companhia, aluga uma puta. Estou ocupado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Not until the boss says so. Just ignore him and he'll go away.",
+   "pt": "Só quando o chefe mandar. Ignora ele que ele vai embora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Not until the boss says so. Just ignore her and she'll go away.",
+   "pt": "Só quando o chefe mandar. Ignora ela que ela vai embora."
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Give me a break. Anyone can bust a knee of break fingers. It just don't have the shock people like is used to.",
+   "pt": "Me poupe. Qualquer um arrebenta um joelho ou quebra uns dedos. Não tem o choque que o povo está acostumado."
+  }
+ ]
+}

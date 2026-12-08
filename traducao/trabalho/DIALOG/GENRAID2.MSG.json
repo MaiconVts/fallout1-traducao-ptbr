@@ -1,0 +1,271 @@
+{
+ "arquivo": "DIALOG/GENRAID2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The Raider is too frightened of Garl to speak to you anymore.",
+   "pt": "O Invasor está com medo demais de Garl para continuar falando com você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a tough desert Raider.",
+   "pt": "Você vê um Invasor do deserto durão."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It's the Death-Hand. He's returned!",
+   "pt": "É o Death-Hand! Ele voltou!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Excuse me, Death-Hand. I'm sorry to disturb you.",
+   "pt": "Com licença, Death-Hand. Desculpe incomodar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Have you come back to kill your son?",
+   "pt": "Você voltou para matar o seu filho?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Aiyeee! A ghost!",
+   "pt": "Aiyeee! Um fantasma!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The dead walk again! The Death-Hand has returned!",
+   "pt": "Os mortos andam de novo! O Death-Hand voltou!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well met.",
+   "pt": "Salve."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm waiting for Garl to crush Shady Sands. I want some loot.",
+   "pt": "Estou esperando Garl esmagar Shady Sands. Quero o meu butim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Welcome, friend.",
+   "pt": "Boas-vindas, camarada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm glad that you could return for a visit.",
+   "pt": "Que bom que você pôde voltar para uma visita."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Unless you want trouble, you'd better put that away.",
+   "pt": "A menos que queira encrenca, é melhor guardar isso."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Do you want to party?",
+   "pt": "Quer festa?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Oh, a tough one, huh?",
+   "pt": "Ah, quer mostrar que é forte, é?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Garl Death-Hand loves his warriors. Put that thing away and go talk to him.",
+   "pt": "Garl Death-Hand ama os seus guerreiros. Guarde essa coisa e vá falar com ele."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "So, you think you're tough, huh? Mess with me and we'll both find out.",
+   "pt": "Então você se acha forte, é? Mexa comigo e nós dois vamos descobrir."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I don't like your looks.",
+   "pt": "Não gosto da sua cara."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Go away!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm looking for a woman named Tandi. Seen her?",
+   "pt": "Estou procurando uma mulher chamada Tandi. Viu ela?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Nothing. Just looking around.",
+   "pt": "Nada. Só dando uma olhada."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh. You must be looking for a job. Go and see Garl in the big room\r\n and leave us alone.",
+   "pt": "Ah. Deve estar procurando serviço. Fale com Garl na sala grande e nos deixe em paz."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Then do it elsewhere.",
+   "pt": "Então faça isso em outro lugar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nah. I ain't seen her. Why are you asking?",
+   "pt": "Não. Não vi. Por que está perguntando?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Nothing. Just looking for a friend of mine.",
+   "pt": "Nada. Só procurando uma amiga minha."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "There is a bounty on her head. If I can kill her, I can get some good cash.",
+   "pt": "Tem uma recompensa pela cabeça dela. Se eu matá-la, ganho um bom dinheiro."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You're lying. Where is she?",
+   "pt": "Você está mentindo. Cadê ela?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Ah, OK.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Really? What does she look like?",
+   "pt": "Sério? Como ela é?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "About 6 feet tall. Blonde. She's from Shady Sands.",
+   "pt": "Uns 6 pés de altura. Loira. É de Shady Sands."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yeah, she's here. She's in the big house. You know, if we tell Garl,\r\n then he would want a piece of the bounty. You might want to think about that.",
+   "pt": "Sim, ela está aqui. Está na casa grande. Sabe, se a gente contar a Garl, ele vai querer uma parte da recompensa. É bom pensar nisso."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You don't sound like you mean it. I think that you are up to something.\r\n And if you are telling the truth, then I'll bag the reward for myself.",
+   "pt": "Não parece que você está falando sério. Acho que está tramando alguma coisa. E, se estiver falando a verdade, eu mesmo fico com a recompensa."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I . . . I can't say any more or Garl will kill me.",
+   "pt": "E-eu... eu não posso dizer mais nada ou Garl me mata."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Bite me!",
+   "pt": "Vai se ferrar!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I don't like your looks. You'd better get away from me.",
+   "pt": "Não gosto da sua cara. É melhor você se afastar de mim."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What? Go away!",
+   "pt": "O quê? Vá embora!"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/RATION.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Cindy crying.",
+   "pt": "Você vê Cindy chorando."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lisa crying.",
+   "pt": "Você vê Lisa chorando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Sandy crying.",
+   "pt": "Você vê Sandy chorando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Mary crying.",
+   "pt": "Você vê Mary chorando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Stacy crying.",
+   "pt": "Você vê Stacy chorando."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Susan crying.",
+   "pt": "Você vê Susan chorando."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Cindy.",
+   "pt": "Você vê Cindy."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Lisa.",
+   "pt": "Você vê Lisa."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Sandy.",
+   "pt": "Você vê Sandy."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Mary.",
+   "pt": "Você vê Mary."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You see Stacy.",
+   "pt": "Você vê Stacy."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You see Susan.",
+   "pt": "Você vê Susan."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": ".\r\n Have you found the water chip yet?",
+   "pt": ". Já encontrou o chip de água?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No, not yet.",
+   "pt": "Não, ainda não."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I will. How are you doing?",
+   "pt": "Vou encontrar. Como você está?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Urug!",
+   "pt": "Urug!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Oh . . . you don't understand me. I guess we really don't have\r\n much hope after all. Excuse me while I cry.",
+   "pt": "Ah... você não me entende. Acho que realmente não temos muita esperança. Com licença, vou chorar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ugg!",
+   "pt": "Ugg!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Please find it before my baby dies of thirst.",
+   "pt": "Por favor, encontre-o antes que o meu bebê morra de sede."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You've got to find it! Don't let us die like this!",
+   "pt": "Você precisa encontrá-lo! Não deixe a gente morrer assim!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Keep trying. I believe in you. I know you will do everything\r\n you can to save us.",
+   "pt": "Continue tentando. Eu acredito em você. Sei que fará tudo o que puder para nos salvar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I am afraid of what is happening. Someone has been stealing\r\n water and now everyone is on edge.",
+   "pt": "Tenho medo do que está acontecendo. Alguém anda roubando água e agora todo mundo está nervoso."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Who would do such a thing?",
+   "pt": "Quem faria uma coisa dessas?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What happened?",
+   "pt": "O que aconteceu?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Some people have been accused and fights have broken out\r\n over it but nobody really knows.",
+   "pt": "Algumas pessoas foram acusadas e houve brigas por causa disso, mas ninguém sabe de verdade."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Ok. Thanks.",
+   "pt": "Certo. Valeu."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Some people reported that their water had been stolen.\r\n They weren't given more water but some friends shared\r\n with them. After this everybody got very paranoid and\r\n started guarding their water. A few days later\r\n someone knocked the guard out in the ration supply area\r\n and stole water.",
+   "pt": "Algumas pessoas disseram que a água delas foi roubada. Não receberam mais água, mas alguns amigos dividiram a sua com elas. Depois disso, todo mundo ficou muito paranoico e começou a vigiar a própria água. Alguns dias depois, alguém nocauteou o guarda na área de suprimento de rações e roubou água."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That is terrible! What can I do?",
+   "pt": "Que terrível! O que posso fazer?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Maybe you can stop whoever is doing this.",
+   "pt": "Talvez você possa deter quem está fazendo isso."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I'll take a look around.",
+   "pt": "Vou dar uma olhada por aí."
+  }
+ ]
+}

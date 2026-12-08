@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/HUBPRIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a prisoner.",
+   "pt": "Você vê um prisioneiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I didn't kill anyone!",
+   "pt": "Eu não matei ninguém!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm innocent!",
+   "pt": "Sou inocente!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What are you lookin' at?",
+   "pt": "O que está olhando?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I was just borrowing it.  Honest!",
+   "pt": "Eu só estava pegando emprestado. Juro!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Where's my bread and water?",
+   "pt": "Cadê o meu pão e água?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I've been framed!",
+   "pt": "Me incriminaram!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nobody knows 'da trouble I seen...",
+   "pt": "Ninguém sabe os problemas que eu vi..."
+  }
+ ]
+}

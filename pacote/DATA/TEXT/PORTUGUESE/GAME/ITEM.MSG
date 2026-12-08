@@ -1,0 +1,13 @@
+#
+# Item.c messages
+#
+{1}{}{Você ganhou %d %s.}
+{2}{}{Você perdeu %d %s.}
+{3}{}{Você se sente melhor.}
+{4}{}{Você sofre um ataque cardíaco fulminante por overdose de narcos.}
+{5}{}{%s não tem mais cargas.}
+{6}{}{%s está ligado.}
+{7}{}{%s está desligado.}
+{8}{}{Você passa o contador Geiger sobre o seu corpo. O contador de rem marca: %d}
+{9}{}{Este item só pode ser usado pela barra de interface.}
+{10}{}{Nada acontece.}

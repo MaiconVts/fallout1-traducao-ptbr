@@ -1,0 +1,551 @@
+{
+ "arquivo": "DIALOG/HEATHER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Heather of the Follower's Scouts.",
+   "pt": "Você vê Heather, dos Batedores dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Dis!",
+   "pt": "Isso!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Go bye.",
+   "pt": "Ir embora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou dando uma olhada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I am here to kill you!",
+   "pt": "Eu vim aqui para matar você!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Just curious as to what is going on around here.",
+   "pt": "Só curiosidade sobre o que está acontecendo por aqui."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Really? And what might you be looking for?",
+   "pt": "É mesmo? E o que você estaria procurando?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I think I have already found her.",
+   "pt": "Acho que já a encontrei."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I am looking for a spy.",
+   "pt": "Estou procurando um espião."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nothing really. Just looking around.",
+   "pt": "Nada em especial. Só olhando."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Just information.",
+   "pt": "Só informação."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thank you, but I am already spoken for. I think it is time for you to leave.",
+   "pt": "Obrigada, mas já tenho compromisso. Acho que é hora de você ir embora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yes, the spy. I have heard of that bothersome pest. I really wish we\r\n could catch him.",
+   "pt": "Sim, o espião. Já ouvi falar dessa praga incômoda. Eu bem que gostaria de pegá-lo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I kept hearing that it was a female spy.",
+   "pt": "Eu vivia ouvindo que era uma espiã."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Have you heard anything about this spy?",
+   "pt": "Você ouviu alguma coisa sobre esse espião?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You are the spy!",
+   "pt": "Você é o espião!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Good luck to you. Sorry I bothered you.",
+   "pt": "Boa sorte. Desculpe incomodar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I bet it was the braggart Neil that said as much. I'll have to have\r\n a talk with him later.",
+   "pt": "Aposto que foi aquele fanfarrão do Neil que disse isso. Vou ter que ter uma conversa com ele mais tarde."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You think that Neil is the spy?",
+   "pt": "Você acha que o Neil é o espião?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Then who do you think the spy is?",
+   "pt": "Então quem você acha que é o espião?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You sound a bit defensive. Any reason why?",
+   "pt": "Você parece meio na defensiva. Algum motivo?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I am almost sure of it. I just need some proof.",
+   "pt": "Tenho quase certeza. Só preciso de provas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I will get you proof.",
+   "pt": "Eu consigo as provas."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "He seems like a nice person. I don't know.",
+   "pt": "Ele parece ser uma boa pessoa. Não sei."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Why do you think it is him?",
+   "pt": "Por que você acha que é ele?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thank you. You don't know how much this means to me. Once you get\r\n proof, kill him.",
+   "pt": "Obrigada. Você não imagina o quanto isso significa para mim. Assim que tiver as provas, mate-o."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What is there not to know? He has access to the Children. He works\r\n during the night when most are asleep. It has to be him.",
+   "pt": "O que há para não saber? Ele tem acesso à Prole. Trabalha de noite, quando a maioria está dormindo. Só pode ser ele."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Ok, I will check into it.",
+   "pt": "Certo, vou investigar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Forget it. I think you are trying to divert me!",
+   "pt": "Esqueça. Acho que você está tentando me desviar do assunto!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I am truly sorry that you think that way. I cannot have someone think\r\n I am a spy. I will remove you from service.",
+   "pt": "Lamento muito que você pense assim. Não posso permitir que alguém pense que sou uma espiã. Vou dispensar você do serviço."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "He has access to the Children during the night. No one ever sees\r\n him on duty. It must be him.",
+   "pt": "Ele tem acesso à Prole durante a noite. Ninguém nunca o vê de serviço. Só pode ser ele."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Ok, I will check into it.",
+   "pt": "Certo, vou investigar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Forget it. I think you are trying to divert me!",
+   "pt": "Esqueça. Acho que você está tentando me desviar do assunto!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I am not certain as to who it is. I think it may either be a guard\r\n or a scholar. They keep sneaking into the Children's Cathedral at night.",
+   "pt": "Não tenho certeza de quem seja. Acho que pode ser um guarda ou um estudioso. Eles vivem entrando de fininho na Catedral da Prole à noite."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Any other leads that you can think of?",
+   "pt": "Mais alguma pista em que você consiga pensar?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "But I've heard talk that only the scouts do raids on the Children",
+   "pt": "Mas ouvi dizer que só os batedores fazem ataques à Prole."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Ok. Thank you for your help.",
+   "pt": "Certo. Valeu pela ajuda."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Not really. Just that I think it is a male and probably a scholar or guard.",
+   "pt": "Na verdade não. Só acho que é um homem e provavelmente um estudioso ou um guarda."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Ok. Thank you for your help.",
+   "pt": "Certo. Valeu pela ajuda."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "True. We scouts do many raids on the Children, and to much loss lately.\r\n This spy costs us dearly.",
+   "pt": "É verdade. Nós, batedores, fazemos muitos ataques à Prole, e ultimamente com muitas perdas. Esse espião nos custa caro."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You seem really torn up about this. I will look for the spy and kill him.",
+   "pt": "Você parece muito abalada com isso. Vou procurar o espião e matá-lo."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Could the spy be a scout?",
+   "pt": "O espião poderia ser um batedor?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Thank you for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Why would one of us do that?",
+   "pt": "Por que um de nós faria isso?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "If you kill off the scouts, then you stop the raids.",
+   "pt": "Se você eliminar os batedores, os ataques param."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I don't know. Why would you do that?",
+   "pt": "Não sei. Por que você faria isso?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Don't know. Just wondering.",
+   "pt": "Não sei. Só estava pensando."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sounds like a good thought. I've noticed Peter never gets attacked much\r\n in the raids. I think he may be the one.",
+   "pt": "Parece uma boa ideia. Reparei que o Peter quase nunca é atacado durante os ataques. Acho que pode ser ele."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Ok, I will check into it.",
+   "pt": "Certo, vou investigar."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Forget it. I think you are trying to divert me!",
+   "pt": "Esqueça. Acho que você está tentando me desviar do assunto!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You think that it is me?",
+   "pt": "Você acha que sou eu?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I'm sorry. I'm just a bit jumpy.",
+   "pt": "Desculpe. Estou com os nervos à flor da pele."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yes! Now you will die!",
+   "pt": "Sim! Agora você vai morrer!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Then wonder somewhere else. I must get back to work.",
+   "pt": "Então vá se perguntar em outro lugar. Preciso voltar ao trabalho."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I think he thinks I am the spy. But I'm not.",
+   "pt": "Acho que ele pensa que eu sou a espiã. Mas não sou."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Maybe he is right.",
+   "pt": "Talvez ele tenha razão."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Why would he think that?",
+   "pt": "Por que ele pensaria isso?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Because I am the new scout. I've only been here for about a year\r\n and the trouble started about five months ago.",
+   "pt": "Porque sou a nova batedora. Estou aqui há só um ano e os problemas começaram há uns cinco meses."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I think Neil may be right.",
+   "pt": "Acho que o Neil pode ter razão."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I think Neil might be the spy. I'll go check into it.",
+   "pt": "Acho que o Neil pode ser o espião. Vou investigar."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Then look elsewhere. This is no place for you.",
+   "pt": "Então procure em outro lugar. Aqui não é lugar para você."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "If you need information, look to Nicole. She thinks she knows everything.",
+   "pt": "Se precisa de informação, procure a Nicole. Ela acha que sabe tudo."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I can be persuaded to tell you something that's going on. For a price.",
+   "pt": "Posso ser convencida a contar uma coisa que está acontecendo. Por um preço."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You would sell secrets?",
+   "pt": "Você venderia segredos?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Forget it. I have no money.",
+   "pt": "Esqueça. Não tenho dinheiro."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Three hundred caps and the information is yours.",
+   "pt": "Trezentas Tampas e a informação é sua."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "No way.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "There will be a raid on the south end of the Children's stronghold. Now go.",
+   "pt": "Vai haver um ataque no extremo sul da fortaleza da Prole. Agora vá."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Trying to cheat me? I'll show you!",
+   "pt": "Tentando me enganar? Vou lhe mostrar!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'm sorry you feel that way. But, good day to you.",
+   "pt": "Lamento que pense assim. Mas bom dia para você."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I need to get by somehow. Now, do you want in or not?",
+   "pt": "Preciso me virar de algum jeito. Então, você quer ou não?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "No way.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Nothing. Now leave.",
+   "pt": "Nada. Agora saia."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Leave me. I am trying to get some rest.",
+   "pt": "Me deixe em paz. Estou tentando descansar."
+  }
+ ]
+}

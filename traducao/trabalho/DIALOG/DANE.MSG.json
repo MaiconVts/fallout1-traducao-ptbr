@@ -1,0 +1,873 @@
+{
+ "arquivo": "DIALOG/DANE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a big, strong, burly man.",
+   "pt": "Você vê um homem grande, forte e troncudo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Didn't we just meet? Have you come to kill me?",
+   "pt": "A gente não acabou de se conhecer? Você veio me matar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I know fathers aren't supposed to hug their sons, but I love you, dad!",
+   "pt": "Eu sei que pais não deviam abraçar os filhos, mas eu te amo, pai!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Master, was this what I was supposed to become, Master?",
+   "pt": "Mestre, era nisso que eu devia me transformar, Mestre?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There ain't nothin' like a Dane..",
+   "pt": "Não há nada como um Dane..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What's your favorite color, friend? Mine is milk!",
+   "pt": "Qual é a sua cor favorita? A minha é leite!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You're an idiot, Dane. They're going to kill you soon and you deserve it! Weakling! Weakling!",
+   "pt": "Você é um idiota, Dane. Eles vão te matar logo e você merece! Fraco! Fraco!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Mother, did you think they'd drop a bomb?",
+   "pt": "Mãe, você achou que eles jogariam uma bomba?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "They did it with grace and such aplomb!",
+   "pt": "Fizeram isso com elegância e muita pompa!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "My name is Dane, it is not Tom!",
+   "pt": "Meu nome é Dane, não é Tom!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Your poetry sucks, man! It sucks! Sucks! Sucks!",
+   "pt": "Seus poemas são uma droga, cara! Uma droga! Droga! Droga!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I like Mr. Handy! I want to have sex with his cute little hands . . .",
+   "pt": "Eu gosto do Mr. Handy! Quero fazer sexo com as mãozinhas fofas dele..."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm crazy. I've gone crazy. Oh my god, I have gone completely nuts! Think about peace! Think about Unity!",
+   "pt": "Eu estou louco. Eu enlouqueci. Meu Deus, eu pirei de vez! Pense em paz! Pense na Unidade!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I want a horse! I need a horse! Bring me a horse, dammit! A horse!",
+   "pt": "Eu quero um cavalo! Preciso de um cavalo! Me tragam um cavalo, droga! Um cavalo!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "They're watching us even now! Mr. Nightkin! Felix and Timothy! Cats! Dogs! Nightkin!",
+   "pt": "Eles estão nos vigiando agora mesmo! Sr. Nightkin! Felix e Timothy! Gatos! Cachorros! Nightkin!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Shut up! They'll think you're a crazy asshole! You gotta get yourself together!",
+   "pt": "Cala a boca! Vão achar que você é um maluco babaca! Você precisa se recompor!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Lasher! You gotta kill Lasher! Save the kid! Poor little Flower Child. Poor me.",
+   "pt": "Lasher! Você tem que matar o Lasher! Salvar a criança! Pobre Criança-Flor. Pobre de mim."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Shut up you son of a bitch! Pull yourself together!",
+   "pt": "Cala a boca, seu filho da puta! Se recomponha!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "[Singing off-key] Once, I was lost, and now I see! No more baptism now for me!",
+   "pt": "[Cantando desafinado] Antes eu estava perdido, e agora eu vejo! Batismo pra mim, nunca mais!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You know, I once overheard Morpheus shaking his fist at Nightkin. Or did I smell it?",
+   "pt": "Sabe, uma vez eu ouvi o Morpheus sacudindo o punho para os Nightkin. Ou será que eu senti o cheiro?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're fools to cry for me. Never cry over spilled milk . . . or damaged goods.",
+   "pt": "Vocês são uns tolos de chorar por mim. Nunca chore pelo leite derramado... nem pela mercadoria danificada."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Does anyone know how to fix a toaster?",
+   "pt": "Alguém sabe consertar uma torradeira?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Of course they do, idiot! It's your head they can't fix, you son of a bitch!",
+   "pt": "Claro que sabem, idiota! É a sua cabeça que eles não conseguem consertar, seu filho da puta!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "It's the guns, you asshole! Gunpowder is intelligent and evil and controls your brain! The more gunpowder that's near you, the crazier you become! BOOM! BOOM! BOOM!",
+   "pt": "São as armas, seu babaca! A pólvora é inteligente e maligna e controla o seu cérebro! Quanto mais pólvora perto de você, mais louco você fica! BUM! BUM! BUM!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " . . . I just want to set the world on fiiiiiiiyaaah!!!",
+   "pt": "... Eu só quero tocar fogo no muuuuundooooo!!!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You wanna rassle? I used to be real good at it . . . until the Nightkin beat me. Took two of them, though. Nightkin are real strong!",
+   "pt": "Quer lutar? Eu era muito bom nisso... até os Nightkin me derrotarem. Mas foram precisos dois. Os Nightkin são muito fortes!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "They're mutants, you fool! Of course they're strong!",
+   "pt": "São mutantes, seu tolo! Claro que são fortes!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "So are penguins. And gyro buffalo. They shoot them out of great big bison guns. You gotta watch out for those buffalo women. They'll drop a bison on you so fast, you won't know what hit you! Ha!",
+   "pt": "Os pinguins também. E os búfalos giroscópicos. Eles os disparam de umas armas de bisão enormes. Cuidado com as búfalas! Elas jogam um bisão em cima de você tão rápido que você nem vai saber o que te atingiu! Ha!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Don't I know you from somewhere? Does your brain hurt, too?",
+   "pt": "Eu não conheço você de algum lugar? A sua cabeça também dói?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Of course you know him, Dane, you idiot! He's our enemy! He must be destroyed!",
+   "pt": "Claro que você o conhece, Dane, seu idiota! Ele é o nosso inimigo! Precisa ser destruído!"
+  },
+  {
+   "i": 30,
+   "n": 529,
+   "som": "",
+   "en": "Of course you know her, Dane, you idiot! She's our enemy! She must be destroyed!",
+   "pt": "Claro que você a conhece, Dane, seu idiota! Ela é a nossa inimiga! Precisa ser destruída!"
+  },
+  {
+   "i": 31,
+   "n": 130,
+   "som": "",
+   "en": "Don't mind him, he's an asshole. I love you. Do you love me?",
+   "pt": "Não liga pra ele, ele é um babaca. Eu amo você. Você me ama?"
+  },
+  {
+   "i": 32,
+   "n": 131,
+   "som": "",
+   "en": "I used to live in Penticton, British Columbia. Or maybe I saw it on a map of the old days. Those were good old days. Wish I'd been alive back then . . .",
+   "pt": "Eu morava em Penticton, na Colúmbia Britânica. Ou talvez tenha visto num mapa dos velhos tempos. Aqueles eram bons tempos. Queria ter vivido naquela época..."
+  },
+  {
+   "i": 33,
+   "n": 132,
+   "som": "",
+   "en": "Aren't you tired of talking with me? Hasn't this just been incredibly tedious?",
+   "pt": "Você não cansou de falar comigo? Não foi tudo incrivelmente tedioso?"
+  },
+  {
+   "i": 34,
+   "n": 133,
+   "som": "",
+   "en": "Aren't you tired of talking with yourself, you schizo bastard?",
+   "pt": "Você não cansou de falar sozinho, seu esquizo desgraçado?"
+  },
+  {
+   "i": 35,
+   "n": 134,
+   "som": "",
+   "en": "I hate myself. I want to die, but you're counting on me. Counting on me to say something that makes all of my bullshit mean something! Something important!",
+   "pt": "Eu me odeio. Quero morrer, mas você está contando comigo. Contando comigo pra dizer algo que dê sentido a toda a minha merda! Algo importante!"
+  },
+  {
+   "i": 36,
+   "n": 135,
+   "som": "",
+   "en": "Why can't I be the important one for a change?",
+   "pt": "Por que eu não posso ser o importante pra variar?"
+  },
+  {
+   "i": 37,
+   "n": 136,
+   "som": "",
+   "en": "MOOOOOO! MOOOOOOO! MOOOOOOOOO! MOOOOOOO!",
+   "pt": "MUUUUUU! MUUUUUUU! MUUUUUUUU! MUUUUUUU!"
+  },
+  {
+   "i": 38,
+   "n": 137,
+   "som": "",
+   "en": "MOOOOOO! MOOOOOOO! MOOOOOOOOO! MOOOOOOO!",
+   "pt": "MUUUUUU! MUUUUUUU! MUUUUUUUU! MUUUUUUU!"
+  },
+  {
+   "i": 39,
+   "n": 138,
+   "som": "",
+   "en": "I'm bored. What's worse, I've been screwed over. It isn't fun anymore. You ever got the feeling you were just strings and they didn't bother to hang you? I'm all over the floor!",
+   "pt": "Estou entediado. E o que é pior, fui ferrado. Não tem mais graça. Você já teve a sensação de ser só uns fios e nem se deram ao trabalho de te pendurar? Estou todo espalhado pelo chão!"
+  },
+  {
+   "i": 40,
+   "n": 139,
+   "som": "",
+   "en": "MOOOOOO! MOOOOOOO! MOOOOOOOOO! MOOOOOOO!",
+   "pt": "MUUUUUU! MUUUUUUU! MUUUUUUUU! MUUUUUUU!"
+  },
+  {
+   "i": 41,
+   "n": 140,
+   "som": "",
+   "en": "Enough with the brahmin! You'll start smelling like them! Then everyone will just puke!",
+   "pt": "Chega de Brahmin! Você vai começar a cheirar como eles! Aí todo mundo vai vomitar!"
+  },
+  {
+   "i": 42,
+   "n": 141,
+   "som": "",
+   "en": "I used to be insane, you know, until I went through the Servitor process. I used to be insane, but now I'm just in pieces. Pieces! Pieces!",
+   "pt": "Eu já fui louco, sabe, até passar pelo processo de Servitor. Eu era louco, mas agora estou só em pedaços. Pedaços! Pedaços!"
+  },
+  {
+   "i": 43,
+   "n": 142,
+   "som": "",
+   "en": "Son of a bitch, I'm a puzzle! Will you help me put myself together?",
+   "pt": "Filho da puta, sou um quebra-cabeça! Você me ajuda a me montar?"
+  },
+  {
+   "i": 44,
+   "n": 143,
+   "som": "",
+   "en": "I can't believe someone's still talking with me . . .",
+   "pt": "Não acredito que alguém ainda está falando comigo..."
+  },
+  {
+   "i": 45,
+   "n": 144,
+   "som": "",
+   "en": "It's all a game, you see. A game, and I'm one of the pieces. And a kid got real angry, and so he started stepping on me. Step and step and step and step, and finally I just broke!",
+   "pt": "É tudo um jogo, sabe. Um jogo, e eu sou uma das peças. E uma criança ficou com muita raiva e começou a me pisar. Pisa e pisa e pisa e pisa, e por fim eu quebrei!"
+  },
+  {
+   "i": 46,
+   "n": 145,
+   "som": "",
+   "en": "Maybe they'll scoop out my brain! Scoop out my brain and turn me into their pet! Here, Dane! Catch the ball, Dane! Sic 'em, Dane! Sic 'em, Dane! Sic 'em, Dane! Execute them, you brain-dead dog!",
+   "pt": "Talvez eles arranquem o meu cérebro! Arranquem o meu cérebro e me transformem no bichinho deles! Toma, Dane! Pega a bola, Dane! Ataca, Dane! Ataca, Dane! Ataca, Dane! Executa eles, seu cachorro sem cérebro!"
+  },
+  {
+   "i": 47,
+   "n": 146,
+   "som": "",
+   "en": "Why do you think they call him Master?",
+   "pt": "Por que você acha que o chamam de Mestre?"
+  },
+  {
+   "i": 48,
+   "n": 147,
+   "som": "",
+   "en": "Life sucks, but death sucks worse, and we can't go back in time to stop our birth, so what's the point?",
+   "pt": "A vida é uma droga, mas a morte é pior, e não dá pra voltar no tempo e impedir o nosso nascimento, então qual é o sentido?"
+  },
+  {
+   "i": 49,
+   "n": 148,
+   "som": "",
+   "en": "I think they get the point, asshole! They know the Servitor process screws you! They know this 'baptism machine' just messes . . .",
+   "pt": "Acho que eles já entenderam, babaca! Eles sabem que o processo de Servitor ferra a gente! Sabem que essa \"máquina de batismo\" só bagunça..."
+  },
+  {
+   "i": 50,
+   "n": 149,
+   "som": "",
+   "en": "My name is Dane. I am a Viking. I like ducks. I rape and pillage! Will you rape and pillage with me?",
+   "pt": "Meu nome é Dane. Eu sou um Viking. Eu gosto de patos. Eu estupro e pilho! Você quer estuprar e pilhar comigo?"
+  },
+  {
+   "i": 51,
+   "n": 150,
+   "som": "",
+   "en": "Oh God! Master, not God! At least I remember my own name. At least I still have that. Most of the other failures didn't, before they shot them. Not pretty corpses either. Nightkin target practice!",
+   "pt": "Ai, Deus! Mestre, não Deus! Pelo menos eu lembro o meu próprio nome. Pelo menos isso eu ainda tenho. A maioria dos outros fracassos não tinha, antes de atirarem neles. Nem eram cadáveres bonitos. Alvos de treino para os Nightkin!"
+  },
+  {
+   "i": 52,
+   "n": 151,
+   "som": "",
+   "en": "And then there were the ones who lost their minds completely. I wish they were dead.",
+   "pt": "E depois teve os que perderam a cabeça de vez. Queria que estivessem mortos."
+  },
+  {
+   "i": 53,
+   "n": 152,
+   "som": "",
+   "en": "I think I'll call my first child Fallout. I had a son once, but the radiation ate him in his mommy's womb.",
+   "pt": "Acho que vou chamar o meu primeiro filho de Fallout. Eu já tive um filho, mas a radiação o devorou na barriga da mãe."
+  },
+  {
+   "i": 54,
+   "n": 153,
+   "som": "",
+   "en": "Asshole! You just laughed! You didn't give a shit about him or his mother before!",
+   "pt": "Babaca! Você riu! Você não estava nem aí pra ele nem pra mãe dele antes!"
+  },
+  {
+   "i": 55,
+   "n": 154,
+   "som": "",
+   "en": "Mutants can't breed. And we're all going to become mutants! Don't you know what that means! The world will be sterile! Sterile! Sterile! We won't breed! We'll all die!",
+   "pt": "Mutantes não se reproduzem. E todos nós vamos virar mutantes! Você não entende o que isso significa! O mundo vai ficar estéril! Estéril! Estéril! Não vamos nos reproduzir! Todos nós vamos morrer!"
+  },
+  {
+   "i": 56,
+   "n": 155,
+   "som": "",
+   "en": "Stop him! Stop him! Stop him! Somebody make him stop!",
+   "pt": "Parem ele! Parem ele! Parem ele! Alguém faça ele parar!"
+  },
+  {
+   "i": 57,
+   "n": 156,
+   "som": "",
+   "en": "Master! I shouldn't have said anything. I heard the Nightkin crying and I felt sorry for it.",
+   "pt": "Mestre! Eu não devia ter dito nada. Ouvi o Nightkin chorando e senti pena dele."
+  },
+  {
+   "i": 58,
+   "n": 157,
+   "som": "",
+   "en": "What is evil? Evil is when good gets completely screwed up! Evil is when brave people can't be brave anymore! Evil is an anagram of vile! There's got to be a moral standard somewhere!",
+   "pt": "O que é o mal? O mal é quando o bem é completamente arruinado! O mal é quando gente corajosa não pode mais ser corajosa! O mal é primo do vil! Tem que haver um padrão moral em algum lugar!"
+  },
+  {
+   "i": 59,
+   "n": 158,
+   "som": "",
+   "en": "Shut up, asshole! Moral standards! It sure as Hell ain't here!",
+   "pt": "Cala a boca, babaca! Padrões morais! Aqui é que não tem, com certeza!"
+  },
+  {
+   "i": 60,
+   "n": 159,
+   "som": "",
+   "en": "You know, I used to think religion was a noble calling, and maybe it is; but you can't walk into it blindly, or they'll take control of your brain.",
+   "pt": "Sabe, eu achava que a religião era uma vocação nobre, e talvez seja; mas você não pode entrar nela de olhos fechados, senão eles tomam o controle do seu cérebro."
+  },
+  {
+   "i": 61,
+   "n": 160,
+   "som": "",
+   "en": ". . . zombies are a disgrace to God, you know.",
+   "pt": "... os zumbis são uma vergonha para Deus, sabe."
+  },
+  {
+   "i": 62,
+   "n": 161,
+   "som": "",
+   "en": "But why does God make people who break so easily?",
+   "pt": "Mas por que Deus faz gente que quebra tão fácil?"
+  },
+  {
+   "i": 63,
+   "n": 162,
+   "som": "",
+   "en": "I think I can finally answer some questions now. Sorry it took so long.",
+   "pt": "Acho que agora eu finalmente consigo responder algumas perguntas. Desculpe a demora."
+  },
+  {
+   "i": 64,
+   "n": 163,
+   "som": "",
+   "en": "What's this place used for?",
+   "pt": "Para que serve este lugar?"
+  },
+  {
+   "i": 65,
+   "n": 164,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 66,
+   "n": 165,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 67,
+   "n": 166,
+   "som": "",
+   "en": "What did they do to you?",
+   "pt": "O que fizeram com você?"
+  },
+  {
+   "i": 68,
+   "n": 167,
+   "som": "",
+   "en": "Who is the Master?",
+   "pt": "Quem é o Mestre?"
+  },
+  {
+   "i": 69,
+   "n": 168,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 70,
+   "n": 169,
+   "som": "",
+   "en": "You sound stupid!",
+   "pt": "Você parece burro!"
+  },
+  {
+   "i": 71,
+   "n": 170,
+   "som": "",
+   "en": "This is the baptismal. They make Servitors here. When acolytes have been indoctrinated, they bring them here and they go through the process. A few of them survive . . .",
+   "pt": "Este é o batistério. Aqui eles fazem os Servitors. Quando os acólitos estão doutrinados, eles os trazem para cá e eles passam pelo processo. Alguns sobrevivem..."
+  },
+  {
+   "i": 72,
+   "n": 171,
+   "som": "",
+   "en": "Most lose their minds, but they're still useful. They throw them downstairs, rant at them about the Master and walk around in a stupor. You've seen the zombies. Great slave labor -- and soldiers . . .",
+   "pt": "A maioria perde a cabeça, mas ainda é útil. Jogam eles escada abaixo, gritam com eles sobre o Mestre e eles andam por aí num torpor. Você já viu os zumbis. Ótima mão de obra escrava... e soldados..."
+  },
+  {
+   "i": 73,
+   "n": 172,
+   "som": "",
+   "en": "John Brown's body is molderin' in the Grave. John Brown's body is molderin' in the Grave, John Brown's body is a-molderin' in the Grave, and the Master's screwing us overrrrr . . .",
+   "pt": "O corpo de John Brown está apodrecendo na Sepultura. O corpo de John Brown está apodrecendo na Sepultura, o corpo de John Brown está apodrecendo na Sepultura, e o Mestre está nos ferraaaaando..."
+  },
+  {
+   "i": 74,
+   "n": 173,
+   "som": "",
+   "en": "Stop that. It's getting real difficult to hold myself together.",
+   "pt": "Para com isso. Está ficando muito difícil me manter inteiro."
+  },
+  {
+   "i": 75,
+   "n": 174,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 76,
+   "n": 175,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 77,
+   "n": 176,
+   "som": "",
+   "en": "What did they do to you?",
+   "pt": "O que fizeram com você?"
+  },
+  {
+   "i": 78,
+   "n": 177,
+   "som": "",
+   "en": "Who is the Master?",
+   "pt": "Quem é o Mestre?"
+  },
+  {
+   "i": 79,
+   "n": 178,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 80,
+   "n": 179,
+   "som": "",
+   "en": "Ooops! I can't keep myself together anymore! Whee! Whee! Whee!",
+   "pt": "Ops! Não consigo mais me manter inteiro! Uiii! Uiii! Uiii!"
+  },
+  {
+   "i": 81,
+   "n": 180,
+   "som": "",
+   "en": "They're mutants. I've heard them talk. I'm very sneaky. I know all their secrets. They hate me. Hate me very much.",
+   "pt": "São mutantes. Eu já ouvi eles falando. Eu sou muito furtivo. Sei todos os segredos deles. Eles me odeiam. Me odeiam muito."
+  },
+  {
+   "i": 82,
+   "n": 181,
+   "som": "",
+   "en": "I'm screwed, but this is only Phase 1 of the Cathedral Screwover Plan. When servitors get completely brainwashed, they got to Phase 2. That's when the Master baptizes them in the FEV-2!",
+   "pt": "Eu estou ferrado, mas isso é só a Fase 1 do Plano Ferra-Tudo da Catedral. Quando os Servitors têm o cérebro completamente lavado, passam para a Fase 2. É quando o Mestre os batiza no FEV-2!"
+  },
+  {
+   "i": 83,
+   "n": 182,
+   "som": "",
+   "en": "Most die right there. But those who survive become mutants. BIG mutants. Nightkin! The Master thinks that only the Nightkin can survive. He wants to make everyone Nightkin because they're tough!",
+   "pt": "A maioria morre ali mesmo. Mas os que sobrevivem viram mutantes. Mutantes GRANDES. Nightkin! O Mestre acha que só os Nightkin sobrevivem. Ele quer transformar todo mundo em Nightkin porque eles são durões!"
+  },
+  {
+   "i": 84,
+   "n": 183,
+   "som": "",
+   "en": "You know all this peace and unity bullshit? It really isn't bullshit to the Master. He really thinks that he's saving the world!",
+   "pt": "Sabe toda essa besteira de paz e unidade? Para o Mestre não é besteira nenhuma. Ele realmente acha que está salvando o mundo!"
+  },
+  {
+   "i": 85,
+   "n": 184,
+   "som": "",
+   "en": "Sterile! We're all going to be hideous, sterile freaks! Sterile! Sterile! Sterile! My name's not Errol! Sterile!",
+   "pt": "Estéreis! Todos nós vamos ser aberrações horrendas e estéreis! Estéril! Estéril! Estéril! Meu nome não é Errol! Estéril!"
+  },
+  {
+   "i": 86,
+   "n": 185,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 87,
+   "n": 186,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 88,
+   "n": 187,
+   "som": "",
+   "en": "What did they do to you?",
+   "pt": "O que fizeram com você?"
+  },
+  {
+   "i": 89,
+   "n": 188,
+   "som": "",
+   "en": "Who is the Master?",
+   "pt": "Quem é o Mestre?"
+  },
+  {
+   "i": 90,
+   "n": 189,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 91,
+   "n": 190,
+   "som": "",
+   "en": "MOOOO! MOOOOO! MOOOO! Brahmin Nightkin, coming through! Here comes some sterile milk!",
+   "pt": "MUUU! MUUUU! MUUU! Nightkin Brahmin, abram caminho! Lá vem leite estéril!"
+  },
+  {
+   "i": 92,
+   "n": 191,
+   "som": "",
+   "en": "The end of the world as we know it. Mutant armies in the Vault, don't blame me, it's the Master's fault. When we have Unity, that's when the Master's fun REALLY begins.",
+   "pt": "O fim do mundo como o conhecemos. Exércitos de mutantes no Refúgio, não me culpe, a culpa é do Mestre. Quando tivermos a Unidade, é aí que a diversão do Mestre COMEÇA de verdade."
+  },
+  {
+   "i": 93,
+   "n": 192,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 94,
+   "n": 193,
+   "som": "",
+   "en": "What kind of fun?",
+   "pt": "Que tipo de diversão?"
+  },
+  {
+   "i": 95,
+   "n": 194,
+   "som": "",
+   "en": "What did they do to you?",
+   "pt": "O que fizeram com você?"
+  },
+  {
+   "i": 96,
+   "n": 195,
+   "som": "",
+   "en": "Who is the Master?",
+   "pt": "Quem é o Mestre?"
+  },
+  {
+   "i": 97,
+   "n": 196,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 98,
+   "n": 197,
+   "som": "",
+   "en": "Ooops! I can't keep myself together anymore! Whee! Whee! Whee!",
+   "pt": "Ops! Não consigo mais me manter inteiro! Uiii! Uiii! Uiii!"
+  },
+  {
+   "i": 99,
+   "n": 198,
+   "som": "",
+   "en": "Dumped me in chemicals, filled me full of holes, played loud noises for me. That sort of shit. Tried to make me into something I'm not. Parents do that all the time.",
+   "pt": "Me jogaram em produtos químicos, me encheram de buracos, tocaram barulhos altos pra mim. Esse tipo de merda. Tentaram me transformar em algo que eu não sou. Pais fazem isso o tempo todo."
+  },
+  {
+   "i": 100,
+   "n": 199,
+   "som": "",
+   "en": "I hurt real bad.",
+   "pt": "Estou com muita dor."
+  },
+  {
+   "i": 101,
+   "n": 200,
+   "som": "",
+   "en": "What's this place used for?",
+   "pt": "Para que serve este lugar?"
+  },
+  {
+   "i": 102,
+   "n": 201,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 103,
+   "n": 202,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 104,
+   "n": 203,
+   "som": "",
+   "en": "Who is the Master?",
+   "pt": "Quem é o Mestre?"
+  },
+  {
+   "i": 105,
+   "n": 204,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 106,
+   "n": 205,
+   "som": "",
+   "en": "You sound stupid!",
+   "pt": "Você parece burro!"
+  },
+  {
+   "i": 107,
+   "n": 206,
+   "som": "",
+   "en": "I used to hurt people bad, too. I was a stud! Hell, I\r\nwas a god! A tough god son of a bitch! But it wasn't enough!\r\nI was a goose-stepping fighting machine! But now I'm . . . I'm . . . help me . . .",
+   "pt": "Eu também já machuquei muita gente. Eu era um garanhão! Caramba, eu era um deus! Um deus durão filho da puta! Mas não bastava! Eu era uma máquina de guerra marchando em passo de ganso! Mas agora eu sou... eu sou... me ajudem..."
+  },
+  {
+   "i": 108,
+   "n": 207,
+   "som": "",
+   "en": "You know, the Nightkin say he's uglier than they are.\r\nThat means he must be one hideous son of a bitch.",
+   "pt": "Sabe, os Nightkin dizem que ele é mais feio do que eles. Isso quer dizer que ele deve ser um filho da puta horroroso."
+  },
+  {
+   "i": 109,
+   "n": 208,
+   "som": "",
+   "en": "He's the Man! The Man with the Plan!\r\nHe plans because he loves us! And if the world gets\r\nin his way, screw it! Because that's what love is all\r\nabout!",
+   "pt": "Ele é o Cara! O Cara do Plano! Ele faz planos porque nos ama! E se o mundo ficar no caminho dele, que se dane! Porque é disso que se trata o amor!"
+  },
+  {
+   "i": 110,
+   "n": 209,
+   "som": "",
+   "en": "What's this place used for?",
+   "pt": "Para que serve este lugar?"
+  },
+  {
+   "i": 111,
+   "n": 210,
+   "som": "",
+   "en": "Tell me about the Nightkin.",
+   "pt": "Fale sobre os Nightkin."
+  },
+  {
+   "i": 112,
+   "n": 211,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 113,
+   "n": 212,
+   "som": "",
+   "en": "What did they do to you?",
+   "pt": "O que fizeram com você?"
+  },
+  {
+   "i": 114,
+   "n": 213,
+   "som": "",
+   "en": "Do you want to die? I can put you out of your misery.",
+   "pt": "Você quer morrer? Eu posso acabar com o seu sofrimento."
+  },
+  {
+   "i": 115,
+   "n": 214,
+   "som": "",
+   "en": "You sound stupid!",
+   "pt": "Você parece burro!"
+  },
+  {
+   "i": 116,
+   "n": 215,
+   "som": "",
+   "en": "Love is what makes the cactus grow! Love is what makes the brahmin moo! Love is screwing, it's screwing your life! I hate love! I love hate! If the Master hated us, we'd be all right!",
+   "pt": "Amor é o que faz o cacto crescer! Amor é o que faz o Brahmin mugir! Amor é ferrar, é ferrar a sua vida! Eu odeio o amor! Eu amo o ódio! Se o Mestre nos odiasse, ficaríamos bem!"
+  },
+  {
+   "i": 117,
+   "n": 216,
+   "som": "",
+   "en": "Where is your conscience, man? Do you think that life's supposed to be some pretty picture without any misery in it? Life IS misery! Misery, and whatever the Hell we decide to do about it!",
+   "pt": "Cadê a sua consciência, cara? Você acha que a vida deve ser um quadro bonito sem nenhuma miséria? A vida É miséria! Miséria, e o que diabos a gente decidir fazer a respeito!"
+  },
+  {
+   "i": 118,
+   "n": 217,
+   "som": "",
+   "en": "Coping! Loving! Screwing! Hating! Taking chances! Boring people! Bashing assholes! Making friends with other assholes! Running away from your mistakes! Facing your mistakes! Radiation!",
+   "pt": "Lidar! Amar! Ferrar! Odiar! Arriscar! Entediar os outros! Dar porrada em babacas! Fazer amizade com outros babacas! Fugir dos seus erros! Encarar os seus erros! Radiação!"
+  },
+  {
+   "i": 119,
+   "n": 218,
+   "som": "",
+   "en": "Having kids and doing the same thing over again, sometimes better, sometimes worse!",
+   "pt": "Ter filhos e repetir tudo de novo, às vezes melhor, às vezes pior!"
+  },
+  {
+   "i": 120,
+   "n": 219,
+   "som": "",
+   "en": "That is life, man! It's like being drunk; look at it one way, and it's a piss poor embarrassment! Look at it a different way and it feels great! But it's all the same thing! It's all life!",
+   "pt": "Isso é a vida, cara! É como estar bêbado; olhando de um jeito, é uma vergonha de dar dó! Olhando de outro, é ótimo! Mas é tudo a mesma coisa! É tudo vida!"
+  },
+  {
+   "i": 121,
+   "n": 220,
+   "som": "",
+   "en": "Ah ha! Ha! Ha! Ha! Ha! You're right! We're all stupid! Don't you get it? Ha! Ha! Ha!",
+   "pt": "Ah, ha! Ha! Ha! Ha! Ha! Você tem razão! Somos todos burros! Não entende? Ha! Ha! Ha!"
+  },
+  {
+   "i": 122,
+   "n": 221,
+   "som": "",
+   "en": "I'm a little bitter right now. Like Orange Pekoe left out in the rain. Ha! I like that saying! I think I'll keep repeating it! I'm a little bitter right now. Like Orange Pekoe left out in the rain . . .",
+   "pt": "Estou meio amargo agora. Como Orange Pekoe esquecido na chuva. Ha! Gostei dessa frase! Acho que vou repeti-la! Estou meio amargo agora. Como Orange Pekoe esquecido na chuva..."
+  },
+  {
+   "i": 123,
+   "n": 222,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  }
+ ]
+}

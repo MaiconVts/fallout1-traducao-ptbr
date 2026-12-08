@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/VCOMPOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This computer purifies the water for the Vault.",
+   "pt": "Este computador purifica a água do Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The water computer is useless without the water\r\n purification control chip which is\r\n unrepairable. You will need a replacement.",
+   "pt": "O computador da água é inútil sem o chip de controle de purificação de água, que não tem conserto. Você vai precisar de um substituto."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You fiddle with the computer, but don't really\r\n find out anything else about it.",
+   "pt": "Você mexe no computador, mas não descobre mais nada sobre ele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "There are lots of blinking lights on this thing.",
+   "pt": "Há muitas luzes piscando nesta coisa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "With the replacement chip, the computer seems to be functioning well.",
+   "pt": "Com o chip substituto, o computador parece funcionar bem."
+  }
+ ]
+}

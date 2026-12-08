@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GAR2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Garret. He is watching you closely.",
+   "pt": "Você vê Garret. Ele está de olho em você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Fix the water pump now, or die.",
+   "pt": "Conserte a bomba de água agora, ou morra."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good job!",
+   "pt": "Bom trabalho!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Get back here and fix this water pump!",
+   "pt": "Volte aqui e conserte esta bomba de água!"
+  }
+ ]
+}

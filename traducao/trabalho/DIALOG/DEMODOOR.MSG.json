@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/DEMODOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You successfully unlock the refrigerator.",
+   "pt": "Você destranca a geladeira com sucesso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You are having trouble with this lock.",
+   "pt": "Você está tendo dificuldade com esta fechadura."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a refrigerator. It is closed and locked.",
+   "pt": "Você vê uma geladeira. Está fechada e trancada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a refrigerator. It is open.",
+   "pt": "Você vê uma geladeira. Está aberta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a refrigerator. It is closed.",
+   "pt": "Você vê uma geladeira. Está fechada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  }
+ ]
+}

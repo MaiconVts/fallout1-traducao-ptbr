@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/COW.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Moo.",
+   "pt": "Muu."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Moo!",
+   "pt": "Muu!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Moo, I say.",
+   "pt": "Muu, estou dizendo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It's a wild Brahmin.",
+   "pt": "É um Brahmin selvagem."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "There is nothing natural about these cows. The second head can only be the result of some strange mutation.",
+   "pt": "Não há nada de natural nestas vacas. A segunda cabeça só pode ser resultado de alguma mutação estranha."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Looks pretty normal to you.",
+   "pt": "Para você, parece bem normal."
+  }
+ ]
+}

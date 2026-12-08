@@ -1,0 +1,376 @@
+{
+ "arquivo": "DIALOG/GUSTOFER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Sorry, no boxing today.",
+   "pt": "Desculpe, hoje não tem luta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hnn.",
+   "pt": "Hnn."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Uk, okay.",
+   "pt": "Uk, tá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "When's the next match?",
+   "pt": "Quando é a próxima luta?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You might try signing up with Gizmo. I hear he's always looking for\r\n new meat to toss in the ring.",
+   "pt": "Você poderia tentar se inscrever com o Gizmo. Ouvi dizer que ele está sempre atrás de carne nova para jogar no ringue."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Try again tomorrow. Saul will be boxing then.",
+   "pt": "Volte amanhã. O Saul vai lutar então."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You just missed it. Try again in a couple of days. Saul boxes every three\r\n days.",
+   "pt": "Você perdeu por pouco. Volte daqui a uns dois dias. O Saul luta de três em três dias."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who's Saul?",
+   "pt": "Quem é o Saul?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Saul is the local champion. Saul is the current favorite of Gizmo.",
+   "pt": "O Saul é o campeão local. O Saul é o favorito atual do Gizmo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hey, there. No boxing today.",
+   "pt": "Olá. Hoje não tem luta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": " Try again tomorrow.",
+   "pt": " Volte amanhã."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": " Try again the day after tomorrow.",
+   "pt": " Volte depois de amanhã."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "So! Want to lay a bet on the fight?",
+   "pt": "Então! Quer apostar na luta?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I've got better things to do with my money. Goodbye.",
+   "pt": "Tenho coisa melhor para fazer com o meu dinheiro. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What are the odds?",
+   "pt": "Quais são as chances?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No, thanks. Mind if I ask a few questions, though?",
+   "pt": "Não, valeu. Posso fazer algumas perguntas, mesmo assim?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry, but today's match is already over.",
+   "pt": "Desculpe, mas a luta de hoje já acabou."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Oh. Well, never mind, then.",
+   "pt": "Ah. Bem, então esqueça."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Who do you want to bet on, Saul or the challenger? Odds favor Saul winning.\r\n Cost is 25 caps to bet; you get 50 if you win betting on Saul, 100 if you win\r\n betting on the challenger!",
+   "pt": "Em quem você quer apostar, no Saul ou no desafiante? As chances favorecem a vitória do Saul. A aposta custa 25 Tampas; você recebe 50 se ganhar apostando no Saul, 100 se ganhar apostando no desafiante!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll bet on Saul.",
+   "pt": "Vou apostar no Saul."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'll bet on the challenger.",
+   "pt": "Vou apostar no desafiante."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "All right, I guess.",
+   "pt": "Tudo bem, acho que sim."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Who's the boxer?",
+   "pt": "Quem é o lutador?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Who runs these matches?",
+   "pt": "Quem organiza essas lutas?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Uh, never mind.",
+   "pt": "Hã, deixa pra lá."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry, I don't have the time. Maybe later.",
+   "pt": "Desculpe, não tenho tempo. Talvez mais tarde."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Saul, the fastest fist in Junktown! He's a marvel of manly musculature!\r\n A pulsating power puncher!",
+   "pt": "Saul, o punho mais veloz de Junktown! Uma maravilha de musculatura máscula! Um socador de potência pulsante!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "He's a nice guy, too.",
+   "pt": "Ele também é um cara legal."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Um, yeah. So, who runs these matches?",
+   "pt": "Hã, sei. Então, quem organiza essas lutas?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks. See you around.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Gizmo, the casino owner, employs Saul. He occasionally likes to watch a\r\n match or two, but mostly it's good money - people will bet a lot on a fight.\r\n And nobody has to get killed, unlike those death matches they supposedly have\r\n in the Hub.",
+   "pt": "O Gizmo, o dono do cassino, emprega o Saul. Às vezes gosta de assistir a uma ou duas lutas, mas na maior parte é dinheiro bom: o povo aposta muito numa luta. E ninguém precisa morrer, ao contrário daquelas lutas até a morte que supostamente têm no Hub."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Death matches?",
+   "pt": "Lutas até a morte?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, it's just a rumor. But they say there's an underground fighting ring\r\n there where you can pay to watch people fight to the death. Not my kind of\r\n fight.",
+   "pt": "Bem, é só um boato. Mas dizem que lá tem um ringue clandestino onde se paga para ver gente lutar até a morte. Não é o meu tipo de luta."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hmm. Thanks.",
+   "pt": "Hmm. Valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Hey, what are you doing?",
+   "pt": "Ei, o que você está fazendo?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Uh, nothing.",
+   "pt": "Hã, nada."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You wanna start something, loser?",
+   "pt": "Quer começar alguma coisa, zero à esquerda?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Please quit it.",
+   "pt": "Por favor, pare com isso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Uh, no. Never mind. Forget I said anything.",
+   "pt": "Hã, não. Deixa pra lá. Esqueça o que eu disse."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well, well, looks like you're a winner! Here's your caps.",
+   "pt": "Bem, bem, parece que você venceu! Aqui estão as suas Tampas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Come back when you have enough caps to bet!",
+   "pt": "Volte quando tiver Tampas suficientes para apostar!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Would you like to wait here until the fight starts at 2:00?",
+   "pt": "Quer esperar aqui até a luta começar às 2:00?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Sure, what the heck.",
+   "pt": "Claro, por que não."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Nah, I got stuff to do. I'll be back later.",
+   "pt": "Não, tenho coisas a fazer. Volto mais tarde."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Okay, but if you miss, the fight, you forfeit your bet!",
+   "pt": "Tudo bem, mas se você perder a luta, perde a aposta!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Let the fight begin!",
+   "pt": "Que comece a luta!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Please don't disturb me while the match is in progress.",
+   "pt": "Por favor, não me perturbe enquanto a luta está em andamento."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Well, you can't win them all, my friend. Better luck next time.",
+   "pt": "Bem, ninguém ganha todas. Mais sorte da próxima vez."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Well, you can't win them all, my friend. Better luck next time.",
+   "pt": "Bem, ninguém ganha todas. Mais sorte da próxima vez."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sorry, one bet per fight.",
+   "pt": "Desculpe, uma aposta por luta."
+  }
+ ]
+}

@@ -1,0 +1,768 @@
+{
+ "arquivo": "DIALOG/LANCE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a weary traveler.",
+   "pt": "Você vê um viajante exausto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lance, one of the guards from Shady Sands' long-range patrols.",
+   "pt": "Você vê Lance, um dos guardas das patrulhas de longo alcance de Shady Sands."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Just stay where you are. We've heard about you in Shady Sands and\r\n we want no part of you.",
+   "pt": "Fique onde está. Ouvimos falar de você em Shady Sands e não queremos nada com você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The only part of you that I want is what you're carrying. Strip down.",
+   "pt": "A única parte de você que me interessa é o que você carrega. Tire tudo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm a man of peace, friend.",
+   "pt": "Sou uma pessoa de paz, pode acreditar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hey, didn't I save Tandi and kill off all your radscorpions?",
+   "pt": "Ei, não fui eu que salvei a Tandi e matei todos os seus Escorpiões Radioativos?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I have no quarrel with Shady Sands. I kinda like the place.",
+   "pt": "Não tenho rixa nenhuma com Shady Sands. Até gosto do lugar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Herung?",
+   "pt": "Herung?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I heard about you, and I ain't letting you kill me.",
+   "pt": "Ouvi falar de você e não vou deixar você me matar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I don't have anything to say to you.",
+   "pt": "Não tenho nada para dizer a você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yeah? What d'ya want this time?",
+   "pt": "É? O que você quer desta vez?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Would you know where I could find a water chip?",
+   "pt": "Sabe onde posso achar um chip de água?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Any sign of Tandi?",
+   "pt": "Algum sinal da Tandi?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Any problems with raiders lately?",
+   "pt": "Algum problema com invasores ultimamente?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How are things in Shady Sands?",
+   "pt": "Como vão as coisas em Shady Sands?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hnng!",
+   "pt": "Hnng!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hello, stranger. What brings you out in the wastes? Where are you from?",
+   "pt": "Olá, viajante. O que traz você aos Ermos? De onde você vem?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I could ask the same thing about you.",
+   "pt": "Eu poderia perguntar o mesmo a você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry friend, but I get the impression that's a rather dangerous\r\n question to answer.",
+   "pt": "Sinto muito, mas tenho a impressão de que essa é uma pergunta bem perigosa de responder."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Know any place good to get supplies?",
+   "pt": "Conhece algum lugar bom para arrumar suprimentos?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm from a Vault. Lucky Vault 13!",
+   "pt": "Venho de um Refúgio. O sortudo Refúgio 13!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Waaah?",
+   "pt": "Uáááh?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hello, stranger. I'd recommend that you keep on moving, if you\r\n know what's good for you.",
+   "pt": "Olá, viajante. Eu recomendo que siga em frente, se sabe o que é bom para você."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": ". I thought you were our friend when you rescued Tandi, but now I hear\r\n some real nasty rumors about you. Are they true?",
+   "pt": ". Achei que você estivesse do nosso lado quando resgatou a Tandi, mas agora ouço uns boatos bem feios sobre você. São verdade?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "People say all sorts of things. Who cares?",
+   "pt": "As pessoas dizem de tudo. Quem se importa?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I ain't your friend. And if you make a wrong move, I'll spill your\r\n innards. You got that?",
+   "pt": "Não sou seu amigo. E se você fizer um movimento errado, eu estripo você. Entendeu?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What kind of rumors?",
+   "pt": "Que tipo de boatos?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yeah. They're all true. Now strip down so I can take what you've got.",
+   "pt": "É. São todos verdade. Agora tire tudo para eu levar o que você tem."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Maybe I've done a few things I regret, but you should know better than\r\n believing that crap.",
+   "pt": "Talvez eu tenha feito umas coisas das quais me arrependo, mas você devia ter mais juízo do que acreditar nessas besteiras."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": ". Am I glad it's you and not some raider! How's it going! I'm Lance, one\r\n of the guards over in Shady Sands. Sorry we gave you such a hard time when\r\n you first came to town!",
+   "pt": ". Ainda bem que é você e não algum invasor! Como vai! Eu sou o Lance, um dos guardas de Shady Sands. Desculpe por termos tratado você tão mal quando chegou à cidade!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Hi Lance, what's up?",
+   "pt": "Oi, Lance, e aí?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hi Lance. I used to be a nice person, but then life screwed me. Now strip\r\n down and hand over your stuff.",
+   "pt": "Oi, Lance. Eu já fui uma boa pessoa, mas aí a vida me ferrou. Agora tire tudo e entregue as suas coisas."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Don't sweat it, Lance. What are you doing out here alone?",
+   "pt": "Relaxe, Lance. O que você está fazendo aqui sozinho?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Fine. But I'll remember this.",
+   "pt": "Tudo bem. Mas vou me lembrar disso."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Up yours.",
+   "pt": "Vá se ferrar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Spare me the idle threats, boy. I kill children like you in my sleep.\r\n Hand over your belongings, and I may let you live.",
+   "pt": "Poupe-me das ameaças vazias. Eu mato pirralhos como você dormindo. Entregue os seus pertences e talvez eu deixe você viver."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "If you really think I'm a threat, go ahead and kill me.",
+   "pt": "Se você realmente acha que sou uma ameaça, vá em frente e me mate."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Let's make a wrong move. I always wanted to see what my innards look like.",
+   "pt": "Vamos fazer um movimento errado. Sempre quis ver como são as minhas entranhas."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That was then, this is now. What have you done for us lately? I\r\n think you better leave before I get ornery.",
+   "pt": "Isso foi antes, agora é agora. O que você fez por nós ultimamente? É melhor ir embora antes que eu perca a paciência."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "We like it too. Especially when you're not in it. Now get!",
+   "pt": "A gente também gosta. Principalmente quando você não está nela. Agora some!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Man, you musta spent too much time in the Glow!",
+   "pt": "Cara, você deve ter passado tempo demais no Glow!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I don't know what a water chip is. Sorry.",
+   "pt": "Não sei o que é um chip de água. Desculpe."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "It's an electronic device used in water purification systems.",
+   "pt": "É um dispositivo eletrônico usado em sistemas de purificação de água."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "How's the radscorpion problem?",
+   "pt": "Como está o problema dos Escorpiões Radioativos?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "The raiders got her. I'm part of one of the search parties. I think she's\r\n at the raider camp south of Shady Sands, but the Khans have the place sealed up\r\n like a fortress.",
+   "pt": "Os invasores a levaram. Faço parte de um dos grupos de busca. Acho que ela está no acampamento dos invasores ao sul de Shady Sands, mas os Khans fecharam o lugar como uma fortaleza."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Can you take me to Shady Sands?",
+   "pt": "Pode me levar a Shady Sands?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Can you take me to the Khans?",
+   "pt": "Pode me levar até os Khans?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "We'll have to find a way to get her back.",
+   "pt": "Vamos ter que achar um jeito de trazê-la de volta."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Thanks for the information. Good luck with the search.",
+   "pt": "Valeu pela informação. Boa sorte na busca."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Uh, yeah, but we're handling it a little better since the Khans got their\r\n bloody nose. I understand we have you to thank for that. We're grateful.",
+   "pt": "Ãh, é, mas estamos lidando melhor com isso desde que os Khans levaram uma surra. Pelo que sei, temos você para agradecer por isso. Somos gratos."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I wouldn't mind seeing a little gratitude.",
+   "pt": "Eu não me incomodaria de ver um pouco de gratidão."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks. Anything else I can do?",
+   "pt": "Valeu. Posso fazer mais alguma coisa?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Let me know if they bother you again.",
+   "pt": "Me avise se eles incomodarem de novo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "We're doing okay.",
+   "pt": "Estamos indo bem."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Are you sure about that?",
+   "pt": "Tem certeza disso?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That's great.",
+   "pt": "Que ótimo."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I haven't a clue. Idiot.",
+   "pt": "Não faço a menor ideia. Idiota."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay, I'll trust you. I'm from Shady Sands. We're a community not far from\r\n here.",
+   "pt": "Certo, vou confiar em você. Eu sou de Shady Sands. É uma comunidade que não fica longe daqui."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Could you take me there?",
+   "pt": "Pode me levar até lá?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "What's the town like?",
+   "pt": "Como é a cidade?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Any water chips there?",
+   "pt": "Tem chips de água lá?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sounds like a nice place.",
+   "pt": "Parece um lugar agradável."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, you keep your secrets, I'll keep mine. Good bye.",
+   "pt": "Bom, você guarda os seus segredos, eu guardo os meus. Tchau."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Maybe it is. A pity, though.",
+   "pt": "Talvez seja. Uma pena, porém."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I've been to Junktown. I think it's southwest of here, but I've been\r\n traveling for so many days it's hard to tell.",
+   "pt": "Já estive em Junktown. Acho que fica a sudoeste daqui, mas já faz tantos dias que estou viajando que é difícil dizer."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yeah, right. All the Vaults were destroyed, as far as I know. Tell me\r\n another one.",
+   "pt": "Sei, claro. Todos os Refúgios foram destruídos, até onde sei. Conte outra."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "That's not what I was asking . . . oh, never mind!",
+   "pt": "Não era isso que eu estava perguntando... ah, esqueça!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "That's not an answer. They call you assassin, thief, grave-robber. They\r\n say you'll kill anyone who gets in your path. Is it true?",
+   "pt": "Isso não é resposta. Dizem que você mata, rouba, saqueia túmulos e elimina quem aparecer no seu caminho. É verdade?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well, I haven't killed you yet, so obviously someone's lying.",
+   "pt": "Bom, ainda não matei você, então é óbvio que alguém está mentindo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Pretty much. I've had my share of good times.",
+   "pt": "Mais ou menos. Já tive a minha cota de bons tempos."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I've made my share of enemies. I've left enough of them alive to slander\r\n me.",
+   "pt": "Fiz a minha cota de inimigos. Deixei vivos o bastante deles para me caluniarem."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I've killed quite a few people, yeah. I always had a reason.",
+   "pt": "Matei um bocado de gente, sim. Sempre tive um motivo."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "They call you assassin, thief, grave-robber. They say you'll kill anyone\r\n who gets in your path. Is it true?",
+   "pt": "Dizem que você mata, rouba, saqueia túmulos e elimina quem aparecer no seu caminho. É verdade?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Okay, I'll do it. But if you keep acting like a raider, you'll die like\r\n a raider.",
+   "pt": "Certo, eu faço isso. Mas se você continuar agindo como invasor, vai morrer como invasor."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'll give you the benefit of the doubt, for now. But a man's only as good\r\n as his reputation, and yours could use some work. I hope you'll do something\r\n about it before we meet again.",
+   "pt": "Vou dar a você o benefício da dúvida, por enquanto. Mas uma pessoa só vale o quanto vale a sua reputação, e a sua precisa de uns reparos. Espero que você faça algo a respeito antes de nos encontrarmos de novo."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Just heading back to town. You wanna come along? I could use the company.",
+   "pt": "Só voltando para a cidade. Quer vir junto? Eu aceitaria a companhia."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Not today.",
+   "pt": "Hoje não."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "A little bit of scavenging. We've found a few abandoned raider bases that\r\n haven't been picked clean; I suspect they've been attacking each other. We can\r\n always use more ammo and chems.",
+   "pt": "Um pouco de busca por sucata. Achamos algumas bases abandonadas de invasores que ainda não foram saqueadas por completo; suspeito que andaram atacando uns aos outros. Sempre dá para usar mais munição e Narcos."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I'm going to regret this.",
+   "pt": "Vou me arrepender disso."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Get out of my sight before I come to my senses.",
+   "pt": "Saia da minha frente antes que eu recobre o juízo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "We're still seeing a few; they must be migrating from the high desert or\r\n the Glow. But it's a lot better now than it was last year, thanks to you.",
+   "pt": "Ainda vemos alguns; devem estar migrando do deserto elevado ou do Glow. Mas está bem melhor agora do que no ano passado, graças a você."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Sounds good. Bye.",
+   "pt": "Parece bom. Tchau."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Sure. Let's go.",
+   "pt": "Claro. Vamos lá."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Man, I must be out of my mind. But I'll take you. Let's go.",
+   "pt": "Cara, eu devo estar louco. Mas vou levar você. Vamos lá."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Have a good suicide, friend. And for what it's worth, good luck.",
+   "pt": "Bom suicídio. E, para o que valer, boa sorte."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I'm heading out. You take care of yourself.",
+   "pt": "Estou indo. Cuide-se."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Well, I don't have much, but what's mine is yours.",
+   "pt": "Bom, não tenho muito, mas o que é meu é seu."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Not that I can think of. I'm heading out. You take care of yourself.",
+   "pt": "Não que eu me lembre. Estou indo. Cuide-se."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "We will. I'm heading out. You take care of yourself.",
+   "pt": "Vamos, sim. Estou indo. Cuide-se."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Well, okay. Let's go.",
+   "pt": "Bom, tudo bem. Vamos lá."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I won't lead a possible enemy home. If you do make your way to Shady Sands,\r\n keep your nose clean.",
+   "pt": "Não vou levar um possível inimigo para casa. Se você chegar mesmo a Shady Sands, mantenha o nariz limpo."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Small. We make our living herding Brahmin. It's pretty rough country\r\n around here, and pasture land is rather precious.",
+   "pt": "Pequena. Vivemos de criar Brahmin. É uma região bem dura por aqui, e pasto é coisa bem preciosa."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "In a Brahmin herding backwater? You've gotta be crazy! There's probably\r\n not a working piece of electronics within two hundred miles.",
+   "pt": "Num fim de mundo de criadores de Brahmin? Isso só pode ser loucura! Provavelmente não há um equipamento eletrônico funcionando num raio de trezentos quilômetros."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "You got a point. I think we should play things cautious and go our\r\n separate ways. If I were you, I'd do something about those stories. Unless you\r\n like people hating and mistrusting you.",
+   "pt": "Você tem razão. Acho que devemos ir com cautela e seguir cada um o seu caminho. Se eu fosse você, faria algo a respeito dessas histórias. A menos que você goste de ser odiado e desconfiado pelos outros."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I should kill you right now. You cross my path again, and I will. Now get.",
+   "pt": "Eu devia matar você agora mesmo. Se cruzar o meu caminho de novo, eu mato. Agora some."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Let me guess, someone told you about my snoring. Oh well. You take care\r\n of yourself.",
+   "pt": "Deixe-me adivinhar: alguém falou do meu ronco. Enfim. Cuide-se."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "It is. Well, I'm heading out. You take care of yourself.",
+   "pt": "É. Bom, estou indo. Cuide-se."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Just you stay where you are. I don't know if you're in league with those\r\n mutants, but if you are, I'll kill you.",
+   "pt": "Fique onde está. Não sei se você está mancomunado com aqueles mutantes, mas, se estiver, eu mato você."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "What mutants?",
+   "pt": "Que mutantes?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "What happened to you?",
+   "pt": "O que aconteceu com você?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Okay, that's cool.",
+   "pt": "Certo, tranquilo."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Ru-huh?",
+   "pt": "Ru-hum?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "The mutants overran Shady Sands. Must of use are dead. I guess it's only\r\n a matter of time before they get the rest of us.",
+   "pt": "Os mutantes tomaram Shady Sands. A maioria de nós está morta. Acho que é só questão de tempo até pegarem o resto."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I don't care what you say, what you ask. We're all dead! All of us! And\r\n I thought the raiders and the rad scorpions were bad . . . they were nothing!\r\n Ha! Ha ha ha!",
+   "pt": "Não me importa o que você diz, nem o que pergunta. Estamos todos mortos! Todos nós! E eu achava que os invasores e os Escorpiões Radioativos eram ruins... não eram nada! Ha! Ha ha ha!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Shut up! I don't feel like talking! Talking accomplishes nothing!\r\n Talking just bores the hell out of me . . .",
+   "pt": "Cale a boca! Não estou a fim de conversar! Conversa não resolve nada! Conversa só me entedia até a morte..."
+  }
+ ]
+}

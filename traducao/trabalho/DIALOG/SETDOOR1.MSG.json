@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/SETDOOR1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You pick the lock.",
+   "pt": "Você arromba a fechadura."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You cannot open this lock.",
+   "pt": "Você não consegue abrir esta fechadura."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You broke your lockpicks.",
+   "pt": "Você quebrou suas gazuas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You don't know how to pick the lock.",
+   "pt": "Você não sabe arrombar fechaduras."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is open.",
+   "pt": "A porta está aberta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The door is closed and unlocked.",
+   "pt": "A porta está fechada e destrancada."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "creeeeeek",
+   "pt": "rangeeeeeee"
+  }
+ ]
+}

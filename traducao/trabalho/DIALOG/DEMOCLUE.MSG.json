@@ -1,0 +1,103 @@
+{
+ "arquivo": "DIALOG/DEMOCLUE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Remove the Gangs from Scrapheap.",
+   "pt": "Livre Scrapheap das gangues."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "If you do not kill off all the gangs they will seek vengeance.",
+   "pt": "Se você não eliminar todas as gangues, elas vão buscar vingança."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The Crypts and Fools fight over who controls the power generator.",
+   "pt": "Os Criptas e os Tolos brigam pelo controle do gerador de energia."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Scout for the Fools",
+   "pt": "Espionar para os Tolos"
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "You need to go scout out the Crypts for the Fools.",
+   "pt": "Você precisa ir espionar os Criptas para os Tolos."
+  },
+  {
+   "i": 5,
+   "n": 300,
+   "som": "",
+   "en": "Scout for the Crypts",
+   "pt": "Espionar para os Criptas"
+  },
+  {
+   "i": 6,
+   "n": 301,
+   "som": "",
+   "en": "You need to go scout out the Fools for the Crypts.",
+   "pt": "Você precisa ir espionar os Tolos para os Criptas."
+  },
+  {
+   "i": 7,
+   "n": 400,
+   "som": "",
+   "en": "The Power Generator",
+   "pt": "O gerador de energia"
+  },
+  {
+   "i": 8,
+   "n": 401,
+   "som": "",
+   "en": "Without the generator, the peasants will lead a poorer life.",
+   "pt": "Sem o gerador, os camponeses terão uma vida mais pobre."
+  },
+  {
+   "i": 9,
+   "n": 402,
+   "som": "",
+   "en": "The generator is the most important thing in Scrapheap. Whoever controls it controls Scrapheap.",
+   "pt": "O gerador é a coisa mais importante de Scrapheap. Quem o controla controla Scrapheap."
+  },
+  {
+   "i": 10,
+   "n": 403,
+   "som": "",
+   "en": "There are exposed wires which lead away from the generator.",
+   "pt": "Há fios expostos saindo do gerador."
+  },
+  {
+   "i": 11,
+   "n": 500,
+   "som": "",
+   "en": "Phil's dog problem.",
+   "pt": "O problema do Phil com o cachorro."
+  },
+  {
+   "i": 12,
+   "n": 501,
+   "som": "",
+   "en": "Phil has some problem with a dog.",
+   "pt": "O Phil tem algum problema com um cachorro."
+  },
+  {
+   "i": 13,
+   "n": 502,
+   "som": "",
+   "en": "The dog looks hungry enough to eat Phil.",
+   "pt": "O cachorro parece faminto o bastante para comer o Phil."
+  }
+ ]
+}

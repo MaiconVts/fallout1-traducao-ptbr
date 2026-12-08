@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/SETDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a solid wall.",
+   "pt": "Você vê uma parede sólida."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Something seems odd about this bit of wall.",
+   "pt": "Algo parece estranho neste pedaço de parede."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a sliding door.",
+   "pt": "Você vê uma porta de correr."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You set off the trap on the door.",
+   "pt": "Você aciona a armadilha da porta."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": " detects a trap on this door.",
+   "pt": " detecta uma armadilha nesta porta."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You detect a trap on this door.",
+   "pt": "Você detecta uma armadilha nesta porta."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That does nothing.",
+   "pt": "Isso não faz nada."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The door is already unlocked.",
+   "pt": "A porta já está destrancada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You break your picks on this difficult lock.",
+   "pt": "Você quebra as suas gazuas nesta fechadura difícil."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You fail to pick this lock.",
+   "pt": "Você não consegue arrombar esta fechadura."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You pick the lock on the door.",
+   "pt": "Você arromba a fechadura da porta."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This lock is too difficult for you to pick at this time.",
+   "pt": "Esta fechadura é difícil demais para você arrombar agora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You notice a highly explosive trap on this locked door.",
+   "pt": "Você nota uma armadilha altamente explosiva nesta porta trancada."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You notice a highly explosive trap on this door.",
+   "pt": "Você nota uma armadilha altamente explosiva nesta porta."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You notice a trap on this locked door.",
+   "pt": "Você nota uma armadilha nesta porta trancada."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You notice a trap on this door.",
+   "pt": "Você nota uma armadilha nesta porta."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You see nothing special about this locked door.",
+   "pt": "Você não vê nada de especial nesta porta trancada."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You see nothing special about this door.",
+   "pt": "Você não vê nada de especial nesta porta."
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/JCHIDMEM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "We offer healing of the body to heal the spirit. Can I help you?",
+   "pt": "Oferecemos a cura do corpo para curar o espírito. Posso ajudar?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Yes. Help me.",
+   "pt": "Sim. Me ajude."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Who are you people?",
+   "pt": "Quem são vocês?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What happened to the people who were here before you?",
+   "pt": "O que aconteceu com as pessoas que estavam aqui antes de vocês?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uhn",
+   "pt": "Uhn"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That is fine, my child. We will examine you now.",
+   "pt": "Tudo bem, minha criança. Vamos examinar você agora."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Blessed are the meek of mind. There is nothing wrong with you\r\n my child. Run along and play.",
+   "pt": "Bem-aventurados os humildes de espírito. Não há nada de errado com você, minha criança. Vá brincar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You have been healed. Be more careful in the future.",
+   "pt": "A cura foi feita. Tome mais cuidado de agora em diante."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You are wounded.",
+   "pt": "Há ferimentos em você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I see you are poisoned.",
+   "pt": "Vejo que há veneno no seu corpo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hmm, some radiation poisoning. Unfortunately, we cannot cure that.",
+   "pt": "Hmm, um pouco de envenenamento por radiação. Infelizmente, não podemos curar isso."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "We require a donation of $",
+   "pt": "Exigimos uma doação de $"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": " before we can heal you.\r\n Is this acceptable?",
+   "pt": " antes de podermos curar você. Isso é aceitável?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "But I don't have that kind of money!",
+   "pt": "Mas eu não tenho esse dinheiro!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Will you take, $",
+   "pt": "Você aceita $"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "The Children do not haggle. Now, will you accept our price?",
+   "pt": "A Prole não pechincha. Agora, você aceita o nosso preço?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes. Of course I will",
+   "pt": "Sim. Claro que aceito"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You can bite me!",
+   "pt": "Pode me morder!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thank you, my son. Let us pray for your healing",
+   "pt": "Agradecemos, meu filho. Vamos rezar pela sua cura"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Thank you, my daughter. Let us pray for your healing.",
+   "pt": "Agradecemos, minha filha. Vamos rezar pela sua cura."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "There you go. Peace and blessings of the Children with you.",
+   "pt": "Pronto. A paz e as bênçãos da Prole estejam com você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You do not have enough money. If you donate all you can, we\r\n will heal you. Is this acceptable?",
+   "pt": "Você não tem dinheiro suficiente. Se doar tudo o que puder, nós curaremos você. Isso é aceitável?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "If you donate all you can, we will heal you. Is this acceptable?",
+   "pt": "Se doar tudo o que puder, nós curaremos você. Isso é aceitável?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You have more than enough to make the donation. You need schooling\r\n in math, my child.",
+   "pt": "Você tem mais do que o suficiente para fazer a doação. Está precisando de aulas de matemática, minha criança."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "We are the Children of the Cathedral. We live and work amongst those\r\n unfortunates living in the wasteland. If you ever get to the Boneyard,\r\n stop by the cathedral.",
+   "pt": "Somos a Prole da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam os Ermos. Se algum dia chegar ao Boneyard, passe pela Catedral."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que vocês fazem?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "We are the healers and teachers of peace. We heal the body to heal\r\n the spirit. All we ask is a small donation to pay for our healing supplies.",
+   "pt": "Somos os curandeiros e os mestres da paz. Curamos o corpo para curar o espírito. Pedimos apenas uma pequena doação para pagar os suprimentos de cura."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Sounds like a good idea to me.",
+   "pt": "Parece uma boa ideia pra mim."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Sounds like a load of crap to me.",
+   "pt": "Parece um monte de besteira pra mim."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "We did not ask you. I can tell you are tired of listening to\r\n our beliefs. If you need anything else, we will be here.",
+   "pt": "Não perguntamos a você. Percebemos que se cansou de ouvir as nossas crenças. Se precisar de mais alguma coisa, estaremos aqui."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "It is the most holy of ideas. We are working towards ultimate\r\n peace in the wasteland. All creatures shall live as one.",
+   "pt": "É a mais sagrada das ideias. Trabalhamos pela paz suprema nos Ermos. Todas as criaturas viverão como uma só."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Thank you. Good day.",
+   "pt": "Agradeço. Bom dia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "They donated this house to us, in order that we might spread\r\n the word and perform our duty as healers.",
+   "pt": "Eles nos doaram esta casa, para que pudéssemos espalhar a palavra e cumprir o nosso dever como curandeiros."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Isn't Doc Morbid upset about this?",
+   "pt": "O Doc Morbid não ficou chateado com isso?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "That was awfully kind of them. Thanks.",
+   "pt": "Foi muita gentileza deles. Valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Whatever that heathen soul feels is no concern of the Children.\r\n We are here to do our duty, and it shall be done.",
+   "pt": "O que quer que essa alma pagã sinta não é problema da Prole. Estamos aqui para cumprir o nosso dever, e ele será cumprido."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Uh, gee, thanks. Bye.",
+   "pt": "Hã, nossa, valeu. Tchau."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Why are you doing this? We will do you no harm!",
+   "pt": "Por que você está fazendo isso? Não faremos mal a você!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You do not have any condition that needs assistance.",
+   "pt": "Você não tem nenhum problema que precise de cura."
+  }
+ ]
+}

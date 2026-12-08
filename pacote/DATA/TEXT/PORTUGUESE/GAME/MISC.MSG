@@ -1,0 +1,66 @@
+#
+# Miscellaneous game engine messages.
+#
+# Defined in game.h
+#
+{0}{}{Tem certeza de que quer sair?}
+{1}{}{Versão demo}
+{2}{}{O personagem padrão será usado.}
+{3}{}{Captura de tela salva.}
+{4}{}{Quick load: jogo carregado com sucesso.}
+{5}{}{Quick save: jogo salvo com sucesso.}
+{6}{}{Limite de tempo da demo excedido.}
+{7}{}{O Pip-Boy não está disponível em combate!}
+{8}{}{Erro ao salvar a captura de tela.}
+{9}{}{INTRO}
+{10}{}{NOVO JOGO}
+{11}{}{CARREGAR JOGO}
+{12}{}{CRÉDITOS}
+{13}{}{SAIR}
+{14}{}{Copyright(c) 1997 Interplay Productions.  Todos os direitos reservados.}
+{15}{}{Pontos de Ação}
+{16}{}{Pontos de Vida}
+{17}{}{A opção de sensor de movimento não está instalada.}
+{18}{}{O sensor de movimento não tem mais cargas.}
+#
+# Game config text. Defined in gconfig.c
+#
+{100}{}{Erro ao salvar o arquivo de configuração do jogo!}
+{101}{}{Configurações do jogo não salvas.}
+#
+# Some radiation messages used in critter.c
+#
+{1000}{}{Você sente muita náusea.}
+{1001}{}{Você sente muita náusea e, depois de um leve vômito, uma certa fadiga.}
+{1002}{}{Você está com muita fadiga, o vômito não para e a sua recuperação está comprometida.}
+{1003}{}{Você está tendo uma hemorragia violenta. Você está muito doente e o seu cabelo está caindo.}
+{1004}{}{Você está tendo uma hemorragia violenta e contínua. O vômito está tingido de vermelho pelo seu sangue. A sua pele está se soltando dos ossos.}
+{1005}{}{Há sangramento nos seus intestinos e você tem diarreia severa. Você sente o corpo inchado e uma agonia intensa.}
+{1006}{}{Você morreu de envenenamento por radiação.}
+{1007}{}{Você recebeu uma grande dose de radiação.}
+{1008}{}{O contador Geiger está estalando.}
+{1009}{}{O contador Geiger está estalando loucamente.}
+#
+# Message used in actions.c
+#
+{2000}{}{Você não consegue chegar lá.}
+{2001}{}{A fechadura está emperrada.}
+#
+# poison messages from critter.c
+#
+{3000}{}{Você sofreu envenenamento!}
+{3001}{}{Você sofre dano do veneno.}
+#
+# from queue.c
+#
+{4000}{}{Por causa do seu manuseio inepto, o explosivo detona prematuramente.}
+#
+# from combatai.c
+#
+{5000}{}{usa}
+{5001}{}{está sem munição para}
+{5002}{}{recarrega}
+#
+# from gdialog.c - new tell me about stuff
+#
+{6000}{}{Perguntar sobre o quê?}

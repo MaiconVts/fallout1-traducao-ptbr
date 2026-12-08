@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/GHDORGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul guard.",
+   "pt": "Você vê um guarda necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Go away! You're not wanted here.",
+   "pt": "Vá embora! Ninguém quer você aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "OK. Nice meeting you, too.",
+   "pt": "Tá. Foi um prazer conhecer você também."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm on duty. If you want to see Set, you gotta do it inside.",
+   "pt": "Estou de serviço. Se quer ver o Set, tem que ser lá dentro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door is locked. You'll have to come back later when it's dark.",
+   "pt": "A porta está trancada. Você vai ter que voltar mais tarde, quando escurecer."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I told you to leave. Your kind is not wanted here.",
+   "pt": "Eu mandei você ir embora. Ninguém da sua espécie é desejado aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Myuh!",
+   "pt": "Myuh!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "The doors don't open until dark.",
+   "pt": "As portas só abrem depois de escurecer."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I need to get in there. Is there any way you can help me?",
+   "pt": "Preciso entrar ali. Você pode me ajudar de algum jeito?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hmm, OK.",
+   "pt": "Hmm, tá."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Ugh!",
+   "pt": "Ugh!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, I guess it can't hurt.",
+   "pt": "Bem, acho que não custa nada."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I wish I could help you, but Set would tan my ass if I did.\r\n You know how it is . . . always gotta do what the big guy says.",
+   "pt": "Queria poder ajudar, mas o Set me arrancaria o couro se eu ajudasse. Você sabe como é... sempre tem que fazer o que o chefão manda."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yeah, I understand. Thanks.",
+   "pt": "É, eu entendo. Valeu."
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/CHILD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a small child.",
+   "pt": "Você vê uma criancinha."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi!",
+   "pt": "Oi!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where are your parents?",
+   "pt": "Cadê os seus pais?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Erf.",
+   "pt": "Erf."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I dunno. Around here somewhere.",
+   "pt": "Sei lá. Por aqui em algum lugar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You're funny!",
+   "pt": "Você é uma figura!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hey, are you gonna kill someone?",
+   "pt": "Ei, você vai matar alguém?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Vou."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Erf.",
+   "pt": "Erf."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm gonna tell my mommy!",
+   "pt": "Vou contar pra mamãe!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Then you shouldn't carry around a weapon like that.",
+   "pt": "Então você não devia andar por aí com uma arma dessas."
+  },
+  {
+   "i": 13,
+   "n": 980,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 14,
+   "n": 981,
+   "som": "",
+   "en": "I da know. Ask mommy.",
+   "pt": "Eu num sei. Pergunta pra mamãe."
+  },
+  {
+   "i": 15,
+   "n": 982,
+   "som": "",
+   "en": "Ask daddy.",
+   "pt": "Pergunta pro papai."
+  },
+  {
+   "i": 16,
+   "n": 1000,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 17,
+   "n": 1001,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 18,
+   "n": 1002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 19,
+   "n": 1003,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 20,
+   "n": 1004,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 21,
+   "n": 1005,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 22,
+   "n": 1006,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 23,
+   "n": 1007,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 24,
+   "n": 1008,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 25,
+   "n": 1009,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 26,
+   "n": 1010,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 27,
+   "n": 1011,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 28,
+   "n": 1012,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 29,
+   "n": 1013,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 30,
+   "n": 1014,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 31,
+   "n": 1015,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 32,
+   "n": 1016,
+   "som": "",
+   "en": "Traders",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 33,
+   "n": 1017,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 34,
+   "n": 1018,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 35,
+   "n": 1019,
+   "som": "",
+   "en": "Spot",
+   "pt": "Spot"
+  },
+  {
+   "i": 36,
+   "n": 1020,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 37,
+   "n": 1021,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 38,
+   "n": 1022,
+   "som": "",
+   "en": "Towers",
+   "pt": "Torres"
+  },
+  {
+   "i": 39,
+   "n": 1023,
+   "som": "",
+   "en": "Town",
+   "pt": "Cidade"
+  },
+  {
+   "i": 40,
+   "n": 1024,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 41,
+   "n": 1025,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 42,
+   "n": 1100,
+   "som": "",
+   "en": "Wah! Nightmare monster!",
+   "pt": "Uááá! Monstro de pesadelo!"
+  },
+  {
+   "i": 43,
+   "n": 1101,
+   "som": "",
+   "en": "Big meanies!",
+   "pt": "Grandes malvados!"
+  },
+  {
+   "i": 44,
+   "n": 1102,
+   "som": "",
+   "en": "I da know.",
+   "pt": "Eu num sei."
+  },
+  {
+   "i": 45,
+   "n": 1103,
+   "som": "",
+   "en": "Big stinkies.",
+   "pt": "Grandes fedorentos."
+  },
+  {
+   "i": 46,
+   "n": 1104,
+   "som": "",
+   "en": "Ask mommy.",
+   "pt": "Pergunta pra mamãe."
+  },
+  {
+   "i": 47,
+   "n": 1105,
+   "som": "",
+   "en": "Funny sea songs.",
+   "pt": "Canções engraçadas do mar."
+  },
+  {
+   "i": 48,
+   "n": 1106,
+   "som": "",
+   "en": "Big meanies!",
+   "pt": "Grandes malvados!"
+  },
+  {
+   "i": 49,
+   "n": 1107,
+   "som": "",
+   "en": "Bad man.",
+   "pt": "Homem mau."
+  },
+  {
+   "i": 50,
+   "n": 1108,
+   "som": "",
+   "en": "I'm not tellin' ya.",
+   "pt": "Eu num vou contar."
+  },
+  {
+   "i": 51,
+   "n": 1109,
+   "som": "",
+   "en": "Big city.",
+   "pt": "Cidade grande."
+  },
+  {
+   "i": 52,
+   "n": 1110,
+   "som": "",
+   "en": "I'm not tellin'.",
+   "pt": "Eu num vou contar."
+  },
+  {
+   "i": 53,
+   "n": 1111,
+   "som": "",
+   "en": "Nope, not gonna tell ya.",
+   "pt": "Não, num vou contar pra você."
+  },
+  {
+   "i": 54,
+   "n": 1112,
+   "som": "",
+   "en": "Mommy doesn't want me to talk about him.",
+   "pt": "A mamãe não quer que eu fale dele."
+  },
+  {
+   "i": 55,
+   "n": 1113,
+   "som": "",
+   "en": "Daddy thinks he's funny.",
+   "pt": "O papai acha ele engraçado."
+  },
+  {
+   "i": 56,
+   "n": 1114,
+   "som": "",
+   "en": "Big peoples.",
+   "pt": "Gente grande."
+  },
+  {
+   "i": 57,
+   "n": 1115,
+   "som": "",
+   "en": "They have those stinkies that pull them.",
+   "pt": "Tem aqueles fedorentos que puxam eles."
+  },
+  {
+   "i": 58,
+   "n": 1116,
+   "som": "",
+   "en": "Nice people. They give me candy.",
+   "pt": "Gente boa. Eles me dão doce."
+  },
+  {
+   "i": 59,
+   "n": 1117,
+   "som": "",
+   "en": "They don't like to play hide and seek.",
+   "pt": "Eles não gostam de brincar de esconde-esconde."
+  },
+  {
+   "i": 60,
+   "n": 1118,
+   "som": "",
+   "en": "Scary place.",
+   "pt": "Lugar assustador."
+  },
+  {
+   "i": 61,
+   "n": 1119,
+   "som": "",
+   "en": "Yucky place.",
+   "pt": "Lugar nojento."
+  },
+  {
+   "i": 62,
+   "n": 1120,
+   "som": "",
+   "en": "Scary place.",
+   "pt": "Lugar assustador."
+  },
+  {
+   "i": 63,
+   "n": 1121,
+   "som": "",
+   "en": "Scary place.",
+   "pt": "Lugar assustador."
+  },
+  {
+   "i": 64,
+   "n": 1122,
+   "som": "",
+   "en": "Mommy won't let us play there.",
+   "pt": "A mamãe não deixa a gente brincar lá."
+  },
+  {
+   "i": 65,
+   "n": 1123,
+   "som": "",
+   "en": "Daddy keeps telling us to play there.",
+   "pt": "O papai fica falando pra gente brincar lá."
+  },
+  {
+   "i": 66,
+   "n": 1124,
+   "som": "",
+   "en": "Big people area.",
+   "pt": "Área de gente grande."
+  },
+  {
+   "i": 67,
+   "n": 1125,
+   "som": "",
+   "en": "Big people area.",
+   "pt": "Área de gente grande."
+  }
+ ]
+}

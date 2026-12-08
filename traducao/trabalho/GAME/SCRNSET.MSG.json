@@ -1,0 +1,649 @@
+{
+ "arquivo": "GAME/SCRNSET.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "Game Preferences",
+   "pt": "Preferências de Jogo"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "Screen Settings",
+   "pt": "Configurações de Tela"
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "",
+   "en": "Options",
+   "pt": "Opções"
+  },
+  {
+   "i": 3,
+   "n": 50,
+   "som": "",
+   "en": "Screen Settings",
+   "pt": "Configurações de Tela"
+  },
+  {
+   "i": 4,
+   "n": 51,
+   "som": "",
+   "en": "Custom",
+   "pt": "Personalizado"
+  },
+  {
+   "i": 5,
+   "n": 52,
+   "som": "",
+   "en": "Width",
+   "pt": "Largura"
+  },
+  {
+   "i": 6,
+   "n": 53,
+   "som": "",
+   "en": "Height",
+   "pt": "Altura"
+  },
+  {
+   "i": 7,
+   "n": 54,
+   "som": "",
+   "en": "Done",
+   "pt": "Pronto"
+  },
+  {
+   "i": 8,
+   "n": 55,
+   "som": "",
+   "en": "Cancel",
+   "pt": "Cancelar"
+  },
+  {
+   "i": 9,
+   "n": 56,
+   "som": "",
+   "en": "Fallout must restart to apply settings.",
+   "pt": "O Fallout precisa reiniciar para aplicar as configurações."
+  },
+  {
+   "i": 10,
+   "n": 57,
+   "som": "",
+   "en": "Would you like to restart Fallout now?",
+   "pt": "Deseja reiniciar o Fallout agora?"
+  },
+  {
+   "i": 11,
+   "n": 58,
+   "som": "",
+   "en": "True",
+   "pt": "Sim"
+  },
+  {
+   "i": 12,
+   "n": 59,
+   "som": "",
+   "en": "False",
+   "pt": "Não"
+  },
+  {
+   "i": 13,
+   "n": 60,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 14,
+   "n": 100,
+   "som": "",
+   "en": "Hi-Res",
+   "pt": "Alta Resolução"
+  },
+  {
+   "i": 15,
+   "n": 101,
+   "som": "",
+   "en": "RESOLUTION",
+   "pt": "RESOLUÇÃO"
+  },
+  {
+   "i": 16,
+   "n": 102,
+   "som": "",
+   "en": "Colours",
+   "pt": "Cores"
+  },
+  {
+   "i": 17,
+   "n": 103,
+   "som": "",
+   "en": "8 Bit",
+   "pt": "8 Bits"
+  },
+  {
+   "i": 18,
+   "n": 104,
+   "som": "",
+   "en": "16 Bit",
+   "pt": "16 Bits"
+  },
+  {
+   "i": 19,
+   "n": 105,
+   "som": "",
+   "en": "32 Bit",
+   "pt": "32 Bits"
+  },
+  {
+   "i": 20,
+   "n": 106,
+   "som": "",
+   "en": "Change Side-Bar Art",
+   "pt": "Mudar Arte da Barra Lateral"
+  },
+  {
+   "i": 21,
+   "n": 107,
+   "som": "",
+   "en": "Invert List",
+   "pt": "Inverter Lista"
+  },
+  {
+   "i": 22,
+   "n": 108,
+   "som": "",
+   "en": "Windowed",
+   "pt": "Janela"
+  },
+  {
+   "i": 23,
+   "n": 109,
+   "som": "",
+   "en": "Set Scroll Key",
+   "pt": "Tecla de Rolagem"
+  },
+  {
+   "i": 24,
+   "n": 110,
+   "som": "",
+   "en": "Scaling X2",
+   "pt": "Escala X2"
+  },
+  {
+   "i": 25,
+   "n": 111,
+   "som": "",
+   "en": "Refresh Rate",
+   "pt": "Taxa de Atualização"
+  },
+  {
+   "i": 26,
+   "n": 130,
+   "som": "",
+   "en": "Window Key",
+   "pt": "Tecla da Janela"
+  },
+  {
+   "i": 27,
+   "n": 131,
+   "som": "",
+   "en": "Select",
+   "pt": "Selecionar"
+  },
+  {
+   "i": 28,
+   "n": 132,
+   "som": "",
+   "en": "Name",
+   "pt": "Nome"
+  },
+  {
+   "i": 29,
+   "n": 140,
+   "som": "",
+   "en": "Graphics Mode:",
+   "pt": "Modo Gráfico:"
+  },
+  {
+   "i": 30,
+   "n": 141,
+   "som": "",
+   "en": "Basic",
+   "pt": "Básico"
+  },
+  {
+   "i": 31,
+   "n": 142,
+   "som": "",
+   "en": "Sfall DirectX 9 Mode:",
+   "pt": "Modo DirectX 9 do Sfall:"
+  },
+  {
+   "i": 32,
+   "n": 143,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 33,
+   "n": 144,
+   "som": "",
+   "en": "DirectDraw 7",
+   "pt": "DirectDraw 7"
+  },
+  {
+   "i": 34,
+   "n": 145,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 35,
+   "n": 146,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 36,
+   "n": 147,
+   "som": "",
+   "en": "Direct3D 9",
+   "pt": "Direct3D 9"
+  },
+  {
+   "i": 37,
+   "n": 148,
+   "som": "",
+   "en": "Vertex Hardware Processing:",
+   "pt": "Processamento de Vértices por Hardware:"
+  },
+  {
+   "i": 38,
+   "n": 149,
+   "som": "",
+   "en": "Shader Version 2.0:",
+   "pt": "Shader Versão 2.0:"
+  },
+  {
+   "i": 39,
+   "n": 150,
+   "som": "",
+   "en": "Panel Scaling",
+   "pt": "Escala dos Painéis"
+  },
+  {
+   "i": 40,
+   "n": 151,
+   "som": "",
+   "en": "None",
+   "pt": "Nenhuma"
+  },
+  {
+   "i": 41,
+   "n": 152,
+   "som": "",
+   "en": "Fit",
+   "pt": "Ajustar"
+  },
+  {
+   "i": 42,
+   "n": 153,
+   "som": "",
+   "en": "Fill",
+   "pt": "Preencher"
+  },
+  {
+   "i": 43,
+   "n": 154,
+   "som": "",
+   "en": "Movies",
+   "pt": "Vídeos"
+  },
+  {
+   "i": 44,
+   "n": 155,
+   "som": "",
+   "en": "Splash",
+   "pt": "Abertura"
+  },
+  {
+   "i": 45,
+   "n": 156,
+   "som": "",
+   "en": "Help",
+   "pt": "Ajuda"
+  },
+  {
+   "i": 46,
+   "n": 157,
+   "som": "",
+   "en": "Death",
+   "pt": "Morte"
+  },
+  {
+   "i": 47,
+   "n": 158,
+   "som": "",
+   "en": "End Slides",
+   "pt": "Telas Finais"
+  },
+  {
+   "i": 48,
+   "n": 159,
+   "som": "",
+   "en": "Main Menu",
+   "pt": "Menu Principal"
+  },
+  {
+   "i": 49,
+   "n": 200,
+   "som": "",
+   "en": "Sfall",
+   "pt": "Sfall"
+  },
+  {
+   "i": 50,
+   "n": 201,
+   "som": "",
+   "en": "SCALE-TO: RES.",
+   "pt": "ESCALA: RES."
+  },
+  {
+   "i": 51,
+   "n": 202,
+   "som": "",
+   "en": "DX-9 MODE",
+   "pt": "MODO DX-9"
+  },
+  {
+   "i": 52,
+   "n": 203,
+   "som": "",
+   "en": "Off",
+   "pt": "Desligado"
+  },
+  {
+   "i": 53,
+   "n": 204,
+   "som": "",
+   "en": "Fullscreen",
+   "pt": "Tela Cheia"
+  },
+  {
+   "i": 54,
+   "n": 205,
+   "som": "",
+   "en": "Window",
+   "pt": "Janela"
+  },
+  {
+   "i": 55,
+   "n": 206,
+   "som": "",
+   "en": "GPU Blitting",
+   "pt": "Cópia pela GPU"
+  },
+  {
+   "i": 56,
+   "n": 207,
+   "som": "",
+   "en": "This setting has no effect while in Basic Graphics Mode.",
+   "pt": "Esta opção não tem efeito no Modo Gráfico Básico."
+  },
+  {
+   "i": 57,
+   "n": 250,
+   "som": "",
+   "en": "Ignore PC Scroll Limit",
+   "pt": "Ignorar Limite de Rolagem"
+  },
+  {
+   "i": 58,
+   "n": 253,
+   "som": "",
+   "en": "Path Finding Range",
+   "pt": "Alcance do Caminho"
+  },
+  {
+   "i": 59,
+   "n": 254,
+   "som": "",
+   "en": "Normal",
+   "pt": "Normal"
+  },
+  {
+   "i": 60,
+   "n": 255,
+   "som": "",
+   "en": "Max",
+   "pt": "Máximo"
+  },
+  {
+   "i": 61,
+   "n": 256,
+   "som": "",
+   "en": "Enable Fog Of War",
+   "pt": "Ativar Névoa de Guerra"
+  },
+  {
+   "i": 62,
+   "n": 257,
+   "som": "",
+   "en": "Fog Visibility",
+   "pt": "Visibilidade da Névoa"
+  },
+  {
+   "i": 63,
+   "n": 258,
+   "som": "",
+   "en": "Dark",
+   "pt": "Escura"
+  },
+  {
+   "i": 64,
+   "n": 259,
+   "som": "",
+   "en": "Brighter",
+   "pt": "Mais Clara"
+  },
+  {
+   "i": 65,
+   "n": 300,
+   "som": "",
+   "en": "PRESS A KEY or ESC to cancel.",
+   "pt": "APERTE UMA TECLA ou ESC para cancelar."
+  },
+  {
+   "i": 66,
+   "n": 500,
+   "som": "",
+   "en": "Hi-Res Patch settings.",
+   "pt": "Configurações do patch de alta resolução."
+  },
+  {
+   "i": 67,
+   "n": 501,
+   "som": "",
+   "en": "Setup the Screen Resolution, Colour mode and Refresh Rate for FullScreen Mode.",
+   "pt": "Configure a resolução, o modo de cores e a taxa de atualização do modo tela cheia."
+  },
+  {
+   "i": 68,
+   "n": 502,
+   "som": "",
+   "en": "Setup the Fullscreen Colour output here.",
+   "pt": "Configure aqui as cores da tela cheia."
+  },
+  {
+   "i": 69,
+   "n": 503,
+   "som": "",
+   "en": "Setup the Fullscreen Refresh Rate here. Set this to '0' for the driver default setting.",
+   "pt": "Configure aqui a taxa de atualização da tela cheia. Use '0' para o padrão do driver."
+  },
+  {
+   "i": 70,
+   "n": 504,
+   "som": "",
+   "en": "Customize the Fullscreen Width by clicking the number box.",
+   "pt": "Personalize a largura da tela cheia clicando na caixa de número."
+  },
+  {
+   "i": 71,
+   "n": 505,
+   "som": "",
+   "en": "Customize the Fullscreen Height by clicking the number box.",
+   "pt": "Personalize a altura da tela cheia clicando na caixa de número."
+  },
+  {
+   "i": 72,
+   "n": 506,
+   "som": "",
+   "en": "Enable or Disable Window Mode.",
+   "pt": "Ativa ou desativa o modo janela."
+  },
+  {
+   "i": 73,
+   "n": 507,
+   "som": "",
+   "en": "In Window Mode, this is the key you will hold down when using the mouse to scroll the Game and World maps.",
+   "pt": "No modo janela, é a tecla que você segura ao usar o mouse para rolar o mapa do jogo e o mapa-múndi."
+  },
+  {
+   "i": 74,
+   "n": 508,
+   "som": "",
+   "en": "Press the red button to select a different key. Or click the number box to edit the Windows Virtual key code.",
+   "pt": "Aperte o botão vermelho para escolher outra tecla. Ou clique na caixa de número para editar o código de tecla virtual do Windows."
+  },
+  {
+   "i": 75,
+   "n": 509,
+   "som": "",
+   "en": "The name of the currently selected key.",
+   "pt": "O nome da tecla selecionada."
+  },
+  {
+   "i": 76,
+   "n": 510,
+   "som": "",
+   "en": "Enable X2 scaling. This will also up the min res to 1280x960. With Window mode requiring more space for its frame.",
+   "pt": "Ativa a escala X2. Isso também sobe a resolução mínima para 1280x960. O modo janela precisa de mais espaço por causa da moldura."
+  },
+  {
+   "i": 77,
+   "n": 511,
+   "som": "",
+   "en": "Enable or Disable Fog Of War. For best results this should be enabled before entering a map for the first time.",
+   "pt": "Ativa ou desativa a Névoa de Guerra. Para melhor resultado, ative antes de entrar num mapa pela primeira vez."
+  },
+  {
+   "i": 78,
+   "n": 512,
+   "som": "",
+   "en": "Adjust the light level and the Mouse 'look at' visibility of floors, walls and scenery under the fog.",
+   "pt": "Ajusta o nível de luz e a visibilidade, para o 'olhar' do mouse, de pisos, paredes e cenário sob a névoa."
+  },
+  {
+   "i": 79,
+   "n": 513,
+   "som": "",
+   "en": "Floors, walls and scenery will always be visible and Mouse \"look at\" will function normally.",
+   "pt": "Pisos, paredes e cenário ficam sempre visíveis, e o \"olhar\" do mouse funciona normalmente."
+  },
+  {
+   "i": 80,
+   "n": 514,
+   "som": "",
+   "en": "Floors, walls and scenery will be darkened and unresponsive to Mouse \"look at\" until discovered.",
+   "pt": "Pisos, paredes e cenário ficam escuros e não respondem ao \"olhar\" do mouse até serem descobertos."
+  },
+  {
+   "i": 81,
+   "n": 515,
+   "som": "",
+   "en": "When enabled, scrolling away from the Player Character is unlimited. This works well if Fog Of War enabled.",
+   "pt": "Quando ativado, a rolagem para longe do personagem não tem limite. Funciona bem com a Névoa de Guerra ativada."
+  },
+  {
+   "i": 82,
+   "n": 516,
+   "som": "",
+   "en": "Increase the number of search nodes to extend the path finding distance. 20 levels in 2000 node increments.",
+   "pt": "Aumenta o número de nós de busca para estender a distância do cálculo de caminho. 20 níveis, de 2000 em 2000 nós."
+  },
+  {
+   "i": 83,
+   "n": 517,
+   "som": "",
+   "en": "2000 path search nodes (original value). Note: Each level requires an additional 156.25 KB of memory.",
+   "pt": "2000 nós de busca de caminho (valor original). Nota: cada nível exige mais 156,25 KB de memória."
+  },
+  {
+   "i": 84,
+   "n": 518,
+   "som": "",
+   "en": "40 000 path search nodes. Note: requires 3200000 bytes (3125 KB) of memory.",
+   "pt": "40 000 nós de busca de caminho. Nota: exige 3200000 bytes (3125 KB) de memória."
+  },
+  {
+   "i": 85,
+   "n": 519,
+   "som": "",
+   "en": "Adjust how certain screens are displayed.",
+   "pt": "Ajusta como certas telas são exibidas."
+  },
+  {
+   "i": 86,
+   "n": 520,
+   "som": "",
+   "en": "Original size.",
+   "pt": "Tamanho original."
+  },
+  {
+   "i": 87,
+   "n": 521,
+   "som": "",
+   "en": "Stretched to fit the size of the screen while maintaining the original aspect ratio.",
+   "pt": "Esticado até o tamanho da tela, mantendo a proporção original."
+  },
+  {
+   "i": 88,
+   "n": 522,
+   "som": "",
+   "en": "Stretched to fill the screen. Note: A space will remain at the bottom of the screen if subtitles are enabled.",
+   "pt": "Esticado para preencher a tela. Nota: fica um espaço embaixo da tela se as legendas estiverem ativadas."
+  },
+  {
+   "i": 89,
+   "n": 523,
+   "som": "",
+   "en": "Click below to cycle the in-game interface Side Bar options.",
+   "pt": "Clique abaixo para alternar as opções da Barra Lateral da interface."
+  },
+  {
+   "i": 90,
+   "n": 524,
+   "som": "",
+   "en": "Apply any changes and Exit.",
+   "pt": "Aplica as mudanças e sai."
+  },
+  {
+   "i": 91,
+   "n": 525,
+   "som": "",
+   "en": "Exit without saving.",
+   "pt": "Sai sem salvar."
+  }
+ ]
+}

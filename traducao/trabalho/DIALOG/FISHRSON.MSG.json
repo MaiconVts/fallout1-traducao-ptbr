@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/FISHRSON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a lean and unkempt boy.",
+   "pt": "Você vê um menino magro e desgrenhado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I don't think I should talk to you. Go away.",
+   "pt": "Acho que não devia falar com você. Vá embora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Why do you have a weapon drawn? We don't got nothing, not even fish!",
+   "pt": "Por que você está com uma arma na mão? A gente não tem nada, nem peixe!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi. Wha'cha want?",
+   "pt": "Oi. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "How's the fishing?",
+   "pt": "Como está a pesca?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm running a little low on supplies . . .",
+   "pt": "Estou com os suprimentos meio baixos..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Seen anything unusual lately?",
+   "pt": "Viu alguma coisa estranha ultimamente?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Want to hear about my adventures in the Rad Scorpion caves?",
+   "pt": "Quer ouvir sobre as minhas aventuras nas cavernas dos Escorpiões Radioativos?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Runk!",
+   "pt": "Runk!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hi. Aren't you that person who goes around helping people? You must\r\n got lots of interesting stories to tell!",
+   "pt": "Oi. Você não é aquela pessoa que anda por aí ajudando os outros? Deve ter um monte de histórias interessantes pra contar!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where do you come from?",
+   "pt": "De onde você vem?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hi there. I see you're not stupid enough to be fishing here. What's up?",
+   "pt": "Olá. Vejo que você tem juízo de não pescar aqui. E aí?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Not sure. Dad and I have been wandering the wastes for so long. We had a\r\n friend, a scorpion hunter with us, but he went nuts and we had to kill him, and\r\n then we . . .",
+   "pt": "Não sei. O pai e eu andamos pelos Ermos faz tanto tempo. A gente tinha um amigo, um caçador de escorpiões, com a gente, mas ele enlouqueceu e a gente teve que matar ele, e aí a gente..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hmmm, maybe I shouldn't talk about that.",
+   "pt": "Hmmm, talvez eu não deva falar disso."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Tell me about your dad.",
+   "pt": "Fale do seu pai."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What about scorpions?",
+   "pt": "E os escorpiões?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It sucks. Sorry, I shouldn't use the word 'suck.' Dad thinks that people\r\n who say suck all the time are either brain-dead simpletons or inarticulate\r\n losers. Dad's always trying to sound smart.",
+   "pt": "É uma droga. Desculpe, eu não devia falar \"droga\". O pai acha que quem fala \"droga\" o tempo todo é burro de nascença ou perdedor que não sabe se expressar. O pai vive tentando parecer inteligente."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I agree with your father.",
+   "pt": "Eu concordo com o seu pai."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry. I'm not the one to talk to about supplies.",
+   "pt": "Desculpe. Comigo você não pode falar de suprimentos."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I saw a big thing like a giant spider with two heads, and one head\r\n looked human. Dad thinks I sucked up too much radiation. I dunno. Contaminated\r\n water does weird stuff to the brain.",
+   "pt": "Eu vi uma coisa grande, tipo uma aranha gigante com duas cabeças, e uma das cabeças parecia humana. O pai acha que eu absorvi radiação demais. Sei lá. Água contaminada faz coisa estranha com o cérebro."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yeah, like what?",
+   "pt": "É, tipo o quê?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What's a runk?",
+   "pt": "O que é \"runk\"?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Sure!",
+   "pt": "Claro!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The worst thing about hunting Rad Scorpions is waiting for them to\r\n get into a good ambush spot.",
+   "pt": "O pior de caçar Escorpiões Radioativos é esperar eles chegarem num bom lugar pra emboscada."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "The worst thing about hunting Rad Scorpions is chasing them down after\r\n they run away!",
+   "pt": "O pior de caçar Escorpiões Radioativos é correr atrás deles depois que fogem!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "The worst thing about hunting Rad Scorpions is getting stung in the\r\n face by their stinger.",
+   "pt": "O pior de caçar Escorpiões Radioativos é levar uma ferroada na cara."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yeah. Did you ever hear about the raiders who fell into the Rad\r\n Scorpion nest and they all got stung and stung and eaten alive, except for\r\n the one who ran away with half his face chewed off!",
+   "pt": "É. Já ouviu falar dos invasores que caíram no ninho de Escorpiões Radioativos e todos levaram ferroada atrás de ferroada e foram comidos vivos, menos aquele que fugiu com metade da cara arrancada?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Man, that was a good one!",
+   "pt": "Nossa, essa foi boa!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Well he's kind of loud and boring, and I ain't sure he's my real dad.\r\n I think he musta stole me when I was a baby. But he feeds me most of the time,\r\n so I like him, I guess.",
+   "pt": "Bom, ele é meio barulhento e chato, e não tenho certeza de que ele é meu pai de verdade. Acho que ele deve ter me roubado quando eu era bebê. Mas ele me dá comida quase sempre, então eu gosto dele, acho."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "They're big and they're nasty, and they're getting outta control. Dad\r\n said there used to be heroes who'd wander around the wastes and kill them off,\r\n but most of them are dead now, I guess.",
+   "pt": "São grandes e nojentos, e estão saindo de controle. O pai disse que antigamente tinha uns heróis que andavam pelos Ermos matando eles, mas acho que a maioria já morreu."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What kind of heroes?",
+   "pt": "Que tipo de heróis?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Yeah, adults always agree with each other. It's just stupid.",
+   "pt": "É, os adultos sempre concordam entre si. É uma idiotice."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Big Henry used to go with us, and he was better'n dad and me, until he\r\n went insane and tried to strangle me. Dad had to shoot him!",
+   "pt": "O Big Henry ia com a gente, e ele era melhor do que o pai e eu, até enlouquecer e tentar me estrangular. O pai teve que atirar nele!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Is your dad a good shot?",
+   "pt": "O seu pai é bom de mira?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Who's Big Henry?",
+   "pt": "Quem é o Big Henry?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well that sounds great! I'd better get back to fishing though, or we're\r\n gonna get so hungry, we're gonna have to eat you!",
+   "pt": "Bom, parece ótimo! Mas é melhor eu voltar a pescar, ou vamos ficar com tanta fome que vamos ter que comer você!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "A lot of heroes. The guy who founded the Brotherhood of Steel, Roger\r\n Maxim, he was a real good scorpion killer. When I get older, I'm gonna find\r\n out where they are and join them!",
+   "pt": "Muitos heróis. O cara que fundou a Irmandade do Aço, Roger Maxim, era um ótimo matador de escorpiões. Quando eu crescer, vou descobrir onde eles estão e me juntar a eles!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Sounds good.",
+   "pt": "Parece bom."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "It's really hard to join the Brotherhood. And it's a long dangerous trip.",
+   "pt": "É muito difícil entrar na Irmandade. E é uma viagem longa e perigosa."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "He's okay, I guess. Actually, I saw him hit a Rad Scorpion between the\r\n eyes at seventy yards, but it was a fluke shot.",
+   "pt": "Ele é legal, acho. Na real, eu vi ele acertar um Escorpião Radioativo entre os olhos a setenta jardas, mas foi sorte."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "He was a guy from down south. Some sort of raider who tried to live off\r\n the land, not the people. He was a real great guy, but sometimes he'd go nuts,\r\n and one time he . . . uh . . . it don't matter.",
+   "pt": "Ele era um cara do sul. Uma espécie de invasor que tentava viver da terra, não das pessoas. Era um cara muito legal, mas às vezes ele surtava, e uma vez ele... é... deixa pra lá."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yeah. I'm gonna be a he-ro, just like him. You bet on it!",
+   "pt": "É. Eu vou ser um he-rói, igualzinho a ele. Pode apostar!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You think living like this is easy? I ain't scared of hardship and there\r\n ain't nothing safe out here, so I ain't quitting. I just gotta get old enough to\r\n strike out on my own.",
+   "pt": "Você acha que viver assim é fácil? Eu não tenho medo de dificuldade e não tem nada seguro aqui fora, então não vou desistir. Só preciso ficar velho o bastante pra me virar sozinho."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What about the battle between a Rad Scorpion and a man?",
+   "pt": "E a batalha entre um Escorpião Radioativo e um homem?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Only about twelve times . . .",
+   "pt": "Só umas doze vezes..."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Uh, yes sir.",
+   "pt": "Hã... sim, senhor."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I think this time I'll catch a cold . . .",
+   "pt": "Acho que desta vez eu vou pegar um resfriado..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hurry up! I'm starving!",
+   "pt": "Anda logo! Estou morrendo de fome!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "It's been so long since you caught anything, I've forgotten what\r\n it tastes like.",
+   "pt": "Faz tanto tempo que você não pega nada que eu já esqueci o gosto."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Dad, did you hear something . . .",
+   "pt": "Pai, você ouviu alguma coisa..."
+  }
+ ]
+}

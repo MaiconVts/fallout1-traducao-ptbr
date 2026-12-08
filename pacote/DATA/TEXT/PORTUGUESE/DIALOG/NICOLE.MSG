@@ -1,0 +1,281 @@
+{100}{}{Você vê Nicole.}
+{101}{}{Conte-me um pouco da história dos Seguidores.}
+{102}{}{O que vocês adoram?}
+{103}{}{O que há por aqui?}
+{104}{}{Tenho uma informação para vocês.}
+{105}{Nic_1}{Saudações. Que bom que você pôde se juntar a nós! Esperamos que tenha achado a nossa humilde morada do seu agrado.}
+{106}{}{Valeu. Pode me contar mais sobre o que vocês adoram aqui?}
+{107}{}{"Humilde" é uma boa palavra. "Pocilga" seria melhor.}
+{108}{}{Achei. Posso lhe fazer algumas perguntas?}
+{109}{}{Tudo bem, eu acho.}
+{110}{}{Hã? Uh, hã, hã. Hein?}
+{111}{Nic_2}{Não é bem adoração: seguimos um conjunto de princípios. Queremos trazer a paz de volta aos Ermos. O mundo tende à destruição, então tentamos fazer a diferença.}
+{112}{}{Como?}
+{113}{Nic_4}{Tentamos lembrar às pessoas por que a Grande Guerra aconteceu, para começar. E ajudar a garantir que nunca aconteça de novo.}
+{114}{}{Vocês tiveram algum sucesso?}
+{115}{}{Parece ilusão, nada realista.}
+{116}{Nic_5}{Nunca perdemos a esperança. E nunca vamos perder, mesmo que hoje a maioria viva pela arma. E nos preocupamos com a Prole da Catedral...}
+{117}{}{O que têm eles?}
+{118}{Nic_6}{Eles dizem querer a paz, como nós. Mas quem discorda deles simplesmente desaparece. O Deus Sombrio deles não é o que parece, acredite.}
+{119}{}{Como você sabe?}
+{120}{}{Você não acha que está sendo um pouco paranoica?}
+{121}{}{"Nós"? Isso é o que todos os Seguidores pensam ou só você?}
+{122}{Nic_7}{Chame de instinto. Vimos Morpheus e os Nightkin e eles não parecem pacificadores para nós. Os hospitais e a mensagem de paz os tornam atraentes, mas sabemos que há maldade ali.}
+{123}{}{Você não acha que está sendo um pouco paranoica?}
+{124}{}{Vocês têm alguma pista?}
+{125}{}{Bem, vou contar a vocês tudo o que eu descobrir.}
+{126}{}{"Nós" isso, "nós" aquilo. Você está tentando colocar palavras na boca de todo mundo?}
+{127}{Nic_8}{Talvez, mas foi isso que nos manteve vivos até agora.}
+{128}{Nic_8a}{Somos unidos. Se não formos, perecemos. Agora perdoe-me se isso irrita você.}
+{129}{Nic_8b}{Há mais alguma coisa que você precise saber?}
+{130}{}{Sim.}
+{131}{}{Não, valeu. Já vou indo.}
+{132}{Nic_9}{Pergunte, e eu respondo se puder.}
+{133}{Nic_10}{Não temos tempo para perguntas de gente como você. Meu assistente vai mostrar a saída.}
+{134}{Nic_11}{Ei! Não gosto disso, mas vou relevar se você pedir desculpas.}
+{135}{}{Me arrependo de ter falado com você.}
+{136}{}{Tudo bem, desculpe.}
+{137}{Nic_12}{Certo. Não temos tempo para bancar a babá. Deixe-nos.}
+{138}{Nic_13}{Desculpas aceitas. Lembre-se de que a hospitalidade aqui é um favor nosso. Agora, mais alguma coisa?}
+{139}{}{Posso fazer mais algumas perguntas?}
+{140}{}{Não, já vou indo.}
+{141}{Nic_14}{Desejamos o melhor nas jornadas que virão. Sinta-se à vontade para usar a nossa base o quanto quiser.}
+{142}{Nic_15}{Sabemos que poderia ser melhor. Mas quando se está preparando para a guerra...}
+{143}{}{Guerra com quem?}
+{144}{Nic_16}{A Prole da Catedral. Acreditamos em trazer a paz à terra, mas há coisas que simplesmente não se pode evitar.}
+{145}{}{Como assim? O que eles fizeram?}
+{146}{}{Por que vocês acreditam na paz?}
+{147}{Nic_17}{Desde que a Prole apareceu, todo mundo que não acredita na visão deles desaparece. Dizem que estão aqui pela paz, mas sabemos que não é assim.}
+{148}{}{Como vocês sabem?}
+{149}{}{Então o que vão fazer a respeito?}
+{150}{}{De onde veio a Prole?}
+{151}{Nic_18}{Tudo o que podemos fazer é nos preparar. Mas chegará a hora em que teremos de lutar contra essa Prole e o Deus Sombrio deles.}
+{152}{}{Parece perigoso. Aviso vocês se eu descobrir alguma coisa.}
+{153}{}{Pensei que vocês acreditassem na paz.}
+{154}{Nic_19}{Ótimo! Qualquer informação nos serve. Agora, há mais alguma coisa que queira perguntar?}
+{155}{}{Sim, há.}
+{156}{}{Não, valeu.}
+{157}{Nic_20}{Acreditamos na paz, mas defenderemos esta terra se for preciso. Se isso significar que os Seguidores vão à guerra, que seja.}
+{158}{}{Parece contraditório para mim.}
+{159}{}{Isso é meio hipócrita, não é?}
+{160}{}{Certo. Posso fazer mais algumas perguntas?}
+{161}{Nic_21}{Nem tanto. Viemos ensinar a paz, mas nos defenderemos, se necessário. Isso inclui as nossas crenças.}
+{162}{Nic_21b}{Você não entenderia.}
+{163}{}{Hum, certo. Posso fazer mais algumas perguntas?}
+{164}{}{Tudo bem. Acho que está na hora de eu ir.}
+{165}{Nic_22}{Apareceram mais ou menos na mesma época que nós, mas ninguém sabe como surgiram. Ouvimos boatos de que o líder deles, Morpheus, fazia parte dos Rippers antes de ser "iluminado" pelo Deus Sombrio.}
+{166}{}{Ei, uma pessoa pode mudar.}
+{167}{}{Parece que ele não é boa gente.}
+{168}{}{Acho que vou dar uma olhada.}
+{169}{Nic_23}{Essa é uma descrição muito caridosa. Agora, mais alguma coisa?}
+{170}{}{Sim, há.}
+{171}{}{Não, valeu.}
+{172}{Nic_24}{Tome muito cuidado. É claro que adoraríamos saber o que está acontecendo por lá.}
+{173}{}{Posso fazer mais algumas perguntas?}
+{174}{}{Valeu, já vou.}
+{175}{Nic_25}{Fundamos este grupo depois de ver que o derramamento de sangue ainda dominava a terra. Parecia não haver mais esperança. O ser humano não vive sem esperança.}
+{176}{}{E vocês dão esperança?}
+{177}{}{Você fala como alguém da Prole!}
+{178}{}{Quando vocês fundaram este grupo?}
+{179}{Nic_26}{Tentamos. Fazemos o nosso melhor. A maioria das pessoas não quer ouvir, mas algumas querem.}
+{180}{}{Bem, espero poder fazer outra pergunta.}
+{181}{}{Está na hora de eu ir.}
+{182}{Nic_27}{Acho que contar toda a história dos Seguidores seria entediante. Há vários livros aqui com essas informações.}
+{183}{}{Posso fazer mais algumas perguntas?}
+{184}{}{Bem, valeu. Preciso ir agora.}
+{185}{Nic_28}{Vários dos nossos espiões viram Nightkin entrando e saindo da sala dos fundos do templo da Prole. Há algo importante lá atrás.}
+{186}{}{Bem, relato a vocês qualquer coisa que eu ouvir.}
+{187}{}{Posso fazer mais algumas perguntas?}
+{188}{}{Interessante, mas preciso ir.}
+{189}{Nic_29}{O que você gostaria de saber?}
+{190}{}{Onde os Seguidores começaram?}
+{191}{}{Quem os fundou?}
+{192}{}{Quais são os seus objetivos?}
+{193}{Nic_30}{Bem ao sul, perto do Great Glow. Eram tempos difíceis, mas conseguimos sobreviver. Foi ali que percebemos que a Grande Guerra jamais deve se repetir.}
+{194}{}{Então foi você que fundou os Seguidores do Apocalipse?}
+{195}{}{O que fez vocês virem para o norte?}
+{196}{Nic_31}{Depois que meus pais foram mortos por bandidos, [suspiro] chegou a hora de o massacre acabar. Nosso objetivo é deixar esta terra como era antes da guerra.}
+{197}{}{Sinto muito pelos seus pais.}
+{198}{}{Então pode acontecer de novo? Que idiotice!}
+{199}{}{Quem eram os bandidos?}
+{200}{}{O que fez vocês trazerem os Seguidores para o norte?}
+{201}{Nic_32}{Nunca descobrimos, embora tenhamos ouvido que um grupo vive no norte, em uma velha cidade em ruínas. Deixamos isso de lado.}
+{202}{}{Por que não? Você poderia se vingar!}
+{203}{}{Por que vocês acabaram trazendo os Seguidores para o norte?}
+{204}{Nic_33}{Estamos aqui para fazer a paz, não para matar por ódio.}
+{205}{}{Parece mais medo.}
+{206}{}{Muito nobre da sua parte. Eu mataria todos eles.}
+{207}{}{Por que vocês estão aqui no norte agora?}
+{208}{Nic_34}{Não me surpreende. Os Seguidores estão aqui para botar juízo em gente como você.}
+{209}{}{Boa sorte, é uma venda difícil. É por isso que vocês estão no norte agora?}
+{210}{}{E você acha que a violência nunca é boa?}
+{211}{}{Então responder a mais perguntas não faz mal, certo?}
+{212}{}{Bem, preciso ir.}
+{213}{Nic_35}{[Suspiro] As diferenças ainda não estão ao seu alcance. Tudo bem. Então por que não pensa a respeito e volta para conversar?}
+{214}{Nic_36}{Não restam muitos no sul. A radiação contaminou quase tudo. A maioria dos que sobraram nos seguiu para formar a organização.}
+{215}{}{Como a sua família sobreviveu?}
+{216}{}{Ainda é tão radioativo? Depois de 80 anos?}
+{217}{Nic_37}{Vivíamos nos arredores do Great Glow. A doença começou a se espalhar, então reunimos todo mundo e seguimos para o norte. [Suspiro] Foi quando meus pais foram mortos.}
+{218}{}{Sinto muito.}
+{219}{}{Por que a região lá embaixo ainda é tão radioativa depois de todo esse tempo?}
+{220}{Nic_39}{Obrigada, eu agradeço. Agora, há mais alguma coisa que você precisava me perguntar?}
+{221}{}{Sim, há.}
+{222}{}{Não, preciso correr.}
+{223}{Nic_41}{Bem, o boato é que havia algo tão importante ali que a área foi saturada de bombas para garantir que tudo fosse varrido.}
+{224}{}{Posso fazer mais algumas perguntas?}
+{225}{}{Interessante. Mas preciso ir agora.}
+{226}{Nic_42}{Bem, o Boneyard é bem desolado, como você pode ver. Adytum fica a oeste. A Prole da Catedral fica ao norte. Eu não aconselharia ir muito ao sul, para dentro da cidade, os Rippers e os Blades a transformaram em um campo de batalha.}
+{227}{Nic_43}{Sobre o quê?}
+{228}{}{Sei o que está por trás da Prole da Catedral.}
+{229}{}{Quanto você está disposta a me pagar?}
+{230}{}{Nada, deixa pra lá.}
+{231}{Nic_44}{Finalmente! O que você descobriu?}
+{232}{}{Agora quem lidera a Prole sou eu!}
+{233}{}{Morpheus não é o líder da Prole. Quem comanda é o Mestre.}
+{234}{}{Você conhece os Nightkin?}
+{235}{Nic_45}{Espere aí... o Deus Sombrio? Você não vai me dizer que ele existe.}
+{236}{}{Ah, existe sim, só que não é um deus. É um mutante que quer transformar todo mundo em Nightkin, para o bem de todos.}
+{237}{}{Sim, existe! Você deve temer o todo-poderoso Deus Sombrio!}
+{238}{Nic_46}{O que os Nightkin têm a ver com isso?}
+{239}{}{Na verdade, eles são uma raça de Supermutantes. O Mestre é o líder deles.}
+{240}{Nic_47}{O que eles planejam fazer?}
+{241}{}{O Mestre quer transformar todo mundo em Nightkin. Ele acha que eles são superiores e que transformar todos neles vai salvar a humanidade!}
+{242}{}{Não sei ao certo. Só sei que o Mestre está transformando pessoas em Nightkin.}
+{243}{Nic_49}{O que devemos fazer?}
+{244}{}{Vou conversar com o Mestre.}
+{245}{}{Vou acabar com a Catedral agora mesmo.}
+{246}{}{Destruí o lugar onde eles fazem mais Supermutantes, mas preciso de ajuda para acabar com a Catedral.}
+{247}{Nic_50}{Não podemos deixar essa oportunidade passar. Faça o reconhecimento da Catedral. Nós nos encontramos lá e ajudamos você a invadir o lugar.}
+{248}{}{Não, isso não. Você sabe se existe uma entrada secreta?}
+{249}{}{Certo. Encontro vocês lá.}
+{250}{}{Não! Não quero que mais ninguém se machuque.}
+{251}{Nic_52a}{Não, mas conheço alguém que sabe. Vá até a Catedral e procure uma mulher chamada Laura. Diga a ela "Red Rider". Vamos criar uma distração, se pudermos.}
+{252}{}{Valeu. Espero que a sorte esteja conosco.}
+{253}{Nic_53}{A sorte não tem nada a ver com isso. Eu tenho fé em você.}
+{254}{Nic_56}{O nosso destino está diante de nós. Esperemos que sejamos dignos.}
+{255}{Nic_57}{O quê? Este é o nosso destino. Os Seguidores combaterão esse mal para que a cura da terra possa finalmente começar.}
+{256}{}{Não. Eu proíbo.}
+{257}{}{Certo. Encontro vocês na Catedral.}
+{258}{Nic_58}{[Risada] Você não nos controla. Vamos atacar, com ou sem a sua bênção!}
+{259}{Nic_59}{Conversar com ele?! Perdeu o juízo?}
+{260}{}{Você não é quem prega a paz?}
+{261}{}{Não, e você não pode me impedir.}
+{262}{Nic_60}{Bem, sim, mas...}
+{263}{}{Acho que posso acabar com isso sem derramamento de sangue. Mas fiquem prontos, caso eu falhe.}
+{264}{Nic_61a}{É óbvio que você já se decidiu. Isto pode ajudar. Vá até a Catedral e procure uma mulher chamada Laura. Diga a frase "Red Rider". E por favor... volte são e salvo.}
+{265}{Nic_63}{Você tem um senso de humor estranho. Por que não volta quando tiver algo sério a dizer?}
+{266}{}{Desculpe, foi só uma piada. Tem a ver com os Nightkin.}
+{267}{Nic_65a}{Então você trabalha por dinheiro. Tudo bem, dou a você 100 Tampas.}
+{268}{Nic_66b}{Agora, o que você tem para mim?}
+{269}{}{Sei que alguém planeja aplicar um golpe em vocês para tirar dinheiro. Valeu.}
+{270}{}{Morpheus não é o líder da Prole. Quem comanda é o Mestre.}
+{271}{}{Você conhece os Nightkin?}
+{272}{}{A Prole é controlada por alienígenas.}
+{273}{Nic_67}{Boa sorte. Agora precisamos examinar as nossas opções.}
+{274}{Nic_68}{Que nobre, que impressionante. E nós achávamos que você era diferente. Agora pegue o seu dinheiro e vá embora.}
+{275}{Nic_69}{Olá. Em que posso ajudar agora?}
+{276}{}{Preciso fazer algumas perguntas.}
+{277}{}{Desculpe, preciso ir.}
+{278}{}{Hã, hã, uh?}
+{279}{Nic_70}{O que você quer agora?}
+{280}{}{Queria dizer que sinto muito.}
+{281}{}{Só queria ver você de novo.}
+{282}{Nic_70a}{Apenas vá embora.}
+{283}{Nic_71}{Desculpas aceitas. Em que posso ajudar?}
+{284}{}{Posso fazer mais algumas perguntas?}
+{285}{}{Por enquanto era só isso. Preciso ir.}
+{286}{Nic_72}{Por favor, estamos ocupados. Você não tem o que fazer?}
+{287}{Nic_74}{O que você está fazendo? Largue isso!}
+{288}{Nic_75}{Pare!}
+{289}{Nic_76}{Pare com isso!}
+{290}{Nic_77}{Ei! Saia daqui!}
+{291}{Nic_78}{Bem, se você diz. Agora vá, porque temos trabalho a fazer.}
+{292}{Nic_79}{Fale com Jake. Ele sabe mais sobre isso.}
+{293}{Nic_80}{Como eu disse...}
+{294}{Nic_81}{Como mencionei antes...}
+{295}{Nic_82}{Eu disse...}
+{296}{Nic_83}{Bem, como eu disse...}
+{297}{Nic_84}{Oi! Você é idiota?}
+{298}{Nic_85}{Já falei isso várias vezes. Talvez você devesse trabalhar a memória.}
+{299}{Nic_86}{Morpheus é o líder da Prole da Catedral. Ele é mau, e esse fato precisa ser exposto.}
+{300}{Nic_87}{Não há muito a dizer.}
+{301}{Nic_87a}{Laura é uma das nossas informantes dentro da Catedral. É extremamente leal à nossa causa.}
+{302}{Nic_87b}{Jake é o segundo em comando.}
+{303}{Nic_88}{Aqui dentro você encontra textos históricos e filosóficos... quase tudo. Fique à vontade para olhar.}
+{304}{Nic_89}{A Prole da Catedral o adora. Dizem que ele só quer curar a humanidade, mas isso é mentira.}
+{305}{Nic_90}{Ouvi muito pouco sobre ele.}
+{306}{Nic_91}{São os servos pessoais de Morpheus. São criaturas enormes e brutas. Argh!}
+{307}{Nic_92}{Você provavelmente já viu os hospitais deles por aí. Pregam a paz, mas há algo errado com eles. Precisamos descobrir o quê.}
+{308}{Nic_93}{É um pequeno povoado. Fica a oeste, no Boneyard.}
+{309}{Nic_94}{Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte.}
+{310}{Nic_95}{Eles estão em guerra com os Blades ao sul. Os Rippers são a gangue mais impiedosa do Boneyard. Quando mandamos gente para convertê-los, tudo o que recebemos de volta foram as cabeças.}
+{311}{Nic_96}{Os Blades lutam contra os Rippers ao sul. São os mais afáveis das duas gangues, embora isso não queira dizer muito. Convertemos alguns deles.}
+{312}{Nic_97}{Nossa história está na última estante, na prateleira de cima.}
+{313}{Nic_98}{Tudo foi queimado, tudo foi destruído. Tentamos ensinar a paz às pessoas, para que isso nunca mais aconteça.}
+{314}{Nic_99}{É a cidade comercial ao norte. Estamos tentando montar uma banca por lá.}
+{315}{Nic_100}{Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles...}
+{316}{Nic_101}{Não sabemos nada sobre isso.}
+{317}{Nic_102}{Nunca ouvimos falar disso.}
+{318}{Nic_103}{Não sabemos do que você está falando.}
+{319}{}{O que mais você sabe sobre a Prole da Catedral?}
+{320}{}{Posso fazer mais algumas perguntas sobre eles?}
+{321}{}{Posso perguntar sobre outra coisa?}
+{322}{}{Você sabe quem é o líder deles?}
+{323}{}{Vocês têm alguma suspeita sobre eles?}
+{324}{}{Vocês podem me ajudar a destruí-los?}
+{325}{}{Valeu, preciso de toda a ajuda que puder conseguir!}
+{326}{}{Valeu pela informação. Já vou indo.}
+
+
+# Nicole Tell-Me-Abouts generic responses
+{980}{Nic_101}{Não sabemos nada sobre isso.}
+{981}{Nic_102}{Nunca ouvimos falar disso.}
+{982}{Nic_103}{Não sabemos do que você está falando.}
+
+
+#
+# Nicole Tell-Me-Abouts
+#
+
+
+{1000}{}{Morpheus}
+{1001}{}{Nicole}
+{1002}{}{Laura}
+{1003}{}{Jake}
+{1004}{}{Biblioteca}
+{1005}{}{Deus}
+{1006}{}{Mestre}
+{1007}{}{Nightkin}
+{1008}{}{Catedral}
+{1009}{}{Adytum}
+{1010}{}{Angel's}
+{1011}{}{Seguidores}
+{1012}{}{Guerra}
+{1013}{}{Hub}
+{1014}{}{Irmandade}
+{1015}{}{Angels}
+{1016}{}{Boneyard}
+{1017}{}{Aço}
+
+{1100}{Nic_86}{Morpheus é o líder da Prole da Catedral. Ele é mau, e esse fato precisa ser exposto.}
+{1101}{Nic_87}{Não há muito a dizer.}
+{1102}{Nic_87a}{Laura é uma das nossas informantes dentro da Catedral. É extremamente leal à nossa causa.}
+{1103}{Nic_87b}{Jake é o segundo em comando.}
+{1104}{Nic_88}{Aqui dentro você encontra textos históricos e filosóficos... quase tudo. Fique à vontade para olhar.}
+{1105}{Nic_89}{A Prole da Catedral o adora. Dizem que ele só quer curar a humanidade, mas isso é mentira.}
+{1106}{Nic_90}{Ouvi muito pouco sobre ele.}
+{1107}{Nic_91}{São os servos pessoais de Morpheus. São criaturas enormes e brutas. Argh!}
+{1108}{Nic_92}{Você provavelmente já viu os hospitais deles por aí. Pregam a paz, mas há algo errado com eles. Precisamos descobrir o quê.}
+{1109}{Nic_93}{É um pequeno povoado. Fica a oeste, no Boneyard.}
+{1110}{Nic_94}{Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte.}
+{1111}{Nic_97}{Nossa história está na última estante, na prateleira de cima.}
+{1112}{Nic_98}{Tudo foi queimado, tudo foi destruído. Tentamos ensinar a paz às pessoas, para que isso nunca mais aconteça.}
+{1113}{Nic_99}{É a cidade comercial ao norte. Estamos tentando montar uma banca por lá.}
+{1114}{Nic_100}{Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles...}
+{1115}{Nic_94}{Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte.}
+{1116}{Nic_94}{Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte.}
+{1117}{Nic_100}{Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles...}
+
+{1118}{Nic_101}{Não sabemos nada sobre isso.}
+{1119}{Nic_102}{Nunca ouvimos falar disso.}
+{1120}{Nic_103}{Não sabemos do que você está falando.}

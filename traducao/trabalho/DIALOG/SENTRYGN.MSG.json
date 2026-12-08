@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/SENTRYGN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You note a security camera which seems to be active.",
+   "pt": "Você nota uma câmera de segurança que parece estar ativa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You note concealed guns tracking your movement.",
+   "pt": "Você nota armas escondidas acompanhando o seu movimento."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hidden gun ports open fire! Twisting and weaving,\r\n you manage to avoid injury!",
+   "pt": "Aberturas de tiro ocultas abrem fogo! Girando e se esquivando, você consegue evitar ferimentos!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hidden gun ports open fire! Twisting and evading,\r\n you are grazed by gunfire.",
+   "pt": "Aberturas de tiro ocultas abrem fogo! Girando e se esquivando, você leva um tiro de raspão."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You suffer ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": " damage.",
+   "pt": " de dano."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hidden gun ports open fire! Startled, you trip and\r\n fall, suffering only minor injuries.",
+   "pt": "Aberturas de tiro ocultas abrem fogo! Num susto, você tropeça e cai, sofrendo apenas ferimentos leves."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You suffer ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " damage.",
+   "pt": " de dano."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hidden gun ports open fire! You are hit!",
+   "pt": "Aberturas de tiro ocultas abrem fogo! Os tiros acertam você!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You suffer ",
+   "pt": "Você sofre "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": " damage.",
+   "pt": " de dano."
+  }
+ ]
+}

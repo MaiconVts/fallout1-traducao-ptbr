@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/MORPCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Before you is a Mach IV Computer.",
+   "pt": "À sua frente está um Computador Mach IV."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It seems as though the system is in a reboot status.",
+   "pt": "Parece que o sistema está reiniciando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The system seems to have locked up.",
+   "pt": "O sistema parece ter travado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The monitor flickers.",
+   "pt": "O monitor pisca."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The screen is showing odd color patterns.",
+   "pt": "A tela mostra padrões de cores estranhos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The computer screen is displaying small green bombs falling\r\n endlessly towards the ground.",
+   "pt": "A tela do computador exibe pequenas bombas verdes caindo sem parar em direção ao chão."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You cannot hack the screen password.",
+   "pt": "Você não consegue hackear a senha da tela."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You access some electronic notes. The most interesting is\r\n a request from the Lieutenant for \"...more human subjects to dip.\r\n Send them immediately to the Military Base.\"",
+   "pt": "Você acessa algumas anotações eletrônicas. A mais interessante é um pedido do Tenente por \"...mais sujeitos humanos para mergulhar. Enviem-nos imediatamente para a Base Militar.\""
+  }
+ ]
+}

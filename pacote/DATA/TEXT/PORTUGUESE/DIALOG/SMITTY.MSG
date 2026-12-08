@@ -1,0 +1,32 @@
+{100}{}{Você vê Smitty.}
+{101}{}{Você vê um homem grande e musculoso.}
+{102}{}{Bom dia. O que posso fazer por você?}
+{103}{}{O que você quer?}
+{104}{}{Posso saber o seu nome?}
+{105}{}{Preciso que você conserte estas peças para mim, para que eu possa consertar as suas fazendas hidropônicas.}
+{106}{}{Gostaria de comprar algo.}
+{107}{}{Posso fazer algumas perguntas?}
+{108}{}{Nada, valeu. A gente se vê.}
+{109}{}{Hã...}
+{110}{}{Recomendo dar uma olhada na loja do Tine, ao lado dos portões. Na verdade, eu não vendo nada aqui; troco com o Tine ou com os comerciantes do Hub por mercadorias.}
+{111}{}{Ora, todo mundo me chama de 'Smitty'. Provavelmente porque sou o ferreiro local.}
+{112}{}{Pergunte.}
+{113}{}{Onde conseguiu todo o equipamento da sua oficina?}
+{114}{}{O que você faz aqui?}
+{115}{}{Pode fazer armas e balas?}
+{116}{}{Mais nada, valeu.}
+{117}{}{Sinto muito, acho que não posso ajudar. Procure o Zimmerman.}
+{118}{}{Claro.}
+{119}{}{Ora, qualquer ferreiro competente consegue fazer a própria bigorna! Claro que eu aprendi o ofício mais ou menos na prática, mas fiz a maior parte das minhas ferramentas.}
+{120}{}{Principalmente faço e conserto ferramentas e utensílios. Também conserto coisas para os comerciantes do Hub. Com a ajuda do Miles, o químico, recarrego balas de vez em quando.}
+{121}{}{Bem, fabricar armas e cartuchos exige usinagem, e não tenho as ferramentas para isso. Mas, com a ajuda do Miles, o químico, posso recarregar latão usado, já que consigo moldar balas.}
+{122}{}{Sim, consigo consertar isto. Dê-me um tempo.}
+{123}{}{Aqui está. [Smitty entrega as peças consertadas.]}
+{124}{}{Já consertei as peças. Agora você precisa levá-las ao Miles.}
+{125}{}{Valeu por consertar as fazendas. Se algum dia arranjar um Fuzil de Plasma, traga aqui. Conheço uns truques que posso fazer com os injetores.}
+{126}{}{Bem, tenho um aqui mesmo.}
+{127}{}{Então você arranjou um Fuzil de Plasma!}
+{128}{}{Passe para cá que vou dar uma olhada. [Smitty pega o Fuzil de Plasma, saca as ferramentas e começa a mexer nele.]}
+{129}{}{Pronto, acho que está feito. [Smitty devolve o seu Fuzil de Plasma.] Experimente.}
+{130}{}{Como eu disse antes, se arranjar um Fuzil de Plasma e trouxer aqui, posso ajustá-lo um pouco para você.}
+{131}{}{Bom ver você de novo. Espero que esteja bem.}

@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/TERM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a highly advanced Brotherhood computer.",
+   "pt": "Você vê um computador da Irmandade altamente avançado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You are denied access to this terminal.",
+   "pt": "O acesso a este terminal foi negado a você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The lesson finishes in six hours. You feel exhausted.",
+   "pt": "A lição termina em seis horas. Você sente um cansaço enorme."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You've already absorbed as much as you can.",
+   "pt": "Você já absorveu tudo o que podia."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "You see a computer. You see some pieces that might be human flesh.",
+   "pt": "Você vê um computador. Você vê alguns pedaços que podem ser carne humana."
+  },
+  {
+   "i": 5,
+   "n": 201,
+   "som": "",
+   "en": "You fiddle with the computer for a moment, but cannot get past the\r\n security system.",
+   "pt": "Você mexe no computador por um momento, mas não consegue passar pelo sistema de segurança."
+  },
+  {
+   "i": 6,
+   "n": 202,
+   "som": "",
+   "en": "This computer is functioning perfectly.",
+   "pt": "Este computador está funcionando perfeitamente."
+  },
+  {
+   "i": 7,
+   "n": 203,
+   "som": "",
+   "en": "You find an interesting data file on a secret base to the north-west.",
+   "pt": "Você encontra um arquivo de dados interessante sobre uma base secreta a noroeste."
+  },
+  {
+   "i": 8,
+   "n": 204,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 9,
+   "n": 205,
+   "som": "",
+   "en": " experience points for hacking into this computer.",
+   "pt": " pontos de experiência por invadir este computador."
+  }
+ ]
+}

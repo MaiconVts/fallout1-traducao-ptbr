@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/KILDOOR1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You pick the lock.",
+   "pt": "Você arromba a tranca."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You attempt to pick the lock, but fail.",
+   "pt": "Você tenta arrombar a tranca, mas não consegue."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "While picking the lock, you manage to tweak the tumblers and jam it.",
+   "pt": "Ao arrombar a tranca, você acaba mexendo nos pinos e a emperra."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The door isn't locked.",
+   "pt": "A porta não está trancada."
+  }
+ ]
+}

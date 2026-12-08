@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/SECDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The security door is locked.",
+   "pt": "A porta de segurança está trancada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The security door is not locked.",
+   "pt": "A porta de segurança não está trancada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You manage to unlock the security door.",
+   "pt": "Você consegue destrancar a porta de segurança."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to unlock the security door.",
+   "pt": "Você não consegue destrancar a porta de segurança."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You manage to trigger the passive alert on the door, clamping down the\r\n electronic lock. Good job, chromo.",
+   "pt": "Você consegue acionar o alerta passivo da porta, travando a tranca eletrônica. Belo trabalho, trouxa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You gain 25 experience points for picking the lock.",
+   "pt": "Você ganha 25 pontos de experiência por arrombar a fechadura."
+  }
+ ]
+}

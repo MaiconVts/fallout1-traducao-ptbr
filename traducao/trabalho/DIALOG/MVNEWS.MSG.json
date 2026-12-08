@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/MVNEWS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The newspaper headline reads: \"Daily Life in the Village\".",
+   "pt": "A manchete do jornal diz: \"A Vida Cotidiana na Vila\"."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The newspaper machine is inexplicably jammed shut. It is very\r\n frustrating.",
+   "pt": "A máquina de jornais está inexplicavelmente emperrada. É muito frustrante."
+  }
+ ]
+}

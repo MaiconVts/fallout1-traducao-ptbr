@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/KILLSAFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see: Safe.",
+   "pt": "Você vê: Cofre."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The safe is not locked.",
+   "pt": "O cofre não está trancado."
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "Got it!",
+   "pt": "Consegui!"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Drat! Almost had it.",
+   "pt": "Droga! Quase consegui."
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "The safe is locked.",
+   "pt": "O cofre está trancado."
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "You gain 500 experience points for cracking Killian's personal safe.",
+   "pt": "Você ganha 500 pontos de experiência por arrombar o cofre pessoal do Killian."
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "You tweak the tumblers and manage to jam the lock with a pick. Just great.",
+   "pt": "Você mexe nos pinos e acaba travando a tranca com a gazua. Simplesmente ótimo."
+  }
+ ]
+}

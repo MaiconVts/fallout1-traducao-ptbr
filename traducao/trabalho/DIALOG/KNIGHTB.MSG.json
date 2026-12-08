@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/KNIGHTB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Knight",
+   "pt": "Cavaleiro"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I wonder what the old turbine engines were really like.",
+   "pt": "Eu me pergunto como eram de verdade os antigos motores de turbina."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Boy, I wish we had an automobile.",
+   "pt": "Como eu queria que tivéssemos um automóvel."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Did you know that man has been on the moon? Or, at least,\r\n I think that's what they said.",
+   "pt": "Sabia que o homem já esteve na Lua? Ou, pelo menos, foi isso que eu entendi que disseram."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Can you imagine what life would be like without technology?\r\n Well, I guess you've probably seen things pretty close to that.",
+   "pt": "Você consegue imaginar como seria a vida sem tecnologia? Bem, acho que você provavelmente já viu coisas bem próximas disso."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I can't find the file I need.",
+   "pt": "Não encontro o arquivo de que preciso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'll be a Paladin someday.",
+   "pt": "Um dia vou ser Paladino."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Talus is a skilled warrior. I would never want to have to\r\n go up against him.",
+   "pt": "O Talus é um guerreiro habilidoso. Eu nunca ia querer enfrentá-lo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Thomas is the best fighter in the Brotherhood. I bet he could\r\n kick Rhombus's butt.",
+   "pt": "O Thomas é o melhor lutador da Irmandade. Aposto que ele daria uma surra no Rhombus."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'd like to get my hands on those raiders. Show them what\r\n thieves deserve.",
+   "pt": "Eu adoraria pôr as mãos naqueles invasores. Mostrar o que os ladrões merecem."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "That's it . . . what? Oh, sorry. I can't talk right now.",
+   "pt": "É isso... o quê? Ah, desculpe. Não posso conversar agora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I wonder what would happen if I . . . huh? Oh, you made\r\n me lose my train of thought.",
+   "pt": "Eu me pergunto o que aconteceria se eu... hã? Ah, você me fez perder o raciocínio."
+  }
+ ]
+}

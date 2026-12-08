@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/GIZGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hey!",
+   "pt": "Ei!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "No weapons in here!",
+   "pt": "Sem armas aqui!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Watch it!",
+   "pt": "Cuidado!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Get 'em!",
+   "pt": "Peguem!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Quit sneaking around!",
+   "pt": "Pare de se esgueirar!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No sneaking around in here!",
+   "pt": "Nada de se esgueirar aqui dentro!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hey, you! Quit trying to hide, or get out!",
+   "pt": "Ei, você! Pare de tentar se esconder, ou saia!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hey, can I ask you a few questions?",
+   "pt": "Ei, posso fazer algumas perguntas?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can you spare a few caps?",
+   "pt": "Pode me ceder algumas Tampas?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Never mind, sorry.",
+   "pt": "Deixa pra lá, desculpe."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uuuh?",
+   "pt": "Uuuh?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm on duty. Make it quick.",
+   "pt": "Estou de serviço. Fale logo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No. Go away.",
+   "pt": "Não. Vá embora."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can you tell me about your boss?",
+   "pt": "Pode falar do seu chefe?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What else is there around this town?",
+   "pt": "O que mais tem por esta cidade?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What are you, stupid? Go away.",
+   "pt": "Qual é o seu problema? Vá embora."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No. Go beg somewhere else.",
+   "pt": "Não. Vá pedir esmola em outro lugar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Buzz off.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "We don't have a use for paupers here.",
+   "pt": "Não temos serventia pra miseráveis aqui."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Gizmo's a fair man. Pay's good, work's easy. Don't make trouble and\r\n everyone will be happy.",
+   "pt": "O Gizmo é um homem justo. O pagamento é bom, o trabalho é fácil. Não crie problema e todo mundo fica feliz."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Go catch a few drinks at the Skum Pit. Good grog. Opens at four.\r\n Now leave me alone.",
+   "pt": "Vá tomar uns goles no Skum Pitt. Pinga boa. Abre às quatro. Agora me deixe em paz."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Why don't you go shopping at Killian's? His store is southeast of here.\r\n Now beat it.",
+   "pt": "Por que não vai fazer compras na loja do Killian? Fica a sudeste daqui. Agora some."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Talk to the dealers.",
+   "pt": "Fale com os carteadores."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hey, if you wanna have a little fun, stop by the Crash House and ask\r\n for Sinthia. She's worth it.",
+   "pt": "Ei, se quiser se divertir um pouco, passe na Crash House e pergunte pela Sinthia. Vale a pena."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No cheating.",
+   "pt": "Nada de trapaça."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Debtors will be shot.",
+   "pt": "Devedores serão fuzilados."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Boy, my neck hurts.",
+   "pt": "Cara, meu pescoço dói."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "This job bites the Bone.",
+   "pt": "Este trabalho é uma droga."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I love this place.",
+   "pt": "Eu amo este lugar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Think I'll visit Sinthia tonight.",
+   "pt": "Acho que vou visitar a Sinthia hoje à noite."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Get outta here, you moron.",
+   "pt": "Saia daqui, idiota."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "No weapons in here!",
+   "pt": "Sem armas aqui!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey! You! Put your piece away!",
+   "pt": "Ei! Você! Guarde essa arma!"
+  }
+ ]
+}

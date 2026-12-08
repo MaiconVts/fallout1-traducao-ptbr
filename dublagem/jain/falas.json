@@ -1,0 +1,215 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/JAIN.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "JAIN00",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por que você perturba uma anciã da Catedral?"
+  },
+  {
+   "som": "JAIN01",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu certamente não sou a sua mãe."
+  },
+  {
+   "som": "JAIN02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como ousa falar comigo desse modo! Haverá punição pela sua insolência! Guardas!"
+  },
+  {
+   "som": "JAIN03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Talvez um dos nossos sacerdotes discuta a educação de que você precisa. Saia agora."
+  },
+  {
+   "som": "JAIN04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você estudou os sacramentos, criança?"
+  },
+  {
+   "som": "JAIN05",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então saberia que os altos anciãos da Catedral não simplesmente 'distribuem' bênçãos. Saia agora."
+  },
+  {
+   "som": "JAIN07",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Continue a zombar de mim e mandarei expulsar você."
+  },
+  {
+   "som": "JAIN08",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você pagará por essas palavras heréticas."
+  },
+  {
+   "som": "JAIN09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Suas palavras não condizem com a sua convicção. Elas queimam com a heresia que há dentro de você. Você passará pela purificação e depois o esquecimento será o seu destino."
+  },
+  {
+   "som": "JAIN10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então por que está aqui? O que traz você à Prole da Catedral?"
+  },
+  {
+   "som": "JAIN11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é membro da Prole?"
+  },
+  {
+   "som": "JAIN12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então deveria saber que não tem o que fazer aqui. Aconselho que cuide dos seus modos. Saia."
+  },
+  {
+   "som": "JAIN13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você tem interesse em se converter à nossa fé? Podemos oferecer o que ninguém mais pode..."
+  },
+  {
+   "som": "JAIN14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uma vida inteira de contentamento. A realização de saber que você trabalha para reconstruir o planeta e criar um lugar melhor para os que vierem depois."
+  },
+  {
+   "som": "JAIN15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acredite no que quiser. Só faça isso em outro lugar. Pode ir."
+  },
+  {
+   "som": "JAIN17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Zombar da nossa causa sagrada não é bem-visto. Haverá punição se continuar."
+  },
+  {
+   "som": "JAIN18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quando a Prole caminhar pela terra renascida, a sua espécie desaparecerá, herege. Saia agora."
+  },
+  {
+   "som": "JAIN19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sou totalmente desprovida de humor, mas liderar a Prole é algo que levo a sério. Lembre-se disso, por favor."
+  },
+  {
+   "som": "JAIN20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você está no lugar certo para a realização espiritual. A Prole da Catedral busca uma solução pacífica para os problemas do nosso mundo e poderia contar com a sua ajuda."
+  },
+  {
+   "som": "JAIN21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os que puderem ser trazidos para o rebanho, serão. Os que resistirem sofrerão."
+  },
+  {
+   "som": "JAIN22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Com perseverança, a Prole pode realizar qualquer coisa. Não vamos fracassar."
+  },
+  {
+   "som": "JAIN26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Blasfemo! Esta é uma Casa Sagrada! Como pôde pensar numa coisa dessas?"
+  },
+  {
+   "som": "JAIN27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bênçãos da Chama Sagrada, criança."
+  },
+  {
+   "som": "JAIN28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você já teve potencial. Aqui, não há mais lugar para você."
+  },
+  {
+   "som": "JAIN29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não há boas-vindas para você aqui. Por favor, saia."
+  },
+  {
+   "som": "JAIN30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que traz você aqui?"
+  },
+  {
+   "som": "JAIN31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você fez o quê? Você pagará por seu pecado contra a própria Chama Sagrada."
+  },
+  {
+   "som": "JAIN32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem?"
+  },
+  {
+   "som": "JAIN33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você parece delirante. Sugiro procurar um conselheiro para resolver os seus problemas."
+  },
+  {
+   "som": "JAIN204",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mandei sair. Falta-lhe audição ou compreensão?"
+  },
+  {
+   "som": "JAIN200",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Saia desta sala imediatamente ou mandarei purificar você pela Chama Sagrada."
+  },
+  {
+   "som": "JAIN202",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não há ninguém maior do que a Chama Sagrada, e somos Seus servos."
+  },
+  {
+   "som": "JAIN201",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Essa não é uma pergunta apropriada."
+  },
+  {
+   "som": "JAIN300",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Foi a purificação do planeta. A desatenção dos que vieram antes causou os fogos sagrados. Foi justiça."
+  },
+  {
+   "som": "JAIN301",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não há Mestre além da Chama Sagrada. Ela é o nosso mestre, é o Mestre de todos."
+  },
+  {
+   "som": "JAIN302",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A vontade do Santo traz o renascimento do planeta. Somos Seus filhos e cumprimos o Seu plano."
+  },
+  {
+   "som": "JAIN303",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São sagrados, pois carregam as marcas dos pecados passados como testemunhas do presente."
+  },
+  {
+   "som": "JAIN304",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como muitas outras cidades, elas abraçarão a liderança moral da Catedral."
+  },
+  {
+   "som": "JAIN305",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Dizem ter uma base religiosa, mas lhes falta aquilo que os tornaria verdadeiramente justos. O zelo deles, porém, é revigorante."
+  },
+  {
+   "som": "JAIN306",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nunca ouvi falar dessas coisas."
+  },
+  {
+   "som": "JAIN308",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Santo dos Santos. É a luz que nos guia. Ele purificará os infiéis quando o Nexo do Renascimento for alcançado."
+  },
+  {
+   "som": "JAIN309",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É a união, pela Chama Sagrada, de todos os povos, de todas as raças, e a purificação dos pagãos deste mundo."
+  }
+ ]
+}

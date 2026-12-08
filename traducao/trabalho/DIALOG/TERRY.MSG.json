@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/TERRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Terry.",
+   "pt": "Você vê Terry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The water ration is passed out at night . . . Hey, you're not\r\n a ghoul!",
+   "pt": "A ração de água ser distribuída à noite... Ei, você não necrótico!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "That's not important right now. What is important\r\n is the location of the boss.",
+   "pt": "Isso não é importante agora. O importante é a localização do chefe."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "No, I'm not.",
+   "pt": "Não, não sou."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ngh.",
+   "pt": "Ngh."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'll take you to him. Here, let me give you a hand.",
+   "pt": "Eu levar você até ele. Aqui, deixar eu dar uma mão."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'd better take you to Harry, he'll know what to do with you.",
+   "pt": "Melhor eu levar você pro Harry, ele saber o que fazer com você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hey, no talking! It disturbs my thinking.",
+   "pt": "Ei, não falar! Atrapalhar meu pensar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What time of night is it?",
+   "pt": "Que hora da noite é?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The mutant ignores you.",
+   "pt": "O mutante ignora você."
+  },
+  {
+   "i": 10,
+   "n": 1000,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 11,
+   "n": 1001,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 12,
+   "n": 1002,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 13,
+   "n": 1003,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 14,
+   "n": 1004,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 15,
+   "n": 1005,
+   "som": "",
+   "en": "Lou",
+   "pt": "Tene"
+  },
+  {
+   "i": 16,
+   "n": 1006,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 17,
+   "n": 1007,
+   "som": "",
+   "en": "Normals",
+   "pt": "Normais"
+  },
+  {
+   "i": 18,
+   "n": 1100,
+   "som": "",
+   "en": "I dunno.",
+   "pt": "Não saber."
+  },
+  {
+   "i": 19,
+   "n": 1101,
+   "som": "",
+   "en": "Yer standin in it.",
+   "pt": "Você estar dentro dela."
+  },
+  {
+   "i": 20,
+   "n": 1102,
+   "som": "",
+   "en": "He's a wus. We should just wipe out him and his ghouls.",
+   "pt": "Ele ser frouxo. A gente devia acabar com ele e os necróticos dele."
+  },
+  {
+   "i": 21,
+   "n": 1103,
+   "som": "",
+   "en": "That's here.",
+   "pt": "É aqui."
+  },
+  {
+   "i": 22,
+   "n": 1104,
+   "som": "",
+   "en": "I dunno.",
+   "pt": "Não saber."
+  },
+  {
+   "i": 23,
+   "n": 1105,
+   "som": "",
+   "en": "He Harry's boss.",
+   "pt": "Ele ser chefe do Harry."
+  },
+  {
+   "i": 24,
+   "n": 1106,
+   "som": "",
+   "en": "Wimpy things.",
+   "pt": "Coisinhas fraquinhas."
+  },
+  {
+   "i": 25,
+   "n": 1107,
+   "som": "",
+   "en": "Wimpier than ghouls.",
+   "pt": "Mais fraquinhas que necróticos."
+  }
+ ]
+}

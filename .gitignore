@@ -1,0 +1,37 @@
+# Arquivos do jogo (direitos da Interplay/Bethesda): nunca vão para o repositório
+extraido/
+backup/
+*.DAT
+*.dat
+*.ACM
+*.acm
+*.MVE
+*.mve
+# Prévias montadas sobre o vídeo original do jogo
+*.mp4
+*.mp3
+
+# Montagem dos .msg traduzidos (gerada por pipeline/msg_json.py)
+traducao/saida/
+__pycache__/
+
+# Arte do jogo traduzida (gerada por pipeline/arte.py; contém arte original da Interplay/Bethesda)
+traducao/arte-saida/
+
+# chaves de API nunca no repo
+*.key
+
+# Videos dublados e material de trabalho (contem video original da Interplay/Bethesda)
+dublagem/videos/
+*.MVE
+
+# Áudio gerado (pesado e regenerável): fica só no disco
+dublagem/**/*.wav
+dublagem/**/*.asr.json
+dublagem/*/acm/
+dublagem/*/lip/
+dublagem/*.log
+
+# o pacote de instalação vai inteiro para o repositório
+!pacote/
+!pacote/**

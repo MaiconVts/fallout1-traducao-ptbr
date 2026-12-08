@@ -1,0 +1,306 @@
+{
+ "arquivo": "DIALOG/HTWRLEON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Leon, a guard.",
+   "pt": "Você vê Leon, um guarda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What is your business here?",
+   "pt": "Qual é o seu assunto aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I must speak with Mr. Hightower.",
+   "pt": "Preciso falar com o Sr. Hightower."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I've come to kill Mr. Hightower.",
+   "pt": "Vim matar o Sr. Hightower."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What business is it of yours?",
+   "pt": "E isso lá é da sua conta?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ok.  But I'm watching you.  He's in his office.",
+   "pt": "Ok. Mas estou de olho em você. Ele está no escritório."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah... I bet you're watching me.",
+   "pt": "Sei... aposto que está mesmo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I don't like your attitude.  I'm going to have to ask you to leave.",
+   "pt": "Não gostei da sua atitude. Vou ter que pedir que se retire."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'll leave when I'm good and ready, pal!",
+   "pt": "Eu saio quando eu bem entender, camarada!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ok, I'll leave.",
+   "pt": "Ok, eu saio."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Attitude?  I'l show you attitude!!!",
+   "pt": "Atitude? Eu mostro o que é atitude!!!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Whatever it is, you can tell me.  Mr. H is busy right now.",
+   "pt": "Seja o que for, pode me contar. O Sr. H está ocupado agora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why do you have to be so difficult?",
+   "pt": "Por que você tem que ser tão difícil?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I would much rather tell him in person.  It's a matter of life and death.",
+   "pt": "Prefiro contar a ele pessoalmente. É uma questão de vida ou morte."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Decker has put a contract out on Hightower's life.",
+   "pt": "O Decker contratou alguém para matar o Hightower."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You can tell me, or you can leave.",
+   "pt": "Pode me contar, ou pode ir embora."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Who died and made you God?",
+   "pt": "Quem morreu e te fez Deus?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Decker has put a contract out on Hightower's life.",
+   "pt": "O Decker contratou alguém para matar o Hightower."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Look, I'm not tellin' you a damn thing!",
+   "pt": "Olha, não vou te contar nada, droga!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'll leave.",
+   "pt": "Eu saio."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Again?  What a fool Decker is.  Well?... I guess he's not as big a fool as the guys he hires for these jobs.  See here,\r\n check out my gun.",
+   "pt": "De novo? Que idiota o Decker. Bom... acho que ele não é tão idiota quanto os caras que contrata para esses serviços. Veja só, dê uma olhada na minha arma."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "[Leon shows you the side of his gun where 5 deep scratch marks are visible.]",
+   "pt": "[Leon mostra o lado da arma, onde se veem 5 riscos profundos.]"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Each one of these marks is for a past attempt on Hightower's life.  I bagged each and every one of them.  Tell me...\r\n do you know what this fool Decker hired looks like?",
+   "pt": "Cada uma dessas marcas é de uma tentativa anterior contra a vida do Hightower. Eu acabei com cada uma delas. Diga... você sabe como é o idiota que o Decker contratou?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "It's me, you idiot!",
+   "pt": "Sou eu, seu imbecil!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hey! Wow!  You've got scratch marks on your gun!  You're coooooool!",
+   "pt": "Ei! Uau! Você tem marcas na sua arma! Você é maaaaneiro!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thank you for the advance warning, but Mr. Hightower doesn't like strangers hangin' around.  I'm going\r\n to have to ask you to leave.",
+   "pt": "Obrigado pelo aviso antecipado, mas o Sr. Hightower não gosta de estranhos rondando por aqui. Vou ter que pedir que se retire."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "That's it?  No reward? What the hell is wrong with you people?",
+   "pt": "Só isso? Nenhuma recompensa? Qual é o problema de vocês?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You're welcome.  Goodbye.",
+   "pt": "De nada. Adeus."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Mr. Hightower is not taking any visitors.  Now leave!",
+   "pt": "O Sr. Hightower não está recebendo visitas. Agora saia!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'll leave when I'm good and ready, pal!",
+   "pt": "Eu saio quando eu bem entender, camarada!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Ok, I'll leave.",
+   "pt": "Ok, eu saio."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I really need to speak to Mr. Hightower.",
+   "pt": "Eu preciso mesmo falar com o Sr. Hightower."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Ok, buddy.  Let's go. [Leon grabs you by the arm.]",
+   "pt": "Ok, amigo. Vamos. [Leon agarra o seu braço.]"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Get your damn hands off of me!",
+   "pt": "Tire as suas malditas mãos de mim!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "All right, all right!  I'm going.",
+   "pt": "Está bem, está bem! Eu estou indo."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Wait!  I'm not finished!",
+   "pt": "Espere! Eu não terminei!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Ug!",
+   "pt": "Ug!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Rookl!",
+   "pt": "Rookl!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I have urgent news for Mr. Hightower.",
+   "pt": "Tenho notícias urgentes para o Sr. Hightower."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What are you doing here?  I'm off duty now.  Go bother someone else.",
+   "pt": "O que você está fazendo aqui? Já estou fora do serviço. Vá incomodar outra pessoa."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I was hoping your sorry hide would wander around here sometime!  Guards!",
+   "pt": "Eu esperava que o seu couro imprestável aparecesse por aqui um dia! Guardas!"
+  }
+ ]
+}

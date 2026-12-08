@@ -1,0 +1,227 @@
+{100}{}{Você vê Laura.}
+{102}{laura0m}{Olá, meu irmão. Posso ajudar neste dia glorioso?}
+{104}{laura0f}{Olá, minha irmã. Posso ajudar neste dia glorioso?}
+{105}{}{Você é a Laura?}
+{106}{}{Posso fazer algumas perguntas sobre a Prole?}
+{107}{}{Que tipo de "serviços" você oferece?}
+{108}{}{Mãe?}
+{110}{laura01a}{Que gentileza a sua, mas não, não sou. Tenho certeza de que você a encontra em outro lugar.}
+{112}{laura2}{Com certeza sou. Queria alguma coisa?}
+{113}{}{A Nicole me mandou falar com você.}
+{114}{}{Hã... não. Deixa pra lá.}
+{116}{laura3}{Nicole? Sinto muito. Não acho que conheça ninguém com esse nome.}
+{117}{}{Bem, ela me disse para falar "Red Rider".}
+{118}{}{Conhece, sim! Foi ela que me mandou!}
+{120}{laura4}{Desculpe. Eu... eu realmente não sei. Venha comigo até um lugar onde a gente possa conversar.}
+{122}{laura9}{Sinto muito pelo transtorno. Espero que não se aborreça.}
+{124}{laura10}{Tem... certeza? Hã... desculpe a curiosidade, mas parecia que você estava procurando justamente por mim.}
+{125}{}{Bem, foi a Nicole que me mandou.}
+{126}{}{Só ouvi falar de você e quis ver como era.}
+{128}{laura11}{Eu... eu sinto muito, mas esse tipo de atenção me deixa um pouco nervosa. Não sei por quê, é bobagem minha, eu sei. Bem, aproveite o passeio.}
+{130}{laura14}{Ah, eu mal sou uma autoridade. Você deveria procurar o Morpheus, o Sumo Sacerdote. Tenho certeza de que ele pode ajudar muito mais do que eu.}
+{132}{laura15}{Mas eu só quis dizer... ah... preciso ir agora.}
+{134}{laura16g}{Olá de novo! Está só passeando ou posso ajudar?}
+{136}{laura16b}{Há... alguma coisa em que eu possa ajudar?}
+{137}{}{Você é a Laura?}
+{138}{}{Posso fazer algumas perguntas sobre a Prole?}
+{139}{}{Nada, valeu.}
+{140}{}{Hã, mãe?}
+{142}{laura16a}{Não. Já conversamos sobre isso. Terá de procurar em outro lugar.}
+{144}{laura21}{Ah... que bom que me encontrou. A Nicole mandou uma lista com as informações que eu deveria descobrir.}
+{145}{}{E o que você conseguiu?}
+{147}{laura22}{Hum. São tantas coisas que eu... não sei o que você precisa nem por onde começar. Quer saber algo em particular?}
+{148}{}{Existe uma entrada secreta para o Santuário Interno da Igreja?}
+{149}{}{O que você descobriu sobre o Mestre?}
+{150}{}{Quais são os planos da Prole?}
+{151}{}{O que uma moça simpática como você faz num lugar assim?}
+{152}{}{Mais nada, valeu.}
+{154}{laura24}{Não é no Santuário Interno que você quer entrar.}
+{155}{}{Então onde?}
+{157}{laura25}{Eu segui o Morpheus por uma escada secreta nos fundos. No fim dela, o homem abre uma porta secreta.}
+{158}{}{E depois?}
+{159}{}{Pode me mostrar essa porta?}
+{161}{laura26}{Ele usa uma chave estranha para abrir e some lá dentro. Nunca tentei segui-lo.}
+{162}{}{Sabe onde fica essa chave?}
+{163}{}{Por que não?}
+{165}{laura27}{Bem, eu diria que ele a mantém consigo.}
+{166}{}{Vai me mostrar a porta agora?}
+{168}{laura28a}{Bem, claro.}
+{169}{}{Ótimo. Vamos lá.}
+{170}{}{Posso fazer mais algumas perguntas antes?}
+{172}{laura29}{Siga-me.}
+{174}{laura30a}{Certo, mas temos que andar logo.}
+{176}{laura30b}{Ah, seja breve.}
+{178}{laura31}{Acredite, se você já viu os Nightkin, saberia por quê. A não ser que não bata bem da cabeça.}
+{179}{}{Talvez eu seja, mas não tenho medo.}
+{180}{}{Posso entender. Podemos voltar às perguntas?}
+{182}{laura32}{Ah, entendi, muito engraçado. Olha só, eu estou no meio disso todo santo dia. Se você tem algum problema com o meu jeito de fazer, guarde para si. Entendeu?}
+{183}{}{E o que vai fazer? Choramingar mais um pouco?}
+{184}{}{Se é assim que você quer.}
+{185}{}{Você tem razão, desculpe. Que tal voltarmos ao assunto?}
+{187}{laura33}{Hã, pouca coisa. A Prole o adora, e às vezes uma visão enorme dele aparece na nave principal da igreja.}
+{188}{}{Então ele é real?}
+{189}{}{Parece assustador.}
+{191}{laura34}{Sim e não. Um dia eu me esgueirei até a frente e encontrei um aparelho mecânico estranho, com uma lente, debaixo do altar.}
+{192}{}{Provavelmente algum tipo de holoprojetor.}
+{193}{}{E daí?}
+{195}{laura35}{Hum... acredite, no começo foi mesmo, mas depois me esgueirei até o altar quando ninguém estava vendo e olhei. Tem um aparelho embaixo, com fios e uma lente grande.}
+{196}{}{Provavelmente algum tipo de holoprojetor.}
+{197}{}{E daí?}
+{199}{laura36}{Então tenho quase certeza de que esse Mestre é de carne e osso. E acho que sei onde ele está.}
+{200}{}{Onde?}
+{202}{laura37}{De vez em quando, o Morpheus desce por uma escada secreta que leva ao subsolo da Igreja. E entra por uma porta secreta com algum tipo de chave. Acho que o Mestre está lá embaixo.}
+{203}{}{Pode me mostrar essa escada agora mesmo?}
+{204}{}{Sabe onde fica essa chave?}
+{206}{laura38}{Agora isso é assustador. O Morpheus prega que a terra deve ser "purgada dos infiéis" e outras baboseiras do tipo. Acho que eles planejam dominar tudo!}
+{207}{}{Eles conseguem?}
+{208}{}{Qual é o primeiro alvo deles?}
+{210}{laura39}{Bem, pode ser. Eles têm membros de sobra, e os hospitais das cidades estão abarrotados de armas e explosivos.}
+{211}{}{Precisamos avisar os Seguidores.}
+{212}{}{O que você vai fazer?}
+{214}{laura40}{Era o que eu pretendia. Na verdade, quando terminarmos aqui, vou para lá.}
+{215}{}{Uma pergunta rápida?}
+{216}{}{Então vou deixar você ir.}
+{218}{laura41}{Certo. Boa sorte!}
+{220}{laura42}{Bem, vou avisar a Nicole. E, com sorte, os Seguidores podem mandar ajuda para as outras cidades.}
+{221}{}{Gostaria de fazer mais algumas perguntas antes.}
+{222}{}{Certo, deixo você ir, então.}
+{224}{laura43}{Adytum... aquela cidade não tem a menor chance.}
+{225}{}{E os Seguidores?}
+{226}{}{Posso ajudar Adytum?}
+{228}{laura44}{A Prole não acha que somos uma ameaça grande o bastante. Vamos mostrar a eles.}
+{229}{}{Bom. O que pretende fazer?}
+{230}{}{Posso ajudar Adytum de alguma forma?}
+{232}{laura45}{Pode, chegando até o Mestre. "Corte a cabeça da cobra e ela não se enrola em você", como dizia minha avó. Ela era meio difícil de lidar.}
+{233}{}{Como chego até ele?}
+{234}{}{Certo. Preciso de mais algumas respostas antes de você ir.}
+{235}{}{Estou indo.}
+{237}{laura46}{Eles planejam dominar todas as cidades!}
+{238}{}{Quais?}
+{240}{laura47}{Adytum já caiu. O Hub é o próximo.}
+{241}{}{O que os Seguidores estão fazendo enquanto isso?}
+{242}{}{Droga. O que eu posso fazer?}
+{244}{laura48}{Mandamos um grupo para ajudar Adytum, e todos foram aniquilados. A Nicole mandou outro para o Hub. Só espero que cheguem a tempo.}
+{245}{}{Droga. O que eu posso fazer?}
+{247}{laura49}{Eles já acabaram com o Hub e Adytum! Acho que os Seguidores são os próximos, então estamos preparando nossa defesa.}
+{248}{}{Então por que você está aqui?}
+{249}{}{O que eu posso fazer?}
+{251}{laura50}{Estou aqui para ficar de olho na Prole.}
+{252}{}{O que eu posso fazer?}
+{254}{laura51}{A Prole está montando hospitais por todo lado. Hmpf. Acho que estão tentando fazer as pessoas confiarem neles.}
+{255}{}{Está dando certo?}
+{256}{}{Tem como impedi-los?}
+{257}{}{Essa é a maior idiotice que já ouvi!}
+{259}{laura52}{Ah, com certeza parece que sim. As pessoas estão correndo para a Igreja deles. Elas não veem que é uma fachada?}
+{260}{}{Tem certeza de que é?}
+{261}{}{Como posso detê-los?}
+{263}{laura53}{Para começar, as pessoas parecem desaparecer muito por aqui, enquanto o número de Nightkin cresce devagar.}
+{264}{}{Por quê?}
+{265}{}{Não parece bom. Mas preciso de mais respostas antes de agir.}
+{267}{laura54}{Não sei. É isso que você veio descobrir, não é?}
+{269}{laura55}{Encontre o Mestre e acabe com ele!}
+{270}{}{O que você descobriu sobre esse Mestre?}
+{271}{}{Eu vou.}
+{273}{laura56}{Hum, espero mesmo que sim. Agora, mais alguma pergunta?}
+{275}{laura57}{Na verdade, é uma boa forma de manipular as pessoas, e esse Mestre é muito bom nisso.}
+{276}{}{Não, quis dizer que essa é a maior idiotice que já ouvi de você. Isso é paranoia sua, não é?}
+{277}{}{Bem, eu vou detê-lo.}
+{278}{}{Como posso impedir isso?}
+{280}{laura58}{Como é?}
+{281}{}{Você ouviu.}
+{282}{}{Deixa pra lá.}
+{284}{laura59}{Certo, então. Boa sorte!}
+{286}{laura60}{Hã, rá... Esperando desesperadamente que alguém use essa cantada patética comigo.}
+{288}{laura61a}{Então, o que posso fazer por você agora?}
+{290}{laura61b}{Ah, o que foi agora?}
+{291}{}{Preciso fazer mais algumas perguntas.}
+{292}{}{Nada, valeu.}
+{294}{laura62}{O que está fazendo? Largue isso!}
+{296}{laura63}{Ei! Saia daqui!}
+{297}{}{Ou o quê?}
+{298}{}{Desculpe, já vou.}
+{300}{laura64}{Pare com isso!}
+{302}{laura65}{O que... o que você está fazendo aqui? Precisa sair!}
+{303}{}{Não, saia você!}
+{304}{}{Certo, já vou.}
+{306}{laura67}{Hã... não tenho certeza disso. Vá falar com a Nicole.}
+{308}{laura67a}{Não tenho certeza disso. Vá falar com um Sumo Sacerdote.}
+{309}{}{Bem, como eu disse...}
+{310}{}{Eu disse que...}
+{311}{}{Bem, como eu disse antes...}
+{312}{}{Como eu disse antes...}
+{313}{}{Bem, tenho certeza de que já falei isso, mas...}
+{314}{}{Tá bom! Eu já falei isso...}
+{315}{}{Ah, de novo? Bem, eu disse que...}
+{316}{}{De novo? Já falei isso...}
+{317}{}{Ai, meu Deus, isso é muito perturbador. Simplesmente não vou repetir.}
+{318}{}{Tá bom! Tá bom! Está com problema de audição? Leia meus lábios: não vou repetir isso.}
+{319}{}{Acho que já chega. Não vou repetir.}
+{320}{}{Não está ouvindo, é? Que pena, não vou repetir.}
+{321}{}{Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!}
+{322}{}{A Nicole provavelmente falou de nós. Estamos tentando colocar algum juízo naqueles idiotas cabeças-duras, armados e violentos... Ah, presentes excluídos, claro.}
+{323}{}{Bem, não sei de quem você está falando.}
+{324}{}{Ela lidera os Seguidores. Tem uma vontade forte. Eu confio nela.}
+{325}{}{Os outros são tão simpáticos! É maravilhoso aqui. Pertencemos a este lugar, fazemos um bom trabalho...}
+{326}{}{Ah, eles são como uma praga no mundo. A maioria é um desperdício, e alguns são simplesmente maus.}
+{327}{}{Adytum não é uma cidade a oeste daqui?}
+{328}{}{Adytum fica um pouco a oeste daqui. E as pessoas de lá... bem, são meio paranoicas, então não espere uma recepção hospitaleira.}
+{329}{}{Ah, ele é maravilhoso. Ele nos lidera. Você deveria falar com ele!}
+{330}{}{Ele prega paz, iluminação e toda essa baboseira, mas é um canalha. Sem dúvida.}
+{331}{}{Ah, nem sei como descrevê-lo. O Morpheus nos lidera. Ele pode responder melhor à sua pergunta.}
+{332}{}{Ah, sim, o Mestre, o deus que esses malucos adoram. Pessoalmente, não acho que seja um deus, só alguém que gosta de manipular todo mundo.}
+{333}{}{Nightkin? Não sei do que está falando.}
+{334}{}{São os capangas grandes e feios do Mestre e do Morpheus.}
+{335}{}{Os quê?}
+{336}{}{O quê, você não percebeu que é o Mestre?}
+{337}{}{É o lugar grande na ponta norte da igreja, onde o Morpheus faz todas as cerimônias. Eu já estive lá, é maravilhoso!}
+{338}{}{Fica na ponta norte da igreja. Já vi o Morpheus fazer o showzinho dele lá.}
+{339}{}{Ah, você não pode ir lá. É onde o Morpheus medita.}
+{340}{}{É onde o Morpheus e seus capangas ficam. Ninguém pode subir lá, porém.}
+{341}{}{Eles se provaram para a Igreja. O resto de nós aspira a isso.}
+{342}{}{Ah, sim, esses são os que sobreviveram à tortura e sabe-se lá o que mais. Totalmente de cérebro lavado e fazem tudo o que mandam.}
+{343}{}{São os sumos sacerdotes.}
+{344}{}{Ah, esses são os sumos sacerdotes. Até agora acho que só existem 13, mas não tenho certeza.}
+{345}{}{Isso não é importante.}
+{346}{}{Isso não é importante.}
+{347}{}{Sinto muito. Simplesmente não tenho tempo para isso.}
+{348}{}{Não temos tempo para falar disso! Fique no assunto.}
+{349}{}{Não sei por que você quer falar disso.}
+{350}{}{Fique no assunto em questão.}
+
+
+
+
+#
+# Laura Tell-Me-Abouts
+#
+
+
+{1000}{}{Seguidores}
+{1001}{}{Nicole}
+{1002}{}{Catedral}
+{1003}{}{Morpheus}
+{1004}{}{Mestre}
+{1005}{}{Nightkin}
+{1006}{}{Escuridão}
+{1007}{}{Auditório}
+{1008}{}{Santuário}
+{1009}{}{Servitors}
+{1010}{}{Ordem}
+{1011}{}{Apocalipse}
+{1012}{}{Deus}
+{1013}{}{Mutantes}
+
+{1100}{laura74}{Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!}
+{1101}{laura75}{Bem, não sei de quem você está falando.}
+{1102}{laura76a}{Os outros são tão simpáticos! É maravilhoso aqui. Pertencemos a este lugar, fazemos um bom trabalho...}
+{1103}{laura78}{Ah, ele é maravilhoso. Ele nos lidera. Você deveria falar com ele!}
+{1104}{laura79}{Ah, nem sei como descrevê-lo. O Morpheus nos lidera. Ele pode responder melhor à sua pergunta.}
+{1105}{laura80}{Nightkin? Não sei do que está falando.}
+{1106}{laura81}{Os quê?}
+{1107}{laura82}{É o lugar grande na ponta norte da igreja, onde o Morpheus faz todas as cerimônias. Eu já estive lá, é maravilhoso!}
+{1108}{laura83}{Ah, você não pode ir lá. É onde o Morpheus medita.}
+{1109}{laura84}{Eles se provaram para a Igreja. O resto de nós aspira a isso.}
+{1110}{laura85}{São os sumos sacerdotes.}
+{1111}{laura74}{Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!}
+{1112}{laura81}{Os quê?}
+{1113}{laura80}{Nightkin? Não sei do que está falando.}

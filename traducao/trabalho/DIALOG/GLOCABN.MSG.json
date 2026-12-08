@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/GLOCABN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a cabinet.",
+   "pt": "Você vê um armário."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There seems to be an electronic lock on this cabinet.",
+   "pt": "Parece haver uma fechadura eletrônica neste armário."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You easily unlock the cabinet.",
+   "pt": "Você destrava o armário com facilidade."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This lock seems more troublesome than you first believed.",
+   "pt": "Esta fechadura parece mais complicada do que você imaginou a princípio."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You easily bypass the lock on the cabinet.",
+   "pt": "Você contorna com facilidade a fechadura do armário."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This lock seems more troublesome than you first believed.",
+   "pt": "Esta fechadura parece mais complicada do que você imaginou a princípio."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "That skill does not effect the cabinet.",
+   "pt": "Essa perícia não afeta o armário."
+  }
+ ]
+}

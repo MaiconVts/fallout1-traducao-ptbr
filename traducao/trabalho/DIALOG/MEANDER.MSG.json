@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/MEANDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey, you gonna eat that dead rat?",
+   "pt": "Ei, você vai comer esse rato morto?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Have you seen my dog, Elvis? He's around here somewhere.",
+   "pt": "Você viu o meu cachorro, o Elvis? Ele está por aqui em algum lugar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Arrrr!",
+   "pt": "Arrrr!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Grrrrr!",
+   "pt": "Grrrrr!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm gonna gnaw your bones!",
+   "pt": "Vou roer os seus ossos!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Death! Death! Death!",
+   "pt": "Morte! Morte! Morte!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hey, did you hear that Set was offed?",
+   "pt": "Ei, você ouviu falar que o Set foi eliminado?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Set's dead. Set's dead. Set's dead . . .",
+   "pt": "O Set morreu. O Set morreu. O Set morreu..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "There's enough water to go around for everyone.\r\n Set makes sure of that.",
+   "pt": "Tem água suficiente para todo mundo. O Set garante isso."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I heard that the mutants got ran out of town.",
+   "pt": "Ouvi dizer que os mutantes foram expulsos da cidade."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ever since the mutants left, it's been better.",
+   "pt": "Desde que os mutantes foram embora, tá melhor."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  }
+ ]
+}

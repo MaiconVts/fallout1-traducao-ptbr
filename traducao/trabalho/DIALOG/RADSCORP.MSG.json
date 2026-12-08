@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/RADSCORP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The Rad Scorpion beckons you to come closer.",
+   "pt": "O Escorpião Radioativo faz sinal para você se aproximar."
+  }
+ ]
+}

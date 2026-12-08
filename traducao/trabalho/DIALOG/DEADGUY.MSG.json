@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/DEADGUY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Hubbian.",
+   "pt": "Você vê um habitante do Hub."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I can't believe I'm alive and I CAN'T believe you took them all out! Wait, what am I saying?  I'm alive,\r\n aren't I? I'll believe anything you tell me right now.",
+   "pt": "Não acredito que estou vivo e NÃO acredito que você acabou com todos eles! Espera, o que estou dizendo? Estou vivo, não estou? Vou acreditar em qualquer coisa que você me disser agora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm going to kill you now.",
+   "pt": "Vou te matar agora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Give me all your money!",
+   "pt": "Me dê todo o seu dinheiro!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Clean up your life and get out of here or I'll finish you off, too!",
+   "pt": "Endireite a sua vida e dê o fora daqui ou eu acabo com você também!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uk?",
+   "pt": "Uk?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh, but?  You? (sigh) Okay, do it quickly please. I hate pain.",
+   "pt": "Hã, mas? Você? (suspiro) Tudo bem, faça rápido, por favor. Eu odeio dor."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuque!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Okay.  (He gives you 20 hub bucks.)  Can I go now?",
+   "pt": "Tudo bem. (Ele lhe entrega 20 Hub Bucks.) Posso ir agora?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uh, why?",
+   "pt": "Hã, por quê?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Because I said so!  Do you have a problem with that?",
+   "pt": "Porque eu mandei! Algum problema com isso?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Okay, you can leave.",
+   "pt": "Tudo bem, pode ir."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No, sorry, sir!  Please don't hurt me -- I don't like pain!",
+   "pt": "Não, desculpe, senhor! Por favor, não me machuque -- eu não gosto de dor!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No, sorry, ma'am!  Please don't hurt me -- I don't like pain!",
+   "pt": "Não, desculpe, senhora! Por favor, não me machuque -- eu não gosto de dor!"
+  },
+  {
+   "i": 16,
+   "n": 118,
+   "som": "",
+   "en": "Are you stupid? I mean, thanks an awful lot for saving my life, kind sir.  I've got to be going now. Bye.",
+   "pt": "Você é burro? Quer dizer, muitíssimo obrigado por salvar a minha vida, gentil senhor. Tenho que ir agora. Tchau."
+  },
+  {
+   "i": 17,
+   "n": 119,
+   "som": "",
+   "en": "Are you stupid? I mean, thanks an awful lot for saving my life, kind ma'am.  I've got to be going now. Bye.",
+   "pt": "Você é burra? Quer dizer, muitíssimo obrigado por salvar a minha vida, gentil senhora. Tenho que ir agora. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 122,
+   "som": "",
+   "en": "Yes . . . yes . . . yes sir.  I'll never do anything bad, ever again!  I . . . I won't cheat. I won't lie, blackmail, rob, murder or kidnap.",
+   "pt": "Sim... sim... sim, senhor. Nunca mais vou fazer nada de ruim, nunca! Eu... eu não vou trapacear. Não vou mentir, chantagear, roubar, matar nem sequestrar."
+  },
+  {
+   "i": 19,
+   "n": 123,
+   "som": "",
+   "en": "Yes . . . ye . . . yes ma'am.  I'll never do anything bad, ever again!  I . . . I won't cheat. I won't lie, blackmail, rob, murder or kidnap.",
+   "pt": "Sim... si... sim, senhora. Nunca mais vou fazer nada de ruim, nunca! Eu... eu não vou trapacear. Não vou mentir, chantagear, roubar, matar nem sequestrar."
+  },
+  {
+   "i": 20,
+   "n": 126,
+   "som": "",
+   "en": "Just get out of here!",
+   "pt": "Saia daqui de uma vez!"
+  },
+  {
+   "i": 21,
+   "n": 127,
+   "som": "",
+   "en": "You're a liar!",
+   "pt": "Você está mentindo!"
+  },
+  {
+   "i": 22,
+   "n": 128,
+   "som": "",
+   "en": "Yes, sir!",
+   "pt": "Sim, senhor!"
+  },
+  {
+   "i": 23,
+   "n": 129,
+   "som": "",
+   "en": "Yes, ma'am!",
+   "pt": "Sim, senhora!"
+  }
+ ]
+}

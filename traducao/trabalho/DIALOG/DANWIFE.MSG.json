@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/DANWIFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Dan's wife.",
+   "pt": "Você vê a esposa de Dan."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm not supposed to talk to anyone.  Please see my husband.",
+   "pt": "Eu não devo falar com ninguém. Por favor, procure o meu marido."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm sorry, you need to speak with my husband.",
+   "pt": "Desculpe, você precisa falar com o meu marido."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You horrible man, why did you do this? You killed my Danny!",
+   "pt": "Seu monstro, por que fez isso? Você matou o meu Danny!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You horrible woman, why did you do this? You killed my Danny!",
+   "pt": "Sua monstra, por que fez isso? Você matou o meu Danny!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Dan's crying wife.",
+   "pt": "Você vê a esposa chorosa de Dan."
+  }
+ ]
+}

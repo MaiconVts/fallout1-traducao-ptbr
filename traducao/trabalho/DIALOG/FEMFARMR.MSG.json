@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/FEMFARMR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a farmer.",
+   "pt": "Você vê uma fazendeira."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi there, stranger. Like my crops?",
+   "pt": "Olá, viajante. Gostou das minhas plantações?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good morning to you!",
+   "pt": "Bom dia pra você!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Good afternoon!",
+   "pt": "Boa tarde!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Evening, friend!",
+   "pt": "Boa noite, viajante!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nice day, isn't it?",
+   "pt": "Belo dia, não acha?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This soil is much healthier than it looks.",
+   "pt": "Esta terra é bem mais saudável do que parece."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm trying to save these trees and I think it's working.",
+   "pt": "Estou tentando salvar estas árvores e acho que está dando certo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "There should be a fertilizer caravan.  Now there's some money.",
+   "pt": "Devia haver uma caravana de fertilizante. Aí sim seria dinheiro."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Come on in, there's plenty of room.",
+   "pt": "Pode entrar, tem bastante espaço."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "It's a little chilly out there; have a seat.",
+   "pt": "Está um pouco frio lá fora; sente-se."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Farming suits me.",
+   "pt": "Plantar combina comigo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Did you know plants grow better when you're nice to them?",
+   "pt": "Sabia que as plantas crescem melhor quando a gente é gentil com elas?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I wish I had a little more land.",
+   "pt": "Queria ter um pouco mais de terra."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Did you know there used to be large bodies of drinkable water?",
+   "pt": "Sabia que já existiram grandes extensões de água potável?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I've read about rivers. I sure wish I had one next to my fields.",
+   "pt": "Já li sobre rios. Queria muito ter um ao lado das minhas plantações."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I wish the days were longer; there's so much to do.",
+   "pt": "Queria que os dias fossem mais longos; tem tanta coisa pra fazer."
+  }
+ ]
+}

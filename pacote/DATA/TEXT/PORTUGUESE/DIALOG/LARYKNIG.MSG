@@ -1,0 +1,35 @@
+{100}{}{Você vê um Cavaleiro.}
+{101}{}{Olá, Iniciante. Eu sou o Larry, em que posso ajudar?}
+{102}{}{A Vree disse que você poderia me mostrar uma pistola laser?}
+{103}{}{A Vree disse que você poderia me dar uma pistola laser.}
+{104}{}{Ug.}
+{105}{}{Hã, certo...}
+{106}{}{Ah, sim. Estas coisas são ótimas. O alcance é... bem, até onde a vista alcança. (Larry continua falando por horas, ao que parece, mas você acaba aprendendo algumas coisas sobre o uso de armas de energia.)}
+{107}{}{Hã? Mas ela sabe que elas ainda não estão prontas... Ah, ela deve ter querido dizer mostrar. Sim, posso mostrar. Veja, ela funciona com células de energia que são feitas de... (Larry continua por horas, ao que parece, mas você acaba aprendendo algumas coisas sobre armas de energia.)}
+{108}{}{Claro que disse. Acho melhor você ir embora.}
+{109}{}{Não gosto de mentirosos, por favor, saia.}
+{200}{}{Isto não está certo de jeito nenhum.}
+{201}{}{Pronto.}
+{202}{}{O mecanismo de disparo não para de travar.}
+{203}{}{Agora sim, muito melhor.}
+{204}{}{Quase lá.}
+{205}{}{Isto vai demorar um pouco.}
+{206}{}{Era esse o problema!}
+{207}{}{John, acho que isolei o problema.}
+{208}{}{Droga!}
+{209}{}{Poxa!}
+{210}{}{Foi culpa minha!}
+{211}{}{Estou bem.}
+{212}{}{Certo, isso doeu.}
+{213}{}{Foi de propósito.}
+{214}{}{Por que isso continua acontecendo?}
+{215}{}{Meus olhos!}
+{216}{}{Você não é um Cavaleiro.}
+{217}{}{Preciso falar com um Cavaleiro.}
+{218}{}{Não entendo, as células de energia não param de entrar em curto.}
+{219}{}{É melhor ficar longe, isto pode ser perigoso.}
+{220}{}{Por favor, não me distraia.}
+{221}{}{Cuidado onde pisa.}
+{222}{}{Você se perdeu?}
+{223}{}{Desculpe, não posso conversar agora.}
+{300}{}{Armas de Energia aumentou 5%.}

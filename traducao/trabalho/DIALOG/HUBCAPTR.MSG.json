@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/HUBCAPTR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a seedy looking person.",
+   "pt": "Você vê uma pessoa de aparência suspeita."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Get out of here!",
+   "pt": "Dê o fora daqui!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You want a bullet through that thick skull of yours?",
+   "pt": "Quer uma bala atravessando essa sua cabeça dura?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That's it!",
+   "pt": "Chega!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Eat this!",
+   "pt": "Toma essa!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Have you ever danced with the devil in the pale moonlight?",
+   "pt": "Você já dançou com o diabo sob o luar pálido?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Step right up, stranger!",
+   "pt": "Aproxime-se, viajante!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ride my bullet, son…",
+   "pt": "Monte na minha bala, moleque..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Ride my bullet, bitch…",
+   "pt": "Monte na minha bala, desgraçada..."
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{100}{}{Armadura de Couro}
+{101}{}{A vestimenta básica, toda de couro. Feita com capricho em couro curtido de Brahmin.}
+{200}{}{Armadura de Metal}
+{201}{}{Placas de metal polido, unidas de forma tosca para formar uma armadura.}
+{300}{}{Armadura Potente}
+{301}{}{Uma armadura completa e autônoma, de tecnologia avançada. Alimentada por um microrreator de fusão, com combustível para cem anos.}
+{400}{}{Faca}
+{401}{}{Uma arma de lâmina afiada, para cortar e perfurar. FOR mín.: 2.}
+{500}{}{Clava}
+{501}{}{Um cassetete militar ou policial. Madeira maciça. FOR mín.: 3.}
+{600}{}{Marreta}
+{601}{}{Um martelo grande, de cabo comprido. Muito popular entre os mais musculosos. FOR mín.: 6.}
+{700}{}{Lança}
+{701}{}{Uma arma de haste com ponta afiada como navalha. O cabo é de madeira e a ponta, de aço trabalhado. FOR mín.: 4.}
+{800}{}{Pistola 10mm}
+{801}{}{Uma pistola semiautomática Colt 6520 10mm. Cada puxada do gatilho recarrega a arma automaticamente até o carregador esvaziar. Só tiro simples, com a potente munição 10mm. FOR mín.: 3.}
+{900}{}{Submetralhadora 10mm}
+{901}{}{Submetralhadora H&K MP9 (variante 10mm). Uma submetralhadora de porte médio, capaz de tiro simples e rajada. FOR mín.: 4.}
+{1000}{}{Fuzil de Caça}
+{1001}{}{Um fuzil semiautomático Colt Rangemaster, calibre .223. Só tiro simples. FOR mín.: 5.}
+{1100}{}{Lança-Chamas}
+{1101}{}{Um lança-chamas Flambe 450, versão para caça de pragas. Dispara um jato curto de líquido inflamável extremamente quente. Precisa de combustível especial para funcionar direito. FOR mín.: 6.}
+{1200}{}{Minigun}
+{1201}{}{Uma Minigun pessoal Rockwell CZ53. Uma metralhadora de vários canos que dispara munição 5mm a mais de 60.000 tiros por minuto. FOR mín.: 7.}
+{1300}{}{Lança-Foguetes}
+{1301}{}{Um lança-foguetes Rockwell BigBazooka, com gatilho de luxo de 3 libras. Dispara foguetes AP ou explosivos. FOR mín.: 6.}
+{1400}{}{Foguete Explosivo}
+{1401}{}{Um foguete com uma grande ogiva explosiva.}
+{1500}{}{Fuzil de Plasma}
+{1501}{}{Um Fuzil de Plasma Winchester Modelo P94. Uma arma de energia de uso industrial, que dispara projéteis de plasma superaquecido por um cano supercondutor. Alimentado por Células de Microfusão. FOR mín.: 6.}
+{1600}{}{Pistola Laser}
+{1601}{}{Uma Pistola Laser Wattz 1000. Modelo civil, então a potência é menor que a das versões militares ou policiais. Usa células de energia pequenas. FOR mín.: 3.}
+{1700}{}{Armadura de Combate}
+{1701}{}{Armadura de alta tecnologia, feita de polímeros defensivos avançados.}
+{1800}{}{Desert Eagle .44}
+{1801}{}{Uma antiga pistola Desert Eagle, em .44 Magnum. O interesse dos filmes do fim do século XX fez dela uma das armas de mão mais populares de todos os tempos. FOR mín.: 4.}
+{1900}{}{Pedra}
+{1901}{}{É uma pedra. O modelo da Granite-Inc. é uma versão melhorada. FOR mín.: 1.}
+{2000}{}{Pé de Cabra}
+{2001}{}{Uma peça de metal bem sólida e pesada, feita para fazer alavanca. Ou para bater em cabeças. FOR mín.: 5.}
+{2100}{}{Soco-Inglês}
+{2101}{}{Uma empunhadura endurecida para os nós dos dedos, feita de aço. Protege a sua mão e causa mais dano no combate desarmado. FOR mín.: 1.}
+{2200}{}{Pistola 14mm}
+{2201}{}{Uma pistola automática Sig-Sauer 14mm. Arma de mão grande, de tiro simples. Acabamento excelente. FOR mín.: 4.}
+{2300}{}{Fuzil de Assalto}
+{2301}{}{Um Fuzil de Assalto AK-112 5mm. Um modelo militar antigo, fora de uso na época da guerra. Dispara tiro simples ou rajada, com a munição 5mm de alta velocidade. FOR mín.: 5.}
+{2400}{}{Pistola de Plasma}
+{2401}{}{Pistola de Plasma Glock 86. Projetada pela IA Gaston Glock. Dispara um pequeno projétil de plasma superaquecido. Alimentada por uma célula de energia pequena. FOR mín.: 4.}
+{2500}{}{Granada de Fragmentação}
+{2501}{}{Uma granada de fragmentação comum. Contém uma pequena quantidade de alto explosivo, e o próprio invólucro forma a maior parte dos fragmentos que causam dano. Explode no impacto. FOR mín.: 3.}
+{2600}{}{Granada de Plasma}
+{2601}{}{Uma unidade de lançamento de plasma selada magneticamente, com explosivos detonadores. Cria uma explosão de plasma superaquecido no impacto. FOR mín.: 4.}
+{2700}{}{Granada de Pulso}
+{2701}{}{Uma granada de pulso eletromagnético, que gera um campo magnético intenso ao detonar. Não afeta criaturas biológicas. Espoleta de contato. FOR mín.: 4.}
+{2800}{}{Laser Gatling}
+{2801}{}{Um Laser Gatling H&K L30. Projetado especificamente para uso militar, estava em fase de protótipo no início da Guerra. Os vários canos permitem disparar por mais tempo antes de superaquecer. Alimentado por Células de Microfusão. FOR mín.: 6.}
+{2900}{}{10mm JHP}
+{2901}{}{Munição. Calibre: 10mm, ponta oca encamisada.}
+{3000}{}{10mm AP}
+{3001}{}{Munição. Calibre: 10mm, perfurante.}
+{3100}{}{Magnum .44 JHP}
+{3101}{}{Um bloco de munição, calibre .44 Magnum, ponta oca.}
+{3200}{}{Combustível de Lança-Chamas}
+{3201}{}{Um cilindro com um combustível líquido extremamente inflamável para lança-chamas.}
+{3300}{}{14mm AP}
+{3301}{}{Munição de grosso calibre. 14mm perfurante.}
+{3400}{}{.223 FMJ}
+{3401}{}{Uma caixa de munição, calibre .223, totalmente encamisada.}
+{3500}{}{5mm JHP}
+{3501}{}{Um bloco de munição pequena e leve. Calibre: 5mm, ponta oca encamisada.}
+{3600}{}{5mm AP}
+{3601}{}{Um bloco de munição de calibre pequeno. 5mm perfurante.}
+{3700}{}{Foguete AP}
+{3701}{}{Uma ogiva de foguete com um explosivo menor, mas feita para perfurar blindagem.}
+{3800}{}{Célula de Energia Pequena}
+{3801}{}{Uma pequena unidade autônoma de armazenamento de energia.}
+{3900}{}{Célula de Microfusão}
+{3901}{}{Uma unidade de produção de energia de tamanho médio. Uma usina de fusão autônoma.}
+{4000}{}{Stimpak}
+{4001}{}{Um narco de cura. Quando injetado, cura na hora ferimentos leves.}
+{4100}{}{Tampas de Garrafa}
+{4101}{}{Este saco guarda as suas tampas de garrafa.}
+{4200}{}{Refrigerador}
+{4201}{}{Um refrigerador. Sem líquido refrigerante.}
+{4300}{}{Caixa de Gelo}
+{4301}{}{Uma caixa de gelo antiga. As dobradiças estão em bom estado.}
+{4400}{}{Caixa de Gelo}
+{4401}{}{Uma caixa de gelo antiga. As dobradiças estão em bom estado.}
+{4500}{}{Faca de Arremesso}
+{4501}{}{Uma faca balanceada especificamente para arremesso. Feita de titânio e afiada a laser. FOR mín.: 3.}
+{4600}{}{Saco}
+{4601}{}{Um saco de tamanho médio. Feito de pelos de Brahmin trançados.}
+{4700}{}{Kit de Primeiros Socorros}
+{4701}{}{Um pequeno kit com equipamento médico básico. Bandagens, ataduras, spray antisséptico e mais.}
+{4800}{}{RadAway}
+{4801}{}{Uma solução química que se liga às partículas de radiação e as elimina do seu organismo. Leva tempo para fazer efeito.}
+{4900}{}{Antídoto}
+{4901}{}{Um frasco com um antídoto caseiro contra veneno. Um líquido leitoso com pedaços de carne de Escorpião Radioativo boiando.}
+{5000}{}{Item Reservado}
+{5001}{}{Este é um item reservado. NÃO USE.}
+{5100}{}{Dinamite}
+{5101}{}{Um alto explosivo, feito de nitroglicerina misturada com uma substância absorvente, o kieselguhr. Inclui um timer.}
+{5200}{}{Contador Geiger}
+{5201}{}{Um Contador Geiger Wattz Electronics modelo C-Radz. Detecta a presença e a intensidade de campos de radiação.}
+{5300}{}{Mentats}
+{5301}{}{Uma caixinha de narcos que alteram a mente. Aumentam as funções ligadas à memória e aceleram outros processos mentais. Causam dependência.}
+{5400}{}{Stealth Boy}
+{5401}{}{Um dispositivo pessoal de furtividade RobCo Stealth Boy 3001. Gera um campo modulado que transmite a luz refletida de um lado de um objeto para o outro.}
+{5500}{}{Chip de Água}
+{5501}{}{Um chip de computador de controle de purificação de água. Lembra muito o chip de que o seu Refúgio precisa.}
+{5600}{}{Plaquetas}
+{5601}{}{Um conjunto de plaquetas de identificação militar. O nome Darkwater dá para ler, mas pouca coisa além disso.}
+{5700}{}{Escuta}
+{5701}{}{Um microfone em miniatura com um dispositivo transmissor.}
+{5800}{}{Fita}
+{5801}{}{Um holodisco da Wattz Electronics. Este em particular parece estar em péssimo estado.}
+{5900}{}{Sensor de Movimento}
+{5901}{}{Um sensor de movimento Wattz Electronics modelo C-U. Detecta o movimento de matéria biológica a alguns metros de distância, usando um radar sintonizado.}
+{6000}{}{Estante de Livros}
+{6001}{}{Uma estante de livros de madeira.}
+{6100}{}{Estante de Livros}
+{6101}{}{Uma estante de livros de madeira.}
+{6200}{}{Estante de Livros}
+{6201}{}{Uma estante de livros de madeira.}
+{6300}{}{Estante de Livros}
+{6301}{}{Uma estante de livros de madeira.}
+{6400}{}{Estante de Livros}
+{6401}{}{Uma estante de livros de madeira.}
+{6500}{}{Estante de Livros}
+{6501}{}{Uma estante de livros de madeira.}
+{6600}{}{Mesa}
+{6601}{}{Uma mesa de madeira.}
+{6700}{}{Mesa}
+{6701}{}{Uma mesa de madeira.}
+{6800}{}{Cômoda}
+{6801}{}{Uma cômoda de madeira.}
+{6900}{}{Cômoda}
+{6901}{}{Uma cômoda de madeira.}
+{7000}{}{Cômoda}
+{7001}{}{Uma cômoda de madeira.}
+{7100}{}{Fruta}
+{7101}{}{Uma fruta estranha. Sem conservantes e sem corante artificial.}
+{7200}{}{Maleta}
+{7201}{}{Uma maleta com etiqueta de Fabricado nos EUA. De couro. Em bom estado, mas o segredo da fechadura está quebrado.}
+{7300}{}{Grande Livro da Ciência}
+{7301}{}{Um conjunto de livros com informações sobre diferentes áreas científicas.}
+{7400}{}{Jaqueta de Couro}
+{7401}{}{Uma jaqueta de couro preta e pesada.}
+{7500}{}{Ferramenta}
+{7501}{}{Um conjunto de ferramentas completo, com várias ferramentas úteis.}
+{7600}{}{Deans Electronics}
+{7601}{}{Um livro de estudo sobre eletrônica. Um bilhete na capa diz que é para o "jovem eletricista que há em todo mundo!"}
+{7700}{}{Gazua Eletrônica}
+{7701}{}{Uma gazua eletrônica Wattz Electronics Micromanipulator FingerStuff. Serve para vencer fechaduras eletrônicas e dispositivos de segurança.}
+{7800}{}{Pintura Felpuda}
+{7801}{}{A imagem de uma cantora. Obviamente muito antiga. A imagem tem um revestimento de feltro que ainda está em bom estado.}
+{7900}{}{Cápsula Sinalizadora}
+{7901}{}{Uma cápsula sinalizadora. Produz luz por um curto período. O papel está um pouco gasto, mas fora isso está em bom estado. Gire a tampa para ativar.}
+{8000}{}{Livro de Primeiros Socorros}
+{8001}{}{Um livro de estudo sobre os conceitos e o uso prático das técnicas de primeiros socorros.}
+{8100}{}{Iguana no Espeto}
+{8101}{}{Uma iguana cozida, assada na própria pele.}
+{8200}{}{Chave}
+{8201}{}{Uma chave. Uma chave abre uma fechadura específica.}
+{8300}{}{Chaveiro}
+{8301}{}{Várias chaves.}
+{8400}{}{Gazuas}
+{8401}{}{Um conjunto de ferramentas de chaveiro. Inclui todas as gazuas e chaves de tensão necessárias para abrir fechaduras convencionais de pinos.}
+{8500}{}{Explosivo Plástico}
+{8501}{}{Um bloco de Cordex, uma marca militar de explosivo plástico. Muito estável e muito destrutivo. Inclui um timer.}
+{8600}{}{Manual do Escoteiro}
+{8601}{}{Um livro sobre os métodos e ideais do escotismo. Informações bem práticas sobre a vida ao ar livre.}
+{8700}{}{Anabol}
+{8701}{}{Esteroides altamente avançados. Enquanto fazem efeito, aumentam a força e os reflexos. Causam dependência intensa.}
+{8800}{}{Relógio}
+{8801}{}{Um relógio caro. Não funciona de verdade, mas ainda é bonito.}
+{8900}{}{Motor}
+{8901}{}{Um motor elétrico de 40 hp.}
+{9000}{}{Mochila}
+{9001}{}{Uma mochila básica, com alças opcionais de transporte.}
+{9100}{}{Bolsa de Médico}
+{9101}{}{Esta bolsa preta contém instrumentos e narcos usados pelos médicos no exercício da profissão.}
+{9200}{}{Cauda de Escorpião}
+{9201}{}{A cauda decepada de um Escorpião Radioativo.}
+{9300}{}{Saco}
+{9301}{}{Um saco de tamanho médio. Feito de pelos de Brahmin trançados.}
+{9400}{}{Escopeta}
+{9401}{}{Uma escopeta de dois canos Winchester Widowmaker, calibre 12. Cano curto, com empunhadura de mogno. FOR mín.: 4.}
+{9500}{}{Cartuchos de Escopeta 12 ga.}
+{9501}{}{Munição de escopeta. Esta munição traz a marca: "Cartuchos calibre 12, não use com crianças menores de 3 anos."}
+{9600}{}{Chave de Acesso Vermelha}
+{9601}{}{Uma chave de segurança eletrônica, codificada na cor vermelha.}
+{9700}{}{Chave de Acesso Azul}
+{9701}{}{Uma chave de segurança eletrônica, codificada na cor azul.}
+{9800}{}{Sucata}
+{9801}{}{Um monte de peças de sucata. Um pouco de tudo.}
+{9900}{}{Medalhão de Ouro}
+{9901}{}{Um medalhão de ouro valioso.}
+{10000}{}{Rádio}
+{10001}{}{Um Comunicador de Rádio modelo 2043B, das boas pessoas da Wattz Electronics. Confiável, resistente e camuflado. Com a interface opcional RS-121.}
+{10100}{}{Isqueiro}
+{10101}{}{Um isqueiro de butano prateado, em bom estado.}
+{10200}{}{Armas e Balas}
+{10201}{}{Uma revista de armas. Uma revista dedicada ao uso prático de armas de fogo e a uma ou outra resenha tendenciosa.}
+{10300}{}{Iguana no Espeto}
+{10301}{}{Um pouco de carne e legumes carbonizados num espeto de cozinha.}
+{10400}{}{Gravador de Fita}
+{10401}{}{Um gravador de fita Wattz Electronics Play-It-For-Me. Toca e grava as fitas Record-It-Once padrão de alta densidade de 30 minutos.}
+{10500}{}{Chave}
+{10501}{}{Uma chave especial de algum tipo.}
+{10600}{}{Nuka-Cola}
+{10601}{}{Uma garrafa de Nuka-Cola, o refrigerante saborizado do mundo pós-nuclear. Quente e sem gás.}
+{10700}{}{Ossos}
+{10701}{}{Uma coleção de ossos estranhos.}
+{10800}{}{Ossos}
+{10801}{}{Uma coleção de ossos estranhos.}
+{10900}{}{Rad-X}
+{10901}{}{Narcos antirradiação, para tomar antes da exposição. Sem efeitos colaterais conhecidos.}
+{11000}{}{Psycho}
+{11001}{}{Um sistema de aplicação único, cheio de substâncias estranhas e desconhecidas, provavelmente de origem militar. Deve aumentar o potencial de combate de um soldado.}
+{11100}{}{Magnum .44 FMJ}
+{11101}{}{Um bloco de munição, calibre .44 Magnum, totalmente encamisada.}
+{11200}{}{Urna}
+{11201}{}{Uma bela urna dourada, com o nome "Harriet" gravado na frente e cinzas dentro.}
+{11300}{}{Túnica}
+{11301}{}{Túnica da Prole da Catedral.}
+{11400}{}{Mão de Tangler}
+{11401}{}{Um manipulador cibernético, com a forma de uma mão. Danificado pela maneira desleixada como foi removido.}
+{11500}{}{Super Marreta}
+{11501}{}{Uma Super Marreta fabricada pela Irmandade do Aço, com a melhor tecnologia de armas disponível. Inclui um dispositivo de armazenamento de energia cinética, para empurrar o alvo com mais força. FOR mín.: 5.}
+{11600}{}{Estripador}
+{11601}{}{Uma lâmina vibratória Estripador(tm). Alimentada por uma célula de energia pequena, a lâmina de corrente rasga e despedaça o alvo. FOR mín.: 4.}
+{11700}{}{Flor}
+{11701}{}{Uma linda flor.}
+{11800}{}{Fuzil Laser}
+{11801}{}{Um Fuzil Laser Wattz 2000. Usa Células de Microfusão para lasers mais potentes, e um cano estendido para mais alcance. FOR mín.: 6.}
+{11900}{}{Colar}
+{11901}{}{Um colar de aparência cara, feito de prata, ouro e diamantes prensados.}
+{12000}{}{Disparador Alienígena}
+{12001}{}{Uma arma estranha, claramente de origem alienígena. Parece, porém, aceitar células de energia pequenas. FOR mín.: 2.}
+{12100}{}{9mm Padrão}
+{12101}{}{Uma coleção de antigos cartuchos 9x19mm. Muita graxa para protegê-los do ambiente. Balas comuns.}
+{12200}{}{9mm Mauser}
+{12201}{}{Uma Mauser M/96, em 9x19mm Parabellum. Em excelente estado. Extremamente precisa. FOR mín.: 3.}
+{12300}{}{Anulador Psíquico}
+{12301}{}{Um dispositivo estranho, construído com uma tecnologia peculiar.}
+{12400}{}{Cerveja}
+{12401}{}{Algum tipo de cerveja caseira.}
+{12500}{}{Bebida}
+{12501}{}{Um licor antigo, da época anterior à Guerra.}
+{12600}{}{Cantil de Água}
+{12601}{}{Um recipiente para guardar e conservar água ou outros líquidos.}
+{12700}{}{Corda}
+{12701}{}{Uma corda grossa e forte. Cerca de 45 pés de comprimento.}
+{12800}{}{Armário}
+{12801}{}{Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado.}
+{12900}{}{Armário}
+{12901}{}{Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado.}
+{13000}{}{Armário}
+{13001}{}{Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado.}
+{13100}{}{Armário}
+{13101}{}{Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado.}
+{13200}{}{Armário}
+{13201}{}{Um recipiente de armazenamento.}
+{13300}{}{Armário}
+{13301}{}{Um recipiente de armazenamento.}
+{13400}{}{Armário}
+{13401}{}{Um recipiente de armazenamento.}
+{13500}{}{Armário}
+{13501}{}{Um recipiente de armazenamento.}
+{13600}{}{Armário}
+{13601}{}{Um recipiente de armazenamento.}
+{13700}{}{Armário}
+{13701}{}{Um recipiente de armazenamento.}
+{13800}{}{Armário}
+{13801}{}{Um recipiente de armazenamento.}
+{13900}{}{Armário}
+{13901}{}{Um recipiente de armazenamento.}
+{14000}{}{Cartão de Acesso}
+{14001}{}{Um cartão de acesso de segurança. Ainda funciona.}
+{14100}{}{Distintivo da Catedral}
+{14101}{}{Um distintivo com o símbolo da Prole da Catedral. De um lado, você nota saliências e reentrâncias, que quase lembram uma chave.}
+{14200}{}{Distintivo da Catedral}
+{14201}{}{Um distintivo com o símbolo da Prole da Catedral. De um lado, você nota saliências e reentrâncias, que quase lembram uma chave.}
+{14300}{}{Fuzil de Precisão}
+{14301}{}{Um Fuzil de Precisão DKS-501. Excelente arma de projétil de longo alcance. Originalmente .308, este foi adaptado para o calibre .223, mais comum. FOR mín.: 5.}
+{14400}{}{Super Stimpak}
+{14401}{}{Um narco de cura avançado. Muito potente. Os Super Stimpaks causam uma pequena quantidade de dano depois de um tempo, por causa da natureza potente das substâncias usadas.}
+{14500}{}{Estante de Livros}
+{14501}{}{Uma estante de livros de madeira.}
+{14600}{}{Estante de Livros}
+{14601}{}{Uma estante de livros de madeira.}
+{14700}{}{Estante de Livros}
+{14701}{}{Uma estante de livros de madeira.}
+{14800}{}{Estante de Livros}
+{14801}{}{Uma estante de livros de madeira.}
+{14900}{}{Estante de Livros}
+{14901}{}{Uma estante de livros de madeira.}
+{15000}{}{Estante de Livros}
+{15001}{}{Uma estante de livros de madeira.}
+{15100}{}{Prateleiras}
+{15101}{}{Um conjunto de prateleiras de madeira.}
+{15200}{}{Prateleiras}
+{15201}{}{Um conjunto de prateleiras de madeira.}
+{15300}{}{Prateleiras}
+{15301}{}{Um conjunto de prateleiras de madeira.}
+{15400}{}{Prateleiras}
+{15401}{}{Um conjunto de prateleiras de madeira.}
+{15500}{}{Prateleiras}
+{15501}{}{Um conjunto de prateleiras de madeira.}
+{15600}{}{Prateleiras}
+{15601}{}{Um conjunto de prateleiras de madeira.}
+{15700}{}{Bancada}
+{15701}{}{Uma bancada. Sim, a velha bancada de sempre, bem comum. Fica bonita ali parada, também.}
+{15800}{}{Painel de Ferramentas}
+{15801}{}{Este painel guarda uma variedade de ferramentas acima da popular bancada.}
+{15900}{}{Coquetel Molotov}
+{15901}{}{Uma granada inflamável caseira. FOR mín.: 3.}
+{16000}{}{Bastão Elétrico para Gado}
+{16001}{}{Um bastão elétrico para gado modelo Farmer's Best Friend, da Wattz Electronics. Usa células de energia pequenas. FOR mín.: 4.}
+{16100}{}{Red Ryder BB Gun}
+{16101}{}{Uma arma de pressão Red Ryder. A clássica. FOR mín.: 3.}
+{16200}{}{Red Ryder LE BB Gun}
+{16201}{}{Uma versão de edição limitada da arma de pressão Red Ryder. Um verdadeiro clássico. FOR mín.: 3.}
+{16300}{}{BBs}
+{16301}{}{Um pacote de BBs de antes da guerra. Em excelente estado. Aço inoxidável.}
+{16400}{}{Holodisco da Irmandade}
+{16401}{}{Um holodisco sobre a Irmandade do Aço.}
+{16500}{}{Barraca de Iguana}
+{16501}{}{A casa do Bob's Iguana Bits. Como não amar iguana recém-assada?}
+{16600}{}{Mesa}
+{16601}{}{Uma mesa comum. Mantém as coisas longe do chão.}
+{16700}{}{Mesa}
+{16701}{}{Uma mesa comum. Mantém as coisas longe do chão.}
+{16800}{}{Coisas}
+{16801}{}{São itens diversos, também conhecidos como "coisas".}
+{16900}{}{Coisas}
+{16901}{}{São itens diversos, também conhecidos como "coisas".}
+{17000}{}{Coisas}
+{17001}{}{São itens diversos, também conhecidos como "coisas".}
+{17100}{}{Coisas}
+{17101}{}{São itens diversos, também conhecidos como "coisas".}
+{17200}{}{Coisas}
+{17201}{}{São itens diversos, também conhecidos como "coisas".}
+{17300}{}{Coisas}
+{17301}{}{São itens diversos, também conhecidos como "coisas".}
+{17400}{}{Coisas}
+{17401}{}{São itens diversos, também conhecidos como "coisas".}
+{17500}{}{Coisas}
+{17501}{}{São itens diversos, também conhecidos como "coisas".}
+{17600}{}{Coisas}
+{17601}{}{São itens diversos, também conhecidos como "coisas".}
+{17700}{}{Coisas}
+{17701}{}{São itens diversos, também conhecidos como "coisas".}
+{17800}{}{Coisas}
+{17801}{}{São itens diversos, também conhecidos como "coisas".}
+{17900}{}{Coisas}
+{17901}{}{São itens diversos, também conhecidos como "coisas".}
+{18000}{}{Caixote}
+{18001}{}{Um caixote de madeira cheio de coisas variadas.}
+{18100}{}{Mesa}
+{18101}{}{Uma mesa comum. Viu uma, viu todas.}
+{18200}{}{Mesa}
+{18201}{}{Uma mesa comum.}
+{18300}{}{Mesa}
+{18301}{}{Uma mesa comum.}
+{18400}{}{Mesa}
+{18401}{}{Uma mesa comum.}
+{18500}{}{Mesa}
+{18501}{}{Uma mesa comum.}
+{18600}{}{Mesa}
+{18601}{}{Uma mesa comum.}
+{18700}{}{Mesa}
+{18701}{}{Uma mesa comum.}
+{18800}{}{Armário}
+{18801}{}{Um armário.}
+{18900}{}{Armário}
+{18901}{}{Um armário.}
+{19000}{}{Disco de FEV}
+{19001}{}{Um holodisco com informações médicas. Pode ser usado para inserir informações no seu Pip-Boy.}
+{19100}{}{Disco de Segurança}
+{19101}{}{Um holodisco com a inscrição "Registro de Segurança" na etiqueta. Você pode usá-lo para transferir os dados que contém para o seu Pip-Boy.}
+{19200}{}{Disco do Experimento Alfa}
+{19201}{}{A etiqueta deste holodisco diz: "Registro do Experimento Alfa"}
+{19300}{}{Disco do Experimento Delta}
+{19301}{}{A etiqueta deste holodisco diz: "Registro do Experimento Delta"}
+{19400}{}{Disco de Experimento de Vree}
+{19401}{}{Este holodisco foi atualizado com provas médicas de Vree, da Irmandade do Aço. Pode ser usado para transferir os dados para o seu Pip-Boy.}
+{19500}{}{Código de Honra da Irmandade}
+{19501}{}{Um holodisco com um símbolo tosco da Irmandade do Aço gravado. Use o holodisco para transferir os dados para o seu Pip-Boy.}
+{19600}{}{Transmissões dos Mutantes}
+{19601}{}{Este holodisco parece ter sido programado para gravar dados de áudio de um rádio. Use o holodisco para transferir as informações para o seu Pip-Boy.}
+{19700}{}{Caixa}
+{19800}{}{Caixa}
+{19900}{}{Caixa}
+{20000}{}{Caixa}
+{20100}{}{Caixa}
+{20200}{}{Caixa}
+{20300}{}{Caixa}
+{20400}{}{Caixa}
+{20500}{}{Cápsula Sinalizadora}
+{20501}{}{Uma cápsula sinalizadora. Produz luz por um curto período. O papel está um pouco gasto, mas fora isso está em bom estado. Está acesa.}
+{20600}{}{Dinamite}
+{20601}{}{Um alto explosivo, feito de nitroglicerina misturada com uma substância absorvente, o kieselguhr. Inclui um timer, que já está contando.}
+{20700}{}{Contador Geiger}
+{20701}{}{Um Contador Geiger Wattz Electronics modelo C-Radz. Detecta a presença e a intensidade de campos de radiação. Está ligado.}
+{20800}{}{Sensor de Movimento}
+{20801}{}{Um sensor de movimento Wattz Electronics modelo C-U. Detecta o movimento de matéria biológica a alguns metros de distância, usando um radar sintonizado. Está ligado.}
+{20900}{}{Explosivo Plástico}
+{20901}{}{Um bloco de Cordex, uma marca militar de explosivo plástico. Muito estável e muito destrutivo. Inclui um timer, que já está contando.}
+{21000}{}{Stealth Boy}
+{21001}{}{Um dispositivo pessoal de furtividade RobCo Stealth Boy 3001. Gera um campo modulado que transmite a luz refletida de um lado de um objeto para o outro.}
+{21100}{}{Ossos}
+{21101}{}{Você vê Ed. Ed está morto.}
+{21200}{}{Tandi}
+{21201}{}{Você está negociando a libertação de Tandi.}
+{21300}{}{Restos de Gizmo}
+{21301}{}{Gizmo, ex-chefão do crime de Junktown, está morto. E fedendo bastante, também.}
+{21400}{}{Mesa}
+{21401}{}{Uma mesa. Depois de examinar melhor, você conclui que ainda é uma mesa.}
+{21500}{}{História da Irmandade}
+{21501}{}{Um holodisco com informações sobre a Irmandade do Aço. Pode ser usado para inserir informações no seu Pip-Boy 2000.}
+{21600}{}{História de Maxson}
+{21700}{}{Diário de Maxson}
+{21800}{}{Cura Leve}
+{21801}{}{Negocie por esta opção se quiser uma cura leve.}
+{21900}{}{Cura Média}
+{21901}{}{Negocie por esta opção se quiser uma cura média.}
+{22000}{}{Cura Pesada}
+{22001}{}{Negocie por esta opção se quiser muito cuidado e uma cura pesada.}
+{22100}{}{Cartão de Segurança}
+{22101}{}{Um cartão-chave com um nível de segurança codificado em sua eletrônica bem simples.}
+{22200}{}{Interruptor de Campo}
+{22201}{}{Um dispositivo eletrônico de transmissão, com um botão grande e muito simples. Parece que foi feito há pouco tempo, para mãos bem grandes.}
+{22300}{}{Chave de Acesso Amarela}
+{22301}{}{Uma chave de segurança eletrônica, codificada na cor amarela.}
+{22400}{}{Estatueta Pequena}
+{22401}{}{Você acha que pode ser uma escultura do "Pip-Boy", mas não tem certeza.}
+{22500}{}{Você Não Faz Ideia}
+{22501}{}{Depois de examinar melhor, você continua sem fazer ideia do que seja isso.}
+{22600}{}{Caixa de Macarrão}
+{22601}{}{Você não faz ideia do que seja "Espaguete Instantâneo".}
+{22700}{}{Caixinha Empoeirada de Algum Tipo}
+{22701}{}{Um jantar congelado. Você não tem certeza, mas com certeza não é comestível. Também não sabe se algum dia foi.}
+{22800}{}{Manual Técnico}
+{22801}{}{Um manual técnico de reparo da Armadura Potente T-51b.}
+{22900}{}{Pequena Peça de Maquinário}
+{22901}{}{Você vê um Motivador Sistólico. Esta peça de maquinário incomum é bem pequena.}
+{23000}{}{Registros do Refúgio}
+{23001}{}{Um compêndio de eventos e gravações importantes do sistema de computador de um Refúgio. Possivelmente danificado.}
+{23100}{}{Código de Segurança da Base Militar}
+{23101}{}{ }
+{23200}{}{Armadura Potente Reforçada}
+{23201}{}{Uma Armadura Potente T-51b. O processo de reforço melhorou a capacidade defensiva deste sistema de armadura de alta tecnologia.}
+{23300}{}{Fuzil de Plasma Turbo}
+{23301}{}{Um fuzil de plasma Winchester P94 modificado. A câmara do projétil de plasma foi alterada na gambiarra para acelerar o processo de formação do projétil. FOR mín.: 6.}
+{23400}{}{Soco-Inglês com Espinhos}
+{23401}{}{Uma versão melhorada do clássico Soco-Inglês. O Soco-Inglês com Espinhos causa mais dano, rasgando a carne do oponente no combate desarmado. FOR mín.: 1.}
+{23500}{}{Punho Potente}
+{23501}{}{Um Punho Potente "Big Frigger", da BeatCo. Considerado por muitos a arma definitiva para o combate desarmado. Os outros só têm medo. Alimentado por células de energia pequenas. FOR mín.: 1.}
+{23600}{}{Faca de Combate}
+{23601}{}{Uma faca de combate de alta qualidade, a Stallona, da SharpWit, Inc. O fio desta lâmina é garantido por mais de uma década de uso! FOR mín.: 2.}
+{23700}{}{Revistas de Química}
+{23701}{}{Uma pilha aleatória de literatura sobre a área da química. Os artigos sobre química molecular são particularmente interessantes.}
+{23800}{}{Transmissão dos Regulators}
+{23801}{}{Um holodisco com a gravação de uma transmissão de áudio.}
+{23900}{}{Armadura da Irmandade}
+{23901}{}{Uma versão superior da Armadura de Combate. A Irmandade do Aço fez muitas melhorias em relação à versão padrão.}
+{24000}{}{Armadura Tesla}
+{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes de bobina de atração Tesla dispersam grande parte dos ataques de energia direcionados.}
+{24100}{}{Pistola .223}
+{24101}{}{Um fuzil .223 modificado e encurtado até virar pistola. É uma arma de fogo única, claramente feita com carinho e talento. FOR mín.: 5.}
+{24200}{}{Escopeta de Combate}
+{24201}{}{Uma escopeta de combate Winchester City-Killer calibre 12, variante bullpup. Em excelente estado, tem a modificação opcional de vedação ambiental DesertWarfare, para mais confiabilidade. FOR mín.: 5.}

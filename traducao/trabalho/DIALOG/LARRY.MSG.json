@@ -1,0 +1,180 @@
+{
+ "arquivo": "DIALOG/LARRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You have enraged Larry.",
+   "pt": "Você enfureceu Larry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Larry.",
+   "pt": "Você vê Larry."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "If you disturb the boss, he's gonna hit you.",
+   "pt": "Se você incomodar chefe, ele bater em você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Humans are not allowed in Necropolis. You're coming with me.",
+   "pt": "Humano não ser permitido em Necropolis. Você vir comigo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "But . . .",
+   "pt": "Mas..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Never!",
+   "pt": "Nunca!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hngh!!",
+   "pt": "Hngh!!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Die human!",
+   "pt": "Morrer, humano!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The mutant ignores you.",
+   "pt": "O mutante ignora você."
+  },
+  {
+   "i": 9,
+   "n": 1000,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 10,
+   "n": 1001,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 11,
+   "n": 1002,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 12,
+   "n": 1003,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 13,
+   "n": 1004,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 14,
+   "n": 1005,
+   "som": "",
+   "en": "Lou",
+   "pt": "Tene"
+  },
+  {
+   "i": 15,
+   "n": 1006,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 16,
+   "n": 1007,
+   "som": "",
+   "en": "Normals",
+   "pt": "Normais"
+  },
+  {
+   "i": 17,
+   "n": 1100,
+   "som": "",
+   "en": "I dunno.",
+   "pt": "Não saber."
+  },
+  {
+   "i": 18,
+   "n": 1101,
+   "som": "",
+   "en": "Yer standin in it.",
+   "pt": "Você estar dentro dela."
+  },
+  {
+   "i": 19,
+   "n": 1102,
+   "som": "",
+   "en": "He's a wus. We should just wipe out him and his ghouls.",
+   "pt": "Ele ser frouxo. A gente devia acabar com ele e os necróticos dele."
+  },
+  {
+   "i": 20,
+   "n": 1103,
+   "som": "",
+   "en": "That's here.",
+   "pt": "É aqui."
+  },
+  {
+   "i": 21,
+   "n": 1104,
+   "som": "",
+   "en": "I dunno.",
+   "pt": "Não saber."
+  },
+  {
+   "i": 22,
+   "n": 1105,
+   "som": "",
+   "en": "He Harry's boss.",
+   "pt": "Ele ser chefe do Harry."
+  },
+  {
+   "i": 23,
+   "n": 1106,
+   "som": "",
+   "en": "Wimpy things.",
+   "pt": "Coisinhas fraquinhas."
+  },
+  {
+   "i": 24,
+   "n": 1107,
+   "som": "",
+   "en": "Wimpier than ghouls.",
+   "pt": "Mais fraquinhas que necróticos."
+  }
+ ]
+}

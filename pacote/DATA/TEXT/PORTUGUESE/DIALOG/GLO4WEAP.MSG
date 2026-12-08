@@ -1,0 +1,26 @@
+{100}{}{Você vê uma porta que parece muito segura.}
+{101}{}{A porta não é afetada pela perícia.}
+{102}{}{Você leva um choque do sistema de segurança de }
+{103}{}{ pontos de dano.}
+{104}{}{Você destrava a porta com a Chave de Acesso Vermelha.}
+{105}{}{Esse item não tem efeito sobre a porta. Talvez outro item seja mais útil.}
+{106}{}{Você leva um choque do sistema de segurança de }
+{107}{}{ pontos de dano.}
+{108}{}{A porta parece protegida por um campo de energia. Talvez você consiga desativá-lo de algum modo.}
+{109}{}{A porta parece ter uma fechadura secundária.}
+{110}{}{Você nota algumas marcas vermelhas na porta.}
+{111}{}{Você nota algumas marcas vermelhas na porta.}
+{112}{}{Você se pergunta o que poderia destravar a porta.}
+{113}{}{Você contornou o sistema de segurança com sucesso.}
+{114}{}{Você ativa o sistema de segurança e leva um choque de }
+{115}{}{ pontos de dano.}
+{116}{}{Você não detecta nenhuma armadilha na porta.}
+{117}{}{Você contornou o sistema de segurança com sucesso.}
+{118}{}{Você ativa o sistema de segurança e leva um choque de }
+{119}{}{ pontos de dano.}
+{120}{}{Você não detecta nenhuma armadilha na porta.}
+{121}{}{Você leva um choque do sistema de segurança de }
+{122}{}{ pontos de dano.}
+{123}{}{A porta parece protegida por um campo de energia. Talvez você consiga desativá-lo de algum modo.}
+{124}{}{Você destrava a porta com sucesso.}
+{125}{}{Você não conseguiu arrombar a fechadura da porta.}

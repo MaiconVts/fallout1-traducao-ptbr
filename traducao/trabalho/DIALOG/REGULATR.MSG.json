@@ -1,0 +1,495 @@
+{
+ "arquivo": "DIALOG/REGULATR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Regulator, one of the guards of Adytum.",
+   "pt": "Você vê um Regulator, um dos guardas de Adytum."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Keep your weapons under control while you're here.",
+   "pt": "Mantenha as suas armas sob controle enquanto estiver aqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Welcome to Adytum, stranger. Watch yourself, we'll be watching you.",
+   "pt": "Boas-vindas a Adytum, visitante. Cuidado com o que faz, porque estaremos de olho."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'd like to enter.",
+   "pt": "Eu gostaria de entrar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uhhh . . .",
+   "pt": "Hmmm..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Zimmerman might have a use for you. Come inside, but\r\n remember, we're watching.",
+   "pt": "O Zimmerman pode ter uma serventia para você. Entre, mas lembre-se: estamos de olho."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Welcome back! You're welcome here any time.",
+   "pt": "Boas-vindas de volta! Venha quando quiser."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Don't you have a job to do? Come back here when you've\r\n dealt with the it.",
+   "pt": "Você não tem um trabalho a fazer? Volte aqui quando tiver cuidado disso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Go away!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'd like to enter.",
+   "pt": "Eu gostaria de entrar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nothing. Never mind.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What do you want to know about?",
+   "pt": "Sobre o que você quer saber?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Can you tell me more about the Boneyard?",
+   "pt": "Pode me contar mais sobre o Boneyard?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "How can I get inside?",
+   "pt": "Como posso entrar?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What do you know about the Children of the Cathedral\r\n and the Followers of the Apocalypse?",
+   "pt": "O que você sabe sobre a Prole da Catedral e os Seguidores do Apocalipse?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm one of the Regulators. It's our job to keep the peace\r\n in Adytum, and to protect the town. Our boss, Caleb,\r\n could tell you more.",
+   "pt": "Sou um dos Regulators. Nosso trabalho é manter a paz em Adytum e proteger a cidade. Nosso chefe, o Caleb, pode contar mais."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "East of us are the Followers. They are a bunch of peace-nuts.\r\n East are the Blade, a bunch of Skags if you ask me. A ways south of here is the Cathedral,\r\nwhere the Children have their religious center.",
+   "pt": "A leste ficam os Seguidores, um bando de pacifistas malucos. A leste também ficam os Blades, um bando de skags, se quer saber. Um pouco ao sul daqui fica a Catedral, o centro religioso da Prole."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sorry, but we have to be careful of strangers here. Too\r\n dangerous. Maybe you can do some work for Zimmerman.",
+   "pt": "Desculpe, mas precisamos tomar cuidado com forasteiros aqui. É perigoso demais. Talvez você possa fazer algum trabalho para o Zimmerman."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Finish your job.",
+   "pt": "Termine o seu trabalho."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You're welcome here anytime, of course!",
+   "pt": "As portas daqui estão sempre abertas para você, é claro!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "They're both groups of nuts. The Followers want everyone to be\r\n peaceful and happy. They don't realize that the world is too\r\n harsh for that.",
+   "pt": "Os dois são grupos de malucos. Os Seguidores querem que todo mundo seja pacífico e feliz. Não percebem que o mundo é duro demais para isso."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The Children have some sort of god they worship\r\n in their Cathedral to the south. They have a hospital,\r\n but they're a little too weird to be on the level.",
+   "pt": "A Prole tem um deus qualquer que eles adoram na Catedral, ao sul. Eles têm um hospital, mas são esquisitos demais para ser gente de confiança."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You were warned to keep your weapons under control!",
+   "pt": "Já avisaram para você manter as suas armas sob controle!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You'd better put your weapons away while you're here.",
+   "pt": "É melhor guardar as armas enquanto estiver aqui."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "A thief, eh? Let me show you what we do to your kind here!",
+   "pt": "Um ladrão, é? Deixa eu mostrar o que a gente faz com a sua laia aqui!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Watch yourself.",
+   "pt": "Cuidado com o que faz."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "We're watching you.",
+   "pt": "Estamos de olho em você."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Stay in line.",
+   "pt": "Fique na linha."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What 'da looking at.",
+   "pt": "Tá olhando o quê?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What 'da want.",
+   "pt": "Quer o quê?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I guess this means we're done with you, old man.",
+   "pt": "Acho que isso quer dizer que acabamos com você, velho."
+  },
+  {
+   "i": 40,
+   "n": 1000,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 41,
+   "n": 1001,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 42,
+   "n": 1002,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 43,
+   "n": 1004,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 44,
+   "n": 1005,
+   "som": "",
+   "en": "Runners",
+   "pt": "Runners"
+  },
+  {
+   "i": 45,
+   "n": 1006,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 46,
+   "n": 1007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 47,
+   "n": 1008,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 48,
+   "n": 1009,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 49,
+   "n": 1010,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 50,
+   "n": 1011,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 51,
+   "n": 1012,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 52,
+   "n": 1013,
+   "som": "",
+   "en": "Regulators",
+   "pt": "Regulators"
+  },
+  {
+   "i": 53,
+   "n": 1014,
+   "som": "",
+   "en": "Scavs",
+   "pt": "Saqueadores"
+  },
+  {
+   "i": 54,
+   "n": 1015,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 55,
+   "n": 1100,
+   "som": "",
+   "en": "That's here.",
+   "pt": "É aqui."
+  },
+  {
+   "i": 56,
+   "n": 1101,
+   "som": "",
+   "en": "They live east of here.",
+   "pt": "Moram a leste daqui."
+  },
+  {
+   "i": 57,
+   "n": 1102,
+   "som": "",
+   "en": "It's a ways south of us.",
+   "pt": "Fica um pouco ao sul de nós."
+  },
+  {
+   "i": 58,
+   "n": 1104,
+   "som": "",
+   "en": "They're on the north of here.",
+   "pt": "Ficam ao norte daqui."
+  },
+  {
+   "i": 59,
+   "n": 1105,
+   "som": "",
+   "en": "They're to the east of the Blades, and then north of the Deathclaws.",
+   "pt": "Ficam a leste dos Blades, e depois ao norte dos Destroçadores."
+  },
+  {
+   "i": 60,
+   "n": 1106,
+   "som": "",
+   "en": "We trade with them.",
+   "pt": "Nós negociamos com eles."
+  },
+  {
+   "i": 61,
+   "n": 1107,
+   "som": "",
+   "en": "Isn't that a city north of here?",
+   "pt": "Não é uma cidade ao norte daqui?"
+  },
+  {
+   "i": 62,
+   "n": 1108,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um quê?"
+  },
+  {
+   "i": 63,
+   "n": 1109,
+   "som": "",
+   "en": "Tine's store is underground near the gate.",
+   "pt": "A loja do Tine fica no subsolo, perto do portão."
+  },
+  {
+   "i": 64,
+   "n": 1110,
+   "som": "",
+   "en": "He's the mayor.",
+   "pt": "Ele é o prefeito."
+  },
+  {
+   "i": 65,
+   "n": 1111,
+   "som": "",
+   "en": "I hear it's out east.",
+   "pt": "Ouvi dizer que fica a leste."
+  },
+  {
+   "i": 66,
+   "n": 1112,
+   "som": "",
+   "en": "That's a myth.",
+   "pt": "Isso é um mito."
+  },
+  {
+   "i": 67,
+   "n": 1113,
+   "som": "",
+   "en": "We protect Adytum.",
+   "pt": "Nós protegemos Adytum."
+  },
+  {
+   "i": 68,
+   "n": 1114,
+   "som": "",
+   "en": "They go outside to get things.",
+   "pt": "Eles saem para buscar coisas."
+  },
+  {
+   "i": 69,
+   "n": 1115,
+   "som": "",
+   "en": "This is the Boneyard.",
+   "pt": "Aqui é o Boneyard."
+  }
+ ]
+}

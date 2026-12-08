@@ -1,0 +1,236 @@
+{
+ "arquivo": "DIALOG/TROY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Troy.",
+   "pt": "Você vê Troy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Congratulations, human. You've been selected to join an elite band of\r\n worshippers. Follow me.",
+   "pt": "Parabéns, humano. A escolha recaiu sobre você: vai integrar um grupo seleto de fiéis. Siga-me."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This wouldn't happen to have anything to do with the rumors of a supermutant army running amok?",
+   "pt": "Isso por acaso não tem a ver com os boatos de um exército de supermutantes à solta?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where are we going?",
+   "pt": "Para onde vamos?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What are you waiting for? Let's go!",
+   "pt": "O que está esperando? Vamos!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What's that terrible, disgusting corpse-like stench? Oh, it's you!",
+   "pt": "Que fedor terrível e nojento de cadáver é esse? Ah, é você!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ruh?",
+   "pt": "Ruh?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Follow me and you will find out. Or, to put it another way, follow me and live, fool!",
+   "pt": "Siga-me e descobrirá. Ou, dizendo de outro modo, siga-me e viva, humano!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "So if I don't go, I die? That doesn't sound very religious.",
+   "pt": "Então, se eu não for, eu morro? Isso não parece muito religioso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You've convinced me. Let's start hoofing!",
+   "pt": "Você me convenceu. Vamos marchando!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Don't start what you can't finish, freak!",
+   "pt": "Não comece o que não pode terminar, esquisito!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Excellent!",
+   "pt": "Excelente!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You should not play games with Lady Jain or the Children.",
+   "pt": "Você não deve brincar com a Lady Jain nem com a Prole."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You should not insult what you cannot kill. Now, shall you come with me\r\n and live, or do you wish to stay here and die?",
+   "pt": "Você não deve insultar o que não pode matar. Então, virá comigo e viverá, ou deseja ficar aqui e morrer?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm coming!",
+   "pt": "Estou indo!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Jeez, some mutants just can't take a joke!",
+   "pt": "Nossa, alguns mutantes não aguentam uma piada!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "If I keep smelling you, I'll drop dead anyway!",
+   "pt": "Se eu continuar sentindo o seu cheiro, vou morrer de qualquer jeito!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You stupid beast! Will you come or will you stay?",
+   "pt": "Sua besta estúpida! Virá ou ficará?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh . . . Come!",
+   "pt": "Ãh... Vir!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Uh . . . Me stay!",
+   "pt": "Ãh... Eu ficar!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Do not plague me with indecision! What is your answer, human?",
+   "pt": "Não me atormente com indecisão! Qual é a sua resposta, humano?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm coming with you. Let's go.",
+   "pt": "Vou com você. Vamos."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "How dare you push me! No one tells me what to do!",
+   "pt": "Como ousa me empurrar! Ninguém me manda fazer nada!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Insolent dog! You will die now!",
+   "pt": "Cachorro insolente! Você vai morrer agora!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Do not plague me with your jests! What is your answer, human?",
+   "pt": "Não me atormente com as suas piadinhas! Qual é a sua resposta, humano?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm coming with you. Let's go.",
+   "pt": "Vou com você. Vamos."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Don't push me, pal. I'm still trying to think of a\r\n good smartass comeback . . .",
+   "pt": "Não me apresse, camarada. Ainda estou pensando em uma resposta bem atrevida..."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The mutant ignores you.",
+   "pt": "O mutante ignora você."
+  }
+ ]
+}

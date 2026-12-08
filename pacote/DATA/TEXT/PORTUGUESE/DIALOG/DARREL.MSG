@@ -1,0 +1,110 @@
+{100}{}{Você vê Darrel.}
+{101}{}{Você vê um Paladino.}
+{102}{}{Saudações, e boas-vindas à Irmandade do Aço.}
+{103}{}{Duh...}
+{104}{}{O que é a Irmandade do Aço?}
+{105}{}{Você sabe onde eu posso achar um chip de água?}
+{106}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{107}{}{Deixa pra lá.}
+{108}{}{[Ri de você] Escute, acho que você não tem chance nenhuma de entrar aqui. Os Anciões exigem um QI mínimo para os novos Iniciantes.}
+{109}{}{Sim... é... bem... é... Não. É só que as pessoas nem tentam entender o que a gente é.}
+{110}{}{A Irmandade é um coletivo de homens e mulheres que dedicaram a vida à preservação da tecnologia.}
+{111}{}{Ouvi dizer que vocês sacrificam cachorrinhos.}
+{112}{}{Que tipo de armadura é essa que você está usando?}
+{113}{}{Como eu faço para saber mais sobre a tecnologia de vocês?}
+{114}{}{Tchau.}
+{115}{}{Não... nunca nem ouvi falar disso. Um dos nossos Escribas-Chefes talvez saiba. Quem sabe você possa perguntar a um deles. Isto é, se entrar para a nossa Irmandade.}
+{116}{}{Entrar? Como eu faço para entrar?}
+{118}{}{Vocês não sabem de nada.}
+{119}{}{Sacrificar cachorrinhos?!! Onde diabos você ouviu uma coisa dessas? Não acredite em tudo o que ouve nos Ermos, eles são um bando de lunáticos patéticos.}
+{120}{}{Na verdade, eu achei que isso até seria bem legal.}
+{121}{}{Desculpe por ter te chateado.}
+{122}{}{Todo mundo fora da Irmandade do Aço é lunático?}
+{123}{}{A única maneira de saber mais sobre nós é entrar para a Irmandade. Meu amigo Cabbot pode ajudar você com isso.}
+{125}{}{Vocês têm algum chip de água na Irmandade?}
+{126}{}{Você vai precisar falar com Cabbot sobre isso.}
+{127}{}{Afinal, o que é a Irmandade do Aço?}
+{128}{}{Tudo bem... É só que as pessoas nem tentam entender o que a gente é.}
+{129}{}{O que há para entender?}
+{130}{}{Bem... eu acho que vocês são meio malucos, na minha opinião.}
+{131}{}{Tecnologia. É só isso que qualquer pessoa precisa entender. Entre para a nossa Irmandade e você vai saber.}
+{132}{}{Como alguém entra para a Irmandade?}
+{133}{}{Vocês são esquisitos demais para mim.}
+{134}{}{Sinto muito que você pense assim.}
+{135}{}{Esta é a Armadura de Infantaria de Combate Potente, modelo T-51b, mais conhecida como Armadura Potente.}
+{136}{}{Faz semanas que eu ando pelos Ermos e nunca tinha visto uma armadura como essa.}
+{137}{}{Parece que é pesada e incômoda de vestir.}
+{139}{}{A Irmandade é a única detentora da Armadura Potente nos Ermos. Só os honrados e os Cavaleiros da mais alta patente recebem o privilégio de vestir a armadura suprema.}
+{140}{}{Isso ainda não explica por que eu nunca tinha visto uma antes.}
+{141}{}{Eu gostaria de entrar.}
+{143}{}{Pagãos já tentaram tomar a nossa Armadura Potente e fracassaram. Teriam que matar um Irmão para possuir o seu direito de nascença e, se chegar a isso, a armadura ficaria em tão mau estado que não serviria para mais nada.}
+{144}{}{Acho que vou tentar tirar ela do seu corpo frio e morto.}
+{145}{}{Tchau.}
+{146}{}{Eu tenho que sacrificar um cachorrinho para entrar?}
+{147}{}{Incômoda? De jeito nenhum. A armadura sagrada é construída com tanto esmero, com especificações tão exatas, que parece uma extensão do corpo do abençoado. Ela multiplica a sua força várias vezes e ajuda a resistir aos efeitos da radiação, para que se possa servir melhor à Irmandade. Eu me sentiria diminuído sem a minha armadura sagrada.}
+{148}{}{Por que mais ninguém nos Ermos tem essa armadura?}
+{149}{}{Eu quero uma dessas. Pode me inscrever.}
+{151}{}{Você precisa falar com Cabbot se quiser entrar.}
+{152}{}{Não acredito. Estão mandando ele lá pra baixo?}
+{153}{}{Não acredito. Estão mandando ela lá pra baixo?}
+{154}{}{Então você pegou a famosa missão do Glow. (Ri)}
+{155}{}{Não... Eu vou para a Ordem Antiga.}
+{156}{}{O Glow, o que é isso?}
+{157}{}{Não é da sua conta o que eu estou fazendo.}
+{158}{}{É, peguei sim. Tchau.}
+{159}{}{Glow, Ordem Antiga, dá no mesmo. Continua sendo um lugar ruim para visitar.}
+{160}{}{Por que você diz isso?}
+{161}{}{Que dificuldade pode ter? Eu só preciso ir buscar uma coisa e trazer de volta. É aquele velho esquema de mandar o novato numa missão.}
+{162}{}{Por que dois nomes?}
+{163}{}{O que tem de tão especial nesse lugar?}
+{164}{}{O Glow, como é conhecido pelos habitantes da superfície, supostamente foi um lugar onde algumas das armas mais avançadas daquela época foram desenvolvidas. Pelo menos é o que dizem os escritos antigos. Pelo que qualquer um de nós consegue ver, hoje é uma cratera enorme cheia de rads. Acho que os Anciões mandam os aspirantes à Irmandade para lá só para se livrar deles.}
+{165}{}{Outros? Houve outros antes de mim?}
+{166}{}{Eu vou para a Ordem Antiga. Onde fica?}
+{167}{}{Você tem razão. Não é da minha conta.}
+{168}{}{Bem... Para começar, são uns bons 18 dias de viagem a sudeste daqui. E ainda tem a radiação. Há um motivo para nenhum de nós ter ido à "Ordem Antiga". Sem Rad-X, o calor da radiação vai te cozinhar antes que você perceba o que aconteceu.}
+{170}{}{Deixa eu ver se entendi...}
+{171}{}{A maioria dos habitantes da superfície acha que é só um grande buraco radioativo. Daí o nome virou o Glow, e alguns até chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a origem de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá.}
+{173}{}{Deixa eu ver se entendi...}
+{174}{}{Outros tentaram. Nunca mais tivemos notícias deles.}
+{175}{}{Nossa, você quase me convenceu a desistir de entrar para a Irmandade.}
+{176}{}{Eram fracos. A gente se vê por aí.}
+{177}{}{Com o que eu devo tomar cuidado quando for lá para baixo?}
+{179}{}{O Glow e a Ordem Antiga são a mesma coisa.}
+{180}{}{O que é o Glow?}
+{181}{}{Não me entenda mal, a Irmandade é um ótimo lugar para entrar. É de longe o lugar mais seguro para viver nos Ermos. Em nenhum outro lugar você vai encontrar armas e armaduras melhores. Nós servimos à tecnologia e a tecnologia nos serve.}
+{182}{}{Parece bom, vou seguir o meu caminho.}
+{183}{}{O que você pode me contar sobre o Glow?}
+{184}{}{Não parece valer o trabalho.}
+{185}{}{O quê?...}
+{186}{}{Por que a Ordem Antiga tem dois nomes?}
+{187}{}{Onde fica a Ordem Antiga, e quais são os perigos...?}
+{188}{}{Posso fazer algumas perguntas?}
+{189}{}{A maioria dos habitantes da superfície acha que é só um grande buraco radioativo. Daí o nome virou o Glow, e alguns até chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a origem de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá.}
+{190}{}{Tenho outra pergunta para você.}
+{191}{}{Posso ajudar?}
+{192}{}{Deixa pra lá. Tchau.}
+{193}{}{Claro, pode perguntar.}
+{194}{}{Olá.}
+{195}{}{Sim, o próprio Rutger veio aqui há pouco tempo, e isso não é do feitio dele. Ele estava tentando descobrir o que vinha acontecendo com as caravanas dele. Não faço ideia do que possa ter sido. Algumas pessoas dizem que viram alguma coisa perto do Hub, mas sumiu antes que elas chegassem perto o bastante. Tudo isso é muito perturbador, espero que se resolva logo.}
+{196}{}{Ouvi dizer que vocês fazem sacrifícios de animais! Talvez vocês estejam levando essas caravanas para os seus rituais sombrios!}
+{197}{}{Alguma suspeita?}
+{198}{}{Bem, se você vir alguma coisa, me avise. Eu mesmo gostaria de chegar ao fundo disso logo.}
+{199}{}{Não exatamente, mas desconfio de crime... mas, por outro lado, há muitas criaturas estranhas e perigosas lá fora, nos Ermos. Pode ser simplesmente uma criatura, ou, mais provavelmente, uma manada ou um bando delas. Espero que isso ajude. Bom dia.} 
+
+
+{201}{}{Agradeço pelo seu tempo. Tchau.}
+{202}{}{Certo, valeu. Tchau.}
+{203}{}{Valeu pela informação. Tchau.}
+{204}{}{Valeu. Tchau.}
+{205}{}{Certo... Valeu pela informação.}
+{206}{}{Agradeço pelo aviso. Tchau.}
+{207}{}{Valeu. Tchau.}
+{208}{}{Agradeço pelo seu tempo.}
+
+
+
+{209}{}{Se você estava procurando armas melhores, talvez devesse tentar o Glow, ao sul. [Darrel aponta para o sul]}
+{210}{}{Tome, leve um pouco de Rad-X. [Darrel lhe entrega alguns comprimidos]}
+{211}{}{Engula assim. [Darrel faz o gesto de tomar os comprimidos e esfrega a barriga] Mmmmm, delícia.}
+{212}{}{Espere, espere, ainda não! [Darrel impede você de tomar os comprimidos] Espere até chegar ao Glow.}
+{300}{}{[mais]}

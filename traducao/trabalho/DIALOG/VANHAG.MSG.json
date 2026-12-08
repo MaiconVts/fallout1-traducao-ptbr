@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/VANHAG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Member of the Children of the Cathedral.",
+   "pt": "Você vê um Membro da Prole da Catedral."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I do not speak with heathen souls such as yourself.",
+   "pt": "Eu não falo com almas pagãs como você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Your report, VanHagan.",
+   "pt": "Seu relatório, VanHagan."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The Master is pleased with your progress, but his\r\n need is great and time is limited.",
+   "pt": "O Mestre está satisfeito com o seu progresso, mas a necessidade dele é grande e o tempo é curto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The Master should know that raw material is limited.\r\n We cannot create our soldiers without more stock.",
+   "pt": "O Mestre deve saber que a matéria-prima é limitada. Não podemos criar os nossos soldados sem mais estoque."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "He is aware of your problems. He is working on it,\r\n as we speak.",
+   "pt": "Ele está ciente dos seus problemas. Está trabalhando nisso neste exato momento."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Tell me of his plans. We will need to coordinate\r\n activities, if the Unity is to succeed.",
+   "pt": "Conte-me os planos dele. Precisaremos coordenar as atividades, se a Unidade quiser ter sucesso."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The Master has become aware of an undiscovered, and\r\n living, Vault. With that much raw material, we can\r\n create a great force. According to the prediction\r\n software, it will be the numbers we need to succeed.",
+   "pt": "O Mestre tomou conhecimento de um Refúgio não descoberto e ainda habitado. Com tanta matéria-prima, poderemos criar uma grande força. Segundo o software de previsão, serão os números de que precisamos para ter sucesso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Excellent. This is most fortuitous. Are the inhabitants\r\n contaminated?",
+   "pt": "Excelente. Isso é muito oportuno. Os habitantes estão contaminados?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Oh, this is the best part. If their representative is\r\n any example, they are clean. Pure-strain.",
+   "pt": "Ah, essa é a melhor parte. Se o representante deles serve de exemplo, são limpos. Linhagem pura."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, this is most exciting. What Vault is it that we\r\n plunder?",
+   "pt": "Ah, isso é muito empolgante. Qual Refúgio é esse que vamos saquear?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Vault-13. And we shall have them soon. Very soon.",
+   "pt": "Refúgio 13. E logo os teremos. Muito em breve."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You gain 1000 experience points for overhearing the whole conversation\r\n about your Vault.",
+   "pt": "Você ganha 1.000 pontos de experiência por ouvir a conversa inteira sobre o seu Refúgio."
+  }
+ ]
+}

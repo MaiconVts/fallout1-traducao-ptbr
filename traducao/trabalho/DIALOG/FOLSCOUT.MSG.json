@@ -1,0 +1,565 @@
+{
+ "arquivo": "DIALOG/FOLSCOUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jerry of the Follower's Scouts.",
+   "pt": "Você vê Jerry, Batedor dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Basbear of the Follower's Scouts.",
+   "pt": "Você vê Basbear, Batedor dos Seguidores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Richard of the Follower's Scouts.",
+   "pt": "Você vê Richard, Batedor dos Seguidores."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Jason of the Follower's Scouts.",
+   "pt": "Você vê Jason, Batedor dos Seguidores."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Shadow of the Follower's Scouts.",
+   "pt": "Você vê Shadow, Batedor dos Seguidores."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Lynne of the Follower's Scouts.",
+   "pt": "Você vê Lynne, Batedora dos Seguidores."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Gwendolyne of the Follower's Scouts.",
+   "pt": "Você vê Gwendolyne, Batedora dos Seguidores."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Rosa of the Follower's Scouts.",
+   "pt": "Você vê Rosa, Batedora dos Seguidores."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Elizabeth of the Follower's Scouts.",
+   "pt": "Você vê Elizabeth, Batedora dos Seguidores."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Rebeca of the Follower's Scouts.",
+   "pt": "Você vê Rebeca, Batedora dos Seguidores."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who travels the halls of the Followers?",
+   "pt": "Quem percorre os corredores dos Seguidores?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": ". I come in peace.",
+   "pt": ". Venho em paz."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": ". Your destroyer.",
+   "pt": ". A sua destruição."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Who are the Followers?",
+   "pt": "Quem são os Seguidores?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "OK. I can see that you are a little slow. Who you?",
+   "pt": "Entendi. Você tem a cabeça meio lenta. Quem você?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": ". You dead.",
+   "pt": ". Você morto."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": ". Me hep.",
+   "pt": ". Eu aju-dar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Me kill!",
+   "pt": "Eu matar!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": ". Me go.",
+   "pt": ". Eu ir."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You want to help? I think you will need to talk to Nicole or Jake\r\n if you want to help us. They have more time for dealing with slower people.",
+   "pt": "Quer ajudar? Acho que vai precisar falar com a Nicole ou com o Jake, se quiser nos ajudar. Eles têm mais tempo para lidar com gente mais lenta."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "OK. Just stay out of trouble around here.",
+   "pt": "Certo. Só não se meta em encrenca por aqui."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Do you see to end the evil of the Children?",
+   "pt": "Você procura acabar com o mal da Prole?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yes. I want to wipe out those scum.",
+   "pt": "Sim. Quero eliminar essa escória."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No. I'd rather kill you wimps.",
+   "pt": "Não. Prefiro matar vocês, seus fracotes."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Who are these Children?",
+   "pt": "Quem é essa Prole?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why would I want to kill children?",
+   "pt": "Por que eu iria querer matar crianças?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Excellent! Go talk to Nicole and she will be able to tell you how\r\n you can help us.",
+   "pt": "Excelente! Fale com a Nicole e ela poderá dizer como você pode nos ajudar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The Children are an occult group who worship some dark god. Personally,\r\n I think there is something about them that reeks of evil.",
+   "pt": "A Prole é um grupo ocultista que adora um deus sombrio. Pessoalmente, acho que há algo neles que cheira a maldade."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I will kill them.",
+   "pt": "Vou matá-los."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I don't know. They sound too strong for me.",
+   "pt": "Não sei. Parecem fortes demais para mim."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "What can I do to help?",
+   "pt": "O que posso fazer para ajudar?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Forget it! There is no way I will help you.",
+   "pt": "Esqueça! De jeito nenhum vou ajudar vocês."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "They are a strong lot, but I think with someone of your skills,\r\n you will be able to get in and help us destroy them.",
+   "pt": "São um bando forte, mas acho que, com alguém com as suas habilidades, você conseguirá entrar lá e nos ajudar a destruí-los."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I'll do it, then.",
+   "pt": "Então eu faço isso."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "No. I don't think I will help.",
+   "pt": "Não. Acho que não vou ajudar."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Suit yourself. If they take over the wastelands, don't say we\r\n didn't warn you.",
+   "pt": "Como quiser. Se eles dominarem os Ermos, não diga que não avisamos."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "If you talk to Nicole, she will be able to tell you more of what\r\n can be done to stop them. ",
+   "pt": "Se falar com a Nicole, ela poderá dizer mais sobre o que pode ser feito para detê-los."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Thank you. Goodbye.",
+   "pt": "Valeu. Até logo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Not children. We wouldn't think of harming them. No. These are the\r\n Children of the Cathedral. A nasty group of people.",
+   "pt": "Não são crianças. Jamais pensaríamos em machucá-las. Não. Esta é a Prole da Catedral. Gente detestável."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "In that case, sure - I'll waste them.",
+   "pt": "Nesse caso, claro, vou acabar com eles."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Oh. I thought you were talking about kids. Nevermind. I don't think\r\n I'll help.",
+   "pt": "Ah. Achei que você falava de crianças. Deixa pra lá. Acho que não vou ajudar."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "What can you tell me about these Children?",
+   "pt": "O que pode me contar sobre essa Prole?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "We are the Followers of the Apocalypse. We are trying to bring peace\r\n to the wastelands.",
+   "pt": "Somos os Seguidores do Apocalipse. Estamos tentando levar a paz aos Ermos."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sounds like a good idea. Good luck with it.",
+   "pt": "Parece uma boa ideia. Boa sorte com isso."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "How do you plan on doing that?",
+   "pt": "Como pretendem fazer isso?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "That seems highly unlikely.",
+   "pt": "Parece muito improvável."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "We are working to bring about tolerance to those in the wastelands\r\n for those few unfortunates who have been mutated by man's destructive nature.",
+   "pt": "Trabalhamos para levar tolerância aos Ermos, em favor daqueles poucos infelizes que foram mutados pela natureza destrutiva do homem."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Good luck with that, then.",
+   "pt": "Então, boa sorte com isso."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "In all of history, we have never been able to get tolerance. Why do\r\n you think the War happened?",
+   "pt": "Em toda a história, nunca conseguimos alcançar a tolerância. Por que você acha que a Guerra aconteceu?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "That's just a bunch of bull.",
+   "pt": "Isso é um monte de besteira."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You are right in saying that we, as humans, have been close-minded.\r\n However, there is always hope.",
+   "pt": "Você tem razão ao dizer que nós, como seres humanos, fomos de mente fechada. Porém, sempre há esperança."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Good luck to you, then.",
+   "pt": "Então, boa sorte para vocês."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I think you are right. Here, let me make you more open-minded with this.",
+   "pt": "Acho que você tem razão. Tome, deixe-me abrir mais a sua mente com isto."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Be that as it may, your opinion was not requested. Goodbye.",
+   "pt": "Seja como for, a sua opinião não foi pedida. Adeus."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "A cynic in our midst. I am sure you have your reasons. Regardless,\r\n I am certain we can bring about some type of understanding.",
+   "pt": "Cinismo em meio a nós. Tenho certeza de que você tem seus motivos. Mesmo assim, tenho certeza de que podemos chegar a algum tipo de entendimento."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Good luck to you then. Goodbye.",
+   "pt": "Então, boa sorte. Adeus."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I've heard that the Children have been able to get some of our secrets.\r\n I wonder how that is happening?",
+   "pt": "Ouvi dizer que a Prole conseguiu obter alguns dos nossos segredos. Como será que isso está acontecendo?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I believe that there is a spy somewhere around here.",
+   "pt": "Acredito que haja um espião por aqui."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I know. I am selling your secrets to them.",
+   "pt": "Eu sei. Eu estou vendendo os seus segredos para eles."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I am sure you are just imagining things. How can they know anything?",
+   "pt": "Tenho certeza de que você está imaginando coisas. Como eles saberiam de alguma coisa?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Truly? I thought as much myself, but feared that I would never have\r\n been able to get much support on the theory.",
+   "pt": "É mesmo? Eu também achava isso, mas temia nunca conseguir muito apoio para a teoria."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Do you have any clues as to who it could be?",
+   "pt": "Tem alguma pista de quem possa ser?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I'm glad to know that. Thanks for your time.",
+   "pt": "Fico feliz em saber. Valeu pelo seu tempo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You are the double agent!!!",
+   "pt": "Você é o agente duplo!!!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Not really. The only thing I can think of is that the person would have\r\n to have access to some information and have access to the outside. You might\r\n want to look to the initiates or scouts.",
+   "pt": "Na verdade, não. A única coisa que me ocorre é que a pessoa precisaria ter acesso a certas informações e acesso ao exterior. Talvez valha a pena olhar para os iniciantes ou os batedores."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Até logo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Nicole will be pleased, then, to know that I killed the agent.",
+   "pt": "Então a Nicole vai gostar de saber que eu matei o agente."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You must be right. Thank you for setting me straight.",
+   "pt": "Deve ser como você diz. Valeu por me colocar no caminho certo."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I think you are the double agent. Trying to trick me, I see. Well now\r\n you DIE!",
+   "pt": "Acho que você é o agente duplo. Tentando me enganar, estou vendo. Pois agora você MORRE!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Great job on wasting that agent. Now we might have a chance against\r\n those Children.",
+   "pt": "Ótimo trabalho acabando com aquele agente. Agora talvez tenhamos uma chance contra a Prole."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Good luck to you.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I can help train you to become more efficient in your fighting.",
+   "pt": "Posso ajudar a treinar você para lutar com mais eficiência."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Would you? That would be wonderful.",
+   "pt": "Faria isso? Seria maravilhoso."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "There you go. Maybe that will help you on your fighting.",
+   "pt": "Pronto. Talvez isso ajude na sua luta."
+  }
+ ]
+}

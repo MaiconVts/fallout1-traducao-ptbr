@@ -1,0 +1,5 @@
+{100}{}{O refrigerador está trancado.}
+{101}{}{O refrigerador já está destrancado.}
+{102}{}{Você destranca o refrigerador.}
+{103}{}{Você ainda não pegou o jeito desta fechadura.}
+{104}{}{Alguém deixou o refrigerador aberto!}

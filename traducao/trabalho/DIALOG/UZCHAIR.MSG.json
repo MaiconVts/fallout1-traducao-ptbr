@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/UZCHAIR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You take a key from the crack in the chair.",
+   "pt": "Você tira uma chave da fresta da cadeira."
+  }
+ ]
+}

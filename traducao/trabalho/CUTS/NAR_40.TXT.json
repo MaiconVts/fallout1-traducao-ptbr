@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_40.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "Your involvement with the various places and people of the Wasteland is well documented by future historians.",
+   "pt": "O seu envolvimento com os vários lugares e povos dos Ermos é bem documentado pelos historiadores do futuro."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Only a single question remained unanswered: What happened to you?",
+   "pt": "Só uma pergunta ficou sem resposta: o que aconteceu com você?"
+  }
+ ]
+}

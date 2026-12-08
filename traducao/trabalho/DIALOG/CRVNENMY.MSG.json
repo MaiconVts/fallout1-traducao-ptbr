@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/CRVNENMY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a fierce raider. This could possibly be one of the fabled Vipers.",
+   "pt": "Você vê um Invasor feroz. Este pode ser um dos lendários Vipers."
+  }
+ ]
+}

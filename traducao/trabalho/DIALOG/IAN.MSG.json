@@ -1,0 +1,1482 @@
+{
+ "arquivo": "DIALOG/IAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short, stocky man.",
+   "pt": "Você vê um homem baixo e troncudo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We don't like your kind in these parts.",
+   "pt": "Não gostamos da sua laia por aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello, stranger. You look like you're new here. What's\r\n your name?",
+   "pt": "Olá, viajante. Parece que você chegou agora. Qual é o seu nome?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "My name's not important.",
+   "pt": "Meu nome não importa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu me chamo "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Urgh?",
+   "pt": "Urgh?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, then, neither are you.",
+   "pt": "Então você também não importa."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good to meet you. I'm Ian.",
+   "pt": "Prazer em conhecer. Eu sou o Ian."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'd like to know more about this place. Can you help?",
+   "pt": "Quero saber mais sobre este lugar. Pode ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Sorry, but I don't have time to waste on morons.",
+   "pt": "Desculpe, mas não tenho tempo a perder com idiotas."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I was a guard for the merchants of the Hub. However, I was\r\n shot during a raid by bandits. I've been staying here, since the people\r\n have helped me recover. Still, my knowledge of the outside world\r\n and my experience make me useful here. Shady Sands is my\r\n home now. Occasionally, I even get to visit Junktown or the Hub\r\n to do some trading, since I'm the only person here who has ever\r\n really left town.",
+   "pt": "Eu era guarda dos mercadores do Hub. Só que levei um tiro durante um ataque de bandidos. Fiquei por aqui, já que o pessoal me ajudou a me recuperar. Mesmo assim, o meu conhecimento do mundo lá fora e a minha experiência são úteis aqui. Shady Sands agora é o meu lar. De vez em quando até vou a Junktown ou ao Hub para negociar, já que sou o único daqui que já saiu de verdade da cidade."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You see Ian.",
+   "pt": "Você vê Ian."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm sorry to hear about your injury.",
+   "pt": "Sinto muito pelo seu ferimento."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Where's this Hub, and Junktown?",
+   "pt": "Onde ficam esse Hub e Junktown?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Can you tell me about the bandits?",
+   "pt": "Pode me falar dos bandidos?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Shady Sands is a small but self-sufficient community. The only trouble\r\n here is with the bandits and the Radscorpions.",
+   "pt": "Shady Sands é uma comunidade pequena, mas que se sustenta sozinha. O único problema aqui são os bandidos e os Escorpiões Radioativos."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Why are the Radscorpions trouble?",
+   "pt": "Por que os Escorpiões Radioativos são um problema?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Are there many bandits?",
+   "pt": "Tem muitos bandidos?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "There are several. They come from various groups. They steal\r\n our food and occasionally shoot a few people.\r\n Seth organized the guards to help fight them off.",
+   "pt": "Tem vários. Vêm de grupos diferentes. Roubam a nossa comida e de vez em quando atiram em alguém. Seth organizou a guarda para ajudar a combatê-los."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Can you tell me about Seth?",
+   "pt": "Pode me falar do Seth?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "There are different groups? Who are they all?",
+   "pt": "Existem grupos diferentes? Quais são?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Radscorpions are very dangerous. They have a poisonous\r\n stinger in the tail, and they are very quick.\r\n Aradesh has been trying to find a way to get rid of them.\r\n If you feel brave, you could talk to Aradesh about them.",
+   "pt": "Os Escorpiões Radioativos são muito perigosos. Têm um ferrão venenoso na cauda e são muito rápidos. Aradesh tem tentado achar um jeito de se livrar deles. Se você tiver coragem, pode falar com Aradesh sobre isso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thanks. It's been healing up well, thanks to Razlo.",
+   "pt": "Valeu. Está sarando bem, graças ao Razlo."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Seth is a very brave fighter. He occasionally goes to\r\n the Radscorpion caves to kill a few Radscorpions, but\r\n they always wind up coming back. There are just too many\r\n for him to fight.",
+   "pt": "Seth é um lutador muito corajoso. De vez em quando vai às cavernas dos Escorpiões Radioativos para matar alguns, mas eles sempre acabam voltando. São simplesmente demais para ele enfrentar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Are the Radscorpions really that dangerous?",
+   "pt": "Os Escorpiões Radioativos são mesmo tão perigosos assim?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "There are three groups: the Khans, the Vipers, and the\r\n Jackals. They pretty much hate each other, but they\r\n all raid Shady Sands.",
+   "pt": "São três grupos: os Khans, os Vipers e os Jackals. Eles se odeiam, mais ou menos, mas todos atacam Shady Sands."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tell me more about Shady Sands.",
+   "pt": "Fale mais sobre Shady Sands."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "He has the confident, relaxed stance of an experienced fighter.",
+   "pt": "Ele tem a postura confiante e tranquila de um lutador experiente."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "So, ",
+   "pt": "Então, "
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": ", what can I do for you?",
+   "pt": ", o que posso fazer por você?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Tell me about the raiders.",
+   "pt": "Fale sobre os invasores."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Tell me about Radscorpions.",
+   "pt": "Fale sobre os Escorpiões Radioativos."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Tell me about Shady Sands.",
+   "pt": "Fale sobre Shady Sands."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Tell me about Seth.",
+   "pt": "Fale sobre o Seth."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Can you give me directions to the Hub and Junktown?",
+   "pt": "Pode me indicar o caminho para o Hub e Junktown?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "The Hub is a big trading center far south of Shady Sands. It's run by\r\n several different caravan groups of merchants: the Water Merchants, the\r\n Crimson Caravan, and the Far Go Traders. Junktown is a little south and a ways west.\r\n It's smaller, but still a good place to drop in for a drink. It's overseen by a\r\n fellow by the name of Killian Darkwater, the local shopkeeper, sheriff, and mayor.",
+   "pt": "O Hub é um grande centro comercial bem ao sul de Shady Sands. É administrado por vários grupos de caravanas de mercadores: os Water Merchants, a Crimson Caravan e os Far Go Traders. Junktown fica um pouco ao sul e mais para oeste. É menor, mas ainda é um bom lugar para parar e tomar uma bebida. Quem toma conta de lá é um sujeito chamado Killian Darkwater, o lojista, xerife e prefeito local."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I may not be a very good fighter any more,\r\n but I'm good enough to best the likes of you!",
+   "pt": "Posso não ser mais um grande lutador, mas sou bom o bastante para acabar com gente como você!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What can I do for you, ",
+   "pt": "O que posso fazer por você, "
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hmm. Nothing. Never mind, Ian.",
+   "pt": "Hmm. Nada. Esqueça, Ian."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You can leave now.",
+   "pt": "Pode ir embora agora."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Can you give me directions to the Hub and Junktown?",
+   "pt": "Pode me indicar o caminho para o Hub e Junktown?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, since you ask, all right. See you around.",
+   "pt": "Bom, já que você pede, tudo bem. A gente se vê por aí."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No thanks. I'm needed here.",
+   "pt": "Não, agradeço. Preciso ficar aqui."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Could you help me out a bit? Your experience would be useful.",
+   "pt": "Pode me dar uma mãozinha? A sua experiência seria útil."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Let's go. It'll be good to get back into action!",
+   "pt": "Vamos lá. Vai ser bom voltar à ação!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "This is Killian's, a general store. Killian's a good man, and they\r\n have plenty of stock.",
+   "pt": "Esta é a loja do Killian, uma loja geral. Killian é um homem bom, e eles têm bastante estoque."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Gizmo's casino. A hive of gambling and underworld activity. Careful; they\r\n say the games are rigged.",
+   "pt": "O cassino do Gizmo. Um ninho de jogatina e atividades criminosas. Cuidado: dizem que os jogos são viciados."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "This place gives me the creeps.",
+   "pt": "Este lugar me dá arrepios."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What the hell happened here?",
+   "pt": "Que diabos aconteceu aqui?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "This is gonna be a tough nut to crack.",
+   "pt": "Esse vai ser um osso duro de roer."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Hmm. Tempting offer, since this place gets boring. Tell ya what. Standard\r\n rates. 100 caps, and you've got a deal.",
+   "pt": "Hmm. Oferta tentadora, já que este lugar anda monótono. Vou te dizer o que é. Tarifa padrão: 100 Tampas, e temos negócio."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Deal.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How about a piece of the action, instead?",
+   "pt": "Que tal uma parte da ação, então?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "All right, I'll help you out in exchange for my share of loot.",
+   "pt": "Tudo bem, eu ajudo em troca da minha parte do saque."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "No, I don't think so. Come back when you have some caps.",
+   "pt": "Não, acho que não. Volte quando tiver algumas Tampas."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "This is the Weapon Shop. It's run by Beth. She's good for guns, but\r\n better for gossip.",
+   "pt": "Esta é a Loja de Armas. Quem toca é a Beth. É boa de armas, mas melhor ainda de fofoca."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Jake's weapons. High prices, but really good guns.",
+   "pt": "As armas do Jake. Preços altos, mas armas muito boas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Office of the Water Merchants. They're the big movers and shakers of the\r\n Hub, since they supply the water that keeps everything going.",
+   "pt": "Escritório dos Water Merchants. São os grandes manda-chuvas do Hub, já que fornecem a água que mantém tudo funcionando."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "This is the Crimson Caravan. I did some work for them. They do a lot of\r\n high-risk jobs.",
+   "pt": "Esta é a Crimson Caravan. Já fiz uns trabalhos para eles. Fazem muito serviço de alto risco."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Far Go Traders, run by Butch Harris. He's ot-nay oo-tay ight-bray, if you\r\n catch my meaning.",
+   "pt": "Far Go Traders, tocada pelo Butch Harris. Ele não é lá muito lhan-bri-te, se é que você me entende."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Ah, now the Maltese Falcon is the place to be. Good music, good drinks,\r\n and good company.",
+   "pt": "Ah, o Maltese Falcon é o lugar para estar. Boa música, boa bebida e boa companhia."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "That is one ugly son of a bitch!",
+   "pt": "Que filho da mãe feio!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You gain 100 experience points for convincing Ian to join your quest.",
+   "pt": "Você ganha 100 pontos de experiência por convencer Ian a se juntar à sua missão."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Heard about some of these places before, but never been in one. Seems nice\r\n and clean . . . a little too clean for my taste.",
+   "pt": "Já ouvi falar de alguns desses lugares, mas nunca estive em um. Parece bonito e limpo... limpo demais para o meu gosto."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Not that you asked me, but the man needs to give you a little breathing\r\n room.",
+   "pt": "Não que você tenha perguntado, mas esse homem precisa dar um pouco de espaço para você respirar."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Y'know, that woman couldn't lead a tango, much less a revolution.",
+   "pt": "Sabe, aquela mulher não conduziria nem um tango, que dirá uma revolução."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What weapons are you skilled with?",
+   "pt": "Quais armas você sabe usar?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I'm a good shot with just about any sort of pistol, and I can use a\r\n submachine gun, too. I also know how to handle a knife.",
+   "pt": "Mando bem com praticamente qualquer tipo de pistola e sei usar uma submetralhadora também. E sei lidar com uma faca."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I thought the Boneyard was worse.",
+   "pt": "Achei que o Boneyard fosse pior."
+  },
+  {
+   "i": 76,
+   "n": 200,
+   "som": "",
+   "en": "Draw your best weapon next time we go into battle.",
+   "pt": "Saque a sua melhor arma na próxima vez que formos para a batalha."
+  },
+  {
+   "i": 77,
+   "n": 201,
+   "som": "",
+   "en": "Sure thing.",
+   "pt": "Pode deixar."
+  },
+  {
+   "i": 78,
+   "n": 202,
+   "som": "",
+   "en": "Can I do something for you before I go?",
+   "pt": "Posso fazer algo por você antes de eu ir?"
+  },
+  {
+   "i": 79,
+   "n": 203,
+   "som": "",
+   "en": "Um, yeah. I think we should stick together, after all.",
+   "pt": "Hum, é. Acho que devíamos ficar juntos, afinal."
+  },
+  {
+   "i": 80,
+   "n": 204,
+   "som": "",
+   "en": "Uh, no. Thanks.",
+   "pt": "Ah, não. Valeu."
+  },
+  {
+   "i": 81,
+   "n": 1000,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 82,
+   "n": 1001,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 83,
+   "n": 1002,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 84,
+   "n": 1003,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 85,
+   "n": 1004,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 86,
+   "n": 1005,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 87,
+   "n": 1006,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 88,
+   "n": 1007,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 89,
+   "n": 1008,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 90,
+   "n": 1009,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 91,
+   "n": 1010,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 92,
+   "n": 1011,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 93,
+   "n": 1012,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 94,
+   "n": 1013,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 95,
+   "n": 1014,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 96,
+   "n": 1015,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 97,
+   "n": 1016,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 98,
+   "n": 1017,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 99,
+   "n": 1018,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 100,
+   "n": 1019,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 101,
+   "n": 1020,
+   "som": "",
+   "en": "Medic",
+   "pt": "Médico"
+  },
+  {
+   "i": 102,
+   "n": 1021,
+   "som": "",
+   "en": "Healing",
+   "pt": "Cura"
+  },
+  {
+   "i": 103,
+   "n": 1022,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 104,
+   "n": 1023,
+   "som": "",
+   "en": "Vault-13",
+   "pt": "Refúgio-13"
+  },
+  {
+   "i": 105,
+   "n": 1024,
+   "som": "",
+   "en": "Vault13",
+   "pt": "Refúgio13"
+  },
+  {
+   "i": 106,
+   "n": 1025,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 107,
+   "n": 1026,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 108,
+   "n": 1027,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 109,
+   "n": 1028,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 110,
+   "n": 1029,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 111,
+   "n": 1030,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 112,
+   "n": 1031,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 113,
+   "n": 1032,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 114,
+   "n": 1033,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 115,
+   "n": 1034,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 116,
+   "n": 1035,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 117,
+   "n": 1036,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 118,
+   "n": 1037,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 119,
+   "n": 1038,
+   "som": "",
+   "en": "Military",
+   "pt": "Militar"
+  },
+  {
+   "i": 120,
+   "n": 1039,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 121,
+   "n": 1041,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 122,
+   "n": 1042,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 123,
+   "n": 1043,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 124,
+   "n": 1044,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 125,
+   "n": 1045,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 126,
+   "n": 1046,
+   "som": "",
+   "en": "Alya",
+   "pt": "Alya"
+  },
+  {
+   "i": 127,
+   "n": 1047,
+   "som": "",
+   "en": "Diana",
+   "pt": "Diana"
+  },
+  {
+   "i": 128,
+   "n": 1048,
+   "som": "",
+   "en": "Gwen",
+   "pt": "Gwen"
+  },
+  {
+   "i": 129,
+   "n": 1049,
+   "som": "",
+   "en": "Petrox",
+   "pt": "Petrox"
+  },
+  {
+   "i": 130,
+   "n": 1050,
+   "som": "",
+   "en": "Tolya",
+   "pt": "Tolya"
+  },
+  {
+   "i": 131,
+   "n": 1051,
+   "som": "",
+   "en": "Booze",
+   "pt": "Bebida"
+  },
+  {
+   "i": 132,
+   "n": 1052,
+   "som": "",
+   "en": "chems",
+   "pt": "Narcos"
+  },
+  {
+   "i": 133,
+   "n": 1053,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 134,
+   "n": 1054,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 135,
+   "n": 1055,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 136,
+   "n": 1056,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 137,
+   "n": 1057,
+   "som": "",
+   "en": "Regulators",
+   "pt": "Regulators"
+  },
+  {
+   "i": 138,
+   "n": 1058,
+   "som": "",
+   "en": "Scavs",
+   "pt": "Saqueadores"
+  },
+  {
+   "i": 139,
+   "n": 1059,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 140,
+   "n": 1060,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 141,
+   "n": 1061,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 142,
+   "n": 1062,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 143,
+   "n": 1063,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 144,
+   "n": 1064,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 145,
+   "n": 1065,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Mercadores"
+  },
+  {
+   "i": 146,
+   "n": 1100,
+   "som": "",
+   "en": "No idea what a water chip is. Sorry, friend.",
+   "pt": "Não faço ideia do que é um chip de água. Desculpe."
+  },
+  {
+   "i": 147,
+   "n": 1101,
+   "som": "",
+   "en": "Happened a few decades back. Basically, a bunch of countries got kind of\r\n antsy, and everything went BOOM!",
+   "pt": "Aconteceu há algumas décadas. Basicamente, um bando de países ficou meio nervoso e tudo foi pelos ares: BUM!"
+  },
+  {
+   "i": 148,
+   "n": 1102,
+   "som": "",
+   "en": "A small and peaceful village. Probably the most promising community in the\r\n wastes.",
+   "pt": "Uma vila pequena e pacífica. Provavelmente a comunidade mais promissora dos Ermos."
+  },
+  {
+   "i": 149,
+   "n": 1103,
+   "som": "",
+   "en": "A medium-sized town made of junk, overseen by a sherrif named Killian. It's\r\n just a few days southwest of Shady Sands.",
+   "pt": "Uma cidade de tamanho médio feita de sucata, tocada por um xerife chamado Killian. Fica a poucos dias a sudoeste de Shady Sands."
+  },
+  {
+   "i": 150,
+   "n": 1104,
+   "som": "",
+   "en": "The Hub is the biggest trading center in the New West. It's run primarily\r\n by a group called the Water Merchants, but there are some other traders there, too.\r\n It's a booming town, but there's a lot of political fighting between the traders.",
+   "pt": "O Hub é o maior centro comercial do Novo Oeste. É administrado principalmente por um grupo chamado Water Merchants, mas há outros comerciantes por lá também. É uma cidade em plena expansão, mas há muita briga política entre os comerciantes."
+  },
+  {
+   "i": 151,
+   "n": 1105,
+   "som": "",
+   "en": "There are several different groups of raiders out there. The most organized\r\n group is called the Khans; they seem to think they can conquer the world or\r\n something.",
+   "pt": "Há vários grupos de invasores por aí. O mais organizado é chamado de Khans; parecem achar que podem conquistar o mundo ou algo assim."
+  },
+  {
+   "i": 152,
+   "n": 1106,
+   "som": "",
+   "en": "Most caravans come from the Hub. They travel all over the place. I worked\r\n for a group called the Crimson Caravan before my untimely injury.",
+   "pt": "A maioria das caravanas vem do Hub. Viajam por todo canto. Eu trabalhava para um grupo chamado Crimson Caravan antes do meu azar com esse ferimento."
+  },
+  {
+   "i": 153,
+   "n": 1107,
+   "som": "",
+   "en": "No idea what a water chip is. Sorry, friend.",
+   "pt": "Não faço ideia do que é um chip de água. Desculpe."
+  },
+  {
+   "i": 154,
+   "n": 1108,
+   "som": "",
+   "en": "A small and peaceful village. Probably the most promising community in the\r\n wastes.",
+   "pt": "Uma vila pequena e pacífica. Provavelmente a comunidade mais promissora dos Ermos."
+  },
+  {
+   "i": 155,
+   "n": 1109,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 156,
+   "n": 1110,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 157,
+   "n": 1111,
+   "som": "",
+   "en": "Garl's some dumb-ass who thinks he can take over the world with his\r\n crummy raiders. Yeah, whatever.",
+   "pt": "Garl é um idiota que acha que pode dominar o mundo com os invasores fajutos dele. Pois é, tá bom."
+  },
+  {
+   "i": 158,
+   "n": 1112,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 159,
+   "n": 1113,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 160,
+   "n": 1114,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 161,
+   "n": 1115,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 162,
+   "n": 1116,
+   "som": "",
+   "en": "Isn't that the mythical city of the dead?",
+   "pt": "Não é aquela cidade mítica dos mortos?"
+  },
+  {
+   "i": 163,
+   "n": 1117,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 164,
+   "n": 1118,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 165,
+   "n": 1119,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 166,
+   "n": 1120,
+   "som": "",
+   "en": "Razlo's a great doctor. You should see him if you're hurt.",
+   "pt": "Razlo é um ótimo médico. Procure por ele se precisar de cuidados."
+  },
+  {
+   "i": 167,
+   "n": 1121,
+   "som": "",
+   "en": "Razlo does s good job of fixing people up, and his junja juice is well\r\n worth it!",
+   "pt": "Razlo faz um bom trabalho remendando as pessoas, e o suco de junja dele vale cada centavo!"
+  },
+  {
+   "i": 168,
+   "n": 1122,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 169,
+   "n": 1123,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 170,
+   "n": 1124,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 171,
+   "n": 1125,
+   "som": "",
+   "en": "Killian's mayor of Junktown. He also runs a store there. He's a\r\n decent fellow. Never did any work for him, but he seems okay.",
+   "pt": "Killian é o prefeito de Junktown. Também toca uma loja lá. É um sujeito decente. Nunca trabalhei para ele, mas parece gente boa."
+  },
+  {
+   "i": 172,
+   "n": 1126,
+   "som": "",
+   "en": "Gizmo runs a casino in Junktown. I hear that it's rigged, though.",
+   "pt": "Gizmo tem um cassino em Junktown. Dizem que é viciado, porém."
+  },
+  {
+   "i": 173,
+   "n": 1127,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 174,
+   "n": 1128,
+   "som": "",
+   "en": "The casino is Gizmo's big project in Junktown. Brings in a lot of\r\n tourists and money, but problems come with it.",
+   "pt": "O cassino é o grande projeto do Gizmo em Junktown. Traz muitos turistas e dinheiro, mas junto vêm os problemas."
+  },
+  {
+   "i": 175,
+   "n": 1129,
+   "som": "",
+   "en": "Killian runs a good general store in Junktown.",
+   "pt": "Killian toca uma boa loja geral em Junktown."
+  },
+  {
+   "i": 176,
+   "n": 1130,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 177,
+   "n": 1131,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 178,
+   "n": 1132,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 179,
+   "n": 1133,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 180,
+   "n": 1134,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 181,
+   "n": 1135,
+   "som": "",
+   "en": "Yeah, there's some kids in Shady Sands. So? None of 'em are mine.",
+   "pt": "É, tem umas crianças em Shady Sands. E daí? Nenhuma é minha."
+  },
+  {
+   "i": 182,
+   "n": 1136,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 183,
+   "n": 1137,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 184,
+   "n": 1138,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 185,
+   "n": 1139,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 186,
+   "n": 1141,
+   "som": "",
+   "en": "You know, we'll always have war. Just the next one's gonna be fought with\r\n sticks.",
+   "pt": "Sabe, sempre vai haver guerra. Só que a próxima vai ser lutada com paus."
+  },
+  {
+   "i": 187,
+   "n": 1142,
+   "som": "",
+   "en": "I saw some weird things when I was guarding caravans for the Hub.\r\n Mutated coyotes and mantises and scorpions and such.",
+   "pt": "Vi umas coisas esquisitas quando fazia a guarda das caravanas do Hub. Coiotes, louva-a-deus e escorpiões mutantes, essas coisas."
+  },
+  {
+   "i": 188,
+   "n": 1143,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 189,
+   "n": 1144,
+   "som": "",
+   "en": "They're a sorry group of raiders who attack Shady Sands and think that\r\n they're gonna take over the world or some such crap.",
+   "pt": "É um bando lamentável de invasores que atacam Shady Sands e acham que vão dominar o mundo ou alguma bobagem dessas."
+  },
+  {
+   "i": 190,
+   "n": 1145,
+   "som": "",
+   "en": "She's Aradesh's daughter. She's pretty sweet, but I've got someone\r\n waiting for me back home.",
+   "pt": "É a filha do Aradesh. É bem simpática, mas tenho alguém me esperando em casa."
+  },
+  {
+   "i": 191,
+   "n": 1146,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 192,
+   "n": 1147,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 193,
+   "n": 1148,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 194,
+   "n": 1149,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 195,
+   "n": 1150,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 196,
+   "n": 1151,
+   "som": "",
+   "en": "Got any beer?",
+   "pt": "Tem cerveja aí?"
+  },
+  {
+   "i": 197,
+   "n": 1152,
+   "som": "",
+   "en": "I used some Psycho once on a caravan raid. It made me twitchy. Odd.",
+   "pt": "Uma vez usei Psycho num ataque a uma caravana. Me deixou agitado. Estranho."
+  },
+  {
+   "i": 198,
+   "n": 1153,
+   "som": "",
+   "en": "Seth is the captain of the guards. Between you and me, he couldn't\r\n guard a fruit if it was nailed to his leg.",
+   "pt": "Seth é o capitão da guarda. Cá entre nós, ele não conseguia guardar nem uma fruta pregada na perna."
+  },
+  {
+   "i": 199,
+   "n": 1154,
+   "som": "",
+   "en": "Aradesh is the leader of Shady Sands. A kind and patient man, although\r\n he's kinda looney.",
+   "pt": "Aradesh é o líder de Shady Sands. Um homem bondoso e paciente, embora meio doido."
+  },
+  {
+   "i": 200,
+   "n": 1155,
+   "som": "",
+   "en": "Hey, if you need help, Razlo's the man to see. He's a great doctor.",
+   "pt": "Ei, se precisar de ajuda, Razlo é quem você deve procurar. É um ótimo médico."
+  },
+  {
+   "i": 201,
+   "n": 1156,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 202,
+   "n": 1157,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 203,
+   "n": 1158,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 204,
+   "n": 1159,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 205,
+   "n": 1160,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 206,
+   "n": 1161,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 207,
+   "n": 1162,
+   "som": "",
+   "en": "I dunno. I think there's something to it, yeah, but there's\r\n just not enough evidence.",
+   "pt": "Sei lá. Acho que tem alguma coisa aí, sim, mas não há provas suficientes."
+  },
+  {
+   "i": 208,
+   "n": 1163,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 209,
+   "n": 1164,
+   "som": "",
+   "en": "Sorry, bud. Don't know much.",
+   "pt": "Foi mal. Não sei muito."
+  },
+  {
+   "i": 210,
+   "n": 1165,
+   "som": "",
+   "en": "Some merchants come from the Hub to trade with Junktown. That's all\r\n I know.",
+   "pt": "Alguns mercadores vêm do Hub para negociar com Junktown. É só o que sei."
+  }
+ ]
+}

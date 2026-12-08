@@ -1,0 +1,34 @@
+{100}{}{Você vê a Sra. Stapleton, a bibliotecária.}
+{101}{}{Você vê uma mulher de meia-idade.}
+{102}{}{Olá, boas-vindas à Biblioteca. Não me lembro de ter visto você por aqui antes. Que tipo de conhecimento está procurando?}
+{103}{}{Bom ver você de novo. O que está procurando hoje?}
+{104}{}{Que tipo de livro você tem?}
+{105}{}{Estou procurando um Chip de Água.}
+{106}{}{Nada, mas valeu.}
+{107}{}{Bem, deixe-me mostrar a minha seleção.}
+{108}{}{Bem, nos meus estudos encontrei algumas referências a isso. Na verdade, tenho em meu poder um Holodisco que contém uma certa quantidade de informações que talvez sejam úteis para você.}
+{109}{}{Um Holodisco? O que é isso?}
+{110}{}{Posso ficar com o Holodisco?}
+{111}{}{Um Holodisco contém informações, mas só pode ser lido por alguns aparelhos eletrônicos. Vejo que você tem um Pip-Boy. Pode usá-lo para decodificar, revisar e armazenar as informações de um Holodisco.}
+{112}{}{Parece ótimo! Posso ficar com o Holodisco?}
+{113}{}{Informação é difícil de conseguir nos dias de hoje. Vou precisar cobrar 750 Hub Bucks pelo disco.}
+{114}{}{Parece bom. Aqui está o dinheiro.}
+{115}{}{Isso aí parece um Holodisco gasto, se é que já vi algum. Dou 500 por ele.}
+{116}{}{E que tal eu pegar um maçarico e acabar com este lugar inteiro, hein, dona?!}
+{117}{}{Desculpe, não tenho o dinheiro.}
+{118}{}{Sinto muito, mas só posso aceitar o valor total pelo Holodisco. Volte quando tiver essa quantia.}
+{119}{}{Sinto muito, mas você vai precisar guardar essas suas tendências piromaníacas para si. Por favor, saia.}
+{120}{}{[A Sra. Stapleton pega o seu dinheiro.]}
+{121}{}{Você tem razão, o disco já viu dias melhores. Sendo assim, aceito 500 em vez do preço original. [A Sra. Stapleton pega o seu dinheiro.]}
+{122}{}{Normalmente não cedo a esse tipo de método, mas, para proteger a minha coleção de tal ameaça, vou lhe dar o disco. Em troca, peço que nunca mais volte aqui.}
+{123}{}{Como já devo ter explicado, você vai precisar usar isto e depois acessar as informações pelo seu Pip-Boy. [A Sra. Stapleton entrega o Holodisco]}
+{124}{}{Com licença, mas tenho pesquisas a fazer.}
+{125}{}{Ruk?}
+{126}{}{Sinto muito, não entendo você. Em algum lugar tenho um Holodisco sobre como aprender inglês, se tiver interesse.}
+{127}{}{Adeus.}
+{128}{}{Valeu.}
+{129}{}{Ug.}
+{130}{}{Você tem uma coleção de periódicos de Química? O Miles, em Adytum, disse que talvez tivesse.}
+{131}{}{Sim, tive notícias do Miles e tenho os que ele procura. Vão custar 750 pratas.}
+{132}{}{Aqui está. Mande lembranças ao Miles por mim.}
+{133}{}{Sinto muito, mas você não tem dinheiro suficiente. Volte quando tiver.}

@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/SMONE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see two super mutants. One looks hurt, and the other is tending him.",
+   "pt": "Você vê dois Supermutantes. Um parece ferido, e o outro está cuidando dele."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Well, how do you feel now?",
+   "pt": "Então, como você está se sentindo agora?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "[moves his shoulder] Ah, it's still a little sore. At least the\r\n bleeding stopped.",
+   "pt": "[mexe o ombro] Ah, ainda está meio dolorido. Pelo menos o sangramento parou."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Good, good. Keep using your medication and you should be good as new.",
+   "pt": "Bom, bom. Continue usando o remédio e você ficará novo em folha."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Excellent. When I get my hands on that little human, I'm going to\r\n crush him.",
+   "pt": "Excelente. Quando eu botar as mãos naquele humaninho, vou esmagá-lo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Excellent. When I get my hands on that little human, I'm going to\r\n crush her.",
+   "pt": "Excelente. Quando eu botar as mãos naquela humaninha, vou esmagá-la."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "He sure did enough damage that last time. I hope they get him soon.",
+   "pt": "Ele fez um belo estrago da última vez. Espero que o peguem logo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "She did enough damage that last time. I hope they get her soon.",
+   "pt": "Ela fez um belo estrago da última vez. Espero que a peguem logo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Imagine if all of our plans were ruined because of one little human.",
+   "pt": "Imagine se todos os nossos planos fossem arruinados por causa de um humaninho."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "[laughs] Yeah, that would be a shame.",
+   "pt": "[ri] É, isso seria uma pena."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "[chuckles]",
+   "pt": "[risinho]"
+  }
+ ]
+}

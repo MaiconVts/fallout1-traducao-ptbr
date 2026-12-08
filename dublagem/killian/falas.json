@@ -1,0 +1,450 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/KILLIAN.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Kill0a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quer comprar alguma coisa, amigo?"
+  },
+  {
+   "som": "Kill1m",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Boas-vindas a Junktown, viajante. Em que posso ajudar?"
+  },
+  {
+   "som": "Kill1f",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá, querida. O que vai ser?"
+  },
+  {
+   "som": "Kill1b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você quer?"
+  },
+  {
+   "som": "Kill1g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Posso ajudar?"
+  },
+  {
+   "som": "Kill02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meu nome é Killian. Killian Darkwater. Sou o prefeito desta bela cidade. E você, quem é?"
+  },
+  {
+   "som": "Kill03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Lá pra cima não tem muita coisa além de deserto e Shady Sands. Você é de lá?"
+  },
+  {
+   "som": "Kill03a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, parece que você está esperando que eu preencha algumas lacunas pra você."
+  },
+  {
+   "som": "Kill04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sei, se você está dizendo. Então, do que você precisa?"
+  },
+  {
+   "som": "Kill05",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, sei. E quando você era bebê, seu berço era um cofre."
+  },
+  {
+   "som": "Kill06",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não se sinta mal, não é a pior história que já me contaram. Então... o que posso fazer por você?"
+  },
+  {
+   "som": "Kill08",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, os viajantes me contam que tem um bando de loucos lá no norte chamados Vipers. E outro bando de idiotas a leste, os Khans. Nenhum dos dois vai te convidar pra jantar a não ser como prato principal, se é que me entende."
+  },
+  {
+   "som": "Kill09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem o Hub a sudoeste. Mas não vá pro sul. Lá é Necropolis; o, hã... o clima é ruim lá, faça chuva ou faça sol. Se você entende o que eu quero dizer."
+  },
+  {
+   "som": "Kill10a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, por que não. Pergunte à vontade, amigo."
+  },
+  {
+   "som": "Kill10b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, tudo bem. Mas seja rápido, tenho trabalho a fazer."
+  },
+  {
+   "som": "Kill11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, Junktown não é grande coisa, mas é a nossa casa. Aqui a gente negocia com o povo ou deixa eles esquecerem os problemas por um tempo. Claro que também temos os nossos problemas."
+  },
+  {
+   "som": "Kill12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Lá fora, tivemos uns arranca-rabos de vez em quando com os Khans, mas eles andam bem quietos ultimamente. Aqui dentro, o problema vem dos Skulz. E ouço falar de umas coisas estranhas acontecendo lá pelo Hub, mas ainda não nos atingiram, toc, toc na cabeça da minha sogra."
+  },
+  {
+   "som": "Kill13b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, tem muita coisa pra fazer. O Skum Pitt fica no lado leste, perto da entrada. Ótimo lugar pra beber. O Gizmo's fica ali perto. E se você estiver machucado, o Doc Morbid é o homem certo."
+  },
+  {
+   "som": "Kill14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, se a gente é rápido demais pra você, é só passar direto, amigo. É amigo, não é?"
+  },
+  {
+   "som": "Kill15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E por uma boa margem."
+  },
+  {
+   "som": "Kill16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, você está me confundindo com alguém que tem que aguentar sua língua. Por que não volta quando sua mãe tiver te ensinado boas maneiras?"
+  },
+  {
+   "som": "Kill21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pois que bela coincidência! É pra isso que esta loja existe! Temos quase tudo de que você pode precisar. Deixe eu te mostrar umas coisas aqui..."
+  },
+  {
+   "som": "Kill22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Com certeza. Pode não ser tão grande quanto algumas do Hub, mas o povo costuma achar o que procura. Dê uma olhada..."
+  },
+  {
+   "som": "Kill23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você tem que usar um gravador e gravar o Gizmo confessando, ou plantar esta escuta no escritório dele. De um jeito ou de outro, a gente pega ele."
+  },
+  {
+   "som": "Kill24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, olá! O que posso fazer por você hoje?"
+  },
+  {
+   "som": "Kill26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você de novo. O que você quer agora?"
+  },
+  {
+   "som": "Kill27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A não ser que vá pagar por isso, é melhor largar."
+  },
+  {
+   "som": "Kill28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não é muito brilhante, hein. Rapazes..."
+  },
+  {
+   "som": "Kill29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Dá pra ver que sua mãe não te ensinou boas maneiras. Vou ter que ensinar eu?"
+  },
+  {
+   "som": "Kill30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Parabéns. Você acaba de ganhar uma noite na cela. Rapazes..."
+  },
+  {
+   "som": "Kill31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mas que inferno você acha que está fazendo aqui?"
+  },
+  {
+   "som": "Kill32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode apostar que este lugar é meu! Agora saia daqui antes que eu faça da sua cabeça um enfeite de parede!"
+  },
+  {
+   "som": "Kill34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, não. Que burrice a sua. Saia daqui!"
+  },
+  {
+   "som": "Kill35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um ladrão honesto. Hmpf. Bom, mesmo assim vou ter que te levar pra cadeia. Venha quieto e não vai se machucar."
+  },
+  {
+   "som": "Kill36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Kill37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu já te falei..."
+  },
+  {
+   "som": "Kill38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu já te falei..."
+  },
+  {
+   "som": "Kill39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você está me ouvindo direito? Eu disse..."
+  },
+  {
+   "som": "Kill40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olha, se você não lembra, azar o seu."
+  },
+  {
+   "som": "Kill41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute, eu já te falei isso um monte de vezes."
+  },
+  {
+   "som": "Kill42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Já vai embora? Melhor pagar antes."
+  },
+  {
+   "som": "Kill43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso eu não levo na brincadeira. Agora. Pague."
+  },
+  {
+   "som": "Kill44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo bem. Vamos ver se uma noite no xadrez esfria um pouco essa sua cabeça."
+  },
+  {
+   "som": "Kill45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mais alguma pergunta?"
+  },
+  {
+   "som": "Kill46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Até mais, então. Cuidado pra não se meter em muita encrenca."
+  },
+  {
+   "som": "Kill47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute. Obrigado por salvar minha vida. Foi um ato muito corajoso. Parece que temos uma situação aqui. Sei que o Gizmo está por trás disso, mas preciso de provas. Quer ajudar?"
+  },
+  {
+   "som": "Kill48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pois bem, se eu conseguir provas, o povo de Junktown vai expulsá-lo. Do jeito que eu vejo, você precisa plantar uma escuta no lugar dele ou usar um gravador e fazê-lo confessar pra você. Dá conta?"
+  },
+  {
+   "som": "Kill49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não vou mentir pra você, vai ser perigoso. Mas fico te devendo uma, e Killian Darkwater sempre paga suas dívidas."
+  },
+  {
+   "som": "Kill50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vai dar mais certo se for você. O Gizmo não te conhece, então pode confiar em você. Ou, pelo menos, vai ter dificuldade pra me culpar. De qualquer jeito, você é a melhor pessoa pro serviço."
+  },
+  {
+   "som": "Kill51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vou te dizer uma coisa. Qualquer coisa da loja, até a mais cara, é sua. De graça. Se for arma, te dou toda a munição que você puder carregar. Parece justo?"
+  },
+  {
+   "som": "Kill52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, droga. Que pena. Mas, sabe, vou ter que trancar você até isso acabar. Não posso arriscar o Gizmo descobrir. Desculpe."
+  },
+  {
+   "som": "Kill53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo, fico te devendo. Aqui estão a escuta e o grampo. Avise quando terminar. E boa sorte."
+  },
+  {
+   "som": "Kill54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então, conseguiu a prova?"
+  },
+  {
+   "som": "Kill55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ora, ele não vai vir até aqui confessar! Ninguém devia ver você comigo até isso acabar. Agora vá."
+  },
+  {
+   "som": "Kill56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Qual das duas, a escuta ou a fita?"
+  },
+  {
+   "som": "Kill57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo! Deixe eu ver se está funcionando."
+  },
+  {
+   "som": "Kill57a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto e claro. Vamos pegar ele. Enquanto isso, temos um assunto a resolver..."
+  },
+  {
+   "som": "Kill58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vamos ouvir."
+  },
+  {
+   "som": "Kill58b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É a primeira vez que fico feliz em ouvir a voz dele. Obrigado, amigo. Agora é hora de você e eu cuidarmos do outro assunto."
+  },
+  {
+   "som": "Kill59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, obrigado de novo. Ah, escute, vou levar os guardas e expulsar o Gizmo e os capangas dele da cidade. Eu poderia usar mais uma arma. Topa? Pode ser divertido."
+  },
+  {
+   "som": "Kill60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Procure o Lars no posto da guarda. Ele te explica tudo. E escute, esta cidade te deve... muito."
+  },
+  {
+   "som": "Kill61b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, posso pagar o valor padrão de trabalho de mercenário, quinhentos Tampas."
+  },
+  {
+   "som": "Kill62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Está bom. Fale com o Lars, ele te passa os detalhes."
+  },
+  {
+   "som": "Kill63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Escute, isso é tudo que estou oferecendo. Obrigado por conseguir a prova, mas não vou implorar pelos seus serviços."
+  },
+  {
+   "som": "Kill64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Boa sorte nas suas viagens. Agora, com licença, tenho um gordo sem-vergonha pra tirar daqui."
+  },
+  {
+   "som": "Kill65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Gizmo é dono do cassino. Deu o próprio nome a ele. Tenha muito cuidado com ele."
+  },
+  {
+   "som": "Kill66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, esse sou eu. Onde você andou?"
+  },
+  {
+   "som": "Kill67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, o Lars é o chefe dos guardas daqui. É um cara legal. Bem confiável."
+  },
+  {
+   "som": "Kill68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o Vinnie é um dos filhos-problema. Ele lidera um grupo de delinquentes chamado Skulz. Mesmo assim, eles pagam aluguel e não incomodaram ninguém demais."
+  },
+  {
+   "som": "Kill69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o Doc tem um lugarzinho no meio da cidade. Faz um bom curativo se você precisar. Preços razoáveis."
+  },
+  {
+   "som": "Kill70",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Skulz são um bando de delinquentes que trabalham pro Gizmo. Não causam tanta confusão, mas eu e o Lars ficamos de olho neles."
+  },
+  {
+   "som": "Kill71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, os Khans são um bando de valentões que vivem lá fora, a leste. Tentam tomar Junktown desde que eu me lembro, mas nunca passam dos portões."
+  },
+  {
+   "som": "Kill72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Vipers são um bando de loucos do norte. Adoram cobras, ou algo assim."
+  },
+  {
+   "som": "Kill73",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aquela é a minha loja. Se você precisa, eu tenho."
+  },
+  {
+   "som": "Kill74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo lugar pra conseguir um quarto barato. Nem é tão sujo. Mas não mexa com a dona, Marcelles, ela arranca seus braços se você der uma resposta atravessada."
+  },
+  {
+   "som": "Kill75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, o Gizmo's é o cassino perto da entrada. Estou surpreso que você não tenha notado quando chegou. Dá pra sentir o cheiro do lugar a quilômetros. Mas, ei, traz os turistas."
+  },
+  {
+   "som": "Kill76",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aquele é o nosso bar. A comida é razoável, mas a cerveja é ótima. O dono, o Neil, não leva desaforo, nem de alguns Invasores que aparecem por lá."
+  },
+  {
+   "som": "Kill76a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tem muito o que dizer. O Doc Morbid está bem irritado porque os preços deles pra coisa médica são mais baixos. Ficam no lado oeste."
+  },
+  {
+   "som": "Kill77",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Destroçador? Ah, isso é história pra boi dormir. Bebe sangue e uiva pra lua cheia. Sei, claro."
+  },
+  {
+   "som": "Kill78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, o Hub é o principal lugar de comércio. O que você não achar aqui provavelmente acha no Hub. Não sei se está seguro hoje em dia, com todas essas coisas estranhas acontecendo."
+  },
+  {
+   "som": "Kill79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Shady Sands? É um lugarzinho lá no norte. Eu queria negociar mais com eles."
+  },
+  {
+   "som": "Kill80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Aquela cidade é a morte. Mandei duas patrulhas pra lá e nenhuma das duas voltou."
+  },
+  {
+   "som": "Kill81",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, são dois tipos, os Khans e os Vipers. Normalmente não temos problema com os Vipers, e alguns deles até passam pela cidade. Já os Khans, esses são um bando violento. Acham que podem conquistar o mundo, ou alguma bobagem assim."
+  },
+  {
+   "som": "Kill82",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Onde você esteve nos últimos cem anos? Num armário? Meu pai vivia me contando histórias da Guerra. O pai dele foi soldado antes de fundar Junktown."
+  },
+  {
+   "som": "Kill83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, tem uns boatos vindo do Hub. Caravanas desaparecendo, gente sendo esquartejada, até conversa de uns monstros verdes enormes que comem carne humana. Todo tipo de coisa esquisita."
+  },
+  {
+   "som": "Kill84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não, nunca ouvi falar de nada assim."
+  },
+  {
+   "som": "Kill85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nem ideia."
+  },
+  {
+   "som": "Kill86",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ohhh... eu realmente não saberia dizer."
+  },
+  {
+   "som": "Kill87",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com o Lars. Ele te conta mais."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+
+#
+# Talking cows special encounter text
+#
+
+{100}{}{Muu.}
+{101}{}{Muu!}
+{102}{}{Muu, estou dizendo.}
+{103}{}{É um Brahmin selvagem.}
+{104}{}{Não há nada de natural nestas vacas. A segunda cabeça só pode ser resultado de alguma mutação estranha.}
+{105}{}{Para você, parece bem normal.}
+

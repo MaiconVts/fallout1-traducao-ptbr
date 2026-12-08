@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTMEET.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Vault meeting room. This is a good\r\n gathering place for the Vault dwellers.\r\n Oddly, it does not hold your attention like it did in the past.",
+   "pt": "Esta é a sala de reuniões do Refúgio. É um bom ponto de encontro para os habitantes. Curiosamente, ela não prende mais a sua atenção como antes."
+  }
+ ]
+}

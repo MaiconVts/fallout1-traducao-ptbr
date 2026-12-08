@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/GHGENDED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a lifeless corpse laying on the ground.",
+   "pt": "Você vê um cadáver sem vida caído no chão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "An unfortunate soul lays here.",
+   "pt": "Uma alma infeliz jaz aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The remains of a mutated human rest upon the floor.",
+   "pt": "Os restos de um humano mutado repousam no chão."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The feeding grounds for carrion.",
+   "pt": "O banquete dos que se alimentam de carniça."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It appears this person challenged Thanatos and lost.",
+   "pt": "Parece que esta pessoa desafiou Thanatos e perdeu."
+  }
+ ]
+}

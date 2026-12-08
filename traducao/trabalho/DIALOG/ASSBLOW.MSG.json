@@ -1,0 +1,474 @@
+{
+ "arquivo": "DIALOG/ASSBLOW.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Kalnor, a Junktown guard.",
+   "pt": "Kalnor, um guarda de Junktown."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You'd better watch yourself here.",
+   "pt": "É melhor você se cuidar por aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This isn't a good town to get in trouble in.",
+   "pt": "Esta não é uma boa cidade para se meter em encrenca."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Behave, and we won't have to get nasty.",
+   "pt": "Comporte-se, e não vamos ter que apelar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You're OK.",
+   "pt": "Você é gente boa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Keep up the good work.",
+   "pt": "Continue assim."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nice day, isn't it?",
+   "pt": "Belo dia, não é?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This is Junktown. Nice place to live, as long as you stay on\r\n our good side.",
+   "pt": "Isto é Junktown. Um ótimo lugar para morar, desde que você fique do nosso lado bom."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Watch out for Gizmo and his cronies.",
+   "pt": "Cuidado com o Gizmo e os comparsas dele."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I like my boss.",
+   "pt": "Eu gosto do meu chefe."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You'd better put that away. Junktown is a friendly place, friend, and we\r\n want to keep it that way.",
+   "pt": "É melhor guardar isso. Junktown é um lugar amigável, e queremos que continue assim."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Put what away?",
+   "pt": "Guardar o quê?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Don't tell me what to do, loser boy.",
+   "pt": "Não me diga o que fazer, otário."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sounds fair. By the way, what is the local law regarding weapons?",
+   "pt": "Parece justo. Aliás, qual é a lei local sobre armas?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Uh, oh.",
+   "pt": "Ih."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Your weapon, idiot. Killian won't take your arms away, but you'd\r\n better damn well keep them in your holster.",
+   "pt": "Sua arma, idiota. O Killian não tira as armas de ninguém, mas é melhor você manter a sua no coldre."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh, sorry.",
+   "pt": "Ah, desculpe."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No way! I'm not putting down my shooters for nobody!",
+   "pt": "Nem pensar! Não largo meus berros por ninguém!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You'd better behave, since it's the law, and I enforce the law.\r\n Put your weapon away. Don't draw it unless in self-defense and\r\n you won't have a problem with us guards. Disobey the law and we\r\n will return you to the lawless wasteland--dead or alive.",
+   "pt": "É melhor se comportar, porque é a lei, e eu faço cumprir a lei. Guarde a arma. Não a saque a não ser em legítima defesa e você não vai ter problema com a gente, os guardas. Desobedeça à lei e vamos devolver você aos Ermos sem lei, vivo ou morto."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sure, since you put it that way.",
+   "pt": "Claro, já que você põe nesses termos."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Bite your laws!",
+   "pt": "Dane-se a sua lei!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well, uh, fine with me. But you'd better be careful.",
+   "pt": "Bem, hã, por mim tudo bem. Mas é melhor tomar cuidado."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Good you asked. No weapons can be drawn except in self-defense. If\r\n you start a fight, it's your fault. Other than that, it's your right\r\n to go around armed. Just don't pull a knife or gun without just\r\n cause. Have a good day.",
+   "pt": "Ainda bem que perguntou. Nenhuma arma pode ser sacada, exceto em legítima defesa. Se você começar uma briga, a culpa é sua. Fora isso, você tem o direito de andar armado. Só não puxe uma faca ou arma sem motivo justo. Tenha um bom dia."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hey you, no weapons! And I don't care if your momma dropped you on\r\n your head as a kid. No weapons.",
+   "pt": "Ei, você, nada de armas! E não me importo se sua mãe te deixou cair de cabeça quando criança. Nada de armas."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hey! You! What are you doing sneaking around?",
+   "pt": "Ei! Você! O que está fazendo se esgueirando por aí?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm not sneaking around. I just like to walk cautiously.",
+   "pt": "Não estou me esgueirando. Só gosto de andar com cautela."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Uhhh.",
+   "pt": "Uhhh."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Whatever you're doing, don't do it in this town.",
+   "pt": "Seja lá o que estiver fazendo, não faça nesta cidade."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hey! No shady characters in town! Get out of here before we throw you out!",
+   "pt": "Ei! Nada de tipos suspeitos na cidade! Saia daqui antes que a gente te jogue para fora!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well, uh, OK. Whatever. Just don't do anything out of line.",
+   "pt": "Bem, hã, tá. Tanto faz. Só não faça nada fora da linha."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Certainly. I will throw caution to the wind, sir.",
+   "pt": "Certamente. Vou jogar a cautela para o alto, senhor."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Certainly. I will throw caution to the wind, ma'am.",
+   "pt": "Certamente. Vou jogar a cautela para o alto, senhora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You'd better watch your step around here, because we'll be watching you.",
+   "pt": "É melhor você tomar cuidado por aqui, porque estaremos de olho em você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Welcome to Junktown. What can I do for you?",
+   "pt": "Boas-vindas a Junktown. Em que posso ajudar?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What are you doing here? What is this place?",
+   "pt": "O que você está fazendo aqui? Que lugar é este?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Where can I get some supplies?",
+   "pt": "Onde posso arranjar suprimentos?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Wa-wa!",
+   "pt": "Wa-wa!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I dunno about that. You might want to check with Killian.\r\n He's to the north. That's up that way, OK?",
+   "pt": "Não sei se tem por aqui. Talvez seja melhor falar com o Killian. Ele fica ao norte. É para lá, tá?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What does it look like? I'm a guard, and I'm keeping an eye out for\r\n strangers like you. And this place is called Junktown. Hey, don't laugh.\r\n I happen to like the name myself. We mostly do trading. Sometimes we trade\r\n with those stuck up bastards from Hub. Hey, you're not from the Hub are you?",
+   "pt": "O que parece? Sou guarda e estou de olho em estranhos como você. E este lugar se chama Junktown. Ei, não ria. Eu até gosto do nome. A gente basicamente faz comércio. Às vezes negociamos com aqueles desgraçados esnobes do Hub. Ei, você não é do Hub, é?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What? The Hub? Sure I am!",
+   "pt": "O quê? O Hub? Claro que sou!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Me? No, I'm not from the Hub.",
+   "pt": "Eu? Não, não sou do Hub."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Then you must know most of the rules. Have a good day. And I am sorry\r\n about the bastards part, OK?",
+   "pt": "Então você deve conhecer a maioria das regras. Tenha um bom dia. E desculpe pela parte dos desgraçados, tá?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yeah! Hey, no problem. Bye.",
+   "pt": "É! Ei, sem problema. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "It's going to cause me some severe mental trauma. Later.",
+   "pt": "Isso vai me causar um trauma mental sério. Até mais."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hmmm. OK. It's not our place to ask questions. Have a good day and\r\n don't make any trouble.",
+   "pt": "Hmmm. Tá. Não cabe a nós fazer perguntas. Tenha um bom dia e não cause problemas."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Oh, heck. The place for that is Darkwater's. Killian runs it.\r\n It's a little to the north. Killian has the best supplies in town.",
+   "pt": "Ah, caramba. O lugar para isso é o Darkwater's. O Killian é quem toca. Fica um pouco ao norte. O Killian tem os melhores suprimentos da cidade."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You wanna show me where you keep \"your\" supplies?",
+   "pt": "Quer me mostrar onde você guarda \"os seus\" suprimentos?"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Uh, no. Sorry, lady. I got work to do here.",
+   "pt": "Hã, não. Desculpe, moça. Tenho trabalho a fazer aqui."
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "Have a nice day.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Keep out of trouble.",
+   "pt": "Fique longe de encrenca."
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "Boy, I sure hope my replacement gets here soon. It feels like\r\n I've been standing guard duty forever.",
+   "pt": "Cara, espero que meu substituto chegue logo. Parece que estou de guarda desde sempre."
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "I'm sorry, the gates are closed for the night. Come back in the morning.",
+   "pt": "Desculpe, os portões estão fechados durante a noite. Volte de manhã."
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Hey, I need to get in!",
+   "pt": "Ei, eu preciso entrar!"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "No problem. See you in the morning.",
+   "pt": "Sem problema. A gente se vê de manhã."
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "I'm sorry to disturb you, sir, but I would like to enter your town.\r\n You can see that I would cause no harm.",
+   "pt": "Desculpe incomodar, senhor, mas gostaria de entrar na sua cidade. Pode ver que não causarei nenhum mal."
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Hunh-huh!",
+   "pt": "Hunh-huh!"
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Come . . . back . . . day . . .",
+   "pt": "Voltar... dia..."
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Sorry, the rules are the rules. No strangers admitted during the night.",
+   "pt": "Desculpe, regra é regra. Nenhum estranho entra durante a noite."
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "Well, I shouldn't do this, but you seem like a nice enough person.\r\n Come on in, but don't make any trouble.",
+   "pt": "Bem, eu não devia fazer isso, mas você parece uma pessoa legal o bastante. Pode entrar, mas não cause problema."
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Hey! It's you! Come on in, ",
+   "pt": "Ei! É você! Pode entrar, "
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": ". Good to see you again!",
+   "pt": ". Bom ver você de novo!"
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "Hey, you'd better turn right around and walk back out of here.",
+   "pt": "Ei, é melhor dar meia-volta e sair daqui."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "Go on in.",
+   "pt": "Pode entrar."
+  }
+ ]
+}

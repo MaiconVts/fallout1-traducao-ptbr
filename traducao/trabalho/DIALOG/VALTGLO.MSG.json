@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/VALTGLO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing ghoul.",
+   "pt": "Você vê um necrótico resplandecente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The ghoul ignores you.",
+   "pt": "O necrótico ignora você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The liquid clear no longer flows. Without the flow we all\r\n take final rest.",
+   "pt": "O líquido claro não corre mais. Sem o fluxo, todos nós\r\n teremos o descanso final."
+  }
+ ]
+}

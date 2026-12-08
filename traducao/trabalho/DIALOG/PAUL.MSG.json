@@ -1,0 +1,404 @@
+{
+ "arquivo": "DIALOG/PAUL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Knight Paul.",
+   "pt": "Você vê o Cavaleiro Paul."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ahhh, so you’re the new initiate.  Welcome aboard.  What can I do for you?",
+   "pt": "Ahhh, então foi você que entrou agora como iniciante. Boas-vindas a bordo. O que posso fazer por você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Who are you and what do you do here?",
+   "pt": "Quem é você e o que faz aqui?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where can I get some weapons?",
+   "pt": "Onde posso conseguir umas armas?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Vree told me I could see a new weapon.",
+   "pt": "A Vree disse que eu poderia ver uma arma nova."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Do you have a water chip?",
+   "pt": "Você tem um chip de água?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Do you have any Power Armor parts?",
+   "pt": "Você tem alguma peça de Armadura Potente?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Whaadda?",
+   "pt": "Quêdá?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I’m Paul, head of Energy Weapons Development.",
+   "pt": "Eu sou o Paul, chefe do Desenvolvimento de Armas de Energia."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What kind of Energy Weapons?",
+   "pt": "Que tipo de Armas de Energia?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Do you have the Laser Pistol that Vree designed?",
+   "pt": "Você tem a Pistola Laser que a Vree projetou?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Laser, Plasma... you name it, I’ve built it.. or at least re-built it.",
+   "pt": "Laser, Plasma... o que você pedir, eu já construí... ou pelo menos reconstruí."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Any chance I can get one?",
+   "pt": "Será que eu consigo uma?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "That’s great.  Keep up the good work. Bye.",
+   "pt": "Ótimo. Continue com o bom trabalho. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You would have to see Michael to be issued a weapon. He can’t authorize you for one though, for that\r\n you would have to see Talus.",
+   "pt": "Você teria que falar com o Michael para receber uma arma. Mas ele não pode autorizar você, para isso você teria que falar com o Talus."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Alright, where can I find them?",
+   "pt": "Certo, onde posso encontrá-los?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Ok. Thanks for the info, bye.",
+   "pt": "Ok. Valeu pela informação, tchau."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "They are both on the first floor of the base.  Talus is usually in the training\r\n room and Michael does his duty just outside of the storage room.",
+   "pt": "Os dois ficam no primeiro andar da base. O Talus costuma ficar na sala de treinamento e o Michael faz o serviço dele bem na frente do depósito."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thanks. Can I ask you some more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks.  I’ll be going now.",
+   "pt": "Valeu. Já vou indo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Sure.  What can I help you with?",
+   "pt": "Claro. Em que posso ajudar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Where can I get some new weapons?",
+   "pt": "Onde posso conseguir umas armas novas?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Do you have a water chip?",
+   "pt": "Você tem um chip de água?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Do you have any parts for Power Armor?",
+   "pt": "Você tem alguma peça para Armadura Potente?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Can I see the new laser pistol?",
+   "pt": "Posso ver a nova pistola laser?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Actually, I need to get going. Bye.",
+   "pt": "Na verdade, preciso ir. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yes. The latest in hand held laser technology. [He\r\n takes a small pistol from a work table and hands it to you]",
+   "pt": "Sim. O que há de mais novo em tecnologia laser de mão. [Ele pega uma pequena pistola de uma bancada de trabalho e entrega a você]"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "This is nice, can I keep this? ",
+   "pt": "Que legal, posso ficar com esta?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What kind of damage will this do to a person?",
+   "pt": "Que tipo de dano isto causa numa pessoa?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That one won’t do you much good.  It’s still lacking the lenses and amplifier.\r\n [He takes the pistol back from you and puts it on the work table]\r\n If you really want one, go talk to Talus or Michael.",
+   "pt": "Essa não vai ser muito útil para você. Ainda faltam as lentes e o amplificador. [Ele pega a pistola de volta e a coloca na bancada] Se você quer mesmo uma, fale com o Talus ou com o Michael."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks, where can I find them?",
+   "pt": "Valeu, onde posso encontrá-los?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Thanks, I should be going now.",
+   "pt": "Valeu, preciso ir agora."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Can I ask you some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "A Water Chip?  The ones from the old Vault-Tec shelters?",
+   "pt": "Um chip de água? Aqueles dos antigos Refúgios da Vault-Tec?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Yes!.. Do you have one?",
+   "pt": "Sim!... Você tem um?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No. Those things were junk, they were prone to failure.  We don’t deal with\r\n purifying our own water here.  We have water delivered by caravans from the Hub.",
+   "pt": "Não. Aquelas coisas eram lixo, davam defeito com facilidade. Aqui nós não cuidamos de purificar a nossa própria água. A água chega entregue por caravanas vindas do Hub."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Ok.  Thanks.  Well I’ve got to keep looking for one. Bye.",
+   "pt": "Ok. Valeu. Bom, preciso continuar procurando por um. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Could I ask you some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "In the hands of a skilled warrior, it could cut a person in half.\r\n The beam will shear flesh faster then you can run your finger through sand.",
+   "pt": "Nas mãos de um guerreiro habilidoso, ela poderia cortar uma pessoa ao meio. O feixe corta a carne mais rápido do que você passa o dedo pela areia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Can I keep this one?",
+   "pt": "Posso ficar com esta?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "No.  I only work on Energy weapons.  You should go see Kyle if you have questions about Power Armor.",
+   "pt": "Não. Eu só trabalho com armas de energia. Você deveria falar com o Kyle se tiver dúvidas sobre Armadura Potente."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Actually Kyle doesn’t have the parts, that why I’m looking for them.",
+   "pt": "Na verdade, o Kyle não tem as peças, por isso estou procurando por elas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Well, I can’t help you with that.  Sorry.",
+   "pt": "Bom, não posso ajudar com isso. Sinto muito."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Thanks.  I need to get going. Bye.",
+   "pt": "Valeu. Preciso ir. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Can I ask you some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hello again, Initiate ",
+   "pt": "Olá de novo, Iniciante "
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": ".  What can I help you with?",
+   "pt": ". Em que posso ajudar?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Who are you and what do you do here?",
+   "pt": "Quem é você e o que faz aqui?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Where can I get some weapons?",
+   "pt": "Onde posso conseguir umas armas?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Vree told me I could see a new weapon.",
+   "pt": "A Vree disse que eu poderia ver uma arma nova."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Do you have a water chip?",
+   "pt": "Você tem um chip de água?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Do you have any Power Armor parts?",
+   "pt": "Você tem alguma peça de Armadura Potente?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Whaadda?",
+   "pt": "Quêdá?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Um.. please leave before you drool on something important.",
+   "pt": "Hm... por favor, saia antes que você babe em alguma coisa importante."
+  }
+ ]
+}

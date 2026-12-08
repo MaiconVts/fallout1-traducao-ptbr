@@ -1,0 +1,103 @@
+{
+ "arquivo": "DIALOG/PALADINA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Paladin",
+   "pt": "Paladino"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Stay sharp, Initiate!",
+   "pt": "Fique alerta, Iniciante!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Looking good. Keep up the good work.",
+   "pt": "Está indo bem. Continue assim."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello Initiate, everything is secure.",
+   "pt": "Olá, Iniciante, está tudo seguro."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi, Brother ",
+   "pt": "Oi, Irmão "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Sorry, I shouldn't be talking to anyone. You know how it is.",
+   "pt": "Desculpe, eu não deveria estar conversando com ninguém. Você sabe como é."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You should talk to Talus or Maxson if you have any questions.",
+   "pt": "Se tiver alguma dúvida, procure Talus ou Maxson."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Vree's in the library during the day if you ever have\r\n technical questions.",
+   "pt": "Vree fica na biblioteca durante o dia, se você tiver alguma dúvida técnica."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Rhombus is my idol.",
+   "pt": "Rhombus é o meu ídolo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I wish I was training right now. This guard duty\r\n is a waste of time.",
+   "pt": "Eu queria estar treinando agora. Esse serviço de guarda é perda de tempo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Vree's my idol.",
+   "pt": "Vree é o meu ídolo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Marco!",
+   "pt": "Marco!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Polo!",
+   "pt": "Polo!"
+  }
+ ]
+}

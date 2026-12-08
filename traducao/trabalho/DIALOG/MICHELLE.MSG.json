@@ -1,0 +1,376 @@
+{
+ "arquivo": "DIALOG/MICHELLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Michelle.",
+   "pt": "Você vê Michelle."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a member of the Blades.",
+   "pt": "Você vê um membro dos Blades."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You think that might be Books.",
+   "pt": "Você acha que pode ser o Books."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You think that might be Scars.",
+   "pt": "Você acha que pode ser o Scars."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think that might be Gunner.",
+   "pt": "Você acha que pode ser o Gunner."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You think that might be Twitch.",
+   "pt": "Você acha que pode ser o Twitch."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You think that might be Hammer.",
+   "pt": "Você acha que pode ser o Hammer."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You think that might be Razor.",
+   "pt": "Você acha que pode ser a Razor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hhrrrnnn.",
+   "pt": "Hhrrrnnn."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nothing. Honest.",
+   "pt": "Nada. Juro."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou dando uma olhada."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This! *smack*",
+   "pt": "Isto! *tapa*"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "A moron. I think that you'd best get out of here. Otherwise,\r\n you may become target practice.",
+   "pt": "Um caso perdido. Acho melhor sumir daqui. Senão, você pode virar alvo de treino."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Arroo!",
+   "pt": "Arru!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Arook.",
+   "pt": "Aruk."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nothing, eh? I think you're hiding something. Out with it\r\n before you see your guts.",
+   "pt": "Nada, é? Acho que está escondendo alguma coisa. Desembuche antes que veja as suas próprias tripas."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm really a Martian.",
+   "pt": "Na verdade, eu sou de Marte."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm here to stop the gang wars.",
+   "pt": "Vim para acabar com as guerras de gangue."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm not up to anything.",
+   "pt": "Não estou tramando nada."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm up to THIS! *smack*",
+   "pt": "Estou tramando ISTO! *tapa*"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Everyone knows there are no such things as Martians.\r\n All real aliens are from Venus. Now, you die!",
+   "pt": "Todo mundo sabe que marcianos não existem. Alienígenas de verdade são de Vênus. Agora, morra!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sure, and I'm the Queen of Mexico.",
+   "pt": "Claro, e eu sou a Rainha do México."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Honest. I want to stop the wars so I can help Adytum.",
+   "pt": "Juro. Quero acabar com as guerras para poder ajudar Adytum."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Your Majesty, I truly seek to end the wars.",
+   "pt": "Vossa Majestade, eu realmente busco acabar com as guerras."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "If your intelligence were greater, I would try to\r\n explain the benefits of peace.",
+   "pt": "Se a sua inteligência fosse maior, eu tentaria explicar os benefícios da paz."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "If you're here to do that, then you'll need to try and find\r\n Razor. She'll let you know what we think of that.",
+   "pt": "Se é isso que veio fazer, então vai ter que tentar achar a Razor. Ela vai dizer o que pensamos disso."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, thanks. I think.",
+   "pt": "Hã, valeu. Acho."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Okay. Good bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Mock me, will you? I guess I should expect as much from a\r\n child. Oh, by the way. Here!",
+   "pt": "Zombando de mim, é? Acho que era de esperar vindo de uma criança. Ah, a propósito. Toma!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Fancy talk will only get you so far. Here, it will get\r\n you about six feet under.",
+   "pt": "Papo bonito só leva você até certo ponto. Aqui, ele leva você a sete palmos do chão."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "If you are up to nothing, then we will put you up to\r\n something. I think 'target' makes a good something.",
+   "pt": "Se não está tramando nada, a gente arranja algo para você. Acho que 'alvo' serve bem."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You looked. Now, what do you want? Think quick. It may mean\r\n the difference between walking out of here and becoming\r\n a permanent resident.",
+   "pt": "Você olhou. Agora, o que quer? Pense rápido. Pode ser a diferença entre sair andando daqui e virar morador permanente."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I'd like to live here.",
+   "pt": "Eu gostaria de morar aqui."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm really a Ripper in disguise.",
+   "pt": "Sou dos Rippers, em disfarce."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I want to bring peace to the gangs.",
+   "pt": "Quero levar paz às gangues."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Leaving.",
+   "pt": "Saindo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Nothing special. Just looking at the garbage to be\r\n recycled.",
+   "pt": "Nada de especial. Só olhando o lixo que vai ser reciclado."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "We never said anything about living. You would just\r\n reside here. Indefinitely. Enjoy your stay.",
+   "pt": "Nunca falamos em viver. Você só ficaria residindo aqui. Indefinidamente. Aproveite a estadia."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'm glad you said that. I've been meaning to sharpen this. ",
+   "pt": "Que bom que disse isso. Estava querendo afiar isto aqui."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Soon I will have a hide to sharpen it on.",
+   "pt": "Logo vou ter um couro em que afiá-la."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Not so fast. The only way someone leaves here is if they\r\n are a Blade, or in a bag.",
+   "pt": "Não tão rápido. O único jeito de alguém sair daqui é sendo um Blade, ou num saco."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Then I want to be a Blade.",
+   "pt": "Então quero entrar para os Blades."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "How big is this bag?",
+   "pt": "Qual o tamanho desse saco?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You forget the third option. Me!",
+   "pt": "Você esqueceu da terceira opção. Eu!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Fat chance. But, he's a test. If you can find Razor, then\r\n you can talk to her about that.",
+   "pt": "Nem sonhando. Mas isso é um teste. Se achar a Razor, pode falar com ela sobre isso."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Big enough to stuff your body parts in when we finish.",
+   "pt": "Grande o bastante para guardar as suas partes quando terminarmos."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I am not Sleeping Beauty. I do not need to be awakened.\r\n Get out or die.",
+   "pt": "Não sou a Bela Adormecida. Não preciso ser acordada. Saia ou morra."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Hear you're out for the bastard's head. Give him an extra\r\n knife twist for me.",
+   "pt": "Ouvi dizer que você vai atrás da cabeça daquele desgraçado. Dê uma torcida extra na faca por mim."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Welcome back. The Hole is open and ready to house you once more.",
+   "pt": "Boas-vindas de volta. O Buraco está aberto e pronto para abrigar você mais uma vez."
+  }
+ ]
+}

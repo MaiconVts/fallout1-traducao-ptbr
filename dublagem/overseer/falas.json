@@ -1,0 +1,515 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/OVER.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "OVRINTRO_1",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Ah, você chegou. Que bom."
+  },
+  {
+   "som": "OVRINTRO_2",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Temos um problema. E dos grandes."
+  },
+  {
+   "som": "OVRINTRO_3",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "O chip controlador do nosso sistema de purificação de água pifou de vez. Não dá para fazer outro, e o processo é complicado demais para improvisar um sistema provisório."
+  },
+  {
+   "som": "OVRINTRO_4",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Resumindo: estamos ficando sem água potável. Sem água, sem Refúgio."
+  },
+  {
+   "som": "OVRINTRO_5",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Isso é vital para a nossa sobrevivência. E, francamente, eu..."
+  },
+  {
+   "som": "OVRINTRO_6",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "eu acho que você é a única esperança que temos. Você precisa encontrar outro chip controlador para nós."
+  },
+  {
+   "som": "OVRINTRO_7",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Estimamos que temos de quatro a cinco meses antes que a água do Refúgio acabe. Precisamos desse chip."
+  },
+  {
+   "som": "OVRINTRO_8",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Marcamos no seu mapa a localização de outro Refúgio. Não é um mau lugar para começar, acho eu."
+  },
+  {
+   "som": "OVRINTRO_9",
+   "estilo": "recado do vídeo de abertura: sério, contido e urgente",
+   "texto": "Olha... só se cuida, tá bom?"
+  },
+  {
+   "som": "Over_0a",
+   "estilo": "prático, apontando o aparelho",
+   "texto": "Tem uma foto no seu PIP para ajudar você a identificar o chip."
+  },
+  {
+   "som": "Over_1",
+   "estilo": "sério, prazo dito com peso",
+   "texto": "Você tem três meses para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_2",
+   "estilo": "urgente, 'Precisamos desse chip!' com força",
+   "texto": "Você tem dois meses, talvez menos, antes que a água do Refúgio acabe. Precisamos desse chip!"
+  },
+  {
+   "som": "Over_3",
+   "estilo": "firme, final enfático",
+   "texto": "Estimamos que temos de quatro a cinco meses antes que a água do Refúgio acabe. Precisamos desse chip!"
+  },
+  {
+   "som": "Over_4",
+   "estilo": "prático, entregando o equipamento",
+   "texto": "Aqui tem um equipamento de que você provavelmente vai precisar."
+  },
+  {
+   "som": "Over_4a",
+   "estilo": "culpado e sincero; hesitação longa antes de 'chance', voz falhando",
+   "texto": "Se não precisássemos fazer isso, eu nunca pediria. E, se você não fizer, não sei quem mais pode. Ajude a gente. Você é a nossa única... chance, eu acho."
+  },
+  {
+   "som": "Over_5",
+   "estilo": "acolhedor mas apressado; final como ordem carinhosa",
+   "texto": "Se precisar de ajuda, volte aqui. É claro que faremos o que pudermos. Mas não temos muito tempo. Se cuida, encontra esse chip e volta."
+  },
+  {
+   "som": "Over_6",
+   "estilo": "começa prático, depois perde a pose: gagueja, emocionado e sem jeito, termina baixo e próximo em voz plena",
+   "texto": "Marcamos no seu mapa a localização de outro Refúgio. Não é um mau lugar para começar, acho eu. Se bem que... o que diabos eu sei sobre o lado de fora? Eu... olha. V-você sabe que é importante para mim, e para... e-eu realmente... só se cuida, tá bom?"
+  },
+  {
+   "som": "Over_7",
+   "estilo": "surpresa feliz e aliviada",
+   "texto": "Você voltou! E sem nenhum arranhão! Como vai a busca?"
+  },
+  {
+   "som": "Over_8",
+   "estilo": "compreensivo, depois suplicante; 'Por favor!' forte",
+   "texto": "Olha, eu sei que deve estar difícil. Mas estamos contando com você. E o tempo está acabando. Por favor! Continue tentando!"
+  },
+  {
+   "som": "Over_9",
+   "estilo": "suspiro de pai cansado, explicando de novo",
+   "texto": "Ah, você nunca me escuta mesmo. Não temos mais as peças necessárias. Já gastamos todos os suprimentos."
+  },
+  {
+   "som": "Over_10",
+   "estilo": "irritado e defensivo, depois autodepreciativo e meio cômico no 'Eu sou da gerência!'",
+   "texto": "Já discutimos isso. Agora você devia saber, depois de ter estado lá fora! Acha que o resto de nós sobreviveria àquilo? Além do mais, eu ficaria sem emprego! Eu sou da gerência! Não é como se eu soubesse fazer alguma coisa útil!"
+  },
+  {
+   "som": "Over_12",
+   "estilo": "ansioso, esperançoso",
+   "texto": "E aí, está com o chip?"
+  },
+  {
+   "som": "Over_13",
+   "estilo": "começa com um suspiro audível; gentil e firme",
+   "texto": "Não precisa pedir desculpas. Eu sei que você está fazendo o seu melhor, e isso significa muito. Mas não pode desistir agora."
+  },
+  {
+   "som": "Over_14",
+   "estilo": "impaciente mas racional",
+   "texto": "Não é a melhor hora para discutir isso. Traga o chip e nos dê essa opção. A maioria dessas pessoas, inclusive eu, não sobreviveria lá fora."
+  },
+  {
+   "som": "Over_16",
+   "estilo": "pesado, sem saída",
+   "texto": "Não temos tempo, nem opções. Eu sei que é muita responsabilidade para você, mas não temos escolha. Precisamos do chip agora."
+  },
+  {
+   "som": "Over_19a",
+   "estilo": "quase implorando",
+   "texto": "Por favor, me diga que encontrou o chip."
+  },
+  {
+   "som": "Over_20",
+   "estilo": "desanimado, seco",
+   "texto": "Bem, continue procurando. O tempo está ficando curto."
+  },
+  {
+   "som": "Over_21",
+   "estilo": "irritado e nervoso; termina com um suspiro audível",
+   "texto": "Não temos tempo para isso! Precisamos do chip. O tempo está acabando."
+  },
+  {
+   "som": "Over_22",
+   "estilo": "preocupado, solícito",
+   "texto": "Tem algum problema? Precisa de mais equipamento? Tem alguma coisa que possamos fazer para ajudar?"
+  },
+  {
+   "som": "Over_23",
+   "estilo": "encorajador",
+   "texto": "Faça o seu melhor. Lembre-se: estamos todos contando com você."
+  },
+  {
+   "som": "Over_24",
+   "estilo": "urgente, entregando o resto; 'Rápido!' forte",
+   "texto": "Tome, leve o resto da nossa munição e dos nossos suprimentos médicos. Estamos em apuros. Rápido!"
+  },
+  {
+   "som": "Over_25",
+   "estilo": "incrédulo, quase rindo de nervoso",
+   "texto": "Fazer o quê? Com quem? Qualquer outra pessoa seria menos qualificada e teria menos suprimentos. Seria suicídio."
+  },
+  {
+   "som": "Over_26",
+   "estilo": "grave, sem rodeio",
+   "texto": "Tem que ser. Se você falhar, o Refúgio falha junto."
+  },
+  {
+   "som": "Over_27",
+   "estilo": "animado, empurrando para a porta",
+   "texto": "Ótimo, então vai logo!"
+  },
+  {
+   "som": "Over_28",
+   "estilo": "esperançoso",
+   "texto": "Você encontrou o chip?"
+  },
+  {
+   "som": "Over_29",
+   "estilo": "empolgado",
+   "texto": "Ótimo! Me dá aqui. Vamos ver se funciona."
+  },
+  {
+   "som": "Over_30",
+   "estilo": "impaciente, mão estendida",
+   "texto": "Por favor, o chip!"
+  },
+  {
+   "som": "Over_31",
+   "estilo": "nervoso e concentrado, narrando a instalação aos pedaços; explode de alegria no 'Está funcionando!', ri, suspira de alívio e termina emocionado",
+   "texto": "Tudo bem, tudo bem. Um momento, o chip está inicializando. Aqui... aqui... aqui... Lá vai... Autoteste verde... reinicialização ok... Rá! Está funcionando! E parece que temos um vencedor! Ha ha! Você... você nos salvou. Você conseguiu!"
+  },
+  {
+   "som": "Over_32",
+   "estilo": "contrariando com carinho, depois volta a ser gerente",
+   "texto": "Nada? Não, nada disso! Foi alguma coisa, sim. Não diminua o que você fez. Você salvou muitas vidas. Muito bem, agora precisamos de um relatório sobre o que existe lá fora. Por favor, vá até a biblioteca."
+  },
+  {
+   "som": "Over_33",
+   "estilo": "orgulhoso, depois administrativo",
+   "texto": "Você salvou o Refúgio. Deveria se orgulhar. Mas agora precisamos do seu relatório. Vamos recebê-lo na biblioteca. Por favor, vá para lá agora."
+  },
+  {
+   "som": "Over_34",
+   "estilo": "conciliador, mas firme",
+   "texto": "Bem, você certamente conquistou esse direito. Mas primeiro vamos cuidar da sobrevivência. Me dê o chip, e conversamos sobre isso quando você fizer o seu relatório."
+  },
+  {
+   "som": "Over_37",
+   "estilo": "feliz e educado",
+   "texto": "Ah, que maravilha! Pode me dar o chip, por favor?"
+  },
+  {
+   "som": "Over_38",
+   "estilo": "paciência no limite, soletrando 'com-pu-ta-dor' devagar",
+   "texto": "Não, isso não. Eu quero o chip do com-pu-ta-dor."
+  },
+  {
+   "som": "Over_38a",
+   "estilo": "seco e cansado",
+   "texto": "Não. O chip."
+  },
+  {
+   "som": "Over_39",
+   "estilo": "perdendo a paciência, rápido e colado, como uma palavra só",
+   "texto": "Só-me-dá-o-chip!"
+  },
+  {
+   "som": "Over_40",
+   "estilo": "gentil, aliviado",
+   "texto": "Obrigado. Agora vá até a biblioteca e descanse um pouco, tá bom?"
+  },
+  {
+   "som": "Over_41",
+   "estilo": "paciente, falando como com criança",
+   "texto": "Sim, você pode mexer nas coisas."
+  },
+  {
+   "som": "Over_41a",
+   "estilo": "caloroso",
+   "texto": "Ah, sim. Você foi muito bem, e tenho certeza de que tem muito para contar."
+  },
+  {
+   "som": "Over_42",
+   "estilo": "hesitante no começo, depois aliviado; termina preocupado",
+   "texto": "Eu, é... só queria avisar que o abastecimento de água se estabilizou. Na verdade, estamos refazendo as nossas reservas. Você foi incrível... Eu, é... mas estou um pouco preocupado."
+  },
+  {
+   "som": "Over_43",
+   "estilo": "nervoso, riso sem graça no 'Rá', depois grave",
+   "texto": "E-eu não gostei dos seus relatórios. Do que estava nos relatórios, quer dizer. Rá. Na verdade, eles me assustaram pra caramba. São aqueles mutantes. Fiz alguns cálculos e, bem, cheguei a uma conclusão desagradável."
+  },
+  {
+   "som": "Over_44",
+   "estilo": "começa com um suspiro audível; analítico e inquieto, 'em um ritmo assustador' baixo",
+   "texto": "A população de mutantes é muito maior do que se esperaria por crescimento natural ou mutação. Isso me faz acreditar que... eu não entendo bem. Mas parece que alguém está gerando novos mutantes. E em um ritmo assustador."
+  },
+  {
+   "som": "Over_45",
+   "estilo": "chocado",
+   "texto": "Alguém está fabricando mutantes!"
+  },
+  {
+   "som": "Over_46",
+   "estilo": "concordando, ansioso",
+   "texto": "Exatamente! E, como você deve ter imaginado, nenhuma dessas mutações poderia ter acontecido naturalmente, nem mesmo com a radiação da guerra."
+  },
+  {
+   "som": "Over_47",
+   "estilo": "ordem urgente",
+   "texto": "Enquanto alguém estiver criando mutantes hostis nesse ritmo, a segurança do Refúgio está em jogo! Encontre e destrua esse laboratório o quanto antes."
+  },
+  {
+   "som": "Over_48",
+   "estilo": "culpado, baixo e próximo em voz plena",
+   "texto": "Você não faz ideia de como lamento mandar você lá para fora de novo."
+  },
+  {
+   "som": "Over_49",
+   "estilo": "constrangido, gaguejando, depois explicando devagar e simples como para uma criança",
+   "texto": "Ah, sim. Hum... é... é... é assim. Existe um lugar ruim, de onde vêm os mutantes ruins. Ele é ruim. Refúgio é bom. Por favor, vai destruir lugar ruim."
+  },
+  {
+   "som": "Over_50",
+   "estilo": "ansioso, esperançoso no fim",
+   "texto": "Já descobriram o laboratório dos mutantes? Melhor ainda: me diga que ele foi destruído."
+  },
+  {
+   "som": "Over_51",
+   "estilo": "desanimado",
+   "texto": "Bem, continue procurando."
+  },
+  {
+   "som": "Over_52",
+   "estilo": "aprovação rápida, depois urgência",
+   "texto": "Ótimo. Mas se apresse: quanto mais tempo eles tiverem para produzi-los, mais difícil vai ser detê-los."
+  },
+  {
+   "som": "Over_53",
+   "estilo": "analítico, de quem estudou mapas",
+   "texto": "Bem, com base nas informações que você trouxe sobre a densidade populacional, acho que deveria concentrar a sua busca a oeste."
+  },
+  {
+   "som": "Over_54",
+   "estilo": "ansioso",
+   "texto": "Que notícias você tem dos mutantes?"
+  },
+  {
+   "som": "Over_55",
+   "estilo": "animado, depois cobrando",
+   "texto": "Excelente! E o laboratório? Destruiu esse também?"
+  },
+  {
+   "som": "Over_58",
+   "estilo": "orgulhoso e caloroso, com um leve mistério no fim",
+   "texto": "Você deveria se orgulhar de tudo o que conquistou. Dependíamos de você, e você não falhou. Agora vamos conversar sobre o seu futuro..."
+  },
+  {
+   "som": "Over_59",
+   "estilo": "desconfiado e preocupado",
+   "texto": "Tem certeza? Deixar passar alguma coisa seria fatal para o Refúgio. Acho que você deveria voltar e verificar. Tente a oeste, parece haver uma grande concentração de mutantes por lá."
+  },
+  {
+   "som": "Over_60",
+   "estilo": "firme, ordem",
+   "texto": "Volte lá e encontre. Ele precisa ser destruído para que o Refúgio fique seguro. Tente a oeste, a maioria dos mutantes parece estar por lá."
+  },
+  {
+   "som": "Over_61",
+   "estilo": "surpreso, incrédulo",
+   "texto": "O quê? Você matou o líder dos mutantes?"
+  },
+  {
+   "som": "Over_61aS",
+   "estilo": "confuso, depois animado e encorajador",
+   "texto": "Ainda estão aparecendo mais mutantes? Você precisa destruir os tanques deles? Excelente trabalho! Volte lá e resolva isso."
+  },
+  {
+   "som": "Over_62",
+   "estilo": "ansioso",
+   "texto": "Quais as notícias dos mutantes?"
+  },
+  {
+   "som": "Over_63",
+   "estilo": "espantado",
+   "texto": "Todos eles?"
+  },
+  {
+   "som": "Over_64",
+   "estilo": "cobrando, desconfiado no 'tal de Mestre'",
+   "texto": "E o líder dos mutantes? E esse tal de Mestre?"
+  },
+  {
+   "som": "Over_66",
+   "estilo": "grave e decidido",
+   "texto": "Ele precisa ser detido. Senão, pode reconstruir o seu império de mutantes e com certeza vai revidar contra nós. O Refúgio não estará seguro enquanto o Mestre não estiver morto."
+  },
+  {
+   "som": "Over_68",
+   "estilo": "hesitante, escolhendo a palavra",
+   "texto": "O líder dos mutantes foi... resolvido?"
+  },
+  {
+   "som": "Over_69",
+   "estilo": "compreensivo, depois insistente",
+   "texto": "Eu sei que isso tem sido difícil para você. Mas esse Mestre é do tipo que reconstrói o exército de mutantes. Depois, vem atrás de nós. Por favor, vá lá e termine o serviço."
+  },
+  {
+   "som": "Over_70",
+   "estilo": "gaguejando, sem jeito; perde a frase pessoal no meio e muda de assunto; termina caloroso",
+   "texto": "Bem, i-i-isso é ótimo. Muito bom. Parece que você tem tudo sob controle lá fora. Por favor, termine isso logo para que você e eu possamos... Quando estiver lá fora, lembre-se: o povo do Refúgio sabe que você o salvou."
+  },
+  {
+   "som": "Over_71",
+   "estilo": "severo, autoridade",
+   "texto": "Não podemos aceitar isso. Não agora. Não com tudo o que está acontecendo. As regras do Refúgio existem para a nossa proteção e a sobrevivência da nossa espécie."
+  },
+  {
+   "som": "Over_72",
+   "estilo": "furioso e traído",
+   "texto": "Qual é o seu problema?! Você se voltou contra nós?! Eu não posso permitir isso."
+  },
+  {
+   "som": "Over_73",
+   "estilo": "sério, trazendo más notícias",
+   "texto": "As caravanas de água desse tal de Hub começaram a chegar. Andei fazendo as contas, e tenho notícias preocupantes."
+  },
+  {
+   "som": "Over_74",
+   "estilo": "desistindo do assunto, impaciente",
+   "texto": "Ah, deixa pra lá. Só tente encontrar o chip de água. Traga o chip. Ainda precisamos dele."
+  },
+  {
+   "som": "Over_75",
+   "estilo": "gerente fazendo contas, irritado com os preços",
+   "texto": "A água das caravanas vai manter o nosso abastecimento atual, mas não vai aumentá-lo muito. E esses mercadores do Hub estão nos cobrando os olhos da cara. Isso ajuda, e somos gratos, mas não é uma solução."
+  },
+  {
+   "som": "Over_76",
+   "estilo": "firme, político",
+   "texto": "Continue procurando um chip substituto. É o único jeito de mantermos a nossa independência e a segurança que vem com o nosso isolamento."
+  },
+  {
+   "som": "Over_77",
+   "estilo": "preocupado, dividido",
+   "texto": "Estamos correndo um risco terrível mostrando a essas pessoas o caminho para o nosso Refúgio. Eu entendo a sua escolha, e talvez seja ela que nos salve. Mas estou preocupado. Podemos confiar nessa gente?"
+  },
+  {
+   "som": "Over_78",
+   "estilo": "paciente, explicando a economia",
+   "texto": "Tenho certeza que sim, mas precisamos desse chip substituto para a nossa sobrevivência a longo prazo e para a nossa estabilidade econômica. Não produzimos bens suficientes para pagar por essa água, e logo não vamos conseguir pagar. Encontre o chip."
+  },
+  {
+   "som": "Over_79",
+   "estilo": "compreensivo, insistente",
+   "texto": "Tenho certeza que sim. Você também precisa entender a nossa necessidade desse chip substituto. Por favor, continue procurando."
+  },
+  {
+   "som": "Over_80",
+   "estilo": "preocupado",
+   "texto": "Por favor, continue procurando o chip de água. Essas caravanas de água vão nos causar problemas a longo prazo."
+  },
+  {
+   "som": "Over_81",
+   "estilo": "começa radiante e emocionado; após 'salvado a raça humana' um suspiro audível e o tom esfria aos poucos; argumenta com tristeza crescente; a decisão final dita devagar, com pesar e frieza, 'e precisa ir embora' baixo e firme em voz plena",
+   "texto": "Você conseguiu! Isso é... maravilhoso. Incrível! Tenho tanto orgulho do que você conquistou, do que você suportou. O povo do Refúgio jamais vai conseguir agradecer o suficiente pelo que você fez. Você salvou todas as nossas vidas. Quem sabe, talvez tenha até salvado a raça humana. Isso torna o resto ainda mais difícil. Todo mundo vai querer falar com você. Todo jovem vai admirar você e querer ser como você. E depois? Vão querer ir embora. O que acontece com o Refúgio se perdermos o melhor de uma geração? E se formos o único lugar seguro do mundo? Você acabou de nos devolver todas essas vidas... Não posso correr o risco de perdê-las. Tomei muitas decisões difíceis desde que assumi este cargo. Mas nenhuma mais difícil que esta. Você nos salvou, mas vai nos matar. Sinto muito. Você é a nossa salvação... e precisa ir embora."
+  },
+  {
+   "som": "Over_100",
+   "estilo": "dando de ombros",
+   "texto": "Não sei nada sobre isso."
+  },
+  {
+   "som": "Over_200",
+   "estilo": "explicativo",
+   "texto": "É uma peça essencial que nos permite purificar a água. Sem ela, vamos ficar sem água potável."
+  },
+  {
+   "som": "Over_201",
+   "estilo": "afetuoso, orgulhoso do Refúgio",
+   "texto": "Esta é a nossa casa. Estaríamos todos mortos sem ela. Se cuidarmos dela direito, deve durar muito tempo."
+  },
+  {
+   "som": "Over_202",
+   "estilo": "sombrio, lembrança ruim",
+   "texto": "Foi terrível. Espero que tenhamos aprendido a lição e que nunca mais aconteça."
+  },
+  {
+   "som": "Over_203",
+   "estilo": "exasperado, meio cômico",
+   "texto": "Como eu vou saber? Mal consigo acompanhar o que acontece aqui dentro! Desconfio que você vai descobrir."
+  },
+  {
+   "som": "Over_0ab",
+   "estilo": "prático",
+   "texto": "Aqui está uma foto para ajudar você a identificar."
+  },
+  {
+   "som": "Over_1a",
+   "estilo": "tenso, prazo curtíssimo",
+   "texto": "Você tem um mês para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_1b",
+   "estilo": "sério e preocupado",
+   "texto": "Você tem dois meses para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_1c",
+   "estilo": "sério",
+   "texto": "Você tem quatro meses para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_1d",
+   "estilo": "sério, um pouco mais calmo",
+   "texto": "Você tem cinco meses para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_1e",
+   "estilo": "sério, calmo",
+   "texto": "Você tem seis meses para recuperar o chip antes que a água do Refúgio acabe."
+  },
+  {
+   "som": "Over_81a",
+   "estilo": "radiante e emocionado",
+   "texto": "Você conseguiu! Isso é... maravilhoso. Incrível! Tenho tanto orgulho do que você conquistou, do que você suportou."
+  },
+  {
+   "som": "Over_81b",
+   "estilo": "grato e emocionado; um suspiro audível antes da última frase, que sai mais fria",
+   "texto": "O povo do Refúgio jamais vai conseguir agradecer o suficiente pelo que você fez. Você salvou todas as nossas vidas. Quem sabe, talvez tenha até salvado a raça humana. Isso torna o resto ainda mais difícil."
+  },
+  {
+   "som": "Over_81c",
+   "estilo": "pensativo, o tom esfriando, 'E depois?' sombrio",
+   "texto": "Todo mundo vai querer falar com você. Todo jovem vai admirar você e querer ser como você. E depois?"
+  },
+  {
+   "som": "Over_81d",
+   "estilo": "argumentando com tristeza crescente",
+   "texto": "Vão querer ir embora. O que acontece com o Refúgio se perdermos o melhor de uma geração? E se formos o único lugar seguro do mundo? Você acabou de nos devolver todas essas vidas... Não posso correr o risco de perdê-las."
+  },
+  {
+   "som": "Over_81e",
+   "estilo": "decisão final, devagar, com pesar e frieza; 'e precisa ir embora' baixo e firme em voz plena",
+   "texto": "Tomei muitas decisões difíceis desde que assumi este cargo. Mas nenhuma mais difícil que esta. Você nos salvou, mas vai nos matar. Sinto muito. Você é a nossa salvação... e precisa ir embora."
+  },
+  {
+   "som": "Over_21q",
+   "estilo": "irritado, curto",
+   "texto": "Não temos tempo para isso!"
+  }
+ ]
+}

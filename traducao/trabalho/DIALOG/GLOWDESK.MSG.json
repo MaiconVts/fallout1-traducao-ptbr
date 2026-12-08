@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GLOWDESK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The drawer to the desk is stuck.",
+   "pt": "A gaveta da mesa está emperrada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You pry the drawer open.",
+   "pt": "Você força a gaveta e a abre."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The drawer is still jammed tight.",
+   "pt": "A gaveta continua bem presa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The desk is unaffected by the skill.",
+   "pt": "A mesa não é afetada pela perícia."
+  }
+ ]
+}

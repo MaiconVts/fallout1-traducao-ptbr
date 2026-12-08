@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/VALTMON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of those classic Science Fiction movies from\r\n the early 21st Century playing.",
+   "pt": "Você vê passando um daqueles filmes clássicos de ficção científica do início do século 21."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You are too pressed for time to be watching movies.",
+   "pt": "Você está com pressa demais para ficar assistindo a filmes."
+  }
+ ]
+}

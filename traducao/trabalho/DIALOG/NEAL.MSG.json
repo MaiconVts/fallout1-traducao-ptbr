@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/NEAL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Neal, the bartender.",
+   "pt": "Você vê Neal, o barman."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a bartender.",
+   "pt": "Você vê um barman."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He looks overworked.",
+   "pt": "Ele parece sobrecarregado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hey! Don't think you're going to get away with that, thief!",
+   "pt": "Ei! Roubou, e não pense que vai se safar dessa!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We're closed. Come back around four o'clock.",
+   "pt": "Estamos fechados. Volte por volta das quatro horas."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Zzzz",
+   "pt": "Zzzz"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Welcome to the Skum Pitt. What can I do ya for?",
+   "pt": "Boas-vindas ao Skum Pitt. O que vai ser?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh, I'll have a drink.",
+   "pt": "Hã, vou querer uma bebida."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for information.",
+   "pt": "Estou atrás de informações."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "My name's ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": ". What is this place?",
+   "pt": ". Que lugar é este?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Gaa hnnngh!",
+   "pt": "Gaa hnnngh!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Great. Whaddya want?",
+   "pt": "Ótimo. O que você quer?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nuka-cola, 3 caps.",
+   "pt": "Nuka-Cola, 3 Tampas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Beer, 5 caps.",
+   "pt": "Cerveja, 5 Tampas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "The hard stuff, 20 caps.",
+   "pt": "Bebida forte, 20 Tampas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Okay, so whaddya wanna know?",
+   "pt": "Tá, então o que você quer saber?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What's the scoop on this town?",
+   "pt": "O que me conta sobre esta cidade?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Who's the dangerous-looking stranger in the corner?",
+   "pt": "Quem é aquele estranho de aparência perigosa no canto?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Who're the jerks?",
+   "pt": "Quem são os babacas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[Neal looks at you quizzically for a moment.] Haven't you ever seen a bar\r\n before, stranger? This is my place, the Skum Pitt. You buy drinks here. And you\r\n tip me.",
+   "pt": "[Neal olha para você, intrigado, por um instante.] Nunca viu um bar antes, viajante? Este lugar é meu, o Skum Pitt. Você compra bebida aqui. E dá gorjeta pra mim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh, right. I knew that. So, can I get a drink?",
+   "pt": "Hã, certo. Eu sabia. Então, posso pedir uma bebida?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yeah. Um, can I get some other information?",
+   "pt": "É. Hã, posso pedir outras informações?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh. Thanks.",
+   "pt": "Ah. Valeu."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yeah, same to you, buddy.",
+   "pt": "É, igualmente, chefe."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What’s that trophy on the shelf?",
+   "pt": "Que troféu é aquele ali na prateleira?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, just over there to the west of us is Gizmo's casino. I'd be\r\n surprised if you didn't know about it; most of the people here are the ones who\r\n just finished losing their money there. Over in the other part of town you got\r\n Killian's general store, and Marcelles's Crash House. Killian's a good guy, runs\r\n a straight joint, carries everything you need. The Crash House is where you sleep\r\n it off when you've been in here for too long. [Neal chuckles.]",
+   "pt": "Bem, logo ali a oeste fica o cassino do Gizmo. Eu ficaria surpreso se você não soubesse dele; a maioria do pessoal daqui acabou de perder o dinheiro lá. Do outro lado da cidade tem a loja geral do Killian e a Crash House da Marcelle. O Killian é gente boa, tem um negócio honesto, vende tudo o que você precisa. A Crash House é onde você vai curar a ressaca depois de passar tempo demais aqui. [Neal ri baixinho.]"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thanks. Can I get a drink?",
+   "pt": "Valeu. Posso pedir uma bebida?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Thanks for the information. See you around.",
+   "pt": "Valeu pela informação. A gente se vê."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Fella's called Tycho. Apparently a ranger from back east or something.\r\n Pretty nasty fighter, from what I hear, but a straight-up character.",
+   "pt": "O sujeito se chama Tycho. Parece que é um ranger lá do leste, ou algo assim. Pelo que ouvi, é um lutador bem perigoso, mas é um cara direito."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Mind if I ask some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Oh, them. They're the Skulz. They're a local gang. All the riff-raff.\r\n Sometimes they start fights or cause a little trouble. Usually Killian keeps them\r\n in line, though.",
+   "pt": "Ah, eles. São os Skulz. Uma gangue local. Só a ralé. Às vezes começam briga ou causam um pouco de confusão. Mas o Killian costuma manter eles na linha."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Here ya go. Enjoy.",
+   "pt": "Aqui está. Aproveite."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey! You stole my urn!",
+   "pt": "Ei! Você roubou a minha urna!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "That's not a trophy, it's an urn. It contains my wife's ashes -\r\n besides this bar, it is the most important thing in my life.",
+   "pt": "Aquilo não é um troféu, é uma urna. Tem as cinzas da minha esposa. Fora este bar, é a coisa mais importante da minha vida."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Looking for some more information.",
+   "pt": "Quero mais algumas informações."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yeah, I'll have a drink.",
+   "pt": "É, vou querer uma bebida."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Come back when you've got some money.",
+   "pt": "Volte quando tiver dinheiro."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What'll it be, friend?",
+   "pt": "O que vai ser, amigo?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What happened to that trophy you used to have up there?",
+   "pt": "O que aconteceu com aquele troféu que ficava ali em cima?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Thank you. You can't know what this means to me. You'll never pay\r\n for a drink in this bar again.",
+   "pt": "Obrigado. Você não faz ideia do que isso significa pra mim. Você nunca mais vai pagar por uma bebida neste bar."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I've got your urn back for you.",
+   "pt": "Recuperei a sua urna."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Some slime stole it. It wasn't a trophy, it was an urn. It contained my\r\n wife's ashes - besides this bar, it was the most important thing in my life.",
+   "pt": "Algum verme roubou. Não era um troféu, era uma urna. Tinha as cinzas da minha esposa. Fora este bar, era a coisa mais importante da minha vida."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Get the hell outta here you goddamn punks! If any of ya ever touch her\r\n again I'll kill the whole lot o' ya!",
+   "pt": "Saiam já daqui, seus malditos delinquentes! Se qualquer um de vocês encostar nela de novo, eu mato todos vocês!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "The day I can't handle little shits like you is the day I die!",
+   "pt": "O dia em que eu não der conta de pirralhos como vocês é o dia em que eu morro!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What the hell ya doin'? We're closed. Get on out of here!",
+   "pt": "Que diabos estão fazendo? Estamos fechados. Fora daqui!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Ya damn kids, I'll show you a thing or two!",
+   "pt": "Seus malditos moleques, vou ensinar umas coisinhas a vocês!"
+  }
+ ]
+}

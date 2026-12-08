@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/MVNUKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is a nuclear warhead.",
+   "pt": "Esta é uma ogiva nuclear."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There are cables running from the access computer to\r\n the warhead behind it.",
+   "pt": "Há cabos ligando o computador de acesso à ogiva atrás dele."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You have armed the warhead. A timer with four minutes\r\n has started a count down.",
+   "pt": "Você armou a ogiva. Um cronômetro de quatro minutos iniciou a contagem regressiva."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You have disarmed the nuclear warhead.",
+   "pt": "Você desarmou a ogiva nuclear."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "BOOOOOOOOOM! [You have set off the nuke!]",
+   "pt": "BUUUUUUUUUM! [Você detonou a bomba nuclear!]"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That doesn't seem to be working.",
+   "pt": "Isso parece não estar funcionando."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The count down is still going . . . maybe you should cut that red wire.",
+   "pt": "A contagem regressiva continua... talvez você deva cortar aquele fio vermelho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Maybe you need to use the key also.",
+   "pt": "Talvez você precise usar a chave também."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "This is a nuclear warhead. It is controlled by the computer attached\r\n by the cables.",
+   "pt": "Esta é uma ogiva nuclear. Ela é controlada pelo computador ligado a ela pelos cabos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "There is nothing on this nuclear warhead that needs repairing.",
+   "pt": "Não há nada nesta ogiva nuclear que precise de conserto."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "There is nothing on this nuclear warhead that can be lockpicked.",
+   "pt": "Não há nada nesta ogiva nuclear que possa ser arrombado."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "This is a very big trap that cannot be disarmed or armed from here.",
+   "pt": "Esta é uma armadilha enorme que não pode ser desarmada nem armada daqui."
+  }
+ ]
+}

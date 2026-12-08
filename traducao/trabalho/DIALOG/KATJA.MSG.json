@@ -1,0 +1,1566 @@
+{
+ "arquivo": "DIALOG/KATJA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slender young woman with a smudged face and dark clothing.",
+   "pt": "Você vê uma jovem esguia, de rosto sujo e roupas escuras."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Katja, the thief.",
+   "pt": "Você vê Katja, a ladra."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're not from around here. Who're you?",
+   "pt": "Você não é daqui. Quem é você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The name's ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm a traveler.",
+   "pt": "Sou viajante."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I might ask the same of you.",
+   "pt": "Eu poderia perguntar o mesmo a você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "And what, may I ask, are you doing in the Boneyards?",
+   "pt": "E o que, se me permite perguntar, você está fazendo no Boneyard?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You ask a lot of questions.",
+   "pt": "Você faz muitas perguntas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "First you tell me who you are.",
+   "pt": "Primeiro diga quem é você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm just an explorer.",
+   "pt": "Só estou explorando."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm looking for a replacement water chip for my Vault.",
+   "pt": "Estou procurando um chip de água substituto para o meu Refúgio."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You learn to be careful out here. So what are you doing here?",
+   "pt": "Aprende-se a ter cuidado aqui fora. Então, o que você está fazendo aqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "All right, fair enough. I'm called Katja. What's it matter to you?",
+   "pt": "Tudo bem, justo. Me chamam de Katja. Que diferença faz para você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why so hostile?",
+   "pt": "Por que tanta hostilidade?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hey, if you're going to be rude about it, then I'll see you later.",
+   "pt": "Ei, se vai ser na grosseria, então até mais."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm looking for information. Can you help?",
+   "pt": "Estou atrás de informações. Pode ajudar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You might, but you're on my home turf, not vice-versa. So put up or\r\n shut up.",
+   "pt": "Talvez, mas você está no meu território, e não o contrário. Então fala logo ou cala a boca."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It's not important, I'm just a traveler. I need some information.",
+   "pt": "Não é importante, sou só viajante. Preciso de umas informações."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "A water purification chip? Sorry, don't know anything about that. Don't\r\n see much of that kind of tech here in the Boneyards, except maybe the stuff\r\n Miles works on.",
+   "pt": "Um chip de purificação de água? Desculpe, não sei nada disso. Não se vê muito desse tipo de tecnologia por aqui no Boneyard, a não ser talvez o que o Miles faz."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, thanks anyhow.",
+   "pt": "Bem, valeu mesmo assim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Miles? Where can I find him, and could he help?",
+   "pt": "Miles? Onde posso encontrá-lo, e será que ele poderia ajudar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Can you tell me more about the Boneyards, then?",
+   "pt": "Então pode me contar mais sobre o Boneyard?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Just a traveler. I've heard that one before. Nobody comes to the\r\n Boneyard except those Hub merchants and people looking for a quick death at the\r\n hands of the gangs. What are you really here for?",
+   "pt": "Só viajante. Essa eu já ouvi. Ninguém vem ao Boneyard, a não ser aqueles comerciantes do Hub e gente atrás de uma morte rápida nas mãos das gangues. Por que você veio, de verdade?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You're right. I'm looking for a water purification chip.",
+   "pt": "Você tem razão. Estou procurando um chip de purificação de água."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I don't need to tell you anything.",
+   "pt": "Não preciso lhe dizer nada."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Damn straight. But that's a two-way street.",
+   "pt": "Isso mesmo. Mas a rua tem mão dupla."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Maybe. You definitely aren't one of those gangland shiv-shovers. What\r\n do you want?",
+   "pt": "Talvez. Com certeza você não é desses esfaqueadores de gangue. O que você quer?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm looking for a water purification chip.",
+   "pt": "Estou procurando um chip de purificação de água."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I need more information about the Boneyard.",
+   "pt": "Preciso de mais informações sobre o Boneyard."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I need to know about the area around this city.",
+   "pt": "Preciso saber sobre a região ao redor desta cidade."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What can you tell me about the Blades?",
+   "pt": "O que você pode me dizer sobre os Blades?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What can you tell me about the Rippers?",
+   "pt": "O que você pode me dizer sobre os Rippers?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "What can you tell me about the Gun Runners?",
+   "pt": "O que você pode me dizer sobre os Gun Runners?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What can you tell me about the Followers?",
+   "pt": "O que você pode me dizer sobre os Seguidores?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What can you tell me about Adytum?",
+   "pt": "O que você pode me dizer sobre Adytum?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Well, it was nice chatting. Gotta go.",
+   "pt": "Foi bom conversar. Preciso ir."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Miles lives in Adytum. He's a scientist, mostly working with chemistry.\r\n If anyone could scrounge up a water chip or make a replacement, it would be him.",
+   "pt": "Miles mora em Adytum. É cientista, trabalha principalmente com química. Se alguém pudesse arranjar um chip de água ou fazer um substituto, seria ele."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks very much.",
+   "pt": "Valeu demais."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Adytum is my original home. A little too boring for me, though. It's a\r\n fenced-off and self-sufficient town in the south end of the Boneyard, but not as\r\n far as the Cathedral. We trade sometimes with the Hub.",
+   "pt": "Adytum é o meu lar de origem. Um pouco chato demais para mim. É uma cidade cercada e autossuficiente no extremo sul do Boneyard, mas não tão longe quanto a Catedral. Às vezes negociamos com o Hub."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I've dealt with them before. They're not too bad, as far as gangs go.\r\n They have a hide-out in an old club, with some outposts. If you're careful you\r\n might even be able to get some of them to talk.",
+   "pt": "Já lidei com eles. Não são tão ruins, para uma gangue. Têm um esconderijo em um clube velho, com alguns postos avançados. Se tomar cuidado, talvez até consiga fazer alguns deles falarem."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "The Rippers are just plain ferocious. They're an inbred bunch that\r\n delights in torture and murder. I stay away from them, and you should, too.\r\n They actually put fuckin' land mines around their fortress.",
+   "pt": "Os Rippers são simplesmente ferozes. É um bando de consanguíneos que adora tortura e assassinato. Eu fico longe deles, e você também devia. Eles botam até minas terrestres, porra, em volta da fortaleza."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "The Gun Runners used to be a real gang, but they went soft. They started\r\n setting up a deal where they trade weapons that they get from their victims or buy\r\n from the Hub. Since nobody here is up for the trip to the Hub personally, they do\r\n pretty good business, even though their prices are high.",
+   "pt": "Os Gun Runners eram uma gangue de verdade, mas amoleceram. Começaram a montar um esquema de vender armas que tiram das vítimas ou compram do Hub. Como ninguém aqui quer fazer a viagem até o Hub, eles fazem bons negócios, mesmo com preços altos."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Followers of the Apocalypse are a group of peace-preachers who live in\r\n a large library near the heart of the Boneyard. Why they haven't been wiped out\r\n yet I can't say. They are lousy combatants and have no understanding of the real\r\n world, but other than that they are polite and well-educated.",
+   "pt": "Os Seguidores do Apocalipse são um grupo de pregadores da paz que vivem em uma grande biblioteca perto do coração do Boneyard. Por que ainda não foram exterminados, não sei dizer. São péssimos de briga e não entendem nada do mundo real, mas fora isso são educados e instruídos."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "The Boneyard is a pretty hostile place. I've never had the opportunity to\r\n leave, though I suppose I'd take it. Let's see . . . just south of here you have\r\n the Cathedral. There's some sort of cult there, but I stay away from them.\r\n Something sinister is going on there. Also, I've heard about the trading center\r\n called the Hub, and caravans occasionally show up, but I've never been there.",
+   "pt": "O Boneyard é um lugar bem hostil. Nunca tive a chance de sair, embora eu ache que aproveitaria. Vejamos... logo ao sul daqui fica a Catedral. Tem uma espécie de culto lá, mas fico longe deles. Algo sinistro acontece ali. E ouvi falar do centro comercial chamado Hub, e às vezes aparecem caravanas, mas nunca fui lá."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't plan to stay in this place too much longer, myself.",
+   "pt": "Eu mesma não pretendo ficar neste lugar por muito mais tempo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Can you tell me some more?",
+   "pt": "Pode me contar mais?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No kidding. If you're looking for another hand, I'll sign on. Better than\r\n spending the rest of my existence in this hellhole, right?",
+   "pt": "Nem me fale. Se estiver procurando mais uma mão, eu entro. É melhor do que passar o resto da vida neste buraco, certo?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You're a welcome addition, but the desert's not much more fun.",
+   "pt": "Será bem-vinda, mas o deserto não é muito mais divertido."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Don't worry about it. Thanks anyhow.",
+   "pt": "Deixa pra lá. Valeu mesmo assim."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Can I ask some more questions first?",
+   "pt": "Posso fazer mais algumas perguntas antes?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "This area's overrun with the three gangs - the Blades, Rippers, and Gun\r\n Runners - as well as serving as home for the Followers and for my own home,\r\n Adytum.",
+   "pt": "Esta região está tomada pelas três gangues, os Blades, os Rippers e os Gun Runners, além de abrigar os Seguidores e o meu antigo lar, Adytum."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "All right, looks like we've got a little ass-kicking to do!",
+   "pt": "Certo, parece que temos uma surra para dar!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Look, 90% of the people in this city fall into one or more of three\r\n categories - rapists, murderers, or thieves. I'm a thief and you actually seem\r\n polite, so that makes me wonder, okay? Call it a survival instinct.",
+   "pt": "Olha, 90% das pessoas desta cidade se encaixam em uma ou mais de três categorias: estupradores, assassinos ou ladrões. Eu sou ladra e você parece ter educação, então fico desconfiada, certo? Chame de instinto de sobrevivência."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Sorry to step on your feet then. I guess I'll just go the hell away.",
+   "pt": "Desculpe pisar no seu calo, então. Acho que vou cair fora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Well, can I at least ask a few questions?",
+   "pt": "Bem, posso pelo menos fazer algumas perguntas?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'm not from around here, so I don't think I count.",
+   "pt": "Não sou daqui, então acho que não me enquadro."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay, but make it quick.",
+   "pt": "Tudo bem, mas faça rápido."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Huh. Guess I can't argue with that logic. So waddya want?",
+   "pt": "Hum. Acho que não dá para discutir com essa lógica. Então, o que você quer?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso lhe fazer algumas perguntas?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I'm looking for a water purification chip. Can you help?",
+   "pt": "Estou procurando um chip de purificação de água. Pode ajudar?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks anyhow, but I'll be going now.",
+   "pt": "Valeu mesmo assim, mas já vou indo."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "What's up?",
+   "pt": "E aí?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Can you give this lock a try?",
+   "pt": "Pode tentar abrir esta fechadura?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Can you take a look at this trap?",
+   "pt": "Pode dar uma olhada nesta armadilha?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Any advice?",
+   "pt": "Algum conselho?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Thanks for your help. You can go now.",
+   "pt": "Valeu pela ajuda. Pode ir agora."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Nothing yet. But stay tuned.",
+   "pt": "Nada ainda. Mas aguarde."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You again? What're you back for now?",
+   "pt": "Você de novo? Voltou por quê?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Just wanted to stop and say hello.",
+   "pt": "Só queria parar para dizer oi."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I have a few more questions if you can spare some time.",
+   "pt": "Tenho mais algumas perguntas, se você puder dedicar um tempo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "It's unlocked.",
+   "pt": "Está destrancada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "There's something funny about that bookcase on the east wall. Looks like\r\n it's hiding something.",
+   "pt": "Tem algo estranho naquela estante da parede leste. Parece que está escondendo alguma coisa."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Put your weapons away.",
+   "pt": "Guarde as armas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I hate dogs.",
+   "pt": "Eu odeio cachorros."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "That food smells good.",
+   "pt": "Essa comida está com um cheiro bom."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "What kinds of combat skills do you have?",
+   "pt": "Quais habilidades de combate você tem?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I learned how to be a scrapper from my time in the Boneyard. I'm good with\r\n knives and submachine guns. My favorite is throwing knives, of course.",
+   "pt": "Aprendi a me virar na briga vivendo no Boneyard. Sou boa com facas e submetralhadoras. A minha favorita são as facas de arremesso, é claro."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "All right, although I don't feel right without a good knife.",
+   "pt": "Tudo bem, embora eu não me sinta bem sem uma boa faca."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You gain 200 experience points for picking up Katja, the Boneyard scav.",
+   "pt": "Você ganha 200 pontos de experiência por recrutar Katja, a saqueadora do Boneyard."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I changed my mind. I'd still like your help.",
+   "pt": "Mudei de ideia. Ainda gostaria da sua ajuda."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Nothing. Never mind.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I'm really starting to hate this place.",
+   "pt": "Estou começando a odiar este lugar de verdade."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Wow. I wish I had a hot dog and a really long stick.",
+   "pt": "Nossa. Queria ter um cachorro-quente e um espeto bem comprido."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Oh, ugh. I think I'm gonna be sick.",
+   "pt": "Argh. Acho que vou passar mal."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Hey, that wall with the tear in the plaster looks like it could move.",
+   "pt": "Ei, aquela parede com a rachadura no reboco parece que pode se mover."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Watch out for Deathclaws!",
+   "pt": "Cuidado com os Destroçadores!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Hubba hubba!",
+   "pt": "Fiu-fiu!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Leave!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I'm sorry but I just don't understand you.  Good bye.",
+   "pt": "Sinto muito, mas simplesmente não entendo você. Tchau."
+  },
+  {
+   "i": 92,
+   "n": 980,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 93,
+   "n": 981,
+   "som": "",
+   "en": "I can't really say I have heard of that.",
+   "pt": "Não posso dizer que já ouvi falar disso."
+  },
+  {
+   "i": 94,
+   "n": 982,
+   "som": "",
+   "en": "No, I have not heard of that.",
+   "pt": "Não, não ouvi falar disso."
+  },
+  {
+   "i": 95,
+   "n": 1000,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 96,
+   "n": 1001,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 97,
+   "n": 1002,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 98,
+   "n": 1003,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 99,
+   "n": 1004,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 100,
+   "n": 1005,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 101,
+   "n": 1006,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 102,
+   "n": 1007,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 103,
+   "n": 1008,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 104,
+   "n": 1009,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 105,
+   "n": 1010,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 106,
+   "n": 1011,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 107,
+   "n": 1012,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 108,
+   "n": 1013,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 109,
+   "n": 1014,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 110,
+   "n": 1015,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 111,
+   "n": 1016,
+   "som": "",
+   "en": "Medic",
+   "pt": "Médico"
+  },
+  {
+   "i": 112,
+   "n": 1017,
+   "som": "",
+   "en": "Healing",
+   "pt": "Cura"
+  },
+  {
+   "i": 113,
+   "n": 1018,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 114,
+   "n": 1019,
+   "som": "",
+   "en": "Vault-13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 115,
+   "n": 1020,
+   "som": "",
+   "en": "Vault13",
+   "pt": "Refúgio13"
+  },
+  {
+   "i": 116,
+   "n": 1021,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 117,
+   "n": 1022,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 118,
+   "n": 1023,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 119,
+   "n": 1024,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 120,
+   "n": 1025,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 121,
+   "n": 1026,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 122,
+   "n": 1027,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 123,
+   "n": 1028,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 124,
+   "n": 1029,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 125,
+   "n": 1030,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 126,
+   "n": 1031,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 127,
+   "n": 1032,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 128,
+   "n": 1033,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 129,
+   "n": 1034,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 130,
+   "n": 1036,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 131,
+   "n": 1037,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 132,
+   "n": 1038,
+   "som": "",
+   "en": "Military",
+   "pt": "Militar"
+  },
+  {
+   "i": 133,
+   "n": 1039,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 134,
+   "n": 1041,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 135,
+   "n": 1042,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 136,
+   "n": 1043,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 137,
+   "n": 1044,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 138,
+   "n": 1045,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 139,
+   "n": 1046,
+   "som": "",
+   "en": "Alya",
+   "pt": "Alya"
+  },
+  {
+   "i": 140,
+   "n": 1047,
+   "som": "",
+   "en": "Diana",
+   "pt": "Diana"
+  },
+  {
+   "i": 141,
+   "n": 1048,
+   "som": "",
+   "en": "Gwen",
+   "pt": "Gwen"
+  },
+  {
+   "i": 142,
+   "n": 1049,
+   "som": "",
+   "en": "Petrox",
+   "pt": "Petrox"
+  },
+  {
+   "i": 143,
+   "n": 1050,
+   "som": "",
+   "en": "Tolya",
+   "pt": "Tolya"
+  },
+  {
+   "i": 144,
+   "n": 1051,
+   "som": "",
+   "en": "Booze",
+   "pt": "Bebida"
+  },
+  {
+   "i": 145,
+   "n": 1052,
+   "som": "",
+   "en": "chems",
+   "pt": "Narcos"
+  },
+  {
+   "i": 146,
+   "n": 1053,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 147,
+   "n": 1054,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 148,
+   "n": 1055,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 149,
+   "n": 1056,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 150,
+   "n": 1057,
+   "som": "",
+   "en": "Regulators",
+   "pt": "Regulators"
+  },
+  {
+   "i": 151,
+   "n": 1058,
+   "som": "",
+   "en": "Scavs",
+   "pt": "Saqueadores"
+  },
+  {
+   "i": 152,
+   "n": 1059,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 153,
+   "n": 1060,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 154,
+   "n": 1061,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 155,
+   "n": 1062,
+   "som": "",
+   "en": "Psychics",
+   "pt": "Psíquicos"
+  },
+  {
+   "i": 156,
+   "n": 1063,
+   "som": "",
+   "en": "Experiments",
+   "pt": "Experimentos"
+  },
+  {
+   "i": 157,
+   "n": 1064,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 158,
+   "n": 1065,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 159,
+   "n": 1100,
+   "som": "",
+   "en": "I don't know where you could find such a relic of old technology.",
+   "pt": "Não sei onde você poderia encontrar uma relíquia dessas da tecnologia antiga."
+  },
+  {
+   "i": 160,
+   "n": 1101,
+   "som": "",
+   "en": "The Angel's Boneyard is all that's left of the old city of Los Angeles.\r\n Mostly divided among warring factions, these days.",
+   "pt": "O Angel's Boneyard é tudo o que sobrou da antiga cidade de Los Angeles. Hoje em dia, dividido em sua maior parte entre facções em guerra."
+  },
+  {
+   "i": 161,
+   "n": 1102,
+   "som": "",
+   "en": "The War brought misery and death all over the world. I sure hope that\r\n something like that never happens again. But from what I've seen, there's not\r\n much hope for humanity.",
+   "pt": "A Guerra trouxe miséria e morte ao mundo inteiro. Espero muito que algo assim nunca mais aconteça. Mas pelo que vi, não há muita esperança para a humanidade."
+  },
+  {
+   "i": 162,
+   "n": 1103,
+   "som": "",
+   "en": "Adytum used to be my home, but those people are just too paranoid and\r\n reclusive. They'll never survive by withdrawing from the world.",
+   "pt": "Adytum já foi o meu lar, mas aquele povo é paranoico e reservado demais. Nunca vão sobreviver se afastando do mundo."
+  },
+  {
+   "i": 163,
+   "n": 1104,
+   "som": "",
+   "en": "The Followers of the Apocalypse preach peace and tolerance. Too bad it\r\n just doesn't cut it in this world.",
+   "pt": "Os Seguidores do Apocalipse pregam a paz e a tolerância. Pena que isso não funciona neste mundo."
+  },
+  {
+   "i": 164,
+   "n": 1105,
+   "som": "",
+   "en": "The Cathedral is a monumental structure south of Adytum by about a day's\r\n walk or so. It's run by a weird cult that worships some sort of dark god.",
+   "pt": "A Catedral é uma estrutura monumental ao sul de Adytum, a cerca de um dia de caminhada. É dirigida por um culto estranho que adora uma espécie de deus sombrio."
+  },
+  {
+   "i": 165,
+   "n": 1106,
+   "som": "",
+   "en": "I don't know where you could find such a relic of old technology.",
+   "pt": "Não sei onde você poderia encontrar uma relíquia dessas da tecnologia antiga."
+  },
+  {
+   "i": 166,
+   "n": 1107,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 167,
+   "n": 1108,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 168,
+   "n": 1109,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 169,
+   "n": 1110,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 170,
+   "n": 1111,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 171,
+   "n": 1112,
+   "som": "",
+   "en": "What, the city of the dead? Isn't that a myth?",
+   "pt": "O quê, a cidade dos mortos? Isso não é um mito?"
+  },
+  {
+   "i": 172,
+   "n": 1113,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 173,
+   "n": 1114,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 174,
+   "n": 1115,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 175,
+   "n": 1116,
+   "som": "",
+   "en": "The Followers have a medic on hand at all times.",
+   "pt": "Os Seguidores têm um médico à disposição o tempo todo."
+  },
+  {
+   "i": 176,
+   "n": 1117,
+   "som": "",
+   "en": "You should go see the medic at the Followers if you need healing.",
+   "pt": "Você devia procurar o médico dos Seguidores se precisar de cura."
+  },
+  {
+   "i": 177,
+   "n": 1118,
+   "som": "",
+   "en": "Weren't the Vaults like big underground shelters?",
+   "pt": "Os Refúgios não eram tipo grandes abrigos subterrâneos?"
+  },
+  {
+   "i": 178,
+   "n": 1119,
+   "som": "",
+   "en": "Weren't the Vaults like big underground shelters?",
+   "pt": "Os Refúgios não eram tipo grandes abrigos subterrâneos?"
+  },
+  {
+   "i": 179,
+   "n": 1120,
+   "som": "",
+   "en": "Weren't the Vaults like big underground shelters?",
+   "pt": "Os Refúgios não eram tipo grandes abrigos subterrâneos?"
+  },
+  {
+   "i": 180,
+   "n": 1121,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 181,
+   "n": 1122,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 182,
+   "n": 1123,
+   "som": "",
+   "en": "Um, small town north of the Hub, I think.",
+   "pt": "Hum, uma cidadezinha ao norte do Hub, acho."
+  },
+  {
+   "i": 183,
+   "n": 1124,
+   "som": "",
+   "en": "Shady what?",
+   "pt": "Shady o quê?"
+  },
+  {
+   "i": 184,
+   "n": 1125,
+   "som": "",
+   "en": "Shady Sands? Never heard of it.",
+   "pt": "Shady Sands? Nunca ouvi falar."
+  },
+  {
+   "i": 185,
+   "n": 1126,
+   "som": "",
+   "en": "The Hub's a huge trading center, with all sorts of stores and merchants.",
+   "pt": "O Hub é um enorme centro comercial, com todo tipo de loja e comerciante."
+  },
+  {
+   "i": 186,
+   "n": 1127,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 187,
+   "n": 1128,
+   "som": "",
+   "en": "The Gun Runners sell stuff, and there's a store in Adytum.",
+   "pt": "Os Gun Runners vendem coisas, e há uma loja em Adytum."
+  },
+  {
+   "i": 188,
+   "n": 1129,
+   "som": "",
+   "en": "Ugh! The Deathclaws are all over in the Boneyard. I'd rather not even\r\n think about them. Huge and aptly named.",
+   "pt": "Argh! Os Destroçadores estão por todo o Boneyard. Prefiro nem pensar neles. Enormes e bem batizados."
+  },
+  {
+   "i": 189,
+   "n": 1130,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 190,
+   "n": 1131,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 191,
+   "n": 1132,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 192,
+   "n": 1133,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 193,
+   "n": 1134,
+   "som": "",
+   "en": "I don't like kids.",
+   "pt": "Não gosto de crianças."
+  },
+  {
+   "i": 194,
+   "n": 1136,
+   "som": "",
+   "en": "I hear they're some sort of high-tech monks.",
+   "pt": "Ouvi dizer que são uma espécie de monges de alta tecnologia."
+  },
+  {
+   "i": 195,
+   "n": 1137,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 196,
+   "n": 1138,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 197,
+   "n": 1139,
+   "som": "",
+   "en": "I suppose there must be some remnants of the old military.",
+   "pt": "Imagino que deva haver alguns restos do antigo exército."
+  },
+  {
+   "i": 198,
+   "n": 1141,
+   "som": "",
+   "en": "You mean the big war? Wow, you sure have led a sheltered life if you\r\n don't know anything about that.",
+   "pt": "Você quer dizer a grande guerra? Nossa, você teve uma vida bem protegida se não sabe nada sobre isso."
+  },
+  {
+   "i": 199,
+   "n": 1142,
+   "som": "",
+   "en": "I've seen a rat with three eyes once. That's about all I know about\r\n mutants.",
+   "pt": "Uma vez vi um rato de três olhos. É só o que sei sobre mutantes."
+  },
+  {
+   "i": 200,
+   "n": 1143,
+   "som": "",
+   "en": "I think he's a High Priest for the Cathedral, or something.",
+   "pt": "Acho que ele é um Sumo Sacerdote da Catedral, ou algo assim."
+  },
+  {
+   "i": 201,
+   "n": 1144,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 202,
+   "n": 1145,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 203,
+   "n": 1146,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 204,
+   "n": 1147,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 205,
+   "n": 1148,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 206,
+   "n": 1149,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 207,
+   "n": 1150,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 208,
+   "n": 1151,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, obrigada."
+  },
+  {
+   "i": 209,
+   "n": 1152,
+   "som": "",
+   "en": "Ugh. No, I'd rather not. I watched a friend die from an overdose of\r\n Psycho once. Not pretty.",
+   "pt": "Argh. Não, prefiro não. Vi um amigo morrer de overdose de Psycho uma vez. Não foi bonito."
+  },
+  {
+   "i": 210,
+   "n": 1153,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 211,
+   "n": 1154,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 212,
+   "n": 1155,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 213,
+   "n": 1156,
+   "som": "",
+   "en": "He's the mayor of Adytum. A fair, if somewhat vacillating, man.",
+   "pt": "Ele é o prefeito de Adytum. Um homem justo, embora meio indeciso."
+  },
+  {
+   "i": 214,
+   "n": 1157,
+   "som": "",
+   "en": "They watch over Adytum and keep it under control.",
+   "pt": "Eles vigiam Adytum e mantêm tudo sob controle."
+  },
+  {
+   "i": 215,
+   "n": 1158,
+   "som": "",
+   "en": "I used to be a scav. We'd go out at night and try to find useful\r\n stuff in the ruins of the Boneyard. Very dangerous job. I got sick of Adytum,\r\n though.",
+   "pt": "Eu era saqueadora. Saíamos à noite para tentar achar coisas úteis nas ruínas do Boneyard. Trabalho perigosíssimo. Mas eu me cansei de Adytum."
+  },
+  {
+   "i": 216,
+   "n": 1159,
+   "som": "",
+   "en": "They're a group of cast-offs who live outside of Adytum.",
+   "pt": "São um grupo de rejeitados que vivem fora de Adytum."
+  },
+  {
+   "i": 217,
+   "n": 1160,
+   "som": "",
+   "en": "She's the leader of the Followers. An intelligent woman, and good\r\n hearted, too.",
+   "pt": "Ela é a líder dos Seguidores. Uma mulher inteligente e de bom coração também."
+  },
+  {
+   "i": 218,
+   "n": 1161,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 219,
+   "n": 1162,
+   "som": "",
+   "en": "I get \"feminine intuition\" occasionally, if that's what you mean.",
+   "pt": "Às vezes tenho \"intuição feminina\", se é disso que você está falando."
+  },
+  {
+   "i": 220,
+   "n": 1163,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 221,
+   "n": 1164,
+   "som": "",
+   "en": "I don't know any more about that than you do.",
+   "pt": "Não sei mais sobre isso do que você."
+  },
+  {
+   "i": 222,
+   "n": 1165,
+   "som": "",
+   "en": "Merchants trade with Adytum occasionally, and sell to the Gun Runners.",
+   "pt": "Comerciantes negociam com Adytum de vez em quando e vendem para os Gun Runners."
+  }
+ ]
+}

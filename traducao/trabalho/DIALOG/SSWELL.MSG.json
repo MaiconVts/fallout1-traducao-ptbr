@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/SSWELL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the water supply to Shady Sands. This is too little water\r\n to supply your vault.",
+   "pt": "Você vê o abastecimento de água de Shady Sands. É água de menos para abastecer o seu Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You have no reason to climb down the well, but perhaps the\r\n rope will be useful climbing down holes.",
+   "pt": "Você não tem motivo para descer o poço, mas talvez a corda seja útil para descer em buracos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You learn nothing more from the well.",
+   "pt": "Você não descobre mais nada sobre o poço."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You make a wish as you hear the bottle cap splash into the water.",
+   "pt": "Você faz um pedido ao ouvir a tampa respingar na água."
+  }
+ ]
+}

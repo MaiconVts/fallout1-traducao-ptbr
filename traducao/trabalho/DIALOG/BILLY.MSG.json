@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/BILLY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Billy.",
+   "pt": "Você vê Billy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi there.",
+   "pt": "Oi."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi, what are you doing?",
+   "pt": "Oi, o que você está fazendo?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Can I have a brahmin?",
+   "pt": "Posso ficar com um Brahmin?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi.  Uh, bye.",
+   "pt": "Oi. Hã, tchau."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Arg!",
+   "pt": "Arg!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ta.",
+   "pt": "Tá."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Why would you want a brahmin? Do you have a caravan? Well, it doesn't matter. I only take care of\r\n them. Dan is the one that owns them; he won't sell them though.",
+   "pt": "Por que você quer um Brahmin? Tem uma caravana? Bom, tanto faz. Eu só cuido deles. O Dan é quem é dono deles, mas ele não vende."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I was just kidding.",
+   "pt": "Eu só estava brincando."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Cuz of all the missing caravans. He doesn't have any to spare, the caravans use most of them. The\r\n others are sold for food. Well, I better stop talking; Dan will get mad if he sees me talking to a stranger.",
+   "pt": "Por causa das caravanas desaparecidas. Ele não tem nenhum sobrando, as caravanas usam quase todos. Os outros são vendidos como comida. Bom, é melhor eu parar de falar; o Dan vai ficar bravo se me vir conversando com alguém de fora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nothing . . . I mean, I'm taking care of the brahmin.",
+   "pt": "Nada... quer dizer, estou cuidando dos Brahmin."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What's the spear for? Are they dangerous?",
+   "pt": "Para que serve a lança? Eles são perigosos?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What's a brahmin?",
+   "pt": "O que é um Brahmin?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What's a brahmin? You must be joking. Why they're one of the major\r\n food sources and forms of transportation around here. They haul the caravans.\r\n Dan says this is a really important job, but it's the Bone.",
+   "pt": "O que é um Brahmin? Você deve estar de brincadeira. Eles são uma das principais fontes de comida e de transporte por aqui. Puxam as caravanas. O Dan diz que esse é um trabalho muito importante, mas é um saco."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh, I knew that!",
+   "pt": "Ah, eu sabia disso!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Dan's right. You are doing a great job.",
+   "pt": "O Dan tem razão. Você está fazendo um ótimo trabalho."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yea, it looks that way. Have fun.",
+   "pt": "É, parece que sim. Divirta-se."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hey, you're one of those skags aren't you?",
+   "pt": "Ei, você é um daqueles skags, não é?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Really? You think so? Gee, thanks.",
+   "pt": "Sério? Você acha? Nossa, valeu."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You're not from around here, are you? I'll give you one tip:\r\n Don't get caught stealing!",
+   "pt": "Você não é daqui, é? Vou te dar uma dica: não deixe ninguém te pegar roubando!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Sure, thanks.",
+   "pt": "Claro, valeu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I wouldn't dream of stealing. Stealing is wrong.",
+   "pt": "Eu jamais pensaria em roubar. Roubar é errado."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yea, I think I'm starting to agree with you. This job isn't so bad, really.\r\n It makes me feel good for some reason. Well, I've got to go before I get\r\n in trouble.",
+   "pt": "É, acho que estou começando a concordar com você. Esse trabalho não é tão ruim, na verdade. Me faz sentir bem, não sei por quê. Bom, preciso ir antes que eu me meta em encrenca."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Please don't hurt me or my brahmin.",
+   "pt": "Por favor, não me machuque nem machuque o meu Brahmin."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuque!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Stop it!",
+   "pt": "Para com isso!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Please leave me alone.",
+   "pt": "Por favor, me deixe em paz."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You're scaring me.",
+   "pt": "Você está me assustando."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hey what are you trying to do?  I don't have anything you'd want.",
+   "pt": "Ei, o que você está tentando fazer? Eu não tenho nada que você queira."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Stop that!",
+   "pt": "Para com isso!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Dangerous? No, not really. They can give you a really nasty bite,\r\n but they're pretty cool. They fart and burp a lot. I don't know why.",
+   "pt": "Perigosos? Não, nem tanto. Eles podem dar uma mordida bem feia, mas são bem legais. Soltam pum e arrotam um monte. Não sei por quê."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "So what's the spear for?",
+   "pt": "Então para que serve a lança?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá bom, valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh, they can be awfully stubborn when I want them to do something.  I just gently stick them to get\r\n them to move around . . .  plus I don't want to get too close; they sometimes kick. ",
+   "pt": "Ah, eles podem ser muito teimosos quando eu quero que façam alguma coisa. Eu só cutuco de leve para eles se mexerem... além disso, não quero chegar perto demais; às vezes eles chutam."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Please don't talk to me. Dan is going to yell at me again.  He really gets pissed -  I mean - mad, when\r\n I'm not paying attention to what I'm doing.",
+   "pt": "Por favor, não fale comigo. O Dan vai gritar comigo de novo. Ele fica muito puto... quer dizer, bravo, quando eu não presto atenção no que estou fazendo."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "He's just trying to help. Work hard and I'm sure he'll be nicer.",
+   "pt": "Ele só está tentando ajudar. Trabalhe duro e tenho certeza de que ele vai ser mais legal."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Here kid, take 50 bucks and get away from this jerk.",
+   "pt": "Tome, garoto, 50 pratas para você se afastar desse babaca."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Aaaaaarg!",
+   "pt": "Aaaaaarg!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Rhu?",
+   "pt": "Rhu?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Please don't, I'm already in enough trouble.",
+   "pt": "Por favor, não, eu já estou em encrenca demais."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I AM working hard!",
+   "pt": "Eu ESTOU trabalhando duro!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'm sorry, I didn't mean that. He's just trying to help you.",
+   "pt": "Desculpe, eu não quis dizer isso. Ele só está tentando te ajudar."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "No you aren't, you lazy little skeev!",
+   "pt": "Não está nada, seu pirralho preguiçoso!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Okay. ",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yea, maybe you're right . . . actually, he seems pretty cool,\r\n but I wish he wouldn't yell at me so much.",
+   "pt": "É, talvez você tenha razão... na verdade, ele parece legal, mas queria que ele não gritasse tanto comigo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yea, right.",
+   "pt": "É, claro."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Up yours, you old fart!",
+   "pt": "Vai se ferrar, seu velho gagá!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Up yours, you old hag!",
+   "pt": "Vai se ferrar, sua velha bruxa!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "WOW! I can live on this for the rest of my life! Thanks a lot, mister!",
+   "pt": "NOSSA! Dá para eu viver com isso pelo resto da vida! Valeu demais, moço!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "WOW! I can live on this for the rest of my life! Thanks a lot, ma'am!",
+   "pt": "NOSSA! Dá para eu viver com isso pelo resto da vida! Valeu demais, moça!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "WOW! Thanks . . . Well? . . . You're just trying to get me in trouble again!",
+   "pt": "NOSSA! Valeu... Então? ... Você só está tentando me meter em encrenca de novo!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Please don't talk to me, Dan is really mad.",
+   "pt": "Por favor, não fale comigo, o Dan está muito bravo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Don't worry. I had a talk with him, he'll try to be nicer to you.",
+   "pt": "Não se preocupe. Eu conversei com ele, e ele vai tentar ser mais legal com você."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "And he should be! You're a terrible kid!",
+   "pt": "E é bom mesmo! Você é uma criança terrível!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Wac.",
+   "pt": "Wac."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Hi!",
+   "pt": "Oi!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Those girls over there sure are dumb.",
+   "pt": "Aquelas meninas ali são bem bobas."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Hi again.",
+   "pt": "Oi de novo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Brahmin are cool.",
+   "pt": "Os Brahmin são legais."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Dan's taking me to the Falcon if I do a good job.",
+   "pt": "O Dan vai me levar ao Falcon se eu fizer um bom trabalho."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Dan's going to take me on a caravan some day!",
+   "pt": "Um dia o Dan vai me levar numa caravana!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I'm going to be an adventurer when I grow up.",
+   "pt": "Quando eu crescer, vou ser aventureiro."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Really? Oh, okay. I hope you didn't hurt him. He's really not so bad.\r\n He just yells a lot.",
+   "pt": "Sério? Ah, tá. Espero que você não tenha machucado ele. Ele não é tão ruim assim. Só grita muito."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Oi de novo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What is it you do again?",
+   "pt": "O que é que você faz mesmo?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Can I have a brahmin?",
+   "pt": "Posso ficar com um Brahmin?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Just stopping by to see how things are going. Bye.",
+   "pt": "Só passei para ver como vão as coisas. Tchau."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Arg!",
+   "pt": "Arg!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Ta.",
+   "pt": "Tá."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'd better get back to work.",
+   "pt": "É melhor eu voltar ao trabalho."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Those girls over there sure are dumb.",
+   "pt": "Aquelas meninas ali são bem bobas."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Hi again.",
+   "pt": "Oi de novo."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm going to be an adventurer when I grow up.",
+   "pt": "Quando eu crescer, vou ser aventureiro."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Brahmin sure do shi . . . uh, poop a lot.",
+   "pt": "Os Brahmin cagam... quer dizer, fazem cocô demais."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I can't talk right now.",
+   "pt": "Não posso falar agora."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I don't want to get in trouble.",
+   "pt": "Não quero me meter em encrenca."
+  }
+ ]
+}

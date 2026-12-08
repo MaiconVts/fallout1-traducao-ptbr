@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/V13DOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This door is too large to open manually.\r\n Use the entry terminal.",
+   "pt": "Esta porta é grande demais para abrir manualmente. Use o terminal de entrada."
+  }
+ ]
+}

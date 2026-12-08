@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/DECKGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Decker's guards.",
+   "pt": "Você vê um dos guardas do Decker."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You need to talk to the boss.",
+   "pt": "Você precisa falar com o chefe."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You'd better stay on our good side.",
+   "pt": "É bom ficar do nosso lado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We'll be watching you.",
+   "pt": "Vamos ficar de olho em você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't even touch your weapons.",
+   "pt": "Nem encoste nas suas armas."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "If you look at him wrong, you're dead.",
+   "pt": "Se você olhar torto para ele, já era."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Watch it.",
+   "pt": "Cuidado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I surrender!",
+   "pt": "Eu me rendo!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I never liked working for that guy Decker anyways.",
+   "pt": "Nunca gostei de trabalhar para esse tal de Decker, mesmo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Now that Decker and Kane are gone, I'm gonna take over!",
+   "pt": "Agora que o Decker e o Kane se foram, eu vou assumir!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You'd better be careful around the Hub from now on.  I'm watching you.",
+   "pt": "É bom tomar cuidado no Hub de agora em diante. Estou de olho em você."
+  }
+ ]
+}

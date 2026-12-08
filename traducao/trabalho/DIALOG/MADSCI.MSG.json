@@ -1,0 +1,474 @@
+{
+ "arquivo": "DIALOG/MADSCI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a mad scientist. He is working diligently on something.",
+   "pt": "Você vê um cientista maluco. Ele trabalha diligentemente em alguma coisa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Good evening, brother. What brings you to our little corner of heaven?",
+   "pt": "Boa noite, irmão. O que o traz ao nosso cantinho do paraíso?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good evening, sister. What brings you to our little corner of heaven?",
+   "pt": "Boa noite, irmã. O que a traz ao nosso cantinho do paraíso?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm here to check on your progress.",
+   "pt": "Vim ver como andam os seus progressos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What might you be doing here?",
+   "pt": "O que você estaria fazendo aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What?! You dare question me? How about I experiment on your brain,\r\n you twisted skag?!",
+   "pt": "O quê?! Você ousa me questionar? Que tal eu fazer experiências no seu cérebro, skag doente?!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Gack.",
+   "pt": "Agh."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You, again? And why are you disturbing the Master's glorious\r\n future this time?",
+   "pt": "Você de novo? E por que está perturbando o glorioso futuro do Mestre desta vez?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The Master grows impatient with your failures, and I with your\r\n impudence!",
+   "pt": "O Mestre perde a paciência com as suas falhas, e eu com a sua insolência!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I want to know what's happening with your experiments.",
+   "pt": "Quero saber como andam os seus experimentos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "That's it, I'm putting an end to YOUR future right here and now, chump!",
+   "pt": "Chega, vou pôr fim ao SEU futuro aqui e agora, trouxa!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oofah!",
+   "pt": "Uff!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "It's not going well. I've been injecting the FEV directly into the\r\n pineal gland, but I'm not getting the results I'd hoped for.",
+   "pt": "Não vai bem. Tenho injetado o FEV direto na glândula pineal, mas não estou obtendo os resultados que esperava."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why don't you try injecting it directly into the Amygdala?",
+   "pt": "Por que você não tenta injetá-lo direto na amígdala?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why don't you try injecting it into the Medula?",
+   "pt": "Por que você não tenta injetá-lo no bulbo?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What results are you getting?",
+   "pt": "Que resultados você está obtendo?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hmmm. And?",
+   "pt": "Hmmm. E?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I beg your forgiveness, sir. How may I be of service?",
+   "pt": "Peço o seu perdão, senhor. Em que posso ser útil?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I beg your forgiveness, ma'am. How may I be of service?",
+   "pt": "Peço o seu perdão, senhora. Em que posso ser útil?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You can speak to me with respect next time, or you'll never speak to\r\n anyone again!",
+   "pt": "Da próxima vez fale comigo com respeito, ou nunca mais falará com ninguém!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "The Master's truth is revealed, resulting in increased psychic\r\n ability. [shakes his head] But the poor souls become terminally insane and\r\n must be sequestered and nullified to keep them from harming themselves or\r\n others.",
+   "pt": "A verdade do Mestre se revela, resultando em maior capacidade psíquica. [balança a cabeça] Mas as pobres almas enlouquecem de forma terminal e precisam ser isoladas e anuladas para não machucarem a si mesmas nem os outros."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh, how thoughtful of you...",
+   "pt": "Ah, como você é atencioso..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Where are they being kept?",
+   "pt": "Onde elas estão?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You heartless butcher! I think I'll nullify your brain and sequester\r\n it from the rest of your body! Die, you bastard!",
+   "pt": "Seu açougueiro sem coração! Acho que vou anular o seu cérebro e isolá-lo do resto do seu corpo! Morra, seu desgraçado!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "In a room northwest of here. Is there anything else I can help you with?",
+   "pt": "Em uma sala a noroeste daqui. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thank you for your help. Bye.",
+   "pt": "Agradeço a ajuda. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yeah, uh. What's FEV?",
+   "pt": "É, ah. O que é FEV?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You can die!",
+   "pt": "Você pode morrer!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I have no time for your tomfoolery!",
+   "pt": "Não tenho tempo para as suas palhaçadas!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What an intriguing idea! I must try it at once!",
+   "pt": "Que ideia intrigante! Preciso tentar imediatamente!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, where are you keeping the failed experiments?",
+   "pt": "Ah, onde vocês mantêm os experimentos fracassados?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Don't mention it.",
+   "pt": "Não há de quê."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yeah! Let's try it on you!",
+   "pt": "É! Vamos testar em você!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Vincent! Prepare our newest volunteer!",
+   "pt": "Vincent! Prepare a nossa nova cobaia!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What? That's the most ludicrous thing I've ever heard! [looks at\r\n you suspiciously] Who are you, really?",
+   "pt": "O quê? Essa é a coisa mais ridícula que já ouvi! [olha para você com desconfiança] Quem é você, na verdade?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh, sorry. I've got to go now.",
+   "pt": "Ah, desculpe. Preciso ir agora."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I'm a new..uh...guy.... I've been sent to find out how you are doing.",
+   "pt": "Cheguei há pouco... ah... me mandaram para saber como vai o seu trabalho."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I already told you, I've been sent by the Master to check up on you.",
+   "pt": "Eu já disse, o Mestre me mandou verificar como vão as coisas."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I've come to remove your spleen... without anesthetic!",
+   "pt": "Vim remover o seu baço... sem anestesia!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Alright, then. So how is it going?",
+   "pt": "Muito bem, então. Como vai indo?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Your attitude has told me all I need to know. Goodbye.",
+   "pt": "A sua atitude me disse tudo o que eu precisava saber. Adeus."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Ah ha! An interloper! Just as I suspected. Vincent!",
+   "pt": "Ah ha! Um intruso! Exatamente como eu suspeitava. Vincent!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Who are you? And why are you wearing that suit? [to himself] I haven't\r\n seen one of those in a long time.",
+   "pt": "Quem é você? E por que está usando esse traje? [para si mesmo] Faz tempo que não vejo um desses."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I'm in disguise. Intruders have infiltrated the Master's sanctuary,\r\n and I'm dressed like one of them to gain their confidence.",
+   "pt": "Estou usando um disfarce. Intrusos infiltraram o santuário do Mestre, e eu me visto como um deles para ganhar a confiança deles."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "How dare you question one of the Master's special operatives!",
+   "pt": "Como ousa questionar um dos agentes especiais do Mestre!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "When have you seen a suit like this before?",
+   "pt": "Quando foi que você viu um traje como este antes?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "It's extruded rubber, so it's real easy to wipe your blood off after\r\n I kill you!",
+   "pt": "É borracha extrudada, então é bem fácil limpar o seu sangue depois que eu matar você!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Oh, you know, when we got that last batch of pure-strain humans in...\r\n I think there is still one in the holding pens. Why do you ask?",
+   "pt": "Ah, sabe, quando recebemos aquele último lote de humanos de linhagem pura... acho que ainda tem um nos cercados. Por que pergunta?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No reason. How are the experiments going?",
+   "pt": "Sem motivo. Como vão os experimentos?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I've got to report back to the Master. I don't have time for this.",
+   "pt": "Preciso informar o Mestre. Não tenho tempo para isso."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "[shakes his head] Alas, the poor souls become terminally insane and\r\n must be sequestered and nullified to keep them from harming themselves or\r\n others.",
+   "pt": "[balança a cabeça] Infelizmente, as pobres almas enlouquecem de forma terminal e precisam ser isoladas e anuladas para não machucarem a si mesmas nem os outros."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Oh, how thoughtful of you...",
+   "pt": "Ah, como você é atencioso..."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You heartless bastard! I think I'll nullify your brain and sequester\r\n it from the rest of your body! Die, you bastard!",
+   "pt": "Seu desgraçado sem coração! Acho que vou anular o seu cérebro e isolá-lo do resto do seu corpo! Morra, seu desgraçado!"
+  },
+  {
+   "i": 53,
+   "n": 200,
+   "som": "",
+   "en": "You see Vincent, a super mutant guard. He looks bored.",
+   "pt": "Você vê Vincent, um guarda Supermutante. Ele parece entediado."
+  },
+  {
+   "i": 54,
+   "n": 201,
+   "som": "",
+   "en": "You see a super mutant, obviously guarding the scientists. He looks\r\n bored",
+   "pt": "Você vê um Supermutante, claramente guardando os cientistas. Ele parece entediado."
+  },
+  {
+   "i": 55,
+   "n": 202,
+   "som": "",
+   "en": "Intruders!",
+   "pt": "Intrusos!"
+  },
+  {
+   "i": 56,
+   "n": 203,
+   "som": "",
+   "en": "I'm just watching the mads. Don't talk to me.",
+   "pt": "Só estou vigiando os malucos. Não falar comigo."
+  },
+  {
+   "i": 57,
+   "n": 204,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Deixar mim em paz."
+  },
+  {
+   "i": 58,
+   "n": 300,
+   "som": "",
+   "en": "You see a sleeping mad scientist.",
+   "pt": "Você vê um cientista maluco dormindo."
+  },
+  {
+   "i": 59,
+   "n": 301,
+   "som": "",
+   "en": "Zzzzzz",
+   "pt": "Zzzzzz"
+  },
+  {
+   "i": 60,
+   "n": 302,
+   "som": "",
+   "en": "Huh! What? [rubs eyes] Vincent, remove this heathen from our chambers!",
+   "pt": "Hã! O quê? [esfrega os olhos] Vincent, tire este herege dos nossos aposentos!"
+  },
+  {
+   "i": 61,
+   "n": 303,
+   "som": "",
+   "en": "Huh? [snort] ...zzzzzzzzz",
+   "pt": "Hã? [ronco] ...zzzzzzzzz"
+  },
+  {
+   "i": 62,
+   "n": 400,
+   "som": "",
+   "en": "You see Vincent. He is guarding the sleeping mads.",
+   "pt": "Você vê Vincent. Ele está guardando os malucos que dormem."
+  },
+  {
+   "i": 63,
+   "n": 401,
+   "som": "",
+   "en": "You see a super mutant guard. He is nearly standing over the prone bodies.",
+   "pt": "Você vê um guarda Supermutante. Ele está quase em cima dos corpos deitados."
+  },
+  {
+   "i": 64,
+   "n": 402,
+   "som": "",
+   "en": "Leave them alone, and get out. No one is allowed in here while they\r\n are sleeping.",
+   "pt": "Deixar eles em paz, e sair. Ninguém poder entrar aqui enquanto eles dormir."
+  },
+  {
+   "i": 65,
+   "n": 403,
+   "som": "",
+   "en": "You again! I told you to leave the scientists alone!",
+   "pt": "Você de novo! Eu mandar deixar os cientistas em paz!"
+  },
+  {
+   "i": 66,
+   "n": 404,
+   "som": "",
+   "en": "You have overstayed your welcome.",
+   "pt": "Você abusou da nossa hospitalidade."
+  }
+ ]
+}

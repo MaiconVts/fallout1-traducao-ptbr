@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/HALLGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Brotherhood Guard.",
+   "pt": "Você vê um Guarda da Irmandade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Stay sharp Initiate!",
+   "pt": "Fique atento, Iniciante!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Looking good. Keep up the good work.",
+   "pt": "Está indo bem. Continue com o bom trabalho."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello initiate, everything is secure.",
+   "pt": "Olá, Iniciante, está tudo seguro."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, I shouldn't be talking to anyone. You know how it is.",
+   "pt": "Desculpe, não devo conversar com ninguém. Você sabe como é."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You should talk to Talus or Maxson if you have any questions.",
+   "pt": "Fale com o Talus ou com o Maxson se tiver alguma dúvida."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Vree's in the library during the day if you ever have technical\r\n questions.",
+   "pt": "A Vree fica na biblioteca durante o dia, se você tiver dúvidas técnicas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Rhombus is my idol.",
+   "pt": "O Rhombus é o meu ídolo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I wish I was training right now, this guard duty is a waste of time.",
+   "pt": "Queria estar treinando agora, este turno de guarda é uma perda de tempo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Vree's my idol.",
+   "pt": "A Vree é o meu ídolo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hi Brother ",
+   "pt": "Olá, Irmão "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 12,
+   "n": 200,
+   "som": "",
+   "en": "Only Scribes and Paladins are allowed in this room.",
+   "pt": "Só Escribas e Paladinos podem entrar nesta sala."
+  },
+  {
+   "i": 13,
+   "n": 201,
+   "som": "",
+   "en": "You were warned. Now you will be dealt with.",
+   "pt": "Você já recebeu o aviso. Agora vai ser tratado como merece."
+  },
+  {
+   "i": 14,
+   "n": 202,
+   "som": "",
+   "en": "Sorry, only members of the Brotherhood can enter here.",
+   "pt": "Desculpe, só membros da Irmandade podem entrar aqui."
+  }
+ ]
+}

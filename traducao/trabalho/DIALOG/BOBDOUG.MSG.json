@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/BOBDOUG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Knight.",
+   "pt": "Você vê um Cavaleiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The learning room's right over there if that's what you're looking\r\n for.",
+   "pt": "A sala de estudos fica logo ali, se é o que você procura."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Are you lost? The learning room is right over there.",
+   "pt": "Você se perdeu? A sala de estudos fica logo ali."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The Medical lab is right around the corner.",
+   "pt": "O laboratório médico fica logo na esquina."
+  }
+ ]
+}

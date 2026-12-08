@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_3.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "Your bones are scraped clean by the desolate wind.",
+   "pt": "Seus ossos são raspados até ficarem limpos pelo vento desolado."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Your Vault will now surely die, as you have.",
+   "pt": "O seu Refúgio agora vai morrer, com certeza, assim como você."
+  }
+ ]
+}

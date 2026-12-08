@@ -1,0 +1,137 @@
+#
+#   Messages from perk.c
+#
+#
+#   PERK NAMES
+#
+{101}{}{Atento}
+{102}{}{Ataques C/C Extras}
+{103}{}{Dano C/C Extra}
+{104}{}{Movimento Extra}
+{105}{}{Dano à Distância Extra}
+{106}{}{Cadência de Tiro Extra}
+{107}{}{Sequência Antecipada}
+{108}{}{Cura Acelerada}
+{109}{}{Mais Críticos}
+{110}{}{Visão Noturna}
+{111}{}{Presença}
+{112}{}{Resist. à Radiação}
+{113}{}{Robustez}
+{114}{}{Casca-Grossa}
+{115}{}{Atirador de Elite}
+{116}{}{Corrida Silenciosa}
+{117}{}{Sobrevivente}
+{118}{}{Mestre Negociador}
+{119}{}{Instruído}
+{120}{}{Curandeiro}
+{121}{}{Descob. de Fortunas}
+{122}{}{Melh. Acertos Críticos}
+{123}{}{Empatia}
+{124}{}{Slayer}
+{125}{}{Franco-atir.}
+{126}{}{Morte Silenciosa}
+{127}{}{Homem de Ação}
+{128}{}{Bloqueio Mental}
+{129}{}{Vitalidade}
+{130}{}{Esquivo}
+{131}{}{Come-Cobras}
+{132}{}{Conserta-Tudo}
+{133}{}{Médico}
+{134}{}{Mestre dos Ladrões}
+{135}{}{Orador}
+{136}{}{Arrem. Potente!}
+{137}{}{Mira Amiga}
+{138}{}{Bater Carteira}
+{139}{}{Fantasma}
+{140}{}{Culto à Personalidade}
+{141}{}{Parasita}
+{142}{}{Explorador}
+{143}{}{Alma Hippie}
+{144}{}{Desbravador}
+{145}{}{Amigo dos Animais}
+{146}{}{Batedor}
+{147}{}{Estranho Misterioso}
+{148}{}{Vigia}
+{149}{}{Bolsos Rápidos}
+{150}{}{Bom de Papo}
+{151}{}{Aprendiz Veloz}
+{152}{}{Marcar!}
+{153}{}{Mutar!}
+{154}{}{Vício em Nuka-Cola}
+{155}{}{Vício em Anabol}
+{156}{}{Vício em Mentats}
+{157}{}{Vício em Psycho}
+{158}{}{Vício em RadAway}
+{159}{}{Arma de Longo Alcance}
+{160}{}{Arma Precisa}
+{161}{}{Arma Perfurante}
+{162}{}{Arma de Repulsão}
+{163}{}{Armadura Potente}
+{164}{}{Arm. de Combate}
+#
+#   PERK DESCRIPTIONS
+#
+{201}{}{Você tem mais chance de notar detalhes sobre as pessoas.  Atento dá informações mais detalhadas sobre elas quando você Examina.}
+{202}{}{Você aprendeu as artes secretas do Oriente, ou simplesmente soca mais rápido.  De qualquer forma, os seus ataques corpo a corpo custam 1 PA a menos.}
+{203}{}{A experiência em combate desarmado deu a você vantagem no dano.  Você causa +2 pontos de dano em ataques corpo a corpo e desarmados para cada nível desta Vantagem.}
+{204}{}{Para cada nível de Movimento Extra, você ganha 2 PA grátis por turno que só podem ser usados para se mover.  Em outras palavras, você anda 2 hexágonos de graça por turno para cada nível desta Vantagem.}
+{205}{}{O seu treino com armas de fogo e outras armas à distância deixou você mais letal no combate à distância.  Para cada nível desta Vantagem, você causa +2 pontos de dano com armas à distância.}
+{206}{}{Esta Vantagem permite apertar o gatilho um pouco mais rápido e continuar tão preciso quanto antes.  Cada ataque com arma à distância custa 1 PA a menos.}
+{207}{}{Você tem mais chance de agir antes dos seus oponentes em combate, já que a sua Sequência ganha +2 para cada nível desta Vantagem.}
+{208}{}{A cada nível desta Vantagem, você ganha +1 na Taxa de Cura.  Ou seja, você se cura mais rápido.}
+{209}{}{Você tem mais chance de causar acertos críticos em combate com esta Vantagem.  Cada nível de Mais Críticos dá +5% de chance de causar um acerto crítico.  Isso é bom.}
+{210}{}{Com a Vantagem Visão Noturna, você enxerga melhor no escuro.  Cada nível desta Vantagem reduz o nível geral de escuridão em 10%.}
+{211}{}{Você chama atenção só de entrar em uma sala.  A reação inicial das outras pessoas melhora 10% para cada nível desta Vantagem.}
+{212}{}{Você evita melhor a radiação e os efeitos ruins que ela causa.  Cada nível desta Vantagem melhora a sua Resistência à Radiação em 10%.}
+{213}{}{Quem é resistente leva menos dano.  Cada nível desta Vantagem soma +10% à sua resistência geral a dano.}
+{214}{}{Também conhecido como Mula.  Você pode carregar 50 lbs. a mais de equipamento para cada nível desta Vantagem.}
+{215}{}{O talento de acertar coisas a longas distâncias.  Você ganha +2 em Percepção, para cada nível desta Vantagem, só para calcular os modificadores de distância.  Matar de longe nunca foi tão fácil!}
+{216}{}{Com esta Vantagem, você consegue se mover rápido sem fazer barulho.  Pode andar furtivamente e correr ao mesmo tempo.  Sem ela, você deixaria de andar furtivamente assim que corresse.}
+{217}{}{Você domina a vida ao ar livre.  Esta Vantagem dá a capacidade de sobreviver em ambientes hostis.  Você ganha +20% em Natureba para fins de sobrevivência, para cada nível desta Vantagem.}
+{218}{}{Você dominou um aspecto da negociação - a capacidade de comprar mercadorias bem mais barato que uma pessoa comum.  Com esta Vantagem, você ganha 25% de desconto ao comprar itens de uma loja ou de outro comerciante.}
+{219}{}{Cada nível de Instruído soma +2 pontos de perícia quando você sobe de nível de experiência.  Esta Vantagem rende mais quando escolhida no começo da aventura.}
+{220}{}{Curar corpos fica mais fácil com esta Vantagem.  Cada nível soma de 2 a 5 pontos de vida curados ao usar as perícias Primeiros Socorros ou Médico.}
+{221}{}{Você tem talento para achar dinheiro.  Vai encontrar dinheiro extra nos encontros aleatórios no deserto.}
+{222}{}{Os acertos críticos que você causa em combate são mais devastadores.  Você ganha um bônus de 20% na tabela de acertos críticos, quase garantindo mais dano.  Isso não afeta a chance de causar um acerto crítico.}
+{223}{}{Você estudou outros seres humanos e conhece por dentro a reação emocional deles a você.  Você verá o nível de reação da pessoa com quem fala, em uma conversa mais longa.}
+{224}{}{O Slayer anda pela terra!  No combate corpo a corpo, todos os seus golpes viram acertos críticos - causando destruição e caos.}
+{225}{}{Você dominou a arma de fogo como fonte de dor.  Com esta Vantagem, qualquer acerto bem-sucedido com arma à distância vira acerto crítico se você também passar em um teste de Sorte.}
+{226}{}{Enquanto anda furtivamente, se você acertar um bicho pelas costas, causa o dobro de dano em um ataque corpo a corpo.  Morte Silenciosa é esse tipo de Vantagem.}
+{227}{}{Cada nível de Homem de Ação (leia Mulher de Ação, se preferir) dá a você 1 PA extra para gastar a cada turno de combate.  Você pode usar esses PA genéricos em qualquer tarefa.}
+{228}{}{Bloqueio Mental é a capacidade de ignorar qualquer interferência mental externa.  Você deve ter aprendido esse talento com algum guru de passagem, ou numa madrugada longa demais em um bar.}
+{229}{}{A cada nível desta Vantagem, você ganha mais 4 Pontos de Vida.  Pode parecer pouco, mas toda ajuda conta.}
+{230}{}{Você tem menos chance de ser atingido em combate com esta Vantagem.  Cada nível soma +5% à sua Classe de Armadura, além do bônus de CA de qualquer armadura vestida.}
+{231}{}{Hmm!  Tem gosto de frango. Você ganhou imunidade a veneno, o que dá +25% na sua Resistência a Veneno.}
+{232}{}{Esta Vantagem dá um bônus único de +20% nas perícias Consertar e Ciência.  Estudar um pouco de madrugada nunca fez mal a ninguém, ainda mais a você.}
+{233}{}{A Vantagem Médico dá um bônus único de +20% nas perícias Primeiros Socorros e Médico.  Saber curar é uma coisa boa.}
+{234}{}{Um Mestre dos Ladrões tem um bônus único de +10% nas perícias Furtividade, Arrombamento, Roubar e Armadilhas.  Roube dos ricos e dê para você.}
+{235}{}{Ser um Orador significa ter um bônus único de +20% nas perícias Oratória e Negociação.  Da boca dos inocentes e tudo mais.}
+{236}{}{Cada nível da Vantagem Arremesso Potente! dá às suas armas de arremesso +2 de Força, apenas para determinar o alcance.}
+{237}{}{Com esta Vantagem, os personagens do seu grupo ficam destacados em verde no combate, em vez de vermelho.  Personagens destacados em vermelho ainda podem não ser hostis a você.}
+{238}{}{Você é muito mais hábil em Roubar que um ladrão comum.  Rouba como os melhores, porque, com esta Vantagem, ignora os modificadores de tamanho e de posição ao roubar de uma pessoa.}
+{239}{}{Quando o sol se põe, ou você está em um lugar mal iluminado, você se move como um Fantasma com esta Vantagem.  Sua perícia de Furtividade ganha +20% no escuro.}
+{240}{}{A sua reputação é sempre positiva para as pessoas.  Sem esta Vantagem, uma reputação muito negativa teria um efeito ruim sobre pessoas de bom coração.  Funciona também com boa reputação e pessoas más.}
+{241}{}{Você encontra mais munição que o sobrevivente comum do pós-holocausto.  Esta Vantagem dobra a quantidade de munição encontrada em encontros aleatórios.}
+{242}{}{A marca do Explorador é buscar lugares novos e interessantes.  Com esta Vantagem, você tem mais chance de encontrar lugares ou povos especiais.}
+{243}{}{Com esta Vantagem, você tem bem menos chance de desejar Narcos (50% menos, na verdade), e sofre metade do tempo de recuperação de uma pessoa comum.}
+{244}{}{O Desbravador sabe achar melhor o caminho mais curto.  Com esta Vantagem, o seu tempo de viagem no Mapa-Múndi é reduzido em 25% por nível.}
+{245}{}{Os animais não atacam um amigo, a menos que o animal seja ameaçado ou atacado primeiro.  O que exatamente é um animal neste mundo é motivo de debate.}
+{246}{}{Você melhorou sua capacidade de enxergar lugares distantes, aumentando a área de exploração no Mapa-Múndi em um quadrado em cada direção.}
+{247}{}{Com esta Vantagem, você chamou a atenção de um Estranho Misterioso, que aparece de vez em quando para ajudar você.  Se o seu aliado morrer em combate, não espere que seja substituído.}
+{248}{}{Você evita melhor atenção indesejada ao viajar pelos Ermos.  A sua chance de um encontro aleatório hostil diminui a cada nível desta Vantagem.}
+{249}{}{Você aprendeu a guardar melhor o seu equipamento junto ao corpo.  A cada nível desta Vantagem, o custo de PA para acessar o Inventário em combate diminui em um.}
+{250}{}{Quem é Bom de Papo aprendeu a ampliar suas opções de diálogo sem entender do que está falando.  Cada nível desta Vantagem aumenta a sua INT em um, apenas para fins de diálogo.}
+{251}{}{Você é realmente um Aprendiz Veloz com esta Vantagem, pois cada nível dá +5% de bônus sempre que você ganha pontos de experiência.  Melhor escolhida em um nível baixo.}
+{252}{}{Suas perícias melhoraram a ponto de você poder marcar mais uma perícia, aumentando-a imediatamente em +20% e em 2% por ponto de perícia gasto.}
+{253}{}{A radiação dos Ermos mudou você!  Um dos seus Traços sofreu uma mutação e virou outra coisa...}
+{254}{}{Você deseja outra Nuka-Cola.}
+{255}{}{Você está com tremedeira.}
+{256}{}{Você sente torpor.}
+{257}{}{Você sente a cabeça leve.}
+{258}{}{Você sente náuseas.}
+{259}{}{Arma de Longo Alcance}
+{260}{}{Arma Precisa}
+{261}{}{Arma Perfurante}
+{262}{}{Arma de Repulsão}
+{263}{}{Armadura Potente}
+{264}{}{Arm. de Combate}

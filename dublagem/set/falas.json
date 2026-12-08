@@ -1,0 +1,465 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/SET.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Set00",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É bom você ter um motivo matador para ficar na minha sombra. \"Próximo do cardápio\" te lembra alguma coisa... normie?"
+  },
+  {
+   "som": "Set01",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hora simples. Eu sou Set. Eu mando. Entendeu?"
+  },
+  {
+   "som": "Set01a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom."
+  },
+  {
+   "som": "Set02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que é isso? Puxa-saco? Escute, andarilho, eu não faço negócio com normies, então bajulação não vai te dar lugar na mesa principal."
+  },
+  {
+   "som": "Set03",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gemido",
+   "texto": "Vou te comer inteiro e cantar aquela musiquinha da \"Barriga Feliz\". Eu tenho uma barriga feliz..."
+  },
+  {
+   "som": "Set04",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hora da verdade, lixo? Vou adorar te espremer."
+  },
+  {
+   "som": "Set05",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem. Vejo algum potencial aqui... hehe... Tenho companheiros de brincadeira para você, meu brilhante normie. Castigue os mutantes do galpão de água por mim. É, é, dá para fazer... sim?"
+  },
+  {
+   "som": "Set06",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Excelente. Dê aos mutantes a última lição e depois volte caminhando... Hmm. Se eu mandar os meus necróticos ficarem longe de você, os mutantes podem ouvir e saber. Então olha só, é hora do favor. Eu fico quieto. Entendeu?"
+  },
+  {
+   "som": "Set07",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Evite os meus necróticos, se você gosta da sua pele no lugar. Os meus que não conseguirem parar um normie merecem o último descanso. Vá como puder."
+  },
+  {
+   "som": "Set08",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você está comendo o meu tempo! Deixe de existir, de um jeito ou de outro!"
+  },
+  {
+   "som": "Set09",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não faz ideia de quem é a sombra que está pisando."
+  },
+  {
+   "som": "Set10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você anda para ele? É o espião dele, certo? Veio para me esfolar? Ah, eu juro, você também vai virar lápide."
+  },
+  {
+   "som": "Set10a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não pareceu."
+  },
+  {
+   "som": "Set11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Necropolis era minha. Não era grande coisa, mas era um lugar decente para a minha gente. Aí o Mestre apareceu. Ele podia ter me destruído, mas foi mais fácil para ele só deixar uns mutantes por aqui para ficar de olho."
+  },
+  {
+   "som": "Set12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os mutantes do galpão de água precisam de um cochilo na terra. Faz a minha sombra crescer. Você os corta e as recompensas correm para você. Informação também."
+  },
+  {
+   "som": "Set13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quer emprego, andarilho? Me mostre que sabe brigar. Derrube os mutantes do galpão de água. Dê a eles uma hora ruim e você está dentro."
+  },
+  {
+   "som": "Set14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não. Mais perguntas?"
+  },
+  {
+   "som": "Set15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tão engraçado que o meu rosto dói. Tente de novo e os meus Elites vão te espremer. Entendeu?"
+  },
+  {
+   "som": "Set16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meu nome é Set. O seu é Dor-no-Mundo. Aceite um acordo e eu troco o seu apelido. Está ouvindo?"
+  },
+  {
+   "som": "Set17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Marche até o galpão de água, deixe os mutantes de cochilo na terra. Faça isso e você continua andarilho. Não faça e você descansa."
+  },
+  {
+   "som": "Set18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem. Você ganhou o meu olhar, andarilho. Siga Garret para receber a sua recompensa. Agora. Estou ocupado."
+  },
+  {
+   "som": "Set19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olhe antes de chiar. Você vai gostar. Seria uma pena me irritar, agora... que estou feliz."
+  },
+  {
+   "som": "Set20",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Gemido",
+   "texto": "É, é. Siga Garret, e mostre os seus dentes brancos também. E não se preocupe, eu cumpro a palavra. O Mestre manda no jogo."
+  },
+  {
+   "som": "Set21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Se você não cuida das costas, vai usar a faca dele, e ele vai usar a sua pele. Os mutantes dele sombreiam os Ermos, principalmente ao sul daqui."
+  },
+  {
+   "som": "Set21a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Deveria."
+  },
+  {
+   "som": "Set22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Prole da Catedral, os cidadãos do Hub, até nós, necróticos. Ninguém consegue empurrar a sombra dele agora. Mas a nossa luz vai brilhar mais da próxima vez. Ho-ho, sim."
+  },
+  {
+   "som": "Set23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Siga Garret e vá embora."
+  },
+  {
+   "som": "Set24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você pode ser sobra. Vá embora agora, sem a sua recompensa, ou esta noite você vai para a mesa."
+  },
+  {
+   "som": "Set25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nenhuma palavra chegou ao meu ouvido sobre os mutantes do galpão de água terem parado de respirar. É importante para os meus planos. Diga que é um problema enterrado."
+  },
+  {
+   "som": "Set26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahhh, satisfatório. Siga Garret até a sua recompensa."
+  },
+  {
+   "som": "Set27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você rouba o meu tempo com as suas mentiras. Saia da minha sombra antes que... morra. Morra! Simplesmente morra!"
+  },
+  {
+   "som": "Set28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ande agora. Resolva os mutantes e depois volte. Não antes."
+  },
+  {
+   "som": "Set29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pego pelos meus, hein? Eu te dei a real sobre eles. Agora você paga. Sem fiado."
+  },
+  {
+   "som": "Set30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu sou Set. Por que você pisa na minha sombra?"
+  },
+  {
+   "som": "Set31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Normies. Se você tivesse me causado tremores, os meus portões estariam tão abertos assim?"
+  },
+  {
+   "som": "Set32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você derrubou os do galpão de água. Acho isso satisfatório. Por isso, vou dar palavras. Depois seguimos em direções opostas."
+  },
+  {
+   "som": "Set33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um aviso. O Sul faz cachorro grande choramingar e esconder o rabo. Se ideias dançarem na sua cabeça, eu faço os cachorros grandes se fazerem de mortos. Por outro lado, você limpou o galpão. Garret vai te levar até a gratidão."
+  },
+  {
+   "som": "Set34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O riso é difícil por aqui. Você limpou o galpão?"
+  },
+  {
+   "som": "Set35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meu erro, sua perda. O trabalho cresce, você deveria andar agora."
+  },
+  {
+   "som": "Set36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, sim. Nenhuma pegada na areia. Bom. Satisfatório. Ande com Garret até a gratidão."
+  },
+  {
+   "som": "Set38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu projeto a sombra. Se isso é tudo, retire-se."
+  },
+  {
+   "som": "Set39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Viável. Siga Garret até a gratidão e depois ande por outro caminho."
+  },
+  {
+   "som": "Set40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Motivos para agressão? Ande e os meus ficam parados. Fale e os meus se mexem."
+  },
+  {
+   "som": "Set41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahh, o normie pensador. Você matou os do galpão, sim? Veio pela recompensa?"
+  },
+  {
+   "som": "Set42a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Agora é ruim. Ande."
+  },
+  {
+   "som": "Set43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo bem. Rápido. O quê?"
+  },
+  {
+   "som": "Set44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não tremo. Uso as ferramentas do momento. Você serve, é recompensado, vai embora."
+  },
+  {
+   "som": "Set45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você nem lê as entrelinhas. A menos que Necropolis seja o seu lar para sempre, ande. Não tenho tempo para um saco de sangue tolo."
+  },
+  {
+   "som": "Set45a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Com prazer..."
+  },
+  {
+   "som": "Set46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nenhum blefe, nenhum truque. O Mestre não me faz tremer. Ande. A sua recepção acabou."
+  },
+  {
+   "som": "Set47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por que mandar um necrótico para um trabalho de criança? Me deixe em paz."
+  },
+  {
+   "som": "Set48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Estou cansado. Você já foi."
+  },
+  {
+   "som": "Set49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Semeie e chore! Quero você morto! Morto!"
+  },
+  {
+   "som": "Set50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vejo o seu truque e ele causa dor a um de nós. Escolha curta: remova os mutantes ou morra."
+  },
+  {
+   "som": "Set51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ainda na minha sombra? Por que as línguas dos normies balançam e tiram o movimento dos próprios ossos? Hora de sair, ande agora."
+  },
+  {
+   "som": "Set52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que significa a sua presença?"
+  },
+  {
+   "som": "Set52a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quer dizer morto?"
+  },
+  {
+   "som": "Set53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Caloroso. Satisfatório. As suas necessidades são os meus desejos. Diga quais."
+  },
+  {
+   "som": "Set54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alguns dos meus escaparam das correntes. Fizeram aquele serviço dos mutantes."
+  },
+  {
+   "som": "Set55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Grande noroeste, longe da vida. Ocupado com guardas e direção traiçoeira. Se esse é o seu caminho, ande por ele alinhado com os meus pensamentos."
+  },
+  {
+   "som": "Set56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Garret vai passar o que estiver disponível."
+  },
+  {
+   "som": "Set57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você. Fez sumir o nosso chip processador de água. Trocou... pela sua vida!"
+  },
+  {
+   "som": "Set58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um caminho, talvez. Existe uma bomba alternativa, mas não o seu funcionamento. Nenhum dos meus consegue respirar essa vida."
+  },
+  {
+   "som": "Set59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Garret vai te levar. Reviva a bomba, fique com o chip."
+  },
+  {
+   "som": "Set60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vou beber de você ainda quente, depois tirar de você já frio."
+  },
+  {
+   "som": "Set61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então morra antes dos meus!"
+  },
+  {
+   "som": "Set62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ideias não vão mais importar para você."
+  },
+  {
+   "som": "Set63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O seu preço é pertencer a Necropolis para sempre."
+  },
+  {
+   "som": "Set64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pelo chip, você pode andar."
+  },
+  {
+   "som": "Set65",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Set passa o chip de água a um necrótico, que sai correndo com ele",
+   "texto": "Se a sua sombra tocar Necropolis de novo, vai se fundir para sempre."
+  },
+  {
+   "som": "Set200",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como dito..."
+  },
+  {
+   "som": "Set201",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Já afirmado..."
+  },
+  {
+   "som": "Set202",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não faço negócio com normies."
+  },
+  {
+   "som": "Set203",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Converse com Garret. O meu tempo voa."
+  },
+  {
+   "som": "Set204",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A sua cabeça está vazia?"
+  },
+  {
+   "som": "Set205",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O benefício é só seu. Esta troca é falha."
+  },
+  {
+   "som": "Set206",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pensamentos que não estão em minha posse"
+  },
+  {
+   "som": "Set207",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A hora é errada. A noite é apropriada para a sua sombra."
+  },
+  {
+   "som": "Set208",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Guardas! Prendam o normie!"
+  },
+  {
+   "som": "Set209",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Guardas, acabem com este incômodo!"
+  },
+  {
+   "som": "Set300",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O significado dele não tem lugar aqui. Nenhum."
+  },
+  {
+   "som": "Set301",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O futuro. Sobrevivência em qualquer lugar. Nós superamos os normies."
+  },
+  {
+   "som": "Set302",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um erro do mundo. Uma mancha na minha vista. Odeio cada faceta."
+  },
+  {
+   "som": "Set303",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Onde a sua sombra se deita. Meu lar. Minha regra. Um lugar onde a força cresce."
+  },
+  {
+   "som": "Set304",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O começo. Mundo em cinzas, cinzas em crescimento. A nossa vida."
+  },
+  {
+   "som": "Set305",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ideais equivocados. Nada para a minha vista, nada mesmo."
+  },
+  {
+   "som": "Set306",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muitos dos seus. Alguns úteis, mas há truques demais."
+  },
+  {
+   "som": "Set307",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam."
+  },
+  {
+   "som": "Set308",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Centro do abastecimento de água de Necropolis. Envenenado pela presença dos mutantes. Me deixa vazio só de pensar."
+  },
+  {
+   "som": "Set309",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fornece o que é necessário."
+  },
+  {
+   "som": "Set310",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Abaixo dos meus pensamentos."
+  },
+  {
+   "som": "Set311",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fora dos meus pensamentos."
+  }
+ ]
+}

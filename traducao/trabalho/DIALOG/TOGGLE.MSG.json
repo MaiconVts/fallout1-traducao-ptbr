@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/TOGGLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This toggle has a small radio emitter and a tiny power cell. It probably\r\n links to a control computer somewhere, as an on/off switch.",
+   "pt": "Este interruptor tem um pequeno emissor de rádio e uma minúscula célula de energia. Provavelmente se liga a um computador de controle em algum lugar, como um comutador de liga/desliga."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The toggle switch looks like an on/off transmitter of some sort.",
+   "pt": "O interruptor parece uma espécie de transmissor de liga/desliga."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/PALADINB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Paladin",
+   "pt": "Paladino"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You shouldn't be in here, Initiate.",
+   "pt": "Você não deveria estar aqui, Iniciante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What are you doing in here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The guard room is for guards. You are not a guard.\r\n You are in the guardroom. Therefore, YOU should leave.",
+   "pt": "A sala da guarda é para guardas. Você não é um guarda. Você está na sala da guarda. Portanto, VOCÊ deve sair."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Please leave. You shouldn't be here.",
+   "pt": "Por favor, saia. Você não deveria estar aqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hey, no Initiates.",
+   "pt": "Ei, Iniciantes não."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This is not the library, my boy. If you want to browse,\r\n go to the library.",
+   "pt": "Esta não é a biblioteca, meu rapaz. Se quer folhear livros, vá para a biblioteca."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This is not the library, my girl. If you want to browse,\r\n please go to the library.",
+   "pt": "Esta não é a biblioteca, minha jovem. Se quer folhear livros, por favor, vá para a biblioteca."
+  }
+ ]
+}

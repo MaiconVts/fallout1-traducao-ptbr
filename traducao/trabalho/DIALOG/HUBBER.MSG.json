@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/HUBBER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Hubber.",
+   "pt": "Você vê um habitante do Hub."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Wow!  I heard you killed the Deathclaw, good work!",
+   "pt": "Uau! Ouvi dizer que você matou o Destroçador, bom trabalho!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Is it true? Does… did the Deathclaw really exist?",
+   "pt": "É verdade? O Destroçador... existiu mesmo?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hear you're the ",
+   "pt": "Ouvi dizer que você é "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "man",
+   "pt": "o homem"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "woman",
+   "pt": "a mulher"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": " that killed the Deathclaw.  Good work!",
+   "pt": " que matou o Destroçador. Bom trabalho!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Thanks for destroying that nightmare, we can all sleep a little easier now.",
+   "pt": "Obrigado por destruir aquele pesadelo, agora todos nós podemos dormir um pouco mais tranquilos."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "That Deathclaw better really be dead.",
+   "pt": "É melhor aquele Destroçador estar mesmo morto."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I hope those mutants that destroyed those caravans don't come looking for us.",
+   "pt": "Espero que aqueles mutantes que destruíram as caravanas não venham atrás de nós."
+  }
+ ]
+}

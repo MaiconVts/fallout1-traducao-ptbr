@@ -1,0 +1,3323 @@
+{
+ "arquivo": "GAME/PRO_ITEM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Leather Armor",
+   "pt": "Armadura de Couro"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Your basic all leather apparel.  Finely crafted from tanned brahmin hide.",
+   "pt": "A vestimenta básica, toda de couro. Feita com capricho em couro curtido de Brahmin."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "Metal Armor",
+   "pt": "Armadura de Metal"
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "Polished metal plates, crudely forming a suit of armor.",
+   "pt": "Placas de metal polido, unidas de forma tosca para formar uma armadura."
+  },
+  {
+   "i": 4,
+   "n": 300,
+   "som": "",
+   "en": "Powered Armor",
+   "pt": "Armadura Potente"
+  },
+  {
+   "i": 5,
+   "n": 301,
+   "som": "",
+   "en": "A self-contained suit of advanced technology armor.  Powered by a micro-fusion reactor, with enough fuel to last a hundred years.",
+   "pt": "Uma armadura completa e autônoma, de tecnologia avançada. Alimentada por um microrreator de fusão, com combustível para cem anos."
+  },
+  {
+   "i": 6,
+   "n": 400,
+   "som": "",
+   "en": "Knife",
+   "pt": "Faca"
+  },
+  {
+   "i": 7,
+   "n": 401,
+   "som": "",
+   "en": "A sharp-bladed cutting and stabbing weapon.  Min ST: 2.",
+   "pt": "Uma arma de lâmina afiada, para cortar e perfurar. FOR mín.: 2."
+  },
+  {
+   "i": 8,
+   "n": 500,
+   "som": "",
+   "en": "Club",
+   "pt": "Clava"
+  },
+  {
+   "i": 9,
+   "n": 501,
+   "som": "",
+   "en": "A military or police baton.  Heavy wood.  Min ST: 3.",
+   "pt": "Um cassetete militar ou policial. Madeira maciça. FOR mín.: 3."
+  },
+  {
+   "i": 10,
+   "n": 600,
+   "som": "",
+   "en": "Sledgehammer",
+   "pt": "Marreta"
+  },
+  {
+   "i": 11,
+   "n": 601,
+   "som": "",
+   "en": "A large hammer with big handle.  Very popular with the muscular crowd.  Min ST: 6.",
+   "pt": "Um martelo grande, de cabo comprido. Muito popular entre os mais musculosos. FOR mín.: 6."
+  },
+  {
+   "i": 12,
+   "n": 700,
+   "som": "",
+   "en": "Spear",
+   "pt": "Lança"
+  },
+  {
+   "i": 13,
+   "n": 701,
+   "som": "",
+   "en": "A razor tipped polearm.  The shaft is wooden, and the tip is worked steel.  Min ST: 4.",
+   "pt": "Uma arma de haste com ponta afiada como navalha. O cabo é de madeira e a ponta, de aço trabalhado. FOR mín.: 4."
+  },
+  {
+   "i": 14,
+   "n": 800,
+   "som": "",
+   "en": "10mm Pistol",
+   "pt": "Pistola 10mm"
+  },
+  {
+   "i": 15,
+   "n": 801,
+   "som": "",
+   "en": "A Colt 6520 10mm autoloading pistol.  Each pull of the trigger will automatically reload the firearm until the magazine is empty.  Single shot only, using the powerful 10mm round.  Min ST: 3.",
+   "pt": "Uma pistola semiautomática Colt 6520 10mm. Cada puxada do gatilho recarrega a arma automaticamente até o carregador esvaziar. Só tiro simples, com a potente munição 10mm. FOR mín.: 3."
+  },
+  {
+   "i": 16,
+   "n": 900,
+   "som": "",
+   "en": "10mm SMG",
+   "pt": "Submetralhadora 10mm"
+  },
+  {
+   "i": 17,
+   "n": 901,
+   "som": "",
+   "en": "H&K MP9 Submachinegun (10mm variant).  A medium-sized SMG, capable of single shot and burst mode.  Min ST: 4.",
+   "pt": "Submetralhadora H&K MP9 (variante 10mm). Uma submetralhadora de porte médio, capaz de tiro simples e rajada. FOR mín.: 4."
+  },
+  {
+   "i": 18,
+   "n": 1000,
+   "som": "",
+   "en": "Hunting Rifle",
+   "pt": "Fuzil de Caça"
+  },
+  {
+   "i": 19,
+   "n": 1001,
+   "som": "",
+   "en": "A Colt Rangemaster semi-automatic rifle, in .223 caliber.  Single-shot only.  Min ST: 5.",
+   "pt": "Um fuzil semiautomático Colt Rangemaster, calibre .223. Só tiro simples. FOR mín.: 5."
+  },
+  {
+   "i": 20,
+   "n": 1100,
+   "som": "",
+   "en": "Flamer",
+   "pt": "Lança-Chamas"
+  },
+  {
+   "i": 21,
+   "n": 1101,
+   "som": "",
+   "en": "A Flambe 450 model flamethrower, varmiter variation.  Fires a short spray of extremely hot, flamable liquid.  Requires specialized fuel to work properly.  Min ST: 6.",
+   "pt": "Um lança-chamas Flambe 450, versão para caça de pragas. Dispara um jato curto de líquido inflamável extremamente quente. Precisa de combustível especial para funcionar direito. FOR mín.: 6."
+  },
+  {
+   "i": 22,
+   "n": 1200,
+   "som": "",
+   "en": "Minigun",
+   "pt": "Minigun"
+  },
+  {
+   "i": 23,
+   "n": 1201,
+   "som": "",
+   "en": "A Rockwell CZ53 Personal Minigun.  A multi-barrelled chaingun firing 5mm ammunition at over 60,000 RPM.  Min ST: 7.",
+   "pt": "Uma Minigun pessoal Rockwell CZ53. Uma metralhadora de vários canos que dispara munição 5mm a mais de 60.000 tiros por minuto. FOR mín.: 7."
+  },
+  {
+   "i": 24,
+   "n": 1300,
+   "som": "",
+   "en": "Rocket Launcher",
+   "pt": "Lança-Foguetes"
+  },
+  {
+   "i": 25,
+   "n": 1301,
+   "som": "",
+   "en": "A Rockwell BigBazooka rocket launcher.  With the deluxe 3 lb. trigger.  Fires AP or Explosive Rockets.  Min ST: 6.",
+   "pt": "Um lança-foguetes Rockwell BigBazooka, com gatilho de luxo de 3 libras. Dispara foguetes AP ou explosivos. FOR mín.: 6."
+  },
+  {
+   "i": 26,
+   "n": 1400,
+   "som": "",
+   "en": "Explosive Rocket",
+   "pt": "Foguete Explosivo"
+  },
+  {
+   "i": 27,
+   "n": 1401,
+   "som": "",
+   "en": "A rocket with a large explosive warhead.",
+   "pt": "Um foguete com uma grande ogiva explosiva."
+  },
+  {
+   "i": 28,
+   "n": 1500,
+   "som": "",
+   "en": "Plasma Rifle",
+   "pt": "Fuzil de Plasma"
+  },
+  {
+   "i": 29,
+   "n": 1501,
+   "som": "",
+   "en": "A Winchester Model P94 Plasma Rifle.  An industrial-grade energy weapon, firing superheated bolts of plasma down a superconducting barrel.  Powered by Micro Fusion Cells.  Min ST: 6.",
+   "pt": "Um Fuzil de Plasma Winchester Modelo P94. Uma arma de energia de uso industrial, que dispara projéteis de plasma superaquecido por um cano supercondutor. Alimentado por Células de Microfusão. FOR mín.: 6."
+  },
+  {
+   "i": 30,
+   "n": 1600,
+   "som": "",
+   "en": "Laser Pistol",
+   "pt": "Pistola Laser"
+  },
+  {
+   "i": 31,
+   "n": 1601,
+   "som": "",
+   "en": "A Wattz 1000 Laser Pistol.  Civilian model, so the wattage is lower than military or police versions.  Uses small energy cells.  Min ST: 3.",
+   "pt": "Uma Pistola Laser Wattz 1000. Modelo civil, então a potência é menor que a das versões militares ou policiais. Usa células de energia pequenas. FOR mín.: 3."
+  },
+  {
+   "i": 32,
+   "n": 1700,
+   "som": "",
+   "en": "Combat Armor",
+   "pt": "Armadura de Combate"
+  },
+  {
+   "i": 33,
+   "n": 1701,
+   "som": "",
+   "en": "High tech armor, made out of advanced defensive polymers.",
+   "pt": "Armadura de alta tecnologia, feita de polímeros defensivos avançados."
+  },
+  {
+   "i": 34,
+   "n": 1800,
+   "som": "",
+   "en": "Desert Eagle .44",
+   "pt": "Desert Eagle .44"
+  },
+  {
+   "i": 35,
+   "n": 1801,
+   "som": "",
+   "en": "An ancient Desert Eagle pistol, in .44 magnum.  Interest in late 20th century films made this one of the most popular handguns of all times.  Min ST: 4.",
+   "pt": "Uma antiga pistola Desert Eagle, em .44 Magnum. O interesse dos filmes do fim do século XX fez dela uma das armas de mão mais populares de todos os tempos. FOR mín.: 4."
+  },
+  {
+   "i": 36,
+   "n": 1900,
+   "som": "",
+   "en": "Rock",
+   "pt": "Pedra"
+  },
+  {
+   "i": 37,
+   "n": 1901,
+   "som": "",
+   "en": "It's a rock.  The Granite-Inc. model is an upgraded version.  Min ST: 1.",
+   "pt": "É uma pedra. O modelo da Granite-Inc. é uma versão melhorada. FOR mín.: 1."
+  },
+  {
+   "i": 38,
+   "n": 2000,
+   "som": "",
+   "en": "Crowbar",
+   "pt": "Pé de Cabra"
+  },
+  {
+   "i": 39,
+   "n": 2001,
+   "som": "",
+   "en": "A very solid and heavy piece of metal, specially designed to exert leverage.  Or pound heads.  Min ST: 5.",
+   "pt": "Uma peça de metal bem sólida e pesada, feita para fazer alavanca. Ou para bater em cabeças. FOR mín.: 5."
+  },
+  {
+   "i": 40,
+   "n": 2100,
+   "som": "",
+   "en": "Brass Knuckles",
+   "pt": "Soco-Inglês"
+  },
+  {
+   "i": 41,
+   "n": 2101,
+   "som": "",
+   "en": "Hardened knuckle grip that is actually made out of steel.  They protect your hand, and do more damage, in unarmed combat.  Min ST: 1.",
+   "pt": "Uma empunhadura endurecida para os nós dos dedos, feita de aço. Protege a sua mão e causa mais dano no combate desarmado. FOR mín.: 1."
+  },
+  {
+   "i": 42,
+   "n": 2200,
+   "som": "",
+   "en": "14mm Pistol",
+   "pt": "Pistola 14mm"
+  },
+  {
+   "i": 43,
+   "n": 2201,
+   "som": "",
+   "en": "A Sig-Sauer 14mm Auto Pistol.  Large, single shot handgun.  Excellent craftmanship.  Min ST: 4.",
+   "pt": "Uma pistola automática Sig-Sauer 14mm. Arma de mão grande, de tiro simples. Acabamento excelente. FOR mín.: 4."
+  },
+  {
+   "i": 44,
+   "n": 2300,
+   "som": "",
+   "en": "Assault Rifle",
+   "pt": "Fuzil de Assalto"
+  },
+  {
+   "i": 45,
+   "n": 2301,
+   "som": "",
+   "en": "An AK-112 5mm Assault Rifle.  An old military model, out of use around the time of the war.  Can fire single-shot or burst, using the high velocity 5mm rounds.  Min ST: 5.",
+   "pt": "Um Fuzil de Assalto AK-112 5mm. Um modelo militar antigo, fora de uso na época da guerra. Dispara tiro simples ou rajada, com a munição 5mm de alta velocidade. FOR mín.: 5."
+  },
+  {
+   "i": 46,
+   "n": 2400,
+   "som": "",
+   "en": "Plasma Pistol",
+   "pt": "Pistola de Plasma"
+  },
+  {
+   "i": 47,
+   "n": 2401,
+   "som": "",
+   "en": "Glock 86 Plasma Pistol.  Designed by the Gaston Glock AI.  Shoots a small bolt of superheated plasma.  Powered by a small energy cell.  Min ST: 4.",
+   "pt": "Pistola de Plasma Glock 86. Projetada pela IA Gaston Glock. Dispara um pequeno projétil de plasma superaquecido. Alimentada por uma célula de energia pequena. FOR mín.: 4."
+  },
+  {
+   "i": 48,
+   "n": 2500,
+   "som": "",
+   "en": "Grenade (Frag)",
+   "pt": "Granada de Fragmentação"
+  },
+  {
+   "i": 49,
+   "n": 2501,
+   "som": "",
+   "en": "A generic fragmentation grenade.  Contains a small amount of high explosives, the container itself forming most of the damaging fragments.  Explodes on contact.  Min ST: 3.",
+   "pt": "Uma granada de fragmentação comum. Contém uma pequena quantidade de alto explosivo, e o próprio invólucro forma a maior parte dos fragmentos que causam dano. Explode no impacto. FOR mín.: 3."
+  },
+  {
+   "i": 50,
+   "n": 2600,
+   "som": "",
+   "en": "Grenade (Plasma)",
+   "pt": "Granada de Plasma"
+  },
+  {
+   "i": 51,
+   "n": 2601,
+   "som": "",
+   "en": "A magnetically sealed plasma delivery unit, with detonating explosives.  Creates a blast of superheated plasma on contact.  Min ST: 4.",
+   "pt": "Uma unidade de lançamento de plasma selada magneticamente, com explosivos detonadores. Cria uma explosão de plasma superaquecido no impacto. FOR mín.: 4."
+  },
+  {
+   "i": 52,
+   "n": 2700,
+   "som": "",
+   "en": "Grenade (Pulse)",
+   "pt": "Granada de Pulso"
+  },
+  {
+   "i": 53,
+   "n": 2701,
+   "som": "",
+   "en": "An electromagnetic pulse grenade, generating an intense magnetic field on detonation.  Doesn't affect biological creatures.  Contact fuze.  Min ST: 4.",
+   "pt": "Uma granada de pulso eletromagnético, que gera um campo magnético intenso ao detonar. Não afeta criaturas biológicas. Espoleta de contato. FOR mín.: 4."
+  },
+  {
+   "i": 54,
+   "n": 2800,
+   "som": "",
+   "en": "Gatling Laser",
+   "pt": "Laser Gatling"
+  },
+  {
+   "i": 55,
+   "n": 2801,
+   "som": "",
+   "en": "An H&K L30 Gatling Laser.  Designed specifically for military use, these were in the prototype stage at the beginning of the War.  Multiple barrels allow longer firing before overheating.  Powered by Micro Fusion Cells.  Min ST: 6.",
+   "pt": "Um Laser Gatling H&K L30. Projetado especificamente para uso militar, estava em fase de protótipo no início da Guerra. Os vários canos permitem disparar por mais tempo antes de superaquecer. Alimentado por Células de Microfusão. FOR mín.: 6."
+  },
+  {
+   "i": 56,
+   "n": 2900,
+   "som": "",
+   "en": "10mm JHP",
+   "pt": "10mm JHP"
+  },
+  {
+   "i": 57,
+   "n": 2901,
+   "som": "",
+   "en": "Ammunition. Caliber: 10mm, jacketed hollow-points",
+   "pt": "Munição. Calibre: 10mm, ponta oca encamisada."
+  },
+  {
+   "i": 58,
+   "n": 3000,
+   "som": "",
+   "en": "10mm AP",
+   "pt": "10mm AP"
+  },
+  {
+   "i": 59,
+   "n": 3001,
+   "som": "",
+   "en": "Ammunition.  Caliber: 10mm, armor piercing.",
+   "pt": "Munição. Calibre: 10mm, perfurante."
+  },
+  {
+   "i": 60,
+   "n": 3100,
+   "som": "",
+   "en": ".44 Magnum JHP",
+   "pt": "Magnum .44 JHP"
+  },
+  {
+   "i": 61,
+   "n": 3101,
+   "som": "",
+   "en": "A brick of ammunition, .44 magnum caliber, hollow-points.",
+   "pt": "Um bloco de munição, calibre .44 Magnum, ponta oca."
+  },
+  {
+   "i": 62,
+   "n": 3200,
+   "som": "",
+   "en": "Flamethrower Fuel",
+   "pt": "Combustível de Lança-Chamas"
+  },
+  {
+   "i": 63,
+   "n": 3201,
+   "som": "",
+   "en": "A cylinder containing an extremely flammable liquid fuel for flamethrowers.",
+   "pt": "Um cilindro com um combustível líquido extremamente inflamável para lança-chamas."
+  },
+  {
+   "i": 64,
+   "n": 3300,
+   "som": "",
+   "en": "14mm AP",
+   "pt": "14mm AP"
+  },
+  {
+   "i": 65,
+   "n": 3301,
+   "som": "",
+   "en": "Large caliber ammunition.  14mm armor piercing.",
+   "pt": "Munição de grosso calibre. 14mm perfurante."
+  },
+  {
+   "i": 66,
+   "n": 3400,
+   "som": "",
+   "en": ".223 FMJ",
+   "pt": ".223 FMJ"
+  },
+  {
+   "i": 67,
+   "n": 3401,
+   "som": "",
+   "en": "A case of ammunition, .223 caliber, Full Metal Jacket.",
+   "pt": "Uma caixa de munição, calibre .223, totalmente encamisada."
+  },
+  {
+   "i": 68,
+   "n": 3500,
+   "som": "",
+   "en": "5mm JHP",
+   "pt": "5mm JHP"
+  },
+  {
+   "i": 69,
+   "n": 3501,
+   "som": "",
+   "en": "A brick of small, lightweight ammunition.  Caliber: 5mm, jacketed hollow-point.",
+   "pt": "Um bloco de munição pequena e leve. Calibre: 5mm, ponta oca encamisada."
+  },
+  {
+   "i": 70,
+   "n": 3600,
+   "som": "",
+   "en": "5mm AP",
+   "pt": "5mm AP"
+  },
+  {
+   "i": 71,
+   "n": 3601,
+   "som": "",
+   "en": "A brick of small caliber ammunition.  5mm armor piercing.",
+   "pt": "Um bloco de munição de calibre pequeno. 5mm perfurante."
+  },
+  {
+   "i": 72,
+   "n": 3700,
+   "som": "",
+   "en": "Rocket AP",
+   "pt": "Foguete AP"
+  },
+  {
+   "i": 73,
+   "n": 3701,
+   "som": "",
+   "en": "A rocket shell, with a smaller explosive, but designed to pierce armor plating.",
+   "pt": "Uma ogiva de foguete com um explosivo menor, mas feita para perfurar blindagem."
+  },
+  {
+   "i": 74,
+   "n": 3800,
+   "som": "",
+   "en": "Small Energy Cell",
+   "pt": "Célula de Energia Pequena"
+  },
+  {
+   "i": 75,
+   "n": 3801,
+   "som": "",
+   "en": "A small, self-contained energy storage unit.",
+   "pt": "Uma pequena unidade autônoma de armazenamento de energia."
+  },
+  {
+   "i": 76,
+   "n": 3900,
+   "som": "",
+   "en": "Micro Fusion Cell",
+   "pt": "Célula de Microfusão"
+  },
+  {
+   "i": 77,
+   "n": 3901,
+   "som": "",
+   "en": "A medium sized energy production unit.  Self-contained fusion plant.",
+   "pt": "Uma unidade de produção de energia de tamanho médio. Uma usina de fusão autônoma."
+  },
+  {
+   "i": 78,
+   "n": 4000,
+   "som": "",
+   "en": "Stimpak",
+   "pt": "Stimpak"
+  },
+  {
+   "i": 79,
+   "n": 4001,
+   "som": "",
+   "en": "A healing chem.  When injected, the chem provides immediate healing of minor wounds.",
+   "pt": "Um narco de cura. Quando injetado, cura na hora ferimentos leves."
+  },
+  {
+   "i": 80,
+   "n": 4100,
+   "som": "",
+   "en": "Bottle Caps",
+   "pt": "Tampas de Garrafa"
+  },
+  {
+   "i": 81,
+   "n": 4101,
+   "som": "",
+   "en": "This bag holds your bottle-caps.",
+   "pt": "Este saco guarda as suas tampas de garrafa."
+  },
+  {
+   "i": 82,
+   "n": 4200,
+   "som": "",
+   "en": "Fridge",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 83,
+   "n": 4201,
+   "som": "",
+   "en": "A refrigerator.  Out of coolant.",
+   "pt": "Um refrigerador. Sem líquido refrigerante."
+  },
+  {
+   "i": 84,
+   "n": 4300,
+   "som": "",
+   "en": "Ice Chest",
+   "pt": "Caixa de Gelo"
+  },
+  {
+   "i": 85,
+   "n": 4301,
+   "som": "",
+   "en": "On old-style ice chest.  The hinges are in good working condition.",
+   "pt": "Uma caixa de gelo antiga. As dobradiças estão em bom estado."
+  },
+  {
+   "i": 86,
+   "n": 4400,
+   "som": "",
+   "en": "Ice Chest",
+   "pt": "Caixa de Gelo"
+  },
+  {
+   "i": 87,
+   "n": 4401,
+   "som": "",
+   "en": "On old-style ice chest.  The hinges are in good working condition.",
+   "pt": "Uma caixa de gelo antiga. As dobradiças estão em bom estado."
+  },
+  {
+   "i": 88,
+   "n": 4500,
+   "som": "",
+   "en": "Throwing Knife",
+   "pt": "Faca de Arremesso"
+  },
+  {
+   "i": 89,
+   "n": 4501,
+   "som": "",
+   "en": "A knife, balanced specifically for throwing.  Made of titanium, and laser sharpened.  Min ST: 3.",
+   "pt": "Uma faca balanceada especificamente para arremesso. Feita de titânio e afiada a laser. FOR mín.: 3."
+  },
+  {
+   "i": 90,
+   "n": 4600,
+   "som": "",
+   "en": "Bag",
+   "pt": "Saco"
+  },
+  {
+   "i": 91,
+   "n": 4601,
+   "som": "",
+   "en": "An average sized bag.  Made from weaved brahmin hairs.",
+   "pt": "Um saco de tamanho médio. Feito de pelos de Brahmin trançados."
+  },
+  {
+   "i": 92,
+   "n": 4700,
+   "som": "",
+   "en": "First Aid Kit",
+   "pt": "Kit de Primeiros Socorros"
+  },
+  {
+   "i": 93,
+   "n": 4701,
+   "som": "",
+   "en": "A small kit container basic medical equipment.  Bandages, wraps, antiseptic spray, and more.",
+   "pt": "Um pequeno kit com equipamento médico básico. Bandagens, ataduras, spray antisséptico e mais."
+  },
+  {
+   "i": 94,
+   "n": 4800,
+   "som": "",
+   "en": "RadAway",
+   "pt": "RadAway"
+  },
+  {
+   "i": 95,
+   "n": 4801,
+   "som": "",
+   "en": "A chemical solution that bonds with radiation particles and passes them through your system.  Takes time to work.",
+   "pt": "Uma solução química que se liga às partículas de radiação e as elimina do seu organismo. Leva tempo para fazer efeito."
+  },
+  {
+   "i": 96,
+   "n": 4900,
+   "som": "",
+   "en": "Antidote",
+   "pt": "Antídoto"
+  },
+  {
+   "i": 97,
+   "n": 4901,
+   "som": "",
+   "en": "A bottle containing a home-brewed antidote for poison.  A milky liquid with floating pieces of radscorpion flesh.",
+   "pt": "Um frasco com um antídoto caseiro contra veneno. Um líquido leitoso com pedaços de carne de Escorpião Radioativo boiando."
+  },
+  {
+   "i": 98,
+   "n": 5000,
+   "som": "",
+   "en": "Reserved Item",
+   "pt": "Item Reservado"
+  },
+  {
+   "i": 99,
+   "n": 5001,
+   "som": "",
+   "en": "This is a reserved item.  DO NOT USE.",
+   "pt": "Este é um item reservado. NÃO USE."
+  },
+  {
+   "i": 100,
+   "n": 5100,
+   "som": "",
+   "en": "Dynamite",
+   "pt": "Dinamite"
+  },
+  {
+   "i": 101,
+   "n": 5101,
+   "som": "",
+   "en": "A high explosive, consisting of nitroglycerin mixed with the absorbent substance kiselguhr.  Includes a timer.",
+   "pt": "Um alto explosivo, feito de nitroglicerina misturada com uma substância absorvente, o kieselguhr. Inclui um timer."
+  },
+  {
+   "i": 102,
+   "n": 5200,
+   "som": "",
+   "en": "Geiger Counter",
+   "pt": "Contador Geiger"
+  },
+  {
+   "i": 103,
+   "n": 5201,
+   "som": "",
+   "en": "A Wattz Electronics C-Radz model Geiger Counter.  Detects the presence and strength of radiation fields.",
+   "pt": "Um Contador Geiger Wattz Electronics modelo C-Radz. Detecta a presença e a intensidade de campos de radiação."
+  },
+  {
+   "i": 104,
+   "n": 5300,
+   "som": "",
+   "en": "Mentats",
+   "pt": "Mentats"
+  },
+  {
+   "i": 105,
+   "n": 5301,
+   "som": "",
+   "en": "A pillbox of mind-altering chems.  Increases memory related functions, and speeds other mental processes.  Causes cravings.",
+   "pt": "Uma caixinha de narcos que alteram a mente. Aumentam as funções ligadas à memória e aceleram outros processos mentais. Causam dependência."
+  },
+  {
+   "i": 106,
+   "n": 5400,
+   "som": "",
+   "en": "Stealth Boy",
+   "pt": "Stealth Boy"
+  },
+  {
+   "i": 107,
+   "n": 5401,
+   "som": "",
+   "en": "A RobCo Stealth Boy 3001 personal stealth device.  Generates a modulating field that transmits the reflected light from one side of an object to the other.",
+   "pt": "Um dispositivo pessoal de furtividade RobCo Stealth Boy 3001. Gera um campo modulado que transmite a luz refletida de um lado de um objeto para o outro."
+  },
+  {
+   "i": 108,
+   "n": 5500,
+   "som": "",
+   "en": "Water Chip",
+   "pt": "Chip de Água"
+  },
+  {
+   "i": 109,
+   "n": 5501,
+   "som": "",
+   "en": "A water purification control computer system chip.  Looks suprisingly like the chip that your Vault needs.",
+   "pt": "Um chip de computador de controle de purificação de água. Lembra muito o chip de que o seu Refúgio precisa."
+  },
+  {
+   "i": 110,
+   "n": 5600,
+   "som": "",
+   "en": "Dog Tags",
+   "pt": "Plaquetas"
+  },
+  {
+   "i": 111,
+   "n": 5601,
+   "som": "",
+   "en": "A set of military dog tags.  The name Darkwater is readable, but not much else is.",
+   "pt": "Um conjunto de plaquetas de identificação militar. O nome Darkwater dá para ler, mas pouca coisa além disso."
+  },
+  {
+   "i": 112,
+   "n": 5700,
+   "som": "",
+   "en": "Bug",
+   "pt": "Escuta"
+  },
+  {
+   "i": 113,
+   "n": 5701,
+   "som": "",
+   "en": "A miniature microphone and transmitting device.",
+   "pt": "Um microfone em miniatura com um dispositivo transmissor."
+  },
+  {
+   "i": 114,
+   "n": 5800,
+   "som": "",
+   "en": "Tape",
+   "pt": "Fita"
+  },
+  {
+   "i": 115,
+   "n": 5801,
+   "som": "",
+   "en": "A Wattz Electronics Holodisc tape.  This particular tape looks to be into very poor condition.",
+   "pt": "Um holodisco da Wattz Electronics. Este em particular parece estar em péssimo estado."
+  },
+  {
+   "i": 116,
+   "n": 5900,
+   "som": "",
+   "en": "Motion Sensor",
+   "pt": "Sensor de Movimento"
+  },
+  {
+   "i": 117,
+   "n": 5901,
+   "som": "",
+   "en": "A Wattz Electronics C-U model motion sensor.  Detects the movement of biological material over a distance of meters using a tuned radar device.",
+   "pt": "Um sensor de movimento Wattz Electronics modelo C-U. Detecta o movimento de matéria biológica a alguns metros de distância, usando um radar sintonizado."
+  },
+  {
+   "i": 118,
+   "n": 6000,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 119,
+   "n": 6001,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 120,
+   "n": 6100,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 121,
+   "n": 6101,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 122,
+   "n": 6200,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 123,
+   "n": 6201,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 124,
+   "n": 6300,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 125,
+   "n": 6301,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 126,
+   "n": 6400,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 127,
+   "n": 6401,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 128,
+   "n": 6500,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 129,
+   "n": 6501,
+   "som": "",
+   "en": "A wooden bookcase.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 130,
+   "n": 6600,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 131,
+   "n": 6601,
+   "som": "",
+   "en": "A wooden desk.",
+   "pt": "Uma mesa de madeira."
+  },
+  {
+   "i": 132,
+   "n": 6700,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 133,
+   "n": 6701,
+   "som": "",
+   "en": "A wooden desk.",
+   "pt": "Uma mesa de madeira."
+  },
+  {
+   "i": 134,
+   "n": 6800,
+   "som": "",
+   "en": "Dresser",
+   "pt": "Cômoda"
+  },
+  {
+   "i": 135,
+   "n": 6801,
+   "som": "",
+   "en": "A wooden dresser.",
+   "pt": "Uma cômoda de madeira."
+  },
+  {
+   "i": 136,
+   "n": 6900,
+   "som": "",
+   "en": "Dresser",
+   "pt": "Cômoda"
+  },
+  {
+   "i": 137,
+   "n": 6901,
+   "som": "",
+   "en": "A wooden dresser.",
+   "pt": "Uma cômoda de madeira."
+  },
+  {
+   "i": 138,
+   "n": 7000,
+   "som": "",
+   "en": "Dresser",
+   "pt": "Cômoda"
+  },
+  {
+   "i": 139,
+   "n": 7001,
+   "som": "",
+   "en": "A wooden dresser.",
+   "pt": "Uma cômoda de madeira."
+  },
+  {
+   "i": 140,
+   "n": 7100,
+   "som": "",
+   "en": "Fruit",
+   "pt": "Fruta"
+  },
+  {
+   "i": 141,
+   "n": 7101,
+   "som": "",
+   "en": "A strange piece of fruit.  No preservatives and no additional food coloring added.",
+   "pt": "Uma fruta estranha. Sem conservantes e sem corante artificial."
+  },
+  {
+   "i": 142,
+   "n": 7200,
+   "som": "",
+   "en": "Briefcase",
+   "pt": "Maleta"
+  },
+  {
+   "i": 143,
+   "n": 7201,
+   "som": "",
+   "en": "A briefcase, with a Made-in-the-USA label.  Leather.  Good condition, but the combination lock is broken.",
+   "pt": "Uma maleta com etiqueta de Fabricado nos EUA. De couro. Em bom estado, mas o segredo da fechadura está quebrado."
+  },
+  {
+   "i": 144,
+   "n": 7300,
+   "som": "",
+   "en": "Big Book of Science",
+   "pt": "Grande Livro da Ciência"
+  },
+  {
+   "i": 145,
+   "n": 7301,
+   "som": "",
+   "en": "A set of books, containing information about different scientific fields.",
+   "pt": "Um conjunto de livros com informações sobre diferentes áreas científicas."
+  },
+  {
+   "i": 146,
+   "n": 7400,
+   "som": "",
+   "en": "Leather Jacket",
+   "pt": "Jaqueta de Couro"
+  },
+  {
+   "i": 147,
+   "n": 7401,
+   "som": "",
+   "en": "A black, heavy leather jacket.",
+   "pt": "Uma jaqueta de couro preta e pesada."
+  },
+  {
+   "i": 148,
+   "n": 7500,
+   "som": "",
+   "en": "Tool",
+   "pt": "Ferramenta"
+  },
+  {
+   "i": 149,
+   "n": 7501,
+   "som": "",
+   "en": "A super tool set, containing various useful tools.",
+   "pt": "Um conjunto de ferramentas completo, com várias ferramentas úteis."
+  },
+  {
+   "i": 150,
+   "n": 7600,
+   "som": "",
+   "en": "Deans Electronics",
+   "pt": "Deans Electronics"
+  },
+  {
+   "i": 151,
+   "n": 7601,
+   "som": "",
+   "en": "A study book on the field of electronics.  A note on the cover says that it is for the \"budding young electrician in everyone!\"",
+   "pt": "Um livro de estudo sobre eletrônica. Um bilhete na capa diz que é para o \"jovem eletricista que há em todo mundo!\""
+  },
+  {
+   "i": 152,
+   "n": 7700,
+   "som": "",
+   "en": "Electronic Lock Pick",
+   "pt": "Gazua Eletrônica"
+  },
+  {
+   "i": 153,
+   "n": 7701,
+   "som": "",
+   "en": "A Wattz Electronics Micromanipulator FingerStuff electronic lockpick.  For defeating electronic locks and security devices.",
+   "pt": "Uma gazua eletrônica Wattz Electronics Micromanipulator FingerStuff. Serve para vencer fechaduras eletrônicas e dispositivos de segurança."
+  },
+  {
+   "i": 154,
+   "n": 7800,
+   "som": "",
+   "en": "Fuzzy Painting",
+   "pt": "Pintura Felpuda"
+  },
+  {
+   "i": 155,
+   "n": 7801,
+   "som": "",
+   "en": "An image of a singer.  Obviously, very old. The image has a felt coating that is still in good condition.",
+   "pt": "A imagem de uma cantora. Obviamente muito antiga. A imagem tem um revestimento de feltro que ainda está em bom estado."
+  },
+  {
+   "i": 156,
+   "n": 7900,
+   "som": "",
+   "en": "Flare",
+   "pt": "Cápsula Sinalizadora"
+  },
+  {
+   "i": 157,
+   "n": 7901,
+   "som": "",
+   "en": "A flare.  Creates light for a short period of time.  The paper is a little worn, but otherwise it is in good condition.  Twist the top to activate it.",
+   "pt": "Uma cápsula sinalizadora. Produz luz por um curto período. O papel está um pouco gasto, mas fora isso está em bom estado. Gire a tampa para ativar."
+  },
+  {
+   "i": 158,
+   "n": 8000,
+   "som": "",
+   "en": "First Aid Book",
+   "pt": "Livro de Primeiros Socorros"
+  },
+  {
+   "i": 159,
+   "n": 8001,
+   "som": "",
+   "en": "A study book on the concepts and practical use of first aid skills.",
+   "pt": "Um livro de estudo sobre os conceitos e o uso prático das técnicas de primeiros socorros."
+  },
+  {
+   "i": 160,
+   "n": 8100,
+   "som": "",
+   "en": "Iguana-on-a-stick",
+   "pt": "Iguana no Espeto"
+  },
+  {
+   "i": 161,
+   "n": 8101,
+   "som": "",
+   "en": "A cooked iguana, roasted in it's own skin.",
+   "pt": "Uma iguana cozida, assada na própria pele."
+  },
+  {
+   "i": 162,
+   "n": 8200,
+   "som": "",
+   "en": "Key",
+   "pt": "Chave"
+  },
+  {
+   "i": 163,
+   "n": 8201,
+   "som": "",
+   "en": "A key.  A key will open a particular lock.",
+   "pt": "Uma chave. Uma chave abre uma fechadura específica."
+  },
+  {
+   "i": 164,
+   "n": 8300,
+   "som": "",
+   "en": "Key Ring",
+   "pt": "Chaveiro"
+  },
+  {
+   "i": 165,
+   "n": 8301,
+   "som": "",
+   "en": "Multiple keys.",
+   "pt": "Várias chaves."
+  },
+  {
+   "i": 166,
+   "n": 8400,
+   "som": "",
+   "en": "Lock Picks",
+   "pt": "Gazuas"
+  },
+  {
+   "i": 167,
+   "n": 8401,
+   "som": "",
+   "en": "A set of locksmith tools.  Includes all the necessary picks and tension wrenches to open conventional pin and tumbler locks.",
+   "pt": "Um conjunto de ferramentas de chaveiro. Inclui todas as gazuas e chaves de tensão necessárias para abrir fechaduras convencionais de pinos."
+  },
+  {
+   "i": 168,
+   "n": 8500,
+   "som": "",
+   "en": "Plastic Explosives",
+   "pt": "Explosivo Plástico"
+  },
+  {
+   "i": 169,
+   "n": 8501,
+   "som": "",
+   "en": "A chunk of Cordex, a military brand of plastic explosives.  Highly stable, very destructive.  Includes a timer.",
+   "pt": "Um bloco de Cordex, uma marca militar de explosivo plástico. Muito estável e muito destrutivo. Inclui um timer."
+  },
+  {
+   "i": 170,
+   "n": 8600,
+   "som": "",
+   "en": "Scout Handbook",
+   "pt": "Manual do Escoteiro"
+  },
+  {
+   "i": 171,
+   "n": 8601,
+   "som": "",
+   "en": "A book on the methods and ideals of Scouting.  Very practical information regarding outdoor life.",
+   "pt": "Um livro sobre os métodos e ideais do escotismo. Informações bem práticas sobre a vida ao ar livre."
+  },
+  {
+   "i": 172,
+   "n": 8700,
+   "som": "",
+   "en": "Buffout",
+   "pt": "Anabol"
+  },
+  {
+   "i": 173,
+   "n": 8701,
+   "som": "",
+   "en": "Highly advanced steroids.  While in effect, they increase strength and reflexes.  Causes intense cravings.",
+   "pt": "Esteroides altamente avançados. Enquanto fazem efeito, aumentam a força e os reflexos. Causam dependência intensa."
+  },
+  {
+   "i": 174,
+   "n": 8800,
+   "som": "",
+   "en": "Watch",
+   "pt": "Relógio"
+  },
+  {
+   "i": 175,
+   "n": 8801,
+   "som": "",
+   "en": "An expensive watch.  Not really working, but it still looks nice.",
+   "pt": "Um relógio caro. Não funciona de verdade, mas ainda é bonito."
+  },
+  {
+   "i": 176,
+   "n": 8900,
+   "som": "",
+   "en": "Motor",
+   "pt": "Motor"
+  },
+  {
+   "i": 177,
+   "n": 8901,
+   "som": "",
+   "en": "A 40-hp electric motor.",
+   "pt": "Um motor elétrico de 40 hp."
+  },
+  {
+   "i": 178,
+   "n": 9000,
+   "som": "",
+   "en": "Back Pack",
+   "pt": "Mochila"
+  },
+  {
+   "i": 179,
+   "n": 9001,
+   "som": "",
+   "en": "A basic backpack, with optional carrying straps.",
+   "pt": "Uma mochila básica, com alças opcionais de transporte."
+  },
+  {
+   "i": 180,
+   "n": 9100,
+   "som": "",
+   "en": "Doctor's Bag",
+   "pt": "Bolsa de Médico"
+  },
+  {
+   "i": 181,
+   "n": 9101,
+   "som": "",
+   "en": "This black bag contains instruments and chems used by doctors in the application of their trade.",
+   "pt": "Esta bolsa preta contém instrumentos e narcos usados pelos médicos no exercício da profissão."
+  },
+  {
+   "i": 182,
+   "n": 9200,
+   "som": "",
+   "en": "Scorpion Tail",
+   "pt": "Cauda de Escorpião"
+  },
+  {
+   "i": 183,
+   "n": 9201,
+   "som": "",
+   "en": "The severed tail of a radscorpion.",
+   "pt": "A cauda decepada de um Escorpião Radioativo."
+  },
+  {
+   "i": 184,
+   "n": 9300,
+   "som": "",
+   "en": "Bag",
+   "pt": "Saco"
+  },
+  {
+   "i": 185,
+   "n": 9301,
+   "som": "",
+   "en": "An average sized bag.  Made from weaved Brahmin hairs.",
+   "pt": "Um saco de tamanho médio. Feito de pelos de Brahmin trançados."
+  },
+  {
+   "i": 186,
+   "n": 9400,
+   "som": "",
+   "en": "Shotgun",
+   "pt": "Escopeta"
+  },
+  {
+   "i": 187,
+   "n": 9401,
+   "som": "",
+   "en": "A Winchester Widowmaker double-barreled 12-gauge shotgun.  Short barrel, with mahogany grip.  Min ST: 4.",
+   "pt": "Uma escopeta de dois canos Winchester Widowmaker, calibre 12. Cano curto, com empunhadura de mogno. FOR mín.: 4."
+  },
+  {
+   "i": 188,
+   "n": 9500,
+   "som": "",
+   "en": "12 ga. Shotgun Shells",
+   "pt": "Cartuchos de Escopeta 12 ga."
+  },
+  {
+   "i": 189,
+   "n": 9501,
+   "som": "",
+   "en": "Shotgun ammunition.  This particular ammo is marked: \"12-gauge shells, not for use by children under the age of 3.\"",
+   "pt": "Munição de escopeta. Esta munição traz a marca: \"Cartuchos calibre 12, não use com crianças menores de 3 anos.\""
+  },
+  {
+   "i": 190,
+   "n": 9600,
+   "som": "",
+   "en": "Red Pass Key",
+   "pt": "Chave de Acesso Vermelha"
+  },
+  {
+   "i": 191,
+   "n": 9601,
+   "som": "",
+   "en": "A electronic security key, color coded red.",
+   "pt": "Uma chave de segurança eletrônica, codificada na cor vermelha."
+  },
+  {
+   "i": 192,
+   "n": 9700,
+   "som": "",
+   "en": "Blue Pass Key",
+   "pt": "Chave de Acesso Azul"
+  },
+  {
+   "i": 193,
+   "n": 9701,
+   "som": "",
+   "en": "A electronic security key, color coded blue.",
+   "pt": "Uma chave de segurança eletrônica, codificada na cor azul."
+  },
+  {
+   "i": 194,
+   "n": 9800,
+   "som": "",
+   "en": "Junk",
+   "pt": "Sucata"
+  },
+  {
+   "i": 195,
+   "n": 9801,
+   "som": "",
+   "en": "A pile of junk parts.  A little bit of everything.",
+   "pt": "Um monte de peças de sucata. Um pouco de tudo."
+  },
+  {
+   "i": 196,
+   "n": 9900,
+   "som": "",
+   "en": "Gold Locket",
+   "pt": "Medalhão de Ouro"
+  },
+  {
+   "i": 197,
+   "n": 9901,
+   "som": "",
+   "en": "A valuable gold locket.",
+   "pt": "Um medalhão de ouro valioso."
+  },
+  {
+   "i": 198,
+   "n": 10000,
+   "som": "",
+   "en": "Radio",
+   "pt": "Rádio"
+  },
+  {
+   "i": 199,
+   "n": 10001,
+   "som": "",
+   "en": "A model 2043B Radio Communicator, from the fine people at Wattz Electronics.  Dependable, rugged, and camouflaged.  With the optional RS-121 interface.",
+   "pt": "Um Comunicador de Rádio modelo 2043B, das boas pessoas da Wattz Electronics. Confiável, resistente e camuflado. Com a interface opcional RS-121."
+  },
+  {
+   "i": 200,
+   "n": 10100,
+   "som": "",
+   "en": "Lighter",
+   "pt": "Isqueiro"
+  },
+  {
+   "i": 201,
+   "n": 10101,
+   "som": "",
+   "en": "A silver butane lighter, in good condition.",
+   "pt": "Um isqueiro de butano prateado, em bom estado."
+  },
+  {
+   "i": 202,
+   "n": 10200,
+   "som": "",
+   "en": "Guns and Bullets",
+   "pt": "Armas e Balas"
+  },
+  {
+   "i": 203,
+   "n": 10201,
+   "som": "",
+   "en": "A gun rag.  A magazine devoted to the practical use of firearms, and the occasional biased review.",
+   "pt": "Uma revista de armas. Uma revista dedicada ao uso prático de armas de fogo e a uma ou outra resenha tendenciosa."
+  },
+  {
+   "i": 204,
+   "n": 10300,
+   "som": "",
+   "en": "Iguana-on-a-stick",
+   "pt": "Iguana no Espeto"
+  },
+  {
+   "i": 205,
+   "n": 10301,
+   "som": "",
+   "en": "Some charred meat and vegetables on a cooking stick.",
+   "pt": "Um pouco de carne e legumes carbonizados num espeto de cozinha."
+  },
+  {
+   "i": 206,
+   "n": 10400,
+   "som": "",
+   "en": "Tape Recorder",
+   "pt": "Gravador de Fita"
+  },
+  {
+   "i": 207,
+   "n": 10401,
+   "som": "",
+   "en": "A Wattz Electronics Play-It-For-Me tape recorder.  Plays and records the standard 30 minute high density Record-It-Once tapes.",
+   "pt": "Um gravador de fita Wattz Electronics Play-It-For-Me. Toca e grava as fitas Record-It-Once padrão de alta densidade de 30 minutos."
+  },
+  {
+   "i": 208,
+   "n": 10500,
+   "som": "",
+   "en": "Key",
+   "pt": "Chave"
+  },
+  {
+   "i": 209,
+   "n": 10501,
+   "som": "",
+   "en": "A special key of some sort.",
+   "pt": "Uma chave especial de algum tipo."
+  },
+  {
+   "i": 210,
+   "n": 10600,
+   "som": "",
+   "en": "Nuka-Cola",
+   "pt": "Nuka-Cola"
+  },
+  {
+   "i": 211,
+   "n": 10601,
+   "som": "",
+   "en": "A bottle of Nuka-Cola, the flavored softdrink of the post-nuclear world.  Warm and flat.",
+   "pt": "Uma garrafa de Nuka-Cola, o refrigerante saborizado do mundo pós-nuclear. Quente e sem gás."
+  },
+  {
+   "i": 212,
+   "n": 10700,
+   "som": "",
+   "en": "Bones",
+   "pt": "Ossos"
+  },
+  {
+   "i": 213,
+   "n": 10701,
+   "som": "",
+   "en": "A collection of strange bones.",
+   "pt": "Uma coleção de ossos estranhos."
+  },
+  {
+   "i": 214,
+   "n": 10800,
+   "som": "",
+   "en": "Bones",
+   "pt": "Ossos"
+  },
+  {
+   "i": 215,
+   "n": 10801,
+   "som": "",
+   "en": "A collection of strange bones.",
+   "pt": "Uma coleção de ossos estranhos."
+  },
+  {
+   "i": 216,
+   "n": 10900,
+   "som": "",
+   "en": "Rad-X",
+   "pt": "Rad-X"
+  },
+  {
+   "i": 217,
+   "n": 10901,
+   "som": "",
+   "en": "Anti-radiation chems to be taken before exposure.  No known side effects.",
+   "pt": "Narcos antirradiação, para tomar antes da exposição. Sem efeitos colaterais conhecidos."
+  },
+  {
+   "i": 218,
+   "n": 11000,
+   "som": "",
+   "en": "Psycho",
+   "pt": "Psycho"
+  },
+  {
+   "i": 219,
+   "n": 11001,
+   "som": "",
+   "en": "An unique delivery system filled with strange and unknown chemicals of probably military origin.  It is supposed to increase the combat potential of a soldier.",
+   "pt": "Um sistema de aplicação único, cheio de substâncias estranhas e desconhecidas, provavelmente de origem militar. Deve aumentar o potencial de combate de um soldado."
+  },
+  {
+   "i": 220,
+   "n": 11100,
+   "som": "",
+   "en": ".44 magnum FMJ",
+   "pt": "Magnum .44 FMJ"
+  },
+  {
+   "i": 221,
+   "n": 11101,
+   "som": "",
+   "en": "A brick of ammunition, .44 magnum caliber, full metal jacket.",
+   "pt": "Um bloco de munição, calibre .44 Magnum, totalmente encamisada."
+  },
+  {
+   "i": 222,
+   "n": 11200,
+   "som": "",
+   "en": "Urn",
+   "pt": "Urna"
+  },
+  {
+   "i": 223,
+   "n": 11201,
+   "som": "",
+   "en": "A beautiful golden urn, with the name \"Harriet\" inscribed on the front and ashes inside.",
+   "pt": "Uma bela urna dourada, com o nome \"Harriet\" gravado na frente e cinzas dentro."
+  },
+  {
+   "i": 224,
+   "n": 11300,
+   "som": "",
+   "en": "Robes",
+   "pt": "Túnica"
+  },
+  {
+   "i": 225,
+   "n": 11301,
+   "som": "",
+   "en": "Robes from the Children of the Cathedral.",
+   "pt": "Túnica da Prole da Catedral."
+  },
+  {
+   "i": 226,
+   "n": 11400,
+   "som": "",
+   "en": "Tangler's Hand",
+   "pt": "Mão de Tangler"
+  },
+  {
+   "i": 227,
+   "n": 11401,
+   "som": "",
+   "en": "A cybernetic manipulator, in the shape and form of a hand.  Damaged due to the sloppy nature of the removal process.",
+   "pt": "Um manipulador cibernético, com a forma de uma mão. Danificado pela maneira desleixada como foi removido."
+  },
+  {
+   "i": 228,
+   "n": 11500,
+   "som": "",
+   "en": "Super Sledge",
+   "pt": "Super Marreta"
+  },
+  {
+   "i": 229,
+   "n": 11501,
+   "som": "",
+   "en": "A Super Sledgehammer, manufactured by the Brotherhood of Steel, using the finest weapons technology available.  Includes a kinetic energy storage device, to increase knockback.  Min ST: 5.",
+   "pt": "Uma Super Marreta fabricada pela Irmandade do Aço, com a melhor tecnologia de armas disponível. Inclui um dispositivo de armazenamento de energia cinética, para empurrar o alvo com mais força. FOR mín.: 5."
+  },
+  {
+   "i": 230,
+   "n": 11600,
+   "som": "",
+   "en": "Ripper",
+   "pt": "Estripador"
+  },
+  {
+   "i": 231,
+   "n": 11601,
+   "som": "",
+   "en": "A Ripper(tm) vibroblade.  Powered by a small energy cell, the chainblade rips and tears into it's target.  Min ST: 4.",
+   "pt": "Uma lâmina vibratória Estripador(tm). Alimentada por uma célula de energia pequena, a lâmina de corrente rasga e despedaça o alvo. FOR mín.: 4."
+  },
+  {
+   "i": 232,
+   "n": 11700,
+   "som": "",
+   "en": "Flower",
+   "pt": "Flor"
+  },
+  {
+   "i": 233,
+   "n": 11701,
+   "som": "",
+   "en": "A beautiful flower.",
+   "pt": "Uma linda flor."
+  },
+  {
+   "i": 234,
+   "n": 11800,
+   "som": "",
+   "en": "Laser Rifle",
+   "pt": "Fuzil Laser"
+  },
+  {
+   "i": 235,
+   "n": 11801,
+   "som": "",
+   "en": "A Wattz 2000 Laser Rifle.  Uses micro fusion cells for more powerful lasers, and an extended barrel for additional range.  Min ST: 6.",
+   "pt": "Um Fuzil Laser Wattz 2000. Usa Células de Microfusão para lasers mais potentes, e um cano estendido para mais alcance. FOR mín.: 6."
+  },
+  {
+   "i": 236,
+   "n": 11900,
+   "som": "",
+   "en": "Necklace",
+   "pt": "Colar"
+  },
+  {
+   "i": 237,
+   "n": 11901,
+   "som": "",
+   "en": "An expensive looking necklace, made from silver, gold and pressed diamonds.",
+   "pt": "Um colar de aparência cara, feito de prata, ouro e diamantes prensados."
+  },
+  {
+   "i": 238,
+   "n": 12000,
+   "som": "",
+   "en": "Alien Blaster",
+   "pt": "Disparador Alienígena"
+  },
+  {
+   "i": 239,
+   "n": 12001,
+   "som": "",
+   "en": "A strange gun of obviously alien origin.  Looks like it can support small energy cells, however.  Min ST: 2.",
+   "pt": "Uma arma estranha, claramente de origem alienígena. Parece, porém, aceitar células de energia pequenas. FOR mín.: 2."
+  },
+  {
+   "i": 240,
+   "n": 12100,
+   "som": "",
+   "en": "9mm ball",
+   "pt": "9mm Padrão"
+  },
+  {
+   "i": 241,
+   "n": 12101,
+   "som": "",
+   "en": "A collection of ancient 9x19mm rounds.  Heavy grease to preserve them from the environment.  Standard bullets.",
+   "pt": "Uma coleção de antigos cartuchos 9x19mm. Muita graxa para protegê-los do ambiente. Balas comuns."
+  },
+  {
+   "i": 242,
+   "n": 12200,
+   "som": "",
+   "en": "9mm Mauser",
+   "pt": "9mm Mauser"
+  },
+  {
+   "i": 243,
+   "n": 12201,
+   "som": "",
+   "en": "A Mauser M/96, in 9x19mm Parabellum.  In excellent condition.  Extremely accurate.  Min ST: 3.",
+   "pt": "Uma Mauser M/96, em 9x19mm Parabellum. Em excelente estado. Extremamente precisa. FOR mín.: 3."
+  },
+  {
+   "i": 244,
+   "n": 12300,
+   "som": "",
+   "en": "Psychic Nullifier",
+   "pt": "Anulador Psíquico"
+  },
+  {
+   "i": 245,
+   "n": 12301,
+   "som": "",
+   "en": "A strange device, constructed from an odd technology.",
+   "pt": "Um dispositivo estranho, construído com uma tecnologia peculiar."
+  },
+  {
+   "i": 246,
+   "n": 12400,
+   "som": "",
+   "en": "Beer",
+   "pt": "Cerveja"
+  },
+  {
+   "i": 247,
+   "n": 12401,
+   "som": "",
+   "en": "Some type of home brewed beer.",
+   "pt": "Algum tipo de cerveja caseira."
+  },
+  {
+   "i": 248,
+   "n": 12500,
+   "som": "",
+   "en": "Booze",
+   "pt": "Bebida"
+  },
+  {
+   "i": 249,
+   "n": 12501,
+   "som": "",
+   "en": "An ancient liquor, from the pre-War era.",
+   "pt": "Um licor antigo, da época anterior à Guerra."
+  },
+  {
+   "i": 250,
+   "n": 12600,
+   "som": "",
+   "en": "Water Flask",
+   "pt": "Cantil de Água"
+  },
+  {
+   "i": 251,
+   "n": 12601,
+   "som": "",
+   "en": "A container for the holding and preservation of water or other liquids.",
+   "pt": "Um recipiente para guardar e conservar água ou outros líquidos."
+  },
+  {
+   "i": 252,
+   "n": 12700,
+   "som": "",
+   "en": "Rope",
+   "pt": "Corda"
+  },
+  {
+   "i": 253,
+   "n": 12701,
+   "som": "",
+   "en": "A strong, thick line.  About 45 feet in length.",
+   "pt": "Uma corda grossa e forte. Cerca de 45 pés de comprimento."
+  },
+  {
+   "i": 254,
+   "n": 12800,
+   "som": "",
+   "en": "Footlocker",
+   "pt": "Armário"
+  },
+  {
+   "i": 255,
+   "n": 12801,
+   "som": "",
+   "en": "Your basic footlocker.  Holds stuff, sits at foot of bed, can be locked.",
+   "pt": "Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado."
+  },
+  {
+   "i": 256,
+   "n": 12900,
+   "som": "",
+   "en": "Footlocker",
+   "pt": "Armário"
+  },
+  {
+   "i": 257,
+   "n": 12901,
+   "som": "",
+   "en": "Your basic footlocker.  Holds stuff, sits at foot of bed, can be locked.",
+   "pt": "Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado."
+  },
+  {
+   "i": 258,
+   "n": 13000,
+   "som": "",
+   "en": "Footlocker",
+   "pt": "Armário"
+  },
+  {
+   "i": 259,
+   "n": 13001,
+   "som": "",
+   "en": "Your basic footlocker.  Holds stuff, sits at foot of bed, can be locked.",
+   "pt": "Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado."
+  },
+  {
+   "i": 260,
+   "n": 13100,
+   "som": "",
+   "en": "Footlocker",
+   "pt": "Armário"
+  },
+  {
+   "i": 261,
+   "n": 13101,
+   "som": "",
+   "en": "Your basic footlocker.  Holds stuff, sits at foot of bed, can be locked.",
+   "pt": "Um armário comum. Guarda coisas, fica ao pé da cama e pode ser trancado."
+  },
+  {
+   "i": 262,
+   "n": 13200,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 263,
+   "n": 13201,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 264,
+   "n": 13300,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 265,
+   "n": 13301,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 266,
+   "n": 13400,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 267,
+   "n": 13401,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 268,
+   "n": 13500,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 269,
+   "n": 13501,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 270,
+   "n": 13600,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 271,
+   "n": 13601,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 272,
+   "n": 13700,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 273,
+   "n": 13701,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 274,
+   "n": 13800,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 275,
+   "n": 13801,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 276,
+   "n": 13900,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 277,
+   "n": 13901,
+   "som": "",
+   "en": "A storage container.",
+   "pt": "Um recipiente de armazenamento."
+  },
+  {
+   "i": 278,
+   "n": 14000,
+   "som": "",
+   "en": "Access Card",
+   "pt": "Cartão de Acesso"
+  },
+  {
+   "i": 279,
+   "n": 14001,
+   "som": "",
+   "en": "A security access card.  Still in working condition.",
+   "pt": "Um cartão de acesso de segurança. Ainda funciona."
+  },
+  {
+   "i": 280,
+   "n": 14100,
+   "som": "",
+   "en": "COC Badge",
+   "pt": "Distintivo da Catedral"
+  },
+  {
+   "i": 281,
+   "n": 14101,
+   "som": "",
+   "en": "A badge in the shape of the Children of the Cathedral symbol.  On one side you notice bumps and indentations, almost reminding you of a key.",
+   "pt": "Um distintivo com o símbolo da Prole da Catedral. De um lado, você nota saliências e reentrâncias, que quase lembram uma chave."
+  },
+  {
+   "i": 282,
+   "n": 14200,
+   "som": "",
+   "en": "COC Badge",
+   "pt": "Distintivo da Catedral"
+  },
+  {
+   "i": 283,
+   "n": 14201,
+   "som": "",
+   "en": "A badge in the shape of the Children of the Cathedral symbol.  On one side you notice bumps and indentations, almost reminding you of a key.",
+   "pt": "Um distintivo com o símbolo da Prole da Catedral. De um lado, você nota saliências e reentrâncias, que quase lembram uma chave."
+  },
+  {
+   "i": 284,
+   "n": 14300,
+   "som": "",
+   "en": "Sniper Rifle",
+   "pt": "Fuzil de Precisão"
+  },
+  {
+   "i": 285,
+   "n": 14301,
+   "som": "",
+   "en": "A DKS-501 Sniper Rifle.  Excellent long range projectile weapon.  Originally .308, this one is chambered in the more common .223 caliber.  Min ST: 5.",
+   "pt": "Um Fuzil de Precisão DKS-501. Excelente arma de projétil de longo alcance. Originalmente .308, este foi adaptado para o calibre .223, mais comum. FOR mín.: 5."
+  },
+  {
+   "i": 286,
+   "n": 14400,
+   "som": "",
+   "en": "Super Stimpak",
+   "pt": "Super Stimpak"
+  },
+  {
+   "i": 287,
+   "n": 14401,
+   "som": "",
+   "en": "An advanced healing chem.  Very powerful.  Superstims will cause a small amount of damage after a period of time due to powerful nature of the chemicals used.",
+   "pt": "Um narco de cura avançado. Muito potente. Os Super Stimpaks causam uma pequena quantidade de dano depois de um tempo, por causa da natureza potente das substâncias usadas."
+  },
+  {
+   "i": 288,
+   "n": 14500,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 289,
+   "n": 14501,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 290,
+   "n": 14600,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 291,
+   "n": 14601,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 292,
+   "n": 14700,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 293,
+   "n": 14701,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 294,
+   "n": 14800,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 295,
+   "n": 14801,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 296,
+   "n": 14900,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 297,
+   "n": 14901,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 298,
+   "n": 15000,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 299,
+   "n": 15001,
+   "som": "",
+   "en": "A wooden bookshelf.",
+   "pt": "Uma estante de livros de madeira."
+  },
+  {
+   "i": 300,
+   "n": 15100,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 301,
+   "n": 15101,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 302,
+   "n": 15200,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 303,
+   "n": 15201,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 304,
+   "n": 15300,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 305,
+   "n": 15301,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 306,
+   "n": 15400,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 307,
+   "n": 15401,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 308,
+   "n": 15500,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 309,
+   "n": 15501,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 310,
+   "n": 15600,
+   "som": "",
+   "en": "Shelves",
+   "pt": "Prateleiras"
+  },
+  {
+   "i": 311,
+   "n": 15601,
+   "som": "",
+   "en": "A set of wooden shelves.",
+   "pt": "Um conjunto de prateleiras de madeira."
+  },
+  {
+   "i": 312,
+   "n": 15700,
+   "som": "",
+   "en": "Workbench",
+   "pt": "Bancada"
+  },
+  {
+   "i": 313,
+   "n": 15701,
+   "som": "",
+   "en": "A workbench.  Yep, your standard old, run of the mill, workbench.  Looks nice sitting there, too.",
+   "pt": "Uma bancada. Sim, a velha bancada de sempre, bem comum. Fica bonita ali parada, também."
+  },
+  {
+   "i": 314,
+   "n": 15800,
+   "som": "",
+   "en": "Tool Board",
+   "pt": "Painel de Ferramentas"
+  },
+  {
+   "i": 315,
+   "n": 15801,
+   "som": "",
+   "en": "This board holds a variety of tools above the popular workbench.",
+   "pt": "Este painel guarda uma variedade de ferramentas acima da popular bancada."
+  },
+  {
+   "i": 316,
+   "n": 15900,
+   "som": "",
+   "en": "Molotov Cocktail",
+   "pt": "Coquetel Molotov"
+  },
+  {
+   "i": 317,
+   "n": 15901,
+   "som": "",
+   "en": "A home-made flammable grenade.  Min ST: 3.",
+   "pt": "Uma granada inflamável caseira. FOR mín.: 3."
+  },
+  {
+   "i": 318,
+   "n": 16000,
+   "som": "",
+   "en": "Cattle Prod",
+   "pt": "Bastão Elétrico para Gado"
+  },
+  {
+   "i": 319,
+   "n": 16001,
+   "som": "",
+   "en": "A Farmer's Best Friend model cattle prod from Wattz Electronics.  Uses small energy cells for power.  Min ST: 4.",
+   "pt": "Um bastão elétrico para gado modelo Farmer's Best Friend, da Wattz Electronics. Usa células de energia pequenas. FOR mín.: 4."
+  },
+  {
+   "i": 320,
+   "n": 16100,
+   "som": "",
+   "en": "Red Ryder BB Gun",
+   "pt": "Red Ryder BB Gun"
+  },
+  {
+   "i": 321,
+   "n": 16101,
+   "som": "",
+   "en": "A Red Ryder BB gun.  The classic.  Min ST: 3.",
+   "pt": "Uma arma de pressão Red Ryder. A clássica. FOR mín.: 3."
+  },
+  {
+   "i": 322,
+   "n": 16200,
+   "som": "",
+   "en": "Red Ryder LE BB Gun",
+   "pt": "Red Ryder LE BB Gun"
+  },
+  {
+   "i": 323,
+   "n": 16201,
+   "som": "",
+   "en": "A limited edition version of the Red Ryder BB gun.  A true classic.  Min ST: 3.",
+   "pt": "Uma versão de edição limitada da arma de pressão Red Ryder. Um verdadeiro clássico. FOR mín.: 3."
+  },
+  {
+   "i": 324,
+   "n": 16300,
+   "som": "",
+   "en": "BB's",
+   "pt": "BBs"
+  },
+  {
+   "i": 325,
+   "n": 16301,
+   "som": "",
+   "en": "A package of BB's from before the war.  In excellent condition.  Stainless steel.",
+   "pt": "Um pacote de BBs de antes da guerra. Em excelente estado. Aço inoxidável."
+  },
+  {
+   "i": 326,
+   "n": 16400,
+   "som": "",
+   "en": "Brotherhood Tape",
+   "pt": "Holodisco da Irmandade"
+  },
+  {
+   "i": 327,
+   "n": 16401,
+   "som": "",
+   "en": "A holodisc from regarding the Brotherhood of Steel.",
+   "pt": "Um holodisco sobre a Irmandade do Aço."
+  },
+  {
+   "i": 328,
+   "n": 16500,
+   "som": "",
+   "en": "Iguana Stand",
+   "pt": "Barraca de Iguana"
+  },
+  {
+   "i": 329,
+   "n": 16501,
+   "som": "",
+   "en": "The home of Bob's Iguana Bits.  What's not to love about fresh-roasted iguana?",
+   "pt": "A casa do Bob's Iguana Bits. Como não amar iguana recém-assada?"
+  },
+  {
+   "i": 330,
+   "n": 16600,
+   "som": "",
+   "en": "Table",
+   "pt": "Mesa"
+  },
+  {
+   "i": 331,
+   "n": 16601,
+   "som": "",
+   "en": "A generic table.  Holds stuff off the ground.",
+   "pt": "Uma mesa comum. Mantém as coisas longe do chão."
+  },
+  {
+   "i": 332,
+   "n": 16700,
+   "som": "",
+   "en": "Table",
+   "pt": "Mesa"
+  },
+  {
+   "i": 333,
+   "n": 16701,
+   "som": "",
+   "en": "A generic table.  Holds stuff off the ground.",
+   "pt": "Uma mesa comum. Mantém as coisas longe do chão."
+  },
+  {
+   "i": 334,
+   "n": 16800,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 335,
+   "n": 16801,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 336,
+   "n": 16900,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 337,
+   "n": 16901,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 338,
+   "n": 17000,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 339,
+   "n": 17001,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 340,
+   "n": 17100,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 341,
+   "n": 17101,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 342,
+   "n": 17200,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 343,
+   "n": 17201,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 344,
+   "n": 17300,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 345,
+   "n": 17301,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 346,
+   "n": 17400,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 347,
+   "n": 17401,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 348,
+   "n": 17500,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 349,
+   "n": 17501,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 350,
+   "n": 17600,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 351,
+   "n": 17601,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 352,
+   "n": 17700,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 353,
+   "n": 17701,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 354,
+   "n": 17800,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 355,
+   "n": 17801,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 356,
+   "n": 17900,
+   "som": "",
+   "en": "Stuff",
+   "pt": "Coisas"
+  },
+  {
+   "i": 357,
+   "n": 17901,
+   "som": "",
+   "en": "These are miscellaneous items, also known as \"stuff\".",
+   "pt": "São itens diversos, também conhecidos como \"coisas\"."
+  },
+  {
+   "i": 358,
+   "n": 18000,
+   "som": "",
+   "en": "Crate",
+   "pt": "Caixote"
+  },
+  {
+   "i": 359,
+   "n": 18001,
+   "som": "",
+   "en": "A wooden crate filled with generic stuff.",
+   "pt": "Um caixote de madeira cheio de coisas variadas."
+  },
+  {
+   "i": 360,
+   "n": 18100,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 361,
+   "n": 18101,
+   "som": "",
+   "en": "A generic desk.  Seen one desk, you've seen them all.",
+   "pt": "Uma mesa comum. Viu uma, viu todas."
+  },
+  {
+   "i": 362,
+   "n": 18200,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 363,
+   "n": 18201,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 364,
+   "n": 18300,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 365,
+   "n": 18301,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 366,
+   "n": 18400,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 367,
+   "n": 18401,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 368,
+   "n": 18500,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 369,
+   "n": 18501,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 370,
+   "n": 18600,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 371,
+   "n": 18601,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 372,
+   "n": 18700,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 373,
+   "n": 18701,
+   "som": "",
+   "en": "A generic desk.",
+   "pt": "Uma mesa comum."
+  },
+  {
+   "i": 374,
+   "n": 18800,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 375,
+   "n": 18801,
+   "som": "",
+   "en": "A locker.",
+   "pt": "Um armário."
+  },
+  {
+   "i": 376,
+   "n": 18900,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 377,
+   "n": 18901,
+   "som": "",
+   "en": "A locker.",
+   "pt": "Um armário."
+  },
+  {
+   "i": 378,
+   "n": 19000,
+   "som": "",
+   "en": "FEV Disk",
+   "pt": "Disco de FEV"
+  },
+  {
+   "i": 379,
+   "n": 19001,
+   "som": "",
+   "en": "A holotape containing medical information.  Can be used to enter information into your PIPBoy.",
+   "pt": "Um holodisco com informações médicas. Pode ser usado para inserir informações no seu Pip-Boy."
+  },
+  {
+   "i": 380,
+   "n": 19100,
+   "som": "",
+   "en": "Security Disk",
+   "pt": "Disco de Segurança"
+  },
+  {
+   "i": 381,
+   "n": 19101,
+   "som": "",
+   "en": "A holotape with the writing \"Security Log\" on the label.  You can use it to transfer the data it contains to your PIPBoy.",
+   "pt": "Um holodisco com a inscrição \"Registro de Segurança\" na etiqueta. Você pode usá-lo para transferir os dados que contém para o seu Pip-Boy."
+  },
+  {
+   "i": 382,
+   "n": 19200,
+   "som": "",
+   "en": "Alpha Experiment Disk",
+   "pt": "Disco do Experimento Alfa"
+  },
+  {
+   "i": 383,
+   "n": 19201,
+   "som": "",
+   "en": "The label on this holotape reads: \"Alpha Experiment Log\"",
+   "pt": "A etiqueta deste holodisco diz: \"Registro do Experimento Alfa\""
+  },
+  {
+   "i": 384,
+   "n": 19300,
+   "som": "",
+   "en": "Delta Experiment Disk",
+   "pt": "Disco do Experimento Delta"
+  },
+  {
+   "i": 385,
+   "n": 19301,
+   "som": "",
+   "en": "The label on this holotape reads: \"Delta Experiment Log\"",
+   "pt": "A etiqueta deste holodisco diz: \"Registro do Experimento Delta\""
+  },
+  {
+   "i": 386,
+   "n": 19400,
+   "som": "",
+   "en": "Vree's Experiment Disk",
+   "pt": "Disco de Experimento de Vree"
+  },
+  {
+   "i": 387,
+   "n": 19401,
+   "som": "",
+   "en": "This holotape has been updated with medical evidence from Vree of the BoS.  It can be used to transfer the data to your PIPBoy.",
+   "pt": "Este holodisco foi atualizado com provas médicas de Vree, da Irmandade do Aço. Pode ser usado para transferir os dados para o seu Pip-Boy."
+  },
+  {
+   "i": 388,
+   "n": 19500,
+   "som": "",
+   "en": "Brotherhood Honor Code",
+   "pt": "Código de Honra da Irmandade"
+  },
+  {
+   "i": 389,
+   "n": 19501,
+   "som": "",
+   "en": "A holotape, with a rough symbol of the Brotherhood of Steel inscribed on it.  Use the tape to transfer the data to your PIPBoy.",
+   "pt": "Um holodisco com um símbolo tosco da Irmandade do Aço gravado. Use o holodisco para transferir os dados para o seu Pip-Boy."
+  },
+  {
+   "i": 390,
+   "n": 19600,
+   "som": "",
+   "en": "Mutant Transmissions",
+   "pt": "Transmissões dos Mutantes"
+  },
+  {
+   "i": 391,
+   "n": 19601,
+   "som": "",
+   "en": "This holotape looks like it was set to record audio data from a radio.  Use the tape to transfer the information to your PIPBoy.",
+   "pt": "Este holodisco parece ter sido programado para gravar dados de áudio de um rádio. Use o holodisco para transferir as informações para o seu Pip-Boy."
+  },
+  {
+   "i": 392,
+   "n": 19700,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 393,
+   "n": 19800,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 394,
+   "n": 19900,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 395,
+   "n": 20000,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 396,
+   "n": 20100,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 397,
+   "n": 20200,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 398,
+   "n": 20300,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 399,
+   "n": 20400,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 400,
+   "n": 20500,
+   "som": "",
+   "en": "Flare",
+   "pt": "Cápsula Sinalizadora"
+  },
+  {
+   "i": 401,
+   "n": 20501,
+   "som": "",
+   "en": "A flare.  Creates light for a short period of time.  The paper is a little worn, but otherwise it is in good condition.  It is lit.",
+   "pt": "Uma cápsula sinalizadora. Produz luz por um curto período. O papel está um pouco gasto, mas fora isso está em bom estado. Está acesa."
+  },
+  {
+   "i": 402,
+   "n": 20600,
+   "som": "",
+   "en": "Dynamite",
+   "pt": "Dinamite"
+  },
+  {
+   "i": 403,
+   "n": 20601,
+   "som": "",
+   "en": "A high explosive, consisting of nitroglycerin mixed with the absorbent substance kiselguhr.  Includes a timer, which is ticking.",
+   "pt": "Um alto explosivo, feito de nitroglicerina misturada com uma substância absorvente, o kieselguhr. Inclui um timer, que já está contando."
+  },
+  {
+   "i": 404,
+   "n": 20700,
+   "som": "",
+   "en": "Geiger Counter",
+   "pt": "Contador Geiger"
+  },
+  {
+   "i": 405,
+   "n": 20701,
+   "som": "",
+   "en": "A Wattz Electronics C-Radz model Geiger Counter.  Detects the presence and strength of radiation fields.  It is on.",
+   "pt": "Um Contador Geiger Wattz Electronics modelo C-Radz. Detecta a presença e a intensidade de campos de radiação. Está ligado."
+  },
+  {
+   "i": 406,
+   "n": 20800,
+   "som": "",
+   "en": "Motion Sensor",
+   "pt": "Sensor de Movimento"
+  },
+  {
+   "i": 407,
+   "n": 20801,
+   "som": "",
+   "en": "A Wattz Electronics C-U model motion sensor.  Detects the movement of biological material over a distance of meters using a tuned radar device.  It is on.",
+   "pt": "Um sensor de movimento Wattz Electronics modelo C-U. Detecta o movimento de matéria biológica a alguns metros de distância, usando um radar sintonizado. Está ligado."
+  },
+  {
+   "i": 408,
+   "n": 20900,
+   "som": "",
+   "en": "Plastic Explosives",
+   "pt": "Explosivo Plástico"
+  },
+  {
+   "i": 409,
+   "n": 20901,
+   "som": "",
+   "en": "A chunk of Cordex, a military brand of plastic explosives.  Highly stable, very destructive.  Includes a timer, which is ticking.",
+   "pt": "Um bloco de Cordex, uma marca militar de explosivo plástico. Muito estável e muito destrutivo. Inclui um timer, que já está contando."
+  },
+  {
+   "i": 410,
+   "n": 21000,
+   "som": "",
+   "en": "Stealth Boy",
+   "pt": "Stealth Boy"
+  },
+  {
+   "i": 411,
+   "n": 21001,
+   "som": "",
+   "en": "A RobCo Stealth Boy 3001 personal stealth device.  Generates a modulating field that transmits the reflected light from one side of an object to the other.",
+   "pt": "Um dispositivo pessoal de furtividade RobCo Stealth Boy 3001. Gera um campo modulado que transmite a luz refletida de um lado de um objeto para o outro."
+  },
+  {
+   "i": 412,
+   "n": 21100,
+   "som": "",
+   "en": "Bones",
+   "pt": "Ossos"
+  },
+  {
+   "i": 413,
+   "n": 21101,
+   "som": "",
+   "en": "You see Ed.  Ed's dead.",
+   "pt": "Você vê Ed. Ed está morto."
+  },
+  {
+   "i": 414,
+   "n": 21200,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 415,
+   "n": 21201,
+   "som": "",
+   "en": "You are bartering for Tandi's release.",
+   "pt": "Você está negociando a libertação de Tandi."
+  },
+  {
+   "i": 416,
+   "n": 21300,
+   "som": "",
+   "en": "Remains of Gizmo",
+   "pt": "Restos de Gizmo"
+  },
+  {
+   "i": 417,
+   "n": 21301,
+   "som": "",
+   "en": "Gizmo, former crime boss of Junktown, is dead.  And pretty stinky, too.",
+   "pt": "Gizmo, ex-chefão do crime de Junktown, está morto. E fedendo bastante, também."
+  },
+  {
+   "i": 418,
+   "n": 21400,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 419,
+   "n": 21401,
+   "som": "",
+   "en": "A desk.  After further observation, you decide that it is still a desk.",
+   "pt": "Uma mesa. Depois de examinar melhor, você conclui que ainda é uma mesa."
+  },
+  {
+   "i": 420,
+   "n": 21500,
+   "som": "",
+   "en": "Brotherhood History",
+   "pt": "História da Irmandade"
+  },
+  {
+   "i": 421,
+   "n": 21501,
+   "som": "",
+   "en": "A holotape containing information relating to the Brotherhood of Steel.  Can be used to enter information into your PIPBoy 2000.",
+   "pt": "Um holodisco com informações sobre a Irmandade do Aço. Pode ser usado para inserir informações no seu Pip-Boy 2000."
+  },
+  {
+   "i": 422,
+   "n": 21600,
+   "som": "",
+   "en": "Maxson's History",
+   "pt": "História de Maxson"
+  },
+  {
+   "i": 423,
+   "n": 21700,
+   "som": "",
+   "en": "Maxson's Journal",
+   "pt": "Diário de Maxson"
+  },
+  {
+   "i": 424,
+   "n": 21800,
+   "som": "",
+   "en": "Light Healing",
+   "pt": "Cura Leve"
+  },
+  {
+   "i": 425,
+   "n": 21801,
+   "som": "",
+   "en": "Barter for this option if you want light healing.",
+   "pt": "Negocie por esta opção se quiser uma cura leve."
+  },
+  {
+   "i": 426,
+   "n": 21900,
+   "som": "",
+   "en": "Medium Healing",
+   "pt": "Cura Média"
+  },
+  {
+   "i": 427,
+   "n": 21901,
+   "som": "",
+   "en": "Barter for this option if you want medium healing.",
+   "pt": "Negocie por esta opção se quiser uma cura média."
+  },
+  {
+   "i": 428,
+   "n": 22000,
+   "som": "",
+   "en": "Heavy Healing",
+   "pt": "Cura Pesada"
+  },
+  {
+   "i": 429,
+   "n": 22001,
+   "som": "",
+   "en": "Barter for this option if you want lots of care and heavy healing.",
+   "pt": "Negocie por esta opção se quiser muito cuidado e uma cura pesada."
+  },
+  {
+   "i": 430,
+   "n": 22100,
+   "som": "",
+   "en": "Security Card",
+   "pt": "Cartão de Segurança"
+  },
+  {
+   "i": 431,
+   "n": 22101,
+   "som": "",
+   "en": "A keycard with a security level encoded within it's very simple electronics.",
+   "pt": "Um cartão-chave com um nível de segurança codificado em sua eletrônica bem simples."
+  },
+  {
+   "i": 432,
+   "n": 22200,
+   "som": "",
+   "en": "Field Switch",
+   "pt": "Interruptor de Campo"
+  },
+  {
+   "i": 433,
+   "n": 22201,
+   "som": "",
+   "en": "An electronic transmission device, with a very simple, and large, toggle button.  It looks like it was recently made and designed for very large hands.",
+   "pt": "Um dispositivo eletrônico de transmissão, com um botão grande e muito simples. Parece que foi feito há pouco tempo, para mãos bem grandes."
+  },
+  {
+   "i": 434,
+   "n": 22300,
+   "som": "",
+   "en": "Yellow Pass Key",
+   "pt": "Chave de Acesso Amarela"
+  },
+  {
+   "i": 435,
+   "n": 22301,
+   "som": "",
+   "en": "An electronic security key, color coded yellow.",
+   "pt": "Uma chave de segurança eletrônica, codificada na cor amarela."
+  },
+  {
+   "i": 436,
+   "n": 22400,
+   "som": "",
+   "en": "Small Statuette",
+   "pt": "Estatueta Pequena"
+  },
+  {
+   "i": 437,
+   "n": 22401,
+   "som": "",
+   "en": "You think this might be a carving of the \"Pip Boy\" but you can't be sure.",
+   "pt": "Você acha que pode ser uma escultura do \"Pip-Boy\", mas não tem certeza."
+  },
+  {
+   "i": 438,
+   "n": 22500,
+   "som": "",
+   "en": "You Have No Idea",
+   "pt": "Você Não Faz Ideia"
+  },
+  {
+   "i": 439,
+   "n": 22501,
+   "som": "",
+   "en": "Upon further inspection, you still have no idea what this is.",
+   "pt": "Depois de examinar melhor, você continua sem fazer ideia do que seja isso."
+  },
+  {
+   "i": 440,
+   "n": 22600,
+   "som": "",
+   "en": "Box Of Noodles",
+   "pt": "Caixa de Macarrão"
+  },
+  {
+   "i": 441,
+   "n": 22601,
+   "som": "",
+   "en": "You have no idea what \"Instant Spaghetti\" means.",
+   "pt": "Você não faz ideia do que seja \"Espaguete Instantâneo\"."
+  },
+  {
+   "i": 442,
+   "n": 22700,
+   "som": "",
+   "en": "Small Dusty Box Of Some Sort",
+   "pt": "Caixinha Empoeirada de Algum Tipo"
+  },
+  {
+   "i": 443,
+   "n": 22701,
+   "som": "",
+   "en": "A television dinner.  You're not sure, but it's definitely not edible.  You're not quite sure if it ever was.",
+   "pt": "Um jantar congelado. Você não tem certeza, mas com certeza não é comestível. Também não sabe se algum dia foi."
+  },
+  {
+   "i": 444,
+   "n": 22800,
+   "som": "",
+   "en": "Technical Manual",
+   "pt": "Manual Técnico"
+  },
+  {
+   "i": 445,
+   "n": 22801,
+   "som": "",
+   "en": "A technical repair manual on the T-51b Power Armor.",
+   "pt": "Um manual técnico de reparo da Armadura Potente T-51b."
+  },
+  {
+   "i": 446,
+   "n": 22900,
+   "som": "",
+   "en": "Small Piece Of Machinery",
+   "pt": "Pequena Peça de Maquinário"
+  },
+  {
+   "i": 447,
+   "n": 22901,
+   "som": "",
+   "en": "You see a Systolic Motivator.  This unusual piece of machinery is very small.",
+   "pt": "Você vê um Motivador Sistólico. Esta peça de maquinário incomum é bem pequena."
+  },
+  {
+   "i": 448,
+   "n": 23000,
+   "som": "",
+   "en": "Vault Records",
+   "pt": "Registros do Refúgio"
+  },
+  {
+   "i": 449,
+   "n": 23001,
+   "som": "",
+   "en": "A compendium of events and important recordings from a Vault computer system.  Possibly damaged.",
+   "pt": "Um compêndio de eventos e gravações importantes do sistema de computador de um Refúgio. Possivelmente danificado."
+  },
+  {
+   "i": 450,
+   "n": 23100,
+   "som": "",
+   "en": "Military Base Security Code",
+   "pt": "Código de Segurança da Base Militar"
+  },
+  {
+   "i": 451,
+   "n": 23101,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 452,
+   "n": 23200,
+   "som": "",
+   "en": "Hardened Power Armor",
+   "pt": "Armadura Potente Reforçada"
+  },
+  {
+   "i": 453,
+   "n": 23201,
+   "som": "",
+   "en": "A suit of T-51b Power Armor.  The hardening process has improved the defensive capability of this high-tech armor system.",
+   "pt": "Uma Armadura Potente T-51b. O processo de reforço melhorou a capacidade defensiva deste sistema de armadura de alta tecnologia."
+  },
+  {
+   "i": 454,
+   "n": 23300,
+   "som": "",
+   "en": "Turbo Plasma Rifle",
+   "pt": "Fuzil de Plasma Turbo"
+  },
+  {
+   "i": 455,
+   "n": 23301,
+   "som": "",
+   "en": "A modified Winchester P94 plasma rifle.  The plasma bolt chamber has been hotwired to accelerate the bolt formation process.  Min ST: 6.",
+   "pt": "Um fuzil de plasma Winchester P94 modificado. A câmara do projétil de plasma foi alterada na gambiarra para acelerar o processo de formação do projétil. FOR mín.: 6."
+  },
+  {
+   "i": 456,
+   "n": 23400,
+   "som": "",
+   "en": "Spiked Knuckles",
+   "pt": "Soco-Inglês com Espinhos"
+  },
+  {
+   "i": 457,
+   "n": 23401,
+   "som": "",
+   "en": "An improved version of the classic Brass Knuckles.  The Spiked Knuckles do more damage, tearing into the flesh of your opponent in unarmed combat.  Min ST: 1.",
+   "pt": "Uma versão melhorada do clássico Soco-Inglês. O Soco-Inglês com Espinhos causa mais dano, rasgando a carne do oponente no combate desarmado. FOR mín.: 1."
+  },
+  {
+   "i": 458,
+   "n": 23500,
+   "som": "",
+   "en": "Power Fist",
+   "pt": "Punho Potente"
+  },
+  {
+   "i": 459,
+   "n": 23501,
+   "som": "",
+   "en": "A \"Big Frigger\" Power Fist from BeatCo.  Considered by many to be the ultimate weapon to use in unarmed combat.  Others are just scared.  Powered by small energy cells.  Min ST: 1.",
+   "pt": "Um Punho Potente \"Big Frigger\", da BeatCo. Considerado por muitos a arma definitiva para o combate desarmado. Os outros só têm medo. Alimentado por células de energia pequenas. FOR mín.: 1."
+  },
+  {
+   "i": 460,
+   "n": 23600,
+   "som": "",
+   "en": "Combat Knife",
+   "pt": "Faca de Combate"
+  },
+  {
+   "i": 461,
+   "n": 23601,
+   "som": "",
+   "en": "A high-quality combat knife, the Stallona is from SharpWit, Inc.  The edge of this blade is guaranteed sharp for over a decade of use!  Min ST: 2.",
+   "pt": "Uma faca de combate de alta qualidade, a Stallona, da SharpWit, Inc. O fio desta lâmina é garantido por mais de uma década de uso! FOR mín.: 2."
+  },
+  {
+   "i": 462,
+   "n": 23700,
+   "som": "",
+   "en": "Chemistry Journals",
+   "pt": "Revistas de Química"
+  },
+  {
+   "i": 463,
+   "n": 23701,
+   "som": "",
+   "en": "A random pile of literature regarding the field of Chemistry.  The papers on Molecular Chemistry are particularly interesting.",
+   "pt": "Uma pilha aleatória de literatura sobre a área da química. Os artigos sobre química molecular são particularmente interessantes."
+  },
+  {
+   "i": 464,
+   "n": 23800,
+   "som": "",
+   "en": "Regulator Transmission",
+   "pt": "Transmissão dos Regulators"
+  },
+  {
+   "i": 465,
+   "n": 23801,
+   "som": "",
+   "en": "A holotape recording of an audio transmission.",
+   "pt": "Um holodisco com a gravação de uma transmissão de áudio."
+  },
+  {
+   "i": 466,
+   "n": 23900,
+   "som": "",
+   "en": "Brotherhood Armor",
+   "pt": "Armadura da Irmandade"
+  },
+  {
+   "i": 467,
+   "n": 23901,
+   "som": "",
+   "en": "A superior version of Combat Armor.  The Brotherhood of Steel have made many improvements over the standard version.",
+   "pt": "Uma versão superior da Armadura de Combate. A Irmandade do Aço fez muitas melhorias em relação à versão padrão."
+  },
+  {
+   "i": 468,
+   "n": 24000,
+   "som": "",
+   "en": "Tesla Armor",
+   "pt": "Armadura Tesla"
+  },
+  {
+   "i": 469,
+   "n": 24001,
+   "som": "",
+   "en": "This shining armor provides superior protection against energy attacks.  The three Tesla Attraction Coil Rods disperse a large percentage of directed energy attacks.",
+   "pt": "Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes de bobina de atração Tesla dispersam grande parte dos ataques de energia direcionados."
+  },
+  {
+   "i": 470,
+   "n": 24100,
+   "som": "",
+   "en": ".223 Pistol",
+   "pt": "Pistola .223"
+  },
+  {
+   "i": 471,
+   "n": 24101,
+   "som": "",
+   "en": "A .223 rifle modified and cut down to a pistol.  This is a one-of-a-kind firearm, obviously made with love and skill.  Min ST: 5.",
+   "pt": "Um fuzil .223 modificado e encurtado até virar pistola. É uma arma de fogo única, claramente feita com carinho e talento. FOR mín.: 5."
+  },
+  {
+   "i": 472,
+   "n": 24200,
+   "som": "",
+   "en": "Combat Shotgun",
+   "pt": "Escopeta de Combate"
+  },
+  {
+   "i": 473,
+   "n": 24201,
+   "som": "",
+   "en": "A Winchester City-Killer 12-gauge combat shotgun, bullpup variant.  In excellent condition, it has the optional DesertWarfare environmental sealant modification for extra reliability.  Min ST: 5.",
+   "pt": "Uma escopeta de combate Winchester City-Killer calibre 12, variante bullpup. Em excelente estado, tem a modificação opcional de vedação ambiental DesertWarfare, para mais confiabilidade. FOR mín.: 5."
+  }
+ ]
+}

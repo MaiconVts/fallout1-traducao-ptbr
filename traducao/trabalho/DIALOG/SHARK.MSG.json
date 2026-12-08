@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/SHARK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Shark.",
+   "pt": "Você vê Shark."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a man with filed teeth.",
+   "pt": "Você vê um homem de dentes afiados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You bitch!",
+   "pt": "Sua vadia!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hey, fresh bait! So, what brings you in to our territory, chum?\r\n Here for a little fun? At your expense, of course.",
+   "pt": "Olha só, isca fresca! Então, o que traz você ao nosso território, peixinho? Veio se divertir um pouco? Às suas custas, claro."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Actually, I'm here to kick butt and chew gum . . . you can guess the rest.",
+   "pt": "Na verdade, vim pra chutar bundas e mascar chiclete... dá pra adivinhar o resto."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What do you do for fun around here?",
+   "pt": "O que vocês fazem de divertido por aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh, I was just leaving. Bye.",
+   "pt": "Hã, eu já estava de saída. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Just stopped by for a drink and some . . . entertainment.",
+   "pt": "Só passei pra tomar uma bebida e me... entreter."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Glopf!",
+   "pt": "Glopf!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "We beat up posers like you!",
+   "pt": "A gente dá uma surra em almofadinhas como você!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Not so fast! Nobody just walks into our place without payin' the pain tax. ",
+   "pt": "Calma lá! Ninguém entra no nosso território sem pagar o imposto da dor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I think you'll do. Boys, grab her.",
+   "pt": "Acho que você serve. Rapazes, agarrem ela."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Let me introduce you to the tax man. He's called Mr. Sledgehammer!",
+   "pt": "Deixa eu apresentar você ao cobrador de impostos. O nome dele é Sr. Marreta!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I don't think so!",
+   "pt": "Acho que não!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, for this evening's entertainment, we've decided to thrash this place!\r\n Heh. Grab what you can carry and let's see some blood run, eh?",
+   "pt": "Pois bem, pra diversão desta noite, decidimos acabar com este lugar! Hê. Peguem o que puderem carregar e vamos ver sangue correr, é?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Think I'll just grab a brew.",
+   "pt": "Acho que vou só tomar uma cerveja."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Smash and grab? Count me in!",
+   "pt": "Quebrar tudo e levar? Pode contar comigo!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Not tonight, I have a headache.",
+   "pt": "Hoje não, estou com dor de cabeça."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Nah, I'd rather have something to eat . . . perhaps grilled shark!",
+   "pt": "Nah, prefiro comer alguma coisa... talvez tubarão grelhado!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Ah, you loser. Go run back to your momma.",
+   "pt": "Ah, que fracasso de gente. Vá correndo pra casa da mamãe."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You again? Geez, some people just don't learn!",
+   "pt": "Você de novo? Nossa, tem gente que não aprende mesmo!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Just stopped in for a quick drink.",
+   "pt": "Só passei pra tomar uma bebida rápida."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Just leaving, never mind.",
+   "pt": "Já estou de saída, deixa pra lá."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Glorpf!",
+   "pt": "Glorpf!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Not a bad idea. Think I'll have one myself. Of course,\r\n you always have to wash a beer down with some bloodshed!",
+   "pt": "Não é má ideia. Acho que vou tomar uma também. Claro, sempre tem que descer uma cerveja com um pouco de derramamento de sangue!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I thought you'd get the picture by now, to beat it. Guess I\r\n was wrong. Well, at least it'll be fun to beat you!",
+   "pt": "Achei que você já tivesse entendido o recado e fosse embora. Parece que errei. Bem, pelo menos vai ser divertido dar uma surra em você!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "We'll be back, old man. This isn't over.",
+   "pt": "Voltaremos, velhote. Isto não acabou."
+  }
+ ]
+}

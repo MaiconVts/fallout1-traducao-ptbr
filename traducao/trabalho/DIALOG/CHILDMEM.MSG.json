@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/CHILDMEM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a devout Children of the Cathedral Member.",
+   "pt": "Você vê um devoto Membro da Prole da Catedral."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We offer healing of the body to heal the spirit. Can I help you?",
+   "pt": "Oferecemos a cura do corpo para curar o espírito. Posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes. Help me.",
+   "pt": "Sim. Ajude-me."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you people?",
+   "pt": "Quem são vocês?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uhn.",
+   "pt": "Uhn."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That is fine, my child. We will examine you now.",
+   "pt": "Está bem, criança. Vamos examinar você agora."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Blessed are the meek of mind. There is nothing wrong with you,\r\n my child. Run along and play.",
+   "pt": "Bem-aventurados os mansos de mente. Não há nada de errado com você, criança. Vá brincar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You have been healed. Be more careful in the future.",
+   "pt": "A sua cura está feita. Tome mais cuidado no futuro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You are wounded.",
+   "pt": "Há ferimentos em você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You are not wounded. That is good.",
+   "pt": "Você não tem ferimentos. Isso é bom."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I see you are poisoned.",
+   "pt": "Vejo que há veneno em você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hmm, some radiation poisoning. Unfortunately, we cannot cure that.",
+   "pt": "Hmm, um pouco de envenenamento por radiação. Infelizmente, não podemos curar isso."
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "We require a donation of $",
+   "pt": "Pedimos uma doação de $"
+  },
+  {
+   "i": 13,
+   "n": 114,
+   "som": "",
+   "en": " before we can heal you. Is this acceptable?",
+   "pt": " antes de curar você. Isso é aceitável?"
+  },
+  {
+   "i": 14,
+   "n": 115,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 15,
+   "n": 116,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 16,
+   "n": 117,
+   "som": "",
+   "en": "But I don't have that kind of money!",
+   "pt": "Mas eu não tenho tanto dinheiro!"
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "Will you take $",
+   "pt": "Aceitaria $"
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "The Children do not haggle. Now, will you accept our price?",
+   "pt": "A Prole não pechincha. Agora, você aceita o nosso preço?"
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Yes, of course I will",
+   "pt": "Sim, claro que aceito."
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "No thank you.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Thank you, my son. Let us pray for your healing.",
+   "pt": "Obrigado, meu filho. Vamos rezar pela sua cura."
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "Thank you, my daughter. Let us pray for your healing.",
+   "pt": "Obrigado, minha filha. Vamos rezar pela sua cura."
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "There you go. Peace and blessings of the Children go with you.",
+   "pt": "Pronto. A paz e as bênçãos da Prole vão com você."
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "You do not have enough money. If you donate all you can, we\r\n will heal you. Is this acceptable?",
+   "pt": "Você não tem dinheiro suficiente. Se doar tudo o que puder, curaremos você. Isso é aceitável?"
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "If you donate all you can, we will heal you. Is this acceptable?",
+   "pt": "Se doar tudo o que puder, curaremos você. Isso é aceitável?"
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "You have more than enough to make the donation. You need schooling\r\n in math, my child.",
+   "pt": "Você tem mais do que o suficiente para fazer a doação. Precisa estudar matemática, criança."
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "We are the Children of the Cathedral. We live and work amongst those\r\n unfortunates living in the wasteland. If you ever get to the Boneyard,\r\n stop by the Cathedral.",
+   "pt": "Somos a Prole da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam os Ermos. Se algum dia chegar ao Boneyard, passe pela Catedral."
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que vocês fazem?"
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "We are the healers and teachers of peace. We heal the body to heal\r\n the spirit. All we ask is a small donation to pay for our healing\r\n supplies.",
+   "pt": "Somos os curandeiros e professores da paz. Curamos o corpo para curar o espírito. Pedimos apenas uma pequena doação para pagar os nossos suprimentos de cura."
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "Sounds like a good idea to me.",
+   "pt": "Parece uma boa ideia para mim."
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Sounds like a load of crap, if you ask me.",
+   "pt": "Parece uma baboseira, se quer saber."
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "We did not ask you. I can tell you are tired of listening to\r\n our beliefs. If you need anything else, we will be here.",
+   "pt": "Não perguntamos a você. Percebo que você se cansou de ouvir as nossas crenças. Se precisar de mais alguma coisa, estaremos aqui."
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "It is the most holy of ideas. We are working towards ultimate\r\n peace in the wasteland. All creatures shall live as one.",
+   "pt": "É a mais sagrada das ideias. Estamos trabalhando pela paz suprema nos Ermos. Todas as criaturas viverão como uma só."
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Thank you. Good day.",
+   "pt": "Valeu. Bom dia."
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "We have no time to talk. We are leaving. This place is\r\n dangerous for us.",
+   "pt": "Não temos tempo para conversar. Estamos de partida. Este lugar é perigoso para nós."
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "Why are you doing this? We will do you no harm!",
+   "pt": "Por que está fazendo isso? Não faremos mal a você!"
+  },
+  {
+   "i": 43,
+   "n": 1000,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 44,
+   "n": 1001,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 45,
+   "n": 1002,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 46,
+   "n": 1003,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 47,
+   "n": 1004,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 48,
+   "n": 1005,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 49,
+   "n": 1006,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 50,
+   "n": 1007,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 51,
+   "n": 1008,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 52,
+   "n": 1009,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 53,
+   "n": 1010,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 54,
+   "n": 1100,
+   "som": "",
+   "en": "That is us.",
+   "pt": "Somos nós."
+  },
+  {
+   "i": 55,
+   "n": 1101,
+   "som": "",
+   "en": "They are people who got mutated from the nuclear\r\n fallout. But they are still good people.",
+   "pt": "São pessoas que sofreram mutação por causa da precipitação nuclear. Mas ainda são boas pessoas."
+  },
+  {
+   "i": 56,
+   "n": 1102,
+   "som": "",
+   "en": "We all have masters, don’t we?",
+   "pt": "Todos nós temos mestres, não é?"
+  },
+  {
+   "i": 57,
+   "n": 1103,
+   "som": "",
+   "en": "The boneyard is a breeding ground of hatred. There are\r\n the Followers of the Apocalypse, the gangs: The Rippers, The Blades,\r\n and The Gunrunners, and a small settlement called Adytum. ",
+   "pt": "O Boneyard é um terreno fértil de ódio. Há os Seguidores do Apocalipse, as gangues: os Rippers, os Blades e os Gun Runners, e um pequeno povoado chamado Adytum."
+  },
+  {
+   "i": 58,
+   "n": 1104,
+   "som": "",
+   "en": "They are people who seek to destroy the peace which\r\n the Master is trying to set forth.",
+   "pt": "São pessoas que procuram destruir a paz que o Mestre tenta estabelecer."
+  },
+  {
+   "i": 59,
+   "n": 1105,
+   "som": "",
+   "en": "I have no clue as to what you are talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 60,
+   "n": 1106,
+   "som": "",
+   "en": "They are people who seek to destroy the peace which\r\n the Master is trying to set forth.",
+   "pt": "São pessoas que procuram destruir a paz que o Mestre tenta estabelecer."
+  },
+  {
+   "i": 61,
+   "n": 1107,
+   "som": "",
+   "en": "That is here. The sad remnants of a ancient world.",
+   "pt": "É aqui. Os tristes restos de um mundo antigo."
+  },
+  {
+   "i": 62,
+   "n": 1108,
+   "som": "",
+   "en": "I believe he is one of the ghouls.",
+   "pt": "Acho que ele é um dos Necróticos."
+  },
+  {
+   "i": 63,
+   "n": 1109,
+   "som": "",
+   "en": "That is right over there to the northeast.",
+   "pt": "É logo ali, a nordeste."
+  },
+  {
+   "i": 64,
+   "n": 1110,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  }
+ ]
+}

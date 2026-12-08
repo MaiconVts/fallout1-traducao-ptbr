@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/NH2OPUMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The water pump is fixed and working fine.",
+   "pt": "A bomba de água foi consertada e está funcionando bem."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The water pump isn't working due to a broken vacuum pump.",
+   "pt": "A bomba de água não está funcionando por causa de uma bomba de vácuo quebrada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The water pump isn't working.",
+   "pt": "A bomba de água não está funcionando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "A piece of machinery.",
+   "pt": "Uma peça de maquinário."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This water pump isn't working due to a broken vacuum pump.",
+   "pt": "Esta bomba de água não está funcionando por causa de uma bomba de vácuo quebrada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "It might need a new fuse.",
+   "pt": "Talvez precise de um fusível novo."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The water pump isn't working.",
+   "pt": "A bomba de água não está funcionando."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You cannot repair the water pump without a replacement vacuum\r\n pump.",
+   "pt": "Você não pode consertar a bomba de água sem uma bomba de vácuo de reposição."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You fail to repair the water pump. It might need a new fuse.",
+   "pt": "Você não consegue consertar a bomba de água. Talvez precise de um fusível novo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You fail to repair the water pump.",
+   "pt": "Você não consegue consertar a bomba de água."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This water pump isn't working due to a broken vacuum pump.",
+   "pt": "Esta bomba de água não está funcionando por causa de uma bomba de vácuo quebrada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "This water pump may need a new fuse.",
+   "pt": "Esta bomba de água pode precisar de um fusível novo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "The water pump isn't working.",
+   "pt": "A bomba de água não está funcionando."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You notice nothing unusual.",
+   "pt": "Você não nota nada de incomum."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "The massive pump struggles to life after you successfully\r\n install the missing parts.",
+   "pt": "A enorme bomba ganha vida com dificuldade depois que você instala com sucesso as peças que faltavam."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You somehow manage to destroy the parts while cutting\r\n your hand for 1 point of damage.",
+   "pt": "De algum jeito, você consegue destruir as peças e ainda corta a mão, sofrendo 1 ponto de dano."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You are having difficulties making these parts work.",
+   "pt": "Você está tendo dificuldade para fazer essas peças funcionarem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "This item cannot be used on the pump.",
+   "pt": "Este item não pode ser usado na bomba."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You gain 1000 experience points for fixing the pump.",
+   "pt": "Você ganhou 1000 pontos de experiência por consertar a bomba."
+  }
+ ]
+}

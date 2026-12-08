@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/MRHANDYC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The robot is non-functional. The layer of dust on it suggests that it\r\n hasn't been active recently.",
+   "pt": "O robô está inoperante. A camada de poeira sobre ele sugere que não está ativo há algum tempo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The robot has been repaired, but it is still not functioning.",
+   "pt": "O robô foi consertado, mas ainda não está funcionando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The hardware is not a problem, it must be the software.",
+   "pt": "O hardware não é o problema, deve ser o software."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You cannot access the robot's functions, as it is disabled.",
+   "pt": "Você não consegue acessar as funções do robô, pois ele está desativado."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You tinker with the malfunctioning components, but need more time to make\r\n the fix.",
+   "pt": "Você mexe nos componentes defeituosos, mas precisa de mais tempo para consertar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You reboot the onboard computer, and successfully restart the robot.\r\n You notice that the robot's radio is broken.",
+   "pt": "Você reinicia o computador de bordo e religa o robô com sucesso. Você nota que o rádio do robô está quebrado."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You spend some time working on the robot's computer, but cannot get it\r\n restarted.",
+   "pt": "Você passa algum tempo trabalhando no computador do robô, mas não consegue reiniciá-lo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Unit #462 online. Self-test. Adjusting unit location data. Fixed.\r\n Rebuilding memory file. Fixed. Error - task incomplete.",
+   "pt": "Unidade #462 ativa. Autoteste. Ajustando dados de localização da unidade. Corrigido. Reconstruindo arquivo de memória. Corrigido. Erro - tarefa incompleta."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Rogga.",
+   "pt": "Rogga."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What is your incomplete task?",
+   "pt": "Qual é a sua tarefa incompleta?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, just do it and get out of my way!",
+   "pt": "Bem, então faça logo e saia da minha frente!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "[Click] Okey-dokey! Restarting task.",
+   "pt": "[Clique] Certinho! Reiniciando a tarefa."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Unit #462 is a cleaning model. Must finish cleaning and maintenance of\r\n this level.",
+   "pt": "A unidade #462 é um modelo de limpeza. Preciso terminar a limpeza e a manutenção deste andar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Go to it!",
+   "pt": "Vá em frente!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What do you have left to clean?",
+   "pt": "O que ainda falta limpar?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Vat Control Room. [Click] End of list.",
+   "pt": "Sala de Controle dos Tanques. [Clique] Fim da lista."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Heh. Finish your task.",
+   "pt": "Hehe. Termine a sua tarefa."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You gain 1000 experience points for doing a little clean-up work.",
+   "pt": "Você ganha 1.000 pontos de experiência por fazer uma limpeza."
+  }
+ ]
+}

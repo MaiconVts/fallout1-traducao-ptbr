@@ -1,0 +1,474 @@
+{
+ "arquivo": "DIALOG/HUBJAKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jacob, the arms dealer.",
+   "pt": "Você vê Jacob, o traficante de armas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi!  Welcome to Jake's.  I've got some great merchandise in stock.  Feel free to look around.",
+   "pt": "Oi! Boas-vindas à loja do Jake. Tenho mercadoria da boa em estoque. Fique à vontade pra olhar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I would like to make a deal with you.",
+   "pt": "Quero fazer um negócio com você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What are you selling here?",
+   "pt": "O que você vende aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What can you tell me about a water chip?",
+   "pt": "O que você sabe sobre um chip de água?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nevermind.  Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "wahnt.",
+   "pt": "kero."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "nO wahnt.",
+   "pt": "num kero."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I deal with high end arms.  The best stuff you can find this side of the Brotherhood,\r\n and since the Brotherhood doesn't deal with outsiders, I've gotta' say I'm the best.\r\n  I have a Sniper Rifle, and you would be hard pressed to find Flame Thrower fuel anywhere\r\n else in the wastes.  On yeah... I've got a Geiger counter, too.  Very rare.",
+   "pt": "Eu trabalho com armas de primeira linha. O melhor que se acha deste lado da Irmandade, e como a Irmandade não negocia com forasteiros, posso dizer que sou o melhor. Tenho um Fuzil de Precisão, e você ia penar pra achar Combustível de Lança-Chamas em qualquer outro lugar dos Ermos. Ah, sim... tenho um Contador Geiger também. Muito raro."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Show me what ya' got.",
+   "pt": "Mostre o que você tem."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Tell me more about the Sniper Rifle.",
+   "pt": "Fale mais sobre o Fuzil de Precisão."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What would I need a Geiger counter for?",
+   "pt": "Pra que eu precisaria de um Contador Geiger?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Maybe I'll check with you later.  Bye.",
+   "pt": "Talvez eu volte depois. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Man, you do like the rare stuff!  Where were you when I was selling some depleted\r\n uranium rounds a few years back?  I don't do chips, though.  Ain't a market in it.  Anything else?",
+   "pt": "Nossa, você gosta mesmo de coisa rara! Onde você estava quando eu vendia umas balas de urânio empobrecido, uns anos atrás? Mas chip eu não vendo. Não tem mercado pra isso. Mais alguma coisa?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Show me what ya' got.",
+   "pt": "Mostre o que você tem."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Then tell me what you DO have.",
+   "pt": "Então diga o que você TEM."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, I've been around.  Used to be with the Union of Atomic Workers.  Sort of like the Brotherhood,\r\n but less friendly.  They wanted to keep to themselves, and I... well, I wanted to see the world and be my own\r\n boss, so I left.",
+   "pt": "Bom, eu já rodei por aí. Fui da União dos Trabalhadores Atômicos. Algo como a Irmandade, só que menos simpática. Eles queriam ficar isolados, e eu... bem, eu queria conhecer o mundo e ser meu próprio patrão, então saí."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Let's see what you have.",
+   "pt": "Vamos ver o que você tem."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Tell me what you've got.",
+   "pt": "Diga o que você tem."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What can you tell me about a water chip?",
+   "pt": "O que você sabe sobre um chip de água?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Good meeting you, friend.  I may stop by later.  Bye.",
+   "pt": "Foi bom conhecer você. Posso passar aqui depois. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Ahh, the DKS is a fine long range weapon.  It was originally .308, but we rechambered it for the more\r\n common .223 round.  We tuned the barrel, too.  Most importantly, check out this trigger.  Smooth, huh?  The\r\n trigger breaks perfectly now.  Overall, this is a good choice for hunting any type of animal...",
+   "pt": "Ah, o DKS é uma ótima arma de longo alcance. Originalmente era .308, mas a gente adaptou para o calibre .223, mais comum. Também ajustamos o cano. E o mais importante: veja este gatilho. Suave, né? O gatilho agora dispara perfeitamente. No geral, é uma ótima escolha pra caçar qualquer tipo de animal..."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sounds good.  Let's see if we can make a deal.",
+   "pt": "Parece bom. Vamos ver se fechamos negócio."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What would I need a Geiger counter for?",
+   "pt": "Pra que eu precisaria de um Contador Geiger?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Maybe I'll check with you later.  Bye.",
+   "pt": "Talvez eu volte depois. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What do you need a Gieger counter for!? [Laughs] Though it's been 80 years or so since the bombs fell,\r\n there's still radiation around, you goof.  You can't see it, never could, but it's there.  Heck I'm willin'\r\n to bet you got some counts on you now.  Everyone that lives in the wastes has a few RAD counts.",
+   "pt": "Pra que você precisa de um Contador Geiger!? [Ri] Faz uns 80 anos que as bombas caíram, mas ainda tem radiação por aí, sua anta. Você não vê, nunca viu, mas ela está lá. Pode apostar que você tem uns rads em cima de você agora. Todo mundo que vive nos Ermos tem alguns rads."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Show me what you have to sell.",
+   "pt": "Mostre o que você tem à venda."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tell me more about radiation.",
+   "pt": "Fale mais sobre a radiação."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "How does a Geiger counter work?",
+   "pt": "Como funciona um Contador Geiger?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Goof!?!  Do you always insult your customers?  If you think I'm going to buy something from you now you're\r\n sadly mistaken.",
+   "pt": "Anta?!?! Você sempre insulta seus clientes? Se acha que vou comprar alguma coisa de você agora, pode tirar o cavalinho da chuva."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, some call it the Phantom Death, 'cause that's what it is.  You can't see it, you can't hear it,\r\n you can't even smell it.  It basically builds up in your system.  You never feel it until it's too late.  The\r\n more trips you make to Hot Spots, the more it builds up and it will never leave your system.  Ever.  The Rads\r\n just keep building up.  Well... unless you can get a hold of some Rad-Away.",
+   "pt": "Bom, tem quem chame de Morte Fantasma, porque é isso mesmo. Você não vê, não ouve, nem sente o cheiro. Ela simplesmente vai se acumulando no seu organismo. Você nunca sente até ser tarde demais. Quanto mais viagens você faz a Hot Spots, mais ela acumula e nunca sai do seu organismo. Nunca. Os rads só vão se acumulando. Bom... a não ser que você consiga um pouco de RadAway."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Let's see if we can make a deal.",
+   "pt": "Vamos ver se fechamos negócio."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "How does a Geiger counter work?",
+   "pt": "Como funciona um Contador Geiger?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Where can I find Rad-Away?  I haven't seen it being sold many places.",
+   "pt": "Onde posso encontrar RadAway? Não vi à venda em muitos lugares."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Wow.  You know a lot.  It sounds like you've been around.",
+   "pt": "Uau. Você sabe muita coisa. Parece que já rodou por aí."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks for the info.  Bye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "It's pretty simple, actually.  You use it and it tells you how many Rads you have.  As long as you\r\n keep your Rad count under 100, you should be fine.  Go above 100 and you're in some trouble.  The worst part\r\n is you won't even know you've been sucking up Rads until a few days later.  Get over 1000 and you're cooked\r\n - unless you get a hold of a whole lot of Rad-Away.",
+   "pt": "É bem simples, na verdade. Você usa e ele diz quantos rads você tem. Enquanto mantiver abaixo de 100, não tem problema. Passou de 100, você está em apuros. O pior é que você nem percebe que está absorvendo rads até alguns dias depois. Passou de 1000, você está frito - a não ser que arrume muito RadAway."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Let's see if we can make a deal.",
+   "pt": "Vamos ver se fechamos negócio."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What can you tell me about radiation?",
+   "pt": "O que você sabe sobre a radiação?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I don't go for this hard sell crap.  See you later.",
+   "pt": "Não gosto dessa conversa de venda forçada. Até mais."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "gEt.",
+   "pt": "vazá."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu í."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "No.  Just looking around.",
+   "pt": "Não. Só estou olhando."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I don't want any trouble.  If you want to do business then let's do it.  If not, get out.",
+   "pt": "Não quero encrenca. Se quer fazer negócio, vamos fazer. Se não, saia."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "gEt.",
+   "pt": "vazá."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu í."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Let's see what you've got.",
+   "pt": "Vamos ver o que você tem."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You can go to Hell.  I go where I want, when I want!",
+   "pt": "Vá pro inferno. Eu vou aonde quero, quando quero!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I'm leaving.",
+   "pt": "Estou saindo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What the hell are you doing in here?!?!?",
+   "pt": "Que diabos você está fazendo aqui dentro?!?!?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I don't carry it.  Any I find I keep for myself.  Right up the street here, there's a guy that\r\n may be able to help you.  His name is Vance.  Don't ask too many questions of him.  Let's just say\r\n this is his area of expertise.  Just tell him Jacob sent you and he should do you up just fine.",
+   "pt": "Eu não vendo isso. Os que acho, guardo pra mim. Subindo esta rua, tem um cara que talvez possa ajudar. O nome dele é Vance. Não faça muitas perguntas a ele. Digamos que essa é a especialidade dele. Diga que o Jacob mandou e ele vai resolver direitinho."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "How does a Geiger counter work?",
+   "pt": "Como funciona um Contador Geiger?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Thanks for the info.  Bye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Here's what I've got.",
+   "pt": "Aqui está o que eu tenho."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Ook.",
+   "pt": "Uuk."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "The mutants wiped 'em out about ten years ago, so I guess I made the right decision.\r\n I eventually settled down here.  The cops don't like my trade and I've been rousted more than once, but I'm\r\n a helluva lot more honest than most of the merchants here.",
+   "pt": "Os mutantes acabaram com eles uns dez anos atrás, então acho que tomei a decisão certa. Acabei me estabelecendo aqui. A polícia não gosta do meu ramo e já fui incomodado mais de uma vez, mas sou bem mais honesto que a maioria dos comerciantes daqui."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Hey, how's it going my friend?  Lookin' to buy somethin'?",
+   "pt": "Ei, como vai? Veio comprar alguma coisa?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hey, how's it going my friend?  Lookin' to buy somethin'?",
+   "pt": "Ei, como vai? Veio comprar alguma coisa?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Your selection is good, but I'm looking for something with a bit more punch.  Any idea where I could go?",
+   "pt": "Sua seleção é boa, mas procuro algo com um pouco mais de força. Sabe onde eu poderia ir?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Well, you might try the Gun Runners over in the Boneyard.  They'll probably have something to suit your needs.\r\n I've heard the guys at the Brotherhood of Steel pack some pretty powerful hardware too, so you might check them out.",
+   "pt": "Bom, você pode tentar os Gun Runners, lá no Boneyard. Eles provavelmente têm algo que te sirva. Ouvi dizer que o pessoal da Irmandade do Aço também tem equipamento bem poderoso, então talvez valha dar uma olhada."
+  }
+ ]
+}

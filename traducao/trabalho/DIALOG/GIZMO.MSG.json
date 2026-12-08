@@ -1,0 +1,1020 @@
+{
+ "arquivo": "DIALOG/GIZMO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Gizmo, the casino owner.",
+   "pt": "Você vê Gizmo, o dono do cassino."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "gizmo_1",
+   "en": "Get your butt in here and sit down.\r\n We got some business to discuss.",
+   "pt": "Mexa essa bunda pra cá e sente. Temos negócios a discutir."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Looks like there's enough butt in here already . . .",
+   "pt": "Parece que já tem bunda de sobra aqui..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I gathered as much.  What do you want?",
+   "pt": "Imaginei. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What business?",
+   "pt": "Que negócios?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Blehh.",
+   "pt": "Blargh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "gizmo_1b",
+   "en": "Get outta here, ya' idiot!",
+   "pt": "Some daqui, idiota!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "gizmo_2",
+   "en": "You kiss your mother with that mouth? Show some respect.",
+   "pt": "Você beija sua mãe com essa boca? Mostre respeito."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You do anything but eat?",
+   "pt": "Você faz outra coisa além de comer?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You're right, I'm sorry.  So let's talk business.",
+   "pt": "Você tem razão, desculpe. Então vamos falar de negócios."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "gizmo_4",
+   "en": "All right, [Gizmo snorts] here's the deal. Junktown, it\r\n ain't what it used to be. The only reason\r\n it's still here is because of my gambling establishment.  Even so,\r\n Killian's been breathing down my neck, and I'm starting to take it\r\n personal. [Gizmo snorts] And that's where you come in, slick.",
+   "pt": "Muito bem, [Gizmo bufa] aqui está o trato. Junktown não é mais o que era. O único motivo de ainda existir é o meu estabelecimento de jogos. Mesmo assim, o Killian anda no meu cangote, e estou começando a levar para o lado pessoal. [Gizmo bufa] E é aí que você entra, figura."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What do you want me to do?",
+   "pt": "O que você quer que eu faça?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "If you think I'd help you, you're fat and stupid.",
+   "pt": "Se você acha que eu ajudaria você, é gordo e burro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "gizmo_4a",
+   "en": "Funny.",
+   "pt": "Engraçadinho."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "gizmo_5",
+   "en": "What I think is you're going to take him out for me, you know? No\r\n witnesses, just in, over, out.",
+   "pt": "O que eu acho é que você vai eliminar ele pra mim, sabe? Sem testemunhas, só entra, resolve e sai."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Why don't you send one of your own goons in?",
+   "pt": "Por que não manda um dos seus capangas?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I wouldn't work for you if you offered me all\r\n the money in this crummy place.",
+   "pt": "Eu não trabalharia pra você nem se me oferecesse todo o dinheiro deste lugar miserável."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sure. I can use the money.",
+   "pt": "Claro. Preciso do dinheiro."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I don't think so. Thanks anyway.",
+   "pt": "Acho que não. Valeu mesmo assim."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "How much you willing to pay?",
+   "pt": "Quanto você está disposto a pagar?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "gizmo_6",
+   "en": "I would, but there must be no connection between me and Killian's\r\n unfortunate demise.",
+   "pt": "Eu mandaria, mas não pode haver nenhuma ligação entre mim e o lamentável falecimento do Killian."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Makes sense. Sure, I'll do it.",
+   "pt": "Faz sentido. Tudo bem, eu faço."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "All right, I'll do it.",
+   "pt": "Tudo bem, eu faço."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What a coward. Afraid people won't like you? Too late.",
+   "pt": "Que covarde. Medo de que as pessoas não gostem de você? Tarde demais."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "How much you willing to pay?",
+   "pt": "Quanto você está disposto a pagar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No way in Hell.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I don't think so. Thanks anyway.",
+   "pt": "Acho que não. Valeu mesmo assim."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "gizmo_7",
+   "en": "[Gizmo wheezes.] I knew you'd see it my way. As proof, I want the dog tags Killian\r\n wears around his neck. Ya' get them, ya' get your money. Now, just get.\r\n And don't cross me. I still got the kneecaps from the last one\r\n who tried.",
+   "pt": "[Gizmo chia.] Eu sabia que você ia ver as coisas do meu jeito. Como prova, quero as Plaquetas que o Killian usa no pescoço. Traga elas, leve seu dinheiro. Agora, some. E não me passe a perna. Ainda tenho as rótulas do último que tentou."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "gizmo_8",
+   "en": "Thousand caps. No more, no less.",
+   "pt": "Mil Tampas. Nem mais, nem menos."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sounds good. I'll do it.",
+   "pt": "Parece bom. Eu faço."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You call that a reward? If I'm to whack the guy, I'm going to need\r\n more than that.",
+   "pt": "Você chama isso de recompensa? Se vou eliminar o cara, preciso de mais que isso."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Not even close. I don't want any part of this deal.",
+   "pt": "Nem perto. Não quero nada com esse negócio."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I wouldn't trust you as far as two people could throw you.\r\n Forget it, slim.",
+   "pt": "Eu não confiaria em você nem a distância que duas pessoas conseguem te jogar. Esqueça, magrão."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "gizmo_9",
+   "en": "[Gizmo laughs and coughs] Maybe you're right.\r\n I think you're worth more. 1500.",
+   "pt": "[Gizmo ri e tosse] Talvez você tenha razão. Acho que você vale mais. Mil e quinhentos."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Now we're talking.",
+   "pt": "Agora sim estamos conversando."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "That's about what, a dollar a pound for you? Forget it.",
+   "pt": "Isso dá o quê, um dólar por libra de você? Esqueça."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thank you, but I'd rather not.",
+   "pt": "Agradeço, mas prefiro não."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No way in Hell.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "gizmo_10",
+   "en": "Sorry you feel that way. Not as sorry as you're gonna be,\r\n though. Can't let word of this get out. Izo, show our\r\n new friend what we do with people who say no to me.",
+   "pt": "Sinto que pense assim. Mas não tanto quanto você vai sentir. Não posso deixar isso vazar. Izo, mostre ao nosso novo amigo o que fazemos com quem diz não pra mim."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "gizmo_11",
+   "en": "One is okay. Two is too much. And that was two.\r\n Izo, get me a set of kneecaps.",
+   "pt": "Um é aceitável. Dois é demais. E esse foi o segundo. Izo, me arranje um par de rótulas."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "gizmo_13",
+   "en": "Did ya' finish the job yet?",
+   "pt": "Terminou o serviço?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yep, sure did.",
+   "pt": "Terminei, sim."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Nope, not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "gizmo_14",
+   "en": "Let's see the tags.",
+   "pt": "Vamos ver as plaquetas."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "gizmo_15",
+   "en": "Oh, yeah. Oh, yeah! Izo's got your money. Oh, this is good!\r\n Hey, hey, uh . . . you should leave town for a while.\r\n You know, just in case.",
+   "pt": "Ah, é. Ah, é! O Izo tem o seu dinheiro. Ah, isso é bom! Ei, ei, hã... você devia sair da cidade por um tempo. Sabe, só por precaução."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay, I'm going.",
+   "pt": "Tudo bem, já vou."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You don't order me around, fat boy. You got that?",
+   "pt": "Você não me dá ordens, gordão. Entendeu?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "And if I don't?",
+   "pt": "E se eu não for?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sure, I'll go. Just remember you owe me one.",
+   "pt": "Claro, eu vou. Só lembre que você me deve uma."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "gizmo_16",
+   "en": "You don't leave town, you end up under it. You got me?",
+   "pt": "Quem não sai da cidade acaba debaixo dela. Entendeu?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Okay, okay. I'm going.",
+   "pt": "Tá bom, tá bom. Já vou."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Who's going to do that? You? You couldn't get off your fat butt to\r\n get a sandwich, much less kill me.",
+   "pt": "Quem vai fazer isso? Você? Você não consegue nem tirar essa bunda gorda da cadeira pra pegar um sanduíche, quanto mais me matar."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "All right, fine. Just remember you owe me.",
+   "pt": "Tudo bem. Só lembre que você me deve."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "gizmo_17",
+   "en": "Then give me the dog tags?",
+   "pt": "Então me dê as Plaquetas?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Um . . . well . . . I . . . uh, lost them.",
+   "pt": "Hã... bem... eu... hã, perdi."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "What if I don't want to give them you?",
+   "pt": "E se eu não quiser entregar?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I lied. I don't have them.",
+   "pt": "Menti. Não estão comigo."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I had them, but then I lost them.",
+   "pt": "Estavam comigo, mas aí perdi."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "gizmo_18",
+   "en": "[Gizmo laughs.] You know, you're a crummy liar.  Now go get the tags. I don't\r\n want to see your face until you've offed Killian.",
+   "pt": "[Gizmo ri.] Sabe, você mente muito mal. Agora vá buscar as plaquetas. Não quero ver sua cara até você ter eliminado o Killian."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "gizmo_19",
+   "en": "No problem, I take them off your dead body.",
+   "pt": "Sem problema, eu tiro do seu cadáver."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Uh . . . well, I kinda lied. I don't have them.",
+   "pt": "Hã... bem, eu meio que menti. Não estão comigo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yeah? You going to hire somebody to do your bending for you?",
+   "pt": "É? Vai contratar alguém pra se abaixar por você?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I lost them.",
+   "pt": "Perdi."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, I had them, but they were stolen.",
+   "pt": "Bem, estavam comigo, mas foram roubadas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "gizmo_20",
+   "en": "No tags, no money. You come back without the tags again and\r\n Izo gets creative with your anatomy. Now get out!",
+   "pt": "Sem Plaquetas, sem dinheiro. Volte sem as Plaquetas de novo e o Izo vai ser criativo com a sua anatomia. Agora fora!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "gizmo_21",
+   "en": "What do you want? I'm a busy man.",
+   "pt": "O que você quer? Sou um homem ocupado."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm here to tell you your assassin failed.",
+   "pt": "Vim avisar que o seu assassino falhou."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Nothing, actually. I'll just be going now.",
+   "pt": "Nada, na verdade. Já estou de saída."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I want to know how someone as stupid as you is still alive.",
+   "pt": "Quero saber como alguém tão burro quanto você ainda está vivo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I'm here to talk about the attempt on Killian's life.",
+   "pt": "Vim falar sobre a tentativa contra a vida do Killian."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "gizmo_22",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Of course you do. You hired someone to kill Killian,\r\n and he screwed up.",
+   "pt": "Claro que sabe. Você contratou alguém para matar o Killian, e o cara estragou tudo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You don't remember hiring someone to kill Killian, you stupid slug?",
+   "pt": "Não lembra de ter contratado alguém para matar o Killian, sua lesma burra?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Well, let's take a hypothetical situation . . .",
+   "pt": "Bem, vamos supor uma situação hipotética..."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You're a liar!",
+   "pt": "Você é um mentiroso!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You're right. Goodbye.",
+   "pt": "Tem razão. Adeus."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "gizmo_23",
+   "en": "I don't know who you are, but I don't take kindly to strangers\r\n walking into my office and accusing me of things they know nothing about.",
+   "pt": "Não sei quem é você, mas não gosto de estranhos entrando no meu escritório e me acusando de coisas sobre as quais não sabem nada."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Ah, but there's where you miss the point, Gizmo.\r\n I'm not accusing. I'm here to help you.",
+   "pt": "Ah, mas é aí que você erra, Gizmo. Não estou acusando. Vim ajudar você."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I know it all. So confess!",
+   "pt": "Eu sei de tudo. Então confesse!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "You're right. I'm leaving.",
+   "pt": "Tem razão. Estou indo embora."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "gizmo_24",
+   "en": "Really? [Gizmo chuckles.] He's gonna help me?\r\n What kinda help are we talking about?",
+   "pt": "Sério? [Gizmo ri baixinho.] Ele vai me ajudar? Que tipo de ajuda estamos falando?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Easy. You sent someone to kill Killian.\r\n He failed. You need someone who can do the job . . . better.",
+   "pt": "Fácil. Você mandou alguém matar o Killian. Falhou. Você precisa de alguém que faça o serviço... melhor."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Nothing. Forget I brought it up.",
+   "pt": "Nada. Esqueça que eu toquei no assunto."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "gizmo_25",
+   "en": "And let me guess. You're that someone?",
+   "pt": "Deixa eu adivinhar. Você é esse alguém?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Very good . . . For a price, of course.",
+   "pt": "Muito bem... Por um preço, claro."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I can kill him quicker than you can spit.",
+   "pt": "Posso matá-lo mais rápido do que você consegue cuspir."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "gizmo_26",
+   "en": "Well, how can I trust you?",
+   "pt": "Bem, como posso confiar em você?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I'm here. And you need someone from out of\r\n town to do your dirty work. Right?",
+   "pt": "Estou aqui. E você precisa de alguém de fora da cidade para fazer o serviço sujo. Certo?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You can't . . . I mean you can . . . I mean . . .",
+   "pt": "Você não pode... quer dizer, pode... quer dizer..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Because I've been around. I've killed before.",
+   "pt": "Porque eu já rodei por aí. Já matei antes."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "gizmo_27",
+   "en": "Hmm . . . all right. We can do this. But you work for me, you better know\r\n that nobody ever double-crosses Gizmo and lives to talk about it. You got me?",
+   "pt": "Hmm... tudo bem. Dá pra fazer. Mas se você trabalha pra mim, é bom saber que ninguém passa a perna no Gizmo e vive pra contar. Entendeu?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Oh, I could put one over on you . . . just no way\r\n anyone could put one 'round you.",
+   "pt": "Ah, eu poderia passar a perna em você... só não dá pra ninguém passar os braços em volta de você."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Of course. But first I need to know why you want him dead.",
+   "pt": "Claro. Mas primeiro preciso saber por que você quer ele morto."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "gizmo_28",
+   "en": "Huh. That's easy. I want him dead because he cramps my business. So,\r\n will you do him for me?",
+   "pt": "Hm. Fácil. Quero ele morto porque atrapalha os meus negócios. Então, vai acabar com ele pra mim?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "That's why I'm here. He'll be dead before sundown.",
+   "pt": "É por isso que estou aqui. Ele estará morto antes do pôr do sol."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Sure. It's a job.",
+   "pt": "Claro. É um trabalho."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Could you say that again please . . . this time in my coat pocket?",
+   "pt": "Pode repetir isso, por favor... desta vez dentro do bolso do meu casaco?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Well, um . . . No, I can't.",
+   "pt": "Bem, hã... Não, não posso."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "gizmo_29",
+   "en": "Good. Return with the dog tags he wears around his neck as proof.\r\n And we never had this conversation, you\r\n don't mention this to anyone. No one double crosses me. No one.",
+   "pt": "Bom. Volte com as Plaquetas que ele usa no pescoço como prova. E nós nunca tivemos esta conversa, você não comenta com ninguém. Ninguém me passa a perna. Ninguém."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "gizmo_30",
+   "en": "You're either real stupid . . . or a real stupid spy. Doesn't matter,\r\n because now Izo's gonna make you real dead.",
+   "pt": "Ou você é burrice em pessoa... ou é espionagem burra. Tanto faz, porque agora o Izo vai acabar com você de vez."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "gizmo_32",
+   "en": "I don't like people who waste my time. Don't come back again soon!",
+   "pt": "Não gosto de gente que me faz perder tempo. Não volte tão cedo!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "gizmo_33",
+   "en": "Such as?",
+   "pt": "Tal como?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Well, let's say you did try and kill Killian, and your\r\n assassin failed. That means you need a new one to do the job right.",
+   "pt": "Bem, digamos que você tenha tentado matar o Killian, e seu assassino tenha falhado. Isso quer dizer que você precisa de um novo para fazer o serviço direito."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Huh? Oh, never mind.",
+   "pt": "Hã? Ah, deixa pra lá."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "gizmo_34",
+   "en": "You know, [Gizmo sighs] I don't like it when people insult me\r\n in my own place. Izo, escort our guest out . . . through the window.",
+   "pt": "Sabe, [Gizmo suspira] não gosto que me insultem no meu próprio lugar. Izo, acompanhe nossa visita até a saída... pela janela."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "gizmo_35",
+   "en": "You're back. You know, I had to hire someone else to do your work.\r\n That didn't make me happy. In fact, Izo will show you just how unhappy I am. I hope\r\n you had a nice day. It was your last.",
+   "pt": "Você voltou. Sabe, tive que contratar outra pessoa para fazer o seu trabalho. Isso não me deixou feliz. Na verdade, o Izo vai mostrar o quanto estou infeliz. Espero que tenha tido um bom dia. Foi o último."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "gizmo36a",
+   "en": "[Gizmo grunts.] Killian's the mayor of this town.\r\n Thinks he knows everything . . . well, we'll just see how much he knows, won't we?",
+   "pt": "[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, vamos ver o quanto ele sabe, não é?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "gizmo_37",
+   "en": "[Gizmo coughs.] That's me, stupid. I run the . . . gambling establishment here.",
+   "pt": "[Gizmo tosse.] Sou eu, idiota. Eu administro o... estabelecimento de jogos daqui."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "gizmo_38",
+   "en": "That's Killian's place the north end of town. He sells crap.",
+   "pt": "É o lugar do Killian, no extremo norte da cidade. Ele vende porcaria."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "gizmo_39",
+   "en": "Well, most people gamble here. You ask stupid questions.",
+   "pt": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "gizmo_42",
+   "en": "Wouldn't you like to know?",
+   "pt": "Gostaria de saber, né?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "gizmo_43",
+   "en": "You don't need to concern yourself with that.",
+   "pt": "Você não precisa se preocupar com isso."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "gizmo_44",
+   "en": "[Gizmo sniffs.] I uh . . . I don't feel like talking about that right now.",
+   "pt": "[Gizmo funga.] Eu, hã... não estou a fim de falar sobre isso agora."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "gizmo45m",
+   "en": "Hey, what the hell do you think you're doing? Izo, tear his arms off!",
+   "pt": "Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dele!"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "gizmo45f",
+   "en": "Hey, what the hell do you think you're doing? Izo, tear off her arms!",
+   "pt": "Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dela!"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "gizmo_47",
+   "en": "What, are you deaf? I said . . .",
+   "pt": "Tem cera no ouvido? Eu disse..."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "gizmo_48",
+   "en": "Hey, I won't repeat myself again!",
+   "pt": "Ei, não vou repetir de novo!"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "You gain 600 experience points for your work in the defeat of Gizmo.\r\n May the bastard rest in pieces.",
+   "pt": "Você ganha 600 pontos de experiência por derrotar Gizmo. Que o desgraçado descanse em pedaços."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "This is easily the most corpulent individual you have ever seen.",
+   "pt": "Este é, sem dúvida, o indivíduo mais corpulento que você já viu."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "You know, I found something very interesting after you was last here.\r\n If there's one thing I can't stand more than a lousy pepperoni pizza,\r\n it's a snitch. Boys!",
+   "pt": "Sabe, descobri uma coisa muito interessante depois que você esteve aqui. Se tem uma coisa que eu não suporto mais do que uma pizza de pepperoni ruim, é um dedo-duro. Rapazes!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "So it comes down to this, Killian. Well, I never could put up with your\r\n stink, and now I'm gonna put an end to it!",
+   "pt": "Então chegamos a isso, Killian. Bem, nunca consegui aturar o seu fedor, e agora vou acabar com ele!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I took care of Killian. Word is you might appreciate that.",
+   "pt": "Cuidei do Killian. Dizem que você talvez goste de saber."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Oh, really?",
+   "pt": "Ah, é mesmo?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Hey, okay, if you don't want him dead, fine. Just tryin' to be helpful.",
+   "pt": "Ei, tudo bem, se você não quer ele morto, beleza. Só tentei ajudar."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I was thinking maybe knife in the back or bullet in the head.",
+   "pt": "Eu estava pensando numa facada nas costas ou num tiro na cabeça."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Got it. What'cha want 'im dead for?",
+   "pt": "Entendi. Por que você quer ele morto?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "gizmo_24",
+   "en": "Really? [Gizmo chuckles.] She's gonna help me?\r\n What kinda help are we talking about?",
+   "pt": "Sério? [Gizmo ri baixinho.] Ela vai me ajudar? Que tipo de ajuda estamos falando?"
+  },
+  {
+   "i": 127,
+   "n": 980,
+   "som": "gizmo_42",
+   "en": "Wouldn't you like to know?",
+   "pt": "Gostaria de saber, né?"
+  },
+  {
+   "i": 128,
+   "n": 981,
+   "som": "gizmo_43",
+   "en": "You don't need to concern yourself with that.",
+   "pt": "Você não precisa se preocupar com isso."
+  },
+  {
+   "i": 129,
+   "n": 1000,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 130,
+   "n": 1001,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 131,
+   "n": 1002,
+   "som": "",
+   "en": "Darkwaters",
+   "pt": "Darkwaters"
+  },
+  {
+   "i": 132,
+   "n": 1003,
+   "som": "",
+   "en": "Gizmo's",
+   "pt": "Gizmo's"
+  },
+  {
+   "i": 133,
+   "n": 1004,
+   "som": "",
+   "en": "Darkwater",
+   "pt": "Darkwater"
+  },
+  {
+   "i": 134,
+   "n": 1005,
+   "som": "",
+   "en": "Gizmos",
+   "pt": "Gizmos"
+  },
+  {
+   "i": 135,
+   "n": 1006,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 136,
+   "n": 1007,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 137,
+   "n": 1100,
+   "som": "gizmo36a",
+   "en": "[Gizmo grunts.] Killian's the mayor of this town.\r\n Thinks he knows everything . . . well, [Gizmo laughs] we'll just see how much he knows, won't we?",
+   "pt": "[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, [Gizmo ri] vamos ver o quanto ele sabe, não é?"
+  },
+  {
+   "i": 138,
+   "n": 1101,
+   "som": "gizmo_37",
+   "en": "[Gizmo coughs.] That's me, stupid. I run the . . . gambling establishment here.",
+   "pt": "[Gizmo tosse.] Sou eu, idiota. Eu administro o... estabelecimento de jogos daqui."
+  },
+  {
+   "i": 139,
+   "n": 1102,
+   "som": "gizmo_38",
+   "en": "That's Killian's place the north end of town. He sells crap.",
+   "pt": "É o lugar do Killian, no extremo norte da cidade. Ele vende porcaria."
+  },
+  {
+   "i": 140,
+   "n": 1103,
+   "som": "gizmo_39",
+   "en": "Well, most people gamble here. You ask stupid questions.",
+   "pt": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  },
+  {
+   "i": 141,
+   "n": 1104,
+   "som": "gizmo36a",
+   "en": "[Gizmo grunts.] Killian's the mayor of this town.\r\n Thinks he knows everything . . . well, [Gizmo laughs] we'll just see how much he knows, won't we?",
+   "pt": "[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, [Gizmo ri] vamos ver o quanto ele sabe, não é?"
+  },
+  {
+   "i": 142,
+   "n": 1105,
+   "som": "gizmo_39",
+   "en": "Well, most people gamble here. You ask stupid questions.",
+   "pt": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  },
+  {
+   "i": 143,
+   "n": 1106,
+   "som": "gizmo_39",
+   "en": "Well, most people gamble here. You ask stupid questions.",
+   "pt": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  },
+  {
+   "i": 144,
+   "n": 1107,
+   "som": "gizmo_39",
+   "en": "Well, most people gamble here. You ask stupid questions.",
+   "pt": "Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas."
+  }
+ ]
+}

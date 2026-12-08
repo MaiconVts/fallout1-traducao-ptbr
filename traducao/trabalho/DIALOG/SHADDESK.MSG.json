@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/SHADDESK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You notice a desk cluttered with papers.",
+   "pt": "Você nota uma escrivaninha atulhada de papéis."
+  }
+ ]
+}

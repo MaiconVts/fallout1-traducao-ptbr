@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/CHIDGAB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Child with a real attitude.",
+   "pt": "Você vê um membro da Prole com muita marra."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Get out of my face, you son of a bitch!",
+   "pt": "Saia da minha frente, desgraça!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Get away from me!",
+   "pt": "Fique longe de mim!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What in the Hell do you want?",
+   "pt": "O que diabos você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Where might I meet this Master?",
+   "pt": "Onde eu poderia encontrar esse Mestre?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "To find out what's happening around here.",
+   "pt": "Descobrir o que está acontecendo por aqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hey, mellow out! Let's have a drink!",
+   "pt": "Ei, relaxa! Vamos tomar uma bebida!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "To add your ears to my collection.",
+   "pt": "Acrescentar as suas orelhas à minha coleção."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Me no want Hell! Stupid man!",
+   "pt": "Eu não querer inferno! Homem burro!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "In Hell, loser.",
+   "pt": "No inferno, seu fracasso."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Do you always ask stupid questions, loser?",
+   "pt": "Você sempre faz perguntas idiotas, fracasso?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "It sure as Hell ain't you, punk.",
+   "pt": "Com certeza não é você, inútil."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What makes you think I want to drink with you, you puke!",
+   "pt": "O que faz você pensar que eu quero beber com você, seu lixo!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Get out of here before I kill you!",
+   "pt": "Saia daqui antes que eu mate você!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "[done]",
+   "pt": "[pronto]"
+  }
+ ]
+}

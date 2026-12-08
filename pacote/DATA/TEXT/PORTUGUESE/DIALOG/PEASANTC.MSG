@@ -1,0 +1,27 @@
+{100}{}{Saia daqui!}
+{101}{}{Ouvi coisas ruins sobre você, são verdade?}
+{102}{}{Oi.}
+{103}{}{Este é o meu lugar, quer ficar um pouco?}
+{104}{}{Hmm, você me parece uma delícia...}
+{105}{}{Espero que você não vá me expulsar daqui.}
+{106}{}{Não.}
+{107}{}{Que jeito estranho de começar uma conversa.}
+{108}{}{Hnnn.}
+{109}{}{Ah, bem, se quiser ficar um pouco, fique à vontade. Acho que estamos seguros aqui.}
+{110}{}{Bem, é preciso ter cuidado hoje em dia. Espero que a sua vida esteja melhor do que a minha.}
+{111}{}{Bem, é verdade. Depois do que aconteceu com os meus amigos, preciso proteger o meu território. Só espero que você não vá me matar.}
+{112}{}{Não, não vou machucar você. Só um pouquinho.}
+{113}{}{Por que diz isso?}
+{114}{}{Gack!}
+{115}{}{Sem motivo. De verdade.}
+# Translation note:
+# Line 116 has one of lines 117-120 appended to it, depending upon circumstances.
+{116}{}{Aqueles curandeiros "prestativos" queriam o lugar do meu amigo, então tomaram. Não sei o que aconteceu com os meus amigos.}
+{117}{}{ E o Killian está ocupado demais pra me ajudar.}
+{118}{}{ O Killian está ocupado demais limpando a bagunça do Gizmo pra ajudar.}
+{119}{}{ O Gizmo riu de mim quando pedi a ajuda dele.}
+{120}{}{ Não há ninguém por aí pra me ajudar.}
+{121}{}{Você está em segurança?}
+{122}{}{Que pena.}
+{123}{}{Espero que sim, espero mesmo.}
+{124}{}{Por favor, me deixe em paz!}

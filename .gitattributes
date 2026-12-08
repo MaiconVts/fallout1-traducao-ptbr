@@ -1,0 +1,5 @@
+*.sh text eol=lf
+*.bat text eol=crlf
+pacote/DATA/** binary
+*.ps1 text eol=crlf
+pacote/*.txt text eol=crlf

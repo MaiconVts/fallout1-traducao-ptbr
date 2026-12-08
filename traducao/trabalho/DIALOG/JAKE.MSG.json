@@ -1,0 +1,320 @@
+{
+ "arquivo": "DIALOG/JAKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jake of the Followers.",
+   "pt": "Você vê Jake dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Follower of the Apocalypse.",
+   "pt": "Você vê um Seguidor do Apocalipse."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Welcome, my friend! How might I help you today?",
+   "pt": "Boas-vindas! Como posso ajudar você hoje?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Me hep! Me hep!",
+   "pt": "Eu aju-dar! Eu aju-dar!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I heard that you are a decent fighter. Let's find out.",
+   "pt": "Ouvi dizer que você luta bem. Vamos descobrir."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I hear you need help. What's the problem?",
+   "pt": "Ouvi dizer que você precisa de ajuda. Qual é o problema?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What can you tell me about the Followers?",
+   "pt": "O que pode me dizer sobre os Seguidores?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You want to help. I don't think you are good enough to\r\n help me out. Go talk to Neil.",
+   "pt": "Você quer ajudar. Não acho que seja bom o bastante para me ajudar. Vá falar com o Neil."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I would love to fight you, but I am much too busy helping\r\n Nicole right now.",
+   "pt": "Eu adoraria lutar com você, mas estou ocupado demais ajudando a Nicole agora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Figures. You looked like a wimp to me anyways.",
+   "pt": "Já era de se esperar. Você me parecia um fracote mesmo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Suit yourself. Good bye.",
+   "pt": "Como quiser. Adeus."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "How did a wimp like you become second in command?",
+   "pt": "Como um fracote como você virou o segundo no comando?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hey. Just because I don't want to fight doesn't mean I'm a\r\n wimp. I just don't feel like it.",
+   "pt": "Ei. Só porque não quero lutar não significa que eu seja um fracote. Só não estou a fim."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I was right. Just a wimp.",
+   "pt": "Eu tinha razão. Só um fracote."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Some of us will use our brains to get further in this world.\r\n A lot can be settled with peace and thinking.",
+   "pt": "Alguns de nós usam a cabeça para ir mais longe neste mundo. Muita coisa se resolve com paz e raciocínio."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "When are you going to use your brains then?",
+   "pt": "Então quando é que você vai usar a cabeça?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You're right. I'm sorry.",
+   "pt": "Você tem razão. Desculpe."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That's it. I'm not going to talk to you anymore.",
+   "pt": "Chega. Não vou mais falar com você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "That's better. Now. I have a problem with a spy around here.\r\n Will you help me?",
+   "pt": "Assim está melhor. Agora. Tenho um problema com um espião por aqui. Vai me ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes. What is it?",
+   "pt": "Sim. O que é?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Fix it yourself if you are so great.",
+   "pt": "Resolva você mesmo, se é tão bom assim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I just said we have a spy around here. I think it may be one\r\n of the guards that is the spy. Though it could be a scout.\r\n Those are the only two groups that have access to the\r\n Children.",
+   "pt": "Eu acabei de dizer que temos um espião por aqui. Acho que pode ser um dos guardas. Embora possa ser um batedor. Esses são os únicos dois grupos com acesso à Prole."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Okay. I'll go get your spy and eliminate the problem.",
+   "pt": "Certo. Vou pegar o seu espião e resolver o problema."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Have any leads on this spy?",
+   "pt": "Tem alguma pista sobre esse espião?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Forget it. I won't help you.",
+   "pt": "Esqueça. Não vou ajudar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thank you very much. Now go!",
+   "pt": "Muito obrigado. Agora vá!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Nothing really. The only things I really know about is\r\n that a lot of low level information is getting to the\r\n Children. This is not good. Heather thinks it is either\r\n Neil or Peter.",
+   "pt": "Nada de concreto. A única coisa que sei é que muita informação de nível baixo está chegando à Prole. Isso não é bom. A Heather acha que é o Neil ou o Peter."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay. I will go check on it.",
+   "pt": "Certo. Vou verificar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Forget it. I won't help you.",
+   "pt": "Esqueça. Não vou ajudar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I can't let you leave then.",
+   "pt": "Então não posso deixar você sair."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I will then. Good bye!",
+   "pt": "Então eu vou. Adeus!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "We are having trouble with some of our information\r\n slipping out to the Children. I think it is a spy.",
+   "pt": "Estamos tendo problemas com informações nossas vazando para a Prole. Acho que é um espião."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Okay. So, what is the problem?",
+   "pt": "Certo. Então, qual é o problema?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Okay, I'll deal with this spy.",
+   "pt": "Certo, vou resolver esse espião."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Have any leads yet?",
+   "pt": "Alguma pista ainda?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Forget it. I won't help you.",
+   "pt": "Esqueça. Não vou ajudar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Currently, I can't tell you anything. Good day.",
+   "pt": "No momento, não posso dizer nada a você. Bom dia."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I am trying to sleep. Don't bother me.",
+   "pt": "Estou tentando dormir. Não me incomode."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Hurry up and find that vile scum!",
+   "pt": "Ande logo e encontre essa escória nojenta!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I knew it was Heather all along. She was deceitful from\r\n the start. I should have told everyone what I thought at first.",
+   "pt": "Eu sabia que era a Heather desde o início. Ela foi traiçoeira desde o começo. Eu devia ter dito a todos o que pensei logo de cara."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I never did learn anything from you. Your training\r\n was useless.",
+   "pt": "Eu nunca aprendi nada com você. O seu treinamento foi inútil."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I have a package for you from Gabriel.",
+   "pt": "Tenho um pacote para você, da parte do Gabriel."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hmm. I see. Thank you.",
+   "pt": "Hmm. Entendi. Obrigado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Get the hell out.",
+   "pt": "Suma daqui."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "It's the hard way. It's always the hard way.",
+   "pt": "É do jeito difícil. É sempre do jeito difícil."
+  }
+ ]
+}

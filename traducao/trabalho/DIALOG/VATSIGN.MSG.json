@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VATSIGN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sign saying: VATS CONTROL ROOM - No Unauthorized Admittance",
+   "pt": "Você vê uma placa que diz: SALA DE CONTROLE DOS TANQUES - Proibida a Entrada de Pessoas Não Autorizadas"
+  }
+ ]
+}

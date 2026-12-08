@@ -1,0 +1,26 @@
+{
+ "arquivo": "CUTS/NAR_32.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "With your assistance, Old Harold brings the ghoul population of the Hub into equality with the humans.",
+   "pt": "Com a sua ajuda, o velho Harold leva a população necrótica do Hub à igualdade com os humanos."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "The two sides work together, and the Hub prospers.",
+   "pt": "Os dois lados trabalham juntos, e o Hub prospera."
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "3",
+   "en": "Old Harold is still alive, as far as anyone knows.",
+   "pt": "O velho Harold continua vivo, até onde se sabe."
+  }
+ ]
+}

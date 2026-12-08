@@ -1,0 +1,635 @@
+{
+ "arquivo": "DIALOG/JER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jeremiah, a messenger for the Children.",
+   "pt": "Você vê Jeremiah, um mensageiro da Prole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Child. He looks pensive.",
+   "pt": "Você vê um membro da Prole. Ele parece pensativo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Excuse me, brother. You startled me. How may I serve the Master?",
+   "pt": "Com licença, irmão. Você me assustou. Como posso servir ao Mestre?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Quip!",
+   "pt": "Quip!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ah, yes, a super mutant in training. I will return to my tasks.",
+   "pt": "Ah, sim, um supermutante em treinamento. Voltarei às minhas tarefas."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "If you do not know, it is none of your concern. If you are inquiring\r\n about something you should not know, then I will have to report you to our\r\n supervisors. You should know better.",
+   "pt": "Se você não sabe, não é da sua conta. Se está investigando algo que não deveria saber, terei de denunciar você aos nossos supervisores. Você devia ter mais juízo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I am a person of high importance.",
+   "pt": "Sou uma pessoa de grande importância."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm sorry to have bothered you.",
+   "pt": "Desculpe por incomodar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I am new here.",
+   "pt": "Cheguei agora há pouco."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who the hell are you to be asking me questions?! You're lucky I don't\r\n report you to the holy flame!!",
+   "pt": "Quem diabos é você para me fazer perguntas?! Você tem sorte de eu não denunciá-lo à Chama Sagrada!!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Transferring the reports, of course.",
+   "pt": "Transferindo os relatórios, é claro."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Reports of what? If I make ask.",
+   "pt": "Relatórios sobre o quê? Se me permite perguntar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "And a mighty fine job you're doing.",
+   "pt": "E está fazendo um belo trabalho."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "That is all. Thank you.",
+   "pt": "Isso é tudo. Agradeço."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Very well, then. Peace be with you.",
+   "pt": "Muito bem, então. Que a paz esteja com você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I apologize. How may I be of service?",
+   "pt": "Peço desculpas. Em que posso servir?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What is it you are doing?",
+   "pt": "O que é que você está fazendo?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You can start by answering my question.",
+   "pt": "Você pode começar respondendo à minha pergunta."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You can die!",
+   "pt": "Você pode morrer!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Guards!!!",
+   "pt": "Guardas!!!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "It is obvious you do not belong here. Who are you?",
+   "pt": "É óbvio que você não pertence a este lugar. Quem é você?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I am actually a Vault Dweller and would like to speak to the Master.",
+   "pt": "Na verdade, sou habitante do Refúgio e gostaria de falar com o Mestre."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Um... Dorpheus... hmm... Morpheus sent me.",
+   "pt": "Hã... Dorpheus... hmm... Morpheus me enviou."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I am Loki. An initiate from the south.",
+   "pt": "Sou Loki. Iniciante vindo do sul."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No, I don't belong here. But I know where this bullet belongs... in\r\n your head.",
+   "pt": "Não, eu não pertenço a este lugar. Mas sei onde esta bala pertence... na sua cabeça."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I transfer the human purity reports for the surrounding areas. But\r\n you should know this. [looking suspicious] Who are you?",
+   "pt": "Transfiro os relatórios de pureza humana das áreas vizinhas. Mas você deveria saber disso. [com ar desconfiado] Quem é você?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I was sent here by Morpheus with a message for the Master.",
+   "pt": "Morpheus me enviou aqui com uma mensagem para o Mestre."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "It is none of your business who I am... just answer my questions!",
+   "pt": "Quem eu sou não é da sua conta... apenas responda às minhas perguntas!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You are not to know who I am, it is the wish of the Master.",
+   "pt": "Você não deve saber quem eu sou, essa é a vontade do Mestre."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You dare question who I am? Fool, I should strike you down where you\r\n stand.",
+   "pt": "Você ousa questionar quem eu sou? Tolo, eu deveria abatê-lo aqui mesmo onde você está."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That's rather odd... I've never heard of you.",
+   "pt": "Isso é bem estranho... Nunca ouvi falar de você."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I was sent here by Morpheus with a message for the Master.",
+   "pt": "Morpheus me enviou aqui com uma mensagem para o Mestre."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I am of the High Order. Only the Master and Morpheus know of me in\r\n order to ensure my safety on the outside. But I have been called back by\r\n order of the Master.",
+   "pt": "Pertenço à Alta Ordem. Somente o Mestre e Morpheus sabem de mim, para garantir a minha segurança lá fora. Mas o Mestre ordenou que eu voltasse."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Please forgive me. I apologize for questioning you. Please carry on\r\n about your business, and if I can be of any service let me know.",
+   "pt": "Por favor, perdoe-me. Peço desculpas por ter questionado você. Prossiga com os seus assuntos e, se eu puder ser útil de alguma forma, avise-me."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I do not know who you are, and you do not belong here. Guards!!!",
+   "pt": "Não sei quem é você e você não pertence a este lugar. Guardas!!!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Who are you and what are you doing down here?",
+   "pt": "Quem é você e o que está fazendo aqui embaixo?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I am a worshiper and I am lost.",
+   "pt": "Sou fiel e me perdi."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Morpheus sent me with a message for the Master.",
+   "pt": "Morpheus me enviou com uma mensagem para o Mestre."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Looking for a lonely soul to send to heaven.",
+   "pt": "Procurando uma alma solitária para mandar para o céu."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Urk!",
+   "pt": "Urk!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You are not allowed in this area. Only Servitors and higher allowed\r\n down here. Return to the Cathedral proper.",
+   "pt": "Você não tem permissão para estar nesta área. Aqui embaixo, só Servitors e superiores. Volte para a Catedral propriamente dita."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I apologize for any trouble I have caused.",
+   "pt": "Peço desculpas por qualquer problema que eu tenha causado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "May I ask you some questions before I leave?",
+   "pt": "Posso lhe fazer algumas perguntas antes de ir embora?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "OK, but not before I split your head open.",
+   "pt": "Ok, mas não antes de eu abrir a sua cabeça ao meio."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Morpheus would not send a slag like you on such a mission. Guards!!",
+   "pt": "Morpheus não mandaria uma gentinha como você numa missão dessas. Guardas!!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You idiot! You are not allowed in this area. Return to the Cathedral\r\n proper at once!",
+   "pt": "Idiota! Você não tem permissão para estar nesta área. Volte já para a Catedral propriamente dita!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Akay.",
+   "pt": "Ókei."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hunh.",
+   "pt": "Hunh."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Nah.",
+   "pt": "Nã."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I transfer records for the Master. That is all you need to know, my\r\n child. Now, you must leave.",
+   "pt": "Transfiro registros para o Mestre. É só isso que você precisa saber, minha criança. Agora você deve ir embora."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I will leave now.",
+   "pt": "Vou embora agora."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I just wish to ask you a few more questions.",
+   "pt": "Só quero lhe fazer mais algumas perguntas."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I'll leave. I'll leave. But not until I blow your brains out.",
+   "pt": "Eu vou. Eu vou. Mas não antes de estourar os seus miolos."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "How did you get in here?! What are you doing sneaking around?",
+   "pt": "Como você entrou aqui?! O que está fazendo, andando às escondidas?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I just wish to ask you a few questions.",
+   "pt": "Só quero lhe fazer algumas perguntas."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "No, you may not ask me any questions. Now leave.",
+   "pt": "Não, você não pode me fazer perguntas. Agora vá embora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Stop! You have no business being here!",
+   "pt": "Pare! Você não tem o que fazer aqui!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Duh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Sorry. I'm lost. I'll leave now.",
+   "pt": "Desculpe. Me perdi. Vou embora agora."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "But I do have business here. Morpheus sent me on a mission for the\r\n Master.",
+   "pt": "Mas tenho assunto a tratar aqui, sim. Morpheus me enviou numa missão para o Mestre."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I followed a suspicious looking character down here. Have you seen\r\n him?",
+   "pt": "Segui um sujeito de aparência suspeita até aqui embaixo. Você o viu?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No. Killing is my business and business is good.",
+   "pt": "Não. Matar é o meu negócio, e os negócios vão bem."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "No, I have not seen anyone. What did he look like?",
+   "pt": "Não, não vi ninguém. Como ele era?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Doesn't matter. I think he got away.",
+   "pt": "Não importa. Acho que ele escapou."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "It was a short little green man.",
+   "pt": "Era um homenzinho verde, baixinho."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "He was about your height but was wearing a leather jacket... What\r\n do you have on under those robes?",
+   "pt": "Tinha mais ou menos a sua altura, mas usava uma jaqueta de couro... O que você está vestindo por baixo dessas túnicas?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "He looked just like you, shit-for-brains!",
+   "pt": "Ele era a sua cara, seu cérebro de bosta!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Um... I... I... You don't actually think it's m... me?  How ridiculous.\r\n I've never!",
+   "pt": "Hã... Eu... Eu... Você não acha mesmo que fui e... eu? Que ridículo. Jamais!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Ok. I'll be leaving then, but let me know if you see anything...",
+   "pt": "Ok. Então já vou indo, mas me avise se você vir alguma coisa..."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yes! I do think it was you! Get down on the ground and spread 'em!",
+   "pt": "Sim! Acho que foi você, sim! Deite no chão e abra as pernas!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "No, I don't believe it was you but may I ask you some questions?",
+   "pt": "Não, acho que não foi você, mas posso lhe fazer algumas perguntas?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Yes, my brother. How may I be of service?",
+   "pt": "Sim, meu irmão. Em que posso servir?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Yes, my sister. How may I be of service?",
+   "pt": "Sim, minha irmã. Em que posso servir?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "What is it that you do here, brother?",
+   "pt": "O que você faz aqui, irmão?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Just serve the Master. That's all I ask. Brother.",
+   "pt": "Apenas sirvo ao Mestre. É tudo o que peço. Irmão."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sorry, wrong guy. All you guys look the same in these robes.",
+   "pt": "Desculpe, pessoa errada. Todo mundo fica igual com essas túnicas."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You can serve me by dying, you whacked out bastard!",
+   "pt": "Você pode me servir morrendo, seu desgraçado pirado!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I transfer the human purity reports for the surrounding areas.",
+   "pt": "Transfiro os relatórios de pureza humana das áreas vizinhas."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "That is all. Thank you.",
+   "pt": "Isso é tudo. Agradeço."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I would like to ask you a few more questions, brother.",
+   "pt": "Gostaria de lhe fazer mais algumas perguntas, irmão."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Yes, and a very important job it is. And do you understand the\r\n importance of your duties to the Master and all of us?",
+   "pt": "Sim, e é um trabalho muito importante. E você entende a importância dos seus deveres para com o Mestre e todos nós?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Why, yes. I am the one who brings the Master the news of new,\r\n untainted humans untouched by radiation. I was the one who brought the\r\n Master the final news of a possible Lost Vault. It may still have pure-strain\r\n humans in it.",
+   "pt": "Ora, sim. Sou eu quem leva ao Mestre as notícias de humanos novos, puros, intocados pela radiação. Fui eu quem levou ao Mestre a última notícia de um possível Refúgio Perdido. Ele ainda pode ter humanos de linhagem pura."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Yes, my brother. You do understand. Thank you. That is all.",
+   "pt": "Sim. Você entende mesmo. Obrigado. Isso é tudo."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I would like to ask you a few other questions.",
+   "pt": "Gostaria de lhe fazer algumas outras perguntas."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You wouldn't know a pure-strain human if he was standing right in\r\n front of you. Idiot.",
+   "pt": "Você não reconheceria um humano de linhagem pura nem se ele estivesse bem na sua frente. Idiota."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You wouldn't know a pure-strain human if she was standing right in\r\n front of you. Idiot.",
+   "pt": "Você não reconheceria um humano de linhagem pura nem se ela estivesse bem na sua frente. Idiota."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "You act very strangely. I do not believe that you are who you say you\r\n are. Guards!",
+   "pt": "Você age de modo muito estranho. Não acredito que seja quem diz ser. Guardas!"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You ask too many questions.  I do not believe that you are who you\r\n say you are. Guards!",
+   "pt": "Você faz perguntas demais. Não acredito que seja quem diz ser. Guardas!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Hey! I told you were not allowed down here! Guards!",
+   "pt": "Ei! Eu avisei que você não tem permissão para estar aqui embaixo! Guardas!"
+  }
+ ]
+}

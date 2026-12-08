@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/GLO4SUPL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The door is already unlocked.",
+   "pt": "A porta já está destrancada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You manage to pick the lock.",
+   "pt": "Você consegue arrombar a fechadura."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You can't seem to pick the lock.",
+   "pt": "Você não consegue arrombar a fechadura."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The electronic security system shocks you!",
+   "pt": "O sistema de segurança eletrônico dá um choque em você!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You have tripped an alarm on the supply doors.",
+   "pt": "Você disparou um alarme nas portas de suprimentos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The door has a physical lock that will need to be picked.",
+   "pt": "A porta tem uma fechadura física que precisará ser arrombada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The electronic security is already disarmed.",
+   "pt": "A segurança eletrônica já está desarmada."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You disarm the electronic security.",
+   "pt": "Você desarma a segurança eletrônica."
+  }
+ ]
+}

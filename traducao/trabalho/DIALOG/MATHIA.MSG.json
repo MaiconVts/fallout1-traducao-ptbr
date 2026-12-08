@@ -1,0 +1,257 @@
+{
+ "arquivo": "DIALOG/MATHIA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mathia.",
+   "pt": "Você vê Mathia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello, Initiate. So, you are the one who made it out\r\n of the Ancient Order alive.",
+   "pt": "Olá, Iniciante. Então foi você que conseguiu sair da Ordem Antiga com vida."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Wha?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "And who are you?",
+   "pt": "E quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sorry, I thought you were someone else. Bye.",
+   "pt": "Desculpe, achei que você fosse outra pessoa. Tchau."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "The name is Mathia. I am officially Maxson's assistant, but\r\n I am also here to make sure no one messes with the old man.",
+   "pt": "O nome é Mathia. Oficialmente sou assistente do Maxson, mas também estou aqui para garantir que ninguém se meta com o velho."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Old man? That sounds a bit disrespectful.",
+   "pt": "Velho? Isso soa um pouco desrespeitoso."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you do as Maxson's assistant?",
+   "pt": "O que você faz como assistente do Maxson?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good to meet you. Bye.",
+   "pt": "Prazer em conhecer. Tchau."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No, no, not at all. He's a good guy. (Jokingly) Besides,\r\n I wouldn't bad mouth him while he is standing next to me.",
+   "pt": "Não, não, de jeito nenhum. Ele é um bom homem. (Brincando) Além disso, eu não falaria mal dele com ele parado do meu lado."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "So, what is it that you do for Maxson as his assistant.",
+   "pt": "Então, o que você faz pelo Maxson como assistente?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I take care of all the paper work. He could not do paper\r\n work to save his life. Also, if he clears a Weapons Upgrade for one\r\n of the Brothers, I process the order.",
+   "pt": "Eu cuido de toda a papelada. Ele não conseguiria fazer papelada nem que a vida dependesse disso. Além disso, se ele libera uma Melhoria de Armas para um dos Irmãos, eu processo o pedido."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ok, thanks for the information.",
+   "pt": "Ok, valeu pela informação."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I can't believe an idiot like you is the one who made the\r\n Ancient Order run. Go figure.",
+   "pt": "Não acredito que alguém tão idiota quanto você foi quem fez a Ordem Antiga funcionar. Vai entender."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hello again Initiate. How can I help you?",
+   "pt": "Olá de novo, Iniciante. Como posso ajudar?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Wha?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm sorry, I forgot your name.",
+   "pt": "Desculpe, esqueci o seu nome."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry, I thought you were someone else. Good day.",
+   "pt": "Desculpe, achei que você fosse outra pessoa. Bom dia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Alright, let's go. (He grabs you by the arm)",
+   "pt": "Certo, vamos. (Ele pega você pelo braço)"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Uh huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh uh.",
+   "pt": "Uh-uh."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Alright, Alright. I'm moving.",
+   "pt": "Tá bom, tá bom. Estou indo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Get the hell away from me. I'm not going anywhere.",
+   "pt": "Saia de perto de mim. Eu não vou a lugar nenhum."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Ok. Maxson has cleared a weapons upgrade for you. What would\r\n you like?",
+   "pt": "Ok. O Maxson liberou uma melhoria de arma para você. O que você gostaria?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Wha?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sniper Rifle.",
+   "pt": "Fuzil de Precisão."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Rocket Launcher.",
+   "pt": "Lança-Foguetes."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Laser Pistol.",
+   "pt": "Pistola Laser."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Power Fist.",
+   "pt": "Punho Potente."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ripper.",
+   "pt": "Estripador."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "There you go. Glad you are on our side Initiate.",
+   "pt": "Pronto. Que bom que você está do nosso lado, Iniciante."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The Elders have called a meeting. They wish you to meet them in the\r\n conference room right away.",
+   "pt": "Os Anciãos convocaram uma reunião. Eles querem que você os encontre na sala de conferências imediatamente."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Where is the conference room?",
+   "pt": "Onde fica a sala de conferências?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Ok, thank you.",
+   "pt": "Ok, valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "It's on this floor. The northeast corner, right behind the assembly hall.",
+   "pt": "É neste andar. No canto nordeste, logo atrás do salão de reuniões."
+  }
+ ]
+}

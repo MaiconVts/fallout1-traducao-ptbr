@@ -1,0 +1,166 @@
+{
+ "arquivo": "DIALOG/DEPFRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Deputy Fry.",
+   "pt": "Você vê o Agente Fry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello friend. Deputy Tony Fry at your service.",
+   "pt": "Olá! Agente Tony Fry ao seu dispor."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Get out of my way or they'll have to plant you six feet under.",
+   "pt": "Saia do meu caminho ou vão ter que te plantar a sete palmos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I didn't do it.",
+   "pt": "Não fui eu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nice to meet you.  Bye.",
+   "pt": "Prazer em conhecer. Tchau."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Wug.",
+   "pt": "Wug."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ack!",
+   "pt": "Argh!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Oh, a newcomer!  Welcome to the Hub!  I thought you were part of the caravans. Did you come in with them?",
+   "pt": "Ah, alguém novo por aqui! Boas-vindas ao Hub! Achei que você fosse das caravanas. Veio com elas?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm not surprised.  Most of the new members of our city come in with the caravans, even with the missing caravans we've had. It's a fine city, but be careful who you associate with.  People like Decker and his thugs can get you into a lot of trouble.",
+   "pt": "Não me surpreende. A maioria dos novos membros da nossa cidade vem com as caravanas, mesmo com as caravanas desaparecidas que tivemos. É uma boa cidade, mas tome cuidado com quem você anda. Gente como o Decker e os bandidos dele pode te meter em muita encrenca."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Who's Decker?",
+   "pt": "Quem é o Decker?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Missing Caravans?",
+   "pt": "Caravanas desaparecidas?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "That's surprising.  It's been pretty rough out there, especially with the missing caravans. But you're safe now, just stay away from the Maltese Falcon. They're a bunch of trouble makers, Decker and his crew.",
+   "pt": "Isso é surpreendente. Lá fora tem sido bem difícil, principalmente com as caravanas desaparecidas. Mas agora você está a salvo, só fique longe do Maltese Falcon. É um bando de encrenqueiros, o Decker e o pessoal dele."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Who's Decker?",
+   "pt": "Quem é o Decker?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Missing Caravans?",
+   "pt": "Caravanas desaparecidas?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yeah, well, I'm pretty rough.",
+   "pt": "Pois é, eu sou bem resistente."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Guess so.  So did you have any other questions?",
+   "pt": "Pode ser. Então, você tinha mais alguma pergunta?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Who's Decker?",
+   "pt": "Quem é o Decker?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What was that about missing caravans?",
+   "pt": "O que foi isso de caravanas desaparecidas?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That's it, thanks.",
+   "pt": "É só isso, valeu."
+  }
+ ]
+}

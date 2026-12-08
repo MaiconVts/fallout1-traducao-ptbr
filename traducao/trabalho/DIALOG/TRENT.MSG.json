@@ -1,0 +1,313 @@
+{
+ "arquivo": "DIALOG/TRENT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Stay away from me! Leave me alone!",
+   "pt": "Fique longe de mim! Me deixe em paz!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello stranger. You shouldn't be out here. There's only death out here!",
+   "pt": "Olá, viajante. Você não devia estar aqui fora. Aqui fora só tem morte!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You wouldn't happen to know anything about missing caravans?",
+   "pt": "Você por acaso sabe alguma coisa sobre caravanas desaparecidas?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What kind of death?",
+   "pt": "Que tipo de morte?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I need some supplies. Hand them over!",
+   "pt": "Preciso de suprimentos. Passe tudo para cá!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm looking for a water chip. Can you help me?",
+   "pt": "Estou procurando um chip de água. Pode me ajudar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I was wondering what you know about the Death Claw.",
+   "pt": "Queria saber o que você sabe sobre o Destroçador."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Rurr? Sniff?",
+   "pt": "Rurr? Fungf?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you want! Leave me alone!",
+   "pt": "O que você quer! Me deixe em paz!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Rrr. Snrg.",
+   "pt": "Rrr. Snrg."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Big! Big! The size of three men! Claws as long as my forearm! Ripped\r\n apart! Ripped apart!",
+   "pt": "Enorme! Enorme! Do tamanho de três homens! Garras do comprimento do meu antebraço! Despedaçados! Despedaçados!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yes. What else?",
+   "pt": "Sim. O que mais?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Calm down, man. You're safe now.",
+   "pt": "Calma, cara. Agora você está a salvo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Man, that sounds like one ugly son of a bitch!",
+   "pt": "Nossa, isso parece um filho da puta bem feio!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Did you kill it?",
+   "pt": "Você matou a coisa?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm Trent. I'm a guard for the Water Merchants. Our caravan was attacked\r\n . . . by a monster! So huge, so fast. It ate Joe, and took rifle shots and\r\n didn't flinch! So huge!",
+   "pt": "Sou o Trent. Sou guarda dos Water Merchants. Nossa caravana foi atacada... por um monstro! Tão enorme, tão rápido. Comeu o Joe, e levou tiros de fuzil sem nem se abalar! Tão enorme!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What attacked you?",
+   "pt": "O que atacou vocês?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sounds like a kind of mutant.",
+   "pt": "Parece algum tipo de mutante."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That sounds like the Death Claw!",
+   "pt": "Parece o Destroçador!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, that'll teach you to keep jacking up your prices!",
+   "pt": "Bem, isso vai ensinar vocês a parar de inflar os preços!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Fine. It's not like I need 'em any more.",
+   "pt": "Tudo bem. Nem preciso mais deles."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Water chip! I'm a guard, not an engineer! Check with the water merchants\r\n at the Hub, they'd probably know!",
+   "pt": "Chip de água! Sou guarda, não engenheiro! Pergunte aos Water Merchants no Hub, eles provavelmente sabem!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Death Claw!",
+   "pt": "Destroçador!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What are you doing? Leave me alone!",
+   "pt": "O que você está fazendo? Me deixe em paz!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I . . . I don't know. I haven't slept in so long. Hungry. Thirsty. Tired.\r\n I need to get home.",
+   "pt": "Eu... eu não sei. Faz tanto tempo que não durmo. Fome. Sede. Cansaço. Preciso voltar para casa."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Huge horns, sick red skin, like something out of a story about demons,\r\n and it at Joe in three gulps . . .",
+   "pt": "Chifres enormes, pele vermelha e doentia, como algo saído de uma história de demônios, e ele comeu o Joe em três bocadas..."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Nobody's safe! Nobody's safe, nobody's safe any more, and what am I going\r\n to do . . .",
+   "pt": "Ninguém está a salvo! Ninguém está a salvo, ninguém mais está a salvo, e o que eu vou fazer..."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Are you crazy! I put three rounds from my Desert Eagle into it, and it\r\n didn't even flinch!",
+   "pt": "Está maluco?! Acertei três tiros da minha Desert Eagle nele, e ele nem se abalou!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I don't care if it's a mutant, an alien, or a demon from Hell, I never\r\n want to see another one of those things as long as I live!",
+   "pt": "Não me importo se é um mutante, um alienígena ou um demônio do Inferno, nunca mais quero ver uma dessas coisas enquanto eu viver!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm just a guard, dammit! Don't blame me! And they pay me well! I don't\r\n have any problems with them!",
+   "pt": "Sou só um guarda, droga! Não me culpe! E eles me pagam bem! Não tenho problema nenhum com eles!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Como posso ajudar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Death Claws got 'em. I just thought they were stories, but . . . you\r\n wouldn't believe how big they are, or how fast. First we smelled them, then\r\n they came over the ridge and tore into us. We all ran, and somehow I got away.",
+   "pt": "Os Destroçadores pegaram eles. Eu achava que era só história, mas... você não acreditaria no tamanho deles, nem na velocidade. Primeiro sentimos o cheiro, depois eles apareceram por cima da elevação e nos atacaram. Todo mundo correu e, de algum jeito, eu escapei."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Trent, Trent Barrister. I live in the Hub. Lately work's been getting\r\n scarce, and I'm a pretty good shot, so I hired myself as a guard to the Water\r\n Merchants. Pay's good, the risk's low - or so I thought.",
+   "pt": "Trent, Trent Barrister. Moro no Hub. Ultimamente o trabalho anda escasso, e eu sou muito bom de mira, então me contratei como guarda dos Water Merchants. A paga é boa, o risco é baixo... ou foi o que pensei."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I haven't a clue. That's old tech, ain't it? I suppose scavengers might\r\n find one, now and a gain, but I wouldn't begin to know where to look. No\r\n one uses them any more - do they?",
+   "pt": "Não faço ideia. É tecnologia antiga, não é? Suponho que saqueadores possam achar um de vez em quando, mas eu não saberia nem por onde começar a procurar. Ninguém mais usa isso... usa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "They're huge. Like big lizards, but leathery. Huge claws, and teeth, huge\r\n horns and they love the taste of humans. And fast, God they're fast. I'm just\r\n glad they decided not to chase me, or I'd be dead.",
+   "pt": "São enormes. Como lagartos grandes, mas com pele de couro. Garras enormes, dentes, chifres enormes, e adoram o gosto de humanos. E rápidos, meu Deus, como são rápidos. Ainda bem que decidiram não me perseguir, senão eu estaria morto."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks. Maybe what happened was just a misunderstanding. I don't have\r\n much money, but it's yours now.",
+   "pt": "Obrigado. Talvez o que aconteceu tenha sido só um mal-entendido. Não tenho muito dinheiro, mas agora é seu."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks. Oh God, that's good . . . I don't have much money, but it's yours\r\n now.",
+   "pt": "Obrigado. Ah, meu Deus, que bom... Não tenho muito dinheiro, mas agora é seu."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Thanks. Maybe what happened was just a misunderstanding. I don't have much\r\n money, but . . . damn! I must have dropped it. It's yours now.",
+   "pt": "Obrigado. Talvez o que aconteceu tenha sido só um mal-entendido. Não tenho muito dinheiro, mas... droga! Devo ter deixado cair. Agora é seu."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Thanks. Oh God, that's good . . . I don't have much money, but . . . damn!\r\n I must have dropped it. It's yours now.",
+   "pt": "Obrigado. Ah, meu Deus, que bom... Não tenho muito dinheiro, mas... droga! Devo ter deixado cair. Agora é seu."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Help me!",
+   "pt": "Me ajude!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "The smell of death, my friend. The smell of death . . .",
+   "pt": "O cheiro da morte, sabe? O cheiro da morte..."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The smell of death, my friend. The smell of death . . .",
+   "pt": "O cheiro da morte, sabe? O cheiro da morte..."
+  }
+ ]
+}

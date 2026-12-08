@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/ARMOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see damaged Power Armor.",
+   "pt": "Você vê uma Armadura Potente danificada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You cannot use this until it is repaired.",
+   "pt": "Você não pode usar isto até que seja consertado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It seems to be missing a part that you can't find.",
+   "pt": "Parece que falta uma peça que você não consegue encontrar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It is obvious that you do not yet have the skill to repair this.",
+   "pt": "É óbvio que você ainda não tem a perícia para consertar isto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You repair the armor.",
+   "pt": "Você conserta a armadura."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "That does nothing.",
+   "pt": "Isso não adianta nada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You fail to repair the armor.",
+   "pt": "Você não consegue consertar a armadura."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " experience points for repairing the power armor.",
+   "pt": " pontos de experiência por consertar a Armadura Potente."
+  }
+ ]
+}

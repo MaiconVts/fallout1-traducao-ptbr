@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/MUTEJAR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You notice some oddly shaped fruit inside the jar.",
+   "pt": "Você nota algumas frutas de formato estranho dentro do pote."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You take the odd fruit from the jar.",
+   "pt": "Você pega a fruta estranha do pote."
+  }
+ ]
+}

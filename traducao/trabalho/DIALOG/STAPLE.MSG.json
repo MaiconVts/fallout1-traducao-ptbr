@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/STAPLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mrs. Stapleton, the librarian.",
+   "pt": "Você vê a Sra. Stapleton, a bibliotecária."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a middle-aged woman.",
+   "pt": "Você vê uma mulher de meia-idade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi, Welcome to the Library.  I don't think I have seen you around these parts\r\n before.   What might you be looking for in the way of knowledge?",
+   "pt": "Olá, boas-vindas à Biblioteca. Não me lembro de ter visto você por aqui antes. Que tipo de conhecimento está procurando?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Good to see you again.  What might you be looking for today?",
+   "pt": "Bom ver você de novo. O que está procurando hoje?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you have in the way of books?",
+   "pt": "Que tipo de livro você tem?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I am looking for a Water Chip.",
+   "pt": "Estou procurando um Chip de Água."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nothing, but thanks.",
+   "pt": "Nada, mas valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, let me show you my selection.",
+   "pt": "Bem, deixe-me mostrar a minha seleção."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, in my studies I have come across some references to such things.  Actually\r\n I have in my posession a Holodisk that contains a certain amount of information that you\r\n might find useful.",
+   "pt": "Bem, nos meus estudos encontrei algumas referências a isso. Na verdade, tenho em meu poder um Holodisco que contém uma certa quantidade de informações que talvez sejam úteis para você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "A Holodisk, what is that?",
+   "pt": "Um Holodisco? O que é isso?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Can I have the Holodisk?",
+   "pt": "Posso ficar com o Holodisco?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "A Holodisk contains information on it, but it can only be read by a certain number\r\n of electronic devices.  I see that you have a PIP Boy. You can use that to decode, review,\r\n and store the information that a Holodisk contains.",
+   "pt": "Um Holodisco contém informações, mas só pode ser lido por alguns aparelhos eletrônicos. Vejo que você tem um Pip-Boy. Pode usá-lo para decodificar, revisar e armazenar as informações de um Holodisco."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sounds great! Can I have the Holodisk?",
+   "pt": "Parece ótimo! Posso ficar com o Holodisco?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Information is hard to come by in this day and age.  I will need to charge you 750\r\n Hub Bucks for the disk.",
+   "pt": "Informação é difícil de conseguir nos dias de hoje. Vou precisar cobrar 750 Hub Bucks pelo disco."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sounds good. Here's the money.",
+   "pt": "Parece bom. Aqui está o dinheiro."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Now that looks like a worn Holodisk if I've ever seen one.  I'll give you 500 for\r\n it.",
+   "pt": "Isso aí parece um Holodisco gasto, se é que já vi algum. Dou 500 por ele."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How about I take a blowtorch to this whole place instead! Huh lady?!",
+   "pt": "E que tal eu pegar um maçarico e acabar com este lugar inteiro, hein, dona?!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sorry, don't have the cash.",
+   "pt": "Desculpe, não tenho o dinheiro."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I am sorry but I can only accept the full amount for the Holodisk.  Please return\r\n when you have that amount.",
+   "pt": "Sinto muito, mas só posso aceitar o valor total pelo Holodisco. Volte quando tiver essa quantia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I am sorry, but you wil need to keep your pyromaniacal tendencies to yourself.\r\n Please leave.",
+   "pt": "Sinto muito, mas você vai precisar guardar essas suas tendências piromaníacas para si. Por favor, saia."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[Mrs Stapleton takes your money.]",
+   "pt": "[A Sra. Stapleton pega o seu dinheiro.]"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You are right, the Disk has seen better days.  Since that is the case, I will\r\n accept 500 instead of my original price. [Mrs Stapleton takes your money.]",
+   "pt": "Você tem razão, o disco já viu dias melhores. Sendo assim, aceito 500 em vez do preço original. [A Sra. Stapleton pega o seu dinheiro.]"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Normally, I do not give in to such methods, but to protect my collection from such\r\n a threat I will give you the Disk.  In exchange, I would ask that you never return here.",
+   "pt": "Normalmente não cedo a esse tipo de método, mas, para proteger a minha coleção de tal ameaça, vou lhe dar o disco. Em troca, peço que nunca mais volte aqui."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "As I may have explained, you will need to use this and then access the information\r\n through your PIP Boy.  [Mrs. Stapleton hands you the Holodisk]",
+   "pt": "Como já devo ter explicado, você vai precisar usar isto e depois acessar as informações pelo seu Pip-Boy. [A Sra. Stapleton entrega o Holodisco]"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You will have to excuse me, but I have research to do.",
+   "pt": "Com licença, mas tenho pesquisas a fazer."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ruk?",
+   "pt": "Ruk?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm sorry, I don't understand you.  Somewhere I have a Holodisk on learning the English language, if you're intersted.",
+   "pt": "Sinto muito, não entendo você. Em algum lugar tenho um Holodisco sobre como aprender inglês, se tiver interesse."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Do you have a set of Chemistry journals?  Miles in Adytum said you might.",
+   "pt": "Você tem uma coleção de periódicos de Química? O Miles, em Adytum, disse que talvez tivesse."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Yes, I've heard from Miles and I have the ones he's looking for.  They will cost you 750 bucks.",
+   "pt": "Sim, tive notícias do Miles e tenho os que ele procura. Vão custar 750 pratas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Here you are, sir.  Say hello to Miles for me.",
+   "pt": "Aqui está. Mande lembranças ao Miles por mim."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I'm sorry, but you don't have enough money.  Please return when you have the money.",
+   "pt": "Sinto muito, mas você não tem dinheiro suficiente. Volte quando tiver."
+  }
+ ]
+}

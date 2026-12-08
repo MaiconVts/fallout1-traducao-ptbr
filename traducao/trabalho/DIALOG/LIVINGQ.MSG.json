@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/LIVINGQ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Vault living quarters. It is a standard design\r\n from the time before the War.",
+   "pt": "Estes são os alojamentos do Refúgio. É um projeto padrão da época anterior à Guerra."
+  }
+ ]
+}

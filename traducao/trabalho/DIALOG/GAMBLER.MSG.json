@@ -1,0 +1,271 @@
+{
+ "arquivo": "DIALOG/GAMBLER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a seedy-looking Mexican man with slick hair.",
+   "pt": "Você vê um mexicano de aparência suspeita, com cabelo engomado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Hernandez, the rascally gambler.",
+   "pt": "Você vê Hernandez, o jogador malandro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Oye, muchacho, allow me to introduce myself. I am Hernandez,\r\n a man of mucho gusto! You look like you are new here. Please,\r\n allow me to be your informant to the casino.",
+   "pt": "Oye, muchacho, permita que eu me apresente. Eu sou Hernandez, um homem de mucho gusto! Parece que você chegou há pouco por aqui. Por favor, permita que eu seja o seu informante do cassino."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Can you tell me about the casino?",
+   "pt": "Pode me falar do cassino?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Bloo?",
+   "pt": "Bloo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "But of course! This fine establishment is run by\r\n the famous Gizmo. A true visionary and a very wealthy\r\n man.",
+   "pt": "Mas é claro! Este fino estabelecimento é dirigido pelo famoso Gizmo. Um verdadeiro visionário e um homem muito rico."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You say Gizmo is a visionary. What's his vision?",
+   "pt": "Você diz que Gizmo é um visionário. Qual é a visão dele?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What are the odds like on the games here?",
+   "pt": "Como são as chances nos jogos daqui?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "My friend, I hate to impose, but perhaps you could assist me.\r\n I have developed a sure-fire system, because I have discovered\r\n how Gizmo runs his tables, but I do not have the caps to\r\n play.",
+   "pt": "Meu amigo, odeio incomodar, mas talvez você possa me ajudar. Desenvolvi um sistema infalível, porque descobri como Gizmo comanda as mesas, mas não tenho as Tampas para jogar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": " [You get the feeling that he's trying to scam you.]",
+   "pt": " [Você tem a impressão de que ele está tentando aplicar um golpe em você.]"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Perhaps you can spare a few caps? I guarantee success.",
+   "pt": "Talvez você possa me ceder algumas Tampas? Garanto o sucesso."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sure, sounds good.",
+   "pt": "Claro, parece bom."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I think you're lying. You're trying to scam me.",
+   "pt": "Acho que você está mentindo. Está tentando me enganar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sorry, mi amigo. Hey, let me show you a neat game . . .",
+   "pt": "Sinto muito, mi amigo. Ei, deixa eu te mostrar um joguinho legal..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Thank you very much, mi amigo! In a few days I shall be able\r\n to pay you back, with interest. My system is slow, you see,\r\n it requires much patience, but it will most certainly reap\r\n great profits!",
+   "pt": "Muito obrigado, mi amigo! Em poucos dias poderei pagar a você, com juros. Meu sistema é lento, entende, exige muita paciência, mas com certeza vai render grandes lucros!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Very well, but I guarantee success! If you want to get in\r\n on the riches just waiting, come back soon, or I will find\r\n another partner!",
+   "pt": "Muito bem, mas garanto o sucesso! Se quer participar das riquezas que estão esperando, volte logo, ou arranjarei outro sócio!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "My friend, I see you are a man of much taste, as well.\r\n Perhaps a simple game of dice?",
+   "pt": "Meu amigo, vejo que você também tem muito bom gosto. Talvez um simples jogo de dados?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "All right!",
+   "pt": "Beleza!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No, thanks, I'd rather try something else.",
+   "pt": "Não, valeu, prefiro tentar outra coisa."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Gizmo had a dream of setting up a place where people\r\n could meet and enjoy themselves. He had the ambition to\r\n make it happen. The result is the casino you see here.",
+   "pt": "Gizmo sonhava em montar um lugar onde as pessoas pudessem se encontrar e se divertir. Teve a ambição de realizar isso. O resultado é o cassino que você vê aqui."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "He gives people a chance to shrug off their cares in the\r\n broken world outside. And he brings money into Junktown!",
+   "pt": "Ele dá às pessoas uma chance de esquecer as preocupações do mundo destruído lá fora. E ainda traz dinheiro para Junktown!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sounds like a good idea.",
+   "pt": "Parece uma boa ideia."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Life's hard enough. I don't trust the motives of someone\r\n who would encourage people to lose their money.",
+   "pt": "A vida já é difícil o bastante. Não confio nos motivos de quem incentiva as pessoas a perderem dinheiro."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You obviously don't share Gizmo's brilliance. This place\r\n is a respite from the harshness of everyday life.",
+   "pt": "Você obviamente não compartilha da genialidade de Gizmo. Este lugar é uma pausa na dureza do dia a dia."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Well, Gizmo runs a pretty good house, although the games are,\r\n how shall we say, rather weighted towards the house.\r\n It's not like his dealers cheat, though. But unless you have\r\n a system, like me, you will need to be very clever.",
+   "pt": "Bem, Gizmo comanda uma casa muito boa, embora os jogos sejam, como dizer, bastante favoráveis à casa. Não que os carteadores dele trapaceiem. Mas, a menos que você tenha um sistema, como eu, precisará ser muito esperto."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "How is your system coming?",
+   "pt": "Como vai o seu sistema?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "My system is developing slowly. I have living expenses\r\n and such, you know, but it is working!",
+   "pt": "Meu sistema está se desenvolvendo devagar. Tenho despesas de moradia e coisas assim, sabe, mas está funcionando!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That's great!",
+   "pt": "Que ótimo!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I think that you are a liar and a cheat. Where's my money?",
+   "pt": "Acho que você é um mentiroso e um trapaceiro. Cadê o meu dinheiro?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "So, you think you have tumbled to me, eh? Well, you won't\r\n get anything from me!",
+   "pt": "Então acha que me descobriu, é? Pois não vai conseguir nada de mim!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Buenos dias, my friend! What can I do for you today?",
+   "pt": "Buenos dias, mi amigo! O que posso fazer por você hoje?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Buenos dias, my friend! What can I do for you today?",
+   "pt": "Buenos dias, mi amigo! O que posso fazer por você hoje?"
+  }
+ ]
+}

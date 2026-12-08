@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/VBROKELV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You notice a sign on the door saying that the elevator is out of order.",
+   "pt": "Você nota um aviso na porta dizendo que o elevador está fora de serviço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a sign on the door stating that it is out of order.",
+   "pt": "Você vê um aviso na porta informando que está fora de serviço."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A sign says: Warning: Elevator Shaft under construction. Please use other elevator.",
+   "pt": "Um aviso diz: Atenção: poço do elevador em obras. Use o outro elevador."
+  }
+ ]
+}

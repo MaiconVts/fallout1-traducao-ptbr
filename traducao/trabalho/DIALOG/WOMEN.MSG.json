@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/WOMEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a bruised and battered woman.",
+   "pt": "Você vê uma mulher machucada e ferida."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "No please don't!",
+   "pt": "Não, por favor, não!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "[sobs uncontrollably]",
+   "pt": "[soluça sem parar]"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "[whispers]Please help me!",
+   "pt": "[sussurra]Por favor, me ajude!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Thank you for saving me.",
+   "pt": "Obrigada por me salvar."
+  }
+ ]
+}

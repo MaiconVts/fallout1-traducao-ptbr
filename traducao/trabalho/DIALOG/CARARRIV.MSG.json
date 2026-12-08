@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/CARARRIV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You help finish unloading the caravan and are handed ",
+   "pt": "Você ajuda a terminar de descarregar a caravana e recebe "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " caps.",
+   "pt": " Tampas."
+  }
+ ]
+}

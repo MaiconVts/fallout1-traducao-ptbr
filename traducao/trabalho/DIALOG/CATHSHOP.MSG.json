@@ -1,0 +1,271 @@
+{
+ "arquivo": "DIALOG/CATHSHOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a shopkeeper.",
+   "pt": "Você vê um lojista."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The Holy Flame does not appreciate thieves and scoundrels in his\r\n house of worship.  You will be punished!",
+   "pt": "A Chama Sagrada não aprecia ladrões e canalhas na sua casa de adoração. Você sofrerá punição!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I wasn't stealing from you, honest!",
+   "pt": "Eu não estava roubando nada de você, juro!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why don't you tell the Holy Flame when you see him after your 'punishment.'",
+   "pt": "Por que não conta isso à Chama Sagrada quando encontrá-la depois da sua \"punição\"?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I care not for your lies, neither shall the Master.",
+   "pt": "Não me importo com as suas mentiras, e o Mestre também não se importará."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm sorry the shop is closed.",
+   "pt": "Sinto muito, a loja está fechada."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nugga.",
+   "pt": "Nuga."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Thanks for nothing.",
+   "pt": "Valeu por nada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Why is that?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Don't mention it.",
+   "pt": "Não há de quê."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "The Children do not have to deal with your kind.  And you've been\r\n causing us a serious problem. I would like you to go away before I\r\n have to call in reinforcements.",
+   "pt": "A Prole não precisa lidar com gente da sua espécie. E você tem nos causado um sério problema. Prefiro que vá embora antes que eu precise chamar reforços."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You don't have to do that. I'm your friend.",
+   "pt": "Você não precisa fazer isso. Estou do seu lado."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I refuse to deal with those that use weapons to make demands.  We\r\n Children have grown beyond the simple use of guns and weapons.",
+   "pt": "Recuso-me a negociar com quem usa armas para fazer exigências. Nós, da Prole, evoluímos além do simples uso de armas de fogo e armamentos."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Gun control fascist nut!",
+   "pt": "Maluco fascista do controle de armas!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Let me holster it and we can barter in peace.",
+   "pt": "Deixe-me guardar a arma e podemos negociar em paz."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Good, I'd like that. I'd be happy to do business with you.",
+   "pt": "Ótimo, eu gostaria disso. Terei prazer em fazer negócios com você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Greetings, my fellow Child.  How can I help you?",
+   "pt": "Saudações, membro da Prole. Em que posso ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Lugga!?",
+   "pt": "Luga!?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What do you have to trade?",
+   "pt": "O que você tem para negociar?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thanks. See you later, alligator.",
+   "pt": "Valeu. Até logo, jacaré."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm sorry. Perhaps we can just make a deal.",
+   "pt": "Sinto muito. Talvez possamos simplesmente fazer um acordo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Brye!",
+   "pt": "Cumpa!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "After a while, crocodile. I can't believe I just said that.",
+   "pt": "Até mais, crocodilo. Não acredito que acabei de dizer isso."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Greetings! How can I help you? I do hope that you will take a moment\r\n to realize the significance of any future decisions you might make in\r\n regards to your soul...",
+   "pt": "Saudações! Em que posso ajudar? Espero que você reserve um momento para perceber a importância de qualquer decisão futura que possa tomar a respeito da sua alma..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Baarta!",
+   "pt": "Baarta!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What do you have to trade?",
+   "pt": "O que você tem para negociar?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Where can I get one of those fancy robes of yours...",
+   "pt": "Onde posso arranjar uma daquelas suas túnicas chiques..."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Only trusted members of the Cathedral are allowed to wear the holy purple.",
+   "pt": "Só membros de confiança da Catedral podem usar o púrpura sagrado."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I guess that answers my question, thanks!",
+   "pt": "Acho que isso responde à minha pergunta, valeu!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Stuck up fool. I guess I will have to take yours!",
+   "pt": "Idiota convencido. Acho que vou ter de pegar a sua!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Oh, well. What do you have to trade?",
+   "pt": "Ah, bem. O que você tem para negociar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, stuff to pander to the rubes who walk in the door.  Nothing too special.\r\n Go ahead, take a look.",
+   "pt": "Ah, coisas para agradar os trouxas que entram pela porta. Nada de muito especial. Fique à vontade, dê uma olhada."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thanks, see you later.",
+   "pt": "Valeu, até mais."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "We have all sorts of special items to remember your trip to the Cathedral.\r\n These memories can't be bought cheaply, you understand.",
+   "pt": "Temos todo tipo de item especial para recordar a sua visita à Catedral. Essas lembranças não saem barato, entende."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks...",
+   "pt": "Valeu..."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You're welcome. Have pleasant days for the rest of your life.",
+   "pt": "De nada. Tenha dias agradáveis pelo resto da sua vida."
+  }
+ ]
+}

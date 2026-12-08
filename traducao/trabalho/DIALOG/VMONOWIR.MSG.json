@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/VMONOWIR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You notice and manage to avoid a monofilament wire strung across the\r\n corridor.",
+   "pt": "Você nota e consegue evitar um fio de monofilamento esticado pelo corredor."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You feel intense pain in your legs. You've been sliced wide open by a\r\n monofilament wire.",
+   "pt": "Você sente uma dor intensa nas pernas. Um fio de monofilamento abriu as suas pernas de ponta a ponta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It severely damages your right leg.",
+   "pt": "Isso fere gravemente a sua perna direita."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It severely damages your left leg.",
+   "pt": "Isso fere gravemente a sua perna esquerda."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You disarm the monofilament wire trap and safely dispose of the wire\r\n before you slice your hands open.",
+   "pt": "Você desarma a armadilha de fio de monofilamento e descarta o fio com segurança antes de cortar as mãos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You try to disarm the wire, but can't get a good handle on it. You pull\r\n back before it cuts you.",
+   "pt": "Você tenta desarmar o fio, mas não consegue segurá-lo direito. Você recua antes que ele corte você."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You try to disarm the wire, but slip and cut yourself with it.",
+   "pt": "Você tenta desarmar o fio, mas escorrega e se corta com ele."
+  }
+ ]
+}

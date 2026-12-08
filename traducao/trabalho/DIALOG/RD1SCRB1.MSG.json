@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/RD1SCRB1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Knight.",
+   "pt": "Você vê um Cavaleiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Scribe.",
+   "pt": "Você vê um Escriba."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Haven't I seen you before?",
+   "pt": "Eu já não vi você antes?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This is my room, please leave.",
+   "pt": "Este é o meu quarto, por favor, saia."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Please leave my room.",
+   "pt": "Por favor, saia do meu quarto."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This isn't your room.",
+   "pt": "Este não é o seu quarto."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Initiate rooming is on the second level.",
+   "pt": "Os dormitórios dos Iniciantes ficam no segundo andar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Are you lost?",
+   "pt": "Você se perdeu?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I believe your quarters are on level two.",
+   "pt": "Acredito que os seus aposentos fiquem no andar dois."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'd appreciate some privacy.",
+   "pt": "Eu agradeceria um pouco de privacidade."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hi there, nice to see you.",
+   "pt": "Olá, prazer em ver você."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 14,
+   "n": 200,
+   "som": "",
+   "en": "Hi",
+   "pt": "Oi"
+  },
+  {
+   "i": 15,
+   "n": 201,
+   "som": "",
+   "en": "Hello",
+   "pt": "Olá"
+  },
+  {
+   "i": 16,
+   "n": 202,
+   "som": "",
+   "en": "Good day",
+   "pt": "Bom dia"
+  },
+  {
+   "i": 17,
+   "n": 203,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 18,
+   "n": 204,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 19,
+   "n": 205,
+   "som": "",
+   "en": "Whats up?",
+   "pt": "E aí?"
+  },
+  {
+   "i": 20,
+   "n": 206,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 21,
+   "n": 207,
+   "som": "",
+   "en": "You want something?",
+   "pt": "Quer alguma coisa?"
+  },
+  {
+   "i": 22,
+   "n": 209,
+   "som": "",
+   "en": "Go away",
+   "pt": "Vá embora"
+  },
+  {
+   "i": 23,
+   "n": 210,
+   "som": "",
+   "en": "Stop bothering me",
+   "pt": "Pare de me incomodar"
+  },
+  {
+   "i": 24,
+   "n": 211,
+   "som": "",
+   "en": "Leave me alone",
+   "pt": "Deixe-me em paz"
+  },
+  {
+   "i": 25,
+   "n": 212,
+   "som": "",
+   "en": "You are annoying me",
+   "pt": "Você está me irritando"
+  },
+  {
+   "i": 26,
+   "n": 213,
+   "som": "",
+   "en": "He ignores you",
+   "pt": "Ele ignora você"
+  },
+  {
+   "i": 27,
+   "n": 214,
+   "som": "",
+   "en": "She ignores you",
+   "pt": "Ela ignora você"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/JULIANNA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Julianna.",
+   "pt": "Você vê Julianna."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a simple Adytowner.",
+   "pt": "Você vê uma moradora simples de Adytum."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Erf.",
+   "pt": "Erf."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I have a message from Romero.",
+   "pt": "Tenho uma mensagem do Romero."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "May I ask your name, miss?",
+   "pt": "Posso perguntar o seu nome, senhorita?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm Julianna.",
+   "pt": "Sou Julianna."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Do you have a job here?",
+   "pt": "Você tem um trabalho aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can I ask a little about your town?",
+   "pt": "Posso perguntar um pouco sobre a sua cidade?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I do what Caleb asks. But I am really only able to do a little farming.\r\n I don't have the skills to help Smitty or Miles out.",
+   "pt": "Faço o que o Caleb pede. Mas na verdade só consigo fazer um pouco de lavoura. Não tenho a habilidade para ajudar o Smitty nem o Miles."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Tell me a bit about those others you mentioned.",
+   "pt": "Conte um pouco sobre essas outras pessoas que você mencionou."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "We survive, and the Regulators make sure that nothing happens to hurt us.\r\n Mostly by not letting us out of here.",
+   "pt": "Nós sobrevivemos, e os Regulators garantem que nada aconteça para nos machucar. Principalmente não deixando a gente sair daqui."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well, Miles does chemistry, and he makes bullets and things.\r\n Smitty is a craftsman who builds things like pots and knives.",
+   "pt": "Bom, o Miles trabalha com química e faz balas e outras coisas. O Smitty é um artesão que faz coisas como panelas e facas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You have a message from Romero? What is it?",
+   "pt": "Você tem uma mensagem do Romero? Qual é?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "He says that he's through with you.",
+   "pt": "Ele diz que acabou com você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "He says that he sends his love.",
+   "pt": "Ele manda o seu amor."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "He sent this locket as a token.",
+   "pt": "Ele mandou este medalhão como lembrança."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No . . . it can't be true . . . I . . .",
+   "pt": "Não... não pode ser verdade... eu..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Did he do nothing else?",
+   "pt": "Ele não fez mais nada?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, desculpe."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh yeah, he sent this locket.",
+   "pt": "Ah, sim, ele mandou este medalhão."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How romantic! Oh, I must see him somehow! If only . . .\r\n perhaps . . . maybe Lorraine can bring him a message . . .",
+   "pt": "Que romântico! Ah, preciso vê-lo de algum jeito! Se ao menos... quem sabe... talvez a Lorraine possa levar uma mensagem a ele..."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh! Thank you so much for your help! We have decided\r\n to live here now, with the Followers, in peace.\r\n Thank you for supporting our love.",
+   "pt": "Ah! Muito obrigada pela ajuda! Decidimos viver aqui agora, com os Seguidores, em paz. Obrigada por apoiar o nosso amor."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I cannot live without him!",
+   "pt": "Não posso viver sem ele!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Julianna draws a knife and plunges it into herself!",
+   "pt": "Julianna saca uma faca e a crava em si mesma!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You gain 250 for assisting the star-crossed lovers with the delivery of\r\n Romero's locket to Julianna.",
+   "pt": "Você ganha 250 pontos de experiência por ajudar os amantes desafortunados a entregar o medalhão do Romero à Julianna."
+  }
+ ]
+}

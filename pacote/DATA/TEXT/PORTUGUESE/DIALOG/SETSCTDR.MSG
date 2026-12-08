@@ -1,0 +1,10 @@
+{100}{}{Você encontra um dispositivo explosivo rudimentar no batente da porta.}
+{101}{}{Você aciona uma armadilha explosiva!}
+{102}{}{Você desarma a armadilha.}
+{103}{}{Você não desarmou a armadilha.}
+{104}{}{Você aciona o explosivo sem querer!}
+{105}{}{Você aciona o explosivo sem querer: teve esperteza para achá-lo, mas não o bastante para deixá-lo em paz.}
+{106}{}{Ooof!}
+{107}{}{Aargh!}
+{200}{}{Você ganhou }
+{201}{}{ pontos de experiência por encontrar a porta secreta.}

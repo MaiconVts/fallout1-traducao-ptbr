@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/LOSER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Got any food?",
+   "pt": "Tem comida aí?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Boy, am I hungry. I wish I had some brahmin burgers.",
+   "pt": "Nossa, como estou com fome. Queria ter uns hambúrgueres de Brahmin."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Please, mister, give me some food.",
+   "pt": "Por favor, me dê um pouco de comida."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Please, ma'am, give me some food.",
+   "pt": "Por favor, senhora, me dê comida."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I really wish I could find some food around here.",
+   "pt": "Eu queria muito achar comida por aqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I am starving!",
+   "pt": "Estou morrendo de fome!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I will work for food.",
+   "pt": "Eu trabalho por comida."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Foooood . . . give food now!",
+   "pt": "Cooomida... dá comida agora!"
+  }
+ ]
+}

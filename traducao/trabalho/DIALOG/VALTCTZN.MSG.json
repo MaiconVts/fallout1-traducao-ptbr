@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/VALTCTZN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a citizen of Vault 13.",
+   "pt": "Você vê um cidadão do Refúgio 13."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What is the outside world like?",
+   "pt": "Como é o mundo lá fora?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You must be brave to venture outside the Vault.",
+   "pt": "É preciso ter coragem para se aventurar fora do Refúgio."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The Overseer says that the outside world is dangerous.",
+   "pt": "O Supervisor diz que o mundo lá fora é perigoso."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Be careful while traveling outside the Vault.",
+   "pt": "Tome cuidado ao viajar fora do Refúgio."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Don't forget to see the medic if you are hurt.",
+   "pt": "Não se esqueça de procurar o médico se você se machucar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The Overseer makes sure everyone is well cared for in the Vault.",
+   "pt": "O Supervisor garante que todos no Refúgio sejam bem cuidados."
+  }
+ ]
+}

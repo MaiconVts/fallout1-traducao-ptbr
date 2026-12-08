@@ -1,0 +1,9 @@
+{100}{}{Você vê uma Armadura Potente danificada.}
+{101}{}{Você não pode usar isto até que seja consertado.}
+{102}{}{Parece que falta uma peça que você não consegue encontrar.}
+{103}{}{É óbvio que você ainda não tem a perícia para consertar isto.}
+{104}{}{Você conserta a armadura.}
+{105}{}{Isso não adianta nada.}
+{106}{}{Você não consegue consertar a armadura.}
+{107}{}{Você ganha }
+{108}{}{ pontos de experiência por consertar a Armadura Potente.}

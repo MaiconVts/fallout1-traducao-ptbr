@@ -1,0 +1,439 @@
+{
+ "arquivo": "DIALOG/FRANCIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sister Francis.",
+   "pt": "Você vê a Irmã Francis."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi! Oh, it's you! I hope you're not here to kill me. If you don't mind,\r\n could you wait until after I finish meditating?",
+   "pt": "Oi! Ah, é você! Espero que não tenha vindo me matar. Se não se importar, poderia esperar até eu terminar de meditar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Oh, it's you again. I don't mean to be rude, but I am meditating . . .",
+   "pt": "Ah, é você de novo. Não quero ser grosseira, mas estou meditando..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Excuse me, could you put away your weapon? I can't meditate on peace\r\n when I'm, like, uh, staring certain death in the face. Thank you very much.",
+   "pt": "Com licença, poderia guardar a sua arma? Eu não consigo meditar sobre a paz quando estou, tipo, ah, encarando a morte certa. Muito obrigada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You know, there are people who say really bad things about you.\r\n You ought to do something about that . . .",
+   "pt": "Sabe, tem gente que diz coisas bem ruins sobre você. Você devia fazer alguma coisa a respeito..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hi. I'm meditating. Did you notice? Can I help you?",
+   "pt": "Oi. Estou meditando. Você percebeu? Posso ajudar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Sure. You notice anything unusual around here?",
+   "pt": "Claro. Você notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Care to share any favorite meditations with me?",
+   "pt": "Quer compartilhar comigo alguma das suas meditações favoritas?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Where can I find the Master?",
+   "pt": "Onde posso encontrar o Mestre?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm looking for large quantities of liquor. I'd like to remove them\r\n from the premises . . .",
+   "pt": "Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Got any ammo?",
+   "pt": "Tem munição?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hep! Me hep?",
+   "pt": "Ajuda! Eu ajuda?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hello, brother. Can I help you?",
+   "pt": "Olá, irmão. Posso ajudar?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hello, sister. Can I help you?",
+   "pt": "Olá, irmã. Posso ajudar?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure. You notice anything unusual around here?",
+   "pt": "Claro. Você notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Care to share any favorite meditations with me?",
+   "pt": "Quer compartilhar comigo alguma das suas meditações favoritas?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Where can I find the Master?",
+   "pt": "Onde posso encontrar o Mestre?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'm looking for large quantities of liquor. I'd like to remove them\r\n from the premises . . .",
+   "pt": "Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Got any ammo?",
+   "pt": "Tem munição?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hep! Me hep?",
+   "pt": "Ajuda! Eu ajuda?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Sure. You notice anything unusual around here?",
+   "pt": "Claro. Você notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Care to share any favorite meditations with me?",
+   "pt": "Quer compartilhar comigo alguma das suas meditações favoritas?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Where can I find the Master?",
+   "pt": "Onde posso encontrar o Mestre?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm looking for large quantities of liquor. I'd like to remove them from\r\n the premises . . .",
+   "pt": "Estou procurando grandes quantidades de bebida. Gostaria de tirá-las daqui..."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Got any ammo?",
+   "pt": "Tem munição?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hep! Me hep?",
+   "pt": "Ajuda! Eu ajuda?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Well, Father Morpheus hasn't given any sermons in such a long time. It's\r\n a pity, because I so love his speeches and everybody seems to be very\r\n busy with some Crusade.",
+   "pt": "Bem, o Padre Morpheus não faz um sermão há tanto tempo. É uma pena, porque eu adoro os discursos dele, e todo mundo parece muito ocupado com alguma Cruzada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why I could, but the ones who go through the Servitor process are\r\n so much better than I am . . . Their minds are so much more focused on the\r\n Master than mine. Maybe after I get changed, I'll get better.",
+   "pt": "Bem, eu poderia, mas quem passa pelo processo de Servitor é muito melhor do que eu... A mente deles é muito mais concentrada no Mestre do que a minha. Talvez depois de eu ser transformada eu melhore."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Why, that's Father Morpheus. He's such a good speaker, he really\r\n makes Peace and Unity come to life, and when he talks, I can just see those\r\n Holy Flames!",
+   "pt": "Ora, é o Padre Morpheus. Ele é um orador tão bom, faz a Paz e a Unidade ganharem vida, e quando ele fala eu consigo até ver as Chamas Sagradas!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "That Father Morpheus, he sure can talk; and he's handsome, too!",
+   "pt": "Aquele Padre Morpheus, como sabe falar; e ainda é bonito!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I think that's one of the Inner Mysteries that the priests discuss\r\n upstairs in the Inner Sanctum. I have not been privileged enough for that\r\n revelation yet, but I'm working at it!",
+   "pt": "Acho que isso é um dos Mistérios Internos que os sacerdotes discutem lá em cima, no Santuário Interno. Eu ainda não tive o privilégio dessa revelação, mas estou me esforçando!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "My goodness! Alcohol and chems here! You must be mistaken. The Master\r\n would never tolerate it. He wants all of his followers to keep their minds\r\n healthy and pure.",
+   "pt": "Meu Deus! Álcool e narcos aqui! Deve haver algum engano. O Mestre jamais toleraria isso. Ele quer que todos os seus seguidores mantenham a mente sã e pura."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I think holy ammunition is available in the Cathedral Gift Shoppe . . .",
+   "pt": "Acho que munição sagrada está à venda na Loja de Presentes da Catedral..."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Why no. No help at all. Goodbye.",
+   "pt": "Ora, não. Ajuda nenhuma. Adeus."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hello, brother. No, I've been meditating like a good initiate, waiting\r\n to be christened by the Servitors. I'm sure there's nothing to worry about.",
+   "pt": "Olá, irmão. Não, eu estou meditando como uma boa iniciante, esperando ser batizada pelos Servitors. Tenho certeza de que não há nada com que se preocupar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hello, sister. No I've been meditating like a good initiate, waiting\r\n to be christened by the Servitors. I'm sure there's nothing to worry about.",
+   "pt": "Olá, irmã. Não, eu estou meditando como uma boa iniciante, esperando ser batizada pelos Servitors. Tenho certeza de que não há nada com que se preocupar."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "The Master is my friend. Unity is prosperity. Peace is prosperity.\r\n Peace and Unity come through Obedience. Obedience is proven through\r\n Submission to Authority . . .",
+   "pt": "O Mestre é meu amigo. Unidade é prosperidade. Paz é prosperidade. Paz e Unidade vêm pela Obediência. A Obediência se prova pela Submissão à Autoridade..."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "He who submits will be christened by the Holy Flame, but the faithful\r\n will not be burned. He who goes through Fire without burning shall have\r\n life everlasting . . .",
+   "pt": "Quem se submete será batizado pela Chama Sagrada, mas os fiéis não serão queimados. Quem atravessar o Fogo sem queimar terá vida eterna..."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I hope I didn't miss anything . . .",
+   "pt": "Espero não ter perdido nada..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Is this a trick question? It's the Master, right?",
+   "pt": "Isso é pergunta de pegadinha? É o Mestre, né?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Well I've heard that the Master can be found in Holy Fire, that he\r\n waits below for Unity and Peace, and he lives in the hearts and minds\r\n of all virtuous people . . .",
+   "pt": "Bem, eu ouvi dizer que o Mestre pode ser encontrado no Fogo Sagrado, que ele espera lá embaixo pela Unidade e pela Paz, e que vive no coração e na mente de todas as pessoas virtuosas..."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I'm not sure which of these is a metaphor. Maybe he's everywhere.",
+   "pt": "Não tenho certeza de qual dessas coisas é uma metáfora. Talvez ele esteja em toda parte."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Why brother, nothing so impure profanes the Cathedral. I would let\r\n the high priests know if such sins were being committed.",
+   "pt": "Ora, irmão, nada tão impuro profana a Catedral. Eu avisaria os sumos sacerdotes se tais pecados estivessem sendo cometidos."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Why sister, nothing so impure profanes the Cathedral. I would let\r\n the high priests know if such sins were being committed.",
+   "pt": "Ora, irmã, nada tão impuro profana a Catedral. Eu avisaria os sumos sacerdotes se tais pecados estivessem sendo cometidos."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I am armed, of course, if reason will not sway our enemies,\r\n but I do not arm myself to excess. Is there no ammo in the Gift Shoppe?",
+   "pt": "Estou armada, claro, caso a razão não convença os nossos inimigos, mas não me armo em excesso. Não tem munição na Loja de Presentes?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Oh no, brother, I do not require assistance. Please excuse me.",
+   "pt": "Ah, não, irmão, não preciso de ajuda. Com licença."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Oh no, sister, I do not require assistance. Please excuse me.",
+   "pt": "Ah, não, irmã, não preciso de ajuda. Com licença."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Well, I am told that the Peace and Unity we seek for all creatures\r\n is unusual, but I hope this will not be the case for much longer.",
+   "pt": "Bem, disseram-me que a Paz e a Unidade que buscamos para todas as criaturas são algo incomum, mas espero que isso não dure muito mais."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Now, if you'll excuse me, I must go back to meditating.",
+   "pt": "Agora, com licença, preciso voltar a meditar."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I don't know. Perhaps he will reveal himself in time.",
+   "pt": "Não sei. Talvez ele se revele com o tempo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "[done]",
+   "pt": "[pronto]"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Hello, sir. Can I help you?",
+   "pt": "Olá, senhor. Posso ajudar?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Hello, miss. Can I help you?",
+   "pt": "Olá, senhorita. Posso ajudar?"
+  }
+ ]
+}

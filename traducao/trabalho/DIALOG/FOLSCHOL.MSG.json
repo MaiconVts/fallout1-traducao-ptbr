@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/FOLSCHOL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a studious Follower of the Apocolypse.",
+   "pt": "Você vê um Seguidor do Apocalipse dedicado ao estudo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Please be quite, I am trying to study.",
+   "pt": "Por favor, silêncio, estou tentando estudar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "We seek knowledge to protect us from the Children.",
+   "pt": "Buscamos o conhecimento para nos proteger da Prole."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nicole says that knowledge of our enemies will help us prevail.",
+   "pt": "A Nicole diz que o conhecimento dos nossos inimigos nos ajudará a prevalecer."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Welcome to the Followers of the Apocolypse.  Please respect the sanctity of our Library.",
+   "pt": "Boas-vindas aos Seguidores do Apocalipse. Por favor, respeite a santidade da nossa Biblioteca."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Glorious Day to you.",
+   "pt": "Um dia glorioso para você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "All knowledge is holy.",
+   "pt": "Todo conhecimento é sagrado."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We must protect ourselves.",
+   "pt": "Precisamos nos proteger."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Who knows what goes on below the Children's Cathedral?",
+   "pt": "Quem sabe o que acontece sob a Catedral da Prole?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Knowledge is life.",
+   "pt": "Conhecimento é vida."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nicole helps us understand the holliness of knowledge.",
+   "pt": "A Nicole nos ajuda a compreender a santidade do conhecimento."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nicole drives us to resurrect what has been lost.",
+   "pt": "A Nicole nos impele a ressuscitar o que se perdeu."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I must find that book for Nicole.",
+   "pt": "Preciso achar aquele livro para a Nicole."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Katja must be around here somewhere.  Katja!",
+   "pt": "A Katja deve estar por aqui em algum lugar. Katja!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "The Children have been driven from the Cathedral.",
+   "pt": "A Prole foi expulsa da Catedral."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You were the one, weren't you?",
+   "pt": "Foi você, não foi?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Now, we are safe to discover the knowledge needed to rebuild civilization.",
+   "pt": "Agora podemos descobrir com segurança o conhecimento necessário para reconstruir a civilização."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Isn't it glorious that the Children are no longer a threat?",
+   "pt": "Não é glorioso que a Prole não seja mais uma ameaça?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Glorious Day to you.",
+   "pt": "Um dia glorioso para você."
+  }
+ ]
+}

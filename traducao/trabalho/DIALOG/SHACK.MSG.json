@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/SHACK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is an old shack. It is barely standing,\r\n and seems to have been looted long ago.",
+   "pt": "Este é um velho barraco. Mal se sustenta de pé e parece ter sido saqueado há muito tempo."
+  }
+ ]
+}

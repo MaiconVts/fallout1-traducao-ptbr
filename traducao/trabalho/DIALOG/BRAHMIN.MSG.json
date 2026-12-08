@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/BRAHMIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It's a domesticated animal.",
+   "pt": "É um animal domesticado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There is nothing natural about these cows. The second head\r\n can only be the result of some strange mutation.",
+   "pt": "Não há nada de natural nessas vacas. A segunda cabeça só pode ser resultado de alguma mutação estranha."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Looks normal to you.",
+   "pt": "Parece normal."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Moo.",
+   "pt": "Muuu."
+  }
+ ]
+}

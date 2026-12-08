@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/ALLNONE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mitch of the All-N-One store.",
+   "pt": "Você vê Mitch, da All-N-One Store."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "How may I help you today?",
+   "pt": "Como posso ajudar hoje?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'd like to buy something.",
+   "pt": "Gostaria de comprar alguma coisa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'd like to sell something.",
+   "pt": "Gostaria de vender alguma coisa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nothing. Thanks.",
+   "pt": "Nada. Valeu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Runk.",
+   "pt": "Runk."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Great. Here's what I have.",
+   "pt": "Ótimo. Aqui está o que eu tenho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Great, always looking for new things.",
+   "pt": "Ótimo, estou sempre procurando coisas novas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, I can't understand you. Come back when you get more of a brain.",
+   "pt": "Desculpe, não consigo entender você. Volte quando tiver mais cérebro."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Thanks. Come again.",
+   "pt": "Valeu. Volte sempre."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You see Jake the Arms Dealer.",
+   "pt": "Você vê Jake, o Negociante de Armas."
+  }
+ ]
+}

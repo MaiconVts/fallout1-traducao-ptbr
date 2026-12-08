@@ -1,0 +1,370 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/LAURA.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "laura0m",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá, meu irmão. Posso ajudar neste dia glorioso?"
+  },
+  {
+   "som": "laura0f",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá, minha irmã. Posso ajudar neste dia glorioso?"
+  },
+  {
+   "som": "laura01a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que gentileza a sua, mas não, não sou. Tenho certeza de que você a encontra em outro lugar."
+  },
+  {
+   "som": "laura2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Com certeza sou. Queria alguma coisa?"
+  },
+  {
+   "som": "laura3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nicole? Sinto muito. Não acho que conheça ninguém com esse nome."
+  },
+  {
+   "som": "laura4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desculpe. Eu... eu realmente não sei. Venha comigo até um lugar onde a gente possa conversar."
+  },
+  {
+   "som": "laura9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sinto muito pelo transtorno. Espero que não se aborreça."
+  },
+  {
+   "som": "laura10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tem... certeza? Hã... desculpe a curiosidade, mas parecia que você estava procurando justamente por mim."
+  },
+  {
+   "som": "laura11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu... eu sinto muito, mas esse tipo de atenção me deixa um pouco nervosa. Não sei por quê, é bobagem minha, eu sei. Bem, aproveite o passeio."
+  },
+  {
+   "som": "laura14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, eu mal sou uma autoridade. Você deveria procurar o Morpheus, o Sumo Sacerdote. Tenho certeza de que ele pode ajudar muito mais do que eu."
+  },
+  {
+   "som": "laura15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mas eu só quis dizer... ah... preciso ir agora."
+  },
+  {
+   "som": "laura16g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá de novo! Está só passeando ou posso ajudar?"
+  },
+  {
+   "som": "laura16b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Há... alguma coisa em que eu possa ajudar?"
+  },
+  {
+   "som": "laura16a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não. Já conversamos sobre isso. Terá de procurar em outro lugar."
+  },
+  {
+   "som": "laura21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah... que bom que me encontrou. A Nicole mandou uma lista com as informações que eu deveria descobrir."
+  },
+  {
+   "som": "laura22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hum. São tantas coisas que eu... não sei o que você precisa nem por onde começar. Quer saber algo em particular?"
+  },
+  {
+   "som": "laura24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não é no Santuário Interno que você quer entrar."
+  },
+  {
+   "som": "laura25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu segui o Morpheus por uma escada secreta nos fundos. No fim dela, o homem abre uma porta secreta."
+  },
+  {
+   "som": "laura26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele usa uma chave estranha para abrir e some lá dentro. Nunca tentei segui-lo."
+  },
+  {
+   "som": "laura27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, eu diria que ele a mantém consigo."
+  },
+  {
+   "som": "laura28a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, claro."
+  },
+  {
+   "som": "laura29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Siga-me."
+  },
+  {
+   "som": "laura30a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo, mas temos que andar logo."
+  },
+  {
+   "som": "laura30b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, seja breve."
+  },
+  {
+   "som": "laura31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acredite, se você já viu os Nightkin, saberia por quê. A não ser que não bata bem da cabeça."
+  },
+  {
+   "som": "laura32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, entendi, muito engraçado. Olha só, eu estou no meio disso todo santo dia. Se você tem algum problema com o meu jeito de fazer, guarde para si. Entendeu?"
+  },
+  {
+   "som": "laura33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, pouca coisa. A Prole o adora, e às vezes uma visão enorme dele aparece na nave principal da igreja."
+  },
+  {
+   "som": "laura34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim e não. Um dia eu me esgueirei até a frente e encontrei um aparelho mecânico estranho, com uma lente, debaixo do altar."
+  },
+  {
+   "som": "laura35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hum... acredite, no começo foi mesmo, mas depois me esgueirei até o altar quando ninguém estava vendo e olhei. Tem um aparelho embaixo, com fios e uma lente grande."
+  },
+  {
+   "som": "laura36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então tenho quase certeza de que esse Mestre é de carne e osso. E acho que sei onde ele está."
+  },
+  {
+   "som": "laura37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "De vez em quando, o Morpheus desce por uma escada secreta que leva ao subsolo da Igreja. E entra por uma porta secreta com algum tipo de chave. Acho que o Mestre está lá embaixo."
+  },
+  {
+   "som": "laura38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Agora isso é assustador. O Morpheus prega que a terra deve ser \"purgada dos infiéis\" e outras baboseiras do tipo. Acho que eles planejam dominar tudo!"
+  },
+  {
+   "som": "laura39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, pode ser. Eles têm membros de sobra, e os hospitais das cidades estão abarrotados de armas e explosivos."
+  },
+  {
+   "som": "laura40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Era o que eu pretendia. Na verdade, quando terminarmos aqui, vou para lá."
+  },
+  {
+   "som": "laura41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo. Boa sorte!"
+  },
+  {
+   "som": "laura42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, vou avisar a Nicole. E, com sorte, os Seguidores podem mandar ajuda para as outras cidades."
+  },
+  {
+   "som": "laura43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Adytum... aquela cidade não tem a menor chance."
+  },
+  {
+   "som": "laura44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Prole não acha que somos uma ameaça grande o bastante. Vamos mostrar a eles."
+  },
+  {
+   "som": "laura45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode, chegando até o Mestre. \"Corte a cabeça da cobra e ela não se enrola em você\", como dizia minha avó. Ela era meio difícil de lidar."
+  },
+  {
+   "som": "laura46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles planejam dominar todas as cidades!"
+  },
+  {
+   "som": "laura47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Adytum já caiu. O Hub é o próximo."
+  },
+  {
+   "som": "laura48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mandamos um grupo para ajudar Adytum, e todos foram aniquilados. A Nicole mandou outro para o Hub. Só espero que cheguem a tempo."
+  },
+  {
+   "som": "laura49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles já acabaram com o Hub e Adytum! Acho que os Seguidores são os próximos, então estamos preparando nossa defesa."
+  },
+  {
+   "som": "laura50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Estou aqui para ficar de olho na Prole."
+  },
+  {
+   "som": "laura51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Prole está montando hospitais por todo lado. Hmpf. Acho que estão tentando fazer as pessoas confiarem neles."
+  },
+  {
+   "som": "laura52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, com certeza parece que sim. As pessoas estão correndo para a Igreja deles. Elas não veem que é uma fachada?"
+  },
+  {
+   "som": "laura53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Para começar, as pessoas parecem desaparecer muito por aqui, enquanto o número de Nightkin cresce devagar."
+  },
+  {
+   "som": "laura54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei. É isso que você veio descobrir, não é?"
+  },
+  {
+   "som": "laura55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Encontre o Mestre e acabe com ele!"
+  },
+  {
+   "som": "laura56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hum, espero mesmo que sim. Agora, mais alguma pergunta?"
+  },
+  {
+   "som": "laura57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Na verdade, é uma boa forma de manipular as pessoas, e esse Mestre é muito bom nisso."
+  },
+  {
+   "som": "laura58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como é?"
+  },
+  {
+   "som": "laura59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo, então. Boa sorte!"
+  },
+  {
+   "som": "laura60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã, rá... Esperando desesperadamente que alguém use essa cantada patética comigo."
+  },
+  {
+   "som": "laura61a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então, o que posso fazer por você agora?"
+  },
+  {
+   "som": "laura61b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, o que foi agora?"
+  },
+  {
+   "som": "laura62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que está fazendo? Largue isso!"
+  },
+  {
+   "som": "laura63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei! Saia daqui!"
+  },
+  {
+   "som": "laura64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare com isso!"
+  },
+  {
+   "som": "laura65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que... o que você está fazendo aqui? Precisa sair!"
+  },
+  {
+   "som": "laura67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... não tenho certeza disso. Vá falar com a Nicole."
+  },
+  {
+   "som": "laura67a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não tenho certeza disso. Vá falar com um Sumo Sacerdote."
+  },
+  {
+   "som": "laura74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, aquelas são pessoas terríveis. Não vou falar delas de jeito nenhum!"
+  },
+  {
+   "som": "laura75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, não sei de quem você está falando."
+  },
+  {
+   "som": "laura76a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os outros são tão simpáticos! É maravilhoso aqui. Pertencemos a este lugar, fazemos um bom trabalho..."
+  },
+  {
+   "som": "laura78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, ele é maravilhoso. Ele nos lidera. Você deveria falar com ele!"
+  },
+  {
+   "som": "laura79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, nem sei como descrevê-lo. O Morpheus nos lidera. Ele pode responder melhor à sua pergunta."
+  },
+  {
+   "som": "laura80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nightkin? Não sei do que está falando."
+  },
+  {
+   "som": "laura81",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os quê?"
+  },
+  {
+   "som": "laura82",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É o lugar grande na ponta norte da igreja, onde o Morpheus faz todas as cerimônias. Eu já estive lá, é maravilhoso!"
+  },
+  {
+   "som": "laura83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, você não pode ir lá. É onde o Morpheus medita."
+  },
+  {
+   "som": "laura84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles se provaram para a Igreja. O resto de nós aspira a isso."
+  },
+  {
+   "som": "laura85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São os sumos sacerdotes."
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "arquivo": "DIALOG/CHDSCOUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you an alert scout.",
+   "pt": "Você vê um batedor alerta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Who goes there?",
+   "pt": "Quem vem lá?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Me. Me.",
+   "pt": "Eu. Eu."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who goes where?",
+   "pt": "Quem vai aonde?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I do!",
+   "pt": "Eu vou!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Deathslayer!",
+   "pt": "Matador da Morte!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Be at peace. I am a friend.",
+   "pt": "Fique em paz. Venho com amizade."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Meme? Well, get out of here! This is the property of the Children of\r\n the Cathedral.",
+   "pt": "Eu eu? Bem, saia daqui! Isto é propriedade da Prole da Catedral."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Huh? Me stay!",
+   "pt": "Hã? Eu ficar!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Huh? You Die!",
+   "pt": "Hã? Você morrer!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Me no want to go.",
+   "pt": "Eu não querer ir."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Great. Of all the people I had to stop, I stopped a piece of cannon\r\n fodder. What can I do for you?",
+   "pt": "Ótimo. De todas as pessoas que eu podia parar, parei um pedaço de bucha de canhão. O que posso fazer por você?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Go night-night!",
+   "pt": "Ir fazer nana!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nahnah.",
+   "pt": "Nanã."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hep ew.",
+   "pt": "Aju eca."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "OK. I suggest you get out of here before you get hurt.",
+   "pt": "Certo. Sugiro que saia daqui antes que se machuque."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You want to help me? I doubt that. What do you have?",
+   "pt": "Quer me ajudar? Duvido. O que você tem?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Nahnah.",
+   "pt": "Nanã."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Dis!",
+   "pt": "Esse!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Vaut.",
+   "pt": "Refúgi."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Wasting my time, I see. Get lost!",
+   "pt": "Perdendo o meu tempo, estou vendo. Suma daqui!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Vaut. Vaut? What's a vaut?",
+   "pt": "Refúgi. Refúgi? O que é um refúgi?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Numnum.",
+   "pt": "Nham nham."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Nonah.",
+   "pt": "Nonã."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Valt! Valt!",
+   "pt": "Refúji! Refúji!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Oh, you want candy. Sorry, I don't have any. Goodbye.",
+   "pt": "Ah, você quer doce. Desculpe, não tenho nenhum. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Oh, a Vault. I'm sure that is very nice. Maybe you can talk to one\r\n of my superiors about that. I'm kinda busy right now.",
+   "pt": "Ah, um Refúgio. Tenho certeza de que é muito bom. Talvez você possa falar com um dos meus superiores sobre isso. Estou meio sem tempo agora."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "It is very dangerous here. Big, bad monsters took over this place.\r\n We are trying to save what we can before they come back.",
+   "pt": "É muito perigoso aqui. Monstros grandes e malvados tomaram este lugar. Estamos tentando salvar o que podemos antes que eles voltem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No go! No go!",
+   "pt": "Não ir! Não ir!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Uh, oh.",
+   "pt": "Ixi."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Bubye.",
+   "pt": "Tchauzinho."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Okay. Suit yourself. When they get back here, you can be their dinner.",
+   "pt": "Tudo bem. Faça como quiser. Quando eles voltarem, você vai ser o jantar deles."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Me kill! Me kill!",
+   "pt": "Eu matar! Eu matar!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Bubye.",
+   "pt": "Tchauzinho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You can try. I'm not sure you will get very far, though. Good luck to you.",
+   "pt": "Pode tentar. Mas não sei se vai muito longe. Boa sorte."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Uh oh is right. They are nasty. We are trying to make them understand\r\n that people and monsters can live together.",
+   "pt": "Ixi, é isso mesmo. Eles são terríveis. Estamos tentando fazer com que entendam que pessoas e monstros podem viver juntos."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh. OK. Bubye.",
+   "pt": "Ah. Tá. Tchauzinho."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Just tell me who you are before I blow off your head.",
+   "pt": "Diga logo quem é você antes que eu estoure a sua cabeça."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'm a Follower. Where did everyone go?",
+   "pt": "Sou dos Seguidores. Para onde foi todo mundo?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I'm one of you. Now let me pass.",
+   "pt": "Sou dos seus. Agora me deixe passar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": ". Remember it!",
+   "pt": ". Guarde esse nome!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I don't have to.",
+   "pt": "Não preciso."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "DIE!!!",
+   "pt": "MORRA!!!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Come with me. I'll show you where everyone else went.",
+   "pt": "Venha comigo. Vou mostrar para onde todo mundo foi."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "So, you are a Follower?",
+   "pt": "Então você é dos Seguidores?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Of course! Who else would I be?",
+   "pt": "Claro! Quem mais eu seria?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "No, I am a Children member.",
+   "pt": "Não, sou membro da Prole."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Silly me. I mistook you for someone else. Come with me. I'll show\r\n you the way.",
+   "pt": "Ah, que engano o meu. Confundi você com outra pessoa. Venha comigo. Vou mostrar o caminho."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I don't remember you. What's the name?",
+   "pt": "Não me lembro de você. Qual é o nome?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Sou "
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": ". How could you forget about me?",
+   "pt": ". Como pôde se esquecer de mim?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I'm your worst nightmare.",
+   "pt": "Sou o seu pior pesadelo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'm sorry. I still don't remember you. Maybe someone else may\r\n remember who you are.",
+   "pt": "Sinto muito. Ainda não me lembro de você. Talvez outra pessoa se lembre de quem você é."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yes, I remember you. We were told to look for you. Vengeance shall be mine!",
+   "pt": "Sim, eu me lembro de você. Fomos avisados para ficar de olho em você. A vingança será minha!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You are in my patrol area. It is my business. Talk or die!",
+   "pt": "Você está na minha área de patrulha. É da minha conta. Fale ou morra!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Fine. I'm ",
+   "pt": "Tá bom. Sou "
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": ". Ring a bell yet?",
+   "pt": ". Já lembrou de algo?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Hmmm. I think . . . KILL!",
+   "pt": "Hmmm. Acho que... MATAR!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Let me think.",
+   "pt": "Deixe-me pensar."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Now let me see. It's ",
+   "pt": "Vejamos... É "
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": ". Right?",
+   "pt": ". Certo?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yes, you moron.",
+   "pt": "Sim, idiota."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No stupid. It's Deathstalker!",
+   "pt": "Não, idiota. É Espreitador da Morte!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Good. Just making sure for your headstone.",
+   "pt": "Bom. Só queria ter certeza para a sua lápide."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Then I don't have to let you live. Good night.",
+   "pt": "Então não preciso deixar você viver. Boa noite."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "And who are you?",
+   "pt": "E quem é você?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I'm a Follower. Where did everyone go?",
+   "pt": "Sou dos Seguidores. Para onde foi todo mundo?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I'm one of you. Now let me pass.",
+   "pt": "Sou dos seus. Agora me deixe passar."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I am ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": ". Remember it!",
+   "pt": ". Guarde esse nome!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I don't have to!",
+   "pt": "Não preciso!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "DIE!!!",
+   "pt": "MORRA!!!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Deathslayer, eh? You look more like worm bait to me.",
+   "pt": "Matador da Morte, é? Para mim você parece mais isca de minhoca."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "If you are a friend, then prove it.",
+   "pt": "Se a sua intenção é amizade, então prove."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I helped kill the Followers.",
+   "pt": "Ajudei a matar os Seguidores."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I helped kill the Rippers.",
+   "pt": "Ajudei a matar os Rippers."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I helped kill those mutant things.",
+   "pt": "Ajudei a matar aquelas coisas mutantes."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I helped kill the Children.",
+   "pt": "Ajudei a matar a Prole."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Really? I think my boss would like to hear more about that. Go look\r\n for Orfeo. He'll be able to reward you for your help.",
+   "pt": "É mesmo? Acho que o meu chefe gostaria de ouvir mais sobre isso. Procure o Orfeo. Ele poderá recompensar você pela ajuda."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "For someone who comes in peace, you do an awful lot of killing.\r\n But those Rippers were causing quite a bit of trouble. Orfeo can reward your\r\n for your aid.",
+   "pt": "Para quem vem em paz, você mata um bocado. Mas aqueles Rippers estavam causando bastante problema. O Orfeo pode recompensar você pela ajuda."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You kill harmless creatures which are the end result of man's\r\n destructive nature and then claim peace?",
+   "pt": "Você mata criaturas inofensivas, que são o resultado final da natureza destrutiva do homem, e ainda alega paz?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I'm sorry. They were ugly, so I shot them.",
+   "pt": "Desculpe. Eram feias, então atirei nelas."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "They were hurting people all over the place.",
+   "pt": "Estavam machucando gente por todo lado."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Now I'm going to kill you.",
+   "pt": "Agora vou matar você."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I still let you live. I think I better take you in to have you\r\n cleansed of these thoughts of destruction.",
+   "pt": "Ainda assim vou deixar você viver. Acho melhor levar você para purificar a sua mente desses pensamentos de destruição."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Funny. I thought I saw some of them out in the street trying to clean\r\n up the gangs.",
+   "pt": "Engraçado. Achei ter visto alguns deles na rua, tentando limpar as gangues."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "They attacked the Blades?",
+   "pt": "Atacaram os Blades?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "What happened to the Adytum?",
+   "pt": "O que aconteceu com Adytum?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Die, scum!",
+   "pt": "Morra, escória!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Those loser are now no more.",
+   "pt": "Aqueles fracassados não existem mais."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "That's a good thing. Well, goodbye.",
+   "pt": "Isso é bom. Bem, adeus."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "And now, you won't be either.",
+   "pt": "E agora você também não será."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "That's where I know you from. It's payback time!",
+   "pt": "É daí que conheço você. Hora da vingança!"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "It's you again. I thought you would have learned by now. Too little,\r\n too late, I guess.",
+   "pt": "É você de novo. Achei que já teria aprendido. Tarde demais e pouco demais, acho."
+  }
+ ]
+}

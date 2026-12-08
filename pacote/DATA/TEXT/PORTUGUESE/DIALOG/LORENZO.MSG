@@ -1,0 +1,162 @@
+{100}{}{Você vê o Lorenzo.}
+{101}{}{Senhor, este é um estabelecimento respeitável. Não fazemos negócios com gente da sua laia. Vá embora.}
+{102}{}{Senhora, este é um estabelecimento respeitável. Não fazemos negócios com gente da sua laia. Vá embora.}
+{103}{}{O seu empréstimo está vencido. Por favor, pague agora ou ficarei muito aborrecido. Eu detesto ficar aborrecido.}
+{104}{}{Não me ameace, camarada. Você não é o único que tem amigos.}
+{105}{}{Preciso de mais tempo. Por favor!}
+{106}{}{Quero pagar o meu empréstimo de }
+{107}{}{ pratas.}
+{108}{}{Não estou com esse dinheiro aqui.}
+{109}{}{Olá. Então você veio quitar o seu empréstimo?}
+{110}{}{Na verdade, eu esperava que você pudesse me passar algumas informações...}
+{111}{}{Vim pedir outro empréstimo.}
+{112}{}{Talvez mais tarde.}
+{113}{}{Runk?}
+{114}{}{Eu avisei para nunca mais voltar aqui. Muito bem, rapazes, vocês sabem o que fazer!}
+{115}{}{Ora, ora, se não é um possível cliente! Sou Lorenzo, o Munificente, ao seu dispor. Eu faço empréstimos. Apenas dez por cento de juros ao dia, e no máximo dez dias para pagar. Você não vai encontrar uma instituição de crédito mais generosa em todo o Hub!}
+{116}{}{Vim pedir um empréstimo.}
+{117}{}{Pra mim você parece um vigarista!}
+{118}{}{Bem, suponho que sim. O que você quer saber?}
+{119}{}{E aquelas caravanas desaparecidas?}
+{120}{}{Fale sobre o Decker.}
+{121}{}{E a polícia daqui?}
+{122}{}{E a Prole da Catedral?}
+{123}{}{Fale sobre você.}
+{124}{}{Onde se arruma trabalho por aqui?}
+{125}{}{Sinto muito. Não faço fofoca. Não me pergunte de novo.}
+{126}{}{Eu avisei que não faço fofoca. Se você achou que era da boca para fora, errou feio. Fora daqui e não volte nunca mais, sua peste.}
+{127}{}{Sinto muito, camarada, mas só faço um empréstimo de cada vez. Se quer mais, comece a pagar. Isto é um negócio, não uma caridade.}
+{128}{}{Ótimo. Foi um prazer fazer negócios. Mais alguma coisa?}
+{129}{}{Idiota! Você não tem o suficiente para quitar! Talvez estivesse pensando em outra coisa...}
+{130}{}{Na verdade, eu esperava que você pudesse me passar algumas informações...}
+{131}{}{Vim pedir outro empréstimo.}
+{132}{}{Talvez mais tarde.}
+{133}{}{Claro! Fique à vontade para dar uma passada. Estamos sempre dispostos a ajudar.}
+{134}{}{Por que não vai passear e se danar em outro lugar? Fora daqui! E não volte.}
+{135}{}{Ei, sem ameaças! Aqui somos todos civilizados. Guido, Leone, que tal mostrarem a este cavalheiro como podemos ser civilizados.}
+{136}{}{Ei, sem ameaças! Aqui somos todos civilizados. Guido, Leone, que tal mostrarem a esta dama como podemos ser civilizados.}
+{137}{}{O tempo acabou, camarada. Guido, Leone, que tal vocês dois me divertirem um minuto...}
+{138}{}{Você tem sorte.}
+{139}{}{Na verdade, eu esperava que você pudesse me passar algumas informações...}
+{140}{}{Gostaria de outro empréstimo.}
+{141}{}{Talvez mais tarde.}
+{142}{}{Você não tem o suficiente! Como ousa tentar me enganar! Guido, Leone, vamos enterrar quem tenta me passar a perna.}
+{143}{}{Certo. Você não tem nenhum empréstimo pendente conosco. Emprestamos em múltiplos de duzentos Hub Bucks, até o máximo de mil Hub Bucks. Lembre-se, porém, de que não vou emprestar a bolada até você provar que consegue pagar os empréstimos menores.}
+{144}{}{Quero }
+{145}{}{1000}
+{146}{}{800}
+{147}{}{600}
+{148}{}{400}
+{149}{}{200}
+{150}{}{ Hub Bucks.}
+{151}{}{Melhor eu deixar o empréstimo para lá.}
+{152}{}{Guido, Leone, mostrem o que é passar a perna de verdade. Comecem pelos braços.}
+{153}{}{Sinto muito, camarada, mas idiotas são um risco de crédito alto demais. Fora daqui.}
+{154}{}{Destroçador. Só pode ser o Destroçador. Ninguém está mais seguro!}
+{155}{}{E o Destroçador?}
+{156}{}{Fale sobre o Decker.}
+{157}{}{E a polícia daqui?}
+{158}{}{E a Prole da Catedral?}
+{159}{}{Fale sobre você.}
+{160}{}{Onde se arruma trabalho por aqui?}
+{161}{}{Ele é um cara ótimo. Uma boa fonte de trabalhos para pagar os empréstimos. Diga que fui eu que mandei, e você pode ganhar um bônus!}
+{162}{}{E aquelas caravanas desaparecidas?}
+{163}{}{Bônus? Como assim?}
+{164}{}{E a polícia daqui?}
+{165}{}{E a Prole da Catedral?}
+{166}{}{Fale sobre você.}
+{167}{}{Onde se arruma trabalho por aqui?}
+{168}{}{São uns caras ótimos! É verdade que de vez em quando temos algum mal-entendido, mas acho que são um orgulho para a espécie... [em voz baixa] ...seja lá qual for...}
+{169}{}{E aquelas caravanas desaparecidas?}
+{170}{}{Fale sobre o Decker.}
+{171}{}{Mal-entendidos? Tipo o quê?}
+{172}{}{E a Prole da Catedral?}
+{173}{}{Fale sobre você.}
+{174}{}{Onde se arruma trabalho por aqui?}
+{175}{}{Não posso dizer que estou muito impressionado. Eu toco um negócio honesto e respeitável, e eles me acusam de ser um ladrão! Que audácia! Acham que um voto de pobreza lhes dá o direito de me julgar!}
+{176}{}{E aquelas caravanas desaparecidas?}
+{177}{}{Fale sobre o Decker.}
+{178}{}{E a polícia daqui?}
+{179}{}{Voto de pobreza?}
+{180}{}{Fale sobre você.}
+{181}{}{Onde se arruma trabalho por aqui?}
+{182}{}{Sou apenas um empresário respeitável, só isso. Nós, os Giovanni, somos empresários respeitáveis desde antes do holocausto... isso é que é tradição!}
+{183}{}{E aquelas caravanas desaparecidas?}
+{184}{}{Fale sobre o Decker.}
+{185}{}{E a polícia daqui?}
+{186}{}{E a Prole da Catedral?}
+{187}{}{O que você entende por respeitável?}
+{188}{}{Onde se arruma trabalho por aqui?}
+{189}{}{Você devia procurar o Sr. Decker. Trabalho emocionante a preços ótimos! O melhor da cidade! E fica logo do outro lado da rua! Não existe comodidade melhor!}
+{190}{}{E aquelas caravanas desaparecidas?}
+{191}{}{Fale sobre o Decker.}
+{192}{}{E a polícia daqui?}
+{193}{}{E a Prole da Catedral?}
+{194}{}{Fale sobre você.}
+{195}{}{Que tipo de emoção?}
+{196}{}{Esqueça, você é um risco de crédito alto demais. Suma da minha frente e não volte.}
+{197}{}{Certo. Mil pratas. Você tem 10 dias para pagar.}
+{198}{}{Certo. Oitocentas pratas. Você tem 10 dias para pagar.}
+{199}{}{Certo. Seiscentas pratas. Você tem 10 dias para pagar.}
+{200}{}{Certo. Quatrocentas pratas. Você tem 10 dias para pagar.}
+{201}{}{Certo. Duzentas pratas. Você tem 10 dias para pagar.}
+{202}{}{Que pena. Fique à vontade para usar os nossos serviços mais tarde.}
+{203}{}{Nossa, algumas das histórias que contam sobre aquela coisa são... bem, são de arrepiar!}
+{204}{}{Fale sobre o Decker.}
+{205}{}{E a polícia daqui?}
+{206}{}{E a Prole da Catedral?}
+{207}{}{Fale sobre você.}
+{208}{}{Onde se arruma trabalho por aqui?}
+{209}{}{Bom, tchau!}
+{210}{}{Bom, talvez não um bônus. Mas ele é um cara ótimo, pode confiar em mim!}
+{211}{}{E aquelas caravanas desaparecidas?}
+{212}{}{E a polícia daqui?}
+{213}{}{E a Prole da Catedral?}
+{214}{}{Fale sobre você.}
+{215}{}{Onde se arruma trabalho por aqui?}
+{216}{}{Bom, tchau!}
+{217}{}{Dá para acreditar que alguém me acusou de extorsão? Felizmente, o meu bom amigo Decker colocou essa gente no seu lugar!}
+{218}{}{E aquelas caravanas desaparecidas?}
+{219}{}{Fale sobre o Decker.}
+{220}{}{E a Prole da Catedral?}
+{221}{}{Fale sobre você.}
+{222}{}{Onde se arruma trabalho por aqui?}
+{223}{}{Bom, tchau!}
+{224}{}{Aposto que o líder deles, esse tal de Morpheus, não está duro! Isso não! Aposto que lá no Boneyard ele está é vivendo na mordomia!}
+{225}{}{E aquelas caravanas desaparecidas?}
+{226}{}{Fale sobre o Decker.}
+{227}{}{E a polícia daqui?}
+{228}{}{Fale sobre você.}
+{229}{}{Onde se arruma trabalho por aqui?}
+{230}{}{Bom, tchau!}
+{231}{}{Quem não nos mostra respeito acaba machucado. O que mais alguém pode querer em matéria de respeitabilidade?}
+{232}{}{E aquelas caravanas desaparecidas?}
+{233}{}{Fale sobre o Decker.}
+{234}{}{E a polícia daqui?}
+{235}{}{E a Prole da Catedral?}
+{236}{}{Onde se arruma trabalho por aqui?}
+{237}{}{Bom, tchau!}
+{238}{}{Aventura, perigo. Dá para ganhar uma fortuna!}
+{239}{}{E aquelas caravanas desaparecidas?}
+{240}{}{Fale sobre o Decker.}
+{241}{}{E a polícia daqui?}
+{242}{}{E a Prole da Catedral?}
+{243}{}{Fale sobre você.}
+{244}{}{Bom, tchau!}
+{245}{}{Até mais, camarada!}
+{246}{}{Ei, ei, ei... tire as mãos dessa porta, aberração!}
+{247}{}{Chega, aberração! Você vai pagar por isso!}
+{248}{}{Sinto muito, mas não tenho tempo para isso. Se você não pode pagar o valor total, me dê o dinheiro que tiver e a nossa relação comercial será encerrada em definitivo.}
+{249}{}{Tudo bem. Pode ficar com todas as minhas Tampas.}
+{250}{}{Ah! Acabei de me lembrar! Tenho justamente o suficiente para quitar o empréstimo inteiro!}
+{251}{}{[Tentar enganar o Lorenzo dando só }
+{252}{}{ Tampas]}
+{253}{}{Esqueça! Você não vai arrancar nem uma Tampa de mim.}
+{254}{}{[Você dá todas as suas Tampas ao Lorenzo]}
+{255}{}{[Você dá ao Lorenzo }
+{256}{}{ Tampas]}
+{257}{}{Que papo furado é esse! Você estava escondendo dinheiro de mim! Vou arrancar esse dinheiro de você na pancada!}
+{258}{}{Que pena. Acho que vamos ter que enfiar uns chumbos em você, então. Guido! Leone!}
+{259}{}{Muito bem. Suponho que isso terá que bastar. Você entende que nunca mais poderei fazer negócios com você? Se eu vir você aqui de novo, serei forçado a aplicar uma penalidade muito mais severa.}
+{260}{}{Você me dá nojo. Passe o dinheiro e rua! Nunca mais me deixe ver você aqui!}
+{261}{}{Você não tem o suficiente!}

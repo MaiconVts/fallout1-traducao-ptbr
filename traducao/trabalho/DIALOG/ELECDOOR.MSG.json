@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/ELECDOOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This lock on this door is booby-trapped.",
+   "pt": "A fechadura desta porta tem uma armadilha."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The booby trap has been disarmed.",
+   "pt": "A armadilha foi desarmada."
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/HAROLD.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "HROLD0",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Um trocado aí? Pode ajudar um pobre mutante sem sorte?"
+  },
+  {
+   "som": "HROLD1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nossa. Você está pior do que eu. Boa sorte."
+  },
+  {
+   "som": "HROLD2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, muita gentileza sua. Muita mesmo. Sabe, se eu conseguisse tirar a meleca daqui de dentro, talvez você visse uma lágrima no olho do velho Harold."
+  },
+  {
+   "som": "HROLD3",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse; chiado",
+   "texto": "O resto do pessoal do Hub, os Hubbers, vive pegando no meu pé como meleca grudada desde que voltei para a cidade. Mas não posso ir embora. Quando os negócios acabam , ainda é o meu lar."
+  },
+  {
+   "som": "HROLD4",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Respira fundo",
+   "texto": "Bem, depois da Grande Guerra, o meu Refúgio foi um dos primeiros a abrir. Ufa. Faz tempo."
+  },
+  {
+   "som": "HROLD5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tudo começou com as sirenes. Eu era jovem, mas ah, disso eu me lembro. Vieram muitos anos terríveis. E me lembro de sair do Refúgio numa manhã, já tarde."
+  },
+  {
+   "som": "HROLD6",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: tosse; Tosse seca",
+   "texto": "Sabe, não tenho mais muita certeza. Oeste, acho. Ah, espera, leste? Ih, não sei."
+  },
+  {
+   "som": "HROLD7",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Bom, eu era comerciante. Ia bem fazendo o circuito entre os sobreviventes. Mas perdi muita gente boa."
+  },
+  {
+   "som": "HROLD8",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "As gangues pegaram. Saqueadores atacando as caravanas. E os mutantes, filho da mãe, brotavam feito coelhos em missão. Era preciso um exército de guardas só para fechar um negócio."
+  },
+  {
+   "som": "HROLD9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro que ajudavam, cabeça-oca! Eram demais, droga!"
+  },
+  {
+   "som": "HROLD9A",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse com riso; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não sobrevivi. Fui morto. Adoro essa piada."
+  },
+  {
+   "som": "HROLD10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Em toda parte! Puxa, parecia que não dava para soltar um pum sem acertar um. Mas principalmente no noroeste."
+  },
+  {
+   "som": "hrold10a",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Ri",
+   "texto": "Boa... Nãoo..."
+  },
+  {
+   "som": "HROLD11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Montamos uma expedição. Meu Deus, o Richard. Richard Grey. Ele liderou um pequeno grupo de nós até lá."
+  },
+  {
+   "som": "HROLD12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Precisávamos ver o que havia lá. Quem sabe parar o que estivesse despejando aquelas melecas. Achávamos que estávamos preparados. Que nada."
+  },
+  {
+   "som": "HROLD13",
+   "estilo": "conforme o sentido e a emoção da fala; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não me lembro do caminho nem de nada. Mas tenho certeza de que era noroeste... acho."
+  },
+  {
+   "som": "HROLD14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Richard Grey era médico. Um pouco mais velho que eu, e como era inteligente. Ele achou a origem."
+  },
+  {
+   "som": "HROLD15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Gosto de contar do meu jeito. A versão curta custa vinte e cinco a mais. Qual vai ser?"
+  },
+  {
+   "som": "HROLD16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, você parece gente boa. Vou acelerar um pouco."
+  },
+  {
+   "som": "hrold16a",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Mentir para um pobre mutante velho. Aonde o mundo vai parar?"
+  },
+  {
+   "som": "hrold17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Meio curto de grana, é?"
+  },
+  {
+   "som": "hrold17a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Do meu jeito ou vá embora. Você escolhe."
+  },
+  {
+   "som": "HROLD18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uma espécie de velha base militar. Perdemos um monte de gente para entrar lá."
+  },
+  {
+   "som": "HROLD19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Robôs e tal. Um monte deles. Fiquei muito surpreso de ainda funcionarem depois de todo esse tempo, com a guerra e tudo. Nossa, como nos arrebentaram."
+  },
+  {
+   "som": "HROLD20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Porque parecia que alguém tinha ido fazer compras em promoção na terra dos mutantes! Caramba! Mais barato por dúzia! Não consigo pensar em outra razão além de ser a fábrica."
+  },
+  {
+   "som": "HROLD21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chegamos bem longe lá dentro. Já não restavam muitos de nós. Grey, eu e mais uns poucos."
+  },
+  {
+   "som": "HROLD22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um dos robôs pegou a Francine. Mark estava ferido, mandamos ele de volta à superfície. Aí ficamos só eu e o Grey."
+  },
+  {
+   "som": "HROLD23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Até hoje não sei. Ele nunca voltou para cá, e... bem, eu... não consegui encarar os Ermos de novo, então eu... nunca fui procurar."
+  },
+  {
+   "som": "HROLD24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chegamos a uma espécie de núcleo central, como uma usina. Foi aí que aconteceu."
+  },
+  {
+   "som": "HROLD25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um guindaste robô se chocou contra nós. A última coisa que vi do Grey foi ele voando pelo ar até cair numa espécie de banho de ácido. Eu estava mal e... bem, desmaiei."
+  },
+  {
+   "som": "hrold25a",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Ri e tosse; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não sobrevivi. Fui morto... Meu Deus, como eu adoro essa piada."
+  },
+  {
+   "som": "HROLD26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, não faço ideia. Acordei nos Ermos, por um fio. Tive sorte, e uns comerciantes que eu conhecia me acharam dias depois. Ainda bem, porque eu já estava mudando. Me trouxeram para cá, e aqui estou desde então."
+  },
+  {
+   "som": "hrold26a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem... Obrigado por me deixar contar."
+  },
+  {
+   "som": "hrold26b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Para mim foi."
+  },
+  {
+   "som": "HROLD27",
+   "estilo": "conforme o sentido e a emoção da fala; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não, cabeça-oca! Acabei de dizer que nunca mais o vi, não foi?"
+  },
+  {
+   "som": "HROLD28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só sei que era alguma coisa dentro daquela base."
+  },
+  {
+   "som": "HROLD29",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Suspiro",
+   "texto": "E eu lá sei? O Grey saberia, se alguém soubesse. Enfim, foi assim que o negócio rolou."
+  },
+  {
+   "som": "HROLD30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, uns cem ou duzentos anos em anos de cachorro."
+  },
+  {
+   "som": "HROLD31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Esquece, isso era do meu tempo. Sou rabugento e velho, e estou assim desde que mudei."
+  },
+  {
+   "som": "HROLD32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, eu sofri mutação. Com certeza não nasci tão feio. Aconteceu quando tentamos descobrir de onde vinham todos os mutantes."
+  },
+  {
+   "som": "HROLD33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso é passado. Melhor que continue assim."
+  },
+  {
+   "som": "HROLD34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, se você coloca assim. Acho que não faz mal."
+  },
+  {
+   "som": "HROLD35",
+   "estilo": "conforme o sentido e a emoção da fala; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não, não. É doloroso demais, até hoje. Obrigado pela ajuda. Boa sorte."
+  },
+  {
+   "som": "HROLD36",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Você está no Hub, certo? Gente que mora no Hub? Hubbers. Entendeu? Puxa! Obrigado pela ajuda e boa sorte... acho que vai precisar."
+  },
+  {
+   "som": "HROLD37",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse chiada",
+   "texto": "Você é tão ruim quanto o resto deles."
+  },
+  {
+   "som": "HROLD38",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Ah, tudo bem, obrigado mesmo assim."
+  },
+  {
+   "som": "HROLD39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, pode me ajudar?"
+  },
+  {
+   "som": "HROLD40",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: tosse",
+   "texto": "Ei, agradeço! Tenho que admitir, quando vi você pela primeira vez, achei que fosse me importunar."
+  },
+  {
+   "som": "HROLD41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, ei, é você de novo."
+  },
+  {
+   "som": "hrold42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Está de brincadeira comigo, né?"
+  },
+  {
+   "som": "HROLD43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Posso fazer alguma coisa por você?"
+  },
+  {
+   "som": "hrold43a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A coisa toda? Bem..."
+  },
+  {
+   "som": "HROLD44",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Ooh, bem, obrigado. Espero que não tenha sido esforço demais."
+  },
+  {
+   "som": "HROLD45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ooh, aquilo. Isso é pura cidade do pesadelo. Por que diabos você quer saber?"
+  },
+  {
+   "som": "HROLD47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Certo. Bem, é tipo um homem enorme, é isso. Tem espinhos e garras que cortam a armadura mais pesada. Mas não se engane com o tamanho, é rápido."
+  },
+  {
+   "som": "HROLD49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, pelo que ouvi, talvez uma pancada na cabeça? Eu tentaria os olhos. Claro, tem um problema aí."
+  },
+  {
+   "som": "HROLD50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não pode olhar nos olhos dele! Dizem que o Destroçador hipnotiza só de olhar. Aí ele chega perto e \"bum\", você virou comida!"
+  },
+  {
+   "som": "HROLD51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Boa sorte... vai precisar."
+  },
+  {
+   "som": "HROLD52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não quer saber sobre o Destroçador, e eu não vou ser quem vai contar."
+  },
+  {
+   "som": "HROLD53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, ouvi dizer que um dos homens do Decker prendeu em Old Town alguém da Irmandade do Aço."
+  },
+  {
+   "som": "HROLD54",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não acredito nessa, mas alguns dizem que um exército de mutantes está a caminho."
+  },
+  {
+   "som": "HROLD55",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Me deixe em paz."
+  },
+  {
+   "som": "HROLD56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, eu não quero falar com você. Vá embora!"
+  },
+  {
+   "som": "HROLD57",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não quero o seu dinheiro. Vá embora."
+  },
+  {
+   "som": "hrold200",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Por mais que eu adore negociar, não tenho nada para trocar."
+  },
+  {
+   "som": "hrold201",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Preciso dormir um pouco. Estou meio cansado."
+  },
+  {
+   "som": "hrold202",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Talvez seja bom ter mais cuidado. Ouvi dizer que você apagou várias pessoas recentemente."
+  },
+  {
+   "som": "hrold203",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Hum... O Decker está procurando você. Quer conversar."
+  },
+  {
+   "som": "hrold204",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só tenho roupa e liberdade, e a segunda é discutível."
+  },
+  {
+   "som": "hrold300",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sujeito brilhante. Médico e filósofo. Há muito tempo liderou a expedição em que fui transformado em mutante."
+  },
+  {
+   "som": "hrold301",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem? É algum tipo de terapeuta sexual? Eu bem que precisava de um, sabe."
+  },
+  {
+   "som": "hrold302",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mutantes. Não importa como se chamem."
+  },
+  {
+   "som": "hrold303",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Ah, ele. Lidera o Círculo dos Ladrões. Acha que é o Robin Hood. É bom sujeito, acho."
+  },
+  {
+   "som": "hrold304",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Já vi religiões virem e religiões irem, e espero que essa vá. Logo."
+  },
+  {
+   "som": "hrold305",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É, vim de um Refúgio. Gente demais, comida e água de menos. Mas você não sabe nada sobre isso, sabe?"
+  },
+  {
+   "som": "hrold306",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Horrível. O mundo simplesmente enlouqueceu. Faz muito tempo, mas nunca vou esquecer. Nunca."
+  },
+  {
+   "som": "hrold307",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: Tosse",
+   "texto": "Encrenca. Nada além de encrenca."
+  },
+  {
+   "som": "hrold400",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, como eu disse..."
+  }
+ ]
+}

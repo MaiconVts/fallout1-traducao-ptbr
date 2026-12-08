@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/COOK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a busy cook preparing a meal.",
+   "pt": "Você vê um cozinheiro atarefado preparando uma refeição."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm too busy to talk right now. I've got to get this meal ready!",
+   "pt": "Estou ocupado demais para conversar agora. Preciso deixar esta refeição pronta!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hmmm! That smells really good. I bet it tastes great!",
+   "pt": "Hmmm! Que cheiro bom. Aposto que o gosto é ótimo!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm too busy to talk right now. I've got to get this meal ready!",
+   "pt": "Estou ocupado demais para conversar agora. Preciso deixar esta refeição pronta!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why, thank you. I'm sure you will enjoy it. Thanks for the compliment.\r\n I'm going to tell all my friends about you.",
+   "pt": "Ora, obrigado. Tenho certeza de que você vai gostar. Agradeço o elogio. Vou falar de você para todos os meus amigos."
+  }
+ ]
+}

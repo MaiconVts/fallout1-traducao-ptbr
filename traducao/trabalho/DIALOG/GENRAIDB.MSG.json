@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GENRAIDB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Stay out of our way!",
+   "pt": "Saia do nosso caminho!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Kill or be killed!",
+   "pt": "Matar ou morrer!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Enjoy your victory, and pray to your gods that we never meet again!",
+   "pt": "Aproveite a sua vitória, e reze aos seus deuses para que nunca mais nos encontremos!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I have no time for talk!",
+   "pt": "Não tenho tempo pra conversa!"
+  }
+ ]
+}

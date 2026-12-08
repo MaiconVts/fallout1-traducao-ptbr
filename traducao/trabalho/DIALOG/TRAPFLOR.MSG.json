@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/TRAPFLOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": " senses that there is a trap near.",
+   "pt": " sente que há uma armadilha por perto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You sense that there is a trap near.",
+   "pt": "Você sente que há uma armadilha por perto."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " sets off a trap, alerting the base to your presence.",
+   "pt": " ativa uma armadilha e alerta a base sobre a sua presença."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You set off a trap, alerting the base to your presence.",
+   "pt": "Você ativa uma armadilha e alerta a base sobre a sua presença."
+  }
+ ]
+}

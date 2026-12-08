@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_31.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The Brotherhood of Steel repels the first wave of a mutant invasion, but a traitor in their midst causes the Citadel to fall.",
+   "pt": "A Irmandade do Aço repele a primeira onda de uma invasão mutante, mas um traidor entre eles faz a Cidadela cair."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Fortunately, the advanced technology is mastered slowly by the mutants, and they were unable to use it against you.",
+   "pt": "Felizmente, os mutantes dominam a tecnologia avançada devagar, e não conseguem usá-la contra você."
+  }
+ ]
+}

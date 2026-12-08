@@ -1,0 +1,152 @@
+{
+ "arquivo": "DIALOG/CURTIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a weather-beaten farmer.",
+   "pt": "Você vê um fazendeiro castigado pelo tempo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hubip.",
+   "pt": "Hubip."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What's your name?",
+   "pt": "Qual é o seu nome?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What can you tell me about your village?",
+   "pt": "O que você pode me contar sobre a sua vila?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I am called Curtis.",
+   "pt": "Eu me chamo Curtis."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Our village is small, but we support ourselves. Aside from\r\n the attacks by raiders and the occasional Rad Scorpion,\r\n we have no problems. Aradesh is a good leader.",
+   "pt": "A nossa vila é pequena, mas nos sustentamos. Tirando os ataques de invasores e algum Escorpião Radioativo de vez em quando, não temos problemas. Aradesh é um bom líder."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I am a farmer. We irrigated the desert many years ago.\r\n Although the wasteland is harsh, it is possible to\r\n grow things with patience and time.",
+   "pt": "Sou fazendeiro. Irrigamos o deserto há muitos anos. Embora os Ermos sejam hostis, é possível cultivar com paciência e tempo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I see. You seem to be doing pretty well.",
+   "pt": "Entendo. Parece que vocês estão indo muito bem."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You have all of your fields planted right now? You could\r\n probably do better with crop rotation.",
+   "pt": "Todos os seus campos estão plantados agora? Vocês provavelmente se dariam melhor com rotação de culturas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Crop rotation? What's that?",
+   "pt": "Rotação de culturas? O que é isso?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixe para lá."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You only plant some of your fields, allowing the others to get\r\n back some of the nutrients that the plants used up. You let the other fields\r\n become fertile again by just tilling up whatever grows there.",
+   "pt": "Você planta só parte dos campos, deixando os outros recuperarem os nutrientes que as plantas consumiram. Os outros campos voltam a ficar férteis só de se revirar a terra com o que nasceu ali."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Huh. Never thought of that. Makes sense, though. Good idea.",
+   "pt": "Hum. Nunca pensei nisso. Mas faz sentido. Boa ideia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 20,
+   "n": 200,
+   "som": "",
+   "en": "You gain 500 experience points for helping to improve the\r\n agriculture of Shady Sands.",
+   "pt": "Você ganha 500 pontos de experiência por ajudar a melhorar a agricultura de Shady Sands."
+  }
+ ]
+}

@@ -1,0 +1,999 @@
+{
+ "arquivo": "DIALOG/JENNIFER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Jennifer.",
+   "pt": "Você vê Jennifer."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Paladin.",
+   "pt": "Você vê uma Paladina."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Excuse me, Brother. You should put away your weapon whenever\r\n you are in the Brotherhood. We are a friendly order, but as\r\n you know, times are rough.",
+   "pt": "Com licença, Irmão. Guarde a sua arma sempre que estiver na Irmandade. Somos uma ordem amistosa, mas, como você sabe, os tempos são duros."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Some members of the Brotherhood might be offended if a\r\n stranger . . . I mean, a new Initiate . . . approaches them\r\n with a weapon.",
+   "pt": "Alguns membros da Irmandade podem se ofender se um estranho... quer dizer, um novo Iniciante... se aproximar deles com uma arma."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Good day, Initiate. How may I help you?",
+   "pt": "Bom dia, Iniciante. Em que posso ajudar?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hello, Sister, it's good to see there are women of rank in\r\n this organization. I didn't know what to expect with a name like\r\n the Brotherhood.",
+   "pt": "Olá, Irmã, é bom ver que há mulheres com patente nesta organização. Eu não sabia o que esperar de um nome como Irmandade."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hey there, legs. You are looking mighty fine. What time should\r\n I pick you up?",
+   "pt": "E aí, pernuda. Você está um espetáculo. A que horas eu te pego?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Oooooga!",
+   "pt": "Oooooga!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Could you tell me where I might find our High Elder?",
+   "pt": "Pode me dizer onde encontro o nosso Alto Ancião?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Who's in charge of this hole?",
+   "pt": "Quem manda neste buraco?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where's this High Elder guy?",
+   "pt": "Onde fica esse tal de Alto Ancião?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Gruk!",
+   "pt": "Gruk!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Maxson, the High Elder, can be found on the Fourth Floor.\r\n If you take the other elevator down to level four, he should\r\n be either in the Council Room or the Elders's rooms.",
+   "pt": "Maxson, o Alto Ancião, está no quarto andar. Se você pegar o outro elevador até o andar quatro, ele deve estar na Sala do Conselho ou nos aposentos dos Anciões."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You can ask one of the guards on that level; they should know\r\n where he is at the moment.",
+   "pt": "Você pode perguntar a um dos guardas desse andar; eles devem saber onde ele está no momento."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Where can I get some better weapons?",
+   "pt": "Onde posso conseguir armas melhores?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You should talk to Talus. He might be able to help you, or\r\n at least tell you who to talk to.",
+   "pt": "Você devia falar com Talus. Ele pode ajudar, ou pelo menos dizer com quem falar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "During the day, Talus is normally supervising in the training hall.\r\n Do you know where that is?",
+   "pt": "Durante o dia, Talus costuma supervisionar o salão de treinamento. Você sabe onde fica?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yes, I do. Thank you.",
+   "pt": "Sei, sim. Valeu."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Of course I do!",
+   "pt": "Claro que sei!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "The training hall is right around the corner. Just go down this\r\n corridor, make a left, go through the door at the end of\r\n the corridor and it will be through the door on your right.",
+   "pt": "O salão de treinamento fica logo ali na esquina. Siga por este corredor, vire à esquerda, passe pela porta no fim do corredor e ele estará atrás da porta à sua direita."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You have been extremely helpful. Thank you very much.\r\n I hope we can talk again soon. Good day.",
+   "pt": "Agradeço muito. Você foi extremamente prestativa. Espero que a gente possa conversar de novo em breve. Bom dia."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Training hall? Do you think I could get some training there?\r\n I am a member of the Brotherhood now, right?",
+   "pt": "Salão de treinamento? Você acha que eu poderia treinar lá? Agora eu sou membro da Irmandade, certo?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thank you for your help, Sister. It's good to see there are\r\n women of rank in this organization. I didn't know what to\r\n expect with a name like the Brotherhood.",
+   "pt": "Agradeço a ajuda, Irmã. É bom ver que há mulheres com patente nesta organização. Eu não sabia o que esperar de um nome como Irmandade."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thanks, Sugar. You know, you're looking mighty fine. What\r\n do you say you and me check out each other's 'equipment'\r\n later? What time do you get off?",
+   "pt": "Valeu, docinho. Sabe, você está um espetáculo. Que tal a gente conferir o 'equipamento' um do outro mais tarde? A que horas você sai?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Oh, that place. Okay, bye.",
+   "pt": "Ah, aquele lugar. Certo, tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Excuse me? Is there something wrong?",
+   "pt": "Com licença? Há algo errado?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Muk lug?",
+   "pt": "Muk lug?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm sorry, I don't think I can help you. You should go see the\r\n doctor. She's on the second level.",
+   "pt": "Sinto muito, acho que não posso ajudar. Você devia procurar a médica. Ela está no segundo andar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Of course there are. Two of our five Elders are women, our master\r\n scribe is a woman, and we have many other women in all the\r\n different ranks.",
+   "pt": "Claro que há. Duas dos nossos cinco Anciões são mulheres, a nossa Mestre Escriba é uma mulher, e temos muitas outras mulheres em todos os postos."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "The women of the Brotherhood are also called Brothers. We don't call\r\n the women Sisters. This is the Brotherhood of Steel, after all,\r\n not the Brother and Sisterhood of Steel.",
+   "pt": "As mulheres da Irmandade também são chamadas de Irmãos. Não chamamos as mulheres de Irmãs. Afinal, esta é a Irmandade do Aço, e não os Irmãos e Irmãs do Aço."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Don't you find it peculiar that it is called the Brotherhood,\r\n implying that its members consist solely of men?",
+   "pt": "Você não acha curioso que se chame Irmandade, o que dá a entender que seus membros são só homens?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "But why is it called the Brotherhood, then?",
+   "pt": "Mas então por que se chama Irmandade?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, it just seemed strange.",
+   "pt": "Bem, só achei estranho."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I do not know. That has been our name all of my life. I'm sure\r\n there is a reason for it.",
+   "pt": "Não sei. Esse sempre foi o nosso nome, a minha vida inteira. Tenho certeza de que há um motivo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I guess you're right.",
+   "pt": "Acho que você tem razão."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Well, it still seems a little strange to me.",
+   "pt": "Bem, ainda me parece um pouco estranho."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That is strange. I've never really put much thought into it.\r\n We've been the Brotherhood of Steel all of my life. Our\r\n ancestors must have had a reason for naming it so.",
+   "pt": "Isso é estranho. Nunca pensei muito nisso. Somos a Irmandade do Aço a minha vida inteira. Os nossos ancestrais devem ter tido um motivo para dar esse nome."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "But that doesn't mean things can't change.",
+   "pt": "Mas isso não quer dizer que as coisas não possam mudar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Yeah, you're probably right.",
+   "pt": "É, você provavelmente tem razão."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So, is there anything else I can help you with?",
+   "pt": "Então, há mais alguma coisa em que eu possa ajudar?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yes, where can I find the High Elder?",
+   "pt": "Sim, onde posso encontrar o Alto Ancião?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Where can I get better weapons?",
+   "pt": "Onde posso conseguir armas melhores?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No, that's it. Bye.",
+   "pt": "Não, é só isso. Tchau."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "No, we're very strict when it comes to tradition. I don't think\r\n it could ever be changed. It doesn't bother me at all to be\r\n addressed as a Brother. That is curious, though.",
+   "pt": "Não, somos muito rígidos com a tradição. Não creio que isso possa mudar um dia. Não me incomoda nada ser chamada de Irmão. Mas é curioso, de fato."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I think I'll have a talk with Vree. She might be able to give\r\n some insight as to why our ancestors decided to call us the\r\n Brotherhood of Steel.",
+   "pt": "Acho que vou conversar com Vree. Ela talvez saiba explicar por que os nossos ancestrais decidiram nos chamar de Irmandade do Aço."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Who's Vree? One of the Elders?",
+   "pt": "Quem é Vree? Uma dos Anciões?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Vree's the Master Scribe. She is the one you should talk to\r\n if you have any technical questions, but don't disturb her\r\n during her meditations at night.",
+   "pt": "Vree é a Mestre Escriba. É com ela que você deve falar se tiver dúvidas técnicas, mas não a perturbe durante as meditações dela à noite."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "She almost always stays in her room, which is also occupied\r\n by the mainframe on the third floor.",
+   "pt": "Ela quase sempre fica no quarto dela, que também abriga o computador central, no terceiro andar."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hole? How dare you talk like that about the Brotherhood.\r\n You are a member of our order now, and should be proud\r\n to be a member of the Brotherhood of Steel.",
+   "pt": "Buraco? Como ousa falar assim da Irmandade? Agora você é membro da nossa ordem e deveria ter orgulho de pertencer à Irmandade do Aço."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Proud? Why? You're all just a bunch of robotic hop-heads, hiding\r\n from the real world. There's nothing to be proud of there.",
+   "pt": "Orgulho? Por quê? Vocês não passam de um bando de robôs viciados, se escondendo do mundo real. Não há do que se orgulhar."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I'm sorry. I get a little carried away with myself\r\n sometimes.",
+   "pt": "Desculpe. Às vezes eu me exalto um pouco."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yeah, right.",
+   "pt": "Sei, claro."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Well, I guess we all do sometimes.",
+   "pt": "Bem, acho que todos nós nos exaltamos às vezes."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "So who is in charge of this place?",
+   "pt": "Então quem manda neste lugar?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Yeah. Well, I've got to go.",
+   "pt": "É. Bem, preciso ir."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Maxson, the High Elder. He's on the fourth floor.",
+   "pt": "Maxson, o Alto Ancião. Ele está no quarto andar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, you are cute . . . but I don't think so. I don't think\r\n it would be a good idea to get involved with an outsider,\r\n anyways. You are cute, though, and somewhat attractive. ",
+   "pt": "Bem, você tem o seu charme... mas acho que não. Acho que não seria boa ideia me envolver com um forasteiro, de qualquer jeito. Mas você tem charme, e é até atraente."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I don't know if it's because you're an outsider or because\r\n of your extreme . . . lack of tact? So, 'honey', is there\r\n anything else I can do for you?",
+   "pt": "Não sei se é por você ser forasteiro ou pela sua extrema... falta de tato. Então, 'querido', posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Yeah, uh, I guess. Uh, who's in charge around here?",
+   "pt": "É, hã, acho que sim. Hã, quem manda por aqui?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Uh, okay . . . um. How about some weapons then? Where can\r\n I get my hands on some of those?",
+   "pt": "Hã, certo... hum. Que tal umas armas, então? Onde posso pôr as mãos em algumas?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Hmmph!",
+   "pt": "Hmpf!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "That's . . . pretty funny. You are joking, I hope? Actually . . .\r\n don't answer that. I don't think I want to know.",
+   "pt": "Isso é... bem engraçado. Você está brincando, espero? Na verdade... não responda. Acho que não quero saber."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yeah, REAL funny. Almost as much as your face!",
+   "pt": "É, MUITO engraçado. Quase tanto quanto a sua cara!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thanks a lot. That's exactly what I needed to hear right now.",
+   "pt": "Valeu mesmo. É exatamente o que eu precisava ouvir agora."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'm out of here.",
+   "pt": "Estou indo embora."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'm sorry. It's just that you outsiders have such a strange\r\n way of talking to people sometimes. Is there anything I can\r\n help you with?",
+   "pt": "Desculpe. É que vocês, forasteiros, têm um jeito muito estranho de falar com as pessoas às vezes. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Well, I guess I should talk to this High Elder person.\r\n Where is he at?",
+   "pt": "Bem, acho que devo falar com esse tal Alto Ancião. Onde ele está?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I would like to get some better weapons. Who do I talk\r\n to about that?",
+   "pt": "Eu gostaria de conseguir armas melhores. Com quem eu falo sobre isso?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Are you for real? I haven't heard such a pitiful line\r\n in all my life!",
+   "pt": "Você está falando sério? Nunca ouvi uma cantada tão deplorável na minha vida!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Yeah? Well, I don't get out much. Okay?",
+   "pt": "É? Bem, eu não saio muito. Tá bom?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Get out of my face, you walking garbage can!",
+   "pt": "Sai da minha frente, lixo ambulante!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Pfft!",
+   "pt": "Pfft!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Well, yes, you are a member of the Brotherhood, but the Elders\r\n have put a hold on all training of new Initiates.",
+   "pt": "Bem, sim, você é membro da Irmandade, mas os Anciões suspenderam todo o treinamento de novos Iniciantes."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Oh, that's just GREAT! Why the hell did I join this stupid\r\n group? Where's the door?!",
+   "pt": "Ah, que ÓTIMO! Por que diabos eu entrei neste grupo idiota? Onde fica a porta?!"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "There are rumors about some kind of army. I think the Elders\r\n want to concentrate their resources on the ones that are already\r\n far enough along in their training to make a difference if we\r\n do have a big battle on our hands.",
+   "pt": "Há rumores sobre algum tipo de exército. Acho que os Anciões querem concentrar os recursos naqueles que já estão adiantados o bastante no treinamento para fazer diferença se tivermos mesmo uma grande batalha pela frente."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "We strongly believe that training a few fighters extremely\r\n well is better than giving mediocre training to a bunch of\r\n fighters. Saving lives is one of our primary objectives.",
+   "pt": "Acreditamos firmemente que treinar poucos combatentes extremamente bem é melhor do que dar um treinamento medíocre a um monte deles. Salvar vidas é um dos nossos principais objetivos."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You could probably get quite a bit out of the training just\r\n by watching. Brother Thomas is the best trainer we have ever had\r\n at the Brotherhood.",
+   "pt": "Você provavelmente aprenderia bastante só observando o treinamento. O Irmão Thomas é o melhor instrutor que a Irmandade já teve."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Well, I'm to be working on the outside of the Brotherhood, right?\r\n It's a very hostile world out there and I'll be putting my life\r\n on the line every minute I'm out there. Don't you think I should\r\n be given training if I want or need it, or do you only 'say'\r\n it is your primary objective to 'save' lives?",
+   "pt": "Bem, vou trabalhar fora da Irmandade, certo? Lá fora o mundo é muito hostil e vou arriscar a vida a cada minuto. Você não acha que eu deveria receber treinamento se quiser ou precisar? Ou vocês só 'dizem' que salvar vidas é o objetivo principal?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Thank you for the suggestion, I'll take a look.",
+   "pt": "Agradeço a sugestão, vou dar uma olhada."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You're all a bunch of fools.",
+   "pt": "Vocês são todos uns tolos."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Can you tell me where Maxson is?",
+   "pt": "Pode me dizer onde está Maxson?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Well, I'm only repeating what I was told. If you talk to Thomas\r\n or Talus they might be able to make an exception.",
+   "pt": "Bem, só estou repetindo o que me disseram. Se você falar com Thomas ou Talus, talvez eles abram uma exceção."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "They'd better. I've jumped through enough hoops for you guys.",
+   "pt": "É bom que abram. Já passei por obstáculos demais por vocês."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "So, can you tell me where Maxson is?",
+   "pt": "Então, pode me dizer onde está Maxson?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Oh, my darling. When are we going to marry?",
+   "pt": "Ah, meu querido. Quando vamos nos casar?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You're looking so handsome, as always.",
+   "pt": "Você está tão bonito, como sempre."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Give me a kiss.",
+   "pt": "Me dá um beijo."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I've missed you so much.",
+   "pt": "Senti tanto a sua falta."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I'll wait up for you.",
+   "pt": "Vou esperar acordada por você."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I've been thinking about you all day.",
+   "pt": "Pensei em você o dia inteiro."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "You're so cute when you look at me like that.",
+   "pt": "Você fica tão fofo quando olha assim para mim."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Don't scare me like that. I thought I'd never see you again.",
+   "pt": "Não me assuste assim. Pensei que nunca mais fosse te ver."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You didn't come by last night.",
+   "pt": "Você não apareceu ontem à noite."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "How long has it been since I've last seen you? It seems\r\n like an eternity.",
+   "pt": "Há quanto tempo não te vejo? Parece uma eternidade."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I've missed you ever so much.",
+   "pt": "Senti tanto, tanto a sua falta."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Come to bed, honey.",
+   "pt": "Venha para a cama, querido."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "We can get married in the morning.",
+   "pt": "Podemos nos casar de manhã."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I think we should have about five kids.",
+   "pt": "Acho que devíamos ter uns cinco filhos."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Where do you want to go for our honeymoon? I hear\r\n the Children of the Cathedral have a beautiful place.",
+   "pt": "Aonde você quer ir na nossa lua de mel? Ouvi dizer que a Prole da Catedral tem um lugar lindo."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "My parents are still waiting to meet you.",
+   "pt": "Os meus pais ainda estão esperando para te conhecer."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Why hello again. I hope things are well with you.\r\n I hope you've talked to Vree.",
+   "pt": "Olá de novo. Espero que esteja tudo bem com você. Espero que tenha falado com Vree."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Hello, Brother ",
+   "pt": "Olá, Irmão "
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Be careful if you go to the north. Our scouts never returned.",
+   "pt": "Cuidado se for para o norte. Os nossos batedores nunca voltaram."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Brother ",
+   "pt": "Irmão "
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": ", it's good to see you again.",
+   "pt": ", é bom te ver de novo."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Have you talked to Rhombus? He's the Head Knight. He's just\r\n right over there in that room.",
+   "pt": "Já falou com Rhombus? Ele é o Cavaleiro-Chefe. Está logo ali, naquela sala."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I don't have time to talk. I'm busy.",
+   "pt": "Não tenho tempo para conversar. Estou ocupada."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Sorry, I'm not in the mood to talk to rude people.",
+   "pt": "Desculpe, não estou a fim de falar com gente mal-educada."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me incomode."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "What? Can't you go bother someone else?",
+   "pt": "O quê? Não pode ir incomodar outra pessoa?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "I don't want to talk to you.",
+   "pt": "Não quero falar com você."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Initiate, get back to your studies.",
+   "pt": "Iniciante, volte aos seus estudos."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "No time to talk, Initiate.",
+   "pt": "Sem tempo para conversa, Iniciante."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Come over here, you hunk!",
+   "pt": "Venha aqui, seu gostoso!"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Darling, over here!",
+   "pt": "Querido, aqui!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": " I've missed you.",
+   "pt": "Senti sua falta."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "I've got the nursery ready, darling.",
+   "pt": "Deixei o quartinho do bebê pronto, querido."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Hi, honey.",
+   "pt": "Oi, querido."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "I see you.",
+   "pt": "Estou te vendo."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "You've got to meet my parents.",
+   "pt": "Você precisa conhecer os meus pais."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Yoo hoo!",
+   "pt": "Uhuu!"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Come here, my little snookums.",
+   "pt": "Venha cá, meu docinho."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Are you teasing me?",
+   "pt": "Está me provocando?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "You're playing hard to get, aren't you?",
+   "pt": "Está se fazendo de difícil, não é?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Over here, sweaty!",
+   "pt": "Aqui, suadinho!"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Hi honey!",
+   "pt": "Oi, querido!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "There you are. I was starting to worry.",
+   "pt": "Aí está você. Eu estava começando a me preocupar."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Come here and give me a kiss, handsome.",
+   "pt": "Venha aqui me dar um beijo, bonitão."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Come on in, darling.",
+   "pt": "Entre, querido."
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "arquivo": "DIALOG/OFFICER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You! Stop right there and face the law!",
+   "pt": "Você! Pare aí mesmo e encare a lei!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Thank you for returning the water-chip. It's really\r\n going to help morale, and keep people from breaking vault law.",
+   "pt": "Agradeço por devolver o chip de água. Isso vai ajudar muito o moral e evitar que as pessoas infrinjam a lei do Refúgio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good to see you again. Is there anything that I can do for you?",
+   "pt": "Bom ver você de novo. Posso fazer alguma coisa por você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que você faz?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yeah, I need some weapons.",
+   "pt": "É, preciso de armas."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Why would there be a locked door in the Vault?",
+   "pt": "Por que haveria uma porta trancada no Refúgio?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Glop!",
+   "pt": "Glop!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hmmm. I think you should be somewhere else besides here. Have a nice day.",
+   "pt": "Hmm. Acho que você deveria estar em outro lugar que não aqui. Tenha um bom dia."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm in charge of Vault security and law enforcement.\r\n You might not know it, but the Vault wouldn't run as well if it wasn't for me.",
+   "pt": "Eu cuido da segurança do Refúgio e da aplicação da lei. Você talvez não saiba, mas o Refúgio não funcionaria tão bem sem mim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hmm. Neat. Thanks.",
+   "pt": "Hmm. Legal. Valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sounds important.",
+   "pt": "Parece importante."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It is. Without proper adherence to the laws, the Vault\r\n would soon be a lawless place, with no direction. That would jeopardize\r\n the safety of us all.",
+   "pt": "É, sim. Sem a obediência às leis, o Refúgio logo viraria um lugar sem lei e sem rumo. Isso poria em risco a segurança de todos nós."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Now that I've been outside, are there any laws that\r\n apply specifically to me?",
+   "pt": "Agora que estive lá fora, existe alguma lei que se aplique especificamente a mim?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I've seen some places on the outside world that suffer\r\n because they have no laws.",
+   "pt": "Vi lugares no mundo lá fora que sofrem por não terem leis."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, even if weapons are required on the outside world,\r\n don't display them in a threatening manner in here.\r\n Other than that, I can't think of anything in particular.",
+   "pt": "Bem, mesmo que armas sejam necessárias lá fora, não as exiba de modo ameaçador aqui dentro. Fora isso, não consigo pensar em nada em especial."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You see, I knew that would happen. People obeying law\r\n is the only thing that has saved the Vault from misery\r\n and destruction. Keep up the good work.",
+   "pt": "Viu? Eu sabia que isso aconteceria. Só o respeito à lei salvou o Refúgio da miséria e da destruição. Continue com o bom trabalho."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "The Overseer has not authorized me to open the armory and\r\n get you more weapons. I'm sorry, but I can't help you. ",
+   "pt": "O Supervisor não me autorizou a abrir o arsenal e lhe dar mais armas. Sinto muito, mas não posso ajudar. "
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Please! I really need them!",
+   "pt": "Por favor! Eu preciso mesmo delas!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Ok. Thanks, anyways.",
+   "pt": "Ok. Valeu mesmo assim."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No. I can't do it.",
+   "pt": "Não. Eu não posso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Have a nice day.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "To keep the weapons away from those who don't have\r\n access to them.",
+   "pt": "Para manter as armas longe de quem não tem acesso a elas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Who has access?",
+   "pt": "Quem tem acesso?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "That doesn't seem very fair.",
+   "pt": "Isso não parece muito justo."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Life isn't fair, sometimes. But our law is. Have\r\n a nice day.",
+   "pt": "Às vezes a vida não é justa. Mas a nossa lei é. Tenha um bom dia."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "The Overseer, myself and my security team. That's it.",
+   "pt": "O Supervisor, eu e minha equipe de segurança. Só isso."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "It sounds like only people with need have access.",
+   "pt": "Parece que só tem acesso quem precisa."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "That's really a small list.",
+   "pt": "Essa lista é bem pequena."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Yes, it is. I have to get back to work.",
+   "pt": "É, é sim. Preciso voltar ao trabalho."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Yes, only people with need can get in.",
+   "pt": "Sim, só quem precisa pode entrar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Well, I have need. Please open the door.",
+   "pt": "Bem, eu preciso. Por favor, abra a porta."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'm sorry, it's a good argument, but I can't let you in.",
+   "pt": "Sinto muito, é um bom argumento, mas não posso deixar você entrar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hmm. Now that you mention it, it sounds like you do. Here,\r\n let me get the door for you.",
+   "pt": "Hmm. Agora que você falou, parece mesmo que sim. Tome, deixe que eu abro a porta para você."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What can I do for you, ",
+   "pt": "Em que posso ajudar, "
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I need more weapons.",
+   "pt": "Preciso de mais armas."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You feeling ok?",
+   "pt": "Você está bem?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Huh-huh.",
+   "pt": "Hã-hã."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Great. Your intelligence staggers me. I can't possibly\r\n think anymore.",
+   "pt": "Ótimo. Sua inteligência me deixa pasmo. Não consigo mais pensar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Sorry, you've gotten all we can spare. Good day.",
+   "pt": "Sinto muito, você já recebeu tudo o que podemos ceder. Bom dia."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I don't like your kind. Rabble-rousers. You should be ashamed.",
+   "pt": "Não gosto do seu tipo. Arruaceiros. Devia ter vergonha."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yeah, well, same to you, muttonhead.",
+   "pt": "É, pois é, igualmente, cabeça-oca."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Don't you think you're being a little harsh?",
+   "pt": "Você não acha que está sendo um pouco duro?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Watch your language, or I'll bring you in for failure\r\n to respect a law enforcement officer.",
+   "pt": "Olhe a língua, ou eu levo você preso por desacato a um oficial da lei."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yeah, right. See you around.",
+   "pt": "Sei. A gente se vê."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That's it. I'm fed up with you rousting me.",
+   "pt": "Chega. Estou farto de você me importunar."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hmm. Possibly. It should be my job to be impartial,\r\n but I might have stepped over the line this time.\r\n I'll try and do better in the future.",
+   "pt": "Hmm. Possivelmente. Minha função é ser imparcial, mas posso ter passado do limite desta vez. Vou tentar fazer melhor no futuro."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hmm. No. Probably not harsh enough.",
+   "pt": "Hmm. Não. Provavelmente não foi duro o bastante."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Good luck. I hope you can do the job.",
+   "pt": "Boa sorte. Espero que você dê conta do recado."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You'd better not let me down.",
+   "pt": "É bom não me decepcionar."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Put your weapon away, right now.",
+   "pt": "Guarde essa arma, agora mesmo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What do you think you are doing with that in here?",
+   "pt": "O que você pensa que está fazendo com isso aqui dentro?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Just practicing my aim.",
+   "pt": "Só treinando a mira."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Nothing, sorry. Didn't mean to have it drawn.",
+   "pt": "Nada, desculpe. Não quis deixá-la sacada."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hung.",
+   "pt": "Hung."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Be careful what you call me. And don't draw a weapon\r\n inside. This is the Vault for god's sake.",
+   "pt": "Cuidado com o que me chama. E não saque arma aqui dentro. Isto é o Refúgio, pelo amor de Deus."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You'd better not be practicing it in here. Me and you\r\n will have a serious problem if you do it again.",
+   "pt": "É bom você não estar treinando aqui dentro. Se fizer de novo, vamos ter um sério problema, eu e você."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I knew that outside life would get you into trouble.",
+   "pt": "Eu sabia que a vida lá fora ia lhe trazer problemas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Halt! You're not permitted in there!",
+   "pt": "Alto! Você não tem permissão para entrar aí!"
+  },
+  {
+   "i": 60,
+   "n": 1000,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 61,
+   "n": 1100,
+   "som": "",
+   "en": "He is the supreme authority of the Vault. The Vault answers to his\r\n decisions.",
+   "pt": "Ele é a autoridade suprema do Refúgio. O Refúgio responde às decisões dele."
+  }
+ ]
+}

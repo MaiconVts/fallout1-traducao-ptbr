@@ -1,0 +1,103 @@
+{
+ "arquivo": "DIALOG/GENCHANT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a chanter from the Children",
+   "pt": "Você vê um Cantor da Prole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The Master will forgive your sins! Join us and be free! Praise\r\n to the Master and his mercy!",
+   "pt": "O Mestre perdoará os seus pecados! Una-se a nós e seja livre! Louvado seja o Mestre e a sua misericórdia!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello friend! Will you sing a song of Praise with me? . . . Once I\r\n was wandering blind, In a land that was so unkind . . .",
+   "pt": "Olá! Quer cantar comigo um hino de louvor? ... Eu vagava às cegas, numa terra tão cruel..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hate to interrupt your hymn, but where might I meet the Master?",
+   "pt": "Odeio interromper o seu hino, mas onde eu poderia encontrar o Mestre?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't quit your day job.",
+   "pt": "Não largue o seu emprego."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ". . . but now I kiss the Master's behind . . .",
+   "pt": "... mas agora eu beijo o traseiro do Mestre..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Happy! Happy! I sing song good!",
+   "pt": "Feliz! Feliz! Eu cantar música boa!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "He finds you when and where you least expect it! Praise the Master!\r\n Praise the Holy Flame! Praise the world!",
+   "pt": "Ele encontra você quando e onde você menos espera! Louvado seja o Mestre! Louvada seja a Chama Sagrada! Louvado seja o mundo!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What a wonderful joke! I used to have no sense of humor,\r\n but thanks to the Master, I am full of mirth! Praise the Master!",
+   "pt": "Que piada maravilhosa! Eu não tinha senso de humor, mas graças ao Mestre estou cheio de alegria! Louvado seja o Mestre!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The one who sits above. The one who sits below. The one who rests\r\n within. Praise the Master for such clarity of vision!",
+   "pt": "Aquele que se senta no alto. Aquele que se senta embaixo. Aquele que repousa dentro. Louvado seja o Mestre por tamanha clareza de visão!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oh, if only I were so fortunate! Perhaps one day the Master will\r\n let me kiss his body parts. Praise the Master! Praise the Holy Flame!",
+   "pt": "Ah, se eu tivesse tanta sorte! Quem sabe um dia o Mestre me deixe beijar as partes do corpo dele. Louvado seja o Mestre! Louvada seja a Chama Sagrada!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hmm, that's not what I had in mind. You had better practice, my\r\n friend. Praise to the Master! Praise the Holy Flame!",
+   "pt": "Hmm, não era isso que eu tinha em mente. É melhor você praticar. Louvado seja o Mestre! Louvada seja a Chama Sagrada!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  }
+ ]
+}

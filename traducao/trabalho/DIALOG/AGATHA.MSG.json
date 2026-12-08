@@ -1,0 +1,341 @@
+{
+ "arquivo": "DIALOG/AGATHA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an aged woman.",
+   "pt": "Você vê uma senhora idosa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Agatha.",
+   "pt": "Você vê Agatha."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This woman is wrinkled and gray, yet has a spry step and a bright\r\n personality.",
+   "pt": "Esta mulher é enrugada e grisalha, mas tem um passo ágil e uma personalidade radiante."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You are a bad person. I will have nothing to do with you.",
+   "pt": "Você é uma pessoa má. Não quero nada com você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It is a terrible thing when our youth are threatened. The loss\r\n of Tandi would be a terrible thing.",
+   "pt": "É uma coisa terrível quando a nossa juventude é ameaçada. A perda de Tandi seria terrível."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hnng.",
+   "pt": "Hnng."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "O que você quer dizer?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I know you will do your best, dearie. Find Tandi, help her escape those\r\n beasts and return her to Aradesh. You will do this community a favor and\r\n build good karma as well.",
+   "pt": "Sei que você vai fazer o seu melhor, meu bem. Encontre Tandi, ajude-a a escapar daquelas feras e devolva-a a Aradesh. Você fará um favor a esta comunidade e ainda construirá bom karma."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Aradesh loves his daughter very much. It is that love that makes him the\r\n man that he is and a pillar of this community. Without that love he\r\n would be lost, and Shady Sands would surely follow . . .",
+   "pt": "Aradesh ama muito a filha. É esse amor que faz dele o homem que é e um pilar desta comunidade. Sem esse amor ele estaria perdido, e Shady Sands certamente o seguiria..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I will do my best. Goodbye.",
+   "pt": "Farei o meu melhor. Adeus."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I could use some help.",
+   "pt": "Eu precisaria de ajuda."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hmmm. We'll see.",
+   "pt": "Hmmm. Veremos."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I feel that she is imprisoned. She was the target of hatred. That hate is\r\n very strong to the southeast. I'm sure you will find her there. Good luck.",
+   "pt": "Sinto que ela está presa. Foi alvo de ódio. Esse ódio é muito forte a sudeste. Tenho certeza de que você a encontrará lá. Boa sorte."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You have not heard? Tandi is missing. I feel she was kidnapped.\r\n Aradesh is most distraught. This is a terrible thing . . .",
+   "pt": "Você não soube? Tandi desapareceu. Sinto que foi sequestrada. Aradesh está transtornado. É uma coisa terrível..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I hear that you have saved Tandi. That was the right thing to do.\r\n Your karma is strong. I have high hopes for your future.",
+   "pt": "Soube que você salvou Tandi. Foi a coisa certa a fazer. O seu karma é forte. Tenho grandes esperanças para o seu futuro."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm very sorry to hear about Tandi. She was such a bright young woman.\r\n She would have done good with her life.",
+   "pt": "Sinto muito pela Tandi. Era uma moça tão brilhante. Teria feito muito bem com a vida dela."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hello. You must be the stranger everyone is talking about.\r\n [Agatha sighs.] How can I help you?",
+   "pt": "Olá. Você deve ser o viajante de quem todos estão falando. [Agatha suspira.] Como posso ajudar?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hngh.",
+   "pt": "Hngh."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You look very tired. Is there anything wrong?",
+   "pt": "Você parece muito cansada. Há algo errado?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Why do you look so tired?",
+   "pt": "Por que você parece tão cansada?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Don't talk to me, old woman.",
+   "pt": "Não fale comigo, velha."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You need more help than I can give you, child. May Dharma be with you.",
+   "pt": "Você precisa de mais ajuda do que posso dar, criança. Que Dharma esteja com você."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "My name is Agatha. I am the storyteller of Shady Sands. It is my job\r\n to keep the history so that we may remember and never forget.",
+   "pt": "Meu nome é Agatha. Sou a contadora de histórias de Shady Sands. É o meu trabalho guardar a história para que possamos lembrar e nunca esquecer."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Tell me a story.",
+   "pt": "Conte-me uma história."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Okay, whatever.",
+   "pt": "Tá bom, tanto faz."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "It is good not to forget.",
+   "pt": "É bom não esquecer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I'm sorry, child, I am tired right now. I need my rest. Please come\r\n back later.",
+   "pt": "Sinto muito, criança, estou cansada agora. Preciso descansar. Volte mais tarde, por favor."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "How very true. [Agatha stares at you for a moment.] It is good for\r\n the young to remember, but it is very hard to act within the flow of history.\r\n Sometimes, the very course we take is determined by events long ago. May Dharma\r\n be with you. I must rest for a little while. Come back again, when I am stronger,\r\n and we will speak again.",
+   "pt": "Muito verdadeiro. [Agatha fica olhando para você por um momento.] É bom que os jovens lembrem, mas é muito difícil agir dentro do fluxo da história. Às vezes, o próprio rumo que tomamos é determinado por acontecimentos de muito tempo atrás. Que Dharma esteja com você. Preciso descansar um pouco. Volte quando eu estiver mais forte, e conversaremos de novo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Thank you for asking. I'm just old, that's all. I cannot sleep at night.\r\n I close my eyes . . . [Agatha pauses.] But I get no rest. Please, it is\r\n just my old tired bones . . .",
+   "pt": "Obrigada por perguntar. É só a idade, nada mais. Não consigo dormir à noite. Fecho os olhos... [Agatha faz uma pausa.] Mas não descanso. Por favor, são só os meus velhos ossos cansados..."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I'm sorry, I'm very tired. Could you please come back later?",
+   "pt": "Sinto muito, estou muito cansada. Poderia voltar mais tarde, por favor?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Baba.",
+   "pt": "Baba."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Why are you so tired?",
+   "pt": "Por que você está tão cansada?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I don't sleep well at night, my child. It must be my age.",
+   "pt": "Não durmo bem à noite, meu bem. Deve ser a idade."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Good day, my child. You look well. You remind me of my own baby.",
+   "pt": "Bom dia, meu bem. Você parece bem. Você me lembra o meu próprio bebê."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I want a story, then.",
+   "pt": "Então quero uma história."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'm glad you are feeling better.",
+   "pt": "Fico feliz que você esteja se sentindo melhor."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thank you. Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You definitely remind me of my baby. When she was just a few months\r\n old, as a matter of fact.",
+   "pt": "Você me lembra mesmo o meu bebê. Quando ela tinha só uns poucos meses, aliás."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you. Dharma always said that the farmer who plants politeness will\r\n walk easy when the season is over.",
+   "pt": "Valeu. Dharma sempre dizia que o fazendeiro que planta gentileza caminha leve quando a estação termina."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Please tell me a story.",
+   "pt": "Por favor, conte-me uma história."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "This Dharma fellow sounds like an idiot.",
+   "pt": "Esse tal de Dharma parece um idiota."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You insult your elders. You should know better.",
+   "pt": "Você insulta os mais velhos. Devia ter mais juízo."
+  }
+ ]
+}

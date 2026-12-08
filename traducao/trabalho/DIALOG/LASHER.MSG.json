@@ -1,0 +1,880 @@
+{
+ "arquivo": "DIALOG/LASHER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Lasher of the Children.",
+   "pt": "Você vê Lasher, da Prole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I know who you are. You are a wicked, evil man and you must be punished.",
+   "pt": "Eu sei quem você é. É um homem perverso e mau, e deve ser punido."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I know who you are. You are the devil in woman’s form, but your shape will not save you.",
+   "pt": "Eu sei quem você é. É o demônio em forma de mulher, mas essa forma não vai salvá-la."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I know who you are. Your wickedness precedes you. You send the souls of children to Hades, before\r\n they can be cleansed of their perfidy. It is a black evil that you do, and you must be punished for it.",
+   "pt": "Eu sei quem você é. Sua maldade precede você. Você envia as almas das crianças para o Hades antes que sejam purificadas de sua perfídia. É um mal negro o que faz, e isso deve ser punido."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I know who you are. You are walking death, a plague in human form. Where you step, blood flows\r\n like a river. But such iniquities can be ended by a righteous soul!",
+   "pt": "Eu sei quem você é. É a morte ambulante, uma praga em forma humana. Onde você pisa, o sangue corre como um rio. Mas tais iniquidades podem ser encerradas por uma alma justa!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "How dare you disturb me! Don’t you know how important my position is? Get out!",
+   "pt": "Como ousa me perturbar! Não sabe o quanto minha posição é importante? Saia!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You are unwise to draw your weapon on me. The Master’s shield is upon me, and I may not be touched\r\n without retribution!",
+   "pt": "É imprudente sacar sua arma contra mim. O escudo do Mestre está sobre mim, e não posso ser tocado sem retribuição!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I wouldn’t mind the Master’s shield myself.",
+   "pt": "Eu bem que não me importaria de ter o escudo do Mestre."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nobody’s ever accused me of being wise!",
+   "pt": "Ninguém nunca me acusou de ser prudente!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I just want to speak with the man in charge.",
+   "pt": "Só quero falar com quem manda aqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nice rod you’ve got there! Is that why they call you \"Lasher?\"",
+   "pt": "Belo bastão que você tem aí! É por isso que o chamam de \"Lasher\"?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Is it true that you enjoy abusing children?",
+   "pt": "É verdade que você gosta de maltratar crianças?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You wanna see unwise? It’s unwise to give me lip, bitch!",
+   "pt": "Quer ver imprudência? É imprudente me responder com insolência, seu desgraçado!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why you talk so funny?",
+   "pt": "Por que você falar engraçado?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why have you come, initiate? You know that I do not like to be disturbed.",
+   "pt": "Por que veio até aqui, iniciante? Sabe que não gosto de ser perturbado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Forgive me, Father, but I am troubled.",
+   "pt": "Perdoe-me, Padre, mas algo me aflige."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I seek the guidance of the Cathedral.",
+   "pt": "Busco a orientação da Catedral."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I’m here to talk about your treatment of the Children.",
+   "pt": "Vim falar sobre o seu tratamento com a Prole."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I just wanted to talk.",
+   "pt": "Só queria conversar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nice rod you've got there! Is that why they call you Lasher?",
+   "pt": "Belo bastão que você tem aí! É por isso que o chamam de Lasher?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "How would you like to never be disturbed again. I can arrange that!",
+   "pt": "Que tal nunca mais ser perturbado? Eu posso arranjar isso!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I dunno. Why I come? You know?",
+   "pt": "Eu não sei. Por que eu vim? Você sabe?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How dare you enter my sanctuary with a weapon in your hand! Oaf! Get out!",
+   "pt": "Como ousa entrar em meu santuário com uma arma na mão! Imbecil! Saia!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Who do you think you are, entering my sanctum with a drawn weapon. Get out!",
+   "pt": "Quem pensa que é, para entrar em meu santuário com uma arma em punho? Saia!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Forgive me, sir. But the forces of darkness are everywhere, and one never knows when you must\r\n defend yourself.",
+   "pt": "Perdoe-me, senhor. Mas as forças das trevas estão por toda parte, e nunca se sabe quando será preciso se defender."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I seek the guidance of the Cathedral.",
+   "pt": "Busco a orientação da Catedral."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I’m here to talk about your treatment of the Children.",
+   "pt": "Vim falar sobre o seu tratamento com a Prole."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I just wanted to talk.",
+   "pt": "Só queria conversar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Nice rod you’ve got there! Is that why they call you Lasher?",
+   "pt": "Belo bastão que você tem aí! É por isso que o chamam de Lasher?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You don't like drawn weapons. You’re gonna hate what I do with it next!",
+   "pt": "Você não gosta de armas em punho. Vai detestar o que eu vou fazer com ela agora!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Out? Which way out?",
+   "pt": "Fora? Qual caminho pra fora?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "My quarters are not open to those who have not been consecrated. I must ask you to leave at once.",
+   "pt": "Meus aposentos não estão abertos a quem não passou pela consagração. Peço que se retire imediatamente."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Forgive my intrusion, but I have important questions.",
+   "pt": "Perdoe a intromissão, mas tenho perguntas importantes."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I’m here to talk about your treatment of the Children.",
+   "pt": "Vim falar sobre o seu tratamento com a Prole."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I wanted to ask you about consecration.",
+   "pt": "Queria perguntar sobre a consagração."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Nice rod you’ve got there! Is that why they call you Lasher?",
+   "pt": "Belo bastão que você tem aí! É por isso que o chamam de Lasher?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "This place don’t look consecrated. I ain’t killed anyone here yet.",
+   "pt": "Este lugar não parece consagrado. Eu ainda não matei ninguém aqui."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You stupid! I got plenty of conse…cra…tion…",
+   "pt": "Você besta! Eu ter muita con-sa-gra-ção..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That is a privilege reserved for only the most faithful servants. Only baptism is a higher honor.",
+   "pt": "Esse é um privilégio reservado apenas aos servos mais fiéis. Somente o batismo é uma honra maior."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "And how does one earn baptism?",
+   "pt": "E como se conquista o batismo?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I suppose you are teaching the children and preparing them for baptism.",
+   "pt": "Suponho que esteja ensinando as crianças e preparando-as para o batismo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Can you help me to be baptized?",
+   "pt": "Pode me ajudar a receber o batismo?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Wow! You must be special!",
+   "pt": "Uau! Você deve ser especial!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Too bad privileges ain’t worth a rad scorpion’s ass when you’re dead.",
+   "pt": "Pena que privilégios não valem a bunda de um Escorpião Radioativo quando se está morto."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I see no reason to converse with a fool. Away with you.",
+   "pt": "Não vejo razão para conversar com quem não tem juízo. Fora daqui."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You should speak to Father Morpheus. He is in the tower, but it is unlikely that the Nightkin will\r\n allow you to pass.",
+   "pt": "Deve falar com o Padre Morpheus. Ele está na torre, mas é improvável que os Nightkin deixem você passar."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Could you persuade the Nightkin to let me pass?",
+   "pt": "Poderia convencer os Nightkin a me deixar passar?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "What can you tell me about Morpheus?",
+   "pt": "O que pode me dizer sobre o Morpheus?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What can you tell me about the Nightkin.",
+   "pt": "O que pode me dizer sobre os Nightkin?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Thank you, sir.",
+   "pt": "Agradeço, senhor."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I have ways of getting around these sorts of problems.",
+   "pt": "Tenho meus meios de contornar esse tipo de problema."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "The rod is a holy instrument, through which I instruct my charges. Pain clears the mind of evil\r\n thoughts and allows them to better comprehend the glory of the Master.",
+   "pt": "O bastão é um instrumento sagrado, pelo qual instruo meus pupilos. A dor limpa a mente de pensamentos malignos e os faz compreender melhor a glória do Mestre."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I see. So the Master’s a pain?",
+   "pt": "Entendo. Então o Mestre é uma dor de cabeça?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "That’s a horrible thing to do to children!",
+   "pt": "Isso é uma coisa horrível de se fazer com crianças!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sounds kinky. How about trying some on me?",
+   "pt": "Parece bem pervertido. Que tal experimentar um pouco em mim?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I instruct the children. It is my duty. All children are wicked beasts. It is my duty to force them\r\n into evolve into human beings. Perhaps you have heard that I do not tolerate frivolity. This is true. I\r\n want my charges to suffer as much as possible.",
+   "pt": "Eu instruo as crianças. É meu dever. Todas as crianças são bestas perversas. É meu dever forçá-las a evoluir para seres humanos. Talvez tenha ouvido dizer que não tolero frivolidade. É verdade. Quero que meus pupilos sofram o máximo possível."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "And are mutants more evolved than human beings?",
+   "pt": "E os mutantes são mais evoluídos que os seres humanos?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You heartless bastard!",
+   "pt": "Seu bastardo sem coração!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You never got laid, did you?",
+   "pt": "Você nunca transou, não é?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Tell me more about your teaching methods.",
+   "pt": "Fale mais sobre os seus métodos de ensino."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "But what about the pleasure of killing? Ain’t that allowed?",
+   "pt": "Mas e o prazer de matar? Isso não é permitido?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You filthy brainless abomination! How dare you defile my presence! Get out! Out! Now!",
+   "pt": "Sua abominação imunda e sem cérebro! Como ousa profanar minha presença! Fora! Fora! Agora!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You are a woman, and therefore you are always troubled. It is an endemic condition of your breed.\r\n Tell me your problem, madam, and I will resolve it for you.",
+   "pt": "Você é uma mulher e, portanto, está sempre aflita. É uma condição endêmica da sua espécie. Diga-me seu problema, madame, e eu o resolverei."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "If your heart was not so full of wickedness, sir, you would be at ease. A righteous heart knows no\r\n cares. Tell me your problem, but be quick!",
+   "pt": "Se seu coração não estivesse tão cheio de maldade, senhor, você estaria em paz. Um coração justo não conhece preocupações. Diga-me seu problema, mas seja rápido!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Tell me how to attain righteousness!",
+   "pt": "Diga-me como alcançar a retidão!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I want to know more about the Cathedral.",
+   "pt": "Quero saber mais sobre a Catedral."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I want to know about the Master.",
+   "pt": "Quero saber sobre o Mestre."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You’re alive. That’s my problem, you son of a bitch!",
+   "pt": "Você está vivo. Esse é o meu problema, seu filho da puta!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Learn to embrace pain as your closest friend, for pain is\r\n the most instructive force in the universe. Break yourself until you can\r\n exist no longer as an individual, then remake yourself into the Master’s tool.\r\n That is the solution to all of your problems.",
+   "pt": "Aprenda a abraçar a dor como sua amiga mais próxima, pois a dor é a força mais instrutiva do universo. Quebre-se até não poder mais existir como indivíduo, depois refaça-se como instrumento do Mestre. Essa é a solução para todos os seus problemas."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "So where can I find the most pain?",
+   "pt": "E onde posso encontrar mais dor?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yeah, I want to get enough brain damage that I’ll join a zombie cult!\r\n Dream on, pal!",
+   "pt": "Sim, quero sofrer dano cerebral suficiente para entrar num culto de zumbis! Pode sonhar, parceiro!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I would never have thought of that!",
+   "pt": "Eu nunca teria pensado nisso!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "It is? That sucks, pal!",
+   "pt": "É? Que droga, parceiro!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I already embrace pain. I just like to share it with my friends.",
+   "pt": "Eu já abraço a dor. Só gosto de dividi-la com os meus amigos."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Beasts chatter without meaning. Human beings think first, and then they talk. You must evolve into\r\n a human being before I will wish to speak you. Be gone.",
+   "pt": "Bestas tagarelam sem sentido. Seres humanos pensam primeiro e depois falam. Você deve evoluir para um ser humano antes que eu deseje falar com você. Vá embora."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Your words are true. Very well, I will help you. But be quick.",
+   "pt": "Suas palavras são verdadeiras. Muito bem, vou ajudar você. Mas seja breve."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I must see Father Morpheus on an urgent matter.",
+   "pt": "Preciso ver o Padre Morpheus por um assunto urgente."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Tell me about the Cathedral.",
+   "pt": "Fale-me sobre a Catedral."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I was wondering where I could find the Master.",
+   "pt": "Eu queria saber onde posso encontrar o Mestre."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I was wondering about the Children.",
+   "pt": "Eu queria saber sobre a Prole."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "The only thing I know that’s quick is Death.",
+   "pt": "A única coisa rápida que conheço é a Morte."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "There comes a time when you must find the answers to life’s questions yourself, and that time is\r\n now. Begone!",
+   "pt": "Chega um momento em que você deve encontrar por conta própria as respostas para as perguntas da vida, e esse momento é agora. Fora!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "That is not my duty. Now begone.",
+   "pt": "Isso não é meu dever. Agora, fora."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "By the endurance of pain, by the acquisition of wisdom, and the performance of service. Pain is\r\n knowledge, Wisdom is obedience, and Service is courage. ",
+   "pt": "Pela resistência à dor, pela aquisição de sabedoria e pela prestação de serviço. Dor é conhecimento, Sabedoria é obediência, e Serviço é coragem."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You must reject the Light that nearly destroyed us all, and pledge yourself to the Darkness in which\r\n all are equal. Now that I have told you this thing, go seek it. Seek the Master and his wisdom.",
+   "pt": "Você deve rejeitar a Luz que quase nos destruiu a todos e jurar fidelidade à Escuridão, em que todos são iguais. Agora que lhe disse isso, vá buscá-la. Procure o Mestre e a sabedoria dele."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I have not consulted him, but I am certain he is pleased with the righteous souls I have brought\r\n him. It is difficult work, but I do it well. Unfortunately, it is also quite time consuming, which is why\r\n I must order to you to leave right now.",
+   "pt": "Não o consultei, mas tenho certeza de que ele está satisfeito com as almas justas que lhe trouxe. É um trabalho difícil, mas o faço bem. Infelizmente, também toma muito tempo, e por isso preciso ordenar que se retire agora mesmo."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "A flatterer’s tongue is in the mouth of a devil! A devil such as you! Get out of my sight!",
+   "pt": "Língua de bajulador é língua de demônio! Um demônio como você! Saia da minha vista!"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You foul mouthed beast! Begone! Learn some manners before you return.",
+   "pt": "Sua besta de boca suja! Fora! Aprenda boas maneiras antes de voltar."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "A reasonable request. Take this symbol. Show it to the Nightkin when you wish to pass.",
+   "pt": "Um pedido razoável. Pegue este símbolo. Mostre-o aos Nightkin quando quiser passar."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I cannot help you with that. Begone.",
+   "pt": "Não posso ajudar com isso. Fora."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "He is our leader. He is close to the Master’s counsels and knows many of his purposes. Is that all?",
+   "pt": "Ele é nosso líder. Está próximo dos conselhos do Mestre e conhece muitos de seus propósitos. É só isso?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Could you persuade the Nightkin to let me pass?",
+   "pt": "Poderia convencer os Nightkin a me deixar passar?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Tell me more about Morpheus?",
+   "pt": "Fale-me mais sobre o Morpheus."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "What can you tell me about the Nightkin?",
+   "pt": "O que pode me dizer sobre os Nightkin?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Thank you, sir.",
+   "pt": "Agradeço, senhor."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "So why do you follow this Morpheus bozo?",
+   "pt": "Então por que segue esse bobo do Morpheus?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "They serve the Master. They bring the pain of healing to the world. Angels in the Night, who redeem\r\n the world by bloodshed. Curiosity is a foolhardy emotion, but doubly so when it comes to the Nightkin. That\r\n is your only warning. I have much to do now. Away with you.",
+   "pt": "Eles servem ao Mestre. Trazem a dor da cura ao mundo. Anjos na Noite, que redimem o mundo pelo derramamento de sangue. A curiosidade é um sentimento temerário, e duplamente quando se trata dos Nightkin. Esse é o seu único aviso. Tenho muito a fazer agora. Fora."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Your courtesy does you credit. Perhaps you are worthy to talk with Morpheus. If the Nightkin stops\r\n you, show them this symbol. Now, away with you!",
+   "pt": "Sua cortesia lhe faz honra. Talvez mereça falar com o Morpheus. Se os Nightkin barrarem você, mostre-lhes este símbolo. Agora, fora!"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "You are a fool if you think petty subterfuge will defeat the Nightkin. Get out of here!",
+   "pt": "É tolice pensar que um subterfúgio mesquinho derrotará os Nightkin. Saia daqui!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Decadence and ease prevents evolution, evolution that is necessary for survival in a harsh world.\r\n Fortunately, I am a hard man who cares nothing for seductive pleasures. I see that you disagree with me.\r\n I do not care about your opinion. Get out of here!",
+   "pt": "A decadência e o conforto impedem a evolução, evolução necessária para sobreviver num mundo cruel. Felizmente, sou um homem duro que não se importa com prazeres sedutores. Vejo que discorda de mim. Não me importo com a sua opinião. Saia daqui!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Mutation is nothing to fear. Every birth is a mutation of our parents’ DNA. We are all mutants. The\r\n only thing that matters is that the mutant is guided on a moral and productive path. This is my job. And\r\n this also ends this discussion. Leave me now.",
+   "pt": "A mutação não é algo a temer. Todo nascimento é uma mutação do DNA dos pais. Somos todos mutantes. O que importa é que o mutante seja guiado por um caminho moral e produtivo. Esse é o meu trabalho. E isso também encerra esta conversa. Deixe-me agora."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I deal out pain. If the animal is worthy and can learn from it, it evolves into a righteous soul. If\r\n it does not, it does not deserve to exist. On rare occasions, the animal is removed the genetic pool,\r\n although not as often as I would like. This happens more often with failed grown animals.",
+   "pt": "Eu distribuo dor. Se o animal é digno e consegue aprender com ela, evolui para uma alma justa. Se não, não merece existir. Em raras ocasiões, o animal é removido do conjunto genético, embora não tantas vezes quanto eu gostaria. Isso ocorre mais com animais adultos que fracassaram."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "And the Master approves of the teaching methods?",
+   "pt": "E o Mestre aprova os métodos de ensino?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "You’re a monster!",
+   "pt": "Você é um monstro!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I think I’ll leave you now.",
+   "pt": "Acho que vou deixar você agora."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Do you teach adults?",
+   "pt": "Você ensina adultos?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Grown animals?",
+   "pt": "Animais adultos?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Hey, I can remove them for you! No one else needs to know!",
+   "pt": "Ei, eu posso removê-los para você! Ninguém mais precisa saber!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You are an evil girl. You would do well to tread carefully here. The Nightkin do not enjoy rivals.\r\n Now begone!",
+   "pt": "Você é uma garota má. Faria bem em andar com cuidado por aqui. Os Nightkin não gostam de rivais. Agora fora!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "You are an evil man. You would do well to tread carefully here. The Nightkin do not enjoy rivals.\r\n Now begone!",
+   "pt": "Você é um homem mau. Faria bem em andar com cuidado por aqui. Os Nightkin não gostam de rivais. Agora fora!"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Righteousness is attained through struggle, trauma, and recovery. We are animals who must be\r\n continuously be broken until we accept the Master’s truth without hesitation. Now that you have heard\r\n the truth, seek it with the body of your experiences. Get out of here.",
+   "pt": "A retidão se alcança por meio da luta, do trauma e da recuperação. Somos animais que devem ser continuamente quebrados até aceitarmos a verdade do Mestre sem hesitação. Agora que ouviu a verdade, busque-a com o corpo de suas experiências. Saia daqui."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Your tongue is a wicked thing that is beyond redemption. Get out of my sight!",
+   "pt": "Sua língua é algo perverso e além da redenção. Saia da minha vista!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "The Cathedral teaches many things which an undisciplined mind is incapable of comprehending.\r\n Now I have other duties to perform. Away with you!",
+   "pt": "A Catedral ensina muitas coisas que uma mente indisciplinada é incapaz de compreender. Agora tenho outros deveres a cumprir. Fora!"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "As do I. It appears we have many things in common, but unfortunately, you irritate me beyond my\r\n ability to tolerate. Get out of here. Now.",
+   "pt": "Eu também. Parece que temos muito em comum, mas, infelizmente, você me irrita além da minha capacidade de tolerância. Saia daqui. Agora."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "It is not my place to judge. You must persuade the Nightkin. Good luck. You will need it.",
+   "pt": "Não cabe a mim julgar. Você deve convencer os Nightkin. Boa sorte. Vai precisar."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "The Cathedral is a sanctuary for the human race. When the apocalypse fell on this foul city, the\r\n Cathedral was spared, which allowed for the birth of the Master. Thus a healing darkness emerged from\r\n a terrible light.",
+   "pt": "A Catedral é um santuário para a raça humana. Quando o apocalipse caiu sobre esta cidade imunda, a Catedral foi poupada, o que permitiu o nascimento do Mestre. Assim, uma escuridão curativa surgiu de uma luz terrível."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": " When I came, I saw this place lacked a moral center, and so I have endeavored to administer teaching\r\n pain to a place once consumed with idle pleasure. That is all you need to know.",
+   "pt": "Quando cheguei, vi que este lugar carecia de um centro moral, e por isso me empenhei em aplicar a dor do ensino num lugar antes consumido por prazeres ociosos. É tudo o que precisa saber."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "It is said the Master waits below, in the Darkness, for the Light above betrayed Mankind and nearly\r\n destroyed us. But many bless the Light, for they say it birthed the Master.",
+   "pt": "Diz-se que o Mestre espera lá embaixo, na Escuridão, pois a Luz lá em cima traiu a Humanidade e quase a destruiu. Mas muitos abençoam a Luz, pois dizem que ela deu à luz o Mestre."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": " I do not know these things with certainty, and I have never had the privilege to see him. Now if\r\n you will excuse me, I have work to do.",
+   "pt": "Não sei dessas coisas com certeza, e nunca tive o privilégio de vê-lo. Agora, se me der licença, tenho trabalho a fazer."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "You were not particularly welcome here in the first place. Good riddance to you.",
+   "pt": "Ninguém deu boas-vindas a você, para começar. Já vai tarde."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Once I did, but many of methods were abandoned in favor of the loud noises you hear in the\r\n Auditorium amphitheater. It is a source of bitterness for me. Fortunately, I can still instruct the\r\n children. Now if you will excuse me, I have to prepare for their lessons.",
+   "pt": "Já ensinei, mas muitos dos meus métodos foram abandonados em favor dos barulhos altos que você ouve no anfiteatro do Auditório. É uma fonte de amargura para mim. Felizmente, ainda posso instruir as crianças. Agora, se me der licença, tenho que preparar as lições delas."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Uh… it is of course, a rare event, and the animal is given every chance to evolve. Now leave here!\r\n Leave here at once!",
+   "pt": "Hã... é, claro, um evento raro, e o animal recebe todas as chances de evoluir. Agora saia! Saia daqui agora mesmo!"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "[DONE]",
+   "pt": "[PRONTO]"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "This may be of some use to you. Take this symbol. Show it to the Nightkin when you wish to pass. It\r\n will allow you to see Father Morpheus.",
+   "pt": "Isto pode lhe ser útil. Pegue este símbolo. Mostre-o aos Nightkin quando quiser passar. Ele permitirá que veja o Padre Morpheus."
+  }
+ ]
+}

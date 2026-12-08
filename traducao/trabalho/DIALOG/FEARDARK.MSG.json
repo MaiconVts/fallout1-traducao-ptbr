@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/FEARDARK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Never before in your life have you seen a natural darkness like this one.\r\n It almost looks unnatural to you.",
+   "pt": "Nunca em sua vida você viu uma escuridão natural como esta. Ela chega a parecer sobrenatural."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You barely manage to keep your fears in check, but you are able to\r\n move into the darkness.",
+   "pt": "Você mal consegue conter o medo, mas consegue avançar para dentro da escuridão."
+  }
+ ]
+}

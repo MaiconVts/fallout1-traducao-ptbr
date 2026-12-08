@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/ROBOT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Peace to you.",
+   "pt": "Paz para você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Exterminate!",
+   "pt": "Exterminar!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Kill the human!",
+   "pt": "Matar o humano!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Kill the intruder!",
+   "pt": "Matar o intruso!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "[Brrzk!] Death to flesh!",
+   "pt": "[Brrzk!] Morte à carne!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "[Breep!] No peace. No peace.",
+   "pt": "[Breep!] Sem paz. Sem paz."
+  }
+ ]
+}

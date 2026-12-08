@@ -1,0 +1,103 @@
+{
+ "arquivo": "DIALOG/DCMUTANT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dying mutant.",
+   "pt": "Você vê um mutante agonizante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The mutant is near death.",
+   "pt": "O mutante está à beira da morte."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see the body of a mutant.",
+   "pt": "Você vê o corpo de um mutante."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The mutant is dead.",
+   "pt": "O mutante está morto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It was so fast... My brothers were gone... Could not help...",
+   "pt": "Foi tão rápido... Meus irmãos se foram... Não pude ajudar..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I, I'm... I can't remember... Was the leader of... It... Maybe my holodisk... [The mutant weakly hands you a bloody Holodisk]",
+   "pt": "Eu, eu sou... Não lembro... Era o líder de... Isso... Talvez o meu holodisco... [O mutante entrega, fraco, um Holodisco ensanguentado a você.]"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Where did you come from?",
+   "pt": "De onde vocês vieram?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We... We were scouting for primes... Came from... From the northwest.",
+   "pt": "Nós... Estávamos procurando Normais Primários... Viemos de... Do noroeste."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Who sent you?",
+   "pt": "Quem mandou vocês?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Father... Where are you father?... Yes Master... [The mutant breathes his last breath and collapses]",
+   "pt": "Pai... Onde você está, pai?... Sim, Mestre... [O mutante dá o último suspiro e desaba.]"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uhhhh....  Arrgghh....",
+   "pt": "Uhhhh.... Arrgghh...."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Master....",
+   "pt": "Mestre...."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Brothers... Where...?",
+   "pt": "Irmãos... Onde...?"
+  }
+ ]
+}

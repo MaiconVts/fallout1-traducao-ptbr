@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTLOCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There are some flares in a compartment in the east wall.",
+   "pt": "Há algumas Cápsulas Sinalizadoras em um compartimento na parede leste."
+  }
+ ]
+}

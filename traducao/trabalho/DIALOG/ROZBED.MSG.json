@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/ROZBED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The bed looks messy and unmade.",
+   "pt": "A cama parece bagunçada, com os lençóis revirados."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The bed looks messy and unmade.",
+   "pt": "A cama parece bagunçada, com os lençóis revirados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Razlo would not be happy if you used his bed.",
+   "pt": "Razlo não ficaria feliz se você usasse a cama dele."
+  }
+ ]
+}

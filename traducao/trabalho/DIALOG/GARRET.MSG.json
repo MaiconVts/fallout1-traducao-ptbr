@@ -1,0 +1,229 @@
+{
+ "arquivo": "DIALOG/GARRET.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Garret.",
+   "pt": "Você vê Garret."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You shouldn't be here during the day. It makes Set unhappy. Come\r\n back at night",
+   "pt": "Você não deveria estar aqui durante o dia. Isso deixa o Set infeliz. Volte à noite"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Oh, OK.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "He should learn to deal with his problems.",
+   "pt": "Ele deveria aprender a lidar com os próprios problemas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That's not important. What is important is that I speak with him.",
+   "pt": "Isso não é importante. O importante é que eu fale com ele."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You should talk to Set.",
+   "pt": "Você deve falar com o Set."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You receive: a shotgun, 10 shotgun shells, 4 flares,\r\n 4 Coke bottles and $200.",
+   "pt": "Você recebe: uma escopeta, 10 cartuchos de escopeta, 4 cápsulas sinalizadoras, 4 garrafas de Coca-Cola e $200."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You receive: a shotgun, 10 shotgun shells and $100.",
+   "pt": "Você recebe: uma escopeta, 10 cartuchos de escopeta e $100."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You receive: 4 flares, 4 Coke bottles and $50.",
+   "pt": "Você recebe: 4 cápsulas sinalizadoras, 4 garrafas de Coca-Cola e $50."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You had better leave now.",
+   "pt": "É melhor você ir embora agora."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "See you around.",
+   "pt": "A gente se vê."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Is this all I get? I deserve more, and you'd better give it to me!",
+   "pt": "Isso é tudo o que eu ganho? Eu mereço mais, e é melhor você me dar!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yerg.",
+   "pt": "Yerg."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You need to leave here . . . immediately.",
+   "pt": "Você precisa sair daqui... imediatamente."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Follow me. I'll see to your reward.",
+   "pt": "Siga-me. Vou cuidar da sua recompensa."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I hope not, for your sake. Set was not too happy to have\r\n to use you. It might be a good idea to leave Necropolis . . . soon",
+   "pt": "Espero que não, para o seu bem. O Set não ficou nada feliz de ter que usar você. Seria uma boa ideia deixar Necropolis... logo"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I told you to leave.",
+   "pt": "Eu mandei você sair."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Perhaps. Hmm. Here, take this as well.",
+   "pt": "Talvez. Hmm. Tome, leve isto também."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You receive $100.",
+   "pt": "Você recebe $100."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Now leave.",
+   "pt": "Agora vá embora."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hmm. Some things are missing from the fridge. It seems that we have been\r\n robbed.",
+   "pt": "Hmm. Faltam algumas coisas no refrigerador. Parece que fomos roubados."
+  },
+  {
+   "i": 22,
+   "n": 200,
+   "som": "",
+   "en": "Garret ignores you.",
+   "pt": "Garret ignora você."
+  },
+  {
+   "i": 23,
+   "n": 201,
+   "som": "",
+   "en": "Here is your reward.",
+   "pt": "Aqui está a sua recompensa."
+  },
+  {
+   "i": 24,
+   "n": 202,
+   "som": "",
+   "en": "You receive a large reward.",
+   "pt": "Você recebe uma grande recompensa."
+  },
+  {
+   "i": 25,
+   "n": 203,
+   "som": "",
+   "en": "You receive: ",
+   "pt": "Você recebe: "
+  },
+  {
+   "i": 26,
+   "n": 204,
+   "som": "",
+   "en": "a shotgun",
+   "pt": "uma escopeta"
+  },
+  {
+   "i": 27,
+   "n": 205,
+   "som": "",
+   "en": "some shotgun shells",
+   "pt": "alguns cartuchos de escopeta"
+  },
+  {
+   "i": 28,
+   "n": 206,
+   "som": "",
+   "en": "some flares",
+   "pt": "algumas cápsulas sinalizadoras"
+  },
+  {
+   "i": 29,
+   "n": 207,
+   "som": "",
+   "en": "a flare",
+   "pt": "uma cápsula sinalizadora"
+  },
+  {
+   "i": 30,
+   "n": 208,
+   "som": "",
+   "en": "some coke bottles",
+   "pt": "algumas garrafas de Coca-Cola"
+  },
+  {
+   "i": 31,
+   "n": 209,
+   "som": "",
+   "en": "a coke bottle",
+   "pt": "uma garrafa de Coca-Cola"
+  }
+ ]
+}

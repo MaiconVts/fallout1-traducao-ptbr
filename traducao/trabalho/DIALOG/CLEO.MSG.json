@@ -1,0 +1,656 @@
+{
+ "arquivo": "DIALOG/CLEO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Cleo.",
+   "pt": "Você vê Cleo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "No retreat, no surrender,  pal.",
+   "pt": "Sem recuo, sem rendição, camarada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "No retreat, no surrender, lady.",
+   "pt": "Sem recuo, sem rendição, moça."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Weren't you just leaving? Get outta here.",
+   "pt": "Você não estava de saída? Dê o fora daqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hey! What's happening?",
+   "pt": "E aí! Qual é a novidade?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "He's the boss. What else is there to know?",
+   "pt": "Ele é o chefe. O que mais há para saber?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "She's the bosses assistant. Not a bad gal.",
+   "pt": "Ela é a assistente do chefe. Não é má pessoa."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "If you're lucky, you'll consider yourself one of us by the end of the day. At home, part of the\r\n furniture, you know?",
+   "pt": "Se tiver sorte, você vai se sentir um de nós antes do fim do dia. Em casa, parte da mobília, sabe?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "We don't discuss Mr. Decker in polite company.",
+   "pt": "Não falamos do Sr. Decker em boa companhia."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "We had nothing to do with that!",
+   "pt": "Não tivemos nada a ver com isso!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Hi yourself.",
+   "pt": "Oi você também."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Why do you even bother talking to people, moron?",
+   "pt": "Por que você se dá ao trabalho de falar com as pessoas, imbecil?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "A great leader. He's doing everything to screw over the right people and keep the Hub together --\r\n for a small fee, of course.",
+   "pt": "Um grande líder. Está fazendo de tudo para ferrar as pessoas certas e manter o Hub unido, por uma pequena taxa, é claro."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Tell me about the Circle.",
+   "pt": "Fale-me sobre o Círculo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "It's both a job and an adventure. Helping the poor, risking your life, meeting new and interesting\r\n blokes. That us, the good guys!",
+   "pt": "É trabalho e aventura ao mesmo tempo. Ajudar os pobres, arriscar a vida, conhecer figuras novas e interessantes. Somos nós, os mocinhos!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Tell me about Loxley.",
+   "pt": "Fale-me sobre Loxley."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Tell me about Jasmine.",
+   "pt": "Fale-me sobre Jasmine."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale-me sobre Decker."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Tell me about the missing caravans.",
+   "pt": "Fale-me sobre as caravanas desaparecidas."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Um, ugh!",
+   "pt": "Hã, ugh!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I had a friend who worked for him once. When the assignment went bad, he ran back to Decker for\r\n reinforcements. Decker called him a fool, and he had him lobotomized as an example to others. We don't\r\n like Decker very much around here.",
+   "pt": "Eu tinha um amigo que trabalhou para ele uma vez. Quando a missão deu errado, ele voltou correndo para o Decker pedir reforços. O Decker chamou-o de idiota e mandou lobotomizá-lo como exemplo para os outros. A gente não gosta muito do Decker por aqui."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "What rumors do you want to hear? The Water Merchants are playing games. Decker's squeezing merchants\r\n for more protection. The Children of the Cathedral sacrificed it to their god. The Deathclaw ate it. Rumors\r\n ain't worth nothing. The world's full of rumor and suspicion, and empty of truth.  Look for fact, not\r\n fiction. But why are you asking? You had friends on the caravan?",
+   "pt": "Que boatos você quer ouvir? Os Water Merchants estão jogando seus jogos. O Decker está espremendo os comerciantes por mais proteção. A Prole da Catedral sacrificou a caravana ao deus deles. O Destroçador a comeu. Boato não vale nada. O mundo está cheio de boato e desconfiança, e vazio de verdade. Procure fatos, não ficção. Mas por que você está perguntando? Tinha amigos na caravana?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I can't talk about my reasons.",
+   "pt": "Não posso falar dos meus motivos."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I promised a friend I'd look into it.",
+   "pt": "Prometi a um amigo que ia investigar."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I need water for my town and can't afford to have caravans disappear.",
+   "pt": "Preciso de água para a minha cidade e não posso permitir que caravanas desapareçam."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Yeah, I had a friend.",
+   "pt": "É, eu tinha um amigo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Fine. I got secrets, too. Good luck, friend.",
+   "pt": "Tudo bem. Eu também tenho meus segredos. Boa sorte, então."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sorry I can't be more useful. Oh, and then there's the rumor about the ship from outer space. I think\r\n someone's been playing around with too many of Rufus's stupid games.",
+   "pt": "Desculpe não poder ajudar mais. Ah, e tem também o boato sobre a nave vinda do espaço. Acho que alguém andou brincando demais com aqueles jogos idiotas do Rufus."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Really? Where are you from?",
+   "pt": "Sério? De onde você é?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Shady Sands.",
+   "pt": "Shady Sands."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "A place just north of Shady Sands.",
+   "pt": "Um lugar logo ao norte de Shady Sands."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Vault 13.",
+   "pt": "Refúgio 13."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Here and there. I do odd jobs for places which let me stick around.",
+   "pt": "De um lado e de outro. Faço bicos nos lugares que me deixam ficar."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Sorry to hear that. I've lost a couple of good friends in my time, and one of them I found worse than\r\n dead, but I'd rather not go into it.",
+   "pt": "Sinto muito. Já perdi alguns bons amigos na vida, e um deles encontrei pior que morto, mas prefiro não entrar nesse assunto."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Didn't we already discuss that? You've got a one-track mind, pal.",
+   "pt": "Já não falamos disso? Você tem uma ideia fixa, camarada."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Not a bad place if you like sand. A little too dry and wilderness for me. At least in the Hub you don't\r\n have to worry about wandering Rad Scorpions. We've got enough of our own predators, I suppose.",
+   "pt": "Não é mau lugar, se você gosta de areia. Um pouco seco e selvagem demais para mim. Pelo menos no Hub você não precisa se preocupar com Escorpiões Radioativos vagando por aí. Já temos predadores demais por conta própria, eu acho."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You're from a Vault? Get out of here! Don't go feeding me that bull.",
+   "pt": "Você é de um Refúgio? Fala sério! Não venha me empurrar essa mentira."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I don't envy you. Of course if you make a name for yourself, you can become one of those wilderness\r\n fighting legends like Magnum Tom Goddard or Scorpion Joe Cornelius. Man, that must be something!",
+   "pt": "Não tenho inveja de você. Claro, se você fizer um nome, pode virar uma daquelas lendas do combate nos Ermos, como o Magnum Tom Goddard ou o Scorpion Joe Cornelius. Cara, isso deve ser incrível!"
+  }
+ ]
+}

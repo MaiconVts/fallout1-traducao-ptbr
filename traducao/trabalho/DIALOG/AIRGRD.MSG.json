@@ -1,0 +1,327 @@
+{
+ "arquivo": "DIALOG/AIRGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a super mutant. He is guarding the airlock door.",
+   "pt": "Você vê um supermutante. Ele está guardando a porta da trava de ar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a super mutant guard.",
+   "pt": "Você vê um guarda supermutante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Jeremiah, you may pass.",
+   "pt": "Jeremiah, você pode passar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Move along.",
+   "pt": "Circulando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Move faster, messenger.",
+   "pt": "Ande mais rápido, mensageiro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Normals cannot carry weapons here! Halt and identify yourself!",
+   "pt": "Normais não podem portar armas aqui! Parado e identifique-se!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Grrr!",
+   "pt": "Grrr!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh, sorry. I'll put it away.",
+   "pt": "Hã, desculpe. Vou guardar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm just passing through. No need for identities here.",
+   "pt": "Só estou de passagem. Aqui ninguém precisa se identificar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Die! Die! Die! I always wanted to say that.",
+   "pt": "Morra! Morra! Morra! Sempre quis dizer isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I will not be spoken to that way. You will be punished.",
+   "pt": "Não admito que falem assim comigo. Você vai pagar por isso."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Halt! What is your business here, 'child'.",
+   "pt": "Parado! Qual é o seu assunto aqui, 'criança'?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm, uh, doing stuff.",
+   "pt": "Eu estou, hã, fazendo umas coisas."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm on important business. You have no right to stop and question me.",
+   "pt": "Estou tratando de assuntos importantes. Você não tem o direito de me parar e me interrogar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Don't talk to me, big boy.",
+   "pt": "Não fale comigo, grandalhão."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Your answer does not settle my nerves. Speak quickly and clearly, or\r\n I will assume you are here for foul purposes. I assure you that you will\r\n not like that...",
+   "pt": "Sua resposta não acalma os meus nervos. Fale rápido e com clareza, ou vou presumir que você está aqui com más intenções. Garanto que você não vai gostar disso..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Uh, no, really, honestly. I'm doing stuff.",
+   "pt": "Hã, não, sério, juro. Estou fazendo umas coisas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm bringing a message to our leader.",
+   "pt": "Estou levando uma mensagem para o nosso líder."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I sense the untruth behind your words. You will not be allowed in.\r\n This I promise you...",
+   "pt": "Sinto a mentira por trás das suas palavras. Você não terá permissão para entrar. Isso eu prometo..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You may pass, but next time, follow the proper procedure...",
+   "pt": "Você pode passar, mas da próxima vez, siga o procedimento adequado..."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Ok, thanks. See you around.",
+   "pt": "Tá, valeu. A gente se vê."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "And what's that?",
+   "pt": "E o que é isso?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Blessing to you, brother.",
+   "pt": "Que as bênçãos estejam com você, irmão."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "A true follower of the Master would have that knowledge. You are\r\n an intruder!",
+   "pt": "Um verdadeiro seguidor do Mestre teria esse conhecimento. Você veio se infiltrar aqui!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Move along. I don't have time for your questions.",
+   "pt": "Circulando. Não tenho tempo para as suas perguntas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You are annoying me.",
+   "pt": "Você está me aborrecendo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I have work to do. Do you?",
+   "pt": "Tenho trabalho a fazer. E você?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You are making a mistake by coming here. Explain yourself or perish...",
+   "pt": "Você está cometendo um erro ao vir aqui. Explique-se ou pereça..."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Nuggie!",
+   "pt": "Nuggie!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I have nothing to say.",
+   "pt": "Não tenho nada a dizer."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm here to protect humanity from the likes of you.",
+   "pt": "Estou aqui para proteger a humanidade de gente como você."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Oh, shut up!",
+   "pt": "Ah, cale a boca!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You should not try to fool me by playing dumb. I tire of this...",
+   "pt": "Você não deveria tentar me enganar fingindo não entender. Estou cansado disso..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What kind of foolish bigotry is that, we are 'humanity.' We're just\r\n as human as you are.",
+   "pt": "Que tipo de intolerância idiota é essa? Nós somos a 'humanidade'. Somos tão humanos quanto você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What kind of crap is that?",
+   "pt": "Que tipo de besteira é essa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "There is no possible way that you are human.",
+   "pt": "Não há a menor possibilidade de você ser humano."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "My name is Kyle. I was born to a mother and a father, like yourself.\r\n The Master just oversaw my rebirth. These muscles, this skin, this strength\r\n does not make me any less human than you. I do not like all that the Unity\r\n stands for, but it is the best chance for peace that we have.",
+   "pt": "Meu nome é Kyle. Nasci de uma mãe e de um pai, como você. O Mestre apenas supervisionou o meu renascimento. Estes músculos, esta pele, esta força não me tornam menos humano do que você. Não gosto de tudo o que a Unidade defende, mas ela é a melhor chance de paz que temos."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Not on my watch, it isn't. I'm here to put an end to you and your kind.",
+   "pt": "Não enquanto eu estiver aqui. Vim para pôr fim a você e à sua laia."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You may be human, but that still doesn't make your Unity right. I\r\n guess we will be enemies.",
+   "pt": "Você pode até ser humano, mas isso não torna a sua Unidade certa. Acho que seremos inimigos."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "It is a pity that you act this way, but you will not proceed further...",
+   "pt": "É uma pena que você aja assim, mas não vai passar daqui..."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "It will be a true shame to see your head on a pike.",
+   "pt": "Vai ser uma verdadeira vergonha ver a sua cabeça numa lança."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Intruders!",
+   "pt": "Intrusos!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I no speak to you.",
+   "pt": "Eu não falar com você."
+  },
+  {
+   "i": 44,
+   "n": 200,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganhou "
+  },
+  {
+   "i": 45,
+   "n": 201,
+   "som": "",
+   "en": " experience points for bluffing your way past the guards.",
+   "pt": " pontos de experiência por enganar os guardas."
+  }
+ ]
+}

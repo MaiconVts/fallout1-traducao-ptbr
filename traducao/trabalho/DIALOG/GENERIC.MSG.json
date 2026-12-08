@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/GENERIC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixe em paz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Don't mess with my stuff.",
+   "pt": "Não mexa nas minhas coisas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Arrrr!",
+   "pt": "Arrrr!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Grrrrr!",
+   "pt": "Grrrrr!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uungh.",
+   "pt": "Uungh."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uhh.",
+   "pt": "Uhh."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hey, did you hear that Set was offed?",
+   "pt": "Ei, você ouviu falar que o Set foi eliminado?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Set's dead. Set's dead. Set's dead . . .",
+   "pt": "O Set morreu. O Set morreu. O Set morreu..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "There's enough water to go around for everyone.\r\n Set makes sure of that.",
+   "pt": "Tem água suficiente para todo mundo. O Set garante isso."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I heard that the mutants got run out of town.",
+   "pt": "Ouvi dizer que os mutantes foram expulsos da cidade."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ever since the mutants left, it's been better.",
+   "pt": "Desde que os mutantes foram embora, tá melhor."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 15,
+   "n": 200,
+   "som": "",
+   "en": "You examine the pitiful thing, but can not figure out what might\r\n have made it the way it is.",
+   "pt": "Você examina a coisa lamentável, mas não consegue descobrir o que pode tê-la deixado assim."
+  },
+  {
+   "i": 16,
+   "n": 201,
+   "som": "",
+   "en": "It seems to have been human once, or at least descended from\r\n humans. You guess that the deteriation in the body is most likely due\r\n to acid or radiation.",
+   "pt": "Parece que um dia foi humano, ou pelo menos descendente de humanos. Você imagina que a deterioração do corpo se deva provavelmente a ácido ou radiação."
+  },
+  {
+   "i": 17,
+   "n": 202,
+   "som": "",
+   "en": "The body of the humanoid looks to be highly irradiated, but still\r\n functioning. While it was once human, it seems to have reverted to a\r\n more animalistic lifestyle.",
+   "pt": "O corpo do humanoide parece muito radioativo, mas ainda funcional. Embora tenha sido humano um dia, parece ter voltado a um modo de vida mais animal."
+  },
+  {
+   "i": 18,
+   "n": 203,
+   "som": "",
+   "en": "The body of the humanoid looks to be higly irradiated, and much\r\n of the muscle and brain matter seem to have deteriorated. However, genetic\r\n indicators lead you to believe that it desceded, like you, from those\r\n that entered the Vaults.",
+   "pt": "O corpo do humanoide parece muito radioativo, e boa parte do músculo e do tecido cerebral parece ter se deteriorado. Porém, indicadores genéticos levam você a crer que ele descende, assim como você, dos que entraram nos Refúgios."
+  }
+ ]
+}

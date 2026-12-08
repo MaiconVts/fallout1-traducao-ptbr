@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/CRASHBOX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There's a sign on the fridge.",
+   "pt": "Há uma placa no refrigerador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The sign reads: \"For tenants only\".",
+   "pt": "A placa diz: \"Somente para inquilinos\"."
+  }
+ ]
+}

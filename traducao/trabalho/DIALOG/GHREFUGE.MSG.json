@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/GHREFUGE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul refugee.",
+   "pt": "Você vê um refugiado necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Please don't kill me.",
+   "pt": "Por favor, não me mate."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Shut up and I might let you live.",
+   "pt": "Cale a boca e talvez eu deixe você viver."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Don't worry, you aren't worth it.",
+   "pt": "Relaxe, você não vale o esforço."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What happened here?",
+   "pt": "O que aconteceu aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Gah.",
+   "pt": "Gah."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You . . . You're just gonna kill me, anyway!",
+   "pt": "Você... você vai me matar de qualquer jeito!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ah, oh. OK.",
+   "pt": "Ah, oh. Tá."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good, stay that way.",
+   "pt": "Bom, continue assim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Now, tell me what happened here.",
+   "pt": "Agora me diga o que aconteceu aqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You're gonna kill me!",
+   "pt": "Você vai me matar!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ah, didn't you just tell me to shut up?",
+   "pt": "Ah, você não acabou de me mandar calar a boca?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You die now.",
+   "pt": "Agora você morre."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yes, and now I want to know what happened here.",
+   "pt": "Sim, e agora quero saber o que aconteceu aqui."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "The super mutants attacked. We were slaughtered. They had guns\r\n and bombs, even some steam trucks. They killed my friends. The\r\n mutants just butchered us, like you're probably gonna do to me.",
+   "pt": "Os Supermutantes atacaram. Fomos massacrados. Tinham armas e bombas, até uns caminhões a vapor. Mataram os meus amigos. Os mutantes simplesmente nos retalharam, como você provavelmente vai fazer comigo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "The super mutants attacked. We were slaughtered. They had guns\r\n and bombs, even some steam trucks. They killed my friends. The\r\n mutants just butchered us.",
+   "pt": "Os Supermutantes atacaram. Fomos massacrados. Tinham armas e bombas, até uns caminhões a vapor. Mataram os meus amigos. Os mutantes simplesmente nos retalharam."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What's a steam truck?",
+   "pt": "O que é um caminhão a vapor?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How did you survive?",
+   "pt": "Como você sobreviveu?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Do you know why?",
+   "pt": "Sabe por quê?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You're useless.",
+   "pt": "Você não serve para nada."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I heard they was pissed that some human killed their men here.",
+   "pt": "Ouvi dizer que eles ficaram furiosos porque algum humano matou os homens deles aqui."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh, uh, anything else?",
+   "pt": "Ah, hã, mais alguma coisa?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hmmm. OK. Get out of here.",
+   "pt": "Hmmm. Tá. Saia daqui."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You're useless.",
+   "pt": "Você não serve para nada."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I heard some of the sewer ghouls might have survived, but\r\n I don't like it down there.",
+   "pt": "Ouvi dizer que alguns dos necróticos dos esgotos podem ter sobrevivido, mas eu não gosto de lá embaixo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "OK, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That's it?",
+   "pt": "Só isso?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Yeah, that's it.",
+   "pt": "É, só isso."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "OK, Thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I hid until most of the mutants left.",
+   "pt": "Me escondi até a maioria dos mutantes ir embora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Some big thing that moved on wheels but without any brahmin.",
+   "pt": "Uma coisa grande que andava sobre rodas, mas sem nenhum Brahmin."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hmm, OK. Anything else?",
+   "pt": "Hmm, tá. Mais alguma coisa?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That's dumb.",
+   "pt": "Que bobagem."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Hey, then why did you ask about it?",
+   "pt": "Ei, então por que perguntou sobre isso?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's it! Enough insolence from you!",
+   "pt": "Chega! Basta de insolência!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Just wanted to know. That's all.",
+   "pt": "Só queria saber. Só isso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You again? What do you want now?",
+   "pt": "Você de novo? O que quer agora?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Any more news?",
+   "pt": "Mais alguma novidade?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Just making chit-chat.",
+   "pt": "Só puxando conversa."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Nope. Well, I did hear that more super mutants were coming.\r\n I don't know when.",
+   "pt": "Não. Bem, ouvi dizer que mais Supermutantes estavam vindo. Não sei quando."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Hmm. OK.",
+   "pt": "Hmm. Tá."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Make it elsewhere then. I gotta keep low.",
+   "pt": "Então puxe conversa em outro lugar. Eu preciso ficar quieto."
+  }
+ ]
+}

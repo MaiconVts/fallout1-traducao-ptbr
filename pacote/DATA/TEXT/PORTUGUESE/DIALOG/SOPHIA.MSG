@@ -1,0 +1,112 @@
+{100}{}{Você vê Sophia, instrutora dos Iniciantes da Irmandade.}
+{101}{}{Certo, alguém tem alguma pergunta?}
+{102}{}{Lembrem-se de perguntar se não entenderem alguma coisa. Não sejam tímidos.}
+{103}{}{Revisem as suas anotações.}
+{104}{}{Amanhã teremos outra prova para quem está na seção 14.}
+{105}{}{Desculpe, mas não posso conversar agora. Tenho uma aula para dar.}
+{106}{}{Pelo que sei, você tem algo para mim.}
+{107}{}{Sim. Aqui está.}
+{108}{}{Sim, mas não estou com isso agora.}
+{109}{}{Você.}
+{110}{}{Desculpe, mas tenho uma aula para dar. Por favor, não me atrapalhe.}
+{111}{}{Você não devia estar aqui. Vree não gosta de ser incomodada à noite. É o horário em que meditamos.}
+{112}{}{Estamos meditando. Por favor, saia. Volte de manhã.}
+{113}{}{Deixe-nos.}
+{114}{}{Tenha um pouco de respeito. Não incomode quem está meditando.}
+{115}{}{Vocês, Iniciantes, têm muito o que aprender. Por favor, saiam.}
+{116}{}{Não me incomode.}
+{117}{}{Não atendemos durante a noite. Procure-nos de manhã.}
+{118}{}{É noite. Você devia estar na cama, a menos que esteja de guarda, e nesse caso devia estar no seu posto.}
+{200}{}{Olá, Iniciante. Em que posso ajudar?}
+{201}{}{Pelo que sei, você tem algo para mim?}
+{202}{}{Sim, aqui está.}
+{203}{}{Sim, mas não estou com isso agora.}
+{204}{}{Eu? Não, desculpe. Você deve estar me confundindo com outra pessoa.}
+{205}{}{Uk.}
+{206}{}{Muito obrigada. Foi gentil da sua parte trazer isto.}
+{207}{}{Hum, obrigada. Você está bem? Enfim, foi gentil da sua parte trazer isto.}
+{208}{}{A minha pesquisa teria atrasado sem isto. É bom ver que temos uma pessoa tão confiável entre os Iniciantes. Eu sabia que aceitar alguém de fora não seria uma má decisão. Se você falar com Michael, ele terá algo para você.}
+{301}{}{Saudações. Nunca vi você por aqui. Você se perdeu? Posso ajudar em algo?}
+{302}{}{Hã......}
+{303}{}{Pode me indicar onde fica a biblioteca?}
+{304}{}{Estou procurando Vree.}
+{305}{}{Que lugar é este?}
+{306}{}{Se eu precisasse de ajuda, não pediria a um idiota como você!}
+{307}{}{Não acredito no tipo de gente que aceitamos como iniciantes hoje em dia. Deus nos ajude.}
+{308}{}{Esta é a biblioteca. Aqui guardamos os registros de todos os dados técnicos sobre armamentos e tecnologia e, claro, a história da Irmandade.}
+{309}{}{Preciso de um chip de água consertado. Você pode me ajudar?}
+{310}{}{Gostaria de saber mais sobre as armas que vocês fazem aqui.}
+{311}{}{É aqui que eu encontraria holodiscos?}
+{312}{}{Deixa pra lá, agradeço pelo seu tempo.}
+{313}{}{Estou procurando uma arma pesada para melhorar a minha habilidade de matar gente.}
+{314}{}{Sou assistente de Vree. Vree está logo ali.}
+{315}{}{Valeu.}
+{316}{}{O que você faz como assistente de Vree?}
+{317}{}{A minha área de especialidade é a história da Irmandade. Parece um problema de fabricação; talvez você deva perguntar a Vree.}
+{318}{}{Achei que os Escribas soubessem esse tipo de coisa.}
+{319}{}{Gostaria de saber sobre a história da Irmandade.}
+{320}{}{Grande ajuda você é, hein!}
+{321}{}{Certo, agradeço a ajuda.}
+{322}{}{Você precisa falar com Vree, a Escriba-Chefe, sobre isso. Tenho coisas mais importantes a fazer.}
+{323}{}{Vou perguntar a Vree.}
+{324}{}{Coisas mais importantes? Como o quê?}
+{325}{}{Você não considera importante o armamento da Irmandade?}
+{326}{}{Temos muitos holodiscos aqui na biblioteca. Eles são divididos entre história, tecnologia e projeto de armas.}
+{327}{}{Gostaria de ver um holodisco sobre a sua tecnologia.}
+{328}{}{Gostaria de ver um holodisco sobre projeto de armas.}
+{329}{}{Gostaria de ver um holodisco sobre a história da Irmandade.}
+{330}{}{Mandaram-me aqui para perguntar a Vree sobre a história da Irmandade.}
+{331}{}{A minha área de especialidade é a história da Irmandade. Parece que algumas pessoas por aqui esqueceram a importância da nossa história.}
+{332}{}{O que você pode me contar sobre a história da Irmandade?}
+{333}{}{O que poderia ser mais importante que a história?}
+{334}{}{Deve estar chegando naqueles dias, hein?}
+{335}{}{Gostaria de perguntar a alguém sobre armas.}
+{336}{}{Como preservar a história da Irmandade. Parece que algumas pessoas por aqui esqueceram o quanto a nossa história é importante.}
+{337}{}{Vree parece achar que a pesquisa de armamentos novos e as informações colhidas nas autópsias de mutantes são mais importantes que a nossa história. Ela esqueceu que a nossa história é parte vital das nossas vidas. A situação ficou tão ruim que muitos dos novos iniciantes nem sabem quem foi Roger Maxson, nem o que exatamente ele fez por nós.}
+{338}{}{Gostaria de saber mais sobre a história da Irmandade. Você tem alguma informação para me dar?}
+{339}{}{Hum, parece que Vree é a pessoa com quem quero falar. Tchau.}
+{341}{}{Parece que Vree tem a ideia certa! Quem precisa saber dessa porcaria, afinal!?!}
+{342}{}{Concordo que a história é importante, mas o que procuro é tecnologia nova e armas melhores.}
+{343}{}{Você precisa falar com Vree sobre assuntos desse tipo.}
+{344}{}{Isso é coisa a que só Escribas e Paladinos têm acesso. Vree talvez possa ajudar.}
+{345}{}{Valeu, vou perguntar a Vree.}
+{346}{}{Existe algum holodisco a que eu possa ter acesso?}
+{347}{}{Obviamente você não é a pessoa certa para conversar. Tchau.}
+{348}{}{Bem, é bom ver alguém interessado na nossa grande história. Ao contrário de outros por aqui. Tome. Este é um disco com alguns dos nossos primeiros escritos.}
+{349}{}{Valeu.}
+{350}{}{Não me importo com essa porcaria. Valeu por nada.}
+{351}{}{A nossa história está disponível para todos. Para que possam conhecer a nossa grande história... Não que alguém algum dia olhe para eles.}
+{352}{}{Gostaria de ver tudo o que você tiver sobre a história da Irmandade.}
+{353}{}{Sério? Eu também não ligo, só me mostre as armas.}
+{354}{}{Saudações. Nunca vi você por aqui. Você se perdeu? Posso ajudar em algo?}
+{355}{}{Hã......}
+{356}{}{Pode me indicar onde fica a biblioteca?}
+{357}{}{Mandaram-me aqui para falar com Vree sobre a história da Irmandade.}
+{358}{}{Se eu precisasse de ajuda, não pediria a um idiota como você!}
+{359}{}{Não chegou longe com isso, não é? Vree está ocupada demais com os "experimentos" dela para se importar com história.}
+{360}{}{Bem, então com quem posso falar sobre a história da Irmandade?}
+{361}{}{É, a Irmandade parece estar cheia de idiotas.}
+{362}{}{Eu também não. Tchau.}
+{363}{}{Não vou conversar com você.}
+{364}{}{Como posso ajudar?}
+{365}{}{O que você faz aqui?}
+{366}{}{Pode me falar sobre a história da Irmandade?}
+{367}{}{Desculpe, achei que você fosse outra pessoa. Tchau.}
+{368}{}{Sou assistente de Vree.}
+{369}{}{Valeu.}
+{370}{}{O que você faz como assistente de Vree?}
+{371}{}{Bem, é bom ver alguém interessado na nossa grande história. Ao contrário de outros por aqui. Tome. Este é um disco com alguns dos nossos primeiros escritos.}
+{372}{}{Valeu.}
+{373}{}{Não me importo com essa porcaria. Valeu por nada.}
+{374}{}{Eu lhe dei o disco com alguns dos nossos primeiros escritos. É só carregá-lo no seu Pip-Boy 2000 e você poderá lê-lo.}
+{375}{}{Valeu.}
+{376}{}{Não me importo com essa porcaria. Valeu por nada.}
+{377}{}{Não gosto da sua atitude e prefiro não conversar com você.}
+{378}{}{Que seja. Tchau!}
+{379}{}{Desculpe, fui muito rude e peço desculpas.}
+{380}{}{Aceito as suas desculpas. Agora, como posso ajudar?}
+{381}{}{O que você faz aqui?}
+{382}{}{Pode me falar sobre a história da Irmandade?}
+{383}{}{Desculpe, achei que você fosse outra pessoa. Tchau.}
+{384}{}{Sou assistente de Vree. Vree está no Centro de Aprendizado.}
+{400}{}{Você vê um instrutor dos Iniciantes da Irmandade.}

@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/SAMMY2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sammy.",
+   "pt": "Você vê Sammy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We can't leave until all the radscorpions are dead.",
+   "pt": "Não podemos partir até que todos os Escorpiões Radioativos estejam mortos."
+  }
+ ]
+}

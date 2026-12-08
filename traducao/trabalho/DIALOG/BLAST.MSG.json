@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/BLAST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The explosion closes off the tunnel with a mighty blast!",
+   "pt": "A explosão fecha o túnel com um estrondo poderoso!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You drop the explosives and they go off!",
+   "pt": "Você derruba os explosivos e eles detonam!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The explosion just makes the hole larger. It would not be possible to close it now.",
+   "pt": "A explosão só aumentou o buraco. Agora seria impossível fechá-lo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You earn experience points for using explosives successfully.",
+   "pt": "Você ganha pontos de experiência por usar explosivos com sucesso."
+  }
+ ]
+}

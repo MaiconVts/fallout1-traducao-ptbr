@@ -1,0 +1,68 @@
+{100}{}{Você vê um Ancião da Irmandade.}
+{101}{}{Saudações, Iniciante. Preciso falar com você. (Ele faz um gesto para você se aproximar.)}
+{102}{}{Sobre o quê?}
+{103}{}{Não tenho tempo agora.}
+{104}{}{Hã?}
+{105}{}{Preciso da sua ajuda num assunto urgente. É o Maxson. Temos quase certeza de que ele enlouqueceu de vez. Ele não para de falar sobre um exército se reunindo ao norte.}
+{106}{}{Não estou disposto a enviar as nossas tropas para lá, possivelmente para áreas radioativas, a menos que eu tenha prova absoluta de que esse "exército" existe.}
+{107}{}{Preciso de alguém que não seja amigo do velho. Alguém de quem eu possa receber um relatório honesto. Você aceita verificar a região norte?}
+{108}{}{Eu faço isso.}
+{109}{}{Não posso fazer isso agora. Tenho outras coisas para resolver.}
+{110}{}{Eu já vi uma base ao norte comandada por um exército de mutantes.}
+{111}{}{Ótimo. Primeiro vá falar com Maxson, se ainda não falou. Volte e me informe quando tiver verificado o território norte. Depois decidiremos o que fazer com Maxson.}
+{112}{}{Deseje-me sorte.}
+{113}{}{Você explorou todo o território norte?}
+{114}{}{Sim.}
+{115}{}{Não.}
+{116}{}{E o que você tem a relatar?}
+{117}{}{Encontrei uma base guardada por mutantes fortemente armados. A situação parece bem ruim.}
+{118}{}{Imaginei que não. Você não ficou fora por muito tempo. Agora volte lá e só retorne quando tiver um relatório COMPLETO.}
+{119}{}{Sim, senhor.}
+{120}{}{Vou informar os Anciãos. Esperaremos a palavra de Maxson sobre o que fazer. Vá informá-lo do que você encontrou. Agradeço a ajuda, Iniciante.}
+{121}{}{De nada.}
+{122}{}{Então você arranjará tempo para me ouvir.}
+{123}{}{Tem a minha atenção.}
+{124}{}{Vá para o inferno, velho.}
+{125}{}{Esqueça. Tenho coisas mais importantes a fazer.}
+{126}{}{Entendo. Se for àquela região e encontrar alguma coisa, por favor, me avise.}
+{127}{}{Se eu encontrar qualquer coisa que se pareça com um exército ao norte, avisarei.}
+{128}{}{Bom trabalho com os mutantes. Já soubemos que você destruiu a instalação de produção deles. Agradeço por resolver esse problema para nós.}
+{129}{}{Sem problema.}
+{130}{}{Hã? Que tipo de resposta é "Hã?" Saia! Agora!}
+{131}{}{Se dependesse de mim, você já estaria fora daqui.}
+{132}{}{Não tenho nada a dizer a você.}
+{133}{}{Você deveria aprender a ter respeito.}
+{134}{}{A reunião está aberta. Todos os Anciãos estão presentes e concordaram em ouvir as alegações do Irmão }
+{135}{}{. Vamos determinar quais medidas serão tomadas. Irmão }
+{136}{}{, conte-nos o que viu ao norte.}
+{137}{}{Durante as minhas explorações, encontrei uma instalação militar sendo usada por mutantes. Ela é fortemente guardada e patrulhada com regularidade.}
+{138}{}{Norfa?}
+{139}{}{E qual era a aparência desses mutantes?}
+{140}{}{São humanoides grandes. A massa muscular deles está muito além do que um humano comum poderia ter. Parece haver vários deles guardando o portão, em tropas organizadas.}
+{141}{}{Eles eram grandes, meio esverdeados e carregavam armas.}
+{142}{}{Como você talvez saiba, a nossa Escriba-Chefe, Vree, fez uma autópsia numa criatura muito parecida com o que você acabou de descrever. Você acredita que sejam as mesmas?}
+{143}{}{Sim. A descrição da criatura é quase idêntica.}
+{144}{}{Que ameaça você supõe que esses "mutantes" representem?}
+{145}{}{Assim como a Irmandade vem se preparando para a batalha, esse "exército mutante" vem se preparando para algo grande.}
+{146}{}{Francamente, o seu relatório não nos mostrou nenhuma prova de que eles sejam uma ameaça para nós. Que prova você pode dar de que eles têm intenções hostis?}
+{147}{}{Eles invadiram Necropolis. Não vão parar por aí.}
+{148}{}{Eles estão reunindo um exército. Um exército fortemente armado. Com certeza não vão apenas desfilar por aí. Eles pretendem usá-lo.}
+{149}{}{Então, pelo que estão fazendo, é plausível que eles acabem vindo para cá?}
+{150}{}{É possível que eles já estejam a caminho. A Irmandade é a única oposição real que eles poderiam ter.}
+{151}{}{Não creio que isso demonstre hostilidade. Eles podem estar apenas se protegendo de ataques. Até nós temos que lidar com um ataque de vez em quando.}
+{152}{}{Se eles atacarem, NÃO será nada parecido com os ataques ocasionais que vocês sofrem dos invasores. Será um massacre.}
+{153}{}{Como eles estão saindo daquela velha instalação militar, imagino que tenham armas comparáveis às nossas.}
+{154}{}{O que você sugere? Um ataque preventivo à base militar deles?}
+{155}{}{Sim. Mas não quero que eles saibam que estamos indo. Uma equipe pequena teria mais chance de entrar no perímetro deles sem ser detectada.}
+{156}{}{Isso resolverá só uma parte do problema. Eles são liderados por um grupo que sai da Catedral do Boneyard.}
+{157}{}{Que seja. Você terá três Paladinos da minha escolha que irão ao seu encontro na Base Militar para ajudar você a entrar. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante.}
+{158}{}{Se eles são liderados por um grupo que sai da Catedral do Boneyard, é provável que tenham um pequeno exército lá também.}
+{159}{}{Se os eliminarmos no norte, o nosso lado sul ficará vulnerável. Só posso dispensar alguns homens para essa empreitada.}
+{160}{}{Me dê alguns Paladinos para destruir a base deles ao norte.}
+{161}{}{Me dê alguns Paladinos para destruir a base deles ao sul.}
+{162}{}{Que seja. Você terá dois Paladinos da minha escolha que irão ao seu encontro na Catedral do Boneyard. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante.}
+{163}{}{Que seja. Você terá três Paladinos da minha escolha que irão ao seu encontro na Base Militar para ajudar você a entrar. Anciãos, agradeço o tempo de todos. Boa sorte, Iniciante.}
+{164}{}{Obviamente cometemos um erro. Anciãos, peço desculpas por desperdiçar o tempo de vocês. Alguém poderia, por favor, retirar esta abominação mental?}
+{165}{}{Estou ocupado demais planejando uma estratégia de defesa.}
+{166}{}{Você ganha }
+{167}{}{ pontos de experiência por convencer a Irmandade a ajudar.}

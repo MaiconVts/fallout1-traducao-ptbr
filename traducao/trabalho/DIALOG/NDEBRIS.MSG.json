@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/NDEBRIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The way to the north is blocked by rubble and debris. You will\r\n have to find another way.",
+   "pt": "O caminho ao norte está bloqueado por escombros e destroços. Você terá que achar outra passagem."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The way to the south is blocked by rubble and debris. You will\r\n have to find another way.",
+   "pt": "O caminho ao sul está bloqueado por escombros e destroços. Você terá que achar outra passagem."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The way to the east is blocked by rubble and debris. You will\r\n have to find another way.",
+   "pt": "O caminho a leste está bloqueado por escombros e destroços. Você terá que achar outra passagem."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The way to the west is blocked by rubble and debris. You will\r\n have to find another way.",
+   "pt": "O caminho a oeste está bloqueado por escombros e destroços. Você terá que achar outra passagem."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The way ahead is blocked by rubble and debris. Perhaps you can\r\n find a way underground.",
+   "pt": "O caminho à frente está bloqueado por escombros e destroços. Talvez você ache uma passagem subterrânea."
+  }
+ ]
+}

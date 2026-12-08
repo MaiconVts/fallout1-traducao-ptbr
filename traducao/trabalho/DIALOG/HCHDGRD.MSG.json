@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/HCHDGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard for the Children.",
+   "pt": "Você vê um guarda da Prole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Phillips! Let's take this guy out!",
+   "pt": "Phillips! Vamos derrubar esse cara!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Get outta my face!",
+   "pt": "Sai da minha frente!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Tell me about your work.",
+   "pt": "Fale sobre o seu trabalho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You wouldn't know where I can find a water chip?",
+   "pt": "Por acaso você sabe onde eu acho um chip de água?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What can you tell me about a man named Decker?",
+   "pt": "O que você pode me dizer sobre um homem chamado Decker?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nice weapon you got there…",
+   "pt": "Bela arma essa sua..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh… milk.",
+   "pt": "Hã... leite."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm a hired hand. If anyone bothers these space cadets, I kill em. You got a problem with that?",
+   "pt": "Sou mão de obra contratada. Se alguém incomodar esses cadetes do espaço, eu mato. Algum problema com isso?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "So you're a bodyguard…",
+   "pt": "Então você é um guarda-costas..."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Who hired you?",
+   "pt": "Quem contratou você?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Anything interesting happening in the Hub?",
+   "pt": "Alguma novidade interessante no Hub?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What are you making?",
+   "pt": "O que vocês estão construindo?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeah. A big problem.",
+   "pt": "Sim. Um problemão."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No problem, friend.",
+   "pt": "Sem problema, amigo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Something called a Holy Flame. Don't listen to this bullshit, it'll rot your brain!",
+   "pt": "Uma tal de Chama Sagrada. Não dê ouvidos a essa besteira, ela apodrece o cérebro!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What's your take on this Holy Flame?",
+   "pt": "O que você acha dessa Chama Sagrada?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Man, are these people ever stupid!",
+   "pt": "Nossa, como essa gente é burra!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Anything interesting happening in the Hub?",
+   "pt": "Alguma novidade interessante no Hub?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Where did these guys come from?",
+   "pt": "De onde vieram esses caras?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Water chip? Do you mean like ice chips? Up in the mountains, maybe.",
+   "pt": "Chip de água? Tipo pedrinhas de gelo? Lá nas montanhas, talvez."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "No, I mean the computer chip to control a water purification system.",
+   "pt": "Não, eu quero dizer o chip de computador que controla um sistema de purificação de água."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Not that kind of chip, you moron!",
+   "pt": "Não esse tipo de chip, seu imbecil!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Uh thanks. I think.",
+   "pt": "Hã, valeu. Acho."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You ever been to the mountains?",
+   "pt": "Você já foi às montanhas?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yeah, I heard about him. He's a real bastard, but he pays his bills. Phillips worked for him a few\r\n times.",
+   "pt": "É, já ouvi falar dele. É um canalha de verdade, mas paga as contas em dia. O Phillips trabalhou para ele algumas vezes."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "So you think he's a creep?",
+   "pt": "Então você acha que ele é um sujeito asqueroso?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Phillips?",
+   "pt": "Phillips?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Would you take a job from him.",
+   "pt": "Você aceitaria um trabalho dele?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yeah, this is the only one I'd want in a fire fight. What can I do for you?",
+   "pt": "É, este é o único que eu queria ao meu lado num tiroteio. O que posso fazer por você?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Where can a guy go here to get some quality weapons?",
+   "pt": "Onde é que se arranjam armas de qualidade por aqui?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What's up with these Cathedral guys?",
+   "pt": "Qual é a desses caras da Catedral?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Where can a guy go to find action around here?",
+   "pt": "Onde é que se encontra ação por aqui?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You wouldn't know where I can find a water chip?",
+   "pt": "Por acaso você sabe onde eu acho um chip de água?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What can you tell me about a man named Decker?",
+   "pt": "O que você pode me dizer sobre um homem chamado Decker?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Sorry pal, but I'm on duty. No small talk.",
+   "pt": "Desculpe, camarada, mas estou de serviço. Nada de papo-furado."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Get the Hell out of my face before I kill you.",
+   "pt": "Dê o fora da minha frente antes que eu mate você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Way to go, Rocket Scientist! Who else could I be, Doc Morbid? Jeez!",
+   "pt": "Parabéns, Einstein! Quem mais eu seria, o Doc Morbid? Nossa!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "The priest bitch. Who else did you think? Jeez!",
+   "pt": "A desgraçada da sacerdotisa. Quem mais você achou que fosse? Nossa!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I hate to admit it pal, but I've been out of the loop for weeks. You better ask someone else.",
+   "pt": "Odeio admitir, camarada, mas estou por fora de tudo há semanas. É melhor perguntar a outra pessoa."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Room and board and not much else. These religious types are cheap!",
+   "pt": "Casa e comida, e mais nada. Esses religiosos são mão de vaca!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Then let's solve it!",
+   "pt": "Então vamos resolver isso!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Fine. Because nobody likes a problem around here.",
+   "pt": "Ótimo. Porque ninguém gosta de problema por aqui."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "It's gotta be a scam. Nobody's really dumb enough to believe all this religious shit. Could they?",
+   "pt": "Só pode ser golpe. Ninguém é burro o bastante para acreditar nessa palhaçada religiosa toda. Ou será que é?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yeah. It's a good thing that they aren't paying me to agree with them. Holy flame, my ass!",
+   "pt": "É. Ainda bem que não me pagam para concordar com eles. Chama Sagrada, uma ova!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I dunno. I can tell you one thing, whatever you can say about the religion, they're not amateurs. They\r\n came in and organized this place like clockwork. This isn't just another band of mindless zombies.",
+   "pt": "Sei lá. Só posso dizer uma coisa: pense o que quiser da religião deles, mas eles não são amadores. Chegaram e organizaram este lugar como um relógio. Isto não é só mais um bando de zumbis sem cérebro."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Jeez, I thought only Vaults used that sort of crap!",
+   "pt": "Nossa, achei que só os Refúgios usavam esse tipo de porcaria!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Watch your mouth, asshole. These people may believe in peace and love, but I don't!",
+   "pt": "Olha a boca, babaca. Essa gente pode acreditar em paz e amor, mas eu não!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Nah. The higher you climb, the worse the radiation gets.",
+   "pt": "Não. Quanto mais alto você sobe, pior fica a radiação."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Uh, if you like psychotic, stone cold ruthless bastards, then he's the man.",
+   "pt": "Ah, se você gosta de bastardos psicóticos, frios e cruéis, então ele é o homem."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "My partner. The guy who's guarding Jain.",
+   "pt": "Meu parceiro. O cara que está guardando a Jain."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "It depends on how much risk you like. My life's been kinda busy lately, so I came here to lie low. But\r\n if you like action, sure. Just don't screw up or you're dead, that's all.",
+   "pt": "Depende de quanto risco você curte. A minha vida anda meio agitada ultimamente, então vim para cá me esconder um pouco. Mas se você curte ação, claro. Só não bobeie, senão já era, é só isso."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I hear the Water Merchants are always packing the best shit. But people will say anything about the\r\n Water Merchants. It ain't here among this crowd, that's for damn sure.",
+   "pt": "Ouvi dizer que os Water Merchants sempre têm o melhor material. Mas as pessoas dizem qualquer coisa dos Water Merchants. Aqui no meio dessa gente é que não tem, disso eu tenho certeza."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I been trying to get a good read on these guys for weeks. At first I thought they were fools, but now…\r\n I ain't sure. They're organized, and they've got a plan. I can smell it!",
+   "pt": "Faz semanas que tento entender direito esses caras. No começo achei que eram uns tolos, mas agora... não tenho certeza. Eles são organizados e têm um plano. Eu sinto o cheiro!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I hear Decker's got some action, but man, it's shitty work and if you screw up, you're as good as dead.",
+   "pt": "Ouvi dizer que o Decker tem uns trabalhos, mas, cara, é serviço sujo e, se você pisar na bola, é morte certa."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Water purification chip? You don't use well water? Good lord! I heard tell of a Vault near Shady Sands\r\n where you might find one, but that place is completely caved in. I don't think I can help you.",
+   "pt": "Chip de purificação de água? Vocês não usam água de poço? Santo Deus! Ouvi falar de um Refúgio perto de Shady Sands onde dava para achar um, mas aquele lugar desabou por completo. Acho que não posso ajudar."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Can't talk. The boss don't like it. Sorry.",
+   "pt": "Não posso falar. O chefe não gosta. Desculpe."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Hey, you!",
+   "pt": "Ei, você!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Hey! What do you think you're doing!",
+   "pt": "Ei! O que você pensa que está fazendo!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Why the lock?",
+   "pt": "Por que a tranca?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hey, I'm backing off!",
+   "pt": "Ei, estou me afastando!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Can you give me a hand with this door? It's stuck!",
+   "pt": "Pode me dar uma mão com esta porta? Ela emperrou!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You saw me! Too bad for you…",
+   "pt": "Você me viu! Que pena para você..."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "None of your business! Get outta here!",
+   "pt": "Não é da sua conta! Some daqui!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Good! Now get outta here!",
+   "pt": "Bom! Agora some daqui!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Get lost! If you pull this sort of shit again, I'll kill you personally!",
+   "pt": "Some! Se aprontar uma dessas de novo, eu mesmo mato você!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "We ain't supposed to talk to you. On your way, pal.",
+   "pt": "A gente não deve falar com você. Siga o seu caminho, camarada."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hey! What do you think you're doing!",
+   "pt": "Ei! O que você pensa que está fazendo!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Why the lock?",
+   "pt": "Por que a tranca?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Hey, I'm backing off!",
+   "pt": "Ei, estou me afastando!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Can you give me a hand with this door? It's stuck!",
+   "pt": "Pode me dar uma mão com esta porta? Ela emperrou!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You saw me! Too bad for you…",
+   "pt": "Você me viu! Que pena para você..."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "None of your business! Get outta here!",
+   "pt": "Não é da sua conta! Some daqui!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Good! Now get outta here!",
+   "pt": "Bom! Agora some daqui!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Get lost! If you pull this sort of shit again, I'll kill you personally!",
+   "pt": "Some! Se aprontar uma dessas de novo, eu mesmo mato você!"
+  }
+ ]
+}

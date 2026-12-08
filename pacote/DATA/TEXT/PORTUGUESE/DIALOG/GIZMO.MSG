@@ -1,0 +1,153 @@
+{100}{}{Você vê Gizmo, o dono do cassino.}
+{101}{gizmo_1}{Mexa essa bunda pra cá e sente. Temos negócios a discutir.}
+{102}{}{Parece que já tem bunda de sobra aqui...}
+{103}{}{Imaginei. O que você quer?}
+{104}{}{Que negócios?}
+{105}{}{Blargh.}
+{106}{gizmo_1b}{Some daqui, idiota!}
+{107}{gizmo_2}{Você beija sua mãe com essa boca? Mostre respeito.}
+{108}{}{Você faz outra coisa além de comer?}
+{109}{}{Você tem razão, desculpe. Então vamos falar de negócios.}
+{110}{gizmo_4}{Muito bem, [Gizmo bufa] aqui está o trato. Junktown não é mais o que era. O único motivo de ainda existir é o meu estabelecimento de jogos. Mesmo assim, o Killian anda no meu cangote, e estou começando a levar para o lado pessoal. [Gizmo bufa] E é aí que você entra, figura.}
+{111}{}{O que você quer que eu faça?}
+{112}{}{Se você acha que eu ajudaria você, é gordo e burro.}
+{113}{gizmo_4a}{Engraçadinho.}
+{114}{gizmo_5}{O que eu acho é que você vai eliminar ele pra mim, sabe? Sem testemunhas, só entra, resolve e sai.}
+{115}{}{Por que não manda um dos seus capangas?}
+{116}{}{Eu não trabalharia pra você nem se me oferecesse todo o dinheiro deste lugar miserável.}
+{117}{}{Claro. Preciso do dinheiro.}
+{118}{}{Acho que não. Valeu mesmo assim.}
+{119}{}{Quanto você está disposto a pagar?}
+{120}{gizmo_6}{Eu mandaria, mas não pode haver nenhuma ligação entre mim e o lamentável falecimento do Killian.}
+{121}{}{Faz sentido. Tudo bem, eu faço.}
+{122}{}{Tudo bem, eu faço.}
+{123}{}{Que covarde. Medo de que as pessoas não gostem de você? Tarde demais.}
+{124}{}{Quanto você está disposto a pagar?}
+{125}{}{Nem pensar.}
+{126}{}{Acho que não. Valeu mesmo assim.}
+{127}{gizmo_7}{[Gizmo chia.] Eu sabia que você ia ver as coisas do meu jeito. Como prova, quero as Plaquetas que o Killian usa no pescoço. Traga elas, leve seu dinheiro. Agora, some. E não me passe a perna. Ainda tenho as rótulas do último que tentou.}
+{128}{gizmo_8}{Mil Tampas. Nem mais, nem menos.}
+{129}{}{Parece bom. Eu faço.}
+{130}{}{Você chama isso de recompensa? Se vou eliminar o cara, preciso de mais que isso.}
+{131}{}{Nem perto. Não quero nada com esse negócio.}
+{132}{}{Eu não confiaria em você nem a distância que duas pessoas conseguem te jogar. Esqueça, magrão.}
+{133}{gizmo_9}{[Gizmo ri e tosse] Talvez você tenha razão. Acho que você vale mais. Mil e quinhentos.}
+{134}{}{Agora sim estamos conversando.}
+{135}{}{Isso dá o quê, um dólar por libra de você? Esqueça.}
+{136}{}{Agradeço, mas prefiro não.}
+{137}{}{Nem pensar.}
+{138}{gizmo_10}{Sinto que pense assim. Mas não tanto quanto você vai sentir. Não posso deixar isso vazar. Izo, mostre ao nosso novo amigo o que fazemos com quem diz não pra mim.}
+{139}{gizmo_11}{Um é aceitável. Dois é demais. E esse foi o segundo. Izo, me arranje um par de rótulas.}
+{140}{gizmo_13}{Terminou o serviço?}
+{141}{}{Terminei, sim.}
+{142}{}{Ainda não.}
+{143}{gizmo_14}{Vamos ver as plaquetas.}
+{144}{gizmo_15}{Ah, é. Ah, é! O Izo tem o seu dinheiro. Ah, isso é bom! Ei, ei, hã... você devia sair da cidade por um tempo. Sabe, só por precaução.}
+{145}{}{Tudo bem, já vou.}
+{146}{}{Você não me dá ordens, gordão. Entendeu?}
+{147}{}{E se eu não for?}
+{148}{}{Claro, eu vou. Só lembre que você me deve uma.}
+{149}{gizmo_16}{Quem não sai da cidade acaba debaixo dela. Entendeu?}
+{150}{}{Tá bom, tá bom. Já vou.}
+{151}{}{Quem vai fazer isso? Você? Você não consegue nem tirar essa bunda gorda da cadeira pra pegar um sanduíche, quanto mais me matar.}
+{152}{}{Tudo bem. Só lembre que você me deve.}
+{153}{gizmo_17}{Então me dê as Plaquetas?}
+{154}{}{Hã... bem... eu... hã, perdi.}
+{155}{}{E se eu não quiser entregar?}
+{156}{}{Menti. Não estão comigo.}
+{157}{}{Estavam comigo, mas aí perdi.}
+{158}{gizmo_18}{[Gizmo ri.] Sabe, você mente muito mal. Agora vá buscar as plaquetas. Não quero ver sua cara até você ter eliminado o Killian.}
+{159}{gizmo_19}{Sem problema, eu tiro do seu cadáver.}
+{160}{}{Hã... bem, eu meio que menti. Não estão comigo.}
+{161}{}{É? Vai contratar alguém pra se abaixar por você?}
+{162}{}{Perdi.}
+{163}{}{Bem, estavam comigo, mas foram roubadas.}
+{164}{gizmo_20}{Sem Plaquetas, sem dinheiro. Volte sem as Plaquetas de novo e o Izo vai ser criativo com a sua anatomia. Agora fora!}
+{165}{gizmo_21}{O que você quer? Sou um homem ocupado.}
+{166}{}{Vim avisar que o seu assassino falhou.}
+{167}{}{Nada, na verdade. Já estou de saída.}
+{168}{}{Quero saber como alguém tão burro quanto você ainda está vivo.}
+{169}{}{Vim falar sobre a tentativa contra a vida do Killian.}
+{170}{gizmo_22}{Não sei do que você está falando.}
+{171}{}{Claro que sabe. Você contratou alguém para matar o Killian, e o cara estragou tudo.}
+{172}{}{Não lembra de ter contratado alguém para matar o Killian, sua lesma burra?}
+{173}{}{Bem, vamos supor uma situação hipotética...}
+{174}{}{Você é um mentiroso!}
+{175}{}{Tem razão. Adeus.}
+{176}{gizmo_23}{Não sei quem é você, mas não gosto de estranhos entrando no meu escritório e me acusando de coisas sobre as quais não sabem nada.}
+{177}{}{Ah, mas é aí que você erra, Gizmo. Não estou acusando. Vim ajudar você.}
+{178}{}{Eu sei de tudo. Então confesse!}
+{179}{}{Tem razão. Estou indo embora.}
+{180}{gizmo_24}{Sério? [Gizmo ri baixinho.] Ele vai me ajudar? Que tipo de ajuda estamos falando?}
+{181}{}{Fácil. Você mandou alguém matar o Killian. Falhou. Você precisa de alguém que faça o serviço... melhor.}
+{182}{}{Nada. Esqueça que eu toquei no assunto.}
+{183}{gizmo_25}{Deixa eu adivinhar. Você é esse alguém?}
+{184}{}{Muito bem... Por um preço, claro.}
+{185}{}{Posso matá-lo mais rápido do que você consegue cuspir.}
+{186}{gizmo_26}{Bem, como posso confiar em você?}
+{187}{}{Estou aqui. E você precisa de alguém de fora da cidade para fazer o serviço sujo. Certo?}
+{188}{}{Você não pode... quer dizer, pode... quer dizer...}
+{189}{}{Porque eu já rodei por aí. Já matei antes.}
+{190}{gizmo_27}{Hmm... tudo bem. Dá pra fazer. Mas se você trabalha pra mim, é bom saber que ninguém passa a perna no Gizmo e vive pra contar. Entendeu?}
+{191}{}{Ah, eu poderia passar a perna em você... só não dá pra ninguém passar os braços em volta de você.}
+{192}{}{Claro. Mas primeiro preciso saber por que você quer ele morto.}
+{193}{gizmo_28}{Hm. Fácil. Quero ele morto porque atrapalha os meus negócios. Então, vai acabar com ele pra mim?}
+{194}{}{É por isso que estou aqui. Ele estará morto antes do pôr do sol.}
+{195}{}{Claro. É um trabalho.}
+{196}{}{Pode repetir isso, por favor... desta vez dentro do bolso do meu casaco?}
+{197}{}{Bem, hã... Não, não posso.}
+{198}{gizmo_29}{Bom. Volte com as Plaquetas que ele usa no pescoço como prova. E nós nunca tivemos esta conversa, você não comenta com ninguém. Ninguém me passa a perna. Ninguém.}
+{199}{gizmo_30}{Ou você é burrice em pessoa... ou é espionagem burra. Tanto faz, porque agora o Izo vai acabar com você de vez.}
+{200}{gizmo_32}{Não gosto de gente que me faz perder tempo. Não volte tão cedo!}
+{201}{gizmo_33}{Tal como?}
+{202}{}{Bem, digamos que você tenha tentado matar o Killian, e seu assassino tenha falhado. Isso quer dizer que você precisa de um novo para fazer o serviço direito.}
+{203}{}{Hã? Ah, deixa pra lá.}
+{204}{gizmo_34}{Sabe, [Gizmo suspira] não gosto que me insultem no meu próprio lugar. Izo, acompanhe nossa visita até a saída... pela janela.}
+{205}{gizmo_35}{Você voltou. Sabe, tive que contratar outra pessoa para fazer o seu trabalho. Isso não me deixou feliz. Na verdade, o Izo vai mostrar o quanto estou infeliz. Espero que tenha tido um bom dia. Foi o último.}
+{206}{gizmo36a}{[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, vamos ver o quanto ele sabe, não é?}
+{207}{gizmo_37}{[Gizmo tosse.] Sou eu, idiota. Eu administro o... estabelecimento de jogos daqui.}
+{208}{gizmo_38}{É o lugar do Killian, no extremo norte da cidade. Ele vende porcaria.}
+{209}{gizmo_39}{Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas.}
+{210}{gizmo_42}{Gostaria de saber, né?}
+{211}{gizmo_43}{Você não precisa se preocupar com isso.}
+{212}{gizmo_44}{[Gizmo funga.] Eu, hã... não estou a fim de falar sobre isso agora.}
+{213}{gizmo45m}{Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dele!}
+{214}{gizmo45f}{Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dela!}
+{215}{gizmo_47}{Tem cera no ouvido? Eu disse...}
+{216}{gizmo_48}{Ei, não vou repetir de novo!}
+{217}{}{Você ganha 600 pontos de experiência por derrotar Gizmo. Que o desgraçado descanse em pedaços.}
+{218}{}{Este é, sem dúvida, o indivíduo mais corpulento que você já viu.}
+{219}{}{Sabe, descobri uma coisa muito interessante depois que você esteve aqui. Se tem uma coisa que eu não suporto mais do que uma pizza de pepperoni ruim, é um dedo-duro. Rapazes!}
+{220}{}{Então chegamos a isso, Killian. Bem, nunca consegui aturar o seu fedor, e agora vou acabar com ele!}
+{221}{}{Cuidei do Killian. Dizem que você talvez goste de saber.}
+{222}{}{Ah, é mesmo?}
+{223}{}{Ei, tudo bem, se você não quer ele morto, beleza. Só tentei ajudar.}
+{224}{}{Eu estava pensando numa facada nas costas ou num tiro na cabeça.}
+{225}{}{Entendi. Por que você quer ele morto?}
+{226}{gizmo_24}{Sério? [Gizmo ri baixinho.] Ela vai me ajudar? Que tipo de ajuda estamos falando?}
+
+# Gizmo's Tell-Me-Abouts generic responses
+{980}{gizmo_42}{Gostaria de saber, né?}
+{981}{gizmo_43}{Você não precisa se preocupar com isso.}
+
+#
+# Gizmo's Tell-Me-Abouts
+#
+
+{1000}{}{Killian}
+{1001}{}{Gizmo}
+{1002}{}{Darkwaters}
+{1003}{}{Gizmo's}
+{1004}{}{Darkwater}
+{1005}{}{Gizmos}
+{1006}{}{Cassino}
+{1007}{}{Junktown}
+
+{1100}{gizmo36a}{[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, [Gizmo ri] vamos ver o quanto ele sabe, não é?}
+{1101}{gizmo_37}{[Gizmo tosse.] Sou eu, idiota. Eu administro o... estabelecimento de jogos daqui.}
+{1102}{gizmo_38}{É o lugar do Killian, no extremo norte da cidade. Ele vende porcaria.}
+{1103}{gizmo_39}{Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas.}
+{1104}{gizmo36a}{[Gizmo grunhe.] Killian é o prefeito desta cidade. Acha que sabe de tudo... bem, [Gizmo ri] vamos ver o quanto ele sabe, não é?}
+{1105}{gizmo_39}{Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas.}
+{1106}{gizmo_39}{Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas.}
+{1107}{gizmo_39}{Bom, a maioria das pessoas joga aqui. Você faz perguntas idiotas.}

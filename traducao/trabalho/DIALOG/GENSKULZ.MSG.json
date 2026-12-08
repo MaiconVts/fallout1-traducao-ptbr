@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/GENSKULZ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a member of the Skulz gang.",
+   "pt": "Você vê um membro da gangue dos Skulz."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey! Whaddya think you're doing?!",
+   "pt": "Ei! O que você pensa que está fazendo?!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're on Skulz turf, stranger. You'd better leave.",
+   "pt": "Você está no território dos Skulz, estranho. É melhor ir embora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Got any spare caps?",
+   "pt": "Tem algumas Tampas sobrando?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What are you lookin' at?",
+   "pt": "Tá olhando o quê?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Get outta here.",
+   "pt": "Saia daqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Zzzzz",
+   "pt": "Zzzzz"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Man, it sure is hot today.",
+   "pt": "Cara, tá um calor danado hoje."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm hungry.",
+   "pt": "Estou com fome."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Let's do something.",
+   "pt": "Vamos fazer alguma coisa."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Why don't we rough someone up?",
+   "pt": "Por que a gente não dá um susto em alguém?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I wanna have a little fun.",
+   "pt": "Quero me divertir um pouco."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yawn . . .",
+   "pt": "Aaah..."
+  }
+ ]
+}

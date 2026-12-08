@@ -1,0 +1,64 @@
+# These are the police of the Hub (a large metropolis). They are either gender, but using
+# Male is the best approach. They are simpltons who have a badge only because no one else
+# would take the badge. Speech has an absent-mindedness about it.
+
+{100}{}{Você vê um policial.}
+# Police Officer is male
+
+{101}{}{Saudações! Você devia cuidar do seu... hã, quer dizer, cuidar... (o policial lança um olhar estranho aos outros policiais e inclina a cabeça na sua direção.)}
+{102}{}{Olá, viajante... Espere! Eu conheço você! Você é procurado por roubo! Não se mexa!}
+# Stranger is the player. Consider Male.
+
+{103}{}{Está bem, eu me rendo.}
+{104}{}{Coma chumbo!}
+# "Eat lead" is equivalant to "I'm going to kill you."
+
+{105}{}{Kor Rok!}
+# "Kor Rok" is just garbled sounds a moronic player is saying.
+
+{106}{}{(Entregar-se.)}
+{107}{}{Cuidado com as costas, este lugar não é seguro.}
+
+# 108/109, 108/110 are lines which go together. "Watch your scripts, guy." or "Watch your scripts, lady."
+{108}{}{Cuidado com os seus Hub Scripts, }
+# scripts are money
+
+{109}{}{cara.}
+{110}{}{moça.}
+{111}{}{Você não devia estar aqui, não é seguro.}
+{112}{}{A Old Town está caindo aos pedaços.}
+# Old Town is another section of town. This is were the poor and down-trodden live.
+
+{113}{}{Este lugar fede.}
+{114}{}{Deviam derrubar essa área inteira.}
+{115}{}{Eu sei que esse maldito Círculo dos Ladrões está por aqui em algum lugar.}
+# the Thieve's Circle is similar to a Thieve's Guild. underground organization for thieves.
+
+{116}{}{Pobre Harold, teve uma vida dura.}
+# Harold is Male
+
+{117}{}{Mantenha o seu comportamento em ordem.}
+# == Don't do anything illegal.
+
+{118}{}{Ei. Eu conheço você. Chega de briga, certo?}
+{119}{}{É bom nem pensar em começar outra briga!}
+{120}{}{Se pegarmos você brigando de novo, vai preso!}
+# "You're going in" equals "You are going to jail"
+
+{121}{}{Soube? Os Far Go Traders foram varridos do mapa.}
+# Far Go Traders is a merchant's guild
+
+{122}{}{Os Water Merchants são história, e isso é uma bênção.}
+# Water Merchants is a merchant's guild
+
+{123}{}{Alguém acabou com a Crimson Caravan.}
+# Crimson Caravans is a merchant's guild
+
+{124}{}{Soube? O Underground finalmente foi eliminado!}
+# Underground is a rough organization for assassins. Akin to the Mafia
+
+{125}{}{O Decker morreu!}
+# Decker is Male
+
+{126}{}{Esta cidade seria mais segura sem o Decker.}
+# == "This town would be safer with Decker dead."

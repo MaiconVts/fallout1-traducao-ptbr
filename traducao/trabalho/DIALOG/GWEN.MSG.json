@@ -1,0 +1,166 @@
+{
+ "arquivo": "DIALOG/GWEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Gwen, a desert bandit.",
+   "pt": "Você vê Gwen, uma bandida do deserto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I am Gwen. I'm one of Garl's advisors. Who are you?",
+   "pt": "Eu sou Gwen. Sou uma das conselheiras de Garl. Quem é você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ". What do you do around here?",
+   "pt": ". O que você faz por aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm nobody special. Can you tell me about your camp?",
+   "pt": "Não sou ninguém especial. Pode me falar do seu acampamento?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hroo?",
+   "pt": "Hroo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I am the one who will sweep you off your feet, honey.",
+   "pt": "Eu sou quem vai te fazer perder o chão, meu bem."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "As an advisor, I make sure that no low-lifes\r\n cause any trouble for Garl.",
+   "pt": "Como conselheira, garanto que nenhum pé-rapado cause problemas para Garl."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "And how do you do that?",
+   "pt": "E como você faz isso?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You and what army?",
+   "pt": "Você e que exército?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I doubt you could do anything to stop anyone.",
+   "pt": "Duvido que você possa impedir alguém de qualquer coisa."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Looks like all the low-lifes live here.",
+   "pt": "Parece que toda a ralé mora aqui."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hmpf. If you're nobody special then I won't bother\r\n talking to you. Go away.",
+   "pt": "Hmpf. Se você não é ninguém especial, não vou perder tempo falando com você. Vá embora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I keep idiots like you from bothering Garl.  Go away!",
+   "pt": "Eu impeço idiotas como você de incomodar Garl. Vá embora!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I have ways to make certain undesirables are no longer here.",
+   "pt": "Tenho meios de garantir que indesejáveis não fiquem mais por aqui."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I can see that I was wrong. You probably could do your\r\n job well. Good bye.",
+   "pt": "Vejo que me enganei. Você provavelmente faria bem o seu trabalho. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Prove it!",
+   "pt": "Prove!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morra!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It's been so long since I've had a good fight. Too bad\r\n you are going to lose. Here is proof of my skills!",
+   "pt": "Faz tanto tempo que não tenho uma boa luta. Pena que você vai perder. Aqui está a prova da minha habilidade!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You'll regret that remark.  It will be your last!",
+   "pt": "Você vai se arrepender desse comentário. Será o último!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "If that is the best you can do, then I will be doing the\r\n world a favor by killing you.",
+   "pt": "Se isso é o melhor que sabe fazer, estarei fazendo um favor ao mundo ao matar você."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Me and this army!",
+   "pt": "Eu e este exército!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You annoy me. Leave before I become truly angry.",
+   "pt": "Você me irrita. Saia antes que eu fique realmente furiosa."
+  }
+ ]
+}

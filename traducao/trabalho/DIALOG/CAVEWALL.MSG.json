@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/CAVEWALL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This portion of the cave seems a bit weaker.",
+   "pt": "Esta parte da caverna parece um pouco mais frágil."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The rock here looks very fragmented, and will most likely crumble under extreme conditions.",
+   "pt": "A rocha aqui parece muito fragmentada e provavelmente desmoronará sob condições extremas."
+  }
+ ]
+}

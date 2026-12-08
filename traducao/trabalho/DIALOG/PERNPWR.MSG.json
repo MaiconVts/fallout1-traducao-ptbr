@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/PERNPWR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This person looks like he may have been from the Brotherhood of Steel.",
+   "pt": "Esta pessoa parece ter sido da Irmandade do Aço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You wonder why this metal person is here.",
+   "pt": "Você se pergunta por que essa pessoa de metal está aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This person looks to have been killed by high amounts of radiation.",
+   "pt": "Esta pessoa parece ter morrido por causa de altos níveis de radiação."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You cannot determine what caused this person to die.",
+   "pt": "Você não consegue determinar o que causou a morte desta pessoa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This skill gleans no further information about this person.",
+   "pt": "Esta perícia não revela mais nenhuma informação sobre esta pessoa."
+  }
+ ]
+}

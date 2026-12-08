@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/BOXGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Holy crap! Kill it!",
+   "pt": "Que merda! Matem essa coisa!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Shoot that beast before it eats him!",
+   "pt": "Atirem nessa fera antes que ela o devore!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Guns!",
+   "pt": "Armas!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Get him out of there!",
+   "pt": "Tirem ele de lá!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't go inside the ring, chump.",
+   "pt": "Não entre no ringue, cabeça de vento."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hey, where do you think you're going?",
+   "pt": "Ei, aonde você pensa que vai?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Talk to Gustofer if you want to bet.",
+   "pt": "Fale com o Gustofer se quiser apostar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Boxing matches at 2:00 every third day.",
+   "pt": "Lutas de boxe às 2:00 a cada três dias."
+  }
+ ]
+}

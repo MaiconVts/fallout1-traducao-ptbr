@@ -1,0 +1,309 @@
+# Beth is female. She speaks with a normal accent.  She is a friendly person
+# who is mostly interested in selling equipment and information.
+{100}{}{Você vê Beth, dona da Loja de Armas.}
+{101}{}{Olá. Como posso ajudar?}
+{102}{}{Posso fazer algumas perguntas?}
+{103}{}{Posso fazer mais algumas perguntas?}
+{104}{}{Quero comprar uma coisa.}
+{105}{}{Tenho uma coisa para vender.}
+{106}{}{Como alguém ganha dinheiro por aqui?}
+{107}{}{Nada. Tchau.}
+{108}{}{Ruk?}
+{109}{}{O que andam falando na rua sobre as caravanas desaparecidas?}
+# the Deathclaw is male
+{110}{}{O que você sabe sobre o Destroçador?}
+{111}{}{Pode me falar do Destroçador de novo?}
+# Decker is male
+{112}{}{O que você sabe sobre Decker?}
+{113}{}{O que você sabe sobre os diferentes comerciantes?}
+{114}{}{Ouviu algum boato interessante?}
+{115}{}{Valeu, era só isso. Tchau.}
+{116}{}{Hã, deixa pra lá.}
+# Jain is a female religious figure
+{117}{}{Bom, eu não sou de fofoca, mas ouvi dizer que a morte de Decker tem alguma relação com o atentado contra Jain.}
+# The Maltese Falcon is a bar
+{118}{}{Bom, eu costumo não falar dos outros pelas costas, mas conheço alguém que conhece alguém que diz ter visto três figuras de manto, enormes, entrando no Maltese Falcon logo antes dos assassinatos.}
+# the Children of the Cathedral is an organization - religious
+{119}{}{Bom, eu costumo não falar dos outros pelas costas, mas mataram Jain, a Suma Sacerdotisa da Prole da Catedral. Eu mesma não gosto deles, mas não sei o que ela poderia ter feito para merecer isso.}
+# The Brotherhood of Steel is an organization - religious
+{121}{}{Bom, eu costumo não falar dos outros pelas costas, mas um amigo meu, comerciante, viu um grupo de mutantes vagando pelo deserto, depois da Irmandade do Aço, lá no Noroeste.}
+{122}{}{Bom, eu costumo não falar dos outros pelas costas, mas a Prole da Catedral anda perguntando por aí onde você está. Eu tomaria cuidado. Eles são uma turma esquisita.}
+{123}{}{Bom, eu não sou de fofoca, mas ouvi dizer que a morte de Decker tem alguma relação com o atentado contra Jain.}
+{124}{}{Tem mais uma coisa. Conheço alguém que conhece alguém que diz ter visto três figuras de manto, enormes, entrando no Maltese Falcon logo antes dos assassinatos.}
+{125}{}{Tem mais uma coisa. Mataram Jain, a Suma Sacerdotisa da Prole da Catedral. Eu mesma não gosto deles, mas não sei o que ela poderia ter feito para merecer isso.}
+{126}{}{Tem mais uma coisa. Um amigo meu, comerciante, viu um grupo de mutantes vagando pelo deserto, depois da Irmandade do Aço, lá no Noroeste.}
+{127}{}{Tem mais uma coisa. A Prole da Catedral anda perguntando por aí onde você está. Eu tomaria cuidado. Eles são uma turma esquisita.}
+{128}{}{Mais alguma coisa?}
+{129}{}{Valeu, posso fazer outra pergunta?}
+{130}{}{Certo, valeu.}
+{131}{}{Desculpe, o que foi isso?}
+# Klug and Ruk are a stupid person saying something incomprehensible
+{132}{}{Klug?}
+{133}{}{Ruk!}
+{134}{}{Desculpe, não entendo. Volte quando estiver se sentindo melhor.}
+# The Merchant Market is a location
+{135}{}{Bem, eu não estou contratando, mas tem um quadro de empregos no centro do Merchant Market. Talvez valha a pena dar uma olhada lá.}
+{136}{}{Certo, valeu.}
+{137}{}{Não, nada de bom, pelo menos. Me dê uma chance de fuçar um pouco. <Ela pisca para você>. Mais alguma coisa?}
+{138}{}{Sim.}
+{139}{}{Não.}
+{140}{}{O que mais posso fazer por você?}
+{141}{}{Claro que pode, que pergunta!}
+{142}{}{Ora, claro, vou adorar ajudar. O que você queria saber?}
+{143}{}{Está bem. Foi um prazer conversar com você, tenha um bom dia.}
+{144}{}{Não, só isso. Você queria falar de mais alguma coisa?}
+{145}{}{Sim.}
+{146}{}{Não.}
+{147}{}{Volte logo. Não suma.}
+{148}{}{Esse é alguém com quem você nunca quer se meter, ele me dá medo. Ele é o 'dono' do Maltese Falcon.}
+{149}{}{Por que você falou desse jeito? Ele é o 'dono' do Maltese Falcon.}
+{150}{}{Por que ele te dá medo?}
+{151}{}{Desculpe, é que me lembra de um amigo que era dono do lugar antes dele. Decker queria muito, mas meu amigo não vendeu. Dois dias depois, encontraram ele morto num beco do Old Town.}
+{152}{}{Por que você acha que Decker é o responsável?}
+{153}{}{Bem, ele devia ter pensado melhor antes de se meter com Decker.}
+{154}{}{Desculpe, mas preciso ir.}
+{155}{}{Meu amigo era um fanático por limpeza. Ele não chegava a cem metros do Old Town. Levou tiro de uma Magnum; ninguém no Old Town tem dinheiro pra comprar uma daquelas. Além disso, foi um tiro na cabeça e dois nas costas. Isso parece um assalto? Meu amigo só estava tentando retomar a vida dele.}
+{156}{}{Ei, eu gosto do estilo dele. Depois que você o matar, ponha o corpo no lugar que ele mais despreza.}
+{157}{}{Retomar a vida dele?}
+{158}{}{Sinto muito por isso.}
+{159}{}{Ah, certo.}
+{160}{}{Talvez você não entenda, mas a maioria de nós espera pelo dia em que seremos donos da nossa própria vida. Quando a nossa vida não pertencer aos comerciantes nem aos agiotas.}
+{161}{}{Ah, valeu.}
+{162}{}{Você não para de falar nunca?!}
+{163}{}{Isso é a coisa mais idiota que já ouvi!}
+{164}{}{Posso fazer mais alguma coisa por você?}
+{165}{}{Ora, me desculpe. VOCÊ perguntou.}
+{166}{}{Ele é a pessoa mais letal do Hub; dizem que é ele quem manda aqui, não os comerciantes nem a polícia. Se você algum dia cruzar o caminho dele, cuidado.}
+{167}{}{Isso não dá a ele o direito de matar ninguém.}
+{168}{}{Você me dá nojo, por favor, vá embora. Tenho certeza de que ele está sentindo falta da sua companhia.}
+{169}{}{Bem, são três grupos principais de comerciantes. Tem os Water Merchants, a Crimson Caravan e os Far Go Traders. Eles também comandam o conselho da cidade. Sobre o que você quer saber?}
+{170}{}{Os Water Merchants.}
+{172}{}{A Crimson Caravan.}
+{173}{}{Os Far Go Traders.}
+{174}{}{O Conselho da Cidade.}
+{175}{}{É só isso. Valeu pelas informações.}
+{176}{}{Na verdade, deixa pra lá.}
+{177}{}{Eles controlam toda a água. Gente ambiciosa, eu não queria trabalhar pra eles. O pagamento é o pior e os trabalhos são tão ruins quanto.}
+{178}{}{Eles sempre controlaram toda a água?}
+{179}{}{Eles são os responsáveis pelas caravanas desaparecidas?}
+{180}{}{Valeu, outra pergunta sobre os comerciantes...}
+{181}{}{Valeu, tchau.}
+{182}{}{Sobre o que mais você gostaria de saber?}
+{183}{}{Não. Pelo que ouvi, há algum tempo um grupo de comerciantes tomou o controle da Torre d'Água e se proclamou Water Merchants, e quem quisesse água tinha que comprar deles. A guerra entre os comerciantes durou anos, até que um homem chamado Roy Greene - isso, o avô de Justin, é isso mesmo - ajudou a negociar um acordo que pôs fim à guerra.}
+{184}{}{Que tipo de acordo?}
+{185}{}{Droga! Desculpe ter perguntado.}
+{186}{}{Valeu, outra pergunta sobre os comerciantes...}
+{187}{}{Valeu, tchau.}
+{188}{}{Bom, ele criou o conselho da cidade e estabeleceu um limite para o preço da água. Eu, pessoalmente, acho que deviam ter dado uma surra neles - ah, desculpe. Quis dizer que deviam ter mostrado quem manda.}
+{189}{}{Ótimo. Eu não precisava de tanta informação, mas valeu mesmo assim.}
+{190}{}{Valeu, outra pergunta sobre os comerciantes...}
+{191}{}{Valeu, tchau.}
+{192}{}{Desculpe, eu tenho mania de me empolgar. Queria saber mais alguma coisa?}
+{193}{}{A Crimson Caravan é um bando de loucos. Eles aceitam qualquer trabalho, não importa o risco. Me surpreende que não percam mais caravanas do que perdem.}
+{194}{}{Eles também estão perdendo caravanas?}
+{195}{}{Qual o risco?}
+{196}{}{Valeu, outra pergunta sobre os comerciantes...}
+{197}{}{Valeu, tchau.}
+{198}{}{Eles passam direto por áreas conhecidas por ataques de invasores. Cobram caro para poder contratar reforços. O pagamento é ótimo, mas você precisa estar vivo pra gastar, não é?}
+{199}{}{Eles também estão perdendo caravanas?}
+{200}{}{Valeu, outra pergunta sobre os comerciantes.}
+{201}{}{Valeu, tchau.}
+{202}{}{Na verdade, todos os comerciantes já tiveram algumas caravanas desaparecidas. Os Far Go Traders só estão com azar, imagino.}
+{203}{}{Qual o risco?}
+{204}{}{Valeu, outra pergunta sobre os comerciantes...}
+{205}{}{Valeu, tchau.}
+{206}{}{Os Far Go Traders pagam bem e os trabalhos deles não são muito mortais. Butch é o dono desta loja, um homem bom. Eles são justos e me deixam fazer o que eu quiser com o lugar; gosto de trabalhar com eles. Além disso, quem trabalha para Butch ganha desconto em tudo o que compra aqui.}
+{207}{}{Pessoalmente, acho que não. Acho que foi o Destroçador ou talvez a Irmandade do Aço.}
+{208}{}{Por que você acha que não são os Water Merchants?}
+{209}{}{O que exatamente é um Destroçador?}
+{210}{}{Pode me falar do Destroçador de novo?}
+{211}{}{Quem é a Irmandade?}
+{212}{}{Por que você acha que foi a Irmandade do Aço?}
+{213}{}{Valeu, vamos voltar aos comerciantes.}
+{214}{}{Certo, bom, preciso ir.}
+{215}{}{Algumas pessoas acham que os Water Merchants são os responsáveis, mas eu não acho. Acho que foi aquele maldito Destroçador, ou talvez o pessoal da Irmandade do Aço.}
+{216}{}{Bem, eu achava que ele estava destruindo as caravanas, mas parece que não. Ele ainda está por aí. Tem boato demais circulando pra ele não existir.}
+{217}{}{Acho que é isso que está levando as caravanas. Também poderia ser a Irmandade do Aço; eles são uma turma esquisita. Algumas pessoas acham que são os Water Merchants, mas estão erradas.}
+{218}{}{Claro.}
+{219}{}{Porque, como venho dizendo a todo mundo, eles também perderam algumas caravanas. Nada parecido com o que está acontecendo com os Far Go Traders, mas estão sendo afetados.}
+{220}{}{Eles podem estar mentindo, ou pode ser parte do plano deles para fazer você acreditar neles.}
+{221}{}{Por que aconteceria mais com os Far Go Traders do que com os outros?}
+{222}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{223}{}{Valeu, vamos voltar aos comerciantes.}
+{224}{}{Você está falando bobagem!}
+{225}{}{Valeu, mas preciso ir.}
+{226}{}{Ora, como se atreve! Você julga rápido demais, está com medo da verdade?}
+{227}{}{São seis representantes, dois de cada um dos grupos principais. Tudo precisa de pelo menos quatro votos para ser aprovado. Eles nunca concordam em nada.}
+{228}{}{Boa ideia, mas duvido muito. Eles sabotam uns aos outros há anos, mas esse não é o estilo deles. Eles não gastariam tanto dinheiro para eliminar caravanas. Além disso, todas as caravanas são muito bem protegidas. Seria de esperar que alguém escapasse. Eles não têm gente nem dinheiro para fazer isso. Teria havido pelo menos um sobrevivente.}
+{229}{}{Sim, mas por que aconteceria mais com os Far Go Traders do que com os outros?}
+{230}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{231}{}{Valeu, vamos voltar aos comerciantes.}
+{232}{}{Valeu, mas preciso ir.}
+{233}{}{Azar? Não sei, talvez eles viajem por rotas diferentes das dos outros. Talvez porque não sejam tão bem protegidos quanto a Crimson Caravan, mas... talvez tenham uma carga melhor que a dos Water Merchants. Quem sabe. Não parece haver nenhuma diferença clara entre os três.}
+{234}{}{Os Water Merchants podem estar mentindo, ou pode ser parte do plano deles, para fazer você acreditar neles.}
+{235}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{236}{}{Valeu, vamos voltar aos comerciantes.}
+{237}{}{Você NUNCA para de falar, não é?!}
+{238}{}{Valeu, mas preciso ir.}
+{239}{}{Com licença! Você é livre para ir embora a qualquer momento. Se não queria a resposta, não devia ter perguntado.}
+{240}{}{O Destroçador é a coisa mais maligna que surgiu das cinzas depois da Guerra. Alguns dizem que é um fantasma poderoso da guerra que assombra a terra. Não é fantasma nenhum, é tão real quanto eu e você. Tem seis metros de altura e dentes do tamanho do seu braço. É algum tipo de demônio que veio parar aqui quando o mundo foi engolido pelo fogo.}
+{241}{}{Hã, desculpe ter perguntado.}
+{242}{}{Você enlouqueceu! Eu devia acabar com o seu sofrimento agora mesmo.}
+{243}{}{Você sabe mais alguma coisa sobre o Destroçador?}
+{244}{}{Uau! Você sabe onde ele está?}
+{245}{}{Bom, conheço um velho mutante no Old Town chamado Harold. Ele já viu o bicho. É o 'único' que viu e sobreviveu.}
+{246}{}{O único que viu e sobreviveu?}
+{247}{}{Claro, sei, e eu sou o pai do Destroçador.}
+{248}{}{Claro, sei, e eu sou a mãe do Destroçador.}
+{249}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{250}{}{Valeu, vamos voltar aos comerciantes.}
+{251}{}{Vou dar uma olhada. Até mais.}
+{252}{}{O Tio Slappy, lá no Old Town, fala disso às vezes, mas é só um velho maluco.}
+{253}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{254}{}{Valeu, vamos voltar aos comerciantes.}
+{255}{}{Valeu. Vou dar uma olhada. Tchau.}
+{256}{}{Você vai ver!}
+{257}{}{Pois é, impressionante, não é? Fica em algum lugar ao sudoeste. Tem um velho mutante no Old Town chamado Harold que chegou a ver essa coisa na toca dela. O Skag mais simpático que conheço.}
+{258}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{259}{}{Valeu, vamos voltar aos comerciantes.}
+{260}{}{Valeu. Vou dar uma olhada. Tchau.}
+{261}{}{A Irmandade do Aço é cheia de malucos que adoram tecnologia; ficam ao noroeste daqui. Fazem sacrifícios humanos e todo tipo de coisa terrível.}
+{262}{}{Isso é um absurdo! Quem te disse isso?}
+{263}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{264}{}{Valeu, vamos voltar aos comerciantes.}
+{265}{}{Que horror, valeu pelo aviso. Tchau.}
+{266}{}{Bem, hã... não lembro, mas quem quer que tenha sido não mentiria... Quer dizer, pode ser verdade! Mesmo assim, tome cuidado.}
+{267}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{268}{}{Bom, vamos voltar aos comerciantes.}
+{269}{}{Você é idiota!}
+{270}{}{Olha a hora, preciso ir! Até mais.}
+{271}{}{Ora, você não sabe? [sussurrando] Ouvi dizer que eles fazem sacrifícios humanos e todo tipo de coisa terrível!}
+{272}{}{Sim, fazemos. Qual o problema?}
+{273}{}{Como 'MEMBRO' da Irmandade, posso GARANTIR que NADA disso está acontecendo!}
+{274}{}{Sério? Já estive lá, eles pareceram estranhos, mas não tão ruins assim.}
+{275}{}{Sério? Eu não fazia ideia.}
+{276}{}{Como se você não soubesse. É óbvio que você faz parte deles, andando por aí com essa armadura de metal. Vocês são um bando de doentes.}
+{277}{}{Não sei aonde você quer chegar, mas posso garantir que não há nada de 'doentio' acontecendo na Irmandade.}
+{278}{}{Pois é, e daí? Não somos todos?}
+{279}{}{Eu não fazia ideia.}
+{280}{}{Com licença, senhor. Por favor, abaixe a sua arma.}
+{281}{}{Com licença, senhora. Por favor, abaixe a sua arma.}
+{282}{}{Sinto muito, mas não vou ajudar enquanto você não guardar a arma. Isto é uma loja, não uma arena.}
+{283}{}{Hã... bom, é... hmm Você... eu... Precisava de mais alguma coisa?}
+{284}{}{A gente nunca sabe como uma pessoa realmente é a portas fechadas. É preciso tomar cuidado com quem a gente se associa. Precisava de mais alguma coisa?}
+# Not believing the player for a moment, then getting nervous
+{285}{}{Você é...? Quer dizer, eu não quis... Hmm... Que dia lindo hoje, não acha? Então, precisava de mais alguma coisa?}
+{286}{}{Outra pergunta sobre as caravanas desaparecidas...}
+{287}{}{Valeu, vamos voltar aos comerciantes.}
+{288}{}{Não, é só isso. Tchau.}
+{289}{}{Claro, o que você disser. Precisava de mais alguma coisa?}
+{290}{}{Ótimo! Deixe eu mostrar o que tenho.}
+{291}{}{Tenho as melhores mercadorias, o que você procura?}
+{292}{}{É isso que eu gosto de ouvir! O que você precisa?}
+{293}{}{Vamos aos negócios.}
+{294}{}{Se você tem dinheiro, tem a minha atenção.}
+{295}{}{Meu tipo favorito de cliente!}
+{296}{}{Quer comprar alguma coisa? Talvez eu estivesse enganada a seu respeito.}
+{297}{}{Ah, é verdade. Você trabalha para Butch, tem 15% de desconto.}
+{298}{}{Ainda vou te dar os 15% de desconto, porque gosto de você.}
+{299}{}{Desculpe, você não tem mais desconto.}
+{300}{}{Mostre o que você tem.}
+{301}{}{Tem algo bom?}
+{302}{}{Bom, vamos ver.}
+{303}{}{Claro.}
+{304}{}{O que você tem para mim hoje?}
+{305}{}{Ótimo. Mais mercadoria sempre cai bem.}
+{306}{}{Vou adorar dar uma olhada no que você tem.}
+{307}{}{Não tente me passar a perna.}
+{308}{}{Talvez eu deixe você me vender alguma coisa, mas é bom que seja boa.}
+{309}{}{É melhor que você não esteja me fazendo perder tempo.}
+{310}{}{Espero que você tenha algo de que eu precise, desta vez.}
+{311}{}{Olá de novo. Bom ver você. Como posso ajudar neste lindo dia?}
+{312}{}{Ora, olá! Que bom ver você de novo. O que posso fazer por você hoje?}
+{313}{}{Queria poder tirar um dia de folga, está tão lindo lá fora.}
+{314}{}{Ora, olá de novo, não estamos com uma bela figura hoje?}
+{315}{}{Já de volta?}
+{316}{}{Você acabou de sair. Já sentiu saudade?}
+{317}{}{Já precisa de alguma coisa.}
+{318}{}{Quanto tempo, o que posso lhe oferecer hoje?}
+{319}{}{Faz tempo, espero que você esteja bem.}
+{320}{}{Ainda por aqui, pelo visto. Eu estava começando a me preocupar. O que posso lhe oferecer hoje?}
+{321}{}{Aí está você. Faz mais de uma semana que você não aparece. Precisa dar notícias, você É o meu cliente favorito!}
+{322}{}{Sim?}
+{323}{}{O quê?}
+{324}{}{Você veio aqui comprar alguma coisa ou o quê?}
+{325}{}{Esta é a minha loja, é melhor se comportar.}
+{326}{}{O que foi!}
+{327}{}{Você de novo?}
+{328}{}{Tempo é dinheiro, o que foi?}
+{329}{}{Precisava de alguma coisa?}
+{330}{}{Você soube? Ele morreu! Estou nas nuvens! É a melhor coisa que já aconteceu nesta cidade.}
+{331}{}{Eu já disse. Ele morreu! Vamos esquecer dele, o nome dele traz más lembranças.}
+{332}{}{Ah, sim.}
+{333}{}{Sim, ele merecia e não me sinto mal por ter feito isso.}
+# Sid works for Beth. Sid is male.
+{334}{}{Foi você? Sério? Eu te amo! [Beth olha para Sid] Nem pense nisso, espertinho... Tome, como forma de gratidão... [Beth lhe dá seis Stimpaks.] Não é muito, mas eu agradeço de verdade!}
+{335}{}{Foi você? Sério? Você é o máximo! Você não faz ideia de como fiquei feliz ao saber que ele morreu. Tome isto... [Beth lhe dá seis Stimpaks.] Não é muito, mas eu agradeço de verdade!}
+{336}{}{Desculpe, não tenho nada que lhe agrade.}
+{337}{}{Não viu nada que lhe agradasse? Vou tentar conseguir mercadorias melhores.}
+{338}{}{Desculpe se você não gostou da minha oferta, mas preciso vender com lucro.}
+{339}{}{Não quer mais vender? Tudo bem.}
+{340}{}{Desculpe não ter podido ajudar. Tenha um bom dia.}
+{341}{}{Talvez da próxima vez. Tchau.}
+{342}{}{Espero poder ajudar melhor da próxima vez.}
+{343}{}{Pare de me fazer perder tempo.}
+{344}{}{Se você não vai comprar nada, por favor, vá embora.}
+{345}{}{Se você não queria comprar nada, queria que me deixasse em paz.}
+{346}{}{Se você não vai vender, por favor, vá embora.}
+{347}{}{Não me incomode se não quer vender.}
+{348}{}{Por favor, vá embora.}
+{349}{}{Eu sabia que você ia me fazer perder tempo de novo.}
+{350}{}{Como esperado, eu sabia que você não tinha dinheiro.}
+{351}{}{Obrigada por todos os negócios, talvez eu vá para casa mais cedo hoje.}
+{352}{}{Você quase me deixou sem nada!}
+{353}{}{Espero que você consiga carregar tudo isso!}
+{354}{}{Obrigada, espero conseguir vender tudo isso!}
+{356}{}{Estes devem vender bem, obrigada.}
+{357}{}{Eu vou aproveitar isto. Obrigada.}
+{358}{}{Espero ter espaço para tudo isso!}
+{359}{}{Muito obrigada! Tenha um dia maravilhoso!}
+{360}{}{Obrigada pelos negócios, apareça quando quiser.}
+{361}{}{Pode vir aqui quando quiser, durante o horário comercial, claro.}
+{362}{}{Obrigada e tenha um bom dia.}
+{363}{}{Tchau! E obrigada!}
+{364}{}{Só isso, só munição? Fiquei decepcionada. Bom, da próxima vez você vai precisar gastar mais!}
+{365}{}{Estocando munição? Boa ideia. Nunca é demais.}
+{366}{}{Só o essencial, certo? Tchau!}
+{367}{}{Bom, eu não achei que você fosse mesmo comprar alguma coisa.}
+{368}{}{Obrigada pelos negócios, você não é tão mau assim.}
+{369}{}{Obrigada pelas mercadorias.}
+{370}{}{Tenha um bom dia.}
+{371}{}{Tchau.}
+{372}{}{Obrigada.}
+{373}{}{Obrigada pelas compras, tenha um bom dia.}
+{374}{}{Eu ouvi isso!}
+{375}{}{Fala sério.}
+{376}{}{Sid! Pare com isso!}
+{377}{}{Vou te dar um presente se você não calar a boca.}
+{378}{}{Eu ouvi isso! Você está demitido!}
+{379}{}{Ignore ele, eu sempre ignoro.}
+{380}{}{Ah, você é hilário, Sid.}
+{381}{}{Nos seus sonhos.}
+{382}{}{Cale a boca.}
+{383}{}{Ei. Fique quieto, Sid.}
+{384}{}{Acho que não, galã.}
+{385}{}{Vou te deixar roxo se você não deixar os meus clientes em paz.}
+{386}{}{Por favor, desculpe o meu guarda 'insuportável'.}
+{387}{}{Você é um babaca!}
+{388}{}{Sid!}
+{389}{}{Querido? Onde você arruma esses nomes perturbadores?}
+{390}{}{[Beth suspira] Eu}
+{391}{}{ devia trancá-lo. Não acha?}
+{392}{}{Acho que ele está com ciúme!}
+{393}{}{Sid! Não seja grosseiro com os clientes!}
+{394}{}{Você conhece mais alguém que possa ter alguma informação sobre o Destroçador?}
+{395}{}{Tchau.}
+{396}{}{Valeu.}
+{397}{}{Ook.}
+{398}{}{Tem algum lugar na cidade que eu deva evitar?}
+{399}{}{Ah, sim. Fique o mais longe possível do Maltese Falcon. Decker e o capacho nojento dele, Kane, são má notícia. Eles comem você vivo se você não tomar cuidado. Eu também ficaria longe do Lorenzo, da Friendly Lending Company.}

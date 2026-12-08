@@ -1,0 +1,243 @@
+{
+ "arquivo": "DIALOG/HTWRRICK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Rick, a guard.",
+   "pt": "Você vê Rick, um guarda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Whadda' ya' want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Da... Um...",
+   "pt": "Da... Hã..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Excuse me.  Could I ask you a few questions?",
+   "pt": "Com licença. Posso lhe fazer algumas perguntas?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Your head on a stick!",
+   "pt": "A sua cabeça num espeto!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Get back over to the Eastside, you hop head!",
+   "pt": "Volte para o Eastside, cabeça de droga!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Wha?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I go.",
+   "pt": "Eu ir."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Make it quick.  I'm not supposed to be talking on the job.",
+   "pt": "Seja rápido. Eu não devo ficar conversando durante o serviço."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where am I?",
+   "pt": "Onde estou?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What's your job?",
+   "pt": "Qual é o seu trabalho?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sorry to bother you.  Bye.",
+   "pt": "Desculpe incomodar. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You'd better watch your step and your mouth, punk!",
+   "pt": "É bom você prestar atenção por onde anda e no que fala, figura!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "NO!  You'd better watch it!  I'm gonna' put a bullet in your head!",
+   "pt": "NÃO! É bom você tomar cuidado! Vou enfiar uma bala na sua cabeça!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You're not worth my time.",
+   "pt": "Você não vale o meu tempo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "If you don't know, you probably shouldn't be here.  This is the Heights.  Mister Hightower lives here\r\n and he only sees people on appointment.",
+   "pt": "Se você não sabe, provavelmente não devia estar aqui. Este é o Heights. O Sr. Hightower mora aqui e só recebe com hora marcada."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What's your job?",
+   "pt": "Qual é o seu trabalho?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Can I set up an appointement with Mr. Hightower?",
+   "pt": "Posso marcar uma hora com o Sr. Hightower?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thanks for your time.",
+   "pt": "Agradeço pelo seu tempo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm here to make sure nobody messes with Mr. Hightower.",
+   "pt": "Estou aqui para garantir que ninguém mexa com o Sr. Hightower."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well, I'm actually interested in killing Mr. Hightower.  It's time to earn your pay!",
+   "pt": "Bem, na verdade eu tenho interesse em matar o Sr. Hightower. Hora de ganhar o seu salário!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Where am I?",
+   "pt": "Onde estou?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Thanks for your time.  Bye.",
+   "pt": "Agradeço pelo seu tempo. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I don't like your attitude.  You'd better leave.",
+   "pt": "Não gosto da sua atitude. É melhor você ir embora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "All right.  I'm going.",
+   "pt": "Tudo bem. Já estou indo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Make me, you damn long-haired freak!",
+   "pt": "Me obrigue, maldita figura cabeluda!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "After sundown nobody is allowed in this area.  The other guards won't even give you a warning.  If they\r\n catch you they'll attack.  You'd better get back downtown while your head is still attached to your neck.",
+   "pt": "Depois do pôr do sol ninguém pode entrar nesta área. Os outros guardas nem vão dar aviso. Se pegarem você, vão atacar. É melhor voltar para Downtown enquanto a sua cabeça ainda está presa ao pescoço."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "oK.  I gO.",
+   "pt": "tÁ bOm.  Eu vÔ."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "no.  I stAy.",
+   "pt": "nÃo.  Eu fIcO."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm not going anywhere.",
+   "pt": "Não vou a lugar nenhum."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sorry, I'll be on my way.",
+   "pt": "Desculpe, já estou de saída."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Man, you are rock-stupid, aren't you?  Take a hike!",
+   "pt": "Cara, você tem cérebro de pedra, não é? Dê o fora!"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{100}{}{Você vê um Cantor da Prole.}
+{101}{}{O Mestre perdoará os seus pecados! Una-se a nós e seja livre! Louvado seja o Mestre e a sua misericórdia!}
+{102}{}{Olá! A visão do Mestre me fez viver de verdade pela primeira vez. Posso compartilhar com você a minha maravilhosa história?}
+{103}{}{Onde eu poderia encontrar esse Mestre?}
+{104}{}{Pode falar.}
+{105}{}{Quem manda aqui?}
+{106}{}{A Visão do Mestre? É melhor que suco de Escorpião Radioativo?}
+{107}{}{Ela termina em morte? Se não, eu posso dar um jeito!}
+{108}{}{Eu gostar história!}
+{109}{}{O Mestre olha lá de cima! O Mestre se senta lá embaixo! Veja a Paz e a Unidade crescerem!}
+{110}{}{Era uma vez um homem tão cheio de ódio que quase morreu. Mas agora... Louvado seja o Mestre! Louvada seja a Chama Sagrada! Louvado seja o Vinhedo da Vida! Uhuu!}
+{111}{}{Quem manda é você, mas o Mestre é o seu guia. Louvado seja o Mestre! Louvada seja a Chama Sagrada que ilumina o nosso caminho!}
+{112}{}{A visão do Mestre é muito melhor que qualquer bebida, ou até que sexo! Ohhhh! Ele transcende o vício e a virtude! Ahhhh! O Mestre é pai e amante de todos nós!}
+{113}{}{Nenhuma história termina em morte, enquanto o Mestre estiver aqui para nos proteger!}
+
+#
+# TRANSLATION NOTE: The following two lines are identical in English, but they
+# differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{114}{}{Mas eu preciso louvar o Mestre! Adeus! Conto a história depois!}
+{115}{}{Mas eu preciso louvar o Mestre! Adeus! Conto a história depois!}

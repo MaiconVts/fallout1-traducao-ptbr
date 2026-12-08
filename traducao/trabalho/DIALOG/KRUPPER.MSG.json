@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/KRUPPER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see huge mutant.",
+   "pt": "Você vê um mutante enorme."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Halt! You cannot escape!",
+   "pt": "Pare! Você não escapar!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You should not be here. This area off limits to Children.",
+   "pt": "Você não deveria estar aqui. Esta área proibida para a Prole."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Why? What is this place?",
+   "pt": "Por quê? Que lugar é este?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I have the ultimate hall pass. Meet my gun!",
+   "pt": "Tenho o passe livre definitivo. Conheça a minha arma!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hng.",
+   "pt": "Hng."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You too stupid to be a Child. You must be intruder!",
+   "pt": "Você ter burrice demais para ser da Prole. Você dever estar aqui sem permissão!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This prisoner cell block. Here we hold humans until you dip\r\n them. Good stuff, huh?",
+   "pt": "Este bloco de celas de prisioneiros. Aqui nós guardar humanos até vocês mergulhar eles. Coisa boa, né?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What is the dipping?",
+   "pt": "O que é o mergulho?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You need to leave.",
+   "pt": "Você precisar ir embora."
+  }
+ ]
+}

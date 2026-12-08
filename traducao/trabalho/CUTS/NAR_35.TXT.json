@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_35.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "Thanks to your persistence, the Raiders are destroyed as an effective fighting force, and disband.",
+   "pt": "Graças à sua persistência, os Invasores são destruídos como força de combate e se dispersam."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "None of the Raider survivors are ever heard from again.",
+   "pt": "Nunca mais se ouve falar de nenhum sobrevivente dos Invasores."
+  }
+ ]
+}

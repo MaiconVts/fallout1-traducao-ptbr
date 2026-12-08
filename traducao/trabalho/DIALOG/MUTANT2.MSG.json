@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/MUTANT2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It's some kind of huge super mutant creature!\r\n And it has a very large gun!",
+   "pt": "Isso é uma espécie de criatura supermutante enorme!\n E ela tem uma arma muito grande!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Take him to Harry. He'll know what to do with him.",
+   "pt": "Levar ele para Harry. Ele saber o que fazer com ele."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "We should take her to Harry. He has plans for all the women.",
+   "pt": "Levar ela para Harry. Ele ter planos para todas as mulheres."
+  }
+ ]
+}

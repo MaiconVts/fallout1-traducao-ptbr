@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/DEADBRO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The person looks like he may have been from the Brotherhood of Steel.",
+   "pt": "A pessoa parece ter sido da Irmandade do Aço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You wonder what could have caused such damage to the Brotherhood member.",
+   "pt": "Você se pergunta o que poderia ter causado tamanho dano ao membro da Irmandade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Whoever did this does not seem to be around anymore.",
+   "pt": "Quem fez isso não parece mais estar por perto."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Whoever did this could be lurking lower in the complex. Perhaps you should be\r\n cautious while walking through here.",
+   "pt": "Quem fez isso pode estar à espreita mais abaixo no complexo. Talvez seja bom ter cautela ao passar por aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You wonder what could have caused this robot to be killed.",
+   "pt": "Você se pergunta o que poderia ter destruído este robô."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You wonder if perhaps the blast caused this robot to die.",
+   "pt": "Você se pergunta se foi a explosão que matou este robô."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This looks like it could have been something the scientists were working on here.",
+   "pt": "Isto parece algo em que os cientistas estavam trabalhando aqui."
+  }
+ ]
+}

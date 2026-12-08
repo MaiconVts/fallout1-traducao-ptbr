@@ -1,0 +1,740 @@
+{
+ "arquivo": "DIALOG/DARREL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Darrel.",
+   "pt": "Você vê Darrel."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Paladin.",
+   "pt": "Você vê um Paladino."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Greetings, and welcome to the Brotherhood of Steel.",
+   "pt": "Saudações, e boas-vindas à Irmandade do Aço."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Duh...",
+   "pt": "Duh..."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What is the Brotherhood of Steel.",
+   "pt": "O que é a Irmandade do Aço?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Do you know where I can find a Water Chip?",
+   "pt": "Você sabe onde eu posso achar um chip de água?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Do you know anything about the missing caravans?",
+   "pt": "Você sabe alguma coisa sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "[Laughs at you] Friend, I don't think you have a chance\r\n of getting in here. The Elders have a minimum IQ requirement\r\n for new Initiates.",
+   "pt": "[Ri de você] Escute, acho que você não tem chance nenhuma de entrar aqui. Os Anciões exigem um QI mínimo para os novos Iniciantes."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yes..a..well..a..No. It's just people don't even try to\r\n understand what we're all about.",
+   "pt": "Sim... é... bem... é... Não. É só que as pessoas nem tentam entender o que a gente é."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The Brotherhood is a collective of men and women who have\r\n dedicated their lives to the preservation of technology.",
+   "pt": "A Irmandade é um coletivo de homens e mulheres que dedicaram a vida à preservação da tecnologia."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've heard that you people sacrifice puppies.",
+   "pt": "Ouvi dizer que vocês sacrificam cachorrinhos."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What type of armor is that your wearing.",
+   "pt": "Que tipo de armadura é essa que você está usando?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "How do I find out more about your technology.",
+   "pt": "Como eu faço para saber mais sobre a tecnologia de vocês?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Good bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No...I never even heard of one of those. One of our head\r\n scribes may know. Maybe you can ask one of them. That is if you join\r\n us.",
+   "pt": "Não... nunca nem ouvi falar disso. Um dos nossos Escribas-Chefes talvez saiba. Quem sabe você possa perguntar a um deles. Isto é, se entrar para a nossa Irmandade."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Join? How do I join?",
+   "pt": "Entrar? Como eu faço para entrar?"
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "You guys don't know jack.",
+   "pt": "Vocês não sabem de nada."
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "Sacrifice puppies!!! Where the hell did you hear that one?\r\n Don't believe everything you hear in the wastes they're all a bunch\r\n of pathetic lunatics.",
+   "pt": "Sacrificar cachorrinhos?!! Onde diabos você ouviu uma coisa dessas? Não acredite em tudo o que ouve nos Ermos, eles são um bando de lunáticos patéticos."
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "Actually I thought it would have been kinda cool.",
+   "pt": "Na verdade, eu achei que isso até seria bem legal."
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Sorry to have upset you.",
+   "pt": "Desculpe por ter te chateado."
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Everyone is a lunatic outside the Brotherhood of Steel?",
+   "pt": "Todo mundo fora da Irmandade do Aço é lunático?"
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "The only way to know anything more about us, is to join us.\r\n My friend Cabbot can help you with that.",
+   "pt": "A única maneira de saber mais sobre nós é entrar para a Irmandade. Meu amigo Cabbot pode ajudar você com isso."
+  },
+  {
+   "i": 23,
+   "n": 125,
+   "som": "",
+   "en": "Do you have a Water Chip in the Brotherhood?.",
+   "pt": "Vocês têm algum chip de água na Irmandade?"
+  },
+  {
+   "i": 24,
+   "n": 126,
+   "som": "",
+   "en": "You'll need to speak with Cabbot about that.",
+   "pt": "Você vai precisar falar com Cabbot sobre isso."
+  },
+  {
+   "i": 25,
+   "n": 127,
+   "som": "",
+   "en": "What is the Brotherhood of Steel all about anyway?",
+   "pt": "Afinal, o que é a Irmandade do Aço?"
+  },
+  {
+   "i": 26,
+   "n": 128,
+   "som": "",
+   "en": "That's OK...It's just people don't even try to understand\r\n what we're all about.",
+   "pt": "Tudo bem... É só que as pessoas nem tentam entender o que a gente é."
+  },
+  {
+   "i": 27,
+   "n": 129,
+   "som": "",
+   "en": "What's there to understand?",
+   "pt": "O que há para entender?"
+  },
+  {
+   "i": 28,
+   "n": 130,
+   "som": "",
+   "en": "Well?... I think you guys just might be a little kookie myself.",
+   "pt": "Bem... eu acho que vocês são meio malucos, na minha opinião."
+  },
+  {
+   "i": 29,
+   "n": 131,
+   "som": "",
+   "en": "Technology. That is all that any one needs to understand.\r\n Join us and you will come to know this.",
+   "pt": "Tecnologia. É só isso que qualquer pessoa precisa entender. Entre para a nossa Irmandade e você vai saber."
+  },
+  {
+   "i": 30,
+   "n": 132,
+   "som": "",
+   "en": "How does one join the Brotherhood?",
+   "pt": "Como alguém entra para a Irmandade?"
+  },
+  {
+   "i": 31,
+   "n": 133,
+   "som": "",
+   "en": "You people are a little too left field for me.",
+   "pt": "Vocês são esquisitos demais para mim."
+  },
+  {
+   "i": 32,
+   "n": 134,
+   "som": "",
+   "en": "I'm sorry you feel that way.",
+   "pt": "Sinto muito que você pense assim."
+  },
+  {
+   "i": 33,
+   "n": 135,
+   "som": "",
+   "en": "This is Powered Combat Infantry Armor model T-51b or more\r\n commonly know as Power Armor.",
+   "pt": "Esta é a Armadura de Infantaria de Combate Potente, modelo T-51b, mais conhecida como Armadura Potente."
+  },
+  {
+   "i": 34,
+   "n": 136,
+   "som": "",
+   "en": "I've been wanderin' the wastes for weeks for weeks now and\r\n I've never seen armor like this before.",
+   "pt": "Faz semanas que eu ando pelos Ermos e nunca tinha visto uma armadura como essa."
+  },
+  {
+   "i": 35,
+   "n": 137,
+   "som": "",
+   "en": "It looks like it would be cumbersome to wear.",
+   "pt": "Parece que é pesada e incômoda de vestir."
+  },
+  {
+   "i": 36,
+   "n": 139,
+   "som": "",
+   "en": "The Brotherhood are the sole bearers of the Power Armor in\r\n the wastes. Only the honored, and Knights of the highest Stature\r\n are given the privilege to wear the ultimate armor.",
+   "pt": "A Irmandade é a única detentora da Armadura Potente nos Ermos. Só os honrados e os Cavaleiros da mais alta patente recebem o privilégio de vestir a armadura suprema."
+  },
+  {
+   "i": 37,
+   "n": 140,
+   "som": "",
+   "en": "That still doesn't answer why I've never seen it before.",
+   "pt": "Isso ainda não explica por que eu nunca tinha visto uma antes."
+  },
+  {
+   "i": 38,
+   "n": 141,
+   "som": "",
+   "en": "I would like to join.",
+   "pt": "Eu gostaria de entrar."
+  },
+  {
+   "i": 39,
+   "n": 143,
+   "som": "",
+   "en": "Heathens have tried and failed to take our Power Armor from\r\n us. They would have to kill a Brother to possess his birthright,\r\n and if it comes to that, the armor would be in such poor condition\r\n as to render it useless.",
+   "pt": "Pagãos já tentaram tomar a nossa Armadura Potente e fracassaram. Teriam que matar um Irmão para possuir o seu direito de nascença e, se chegar a isso, a armadura ficaria em tão mau estado que não serviria para mais nada."
+  },
+  {
+   "i": 40,
+   "n": 144,
+   "som": "",
+   "en": "I think I'll try to take it off your dead cold body.",
+   "pt": "Acho que vou tentar tirar ela do seu corpo frio e morto."
+  },
+  {
+   "i": 41,
+   "n": 145,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 42,
+   "n": 146,
+   "som": "",
+   "en": "Do I have to sacrifice a puppie to join?",
+   "pt": "Eu tenho que sacrificar um cachorrinho para entrar?"
+  },
+  {
+   "i": 43,
+   "n": 147,
+   "som": "",
+   "en": "Cumbersome? Not in the least. The sacred armor is so finely\r\n constructed to such exacting specifications that it feels like an\r\n extension of the blessed one's own body. It increases one's strength\r\n many times over and helps you resist the effects of radiation so\r\n that you may more effectively serve the brotherhood. I would feel\r\n diminished without my holy armor.",
+   "pt": "Incômoda? De jeito nenhum. A armadura sagrada é construída com tanto esmero, com especificações tão exatas, que parece uma extensão do corpo do abençoado. Ela multiplica a sua força várias vezes e ajuda a resistir aos efeitos da radiação, para que se possa servir melhor à Irmandade. Eu me sentiria diminuído sem a minha armadura sagrada."
+  },
+  {
+   "i": 44,
+   "n": 148,
+   "som": "",
+   "en": "How come no one else in the wastes has this armor.",
+   "pt": "Por que mais ninguém nos Ermos tem essa armadura?"
+  },
+  {
+   "i": 45,
+   "n": 149,
+   "som": "",
+   "en": "I want one of those. Sign me up.",
+   "pt": "Eu quero uma dessas. Pode me inscrever."
+  },
+  {
+   "i": 46,
+   "n": 151,
+   "som": "",
+   "en": "You need to speak with Cabbot if you wish to join.",
+   "pt": "Você precisa falar com Cabbot se quiser entrar."
+  },
+  {
+   "i": 47,
+   "n": 152,
+   "som": "",
+   "en": "I can't believe it. They're sending him down there?",
+   "pt": "Não acredito. Estão mandando ele lá pra baixo?"
+  },
+  {
+   "i": 48,
+   "n": 153,
+   "som": "",
+   "en": "I can't believe it. They're sending her down there?",
+   "pt": "Não acredito. Estão mandando ela lá pra baixo?"
+  },
+  {
+   "i": 49,
+   "n": 154,
+   "som": "",
+   "en": "So you took the Famous Glow Quest. (Laughs)",
+   "pt": "Então você pegou a famosa missão do Glow. (Ri)"
+  },
+  {
+   "i": 50,
+   "n": 155,
+   "som": "",
+   "en": "No... I'm going to the Ancient Order.",
+   "pt": "Não... Eu vou para a Ordem Antiga."
+  },
+  {
+   "i": 51,
+   "n": 156,
+   "som": "",
+   "en": "The Glow, what's that?",
+   "pt": "O Glow, o que é isso?"
+  },
+  {
+   "i": 52,
+   "n": 157,
+   "som": "",
+   "en": "It's none of your business what I am doing.",
+   "pt": "Não é da sua conta o que eu estou fazendo."
+  },
+  {
+   "i": 53,
+   "n": 158,
+   "som": "",
+   "en": "Yeah, I did. Bye.",
+   "pt": "É, peguei sim. Tchau."
+  },
+  {
+   "i": 54,
+   "n": 159,
+   "som": "",
+   "en": "Glow, Ancient Order it's the same thing. It's still not a\r\n good place to visit.",
+   "pt": "Glow, Ordem Antiga, dá no mesmo. Continua sendo um lugar ruim para visitar."
+  },
+  {
+   "i": 55,
+   "n": 160,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que você diz isso?"
+  },
+  {
+   "i": 56,
+   "n": 161,
+   "som": "",
+   "en": "How hard could it be. All I have to do is go get something\r\n and bring it back. It's the old send the new guy on a quest thing.",
+   "pt": "Que dificuldade pode ter? Eu só preciso ir buscar uma coisa e trazer de volta. É aquele velho esquema de mandar o novato numa missão."
+  },
+  {
+   "i": 57,
+   "n": 162,
+   "som": "",
+   "en": "Why the two names?",
+   "pt": "Por que dois nomes?"
+  },
+  {
+   "i": 58,
+   "n": 163,
+   "som": "",
+   "en": "What's so special about this place.",
+   "pt": "O que tem de tão especial nesse lugar?"
+  },
+  {
+   "i": 59,
+   "n": 164,
+   "som": "",
+   "en": "The Glow, as it is known to topsiders, was supposedly a\r\n place where some of the most advanced weapons of that time were\r\n developed. At least that's what it says in the ancient writings.\r\n Now as fasr as any of us can tell it's a big crater filled with\r\n Rads. I think the Elders send Brotherhood wanabes down there\r\n just to get rid of them.",
+   "pt": "O Glow, como é conhecido pelos habitantes da superfície, supostamente foi um lugar onde algumas das armas mais avançadas daquela época foram desenvolvidas. Pelo menos é o que dizem os escritos antigos. Pelo que qualquer um de nós consegue ver, hoje é uma cratera enorme cheia de rads. Acho que os Anciões mandam os aspirantes à Irmandade para lá só para se livrar deles."
+  },
+  {
+   "i": 60,
+   "n": 165,
+   "som": "",
+   "en": "Others? There was others before me.",
+   "pt": "Outros? Houve outros antes de mim?"
+  },
+  {
+   "i": 61,
+   "n": 166,
+   "som": "",
+   "en": "I'm going to the Ancient Order. Where's that located.",
+   "pt": "Eu vou para a Ordem Antiga. Onde fica?"
+  },
+  {
+   "i": 62,
+   "n": 167,
+   "som": "",
+   "en": "Your right. It's not any of my business.",
+   "pt": "Você tem razão. Não é da minha conta."
+  },
+  {
+   "i": 63,
+   "n": 168,
+   "som": "",
+   "en": "Well? To start it's a good 18 days travel to the Southeast\r\n from here. And then there's the radiation. There's a reason none\r\n of us have ever gone to the \"Ancient Order\". If you don't have\r\n Rad-X you'll be cooked before you even know what hit you.",
+   "pt": "Bem... Para começar, são uns bons 18 dias de viagem a sudeste daqui. E ainda tem a radiação. Há um motivo para nenhum de nós ter ido à \"Ordem Antiga\". Sem Rad-X, o calor da radiação vai te cozinhar antes que você perceba o que aconteceu."
+  },
+  {
+   "i": 64,
+   "n": 170,
+   "som": "",
+   "en": "Let me get this straight...",
+   "pt": "Deixa eu ver se entendi..."
+  },
+  {
+   "i": 65,
+   "n": 171,
+   "som": "",
+   "en": "Most topsiders think that it is just a big Radioactive hole.\r\n Thus the name became the Glow or some even call it the Hot Spot.\r\n We in the Brotherhood know the truth. According to the ancient\r\n writings this place was the source of all our technology. And\r\n who knows what may still be there.",
+   "pt": "A maioria dos habitantes da superfície acha que é só um grande buraco radioativo. Daí o nome virou o Glow, e alguns até chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a origem de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá."
+  },
+  {
+   "i": 66,
+   "n": 173,
+   "som": "",
+   "en": "Let me get this straight...",
+   "pt": "Deixa eu ver se entendi..."
+  },
+  {
+   "i": 67,
+   "n": 174,
+   "som": "",
+   "en": "Others have tried. We never heard from them again.",
+   "pt": "Outros tentaram. Nunca mais tivemos notícias deles."
+  },
+  {
+   "i": 68,
+   "n": 175,
+   "som": "",
+   "en": "Hell, you've almost talked me out of even wanting to join\r\n the Brotherhood.",
+   "pt": "Nossa, você quase me convenceu a desistir de entrar para a Irmandade."
+  },
+  {
+   "i": 69,
+   "n": 176,
+   "som": "",
+   "en": "They were weak. I'll be seen' you around.",
+   "pt": "Eram fracos. A gente se vê por aí."
+  },
+  {
+   "i": 70,
+   "n": 177,
+   "som": "",
+   "en": "What should I watch for when I go down there.",
+   "pt": "Com o que eu devo tomar cuidado quando for lá para baixo?"
+  },
+  {
+   "i": 71,
+   "n": 179,
+   "som": "",
+   "en": "The Glow and the Ancient Order are one in the same.",
+   "pt": "O Glow e a Ordem Antiga são a mesma coisa."
+  },
+  {
+   "i": 72,
+   "n": 180,
+   "som": "",
+   "en": "What is the Glow?",
+   "pt": "O que é o Glow?"
+  },
+  {
+   "i": 73,
+   "n": 181,
+   "som": "",
+   "en": "Don't get me wrong the Brotherhood is a great place to join.\r\n It's by far the safest place to live in the wastes. No place else\r\n will you find better weapons and armor. We serve technology and\r\n technology serves us.",
+   "pt": "Não me entenda mal, a Irmandade é um ótimo lugar para entrar. É de longe o lugar mais seguro para viver nos Ermos. Em nenhum outro lugar você vai encontrar armas e armaduras melhores. Nós servimos à tecnologia e a tecnologia nos serve."
+  },
+  {
+   "i": 74,
+   "n": 182,
+   "som": "",
+   "en": "Sounds good, I'll be going on my way.",
+   "pt": "Parece bom, vou seguir o meu caminho."
+  },
+  {
+   "i": 75,
+   "n": 183,
+   "som": "",
+   "en": "What can you tell me about the Glow.",
+   "pt": "O que você pode me contar sobre o Glow?"
+  },
+  {
+   "i": 76,
+   "n": 184,
+   "som": "",
+   "en": "It doesn't sound like it is worth the trouble.",
+   "pt": "Não parece valer o trabalho."
+  },
+  {
+   "i": 77,
+   "n": 185,
+   "som": "",
+   "en": "What?...",
+   "pt": "O quê?..."
+  },
+  {
+   "i": 78,
+   "n": 186,
+   "som": "",
+   "en": "Why does the Ancient Order have two names?",
+   "pt": "Por que a Ordem Antiga tem dois nomes?"
+  },
+  {
+   "i": 79,
+   "n": 187,
+   "som": "",
+   "en": "Where is the Ancient Order, and the dangers are...?",
+   "pt": "Onde fica a Ordem Antiga, e quais são os perigos...?"
+  },
+  {
+   "i": 80,
+   "n": 188,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 81,
+   "n": 189,
+   "som": "",
+   "en": "Most topsiders think that it is just a big Radioactive hole.\r\n Thus the name became the Glow or some even call it the Hot Spot.\r\n We in the Brotherhood know the truth. According to the ancient\r\n writings this place was the source of all our technology. And who\r\n knows what may still be there.",
+   "pt": "A maioria dos habitantes da superfície acha que é só um grande buraco radioativo. Daí o nome virou o Glow, e alguns até chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a origem de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá."
+  },
+  {
+   "i": 82,
+   "n": 190,
+   "som": "",
+   "en": "Got another question for you.",
+   "pt": "Tenho outra pergunta para você."
+  },
+  {
+   "i": 83,
+   "n": 191,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 84,
+   "n": 192,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 85,
+   "n": 193,
+   "som": "",
+   "en": "Sure ask away.",
+   "pt": "Claro, pode perguntar."
+  },
+  {
+   "i": 86,
+   "n": 194,
+   "som": "",
+   "en": "Hello",
+   "pt": "Olá."
+  },
+  {
+   "i": 87,
+   "n": 195,
+   "som": "",
+   "en": "Yes, Rutger came here personally not too long ago, and that's\r\n not like him. He was trying to find out what had been happening to\r\n his caravans. I've no idea what it could have been. A few others\r\n say they saw something over near the hub, but it disappeared before\r\n they could get close enough. It's all very unnerving, I hope it's\r\n resolved soon.",
+   "pt": "Sim, o próprio Rutger veio aqui há pouco tempo, e isso não é do feitio dele. Ele estava tentando descobrir o que vinha acontecendo com as caravanas dele. Não faço ideia do que possa ter sido. Algumas pessoas dizem que viram alguma coisa perto do Hub, mas sumiu antes que elas chegassem perto o bastante. Tudo isso é muito perturbador, espero que se resolva logo."
+  },
+  {
+   "i": 88,
+   "n": 196,
+   "som": "",
+   "en": "I heard you make animal sacrifices! Maybe you take these\r\n caravans for your dark rituals!",
+   "pt": "Ouvi dizer que vocês fazem sacrifícios de animais! Talvez vocês estejam levando essas caravanas para os seus rituais sombrios!"
+  },
+  {
+   "i": 89,
+   "n": 197,
+   "som": "",
+   "en": "Any suspicions?",
+   "pt": "Alguma suspeita?"
+  },
+  {
+   "i": 90,
+   "n": 198,
+   "som": "",
+   "en": "Well, if you see anything let me know. I'd like to get to the\r\n bottom of this soon myself.",
+   "pt": "Bem, se você vir alguma coisa, me avise. Eu mesmo gostaria de chegar ao fundo disso logo."
+  },
+  {
+   "i": 91,
+   "n": 199,
+   "som": "",
+   "en": "Not really, but I suspect it's foul play... but then again,\r\n there are a lot of strange and dangerous creatures out there in the\r\n wastelands. It could simply be some creature, or more likely a\r\n herd or band of them. I hope that helps. Good day.",
+   "pt": "Não exatamente, mas desconfio de crime... mas, por outro lado, há muitas criaturas estranhas e perigosas lá fora, nos Ermos. Pode ser simplesmente uma criatura, ou, mais provavelmente, uma manada ou um bando delas. Espero que isso ajude. Bom dia."
+  },
+  {
+   "i": 92,
+   "n": 201,
+   "som": "",
+   "en": "Thanks for your time. Bye.",
+   "pt": "Agradeço pelo seu tempo. Tchau."
+  },
+  {
+   "i": 93,
+   "n": 202,
+   "som": "",
+   "en": "OK, Thanks. Bye.",
+   "pt": "Certo, valeu. Tchau."
+  },
+  {
+   "i": 94,
+   "n": 203,
+   "som": "",
+   "en": "Thanks for the info. Bye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 95,
+   "n": 204,
+   "som": "",
+   "en": "Thanks, Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 96,
+   "n": 205,
+   "som": "",
+   "en": "Ok... Thanks for the info.",
+   "pt": "Certo... Valeu pela informação."
+  },
+  {
+   "i": 97,
+   "n": 206,
+   "som": "",
+   "en": "I Thank you for the warning. Bye.",
+   "pt": "Agradeço pelo aviso. Tchau."
+  },
+  {
+   "i": 98,
+   "n": 207,
+   "som": "",
+   "en": "Thank you. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 99,
+   "n": 208,
+   "som": "",
+   "en": "Thank you for your time.",
+   "pt": "Agradeço pelo seu tempo."
+  },
+  {
+   "i": 100,
+   "n": 209,
+   "som": "",
+   "en": "If you were lookin' to get a hold of some better arms,\r\n maybe you should try the Glow down south. [Darrel points south]",
+   "pt": "Se você estava procurando armas melhores, talvez devesse tentar o Glow, ao sul. [Darrel aponta para o sul]"
+  },
+  {
+   "i": 101,
+   "n": 210,
+   "som": "",
+   "en": "Here take some Rad-X. [Darrel gives you some pills]",
+   "pt": "Tome, leve um pouco de Rad-X. [Darrel lhe entrega alguns comprimidos]"
+  },
+  {
+   "i": 102,
+   "n": 211,
+   "som": "",
+   "en": "Swallow these like this. [Darrel motions taking the\r\n pills and rubs his tummy]. Mmmmm yummm.",
+   "pt": "Engula assim. [Darrel faz o gesto de tomar os comprimidos e esfrega a barriga] Mmmmm, delícia."
+  },
+  {
+   "i": 103,
+   "n": 212,
+   "som": "",
+   "en": "Wait, wait, Not yet! [Darrel stops you from taking the pills]\r\n Wait until you get to the Glow.",
+   "pt": "Espere, espere, ainda não! [Darrel impede você de tomar os comprimidos] Espere até chegar ao Glow."
+  },
+  {
+   "i": 104,
+   "n": 300,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  }
+ ]
+}

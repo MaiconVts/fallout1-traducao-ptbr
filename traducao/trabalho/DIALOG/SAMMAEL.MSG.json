@@ -1,0 +1,285 @@
+{
+ "arquivo": "DIALOG/SAMMAEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sammael, one of the Scavs from Adytum.",
+   "pt": "Você vê Sammael, um dos Saqueadores de Adytum."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a grungy man in dark blue clothes.",
+   "pt": "Você vê um homem imundo vestido de azul-escuro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey, I don't believe we've met. You are?",
+   "pt": "Ei, acho que a gente não se conhece. Quem é você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who's asking?",
+   "pt": "Quem quer saber?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Eruh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The pleasure's mine. I'm called Sammael.",
+   "pt": "O prazer é meu. Me chamam de Sammael."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nice talking to you.",
+   "pt": "Foi bom conversar com você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nobody special. Never mind.",
+   "pt": "Ninguém importante. Deixa pra lá."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm a Scav -- a scavenger. My job is to search out all of\r\n the Boneyard for useful items and information. Dangerous work.",
+   "pt": "Sou um Saqueador, um coletor. Meu trabalho é vasculhar o Boneyard inteiro atrás de itens e informações úteis. Trabalho perigoso."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Why is it dangerous?",
+   "pt": "Por que é perigoso?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "How do you avoid the Deathclaws?",
+   "pt": "Como você evita os Destroçadores?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Have you scouted out any of the other areas?",
+   "pt": "Você já explorou alguma das outras áreas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "See you around. If you see me. Heh.",
+   "pt": "A gente se vê por aí. Se você me vir. Heh."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, you got the DeathClaws out there, and then you got the Regulators\r\n back here in Adytum.  Both ain't the most forgiving types.",
+   "pt": "Bom, lá fora tem os Destroçadores, e aqui em Adytum tem os Regulators. Nenhum dos dois é do tipo que perdoa."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "How do you avoid the Deathclaws?",
+   "pt": "Como você evita os Destroçadores?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Have you scouted out any of the other areas?",
+   "pt": "Você já explorou alguma das outras áreas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "We only work at night, and we're good at what\r\n we do.  But I'll admit not everyone always comes back.  I sent a guy out\r\n last week to look for some parts for Miles, and we haven't heard from him since.\r\n The last transmission I got from him was that he'd found the parts,\r\n and was on his way back.",
+   "pt": "A gente só trabalha à noite, e faz isso bem. Mas admito que nem todo mundo volta. Semana passada mandei um cara procurar umas peças pro Miles e a gente não teve mais notícia dele. A última transmissão que recebi dizia que ele tinha achado as peças e estava voltando."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I've done a little scouting. Who do you want to know about?",
+   "pt": "Já explorei um pouco. Sobre quem você quer saber?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The Blades.",
+   "pt": "Os Blades."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "The Deathclaws.",
+   "pt": "Os Destroçadores."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "The Gun Runners.",
+   "pt": "Os Gun Runners."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "The Followers of the Apocalypse.",
+   "pt": "Os Seguidores do Apocalipse."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "The Children of the Cathedral.",
+   "pt": "A Prole da Catedral."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Nobody, thanks.",
+   "pt": "Ninguém, valeu."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The Blades are a pretty sorry sight for a group of people.\r\n They get by though, and some of them end up here in Adytum if they agree\r\n to what the Regulators offer them to do.",
+   "pt": "Os Blades são um bando bem lamentável. Mas vão se virando, e alguns acabam vindo parar aqui em Adytum, se aceitarem o que os Regulators mandam fazer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well if you haven't seen them before. They're mean as all hell,\r\n and like nothing more than to rip a poor Scav's heart out.",
+   "pt": "Bom, se você nunca viu um, são malvados pra cacete e não gostam de nada mais que arrancar o coração de um pobre Saqueador."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I've heard there's a nest of them somewhere to the east of the Blades,\r\n but I haven't seen it myself.",
+   "pt": "Ouvi dizer que tem um ninho deles em algum lugar a leste dos Blades, mas eu mesmo nunca vi."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The Gun Runners moved into a big factory up to north-east not\r\n long ago. Can't tell you much because they have a moat\r\n filled with radioactive sludge, and you gotta get through the Deathclaws\r\n to get there.",
+   "pt": "Os Gun Runners se mudaram pra uma fábrica grande ao nordeste faz pouco tempo. Não sei dizer muito, porque o lugar tem um fosso cheio de lodo radioativo e, pra chegar lá, é preciso passar pelos Destroçadores."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The Followers preach peace and tolerance. Nice idea, but\r\n impractical. They live in a big library to the north-west of us.",
+   "pt": "Os Seguidores pregam paz e tolerância. Boa ideia, mas pouco prática. Eles moram numa biblioteca grande a noroeste daqui."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "The Children of the Cathedral are based out of a big church\r\n a ways to the south of here. There are some strange things\r\n going on there. I've seen creatures that can't be human\r\n coming in and out of there.",
+   "pt": "A Prole da Catedral fica numa igreja grande, um pouco ao sul daqui. Tem coisa estranha acontecendo lá. Já vi criaturas que não podem ser humanas entrando e saindo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "And if the stories are right, the church is built over\r\n an old Vault, which Adytum's predecessors lived in.",
+   "pt": "E, se as histórias estiverem certas, a igreja foi construída em cima de um antigo Refúgio, onde moravam os antecessores de Adytum."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Heya. We see each other once more. What's up?",
+   "pt": "Ei. A gente se encontra de novo. E aí?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What was your job, again?",
+   "pt": "Qual era mesmo o seu trabalho?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Oh, I see. Right. Bye!",
+   "pt": "Ah, entendi. Certo. Tchau!"
+  }
+ ]
+}

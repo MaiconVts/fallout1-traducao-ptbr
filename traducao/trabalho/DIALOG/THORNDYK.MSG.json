@@ -1,0 +1,810 @@
+{
+ "arquivo": "DIALOG/THORNDYK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Thorndyke.",
+   "pt": "Você vê o Thorndyke."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I do not use my skills to heal my enemies. Get out of here.",
+   "pt": "Não uso as minhas habilidades para curar os meus inimigos. Saia daqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I have heard about you. You are a ruthless killer. I will not heal one who has harmed so many.\r\n Get out of here.",
+   "pt": "Ouvi falar de você. Você mata sem piedade. Não curo alguém que machucou tanta gente. Saia daqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sir, I am a healer. You have no need for my services.",
+   "pt": "Senhor, sou um curandeiro. Você não precisa dos meus serviços."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Madam, I am a healer. You have no need for my services.",
+   "pt": "Senhora, sou um curandeiro. Você não precisa dos meus serviços."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tell me about your work.",
+   "pt": "Fale sobre o seu trabalho."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "How much do you charge for your services?",
+   "pt": "Quanto você cobra pelos seus serviços?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Maybe later…",
+   "pt": "Talvez mais tarde..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You know, I could help drum up some business. I'm very good at hurting people!",
+   "pt": "Sabe, eu poderia ajudar a trazer clientes. Machucar gente é a minha especialidade!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Sir, I have already given you medication. I dare not administer a second dose now.",
+   "pt": "Senhor, eu já lhe dei um medicamento. Não ouso administrar uma segunda dose agora."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Madam, I have already given you medication. I dare not administer a second dose now.",
+   "pt": "Senhora, eu já lhe dei um medicamento. Não ouso administrar uma segunda dose agora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Tell me about your work.",
+   "pt": "Fale sobre o seu trabalho."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "That's pretty sad medication. Maybe you should find something stronger?",
+   "pt": "Que remédio mais fraquinho. Talvez você devesse arranjar algo mais forte?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sorry to bother you, Doc.",
+   "pt": "Desculpe incomodar, Doc."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You know, I could help drum up some business. I'm very good at hurting people!",
+   "pt": "Sabe, eu poderia ajudar a trazer clientes. Machucar gente é a minha especialidade!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Sir, you are injured. I can treat you if you wish. I am a healer.",
+   "pt": "Senhor, você está ferido. Posso tratá-lo, se quiser. Sou um curandeiro."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Madam, you are injured. I can treat you if you wish. I am a healer.",
+   "pt": "Senhora, você está ferida. Posso tratá-la, se quiser. Sou um curandeiro."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Tell me about your work.",
+   "pt": "Fale sobre o seu trabalho."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto custa?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Go ahead.",
+   "pt": "Pode ir em frente."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Oooo! Owwwww!",
+   "pt": "Uuuu! Aaaai!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Rarrrr!!!",
+   "pt": "Rarrrr!!!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Sir, you are seriously injured. I strongly recommend that you permit me to treat you. I am a healer.",
+   "pt": "Senhor, você está gravemente ferido. Recomendo fortemente que me permita tratá-lo. Sou um curandeiro."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Madam, you are seriously injured. I strongly recommend that you permit me to treat you. I am a healer.",
+   "pt": "Senhora, você está gravemente ferida. Recomendo fortemente que me permita tratá-la. Sou um curandeiro."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Tell me about your work.",
+   "pt": "Fale sobre o seu trabalho."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto custa?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oooo! Owwwww!",
+   "pt": "Uuuu! Aaaai!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Rarrrr!!!",
+   "pt": "Rarrrr!!!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "The Holy Flame commands that I heal people. Its wisdom is incontrovertible, so I obey. I have already\r\n learned much about the world beyond the Cathedral.",
+   "pt": "A Chama Sagrada ordena que eu cure as pessoas. A sua sabedoria é incontestável, então eu obedeço. Já aprendi muito sobre o mundo além da Catedral."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Tell me about the Cathedral.",
+   "pt": "Fale sobre a Catedral."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What have you learned?",
+   "pt": "O que você aprendeu?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What's this place about?",
+   "pt": "Do que se trata este lugar?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Sorry to bother you, Doc.",
+   "pt": "Desculpe incomodar, Doc."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "That must be some flame!",
+   "pt": "Deve ser uma chama e tanto!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Sir, forgive me, but I have no patience for long conversation. There are other people who may instruct\r\n you better than I. Please, excuse me.",
+   "pt": "Senhor, perdoe-me, mas não tenho paciência para conversa longa. Há outras pessoas que podem instruí-lo melhor do que eu. Com licença, por favor."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Madam, forgive me, but I have no patience for long conversation. There are other people who may instruct\r\n you better than I. Please, excuse me.",
+   "pt": "Senhora, perdoe-me, mas não tenho paciência para conversa longa. Há outras pessoas que podem instruí-la melhor do que eu. Com licença, por favor."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "For me, sir, it is a place to practice the gift of healing. For others, it is a place where stray souls\r\n may be gathered and put on a productive path. Forgive me, but I have no patience for long conversation.\r\n There are other people who may instruct you better than I. Please excuse me.",
+   "pt": "Para mim, senhor, é um lugar para exercer o dom da cura. Para outros, é um lugar onde almas perdidas podem ser reunidas e postas num caminho produtivo. Perdoe-me, mas não tenho paciência para conversa longa. Há outras pessoas que podem instruí-lo melhor do que eu. Com licença, por favor."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "For me, madam, it is a place to practice the gift of healing. For others, it is a place where stray souls\r\n may be gathered and put on a productive path. Forgive me, but I have no patience for long conversation.\r\n There are other people who may instruct you better than I. Please excuse me.",
+   "pt": "Para mim, senhora, é um lugar para exercer o dom da cura. Para outros, é um lugar onde almas perdidas podem ser reunidas e postas num caminho produtivo. Perdoe-me, mas não tenho paciência para conversa longa. Há outras pessoas que podem instruí-la melhor do que eu. Com licença, por favor."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "There were a few wise ones among the ancients who believed virtue is its own reward. That is my belief\r\n as well. Perhaps if more people shared this opinion, there would have been no need for the Holy Flame…\r\n Forgive me, but I have no patience for long conversation. There are other people who may instruct you\r\n better than I. Please excuse me.",
+   "pt": "Alguns sábios entre os antigos acreditavam que a virtude é a sua própria recompensa. Essa também é a minha crença. Talvez, se mais gente compartilhasse dessa opinião, não teria havido necessidade da Chama Sagrada... Perdoe-me, mas não tenho paciência para conversa longa. Há outras pessoas que podem instruir você melhor do que eu. Com licença, por favor."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Farewell. Should you need me, I will be here. I do hope that you will never need to meet me again.",
+   "pt": "Adeus. Se precisar de mim, estarei aqui. Espero sinceramente que você nunca precise me procurar de novo."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "This is a service, not a business. And your talent is not one which I would brag about. Now please\r\n excuse me.",
+   "pt": "Isto é um serviço, não um negócio. E o seu talento não é um do qual eu me gabaria. Agora, com licença."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Alas, your injuries may be beyond my ability to cure. It is said that the Holy Flame can guide those who\r\n are cursed with idiocy and lead them to redemption; I shall pray for you.",
+   "pt": "Infelizmente, os seus ferimentos podem estar além da minha capacidade de cura. Dizem que a Chama Sagrada pode guiar os que sofrem a maldição da idiotice e levá-los à redenção; rezarei por você."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You are injured. Save the casual conversation for later… Please let me heal you…",
+   "pt": "Você tem ferimentos. Deixe a conversa casual para mais tarde... Por favor, deixe-me cuidar disso..."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Not much for bedside manner, are you Doc?",
+   "pt": "Não tem muito jeito com paciente, hein, Doc?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'd really like to know about this.",
+   "pt": "Eu gostaria muito de saber sobre isso."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "How much do you charge?",
+   "pt": "Quanto você cobra?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Go ahead.",
+   "pt": "Pode ir em frente."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I am a healer, not a moneylender. The Cathedral sees to my needs, so I might see to the needs of others.\r\n Now, let me see to your injury, shall we?",
+   "pt": "Sou um curandeiro, não um agiota. A Catedral cuida das minhas necessidades, para que eu possa cuidar das necessidades dos outros. Agora, vamos cuidar do seu ferimento?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Go ahead.",
+   "pt": "Pode ir em frente."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Very good.",
+   "pt": "Muito bem."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Forget it.  If you were any more of a quack, you'd be swimming in a pond.",
+   "pt": "Esqueça. Se você tivesse um pouco mais de charlatanice, já estaria grasnando num lago."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I recommend a few days of bedrest, not that anyone ever takes my advice. Now, get out\r\n of here.",
+   "pt": "Recomendo alguns dias de repouso, embora ninguém nunca siga os meus conselhos. Agora, saia daqui."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Your choice. I will be here if you change your mind.",
+   "pt": "A escolha é sua. Estarei aqui se mudar de ideia."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "[Smiles.] Terrible people. I sympathize entirely. [Smile fades]\r\n I will be here if you change your mind. You are excused.",
+   "pt": "[Sorri.] Gente terrível. Eu simpatizo totalmente. [O sorriso some.] Estarei aqui se mudar de ideia. Pode ir."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I'll take that as a yes. Please don't kill me . . .",
+   "pt": "Vou entender isso como um sim. Por favor, não me mate..."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "OWWWWWW!! [SNARL!]",
+   "pt": "AAAAAAI!! [GRRRR!]"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Poor creature. A beast with your low intellect would be a challenge even for the healing powers of the\r\n Holy Flame. Get out of here…",
+   "pt": "Pobre criatura. Uma fera de intelecto tão baixo seria um desafio até para os poderes de cura da Chama Sagrada. Saia daqui..."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I'll take that as a \"no\". You are excus... uh… You go now. Go!",
+   "pt": "Vou entender isso como um \"não\". Você está dispen... ahn... Você ir agora. Vai!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "It's a very beautiful place, although a little overcrowded these days. It's far to the south of us.\r\n We faithful gather to praise our master, the Holy Flame, and to pray for peace and Unity. Now, if that\r\n will be all…",
+   "pt": "É um lugar muito bonito, embora um pouco lotado hoje em dia. Fica bem ao sul daqui. Nós, os fiéis, nos reunimos para louvar o nosso mestre, a Chama Sagrada, e rezar pela paz e pela Unidade. Agora, se for só isso..."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Tell me about peace and Unity…",
+   "pt": "Fale sobre a paz e a Unidade..."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Where exactly is this place?",
+   "pt": "Onde exatamente fica esse lugar?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "So what's causing the overcrowding?",
+   "pt": "E o que está causando a superlotação?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I have learned we are a spiteful, violent and stupid species, unworthy of the Holy Flame. I have seen\r\n greed and evil everywhere. And unless we do something drastic, we shall be burned by Holy Flame again…",
+   "pt": "Aprendi que somos uma espécie rancorosa, violenta e burra, indigna da Chama Sagrada. Vi ganância e maldade por toda parte. E, a menos que façamos algo drástico, seremos queimados pela Chama Sagrada de novo..."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Tell me more about the Holy Flame . . .",
+   "pt": "Conte mais sobre a Chama Sagrada..."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Your religion bites the Bone, pal!",
+   "pt": "Sua religião é uma porcaria, camarada!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "How many religions have promised that people will burn?",
+   "pt": "Quantas religiões já prometeram que as pessoas iam queimar?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Define \"drastic\" for me.",
+   "pt": "Defina \"drástico\" para mim."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "It is indeed, but there are others here who can expound on its glories far more eloquently than I.\r\n Good-bye.",
+   "pt": "É mesmo, mas há outros aqui que podem exaltar as suas glórias com muito mais eloquência do que eu. Adeus."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You are breaking my concentration! Do you wish to be healed or not?",
+   "pt": "Você está atrapalhando a minha concentração! Quer ou não receber tratamento?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "What are you getting so upset about?",
+   "pt": "Por que tanto nervosismo?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You don't look like you have much concentration to begin with!",
+   "pt": "Você nem parece ter muita concentração para começar!"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Go ahead.",
+   "pt": "Pode ir em frente."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I hate doctors!",
+   "pt": "Odeio médicos!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Peace is, as ever, forged by war and hardship, as is unity.\r\n Alas, my gifts will be needed in the days to come.",
+   "pt": "A paz, como sempre, é forjada pela guerra e pelas dificuldades, assim como a unidade. Infelizmente, os meus dons serão necessários nos dias que virão."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Tell me about the war?",
+   "pt": "Conte sobre a guerra."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Is Unity worth the price?",
+   "pt": "A Unidade vale o preço?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Why does everyone think war is the answer to peace?",
+   "pt": "Por que todo mundo acha que a guerra é a resposta para a paz?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Let me get this right. You're serving a religion that's planning death and destruction, and you don't\r\n have a problem with this? You're an idiot!",
+   "pt": "Deixe-me ver se entendi. Você serve a uma religião que planeja morte e destruição, e isso não é problema para você? Você é idiota!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "The old world was filled with evil and decadence. The Holy Flame\r\n destroyed it. We can either fear the Holy Flame, or worship it and attempt\r\n to understand it. The Children have chosen understanding. Although we do\r\n not wish to see the Holy Flame unleashed again.",
+   "pt": "O mundo antigo estava cheio de maldade e decadência. A Chama Sagrada o destruiu. Podemos temer a Chama Sagrada, ou adorá-la e tentar compreendê-la. A Prole escolheu a compreensão. Embora não desejemos ver a Chama Sagrada desencadeada de novo."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "How do you know what the old world was like?",
+   "pt": "Como você sabe como era o mundo antigo?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Worship? The Bomb? What's so great about a bomb?",
+   "pt": "Adorar? A Bomba? O que tem de tão bom numa bomba?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "If the Holy Flame is so great, why don't you want to see it all the time?",
+   "pt": "Se a Chama Sagrada é tão ótima, por que vocês não querem vê-la o tempo todo?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Let me get this straight. In order to understand something, you have\r\n to worship it?",
+   "pt": "Deixe-me ver se entendi. Para entender uma coisa, você tem que adorá-la?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "You people are nuts!",
+   "pt": "Vocês são todos loucos!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "When I ask someone to do something, I do not expect to be ignored.\r\n If you choose to ignore my wishes, I can ignore your injuries. Good-bye.",
+   "pt": "Quando peço a alguém que faça algo, não espero ser ignorado. Se você escolhe ignorar os meus desejos, posso ignorar os seus ferimentos. Adeus."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Who the Hell do you think you are? Get out of my sight, you little thug!",
+   "pt": "Quem diabos você pensa que é? Saia da minha frente, pestinha!"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "You've pried enough information from me for one day. Good bye, sir.",
+   "pt": "Você já arrancou informação demais de mim por hoje. Até logo, senhor."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You've pried enough information from me for one day. Good bye, madam.",
+   "pt": "Você já arrancou informação demais de mim por hoje. Até logo, senhora."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "The Holy Flame is a metaphor for the death of the old world and the beginning of the new. It is the\r\n power of life and death. What is more worthy of worship than that?",
+   "pt": "A Chama Sagrada é uma metáfora para a morte do mundo antigo e o começo do novo. É o poder da vida e da morte. O que é mais digno de adoração do que isso?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "My gun has the power of life and death, but you don't see a screwball cult worshipping that!",
+   "pt": "A minha arma tem o poder da vida e da morte, mas ninguém monta um culto de malucos para adorá-la!"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Maybe you're right. I'll have to think about it.",
+   "pt": "Talvez você tenha razão. Vou ter que pensar nisso."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Uh, well there's food, and sex, and a big gun… I can think of lots of things I'd rather worship!",
+   "pt": "Bom, tem comida, sexo e uma arma bem grande... Consigo pensar em um monte de coisas que eu preferiria adorar!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "You don't get out much, do you?",
+   "pt": "Você não sai muito, não é?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You're not very convincing, Doc.",
+   "pt": "Você não é muito convincente, Doc."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "This debate has become tiresome. Please leave me.",
+   "pt": "Este debate ficou cansativo. Por favor, deixe-me em paz."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "I still remember your insults, sir. You can rot in the Glow before I treat you.",
+   "pt": "Ainda me lembro dos seus insultos, senhor. Você pode apodrecer no Glow antes que eu o trate."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I still remember your insults, madam. You can rot in the Glow before I treat you.",
+   "pt": "Ainda me lembro dos seus insultos, senhora. Você pode apodrecer no Glow antes que eu a trate."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Mother Jain wishes that no one speaks with you. Good bye.",
+   "pt": "A Madre Jain deseja que ninguém converse com você. Adeus."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Idiot. Can't you see he needs rest?",
+   "pt": "Idiota. Não está vendo que ele precisa descansar?"
+  }
+ ]
+}

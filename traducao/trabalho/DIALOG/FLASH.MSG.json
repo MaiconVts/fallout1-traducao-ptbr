@@ -1,0 +1,208 @@
+{
+ "arquivo": "DIALOG/FLASH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Watch yourself around the Doc, and I won't have\r\n to get medieval on your face.",
+   "pt": "Cuidado com o Doc, e não vou precisar partir pra cima de você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We're closed. Come back later.",
+   "pt": "Estamos fechados. Volte mais tarde."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I gotta see the Doc.",
+   "pt": "Preciso ver o Doc."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "OK, will do.",
+   "pt": "Tá bom, pode deixar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It is very important that I see the doctor.",
+   "pt": "É muito importante que eu veja o médico."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hnnn.",
+   "pt": "Hnnn."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nice weather we're having, huh?",
+   "pt": "Belo tempo que estamos tendo, hein?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That's just too bad. Get out of here, and don't come\r\n back until morning. This office isn't open at night.",
+   "pt": "Que pena. Saia daqui e não volte até de manhã. Este consultório não abre à noite."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hold on a second, I gotta check with the Doc.",
+   "pt": "Espere um segundo, preciso checar com o Doc."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I gotta see the Doc.",
+   "pt": "Preciso ver o Doc."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Is the doctor available?",
+   "pt": "O médico está disponível?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hnnn!",
+   "pt": "Hnnn!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No way. The Doc is sleeping. Come back later.",
+   "pt": "Nem pensar. O Doc está dormindo. Volte mais tarde."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I dunno, why don't you talk to him yourself.",
+   "pt": "Sei lá, por que não vai falar com ele pessoalmente?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeah, OK. Get out.",
+   "pt": "É, tá. Saia."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hey, this is private property. You'd better be leaving, now.",
+   "pt": "Ei, esta é propriedade privada. É melhor ir embora agora."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Eat my dung.",
+   "pt": "Coma o meu cocô."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "If you don't get out of my way, you'll be needing the\r\n doctor for personal reasons.",
+   "pt": "Se não sair da minha frente, vai precisar do médico por motivos pessoais."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Don't you know that women are the weaker sex?",
+   "pt": "Não sabe que mulher é o sexo frágil?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Think I'm weak? Watch this then . . .",
+   "pt": "Acha que sou fraca? Então olha só isto..."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll just be leaving.",
+   "pt": "Já estou de saída."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Take your puny threats and run home to mamma. You're talking\r\n to a real man here.",
+   "pt": "Pegue suas ameaças fracotas e corra pra casa da mamãe. Você está falando com um homem de verdade."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Think I'm weak? Watch this then . . .",
+   "pt": "Acha que sou fraco? Então olha só isto..."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'll just be leaving.",
+   "pt": "Já estou de saída."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Whoa! If you really want to see him, go right ahead.",
+   "pt": "Opa! Se você realmente quer vê-lo, pode ir em frente."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, when is the doctor here?",
+   "pt": "Bem, quando o médico está aqui?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "The doc sees patients from 8 to 5. Now get outta here.",
+   "pt": "O médico atende pacientes das 8 às 5. Agora saia daqui."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "When is the doctor here?",
+   "pt": "Quando o médico está aqui?"
+  }
+ ]
+}

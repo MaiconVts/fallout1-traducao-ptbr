@@ -1,0 +1,1510 @@
+{
+ "arquivo": "DIALOG/RUTGER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Rutger.",
+   "pt": "Você vê Rutger."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hello and welcome to the Far Go Traders. How may we help you?",
+   "pt": "Olá e boas-vindas aos Far Go Traders. Em que podemos ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Can you transport water?",
+   "pt": "Vocês transportam água?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm here about the job that was posted.",
+   "pt": "Vim por causa do trabalho anunciado."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm looking for work.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What is it that you do here?",
+   "pt": "O que vocês fazem aqui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You can't. Bye.",
+   "pt": "Não pode. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Gak!",
+   "pt": "Gak!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We don't hire Skags! Get out.",
+   "pt": "Não contratamos skags! Fora daqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hmmmm. It's a shame you don't have the brains to go with that brawn. We could have used someone like\r\n you.",
+   "pt": "Hmmmm. Que pena que você não tem cérebro para acompanhar esses músculos. A gente podia ter usado alguém como você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Well, we 'can' transport water, but it will cost you. How much do you need and where is it going?",
+   "pt": "Bem, a gente 'pode' transportar água, mas vai custar caro. De quanto você precisa e para onde vai?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I need enough to supply a vault. It's up north, past Junktown, in the mountains.",
+   "pt": "Preciso de água suficiente para abastecer um Refúgio. Fica ao norte, depois de Junktown, nas montanhas."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I need enough to supply a vault. It's up north, in the mountains.",
+   "pt": "Preciso de água suficiente para abastecer um Refúgio. Fica ao norte, nas montanhas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I need it all! Some day, I'm going to transform the face of the planet. You'll see!",
+   "pt": "Preciso de tudo! Um dia vou transformar a face do planeta. Você vai ver!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "A whole vault? Are you nuts? We don't have that kind of access to that much water. Plus, I wouldn't\r\n want to go into those mountains. We've had enough missing caravans.",
+   "pt": "Um Refúgio inteiro? Você está maluco? A gente não tem acesso a tanta água. Além disso, eu não queria me enfiar nessas montanhas. Já perdemos caravanas demais."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You don't? Is there someone else who can?",
+   "pt": "Não? Tem mais alguém que possa?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Well, what about the job posted?",
+   "pt": "Bem, e o trabalho anunciado?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, do you have any work?",
+   "pt": "Bem, vocês têm algum trabalho?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, thanks for nothing.",
+   "pt": "Bem, valeu por nada."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Oh sorry, you're not from around here. The Water Merchants handle all the damn water in this town.\r\n I wouldn't even bother trying to deal with them. They're a bunch of vultures.",
+   "pt": "Ah, desculpe, você não é daqui. Os Water Merchants controlam toda a maldita água desta cidade. Eu nem me daria ao trabalho de negociar com eles. É um bando de abutres."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Where would I find them?",
+   "pt": "Onde posso encontrá-los?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You can't miss them. They're south of here, all barricaded in with that damn water tower.",
+   "pt": "Não tem como não ver. Ficam ao sul daqui, todos entrincheirados em volta daquela maldita torre d'água."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "So, what do you do around here?",
+   "pt": "Então, o que você faz por aqui?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'm in charge of the...I mean, I help run the Far Go Traders. If anyone messes with us, I'm the one\r\n they will answer to. We trade wares between all the different settlements.",
+   "pt": "Eu cuido da... quer dizer, ajudo a administrar os Far Go Traders. Se alguém mexer com a gente, é a mim que vai ter que responder. Fazemos comércio de mercadorias entre todos os assentamentos."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I already told you.  Butch and I run the Far Go Traders.  Now what did you want?",
+   "pt": "Já falei. O Butch e eu administramos os Far Go Traders. Agora, o que você queria?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What sort of things do you trade?",
+   "pt": "Que tipo de coisa vocês comerciam?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Interesting. Bye.",
+   "pt": "Interessante. Tchau."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Great. What about that job that was posted?",
+   "pt": "Ótimo. E o trabalho anunciado?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sounds good. Do you need help?",
+   "pt": "Parece bom. Vocês precisam de ajuda?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why, we trade just about everything you can think of: chems, tires, guns, bullets, food, brahmin, dirt, even scraps of metal.",
+   "pt": "Ora, a gente negocia quase tudo que você imaginar: Narcos, pneus, armas, balas, comida, Brahmin, terra, até sucata de metal."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Dirt? Scraps of metal?",
+   "pt": "Terra? Sucata de metal?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Uh...that's fascinating, but I gotta go.",
+   "pt": "Hã... que fascinante, mas preciso ir."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You'd be surprised at what's in demand out there. Something that's taken for granted in one place may be a highly sought after commodity in a settlement 10 miles away.",
+   "pt": "Você se surpreenderia com o que as pessoas procuram por aí. Uma coisa que num lugar ninguém dá valor pode ser uma mercadoria muito disputada num assentamento a 10 milhas de distância."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Ok, enough with the boring merchant chatter. Where's the door?",
+   "pt": "Certo, chega dessa conversa chata de comerciante. Cadê a porta?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Can you tell me about the job that was posted?",
+   "pt": "Pode me falar do trabalho anunciado?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Do you have any work?",
+   "pt": "Vocês têm algum trabalho?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I hear that you're a little crazy, but that might be what we need right now. You'll need to talk to Butch. He likes to meet all the new recruits. He's in the room right behind me. Go on in.",
+   "pt": "Ouvi dizer que você tem um parafuso solto, mas talvez seja disso que a gente precisa agora. Fale com o Butch. Ele gosta de conhecer todos os novos recrutas. Está na sala logo atrás de mim. Pode entrar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I don't think I want a child killer on one of my caravans.",
+   "pt": "Acho que não quero um infanticida numa das minhas caravanas."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Child killer? But it was an accident.",
+   "pt": "Infanticida? Mas foi um acidente."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hey, I don't discriminate. If it gets in my way, regardless of age, they'll be a wet spot on the wall.",
+   "pt": "Ei, eu não discrimino. Se estiver no meu caminho, seja de que idade for, vai virar uma mancha molhada na parede."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I guess accidents do happen. It is a pretty messed up world out there. I'm still not sure I trust you. Go ahead and talk to Butch. He's in that room right there.",
+   "pt": "Acho que acidentes acontecem. Esse mundo lá fora está muito ferrado. Ainda não tenho certeza se confio em você. Vá falar com o Butch. Ele está naquela sala ali."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "My ass it was an accident. I know your type. Think you can do whatever you want. Well, not around here, buddy. Go ahead and talk with Butch, but I'll be keeping an eye on you. He's right through the door right behind me.",
+   "pt": "Acidente o escambau. Conheço o seu tipo. Acha que pode fazer o que quiser. Pois aqui não, amigo. Pode ir falar com o Butch, mas vou ficar de olho em você. Ele está logo ali, passando a porta atrás de mim."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "My ass it was an accident. I know your type. Think you can do whatever you want. Well, not around here, lady. Go ahead and talk with Butch, but I'll be keeping an eye on you. He's right through the door right behind me.",
+   "pt": "Acidente o escambau. Conheço o seu tipo. Acha que pode fazer o que quiser. Pois aqui não, moça. Pode ir falar com o Butch, mas vou ficar de olho em você. Ele está logo ali, passando a porta atrás de mim."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You are one ruthless son of a bitch. We might need that, but that doesn't mean that I agree with your ways. Just don't touch a child around me, or you'll be the wet spot on the wall. Go ahead and talk to Butch. He's in the office right behind me.",
+   "pt": "Você não tem um pingo de piedade, hein? Talvez a gente precise disso, mas isso não quer dizer que eu concorde com os seus métodos. Só não encoste numa criança perto de mim, ou a mancha molhada na parede vai ser você. Pode ir falar com o Butch. Ele está no escritório logo atrás de mim."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You're looking for work? I've heard good things about you. We can always use someone of your reputation. Go on in and talk to Butch. He's through the door behind me.",
+   "pt": "Está procurando trabalho? Ouvi coisas boas sobre você. A gente sempre pode usar alguém com a sua reputação. Entre e fale com o Butch. Ele está atrás da porta, logo atrás de mim."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You're looking for work, are you? You look alright. Well, you should probably talk to Butch. He's through the door behind me.",
+   "pt": "Está procurando trabalho, é? Você tem cara de quem serve. Bem, o melhor é falar com o Butch. Ele está atrás da porta, logo atrás de mim."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I thought you didn't want the job. What do you want?",
+   "pt": "Achei que você não queria o trabalho. O que você quer?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I don't. I just had to have one more look at that ugly mug of yours.",
+   "pt": "Nada. Só precisava dar mais uma olhada nessa sua cara feia."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I'm sorry. I really wanted this job. Can I have it please?",
+   "pt": "Desculpe. Eu queria muito esse trabalho. Posso ficar com ele, por favor?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Grudda!",
+   "pt": "Grudda!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Get out of here you damn Skag!",
+   "pt": "Dê o fora daqui, seu skag maldito!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Fine. I wish you would make up you mind, I'm a busy man...Let me give you the details.",
+   "pt": "Tudo bem. Eu queria que você se decidisse, sou um homem ocupado... Vou lhe passar os detalhes."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You're full of crap. Get the hell out.",
+   "pt": "Você só fala besteira. Dê o fora daqui."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "What are you talking to me for? I said to talk to Butch about the job. If he likes you, I'll fill you in on the details.",
+   "pt": "Por que está falando comigo? Eu disse para falar com o Butch sobre o trabalho. Se ele gostar de você, eu passo os detalhes."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "What? Haven't you left yet?",
+   "pt": "O quê? Você ainda não foi embora?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How goes the search?",
+   "pt": "Como vai a busca?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I can't seem to find anything.",
+   "pt": "Parece que não consigo achar nada."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Could you please repeat the details on the job?",
+   "pt": "Poderia repetir os detalhes do trabalho, por favor?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Do you have any caravan jobs?",
+   "pt": "Vocês têm algum trabalho de caravana?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Sorry, I've got to go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Rhoo?",
+   "pt": "Rhoo?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, I didn't say it was going to be easy. Otherwise, we would have solved the problem a long time ago. Ask around. Get rough if you have to, but don't draw blood. At least, not in public.",
+   "pt": "Bem, eu não disse que ia ser fácil. Senão a gente já teria resolvido o problema há muito tempo. Pergunte por aí. Pegue pesado se precisar, mas sem derramar sangue. Pelo menos, não em público."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm telling you, lay off the chems. They'll mess you up.",
+   "pt": "Estou falando: largue os Narcos. Eles vão acabar com você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "The job pays 500 Hubbucks when you can tell Butch exactly what has been happening to all of the caravans that have\r\n disappeared recently. So, collect any proof you might find. I personally think it's those damn Water Merchants or those\r\n gun freaks at the Brotherhood of Steel. Butch thinks it's some Claw of death or something. Check with Beth, she would know more about that.",
+   "pt": "O trabalho paga 500 Hub Bucks quando você puder dizer ao Butch exatamente o que anda acontecendo com todas as caravanas que sumiram recentemente. Então, junte qualquer prova que achar. Eu, pessoalmente, acho que são aqueles malditos Water Merchants ou aqueles maníacos por armas da Irmandade do Aço. O Butch acha que é algum Destroçador ou coisa assim. Fale com a Beth, ela deve saber mais sobre isso."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Ok, but I don't know what you missed. There's not much to it.",
+   "pt": "Certo, mas não sei o que deixei passar. Não tem muito o que explicar."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I thought for sure you were from there. I was just testing you. If you're not from there, how the hell did you get that suit of steel they all traipse around in?",
+   "pt": "Tive certeza de que você era de lá. Eu só estava testando. Se não é de lá, como diabos conseguiu essa armadura de aço que eles todos usam por aí?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Oh, this? I 'found' it, if you know what I mean.",
+   "pt": "Ah, isto? Eu 'encontrei', se é que você me entende."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm not at liberty to say.",
+   "pt": "Não tenho liberdade para dizer."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Damn, you must be good. I'm glad you're on our side. I don't know how you couldn't know, but the Brotherhood is a strange bunch that worship technology, or something like that.  They're just a little to the northwest from here.",
+   "pt": "Caramba, você deve ter muito talento. Que bom que está do nosso lado. Não sei como você pode não saber, mas a Irmandade é um bando estranho que adora tecnologia, ou algo assim. Eles ficam um pouco a noroeste daqui."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What's the Brotherhood of Steel?",
+   "pt": "O que é a Irmandade do Aço?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I can guarantee you it wasn't the Brotherhood.",
+   "pt": "Posso garantir que não foi a Irmandade."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What do you know about the Deathclaw?",
+   "pt": "O que você sabe sobre o Destroçador?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Where's Beth?",
+   "pt": "Onde está a Beth?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Well, whatever. I'm sure you've met them before. They're a strange bunch that worship technology or something like that. They're to the northwest of here.",
+   "pt": "Bem, tanto faz. Tenho certeza de que você já os encontrou. É um bando estranho que adora tecnologia ou algo assim. Ficam a noroeste daqui."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "They are really strange. They worship technology or something like that. They have a hell of a lot of fire power. They could easily take out a caravan. They're to the northwest.",
+   "pt": "São realmente estranhos. Adoram tecnologia ou algo assim. Têm um poder de fogo dos infernos. Poderiam acabar com uma caravana sem esforço. Ficam a noroeste."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I knew you had to be one of them. You had to be with that steel suit. I hope you're right, and I hope it's not a mistake hiring you, but you're not the only one we've hired so, it's ok.",
+   "pt": "Eu sabia que você tinha de ser um deles. Só podia, com essa armadura de aço. Espero que você tenha razão e que não seja um erro contratar você, mas você não é o único que a gente contratou, então está tudo bem."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que diz isso?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Because I just joined their order, and I checked them out thoroughly. They're just real quiet and keep to themselves, but there is nothing to fear there.",
+   "pt": "Porque acabei de entrar para a ordem deles, e investiguei tudo a fundo. Eles são bem quietos e ficam na deles, mas não há nada a temer ali."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I've been inside that bunker of theirs. They aren't the ones you're looking for.",
+   "pt": "Já estive dentro daquele bunker deles. Não são eles que você está procurando."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Just a hunch.",
+   "pt": "Só um palpite."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Well, that's reassuring. I think.",
+   "pt": "Bem, isso é tranquilizador. Eu acho."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I hope you're right.",
+   "pt": "Espero que você tenha razão."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "A hunch isn't good enough. We need proof.",
+   "pt": "Palpite não basta. A gente precisa de provas."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Beth's right out that door and to the right. She runs our weapon shop. Tell her you're working for us, and you'll get a 15% discount.",
+   "pt": "A Beth fica ali fora, pela porta, e à direita. Ela cuida da nossa loja de armas. Diga que está trabalhando para nós e você ganha 15% de desconto."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Oh, yeah, Deathclaw, whatever. They're all crazy. It's just people's imagination getting carried away. There's no ghost or monster or whatever it's supposed to be. Just stick with reality, and you'll be fine.",
+   "pt": "Ah, sei, Destroçador, tanto faz. São todos uns malucos. É só a imaginação das pessoas indo longe demais. Não existe fantasma nem monstro nem seja lá o que isso deveria ser. Fique com a realidade e você vai se dar bem."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Yes? How can I help you?",
+   "pt": "Sim? Em que posso ajudar?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I know what's been happening to your caravans.",
+   "pt": "Eu sei o que anda acontecendo com as suas caravanas."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Wha.",
+   "pt": "Wha."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Grrr.",
+   "pt": "Grrr."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Really? So, who are the bastards? The Water Merchants?",
+   "pt": "É mesmo? Então, quem são os desgraçados? Os Water Merchants?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Yea, that's them! They're out to get you. They...want your...brahmin.",
+   "pt": "É, são eles! Eles querem acabar com vocês. Eles... querem os seus... Brahmin."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Actually, it was a group of these HUGE mutants.",
+   "pt": "Na verdade, foi um grupo de mutantes ENORMES."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "It was the Deathclaw. I saw it eat a whole caravan.",
+   "pt": "Foi o Destroçador. Eu vi ele devorar uma caravana inteira."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I forgot.",
+   "pt": "Esqueci."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "You forgot? Funny, man. Now, get lost.",
+   "pt": "Esqueceu? Engraçado, amigo. Agora, suma."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "You forgot? Funny, lady. Now, get lost.",
+   "pt": "Esqueceu? Engraçado, moça. Agora, suma."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I knew it was them. Did you bring proof? I'm going to make those bastards pay.",
+   "pt": "Eu sabia que eram eles. Você trouxe provas? Vou fazer aqueles desgraçados pagarem."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Uhh. No. I lost it. But, you can take my word on it.",
+   "pt": "Hã. Não. Perdi. Mas pode acreditar na minha palavra."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Actually, it wasn't them. It was a bunch of huge mutants.",
+   "pt": "Na verdade, não foram eles. Foi um bando de mutantes enormes."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Sorry, I've gotta go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Well, I can't do anything unless I have proof. I wouldn't want to start another merchant war. If you can bring me proof, I'll bring it to the law, and we'll wipe them out.",
+   "pt": "Bem, não posso fazer nada sem provas. Não quero começar outra guerra entre comerciantes. Se puder trazer provas, eu levo à lei e a gente acaba com eles."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "You're full of crap. Get out of my face.",
+   "pt": "Você só fala besteira. Saia da minha frente."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "What? How? That's impossible. You're gotta be joking? You are joking, aren't you?",
+   "pt": "O quê? Como? Isso é impossível. Você só pode estar brincando! Está brincando, não está?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Yeah, sorry. Believe it or not, it was actually a huge bunch of mutants.",
+   "pt": "É, desculpe. Acredite se quiser, foi um bando enorme de mutantes mesmo."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "It was terrible. It had these big, pointy teeth.",
+   "pt": "Foi terrível. Tinha uns dentes grandes e pontudos."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "A whole caravan? Really? What, do I look that gullible? Get out there and find out what's really happening to our caravans.",
+   "pt": "Uma caravana inteira? Sério? O quê, eu pareço tão ingênuo assim? Vá lá fora e descubra o que realmente está acontecendo com as nossas caravanas."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Some huge mutants are destroying my caravans? That's almost as good as this Deathclaw story.",
+   "pt": "Uns mutantes enormes estão destruindo as minhas caravanas? Isso é quase tão bom quanto essa história do Destroçador."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "I'm not joking. I found the Deathclaw and killed it, but I found this holodisk on the body of one of those...super mutant creatures.",
+   "pt": "Não estou brincando. Eu encontrei o Destroçador e matei, mas achei este holodisco no corpo de uma daquelas... criaturas supermutantes."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Well, check this holodisk out. I got it off one of the raiding mutants.",
+   "pt": "Bem, dê uma olhada neste holodisco. Peguei de um dos mutantes invasores."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "It's true, I was there, and I saw it. I'll bring back proof.",
+   "pt": "É verdade, eu estava lá e vi. Vou trazer provas."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Fine, don't believe me.",
+   "pt": "Tudo bem, não acredite em mim."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "I've gotta go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Hey, I know how to use one of those. Butch got some gizmo from some scout from the Brotherhood a long time ago that can read these things. Let's see.……Sorry, I didn't believe you. This does not bode well for the good guys. Well, here's your 500 Hubbucks. Hell, make it 800, and thanks for the information!  If you need anymore work you will always be welcome.",
+   "pt": "Ei, eu sei usar uma dessas. O Butch ganhou uma engenhoca de um batedor da Irmandade há muito tempo que lê essas coisas. Vamos ver... Desculpe, eu não acreditei em você. Isso não é bom sinal para os mocinhos. Bem, aqui estão os seus 500 Hub Bucks. Ora, vamos fazer 800, e obrigado pela informação! Se precisar de mais trabalho, as portas estão sempre abertas para você."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Please, don't add to Butch's paranoia. He's a little bit touchy when it comes to the Deathclaw. Now tell me, did you actually find anything out? Was it the Water Merchants?",
+   "pt": "Por favor, não alimente a paranoia do Butch. Ele fica meio sensível quando o assunto é o Destroçador. Agora me diga, você descobriu alguma coisa? Foram os Water Merchants?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Yea, that's them! They're out to get you. They...want your...brahmin.",
+   "pt": "É, são eles! Eles querem acabar com vocês. Eles... querem os seus... Brahmin."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Actually, it was a group of these HUGE mutants.",
+   "pt": "Na verdade, foi um grupo de mutantes ENORMES."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "No, it was really the Deathclaw. I saw it eat a whole caravan.",
+   "pt": "Não, foi mesmo o Destroçador. Eu vi ele devorar uma caravana inteira."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "I forgot.",
+   "pt": "Esqueci."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Rats, huh? So, did you find anything out or what? It's those damn Water Merchants, I know it!",
+   "pt": "Droga, é? Então, você descobriu alguma coisa ou não? São aqueles malditos Water Merchants, eu sei!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Yea, that's them! They're out to get you. They...want your...brahmin.",
+   "pt": "É, são eles! Eles querem acabar com vocês. Eles... querem os seus... Brahmin."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Actually, it was a group of these HUGE mutants.",
+   "pt": "Na verdade, foi um grupo de mutantes ENORMES."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "It was the Deathclaw. I saw it eat a whole caravan.",
+   "pt": "Foi o Destroçador. Eu vi ele devorar uma caravana inteira."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I forgot.",
+   "pt": "Esqueci."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Mutants destroyed our caravans? That's almost as good as the one about the Deathclaw.",
+   "pt": "Mutantes destruíram as nossas caravanas? Isso é quase tão bom quanto aquela do Destroçador."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I'm not joking. I found the Deathclaw and killed it. But, I also found this holodisk on the body of those super mutant creatures.",
+   "pt": "Não estou brincando. Eu encontrei o Destroçador e matei. Mas também achei este holodisco no corpo daquelas criaturas supermutantes."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Well, check this holodisk out. I got it off one of the raiding mutants.",
+   "pt": "Bem, dê uma olhada neste holodisco. Peguei de um dos mutantes invasores."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "It's the truth, I was there. I'll bring back proof.",
+   "pt": "É a verdade, eu estava lá. Vou trazer provas."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I've gotta go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "So, do you have any proof about who's been messing with my, I mean, our caravans?",
+   "pt": "Então, você tem alguma prova de quem anda mexendo com as minhas, quer dizer, as nossas caravanas?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Yea. Here's a holodisk I found on the body of one of those...huge mutant creatures.",
+   "pt": "Tenho. Aqui está um holodisco que achei no corpo de uma daquelas... criaturas mutantes enormes."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "No, still looking. Any ideas?",
+   "pt": "Não, ainda estou procurando. Alguma ideia?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "No, I'll let you know.",
+   "pt": "Não, eu aviso."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Gak!",
+   "pt": "Gak!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Well, if this Deathclaw really does exist, you might want to examine it's lair. It might have a clue.",
+   "pt": "Bem, se esse Destroçador realmente existe, você pode examinar o covil dele. Pode ter alguma pista."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Hi. How may I help you?",
+   "pt": "Oi. Em que posso ajudar?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "I found out what happened to the missing caravans.",
+   "pt": "Descobri o que aconteceu com as caravanas desaparecidas."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Oh, nothing.",
+   "pt": "Ah, nada."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Hey! I heard you killed the bastard in charge of those mutants. Good going. You probably saved the lives of everyone in the Hub; but I wonder where they were coming from.",
+   "pt": "Ei! Ouvi dizer que você matou o desgraçado que comandava aqueles mutantes. Muito bem. Você provavelmente salvou a vida de todo mundo no Hub; mas fico me perguntando de onde eles vinham."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Yeah! More things to kill! I wonder where they're hiding.",
+   "pt": "É! Mais coisas para matar! Onde será que estão se escondendo?"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Yes, I must cleanse the area completely of the Master's evil work. I wonder where they are hiding.",
+   "pt": "Sim, preciso limpar a região por completo do trabalho maligno do Mestre. Fico me perguntando onde estão se escondendo."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "You're right! I wonder where they are hiding.",
+   "pt": "Você tem razão! Fico me perguntando onde estão se escondendo."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "I need some cash. Got any jobs?",
+   "pt": "Preciso de dinheiro. Tem algum trabalho?"
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "All in a day's work. See ya!",
+   "pt": "Tudo num dia de trabalho. Até mais!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Yeah, I kicked ass. Oops. I mean...Gruk Chak!",
+   "pt": "É, eu arrebentei. Opa. Quer dizer... Gruk Chak!"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Hey there, buddy. How are things going?",
+   "pt": "Ei, amigo. Como vão as coisas?"
+  },
+  {
+   "i": 151,
+   "n": 252,
+   "som": "",
+   "en": "Hey there, gorgeous. How are things going?",
+   "pt": "Ei, lindona. Como vão as coisas?"
+  },
+  {
+   "i": 152,
+   "n": 253,
+   "som": "",
+   "en": "How's my favorite lady?",
+   "pt": "Como vai a minha preferida?"
+  },
+  {
+   "i": 153,
+   "n": 254,
+   "som": "",
+   "en": "Fine, thanks. Do you have any more jobs?",
+   "pt": "Tudo bem, valeu. Vocês têm mais algum trabalho?"
+  },
+  {
+   "i": 154,
+   "n": 255,
+   "som": "",
+   "en": "Great! Just stopping in to see how things are going.",
+   "pt": "Ótimo! Só passei para ver como vão as coisas."
+  },
+  {
+   "i": 155,
+   "n": 256,
+   "som": "",
+   "en": "Yogwa?",
+   "pt": "Yogwa?"
+  },
+  {
+   "i": 156,
+   "n": 257,
+   "som": "",
+   "en": "Things are great! There are no more raids from those damn mutants, and trade is back to where it was. Actually, trade is much better than it was. Thanks for asking.",
+   "pt": "As coisas vão ótimas! Não há mais ataques daqueles malditos mutantes, e o comércio voltou ao que era. Aliás, o comércio está bem melhor do que era. Obrigado por perguntar."
+  },
+  {
+   "i": 157,
+   "n": 258,
+   "som": "",
+   "en": "Hey, I heard you destroyed some base where all those damn mutants were hanging out! Good job! Too bad you couldn't track down their leader.",
+   "pt": "Ei, ouvi dizer que você destruiu uma base onde aqueles malditos mutantes ficavam! Bom trabalho! Pena que você não conseguiu achar o líder deles."
+  },
+  {
+   "i": 158,
+   "n": 259,
+   "som": "",
+   "en": "Yeah! Something else to kill. I wonder where the Master is hiding.",
+   "pt": "É! Mais uma coisa para matar. Onde será que o Mestre está se escondendo?"
+  },
+  {
+   "i": 159,
+   "n": 260,
+   "som": "",
+   "en": "Yes, I must destroy the Master. I can't give evil a chance to spread any more. I wonder where the Master is hiding.",
+   "pt": "Sim, preciso destruir o Mestre. Não posso dar ao mal outra chance de se espalhar. Fico me perguntando onde o Mestre está se escondendo."
+  },
+  {
+   "i": 160,
+   "n": 261,
+   "som": "",
+   "en": "The master is about to meet his maker.",
+   "pt": "O Mestre está prestes a encontrar o seu criador."
+  },
+  {
+   "i": 161,
+   "n": 262,
+   "som": "",
+   "en": "You're right! I wonder where the Master is hiding.",
+   "pt": "Você tem razão! Fico me perguntando onde o Mestre está se escondendo."
+  },
+  {
+   "i": 162,
+   "n": 263,
+   "som": "",
+   "en": "I need some cash first. Got any jobs?",
+   "pt": "Primeiro preciso de dinheiro. Tem algum trabalho?"
+  },
+  {
+   "i": 163,
+   "n": 264,
+   "som": "",
+   "en": "Yea, I kicked ass. Oops. I mean...Gruk Chak!",
+   "pt": "É, eu arrebentei. Opa. Quer dizer... Gruk Chak!"
+  },
+  {
+   "i": 164,
+   "n": 265,
+   "som": "",
+   "en": "Well, I heard that some people saw some scattered groups of mutants way up to the northwest. Way passed the Brotherhood of Steel.",
+   "pt": "Bem, ouvi dizer que algumas pessoas viram uns grupos de mutantes espalhados bem lá no noroeste. Bem depois da Irmandade do Aço."
+  },
+  {
+   "i": 165,
+   "n": 266,
+   "som": "",
+   "en": "You know, since the mutants were destroyed, the Children of the Cathedral have been acting 'very' strange. I actually overheard one talking about you. They seem to be looking for you desperately.",
+   "pt": "Sabe, desde que os mutantes foram destruídos, a Prole da Catedral anda agindo de um jeito 'muito' estranho. Cheguei a ouvir um deles falando de você. Parece que estão procurando você desesperadamente."
+  },
+  {
+   "i": 166,
+   "n": 267,
+   "som": "",
+   "en": "Actually, things are not going so well. Those mutants are still causing problems with our Caravans. We've had to put almost all of our caravans on hold. Thanks for asking though.",
+   "pt": "Na verdade, as coisas não vão tão bem. Aqueles mutantes ainda estão causando problemas para as nossas caravanas. Tivemos que suspender quase todas elas. Mas obrigado por perguntar."
+  },
+  {
+   "i": 167,
+   "n": 268,
+   "som": "",
+   "en": "Sure, we could use you in one of our caravans.  Do you do guard work? The pay’s standard, 400 hubbucks. Interested?",
+   "pt": "Claro, a gente pode usar você numa das nossas caravanas. Você faz serviço de guarda? O pagamento é padrão: 400 Hub Bucks. Tem interesse?"
+  },
+  {
+   "i": 168,
+   "n": 269,
+   "som": "",
+   "en": "Sure",
+   "pt": "Claro."
+  },
+  {
+   "i": 169,
+   "n": 270,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 170,
+   "n": 271,
+   "som": "",
+   "en": "What?  What about the missing caravans?",
+   "pt": "O quê? E as caravanas desaparecidas?"
+  },
+  {
+   "i": 171,
+   "n": 272,
+   "som": "",
+   "en": "What better way to find the thieves than to join a caravan?",
+   "pt": "Que melhor jeito de achar os ladrões do que se juntar a uma caravana?"
+  },
+  {
+   "i": 172,
+   "n": 273,
+   "som": "",
+   "en": "I’ll keep an eye out, but I need some scripts.",
+   "pt": "Vou ficar de olho, mas preciso de uma grana."
+  },
+  {
+   "i": 173,
+   "n": 274,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 174,
+   "n": 275,
+   "som": "",
+   "en": "Okay, but let me know if you change your mind.  Most of the time it’s easy money.",
+   "pt": "Tudo bem, mas me avise se mudar de ideia. Na maioria das vezes é dinheiro fácil."
+  },
+  {
+   "i": 175,
+   "n": 276,
+   "som": "",
+   "en": "Great, just talk to our caravan driver by the front door to see when the next caravan’s scheduled to leave.  Just as long as you do a good job our drivers will hire you.",
+   "pt": "Ótimo. É só falar com o nosso motorista de caravana, ali na porta da frente, para saber quando sai a próxima. Contanto que você faça um bom trabalho, os nossos motoristas vão contratar você."
+  },
+  {
+   "i": 176,
+   "n": 277,
+   "som": "",
+   "en": "I’ll give you one more chance. The pay’s 400 hubbucks.  Go talk to the caravan driver by the front door to see when the next one goes out.",
+   "pt": "Vou lhe dar mais uma chance. O pagamento é 400 Hub Bucks. Vá falar com o motorista da caravana na porta da frente para saber quando sai a próxima."
+  },
+  {
+   "i": 177,
+   "n": 278,
+   "som": "",
+   "en": "I’m sorry, but I’ve given you a chance.  I think you should leave.",
+   "pt": "Sinto muito, mas já lhe dei uma chance. Acho melhor você ir embora."
+  },
+  {
+   "i": 178,
+   "n": 279,
+   "som": "",
+   "en": "You’ve got to be joking?  I may be very grateful for what you’ve done, but I’m afraid that doesn’t change the past.  I think you should leave.",
+   "pt": "Você só pode estar brincando? Posso ser muito grato pelo que você fez, mas receio que isso não muda o passado. Acho melhor você ir embora."
+  },
+  {
+   "i": 179,
+   "n": 280,
+   "som": "",
+   "en": "Didn’t you hear me?  We won’t hire you.  Please leave.",
+   "pt": "Não me ouviu? A gente não vai contratar você. Por favor, saia."
+  },
+  {
+   "i": 180,
+   "n": 281,
+   "som": "",
+   "en": "I don’t think that will be very affective, but you can work on one if you like.",
+   "pt": "Acho que isso não vai ser muito eficaz, mas pode trabalhar numa se quiser."
+  },
+  {
+   "i": 181,
+   "n": 282,
+   "som": "",
+   "en": "Why do you say that?",
+   "pt": "Por que diz isso?"
+  },
+  {
+   "i": 182,
+   "n": 283,
+   "som": "",
+   "en": "You’re right, let me snoop around some more.",
+   "pt": "Você tem razão, deixe-me investigar mais um pouco."
+  },
+  {
+   "i": 183,
+   "n": 284,
+   "som": "",
+   "en": "That’s okay, I’ll take the job.",
+   "pt": "Tudo bem, eu aceito o trabalho."
+  },
+  {
+   "i": 184,
+   "n": 285,
+   "som": "",
+   "en": "Great.  Be sure to ask around.",
+   "pt": "Ótimo. Pergunte por aí."
+  },
+  {
+   "i": 185,
+   "n": 286,
+   "som": "",
+   "en": "Well, okay.  Just talk to our caravan driver by the front door when you’re ready to go.  Just as long as you do a good job our drivers will hire you.",
+   "pt": "Bem, certo. É só falar com o nosso motorista de caravana, na porta da frente, quando estiver pronto para partir. Contanto que você faça um bom trabalho, os nossos motoristas vão contratar você."
+  },
+  {
+   "i": 186,
+   "n": 287,
+   "som": "",
+   "en": "Of course!  You don’t need to talk to me. Just talk to our caravan driver.",
+   "pt": "Claro! Você não precisa falar comigo. É só falar com o nosso motorista de caravana."
+  },
+  {
+   "i": 187,
+   "n": 288,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  },
+  {
+   "i": 188,
+   "n": 289,
+   "som": "",
+   "en": "Well sure, we may be losing a lot of caravans, but it is a very small percentage of our total business. The chances of you being on a caravan that is attacked by whatever is ‘completely’ capturing or destroying our caravans is very unlikely.  Who or what ever is doing this must have a pretty large force, or a very deadly one.",
+   "pt": "Bem, claro, a gente pode estar perdendo muitas caravanas, mas é uma porcentagem muito pequena do nosso negócio total. A chance de você estar numa caravana atacada por seja lá o que for que está 'completamente' capturando ou destruindo as nossas caravanas é bem pequena. Quem ou o que estiver fazendo isso deve ter uma força bem grande, ou muito mortífera."
+  },
+  {
+   "i": 189,
+   "n": 290,
+   "som": "",
+   "en": "Oh, okay.  I think I’ll ask around some more. ",
+   "pt": "Ah, certo. Acho que vou perguntar mais por aí."
+  },
+  {
+   "i": 190,
+   "n": 291,
+   "som": "",
+   "en": "Well, I need the money.",
+   "pt": "Bem, preciso do dinheiro."
+  },
+  {
+   "i": 191,
+   "n": 292,
+   "som": "",
+   "en": "Hello again.  What can I do you for… I mean do for you?",
+   "pt": "Olá de novo. O que posso fazer a... quer dizer, por você?"
+  },
+  {
+   "i": 192,
+   "n": 293,
+   "som": "",
+   "en": "Nice to see you again.",
+   "pt": "Que bom ver você de novo."
+  },
+  {
+   "i": 193,
+   "n": 294,
+   "som": "",
+   "en": "I was wondering, do you transport water?",
+   "pt": "Eu queria saber: vocês transportam água?"
+  },
+  {
+   "i": 194,
+   "n": 295,
+   "som": "",
+   "en": "I’m here about the job that was posted.",
+   "pt": "Vim por causa do trabalho anunciado."
+  },
+  {
+   "i": 195,
+   "n": 296,
+   "som": "",
+   "en": "I’m looking for work.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 196,
+   "n": 297,
+   "som": "",
+   "en": "What is it that you do?",
+   "pt": "O que vocês fazem?"
+  },
+  {
+   "i": 197,
+   "n": 298,
+   "som": "",
+   "en": "Sorry, I’ve to got to go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 198,
+   "n": 299,
+   "som": "",
+   "en": "Rarwa.",
+   "pt": "Rarwa."
+  },
+  {
+   "i": 199,
+   "n": 300,
+   "som": "",
+   "en": "Yea, what the heck do you want?",
+   "pt": "É, que diabos você quer?"
+  },
+  {
+   "i": 200,
+   "n": 301,
+   "som": "",
+   "en": "I’m really getting sick of you.  What now?",
+   "pt": "Estou ficando de saco cheio de você. O que é agora?"
+  },
+  {
+   "i": 201,
+   "n": 302,
+   "som": "",
+   "en": "What!",
+   "pt": "O quê!"
+  },
+  {
+   "i": 202,
+   "n": 303,
+   "som": "",
+   "en": "Are you always this annoying?",
+   "pt": "Você é sempre tão chato assim?"
+  },
+  {
+   "i": 203,
+   "n": 304,
+   "som": "",
+   "en": "What is it man?!?!",
+   "pt": "O que é, cara?!?!"
+  },
+  {
+   "i": 204,
+   "n": 305,
+   "som": "",
+   "en": "I was wondering, do you transport water?",
+   "pt": "Eu queria saber: vocês transportam água?"
+  },
+  {
+   "i": 205,
+   "n": 306,
+   "som": "",
+   "en": "I’m here about the job that was posted.",
+   "pt": "Vim por causa do trabalho anunciado."
+  },
+  {
+   "i": 206,
+   "n": 307,
+   "som": "",
+   "en": "I’m looking for work.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 207,
+   "n": 308,
+   "som": "",
+   "en": "What is it that you do?",
+   "pt": "O que vocês fazem?"
+  },
+  {
+   "i": 208,
+   "n": 309,
+   "som": "",
+   "en": "Sorry, I’ve to got to go. ",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 209,
+   "n": 310,
+   "som": "",
+   "en": "Tooka?",
+   "pt": "Tooka?"
+  },
+  {
+   "i": 210,
+   "n": 311,
+   "som": "",
+   "en": "You pissed off the boss.  Get the hell out of here!",
+   "pt": "Você irritou o chefe. Dê o fora daqui!"
+  },
+  {
+   "i": 211,
+   "n": 312,
+   "som": "",
+   "en": "I think I may have figured out what's been happening to the missing caravans.",
+   "pt": "Acho que posso ter descoberto o que anda acontecendo com as caravanas desaparecidas."
+  },
+  {
+   "i": 212,
+   "n": 313,
+   "som": "",
+   "en": "That's great!  Go tell Butch what you've found and he'll let me know if you've earned your reward.",
+   "pt": "Ótimo! Vá contar ao Butch o que você descobriu e ele me avisa se você mereceu a recompensa."
+  },
+  {
+   "i": 213,
+   "n": 314,
+   "som": "",
+   "en": "Grdddle Snpp!!!",
+   "pt": "Grdddle Snpp!!!"
+  },
+  {
+   "i": 214,
+   "n": 315,
+   "som": "",
+   "en": "I'm sorry but we don't deal with... um... the intellectually challenged.",
+   "pt": "Sinto muito, mas a gente não lida com... hã... pessoas com dificuldades intelectuais."
+  }
+ ]
+}

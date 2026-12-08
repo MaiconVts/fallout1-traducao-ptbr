@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/JASON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a young man with sharp features.",
+   "pt": "Você vê um jovem de traços marcantes."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Jason Zimmerman.",
+   "pt": "Você vê Jason Zimmerman."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey, are you from really far away? Have you had a lot\r\n of adventures?",
+   "pt": "Ei, você veio de muito longe? Já viveu muitas aventuras?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yes, I'm from a Vault far to the north.",
+   "pt": "Sim, venho de um Refúgio bem ao norte."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Actually, I'm from Mars. Want to see my firelance?",
+   "pt": "Na verdade, venho de Marte. Quer ver a minha lança de fogo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I've had some adventures.",
+   "pt": "Já vivi algumas aventuras."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Haven't done all that much, really.",
+   "pt": "Não fiz tanta coisa assim, na verdade."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh, far. Vault.",
+   "pt": "Hã, longe. Refúgio."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Oh. I thought someone who'd been through the wastes\r\n outside would be, well, smarter. Never mind.",
+   "pt": "Ah. Achei que alguém que passou pelos Ermos lá fora seria, bem, mais esperto. Esquece."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Miles says that now that you got those parts,\r\n he can get the farms working, so that we don't have to\r\n sell bullets to the Hub. I never thought much about it\r\n until Smitty pointed out that the bullets he made were ",
+   "pt": "O Miles disse que, agora que você conseguiu aquelas peças, ele pode fazer as fazendas funcionarem, e assim não vamos mais precisar vender balas para o Hub. Nunca pensei muito nisso até o Smitty apontar que as balas que ele fazia eram "
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "sold to the Hub, who sold them to the gangs. I guess you\r\n found a good solution.",
+   "pt": "vendidas para o Hub, que as vendia para as gangues. Acho que você encontrou uma boa solução."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I never thought that we would be able to stop fighting\r\n the gangs. My father told me how you got them to promise\r\n to leave us alone. You know, I thought I always wanted\r\n to go adventuring, but I think that I like . . . well, the ",
+   "pt": "Nunca achei que conseguiríamos parar de lutar contra as gangues. Meu pai me contou como você os fez prometer que vão nos deixar em paz. Sabe, eu achava que sempre quis ir atrás de aventuras, mas acho que gosto da... bem, da "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "feeling of security here now. No more worrying about the\r\n gangs suddenly attacking and wondering who's going to be killed.",
+   "pt": "sensação de segurança que temos agora. Chega de se preocupar com as gangues atacando de repente e de se perguntar quem vai morrer."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Lorraine says that there was a Vault south of here,\r\n where a lot of my grandparents lived. What's it like\r\n living in a Vault?",
+   "pt": "A Lorraine diz que havia um Refúgio ao sul daqui, onde moravam muitos dos meus avós. Como é morar num Refúgio?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "It's pretty boring, actually.",
+   "pt": "É bem chato, na verdade."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "It's very exciting. We have all sorts of technology\r\n you wouldn't believe!",
+   "pt": "É muito empolgante. Temos todo tipo de tecnologia que você nem acreditaria!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh. Well, you must have had some adventures after leaving, right?",
+   "pt": "Ah. Bem, você deve ter vivido algumas aventuras depois de sair, né?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Not really.",
+   "pt": "Na verdade, não."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yes, there's quite a bit of danger out there.",
+   "pt": "Sim, há bastante perigo lá fora."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "As someone once wrote, 'Adventure is someone else far\r\n away having a very unpleasant time.'",
+   "pt": "Como alguém escreveu um dia: 'Aventura é outra pessoa, bem longe, passando por um momento muito desagradável.'"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Huh. The Hub merchants talk about radscorpions and stuff.",
+   "pt": "Hum. Os comerciantes do Hub falam de Escorpiões Radioativos e coisas assim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Actually, it's mostly just desert.",
+   "pt": "Na verdade, é quase só deserto."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, actually, there are all sorts of monsters out there.",
+   "pt": "Bem, na verdade, há todo tipo de monstro lá fora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Really? What kinds of monsters have you fought?",
+   "pt": "Sério? Que tipos de monstro você já enfrentou?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Not much, just some rats and stuff.",
+   "pt": "Pouca coisa, só uns ratos e coisas assim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yeah, the Hub guards said that there are lots of radioactive\r\n mutant things living in the desert. Monster hunting must be\r\n a real blast!",
+   "pt": "É, os guardas do Hub disseram que há um monte de coisas mutantes radioativas vivendo no deserto. Caçar monstros deve ser demais!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yes, it's a real kick!",
+   "pt": "Sim, é muito divertido!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "No; it's more of a pain. Venom, bites, radiation . . . it's deadly.",
+   "pt": "Não, é mais um sofrimento. Veneno, mordidas, radiação... é mortal."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I wish that I could go adventuring sometime.",
+   "pt": "Queria poder ir atrás de aventuras um dia."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I never though about that. I rather like having\r\n clean water and a place to stay.",
+   "pt": "Nunca pensei nisso. Eu até gosto de ter água limpa e um lugar para ficar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I thought that living in the wasteland would be . . .\r\n you know . . . rugged, and dangerous, and everything.\r\n But I suppose we have enough to keep us busy here, with\r\n the gangs and all.",
+   "pt": "Eu achava que viver nos Ermos seria... sabe... duro, perigoso e tudo o mais. Mas acho que temos coisa de sobra para nos manter ocupados aqui, com as gangues e tudo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What, are you some kind of weirdo or something? Caleb never\r\n should have let you in the gates!",
+   "pt": "O que foi, você é algum tipo de esquisitão ou algo assim? O Caleb nunca devia ter deixado você passar pelos portões!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "That's cool. All we have here is this stupid well\r\n and those underground farms that Miles keeps trying\r\n to get working.",
+   "pt": "Legal. Tudo que temos aqui é esse poço idiota e aquelas fazendas subterrâneas que o Miles vive tentando fazer funcionar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yeah, I noticed that you don't have a bedroll or anything.\r\n It must get pretty dirty and uncomfortable out there.",
+   "pt": "É, reparei que você não tem saco de dormir nem nada. Deve ficar bem sujo e desconfortável lá fora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hello again. Have any interesting stories to tell?",
+   "pt": "Olá de novo. Tem alguma história interessante para contar?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What do you want to know about?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Not really.",
+   "pt": "Na verdade, não."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Well, if you do anything interesting, tell me all about it!",
+   "pt": "Bem, se fizer algo interessante, me conte tudo!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixe em paz!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Thank goodness you're here! Please help me get out of here!",
+   "pt": "Graças a Deus você está aqui! Por favor, me ajude a sair daqui!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Ayuh.",
+   "pt": "Ahã."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Don't worry, I'll get us out of here.",
+   "pt": "Não se preocupe, eu tiro nós dois daqui."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Sorry kid, you're on your own!",
+   "pt": "Desculpe, garoto, você está por conta própria!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you!",
+   "pt": "Obrigado!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Please don't leave me!",
+   "pt": "Por favor, não me deixe!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I thought that it would be fun to leave Adytum and\r\n explore the world. But the Rippers caught me and\r\n have been holding me here. Please, help me!",
+   "pt": "Achei que seria divertido sair de Adytum e explorar o mundo. Mas os Rippers me pegaram e me mantêm preso aqui. Por favor, me ajude!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "All right, let's get out of here!",
+   "pt": "Certo, vamos sair daqui!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No way. You got yourself into this, you get out.",
+   "pt": "Nem pensar. Você se meteu nisso, resolva sozinho."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I hope we get out of here soon!",
+   "pt": "Espero que a gente saia logo daqui!"
+  }
+ ]
+}

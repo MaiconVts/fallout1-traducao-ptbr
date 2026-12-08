@@ -1,0 +1,957 @@
+{
+ "arquivo": "DIALOG/BARRACUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Ton.",
+   "pt": "Você vê Ton."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a huge member of the Children.",
+   "pt": "Você vê um membro enorme da Prole."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "man",
+   "pt": "homem"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "woman",
+   "pt": "mulher"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Sorry man, but you passed the point of no return with us. Time to slam off!",
+   "pt": "Desculpe, cara, mas você passou do ponto sem volta com a gente. Hora de dar o fora!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sorry woman, but you passed the point of no return with us. Time to slam off!",
+   "pt": "Desculpe, moça, mas você passou do ponto sem volta com a gente. Hora de dar o fora!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why would I want to talk with someone who goes around killing kids?\r\n Get out of my face!",
+   "pt": "Por que eu ia querer falar com quem anda matando criança? Saia da minha frente!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I hear you're pretty tough. But tough don't impress Ton.\r\n You got something to say or you wanna get it on? Let's do it!",
+   "pt": "Ouvi dizer que você é osso duro de roer. Mas gente dura não impressiona o Ton. Tem algo a dizer ou quer partir para o pau? Vamos nessa!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Peace, brother! I'm just checking the place out.",
+   "pt": "Paz, irmão! Só estou dando uma olhada no lugar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm not interested in impressing you. You got something intelligent to\r\n say, say it!",
+   "pt": "Não quero impressionar você. Se tem algo inteligente a dizer, diga!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Get it on? Mister, I don't go for scrawny little boys.",
+   "pt": "Partir para o pau? Cara, não curto garotinho magricela."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You talk too much.",
+   "pt": "Você fala demais."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You wanna die, and I wanna kill someone. Works for me.",
+   "pt": "Você quer morrer, e eu quero matar alguém. Pra mim está bom."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Waa!",
+   "pt": "Uaa!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Man, I already talked to you! Take your shit somewhere else!",
+   "pt": "Cara, eu já falei com você! Leve a sua porcaria para outro lugar!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "boy",
+   "pt": "garoto"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "girl",
+   "pt": "garota"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hey, you think your weapon's gonna earn you some 'spect? It's gonna\r\n earn you a grave, man. Put it away.",
+   "pt": "Ei, acha que essa sua arma vai render respeito? Vai render uma cova, cara. Guarde isso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hey, you think your weapon's gonna earn you some 'spect? It's gonna\r\n earn you a grave, girl. Put it away.",
+   "pt": "Ei, acha que essa sua arma vai render respeito? Vai render uma cova, garota. Guarde isso."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What do you want, you stupid zombie? Get outta my face before I break it.",
+   "pt": "O que você quer, zumbi idiota? Saia da minha frente antes que eu quebre a sua cara."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I was looking for someone smart enough to tell me what's really going\r\n on around this joint!",
+   "pt": "Eu estava procurando alguém esperto o bastante para me contar o que realmente está acontecendo neste antro!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What will the priests say if they hear you talking like this?",
+   "pt": "O que os sacerdotes vão dizer se ouvirem você falando assim?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Any time, pal. I've been waiting for a good scrap!",
+   "pt": "Quando quiser, parceiro. Estou esperando uma boa briga!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hey, what's the problem? A few drinks and we'll be buds!",
+   "pt": "Ei, qual é o problema? Algumas doses e seremos amigos!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Did you know that even a child can apply enough pressure to the right\r\n spot in your kneecap to cripple you for life? Just thought you'd want to know.",
+   "pt": "Sabia que até uma criança consegue apertar o ponto certo do seu joelho e deixar você aleijado para sempre? Só achei que ia querer saber."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You wanna talk to Ton? Fine. But if I hear the word \"praise,\"\r\n I'll kill you.",
+   "pt": "Quer falar com o Ton? Tá bom. Mas se eu ouvir a palavra \"louvado\", mato você."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You're not a big fan of worship services?",
+   "pt": "Você não é fã dos cultos?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What's your problem, pal?",
+   "pt": "Qual é o seu problema, parceiro?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I want to speak with the man in charge.",
+   "pt": "Quero falar com quem manda aqui."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sure thing. The only thing I feel like praising is a bottle of Rad Scorpion.",
+   "pt": "Claro. A única coisa que eu quero louvar é uma garrafa de Escorpião Radioativo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Fine. The first one of us who says that word dies. Bargain?",
+   "pt": "Tá bom. O primeiro de nós que disser essa palavra morre. Fechado?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hello, miss. I am Ton, 2,000 pounds of the Master's toughest fighter.\r\n I have also been evolved by the FEV into something that you need to check\r\n out. Let's get it on, baby.",
+   "pt": "Olá, senhorita. Sou o Ton, 2.000 libras do lutador mais durão do Mestre. Também fui evoluído pelo FEV para algo que você precisa conferir. Vamos nessa, gata."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No way in hell.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "That's a little too fast. Let's get to know each other first.",
+   "pt": "Isso é rápido demais. Vamos nos conhecer primeiro."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Hello. I've been evolved by the FEV so that anyone that annoys\r\n me dies. Stop annoying me, little man.",
+   "pt": "Olá. Fui evoluído pelo FEV para que quem me irrita morra. Pare de me irritar, homenzinho."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Check it out somewhere else. Ton don't like your company.",
+   "pt": "Confira em outro lugar. O Ton não gosta da sua companhia."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Fine. You want to play it straight? Sometimes killing's necessary.\r\n Sometimes I even like it. But I hear you love killing . . . all the time.\r\n Every time I've met a psycho, either he dies, or Ton dies. Ton is\r\n still here. So why don't you go elsewhere.",
+   "pt": "Tá bom. Quer jogar limpo? Às vezes matar é necessário. Às vezes até gosto. Mas ouvi dizer que você adora matar... o tempo todo. Toda vez que encontrei um psicopata, ou ele morre, ou o Ton morre. O Ton ainda está aqui. Então por que não vai para outro lugar?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Man, I could learn to like you. You're either an incredible asshole,\r\n or you got guts. Either way is fine with Ton, as long as you don't\r\n jam me up. You want to join up?",
+   "pt": "Cara, eu poderia aprender a gostar de você. Ou você é babaca de marca maior, ou tem coragem. Qualquer um dos dois está bom para o Ton, desde que não me atrapalhe. Quer entrar para a turma?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Whatever happened to peace and love?",
+   "pt": "O que aconteceu com paz e amor?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What's involved?",
+   "pt": "O que isso envolve?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No way in hell, pal.",
+   "pt": "Nem a pau, parceiro."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'll jam whatever I want, wherever I want. So let's kick out the jams!",
+   "pt": "Eu atrapalho o que eu quiser, onde eu quiser. Então vamos botar para quebrar!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "To see you suffer. Let's go, hombre, give me what I want.",
+   "pt": "Ver você sofrer. Vamos lá, cara, me dê o que eu quero."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Beware of what you want. You may not like what you get.",
+   "pt": "Cuidado com o que você quer. Pode não gostar do que receber."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'd rather be your friend.",
+   "pt": "Eu preferia ter a sua amizade."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You aren't worth my time.",
+   "pt": "Você não vale o meu tempo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Go ahead. Make the first move. The last one's mine.",
+   "pt": "Vá em frente. Faça o primeiro movimento. O último é meu."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fine. Talking's over. Make your move.",
+   "pt": "Tá bom. A conversa acabou. Faça seu movimento."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I just wanted to talk.",
+   "pt": "Eu só queria conversar."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You're dead . . .",
+   "pt": "Você já era..."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Shit! You're dumber than the zombies! Just get out of here!",
+   "pt": "Merda! Você tem menos juízo que os zumbis! Dê o fora daqui!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "The Master wants peace, and he wants us to get it for him, so we're\r\n going to have fun. Capiche?",
+   "pt": "O Mestre quer paz, e quer que a gente conquiste ela para ele, então vamos nos divertir. Capiche?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yeah, but there's got to be more going on than just that.",
+   "pt": "É, mas deve haver mais coisa acontecendo do que só isso."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Does the Master really want peace or does he just want killing?",
+   "pt": "O Mestre quer mesmo paz ou só quer matança?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Who is this Master?",
+   "pt": "Quem é esse Mestre?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Sounds good to me.",
+   "pt": "Parece bom para mim."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Screw the Master! Let's kill them all!",
+   "pt": "Dane-se o Mestre! Vamos matar todos eles!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "It's not healthy to ask the wrong question, compadre. They have all\r\n the answers they want you to hear. People who ask the wrong questions, or\r\n people who screw up, well, they don't stay around here very long.",
+   "pt": "Não é saudável fazer a pergunta errada. Eles têm todas as respostas que querem que você ouça. Quem faz as perguntas erradas, ou quem erra, bem, não fica aqui por muito tempo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I do my job. They like it when I do my job. They like it when street\r\n trash and Followers stop breathing. It lets the Nightkin do other things.\r\n Don't mess with me . . . it ain't healthy.",
+   "pt": "Eu faço o meu trabalho. Eles gostam quando eu faço o meu trabalho. Gostam quando lixo de rua e Seguidores param de respirar. Isso deixa os Nightkin livres para fazer outras coisas. Não mexa comigo... não é saudável."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "What are you doing dressed like a zombie? If you got the 'tude, you\r\n gotta let it show!",
+   "pt": "O que está fazendo vestido de zumbi? Se tem atitude, tem que mostrar!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I don't care about the clothes, man. I just want to know what's going\r\n on here!",
+   "pt": "Não ligo para as roupas, cara. Só quero saber o que está acontecendo aqui!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "They don't bother you as much if you don't look like they might want\r\n to convert you.",
+   "pt": "Eles não incomodam tanto se você não parecer alguém que querem converter."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "None of your business, pal.",
+   "pt": "Não é da sua conta, parceiro."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I've been thinking of converting.",
+   "pt": "Estive pensando em me converter."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "It ain't 'tude. It's a way of death.",
+   "pt": "Não é atitude. É um jeito de morrer."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "We don't drink in here. Nightkin don't like it. You better get a few\r\n more clues before you talk to Ton again.",
+   "pt": "Aqui não se bebe. Os Nightkin não gostam. É melhor você arranjar mais algumas pistas antes de falar com o Ton de novo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You're crazy! I could almost like you, except that I have the feeling\r\n that people who hang around you don't live long. Get the hell out of here.",
+   "pt": "Você não bate bem! Quase poderia gostar de você, só que tenho a sensação de que quem anda com você não vive muito. Dê o fora daqui."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You stand around this for months and you go crazy as them. What do\r\n you want from Ton?",
+   "pt": "Você fica meses nisso e enlouquece como eles. O que você quer do Ton?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "How'd these people get like this?",
+   "pt": "Como essas pessoas ficaram assim?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I want sex and violence, without the sex. You know where I can get it?",
+   "pt": "Quero sexo e violência, sem o sexo. Sabe onde eu consigo?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I am losing it in this zombie pit, and I don't need you helping me.\r\n Get the hell away from me.",
+   "pt": "Estou perdendo o juízo neste poço de zumbis, e não preciso da sua ajuda. Dê o fora de perto de mim."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "That's Morpheus. He stays upstairs, except to give sermons. He don't\r\n even do that much anymore. He's smart and he's a winner, and that's all\r\n that counts. Go see him for yourself.",
+   "pt": "Aquele é o Morpheus. Fica lá em cima, só desce para dar sermões. Nem isso ele faz mais. É esperto e é vencedor, e isso é o que conta. Vá vê-lo pessoalmente."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You need to go out into the Boneyard, pal. Ain't no slosh in here,\r\n and I've looked!",
+   "pt": "Você precisa ir para o Boneyard. Aqui não tem bebida nenhuma, e eu já procurei!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Agree. What can Ton do for you?",
+   "pt": "Concordo. O que o Ton pode fazer por você?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Bitch! You don't know what you're missing! Get out!",
+   "pt": "Desgraçada! Você não sabe o que está perdendo! Fora!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Life is too short for that. Let me show you why you don't want to wait.",
+   "pt": "A vida é curta demais para isso. Deixe-me mostrar por que você não quer esperar."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "But I want someone who knows what's going on.",
+   "pt": "Mas eu quero alguém que saiba o que está acontecendo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "No thank you. But I wouldn't mind being friends.",
+   "pt": "Não, valeu. Mas eu não me importaria de sermos amigos."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Get lost, you piece of trash.",
+   "pt": "Suma, lixo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Life IS shorter than you think. Die, asshole!",
+   "pt": "A vida É mais curta do que você pensa. Morra, babaca!"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I'm not LITTLE, bitch!",
+   "pt": "Eu não sou PEQUENO, desgraçado!"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Who believes in that bullshit? They have to program these morons to\r\n believe in that stuff anyway.",
+   "pt": "Quem acredita nessa besteira? Eles têm que programar esses idiotas para acreditar nessas coisas mesmo."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "How did it happen?",
+   "pt": "Como aconteceu?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "What a bunch of losers.",
+   "pt": "Que bando de perdedores."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Tell me more about your posse.",
+   "pt": "Fale mais sobre a sua turma."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Okay, I'll join up.",
+   "pt": "Tá bom, eu entro."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Someone should put them out of their misery. Like me . . .",
+   "pt": "Alguém devia acabar com o sofrimento deles. Como eu..."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "When we get the word, we go out and kill people. People like the\r\n Followers or some of the more dangerous gang types.",
+   "pt": "Quando recebemos a ordem, saímos e matamos gente. Gente como os Seguidores ou alguns dos bandidos mais perigosos."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "So the Followers are a problem?",
+   "pt": "Então os Seguidores são um problema?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "This sounds pretty sick to me.",
+   "pt": "Isso me parece bem doentio."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Who needs the word? Why not just kill them?",
+   "pt": "Quem precisa de ordem? Por que não matar logo?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Fine. Do what you want. But I'd get out before it becomes unhealthy\r\n around here.",
+   "pt": "Tá bom. Faça o que quiser. Mas eu sairia antes que aqui fique pouco saudável."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You annoying little piece of shit. You're worse than a Junktowner,\r\n you coward. Get the hell out.",
+   "pt": "Merdinha irritante. Você é pior que um morador de Junktown, covarde. Dê o fora daqui."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "What else is there to know? I get to eat well, sleep in peace\r\n and kill some of the people who used to screw me over. You want something more\r\n from life?",
+   "pt": "O que mais há para saber? Eu como bem, durmo em paz e mato algumas das pessoas que me sacaneavam. Quer mais alguma coisa da vida?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Who knows? Who cares? I get to eat well, sleep in peace and\r\n kill some of the people who used to screw me over. You want something more\r\n from life?",
+   "pt": "Quem sabe? Quem se importa? Eu como bem, durmo em paz e mato algumas das pessoas que me sacaneavam. Quer mais alguma coisa da vida?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Hmmm, Ton never thought of that. But if they bother me too much,\r\n I break their face. Then they stop bothering Ton. What do you want?",
+   "pt": "Hmmm, o Ton nunca pensou nisso. Mas se me incomodam demais, eu quebro a cara deles. Aí param de incomodar o Ton. O que você quer?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Converting? Well, good luck. You'll need it.",
+   "pt": "Converter? Bem, boa sorte. Vai precisar."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Why would I need luck?",
+   "pt": "Por que eu precisaria de sorte?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "That doesn't sound good.",
+   "pt": "Isso não parece bom."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Thanks. You're a true friend.",
+   "pt": "Valeu. Você é um amigo de verdade."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I don't need luck as long as I've got ammo.",
+   "pt": "Não preciso de sorte enquanto tiver munição."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "These people, these zombies, weren't always like this. I could even\r\n stand a few of them. Then they got converted. Some of them came out like this.\r\n Some of them didn't come out at all. Ton doesn't like it, but these\r\n people pay Ton well.",
+   "pt": "Essas pessoas, esses zumbis, nem sempre foram assim. Eu até aguentava alguns deles. Aí foram convertidos. Alguns saíram assim. Outros nem saíram. O Ton não gosta, mas essa gente paga bem ao Ton."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Why do you keep jumping between first and third person?",
+   "pt": "Por que você fica alternando entre primeira e terceira pessoa?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Tell me more about the conversion process.",
+   "pt": "Fale mais sobre o processo de conversão."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Did you go through the conversion process?",
+   "pt": "Você passou pelo processo de conversão?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "This place is strictly low-rent.",
+   "pt": "Este lugar é bem barato."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Really, how much?",
+   "pt": "Sério, quanto?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Nobody's gonna do this to me!",
+   "pt": "Ninguém vai fazer isso comigo!"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "You talk to Morpheus or to Lasher, or you can bother Ton, and\r\n Ton give you more violence than you can handle.",
+   "pt": "Fale com o Morpheus ou com o Lasher, ou pode incomodar o Ton, e o Ton dá a você mais violência do que aguenta."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Well baby, what's going on is that there are a lot of zombies chanting,\r\n a lot of people dying and the Children are going to take over everything.\r\n And there's you and me and nothing else matters!",
+   "pt": "Bem, gata, o que está acontecendo é que tem um monte de zumbis cantando, um monte de gente morrendo e a Prole vai dominar tudo! E tem você e eu, e mais nada importa!"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "But Barracas, darling, surely there's more going on than that . . .",
+   "pt": "Mas Barracus, querido, com certeza há mais coisa acontecendo do que isso..."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Oh, Ton!",
+   "pt": "Ah, Ton!"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Forget it, creep. You ain't my type.",
+   "pt": "Esqueça, bicho esquisito. Você não faz o meu tipo."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Nothing else matters? Hell no! I wanna hear about the dying part!",
+   "pt": "Mais nada importa? Nem pensar! Quero ouvir a parte do morrer!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Unfortunately, this is the worst place on earth to experience what\r\n Ton does best. Too many zombies cramp my style. I'll let you know when\r\n I think about some place more convenient . . .",
+   "pt": "Infelizmente, este é o pior lugar do mundo para sentir o que o Ton faz de melhor. Zumbis demais atrapalham o meu estilo. Aviso quando pensar num lugar mais conveniente..."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "You'll find out soon enough what happens upstairs. If you tough, you\r\n get through it fine. It happened to Ton, and Ton is just fine!",
+   "pt": "Você vai descobrir logo o que acontece lá em cima. Se for forte, passa numa boa. Aconteceu com o Ton, e o Ton está ótimo!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Uh . . . I didn't say anything. You forget what Ton told you\r\n or Ton will make you forget, permanently!",
+   "pt": "Hã... eu não falei nada. Você esquece o que o Ton disse ou o Ton faz você esquecer, para sempre!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "They used to be whiners. But Ton talks too much. You get out\r\n of my face.",
+   "pt": "Eles eram uns chorões. Mas o Ton fala demais. Saia da minha frente."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Fine. You stay low-profile until I give you the word. Then we have fun.",
+   "pt": "Tá bom. Fique na moita até eu dar a ordem. Aí a gente se diverte."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "They're cowards. They set ambushes against our patrols. They send spies\r\n and saboteurs. They know they can't win a real fight. The Master says we\r\n should feel sorry for them, but Ton just want to kill them. Smart man,\r\n Ton.",
+   "pt": "São covardes. Armam emboscadas contra as nossas patrulhas. Mandam espiões e sabotadores. Sabem que não podem vencer uma luta de verdade. O Mestre diz que devemos ter pena deles, mas o Ton só quer matar. Homem esperto, o Ton."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "We need discipline, fool! We're soldiers now! We obey orders. Killers\r\n die, but soldiers win their battles. We're going to beat the Followers.\r\n We're going to beat EVERYONE!",
+   "pt": "Precisamos de disciplina, idiota! Agora somos soldados! Obedecemos ordens. Assassinos morrem, mas soldados vencem suas batalhas. Vamos derrotar os Seguidores. Vamos derrotar TODO MUNDO!"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Who the hell knows? Maybe it's just Morpheus pulling the strings.\r\n Things are good, and if this dries up, Ton goes somewhere else.",
+   "pt": "Quem diabos sabe? Talvez seja só o Morpheus puxando as cordinhas. As coisas vão bem, e se isso secar, o Ton vai para outro lugar."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Well, don't get too eager. Even with the Nightkin, it's still tough\r\n fighting. But if we play it smart, we get out ahead. That's the only thing\r\n Ton cares about.",
+   "pt": "Bem, não se empolgue demais. Mesmo com os Nightkin, a luta ainda é dura. Mas se jogarmos esperto, saímos na frente. É a única coisa que importa para o Ton."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "The conversion isn't easy. You see these people, all these zombies?\r\n They used to be like you and me. Ton survived. These people didn't.\r\n But why should Ton care about you?",
+   "pt": "A conversão não é fácil. Está vendo essas pessoas, todos esses zumbis? Eles eram como você e eu. O Ton sobreviveu. Essa gente não. Mas por que o Ton ia se importar com você?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "You don't like the way Ton talk? Then Ton kill you!",
+   "pt": "Não gosta do jeito que o Ton fala? Então o Ton mata você!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Ton go through it fine. I . . . uh . . . I . . . uh . . .\r\n Ton . . . Ton just fine.",
+   "pt": "Ton passou numa boa. Eu... hã... eu... hã... Ton... Ton ótimo."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "I used to be with the Dead Dog gang. Always hungry, always tired.\r\n This place is much better for Ton. Why should I worry about anyone else?\r\n Nobody ever worry about me.",
+   "pt": "Eu era da gangue Dead Dog. Sempre com fome, sempre cansado. Este lugar é muito melhor para o Ton. Por que eu ia me preocupar com os outros? Ninguém nunca se preocupou comigo."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "You greedy asshole! Get outta here before Ton kills you!",
+   "pt": "Babaca, você é pura ganância! Suma daqui antes que o Ton mate você!"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Then get out of here now, before it's too late.",
+   "pt": "Então dê o fora agora, antes que seja tarde demais."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Nothing important as you and me. Unfortunately, this is the worst place\r\n on earth to experience what Ton does best. Too many zombies cramp my style.\r\n I'll let you know when I think about some place more convenient . . .",
+   "pt": "Nada tão importante quanto você e eu. Infelizmente, este é o pior lugar do mundo para sentir o que o Ton faz de melhor. Zumbis demais atrapalham o meu estilo. Aviso quando pensar num lugar mais conveniente..."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Why you manipulative bitch! Nobody screws with Ton like that!",
+   "pt": "Sua desgraçada manipuladora! Ninguém brinca com o Ton assim!"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/BYGREG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man, he quickly stares intensely into your eyes and then away.",
+   "pt": "Você vê um homem que lhe lança um olhar intenso e logo desvia os olhos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Greg.",
+   "pt": "Você vê Greg."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What?  Why are you talking to me? They'll hear you know.",
+   "pt": "O quê? Por que está falando comigo? Eles vão ouvir você agora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi, your back.  Don't talk so loud, they're out there.",
+   "pt": "Oi, você voltou. Não fale tão alto, eles estão lá fora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ok, but keep it down, they'll come for both of us if you don't stop shouting.",
+   "pt": "Tudo bem, mas fale baixo, eles vêm atrás de nós dois se você não parar de gritar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Why are you so jumpy?",
+   "pt": "Por que você está tão nervoso?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I think they need to up your medication.",
+   "pt": "Acho que precisam aumentar a sua medicação."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm...Greg...but don't let anyone else know, or they'll come find me.",
+   "pt": "Eu sou... Greg... mas não deixe ninguém saber, senão eles vêm me procurar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Jumpy, I'm not jumpy.  Just careful.  They all say I'm paranoid, but I'm the one that's gonna be here when they come to get us.",
+   "pt": "Nervoso, eu? Não estou nervoso. Só tenho cuidado. Todos dizem que sou paranoico, mas serei eu quem estará aqui quando eles vierem nos pegar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Come to get you?  Who is coming to get you?",
+   "pt": "Vir pegar você? Quem vem pegar você?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You certainly are paranoid, I'll talk to you later.",
+   "pt": "Você é mesmo paranoico, falo com você depois."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well they are...You know don't you...The disease was just the start.  Now they're going to come and take as all.  But you are just like all the rest.  You won't believe me, and you'll be doomed.  You mark my words.   I'LL STILL BE HERE, and ALL OF THIS, INCLUDING YOU, WILL BE TAKEN.  TAKEN. [Greg grasps his head and curls up in a ball, squealing and thrashing about]",
+   "pt": "Ora, eles... Você sabe, não sabe... A doença foi só o começo. Agora eles vão vir e levar todos nós. Mas você é igual a todo o resto. Não vai acreditar em mim e vai estar condenado. Pode anotar o que eu digo. EU AINDA VOU ESTAR AQUI, e TUDO ISTO, INCLUSIVE VOCÊ, VAI SER LEVADO. LEVADO. [Greg agarra a cabeça e se encolhe em posição fetal, guinchando e se debatendo]"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Medication...Oh so you're one of them, trying to get me to take my medication again....Well you won't get me to.  I WON'T TAKE IT, NO, I WON'T.  THE VOICES, NO I WON'T, YOU CAN'T MAKE ME. [Greg close his eyes shut and clutches his head frantically, talking with the voices that only he can hear.]",
+   "pt": "Medicação... Ah, então você é um deles, tentando me fazer tomar a medicação de novo... Pois não vai conseguir. EU NÃO VOU TOMAR, NÃO, EU NÃO VOU. AS VOZES, NÃO, EU NÃO VOU, VOCÊ NÃO PODE ME OBRIGAR. [Greg fecha os olhos com força e agarra a cabeça freneticamente, conversando com as vozes que só ele ouve.]"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "YOU CAN'T MAKE ME!",
+   "pt": "VOCÊ NÃO PODE ME OBRIGAR!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "NOTHING YOU CAN DO WILL HELP!",
+   "pt": "NADA QUE VOCÊ FAÇA VAI AJUDAR!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "IT'S ALL OVER!",
+   "pt": "ACABOU TUDO!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "THEIR COMING, AND YOU CAN'T STOP THEM!",
+   "pt": "ELES ESTÃO VINDO, E VOCÊ NÃO PODE DETÊ-LOS!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "IT WILL GET YOU ALL!",
+   "pt": "ELES VÃO PEGAR TODOS VOCÊS!"
+  }
+ ]
+}

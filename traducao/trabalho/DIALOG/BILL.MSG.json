@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/BILL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Bill.",
+   "pt": "Você vê Bill."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You ain't supposed to be here! Get him!",
+   "pt": "Você não devia estar aqui! Peguem ele!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You ain't supposed to be here! Get her!",
+   "pt": "Você não devia estar aqui! Peguem ela!"
+  }
+ ]
+}

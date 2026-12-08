@@ -1,0 +1,138 @@
+{
+ "arquivo": "DIALOG/COMMAND.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This looks like the Field Control computer.",
+   "pt": "Parece o computador de Controle de Campo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It appears to have a transmitter for field signaling, a receiver for\r\n remote commands, and a standard radio data communications port.",
+   "pt": "Parece ter um transmissor para sinalização de campo, um receptor para comandos remotos e uma porta padrão de comunicação de dados por rádio."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "As you activate the Field Control computer, you\r\n can hear a low-pitched hum throughout the complex.",
+   "pt": "Ao ativar o computador de Controle de Campo, você ouve um zumbido grave por todo o complexo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You do not use the computer properly.",
+   "pt": "Você não usa o computador corretamente."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You cannot deactivate the Field Control computer.\r\n All the controls are locked and encrypted.",
+   "pt": "Você não consegue desativar o computador de Controle de Campo. Todos os controles estão trancados e criptografados."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You don't understand the computer operating\r\n system.",
+   "pt": "Você não entende o sistema operacional do computador."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The force field subsystems are not nearly protected\r\n well enough against the likes of your talents.\r\n You turn off all the force fields on this level.",
+   "pt": "Os subsistemas dos campos de força não estão nem de longe bem protegidos o bastante contra alguém com os seus talentos. Você desliga todos os campos de força deste nível."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The force field subsystems are well protected, but you\r\n manage to turn half of them off. It's the best you can do.",
+   "pt": "Os subsistemas dos campos de força são bem protegidos, mas você consegue desligar metade deles. É o melhor que pode fazer."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The force field subsystems are protected against\r\n electronic intrusion. You spend some time working on\r\n it, but haven't broken them yet.",
+   "pt": "Os subsistemas dos campos de força são protegidos contra intrusão eletrônica. Você passa algum tempo trabalhando nisso, mas ainda não os violou."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You break the bank in a game of 21 and sneak into\r\n the main system through the end game screen.",
+   "pt": "Você quebra a banca em uma partida de 21 e se infiltra no sistema principal pela tela final do jogo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You play a game of 21 but aren't good enough\r\n to break it.",
+   "pt": "Você joga uma partida de 21, mas não joga bem o bastante para quebrar a banca."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "The only folder not protected is the Recreational\r\n Games folder, which might be used as a backdoor.",
+   "pt": "A única pasta sem proteção é a de Jogos Recreativos, que pode servir como porta dos fundos."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "The only folder not protected is the Recreational\r\n Games folder.",
+   "pt": "A única pasta sem proteção é a de Jogos Recreativos."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You look at the computer in disgust.",
+   "pt": "Você olha para o computador com desgosto."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You think all the folders are protected but you\r\n haven't completed your search.",
+   "pt": "Você acha que todas as pastas estão protegidas, mas ainda não terminou a busca."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You have broken into the main system and now need to\r\n reprogram the force field controls.",
+   "pt": "Você invadiu o sistema principal e agora precisa reprogramar os controles dos campos de força."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You gain 800 experience points for your unusual hacking procedures.\r\n Blackjack!",
+   "pt": "Você ganha 800 pontos de experiência pelo seu método incomum de invasão. Blackjack!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You link the radio into the force field control computer.",
+   "pt": "Você liga o rádio ao computador de controle dos campos de força."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Your attempt to wire the radio into the computer fails.",
+   "pt": "A sua tentativa de ligar o rádio ao computador falha."
+  }
+ ]
+}

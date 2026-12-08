@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/GHGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul guard.",
+   "pt": "Você vê um guarda necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "We're going to take you to Set. I think he'll want to talk to you,\r\n personally.",
+   "pt": "Vamos levar você ao Set. Acho que ele vai querer falar com você, pessoalmente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You shouldn't be here . . .",
+   "pt": "Você não deveria estar aqui..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Garret told me it was OK. He told me to get something from Set's\r\n room for him. Do you know where it is?",
+   "pt": "O Garret disse que tudo bem. Ele me pediu para pegar uma coisa no quarto do Set para ele. Você sabe onde fica?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "OK. I'll just be leaving then.",
+   "pt": "Tá. Então já estou de saída."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "That doesn't sound right. You'd better come along with me.",
+   "pt": "Isso não me parece certo. É melhor você vir comigo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I don't think you want to go to that room.",
+   "pt": "Acho que você não quer ir para aquele quarto."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Why not?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ok, I don't want to go into that room. Now what?",
+   "pt": "Tá, não quero entrar naquele quarto. E agora?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I think you'd better be leaving.",
+   "pt": "Acho melhor você ir embora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "We are here to make sure that people that don't belong in Set's room\r\n don't go into it. Not for Set's safety, actually, but for theirs.\r\n Anything else?",
+   "pt": "Estamos aqui para garantir que quem não pertence ao quarto do Set não entre nele. Não pela segurança do Set, na verdade, mas pela deles. Mais alguma coisa?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yeah. Your shoelaces are untied.",
+   "pt": "É. Os seus cadarços estão desamarrados."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nah. Thanks.",
+   "pt": "Não. Valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm on duty. Go away.",
+   "pt": "Estou de serviço. Vá embora."
+  }
+ ]
+}

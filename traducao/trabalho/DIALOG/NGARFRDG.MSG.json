@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/NGARFRDG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The fridge is locked.",
+   "pt": "O refrigerador está trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The fridge is already unlocked.",
+   "pt": "O refrigerador já está destrancado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You unlock the fridge.",
+   "pt": "Você destranca o refrigerador."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You haven't quite gotten this lock yet.",
+   "pt": "Você ainda não pegou o jeito desta fechadura."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Someone left the fridge open!",
+   "pt": "Alguém deixou o refrigerador aberto!"
+  }
+ ]
+}

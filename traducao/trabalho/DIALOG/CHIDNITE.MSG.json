@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/CHIDNITE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you a Nightkin.",
+   "pt": "Você vê um Nightkin à sua frente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morra!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Leave me or die!",
+   "pt": "Saia da minha frente ou morra!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't like your tone. If my message does not get to the Master,\r\n I will see to it that your death is slow and painful.",
+   "pt": "Não gosto do seu tom. Se a minha mensagem não chegar ao Mestre, vou providenciar para que a sua morte seja lenta e dolorosa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I just wanted to compliment you on the great looking hump on your back.\r\n Your breath could use some work, though . . .",
+   "pt": "Só queria elogiar essa corcunda tão bonita nas suas costas. Mas o seu hálito podia melhorar..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Could you direct me to the man in charge?",
+   "pt": "Pode me indicar quem está no comando?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Man, you could use a drink worse than me!",
+   "pt": "Cara, você está precisando de uma bebida mais do que eu!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm not leaving!",
+   "pt": "Eu não vou embora!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Okay. Me leave.",
+   "pt": "Tá bom. Eu ir embora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It is unwise to play games with the Nightkin. Get out of here!",
+   "pt": "É imprudente brincar com os Nightkin. Saia daqui!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I do not think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I shall enjoy watching you die!",
+   "pt": "Vou gostar de ver você morrer!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Do you not listen? It is unwise to ignore the Nightkin.",
+   "pt": "Você não escuta? É imprudente ignorar os Nightkin."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I must talk with you. It's urgent!",
+   "pt": "Preciso falar com você. É urgente!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nobody's ever accused me of being wise!",
+   "pt": "Ninguém nunca me acusou de ser prudente!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I just want to speak with the man in charge!",
+   "pt": "Só quero falar com quem está no comando!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You supposed to be tough or something?",
+   "pt": "Era para você meter medo, ou o quê?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm sorry! Have a good day.",
+   "pt": "Desculpe! Tenha um bom dia."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You wanna see unwise? It's unwise to give me lip, asshole!",
+   "pt": "Quer ver imprudência? Imprudente é ficar me respondendo, babaca!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Go upstairs. Others of my kind will judge the worth of your message.",
+   "pt": "Suba as escadas. Outros da minha espécie julgarão o valor da sua mensagem."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "This is your last warning!",
+   "pt": "Este é o seu último aviso!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Sure it is! Big deal . . .",
+   "pt": "Claro que é! Grande coisa..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I REALLY need to speak with the guy in charge!",
+   "pt": "Eu PRECISO falar com o cara que está no comando!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Okay! Okay! I'm sorry! Have a good day.",
+   "pt": "Tá bom! Tá bom! Desculpe! Tenha um bom dia."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You know what your mistake is? You give warnings. I don't. Die!",
+   "pt": "Sabe qual é o seu erro? Você dá avisos. Eu não. Morra!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "[done]",
+   "pt": "[pronto]"
+  }
+ ]
+}

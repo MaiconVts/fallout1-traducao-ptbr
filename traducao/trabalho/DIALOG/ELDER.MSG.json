@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/ELDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Elder.",
+   "pt": "Você vê o Ancião."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I am pleased to meet you. I hope you have found this\r\n little village pleasing so far.",
+   "pt": "É um prazer conhecer você. Espero que tenha achado esta pequena vila agradável até agora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nope, not enough action around here.",
+   "pt": "Não, falta ação por aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Excellent. I have a favor to ask of you. I promise that\r\n you will be well-rewarded for your services to this\r\n community.",
+   "pt": "Excelente. Tenho um favor a pedir. Prometo que você terá boa recompensa pelos seus serviços a esta comunidade."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tell me more . . .",
+   "pt": "Conte mais..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This is just a demo, but perhaps you will like what I\r\n have to say next.",
+   "pt": "Isto é só uma demonstração, mas talvez você goste do que tenho a dizer a seguir."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm all ears . . .",
+   "pt": "Estou ouvindo..."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "We have been plagued by Rad Scorpions for some time\r\n now. All who have been sent to destroy these\r\n monsters have not returned. I will give you weapons\r\n and armor if you will follow my guide to their lair\r\n and kill them all.",
+   "pt": "Somos atormentados por Escorpiões Radioativos há algum tempo. Todos os que foram enviados para destruir esses monstros não voltaram. Darei armas e armadura a você se seguir o meu guia até o covil deles e matá-los todos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Sounds good.",
+   "pt": "Parece bom."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That is a shame. Please leave.",
+   "pt": "Que pena. Por favor, retire-se."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Excellent. Sammy here will guide you to the lair.\r\n Take these items - they will come in useful. ",
+   "pt": "Excelente. Sammy aqui guiará você até o covil. Leve estes itens, vão ser úteis. "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Please help us as soon as possible. Time is wasting.",
+   "pt": "Por favor, ajude-nos o quanto antes. O tempo está se esgotando."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I don't talk to your kind, stranger.",
+   "pt": "Não falo com a sua laia, viajante."
+  }
+ ]
+}

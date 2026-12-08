@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/GENSUPR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Command, this is Guardhouse. All clear. Out.",
+   "pt": "Comando, aqui é o Posto da Guarda. Tudo limpo. Desligo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Death to you!",
+   "pt": "Morte a você!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Intruder!",
+   "pt": "Intrusão!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hu-man!",
+   "pt": "Hu-mano!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Halt. This restricted area. You no be here.",
+   "pt": "Pare. Área restrita. Você não ficar aqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You had best be surrendering.",
+   "pt": "Melhor você se render."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You stop. Me take to Lieutenant. Come peaceful or die.",
+   "pt": "Você parar. Eu levar você para o Tenente. Vir em paz ou morrer."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Luggi!",
+   "pt": "Luggi!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Die, spawn from hell!",
+   "pt": "Morra, cria do inferno!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I've come to talk to your master.",
+   "pt": "Vim falar com o seu mestre."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm a special mutant on a mission for your master.\r\n Let me pass or face the consequences.",
+   "pt": "Sou um mutante especial em missão para o seu mestre. Deixe-me passar ou arque com as consequências."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm with the Cathedral. Let me by.",
+   "pt": "Estou com a Catedral. Deixe-me passar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morra!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Have it your way.",
+   "pt": "Como quiser."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Fine. To the death it is.",
+   "pt": "Tudo bem. Até a morte, então."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Good. Come with me, no laugh-type stuff.",
+   "pt": "Bom. Vir comigo, sem coisa engraçada."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "OK. Let's go.",
+   "pt": "Certo. Vamos."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Laugh-type stuff? But you're gonna look so funny when I box you up!",
+   "pt": "Coisa engraçada? Mas você vai ficar muito engraçado quando eu encaixotar você!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I do not believe you.",
+   "pt": "Eu não acredito em você."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No. You human. You die.",
+   "pt": "Não. Você humano. Você morrer."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "If you lie, me kill you.",
+   "pt": "Se você mentir, eu matar você."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Oh, OK. Move along.",
+   "pt": "Ah, tá. Pode ir."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Uh, fine. I guess. Maybe you better see Lieutenant.",
+   "pt": "Hã, tá. Eu acho. Talvez melhor você ver o Tenente."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You killed my brother. I will have my revenge!",
+   "pt": "Você matou o meu irmão. Terei a minha vingança!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Death to you!",
+   "pt": "Morte a você!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Murderer!",
+   "pt": "Mãos sujas de sangue!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Slayer!",
+   "pt": "Você só sabe matar!"
+  }
+ ]
+}

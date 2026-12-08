@@ -1,0 +1,89 @@
+{100}{}{Você vê o Saul, o boxeador.}
+{101}{}{Você vê um homem musculoso e de aparência durona.}
+{102}{}{Ele tem músculos endurecidos por anos de luta e um jeito leve de pisar, característico de um boxeador habilidoso.}
+{103}{}{Ah. Bem, boa sorte.}
+{104}{}{Este não é o momento nem o lugar para armas. Mas se quiser me testar no ringue qualquer dia, fique à vontade.}
+{105}{}{O que você quer?}
+{106}{}{Sim?}
+{107}{}{O que você faz aqui?}
+{108}{}{Se acha forte, é? Aposto que eu te derrubo.}
+{109}{}{Meu nome é }
+{110}{}{. Só estou dando uma olhada.}
+{111}{}{[Saul ri com vontade.] Ora, eu sou boxeador!}
+{112}{}{Ah, eu podia te encher de porrada.}
+{113}{}{Hmm. Qual é o problema?}
+{114}{}{Hã, não, valeu.}
+{115}{}{Saul está inconsciente.}
+{116}{}{}
+{117}{}{}
+{118}{}{}
+{119}{}{}
+{120}{}{}
+{121}{}{}
+{122}{}{}
+{123}{}{}
+{124}{}{ [Saul ri com vontade.]}
+{125}{}{ [Saul ri de modo ameaçador.]}
+{126}{}{Tudo bem. Vai ser rápido.}
+{127}{}{Mostre o que sabe ou cale a boca.}
+{128}{}{Bom, você veio ao lugar certo se está procurando alguém para socar essa sua cara feia até ela melhorar.}
+{129}{}{Eu sou o Saul.}
+{130}{}{Hã, não, valeu. Posso fazer algumas perguntas?}
+{131}{}{Então, você mora há muito tempo em Junktown?}
+{132}{}{Bom, prazer em conhecer. Até mais.}
+{133}{}{Sim.}
+{134}{}{Estou aqui a vida toda. Cresci aqui.}
+{135}{}{O que pode me contar sobre Junktown?}
+{136}{}{Como você se tornou boxeador?}
+{137}{}{Hmm. Bem, viajante, eu trabalho para o Gizmo. Ele é o dono daquele grande cassino ali. Também paga bem aos lutadores daqui! O que mais você quer saber?}
+{138}{}{O que tem para fazer por aqui?}
+{139}{}{Pode me contar um pouco sobre o Gizmo e aquele cassino?}
+{140}{}{Boxeio há alguns anos.}
+{141}{}{Eu vivia me metendo em briga com meus irmãos quando era criança. Uma vez um pequeno bando de invasores atacou Junktown, e eu derrotei um deles na porrada antes que ele conseguisse apontar a arma para mim. Pura sorte, na verdade, mas o Gizmo estava patrocinando lutas organizadas e eu precisava de dinheiro. Boxeio desde então.}
+{142}{}{O que aconteceu com os seus irmãos?}
+{143}{}{Então o que tem para fazer nesta cidade?}
+{144}{}{Pode me falar do seu chefe?}
+{145}{}{Se você só quer suprimentos, tente a loja do Killian Darkwater, a sudeste daqui. Também dá para passar a noite no Crash House, aqui perto. Se pretende ficar um tempo, talvez queira tomar um drinque no Skum Pitt, mas cuidado com os Skulz.}
+{146}{}{Quem são os Skulz?}
+{147}{}{Então, me conte mais sobre o cassino.}
+{148}{}{O cassino do Gizmo é onde todo mundo vai apostar. Tem muitos jogos e você pode se divertir à beça! É o melhor lugar deste lado do Hub!}
+{149}{}{O que mais tem para fazer por aqui?}
+{150}{}{Meu irmão James morreu num ataque de invasores há alguns anos. Pouco depois disso, meu outro irmão, o Darrell, juntou umas coisas e partiu para o sul, rumo a um lugar mítico chamado Glow, atrás do tesouro dos antigos, ou algo assim. Nunca mais voltou.}
+{151}{}{Por que você continua em Junktown?}
+{152}{}{Hã, podemos mudar de assunto?}
+{153}{}{Sinto muito pela sua perda.}
+{154}{}{O que você sabe sobre esse lugar lendário, o Glow?}
+{155}{}{Obrigado. Já faz alguns anos, mas ainda não gosto de falar muito sobre isso.}
+{156}{}{Então, posso fazer algumas perguntas?}
+{157}{}{Eu moro aqui. Gosto de boxear, tenho uma boa vida com a Trish e não tenho vontade de ir para outro lugar.}
+{158}{}{Ah. Bem, isso é bom. Se importa se mudarmos de assunto?}
+{159}{}{Sim, conheci a Trish.}
+{160}{}{Bem, o quê?}
+{161}{}{Em que posso ajudar?}
+{162}{}{O que tem para fazer por aqui?}
+{163}{}{Pode me falar um pouco do seu chefe?}
+{164}{}{[Você dá um tapinha na arma] Quero que conheça meu amiguinho.}
+{165}{}{Valeu pela conversa. A gente se vê.}
+{166}{}{Os Skulz são um bando ruim que fica nos fundos do Crash House e no Skum Pitt. Cuidado com eles; gostam de brincar com facas.}
+{167}{}{Valeu pela dica. Vou tomar cuidado.}
+{168}{}{Entendi. Mais alguma coisa que possa me contar?}
+{169}{}{Bem, trate de manter as mãos longe, hein?}
+{170}{}{Ela é muito importante para mim.}
+{171}{}{ [Saul franze a testa.] Mas ela não gosta do meu boxe. Parece não entender que é isso que eu quero fazer.}
+{172}{}{Ela se preocupa com o seu bem-estar. Provavelmente não suporta ver você apanhando e arriscando a vida pelo Gizmo. Se não encontrar um meio-termo, pode perdê-la.}
+{173}{}{Acho que ela está preocupada com você.}
+{174}{}{Então, vamos falar de outra coisa?}
+{175}{}{Bem, até mais.}
+{176}{}{Nunca pensei por esse lado. Achei que ela simplesmente não gostasse de boxe. Acho que vou ter que conversar mais com ela sobre isso. Valeu.}
+{177}{}{Ah, ela só não gosta de boxe, só isso.}
+{178}{}{Bem, podemos falar de outra coisa?}
+{179}{}{A gente se vê.}
+{180}{}{Você de novo. O que foi agora?}
+{181}{}{Olá de novo.}
+{182}{}{Vim te ensinar uns modos.}
+{183}{}{Preciso falar com você sobre a Trish.}
+{184}{}{Pode me falar de Junktown?}
+{185}{}{Pelo que ouvi dizer, o Glow é uma grande cratera que brilha à noite. Dizem que fica muito, muito ao sul, mas não sei onde. As histórias dizem que é habitado por todo tipo de aberração mutante que protege a tecnologia de antes da Guerra.}
+{186}{}{Entendi. Valeu pela informação.}
+{187}{}{Interessante. Pode me dar mais informações?}
+{188}{}{Vai ser difícil sem cabeça, molenga.}

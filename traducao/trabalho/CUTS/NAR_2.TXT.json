@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_2.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "You are taken away, and slowly returned to normal Vault life.",
+   "pt": "Levam você embora e, aos poucos, você volta à vida normal do Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "But a month later, disaster strikes.",
+   "pt": "Mas, um mês depois, o desastre acontece."
+  }
+ ]
+}

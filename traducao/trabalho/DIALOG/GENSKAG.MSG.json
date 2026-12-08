@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/GENSKAG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Skag.",
+   "pt": "Você vê um Skag."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This place is neat!  It's much better than my old place.",
+   "pt": "Este lugar é legal! É bem melhor que o meu lugar antigo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I like it here!",
+   "pt": "Eu gosto daqui!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "There's so much space. If I had any stuff, I would have plenty of room.",
+   "pt": "Tem tanto espaço. Se eu tivesse coisas, ia ter bastante lugar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Where's my dog?",
+   "pt": "Cadê o meu cachorro?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm thirsty.",
+   "pt": "Estou com sede."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Got any food?",
+   "pt": "Tem comida?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm hungry.",
+   "pt": "Estou com fome."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Is it my bed time yet?",
+   "pt": "Já é a minha hora de dormir?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You can have my old place.",
+   "pt": "Você pode ficar com o meu lugar antigo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm tired, why are you here?",
+   "pt": "Estou cansado, por que você está aqui?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "This my home!  You leave!",
+   "pt": "Esta é minha casa! Você sair!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This my home!  You leave!",
+   "pt": "Esta é minha casa! Você sair!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Where's my pillow?",
+   "pt": "Cadê o meu travesseiro?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm sleepy.",
+   "pt": "Estou com sono."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Don't hurt me.",
+   "pt": "Não me machuque."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You're the person that hurts people!",
+   "pt": "Você é a pessoa que machuca as pessoas!"
+  }
+ ]
+}

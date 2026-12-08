@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/PENSMELL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The stench of the Brahma Pen is unlike any smell you\r\n have ever encountered in your Vault.",
+   "pt": "O fedor do Curral de Brahmin não se parece com nenhum cheiro que você já sentiu no seu Refúgio."
+  }
+ ]
+}

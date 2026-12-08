@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/FLARE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You light the flare.",
+   "pt": "Você acende a cápsula sinalizadora."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This flare has been expended.",
+   "pt": "Esta cápsula sinalizadora está esgotada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The flare runs out of fuel and is extinguished.",
+   "pt": "A cápsula sinalizadora fica sem combustível e se apaga."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a lit flare.",
+   "pt": "Você vê uma cápsula sinalizadora acesa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a spent flare.",
+   "pt": "Você vê uma cápsula sinalizadora gasta."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a flare.",
+   "pt": "Você vê uma cápsula sinalizadora."
+  }
+ ]
+}

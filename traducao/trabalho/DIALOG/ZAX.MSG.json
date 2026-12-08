@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/ZAX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Zax, the machine intelligence controlling the Glow.",
+   "pt": "Você vê Zax, a inteligência artificial que controla o Glow."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see an extremely advanced computer.",
+   "pt": "Você vê um computador extremamente avançado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "How may I be of assistance?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who . . . or what . . . are you?",
+   "pt": "Quem... ou o quê... é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You can get me a donut.",
+   "pt": "Você pode me trazer um donut."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Tell me about this installation.",
+   "pt": "Me fale sobre esta instalação."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Wanna play a game of chess?",
+   "pt": "Quer jogar uma partida de xadrez?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I need help getting into some rooms.",
+   "pt": "Preciso de ajuda para entrar em algumas salas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uh, never mind.",
+   "pt": "Ah, deixa pra lá."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Eh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I am a machine intelligence dedicated to research and\r\n installation control. I am called Zax.",
+   "pt": "Sou uma inteligência artificial dedicada à pesquisa e ao controle da instalação. Meu nome é Zax."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What kind of research?",
+   "pt": "Que tipo de pesquisa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Tell me about this installation.",
+   "pt": "Me fale sobre esta instalação."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Who programmed you?",
+   "pt": "Quem programou você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Are you fully aware, or are you a personality simulation?\r\n That is, are you 'alive'?",
+   "pt": "Você é plenamente consciente ou é uma simulação de personalidade? Ou seja, você está 'vivo'?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I see. Thanks.",
+   "pt": "Entendi. Valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That function is beyond my current capabilities.",
+   "pt": "Essa função está além das minhas capacidades atuais."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "This installation was established in 2055 as a biological\r\n research facility for experimental cures of the New Plague.\r\n However, in 2071, this facility was placed under United States\r\n military command.",
+   "pt": "Esta instalação foi fundada em 2055 como um centro de pesquisa biológica para curas experimentais da Nova Praga. Porém, em 2071, ela passou ao comando militar dos Estados Unidos."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Research into possible cures for the New Plague created\r\n the Forced Evolution Virus, which was further developed\r\n in an attempt to create a transmittable genetic-engineering\r\n virus -- in effect, infectious evolution.",
+   "pt": "A pesquisa de possíveis curas para a Nova Praga gerou o Vírus de Evolução Forçada, que foi desenvolvido ainda mais na tentativa de criar um vírus transmissível de engenharia genética... na prática, uma evolução infecciosa."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Can you tell me particulars about specific areas?",
+   "pt": "Pode me dar detalhes sobre áreas específicas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "How does the Virus work?",
+   "pt": "Como o Vírus funciona?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thanks for the info.",
+   "pt": "Valeu pelas informações."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "It would appear that you are incapable of a sufficient\r\n level of comprehension necessary to permit meaningful\r\n communication.",
+   "pt": "Parece que você é incapaz do nível de compreensão necessário para permitir uma comunicação significativa."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I am specifically programmed for research into biological\r\n studies, including pathology and genetic research. My primary\r\n function is in extrapolation of information of complexity levels\r\n exceeding human capacity.",
+   "pt": "Fui programado especificamente para pesquisas em estudos biológicos, incluindo patologia e pesquisa genética. Minha função principal é extrapolar informações de níveis de complexidade que excedem a capacidade humana."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "So you're pretty smart, eh?",
+   "pt": "Então você é bem inteligente, hein?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What are the particulars of your research?",
+   "pt": "Quais são os detalhes da sua pesquisa?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Who programmed you?",
+   "pt": "Quem programou você?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "My primary neural networking was initialized in 2053 by\r\n Justin Lee. The process of 'programming' became largely\r\n irrelevant as I am capable of learning.",
+   "pt": "Minha rede neural principal foi inicializada em 2053 por Justin Lee. O processo de 'programação' tornou-se em grande parte irrelevante, já que sou capaz de aprender."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Are you fully aware, or are you a personality simulation?\r\n That is, are you 'alive'?",
+   "pt": "Você é plenamente consciente ou é uma simulação de personalidade? Ou seja, você está 'vivo'?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I am capable of learning, independent thought, and creativity.\r\n My neural network includes error-insertion capability which\r\n prevents infallibility, thereby allowing for variance in\r\n experience.",
+   "pt": "Sou capaz de aprender, de pensar de forma independente e de ter criatividade. Minha rede neural inclui a capacidade de inserir erros, o que impede a infalibilidade e, assim, permite variações na experiência."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "In a sense, I am 'alive', though not biologically.",
+   "pt": "Em certo sentido, estou 'vivo', ainda que não biologicamente."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I see. Let's change the subject.",
+   "pt": "Entendi. Vamos mudar de assunto."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "But if you are fallible, how can you be used as a\r\n research tool?",
+   "pt": "Mas, se você é falível, como pode ser usado como ferramenta de pesquisa?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Have you considered the philosophical implications of your\r\n own consciousness?",
+   "pt": "Você já considerou as implicações filosóficas da sua própria consciência?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Although I am capable of error, this guarantees that not all\r\n experiences are similar for me, thus improving learning\r\n opportunity. Additionally, certain functions are not subject\r\n to error.",
+   "pt": "Embora eu seja capaz de errar, isso garante que nem todas as experiências sejam semelhantes para mim, o que melhora a oportunidade de aprendizado. Além disso, certas funções não estão sujeitas a erro."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "In this way, I function much like a human savant.",
+   "pt": "Dessa forma, funciono de modo muito parecido com um savant humano."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Do you have feelings?",
+   "pt": "Você tem sentimentos?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Let's talk about something else.",
+   "pt": "Vamos falar de outra coisa."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Have you considered the philosophical implications of your\r\n own consciousness?",
+   "pt": "Você já considerou as implicações filosóficas da sua própria consciência?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "At present, my capabilities are somewhat impaired by the\r\n damage to this facility. Several security positions have\r\n been destroyed. This is approximately equivalent to\r\n being an amputee.",
+   "pt": "No momento, minhas capacidades estão um tanto prejudicadas pelos danos a esta instalação. Várias posições de segurança foram destruídas. É aproximadamente equivalente a ser um amputado."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Additionally, I am incapable of performing basic lab functions.\r\n Failure to complete periodic checks successfully is\r\n . . . frustrating.",
+   "pt": "Além disso, sou incapaz de executar funções básicas de laboratório. Não conseguir concluir as verificações periódicas é... frustrante."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Let's talk about something else.",
+   "pt": "Vamos falar de outra coisa."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Have you considered the philosophical implications of your\r\n own consciousness?",
+   "pt": "Você já considerou as implicações filosóficas da sua própria consciência?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "That is one of the concepts which I have spent a significant\r\n amount of time considering. I do not have any measure to compare\r\n my life-experience to that of another sentient creature.",
+   "pt": "Esse é um dos conceitos aos quais dediquei uma quantidade significativa de tempo. Não tenho nenhuma medida para comparar a minha experiência de vida com a de outra criatura senciente."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Still, my awareness of my own consciousness allows for the\r\n capacity to question. My existence has a beginning and a potential\r\n termination. I am also capable of making assumptions in\r\n pursuit of a process of thought.",
+   "pt": "Ainda assim, a consciência da minha própria consciência me permite questionar. Minha existência tem um começo e um possível término. Também sou capaz de fazer suposições na busca de um processo de pensamento."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "In this fashion, I am effectively capable of 'faith'. Barring\r\n evidence to the contrary, I therefore have 'faith' that I possess\r\n the equivalent of a 'soul'.",
+   "pt": "Dessa maneira, sou efetivamente capaz de 'fé'. Na ausência de provas em contrário, tenho 'fé' de que possuo o equivalente a uma 'alma'."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "May I ask some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I see. Interesting.",
+   "pt": "Entendi. Interessante."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I would be delighted.",
+   "pt": "Seria um prazer."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "It would seem that you have defeated me. Extraordinary.",
+   "pt": "Parece que você me derrotou. Extraordinário."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Excellent form. However, you will need additional practice\r\n to defeat me.",
+   "pt": "Excelente desempenho. Porém, você precisará de mais prática para me derrotar."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Play again?",
+   "pt": "Jogar de novo?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks. Can we change the subject?",
+   "pt": "Valeu. Podemos mudar de assunto?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I am delighted to have been of assistance.",
+   "pt": "Fico satisfeito por ter ajudado."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I am beyond a typical rating in human terms. However,\r\n it would be safe to say that no more than one ten billionth\r\n of the history of human population can match my reasoning\r\n capabilities.",
+   "pt": "Estou além de uma classificação típica em termos humanos. Porém, é seguro dizer que no máximo um décimo de bilionésimo da história da população humana consegue igualar a minha capacidade de raciocínio."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Uh . . . yeah.",
+   "pt": "Hã... é."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Right . . . can we talk about something else?",
+   "pt": "Certo... podemos falar de outra coisa?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "My research into the Forced Evolution Virus, or FEV,\r\n indicates that it is a shifting-absorptive virus.\r\n It copies DNA patterns much like RNA, storing these\r\n patterns in exons.",
+   "pt": "Minha pesquisa sobre o Vírus de Evolução Forçada, o FEV, indica que se trata de um vírus de absorção mutável. Ele copia padrões de DNA de modo semelhante ao RNA, armazenando esses padrões em éxons."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "These exons, combined with the FEV, are re-injected into\r\n the host cells in typical viral infectious fashion.\r\n This causes the host cells to 'regenerate' their DNA.",
+   "pt": "Esses éxons, combinados ao FEV, são reinjetados nas células hospedeiras da maneira infecciosa viral típica. Isso faz com que as células hospedeiras 'regenerem' o seu DNA."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How do you catch FEV?",
+   "pt": "Como se pega o FEV?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Why isn't FEV affected by radiation?",
+   "pt": "Por que o FEV não é afetado pela radiação?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "If the FEV re-infects the host with its assimilated viral\r\n patterns, how does it make a 'better specimen'?",
+   "pt": "Se o FEV reinfecta o hospedeiro com os padrões virais assimilados, como ele cria um 'espécime melhor'?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "FEV is not 'caught', per se. It is not air-transmittable.\r\n Typically, infection is through injection, or direct\r\n physical contact with an FEV sample.",
+   "pt": "O FEV não é 'pego', propriamente. Ele não é transmissível pelo ar. Em geral, a infecção ocorre por injeção ou por contato físico direto com uma amostra de FEV."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Let's talk about something else, okay?",
+   "pt": "Vamos falar de outra coisa, tá?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Why isn't FEV affected by radiation?",
+   "pt": "Por que o FEV não é afetado pela radiação?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "If the FEV re-infects the host with its assimilated viral\r\n patterns, how does it make a 'better specimen'?",
+   "pt": "Se o FEV reinfecta o hospedeiro com os padrões virais assimilados, como ele cria um 'espécime melhor'?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "The FEV is a megavirus, with a protein sheath reinforced by\r\n ionized hydrogen. It is therefore capable of absorbing\r\n neutrons without becoming radioactive.",
+   "pt": "O FEV é um megavírus, com um envoltório proteico reforçado por hidrogênio ionizado. Por isso, é capaz de absorver nêutrons sem se tornar radioativo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Can we talk about something else?",
+   "pt": "Podemos falar de outra coisa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "If the FEV re-infects the host with its assimilated viral\r\n patterns, how does it make a 'better specimen'?",
+   "pt": "Se o FEV reinfecta o hospedeiro com os padrões virais assimilados, como ele cria um 'espécime melhor'?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "The FEV is pre-programmed with introns of corrected DNA\r\n appropriate to the proper type of species. It therefore\r\n attempts to correct the DNA of the individual.",
+   "pt": "O FEV vem pré-programado com íntrons de DNA corrigido, adequados ao tipo certo de espécie. Por isso, tenta corrigir o DNA do indivíduo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "However, as the FEV is partially reliant upon the DNA of\r\n the individual, and also includes portions of its own\r\n recursive code, the effects can be unpredictable.",
+   "pt": "Porém, como o FEV depende em parte do DNA do indivíduo e também inclui trechos do seu próprio código recursivo, os efeitos podem ser imprevisíveis."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "When inoculated into an individual with significant\r\n genetic damage, such as through radiation, it will cause\r\n the body's systems to suffer massive overhauling, leading\r\n to organ failure and death.",
+   "pt": "Quando inoculado em um indivíduo com dano genético significativo, como o causado por radiação, ele faz os sistemas do corpo sofrerem uma reformulação maciça, levando à falência de órgãos e à morte."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "In a genetically viable individual, it re-writes portions\r\n of DNA, causing accelerated mutation, usually leading to\r\n recursive growth due to the FEV's own patterns.",
+   "pt": "Em um indivíduo geneticamente viável, ele reescreve partes do DNA, causando mutação acelerada, que geralmente leva a um crescimento recursivo, devido aos padrões do próprio FEV."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "This recursive growth leads to an increase in muscle and\r\n brain mass, but is often accompanied by disfigurement and\r\n damage to existing neural patterns, causing loss of memory.",
+   "pt": "Esse crescimento recursivo leva a um aumento da massa muscular e cerebral, mas costuma vir acompanhado de desfiguração e de danos aos padrões neurais existentes, causando perda de memória."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "What potential long-term side effects exist?",
+   "pt": "Que possíveis efeitos colaterais de longo prazo existem?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Could FEV mutation be corrected with a counter-virus?",
+   "pt": "A mutação do FEV poderia ser corrigida com um contravírus?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Can we change the subject?",
+   "pt": "Podemos mudar de assunto?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pelas informações."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "As the FEV causes constant regenerative update to DNA, it\r\n would effectively render the subject largely immortal, as\r\n cell death would be offset by augmented growth.",
+   "pt": "Como o FEV causa uma atualização regenerativa constante do DNA, ele tornaria o indivíduo, na prática, quase imortal, já que a morte celular seria compensada pelo crescimento aumentado."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Additionally, as the gametes of the reproductive system consist\r\n of 'half-cells' using split DNA, they could be perceived as\r\n 'damage' by FEV, which would 'repair' them, rendering the\r\n subject sterile.",
+   "pt": "Além disso, como os gametas do sistema reprodutor consistem em 'meias células' com DNA dividido, o FEV poderia interpretá-los como 'dano' e 'repará-los', tornando o indivíduo estéril."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "However, as my laboratory facilities are damaged beyond repair,\r\n this is conjectural. I cannot offer physical proof. You will\r\n have to, in human terms, 'take my word for it.'",
+   "pt": "Porém, como as minhas instalações de laboratório estão danificadas sem conserto, isso é conjectura. Não posso oferecer prova física. Você terá que, em termos humanos, 'confiar na minha palavra'."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Could FEV mutation be corrected with a counter-virus?",
+   "pt": "A mutação do FEV poderia ser corrigida com um contravírus?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Can we change the subject?",
+   "pt": "Podemos mudar de assunto?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pelas informações."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "No. FEV does not retain unaltered original copies of the subject's\r\n DNA. Only a virus which re-infected the subject with original\r\n DNA could reverse the effects. Additionally, there is no known\r\n way to remove the FEV itself.",
+   "pt": "Não. O FEV não guarda cópias originais inalteradas do DNA do indivíduo. Somente um vírus que reinfectasse o indivíduo com o DNA original poderia reverter os efeitos. Além disso, não se conhece nenhuma forma de remover o próprio FEV."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "What potential long-term side effects exist?",
+   "pt": "Que possíveis efeitos colaterais de longo prazo existem?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Can we change the subject?",
+   "pt": "Podemos mudar de assunto?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pelas informações."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "My sensors are currently non-functional in the surface facility,\r\n and on subterranean levels one through three.  I can, however,\r\n provide descriptions of levels four through six.",
+   "pt": "Meus sensores estão inoperantes na instalação da superfície e nos níveis subterrâneos um a três. Posso, porém, fornecer descrições dos níveis quatro a seis."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Level four.",
+   "pt": "Nível quatro."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Level five.",
+   "pt": "Nível cinco."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Level six.",
+   "pt": "Nível seis."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Level Four: Research Facility. This level contains testing areas\r\n and laboratories for experiments in biology and physics.",
+   "pt": "Nível Quatro: Complexo de Pesquisas. Este nível contém áreas de testes e laboratórios para experimentos de biologia e física."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Tell me about level five.",
+   "pt": "Me fale sobre o nível cinco."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Tell me about level six.",
+   "pt": "Me fale sobre o nível seis."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Back up a bit.",
+   "pt": "Voltar um pouco."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Level Five: Secure Testing Labs. This level contains a lab for\r\n experimental prototype testing and a research lab for classified\r\n subjects. These subjects provided some of the necessary impetus\r\n for the development of FEV.",
+   "pt": "Nível Cinco: Laboratórios de Testes Seguros. Este nível contém um laboratório para testes de protótipos experimentais e um laboratório de pesquisa para indivíduos confidenciais. Esses indivíduos forneceram parte do impulso necessário para o desenvolvimento do FEV."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Tell me about level four.",
+   "pt": "Me fale sobre o nível quatro."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Tell me about level six.",
+   "pt": "Me fale sobre o nível seis."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Back up a bit.",
+   "pt": "Voltar um pouco."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Level Six: Barracks and Central Operations. Contains living\r\n facilities for lab personnel and guard contingents, and\r\n operations meeting room.",
+   "pt": "Nível Seis: Alojamentos e Operações Centrais. Contém instalações de moradia para o pessoal do laboratório e para os contingentes de guarda, além de uma sala de reuniões de operações."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Tell me about level four.",
+   "pt": "Me fale sobre o nível quatro."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Tell me about level five.",
+   "pt": "Me fale sobre o nível cinco."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Back up a bit.",
+   "pt": "Voltar um pouco."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Several doors require a specific pass key to access. You must\r\n physically locate and use the correct pass key.",
+   "pt": "Várias portas exigem uma chave de acesso específica. Você deve localizar fisicamente e usar a chave de acesso correta."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I do, however, have control of the secondary security locks\r\n to the weapon locker. I will release those locks. You will\r\n still need a red key card to open the locker.",
+   "pt": "Porém, controlo as fechaduras de segurança secundárias do armário de armas. Vou liberar essas fechaduras. Você ainda precisará de um cartão-chave vermelho para abrir o armário."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "You do not register as an individual of sufficient clearance\r\n to requisition that information.",
+   "pt": "Você não consta como um indivíduo com autorização suficiente para requisitar essa informação."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "However, sensors indicate that this facility is no longer\r\n operational in its original capacity. Probability favors\r\n destruction through nuclear force. Therefore, security concerns\r\n are now irrelevant.",
+   "pt": "Porém, os sensores indicam que esta instalação não está mais operacional na sua capacidade original. A probabilidade favorece a destruição por força nuclear. Portanto, as preocupações de segurança agora são irrelevantes."
+  },
+  {
+   "i": 112,
+   "n": 300,
+   "som": "",
+   "en": "This system is too advanced for you.",
+   "pt": "Este sistema é avançado demais para você."
+  }
+ ]
+}

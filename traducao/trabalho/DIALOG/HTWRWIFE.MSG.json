@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/HTWRWIFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Hightower's Wife.",
+   "pt": "Você vê a esposa do Hightower."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Oh, hello.  You must be one of my husband's associates.",
+   "pt": "Ah, olá. Você deve ser do círculo de negócios do meu marido."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "My God!!! Someone's in the house!!!",
+   "pt": "Meu Deus!!! Tem alguém dentro de casa!!!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Take what you want!  Just leave!",
+   "pt": "Leve o que quiser! Só vá embora!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "How did you get in?!?",
+   "pt": "Como você entrou?!?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Guards!!! Help me!!!",
+   "pt": "Guardas!!! Socorro!!!"
+  }
+ ]
+}

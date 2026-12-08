@@ -1,0 +1,1244 @@
+{
+ "arquivo": "DIALOG/ZARK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a thug.",
+   "pt": "Você vê um bandido."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hey, aren't you the bastard who's been screwing us over? Man, did you come to the wrong place!",
+   "pt": "Ei, você não é o desgraçado que anda nos sacaneando? Cara, você veio ao lugar errado!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey aren't you the bitch who's been screwing us over? You're in the wrong place, lady, and it's gonna cost you!",
+   "pt": "Ei, você não é a desgraçada que anda nos sacaneando? Você veio ao lugar errado, moça, e vai pagar caro!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm on your side now. So get outta my way!",
+   "pt": "Agora estou do seu lado. Então saia do meu caminho!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You're mistaken. Everyone looks the same out in the Wastes.",
+   "pt": "Você se enganou. Todo mundo parece igual lá nos Ermos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Wrong place? Looks right to me!",
+   "pt": "Lugar errado? Pra mim parece o certo!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You wanna start something, I'll make sure you go down before I try something. C'mon punk, start it up! Let's see some balls!",
+   "pt": "Se quer começar alguma coisa, eu garanto que você cai antes de tentar qualquer coisa. Vamos, otário, comece! Vamos ver se tem coragem!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Wrong place? I not lost!",
+   "pt": "Lugar errado? Eu não perdido!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yeah. What do you want?",
+   "pt": "É. O que você quer?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Man, I just want to speak with a real human being. These zombies are giving me the creeps.",
+   "pt": "Cara, só quero falar com um ser humano de verdade. Esses zumbis estão me dando arrepios."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Brother, will you not praise the Master with me?",
+   "pt": "Irmão, você não vai louvar o Mestre comigo?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hey, just looking for a friendly face.",
+   "pt": "Ei, só estou procurando um rosto amigável."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I want to see the Master.",
+   "pt": "Quero ver o Mestre."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "To see a valley filled with my enemies' heads mounted on spears. A silent valley, except for the wind whistling through their ears.",
+   "pt": "Ver um vale cheio das cabeças dos meus inimigos fincadas em lanças. Um vale silencioso, só com o vento assobiando por entre os ouvidos deles."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Food! Me want food!",
+   "pt": "Comida! Eu querer comida!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hey, haven't I heard about you? You've killed all sorts of shit, haven't you? What brings you here?",
+   "pt": "Ei, eu não ouvi falar de você? Você matou um monte de coisas, não foi? O que traz você aqui?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I heard about some strange stuff happening here. What's going on?",
+   "pt": "Ouvi falar de umas coisas estranhas que acontecem por aqui. O que está havendo?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Peace, unity, that sort of stuff.",
+   "pt": "Paz, unidade, esse tipo de coisa."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Just looking for a friend. Someone to talk with.",
+   "pt": "Só procurando um amigo. Alguém para conversar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I heard the booze is pretty good around here.",
+   "pt": "Ouvi dizer que a bebida daqui é muito boa."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "My feet.",
+   "pt": "Meus pés."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You wanna talk, you better get that weapon outta my face! Lower it now!",
+   "pt": "Se quer conversar, é melhor tirar essa arma da minha cara! Abaixe agora!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "It's a force of habit. You drop the attitude and I'll lower the weapon.",
+   "pt": "É força do hábito. Se você abaixar a marra, eu abaixo a arma."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm not dead yet, so I'm not lowering it.",
+   "pt": "Eu ainda não morri, então não vou abaixar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What's the problem? I just want to talk.",
+   "pt": "Qual é o problema? Só quero conversar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm on guard duty.",
+   "pt": "Estou de guarda."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What you say?",
+   "pt": "O que você disse?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You got something to say, say it fast.",
+   "pt": "Se tem algo a dizer, diga logo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I want to speak with the Master.",
+   "pt": "Quero falar com o Mestre."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I want to speak with whoever's in charge here.",
+   "pt": "Quero falar com quem manda aqui."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "It! It-it-it-it-it-it-it!",
+   "pt": "Isso! I-i-i-i-i-i-isso!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "A ton of shit. Peace. Unity. Love. Lots of idiots running\r\n around like zombies. Morpheus counting his bottlecaps\r\n upstairs. Lasher living up to his name. You want a piece\r\n of this, you're welcome to it?",
+   "pt": "Um monte de merda. Paz. Unidade. Amor. Um bando de idiotas andando por aí feito zumbis. O Morpheus lá em cima contando as Tampas dele. O Lasher fazendo jus ao nome. Quer uma parte disso? Fique à vontade!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I've heard that you're doing a lot of stuff that isn't exactly peace and love.",
+   "pt": "Ouvi dizer que vocês andam fazendo muita coisa que não é bem paz e amor."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What's going on with Morpheus?",
+   "pt": "O que está havendo com o Morpheus?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Who's this Lasher character?",
+   "pt": "Quem é esse tal de Lasher?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Fine. What do you want?",
+   "pt": "Tá bom. O que você quer?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Have you noticed any unusual happenings around here?",
+   "pt": "Notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Just looking for a friend.",
+   "pt": "Só procurando um amigo."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "To finish what the nuke started.",
+   "pt": "Para terminar o que a bomba começou."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Man, stay away from him! He's completely.. I dunno if I can really describe him. Imagine the one person on Earth you don't wanna know. Lasher's worse.",
+   "pt": "Cara, fique longe dele! Ele é completamente... não sei se consigo descrever. Imagine a única pessoa no planeta que você não quer conhecer. O Lasher é pior."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Does he and Morpheus get along?",
+   "pt": "Ele e o Morpheus se dão bem?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "So what's he done? What makes him so bad?",
+   "pt": "E o que ele fez? O que o torna tão ruim?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You ain't met me yet pal.",
+   "pt": "Você ainda não me conheceu."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Talk to Morpheus, and hope he doesn't kill you for asking.",
+   "pt": "Fale com o Morpheus e torça para ele não te matar por perguntar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I don't think he'll want to do that. I have important information.",
+   "pt": "Acho que ele não vai querer. Tenho uma informação importante."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Why would he want to do that?",
+   "pt": "Por que ele ia querer isso?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What's this about Morpheus?",
+   "pt": "O que é isso sobre o Morpheus?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Well, this world is 'kill or be killed', and I'm still here!",
+   "pt": "Bem, este mundo é \"mate ou morra\", e eu ainda estou aqui!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Yeah, what sort of information?",
+   "pt": "É? Que tipo de informação?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "There's a spy here. I need to see the person in charge at once.",
+   "pt": "Tem um espião aqui. Preciso ver quem manda aqui imediatamente."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I could tell you, but I'd have to kill you.",
+   "pt": "Eu poderia te contar, mas teria que te matar."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Uh.. well.. I can't talk about it.",
+   "pt": "Hã... bem... não posso falar disso."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Somebody in the Cathedral's gonna die soon. Maybe lots of people.",
+   "pt": "Alguém na Catedral vai morrer em breve. Talvez muita gente."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Fine. I don't really care who you are. Now get out of my face!",
+   "pt": "Tá bom. Não me importo mesmo com quem você é. Agora saia da minha frente!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Everybody! Take this asshole out now!",
+   "pt": "Todo mundo! Acabem com essa peste agora!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Mister, you're nuts! Why don't you get outta here?",
+   "pt": "Cara, você é doido! Por que não dá o fora daqui?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Lady, you're nuts! Why don't you get outta here?",
+   "pt": "Moça, você é doida! Por que não dá o fora daqui?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Because I'm having such a good time. What's you're problem? I haven't disemboweled you - yet - where's your guts?",
+   "pt": "Porque estou me divertindo muito. Qual é o seu problema? Ainda não estripei você... por enquanto. Cadê a sua coragem?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Because I haven't killed you yet!",
+   "pt": "Porque ainda não matei você!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yeah, I really want your company. Like I enjoyed it last time! Get lost!",
+   "pt": "É, eu adoro a sua companhia. Como adorei da última vez! Suma!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hi there. Nice weapon you got. Now try lowering it.",
+   "pt": "Olá. Belo armamento. Agora experimente abaixar."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "It's a force of habit. You drop the attitude and I'll lower the weapon.",
+   "pt": "É força do hábito. Se você abaixar a marra, eu abaixo a arma."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I ain't dead yet, so I ain't lowering it.",
+   "pt": "Eu ainda não morri, então não vou abaixar."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What's the problem? I just want to talk.",
+   "pt": "Qual é o problema? Só quero conversar."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I'm on guard duty.",
+   "pt": "Estou de guarda."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Thanks for the complement. Dork.",
+   "pt": "Valeu pelo elogio. Idiota."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "What you say?",
+   "pt": "O que você disse?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Fine. What do you want?",
+   "pt": "Tá bom. O que você quer?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Have you noticed any unusual happenings around here?",
+   "pt": "Notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Just looking for a friend.",
+   "pt": "Só procurando um amigo."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "To see your head drop off your shoulders, so I can kick it around this room like a soccer ball until your skull has been completely smashed to pieces!",
+   "pt": "Ver a sua cabeça cair dos ombros, para eu poder chutá-la pela sala como uma bola de futebol até o seu crânio virar pó!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "If you weren't wearing those robes, I'd kill you. As it stands, I want to kill you. Get away from me. Now.",
+   "pt": "Se você não estivesse usando essas túnicas, eu mataria você. Do jeito que está, eu quero matar você. Saia de perto de mim. Agora."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You aren't Nightkin. Guards! We have a spy..",
+   "pt": "Você não é Nightkin. Guardas! Temos alguém nos espionando..."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Where the Hell did they dig you up? And why don't you just go back to where you came from? Get out of here!",
+   "pt": "De que buraco desenterraram você? E por que não volta para o lugar de onde veio? Dê o fora daqui!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "We're getting ready for war! We're going to save the world! So we can fill it with all of this Peace and Unity bullshit.",
+   "pt": "Estamos nos preparando para a guerra! Vamos salvar o mundo! Para depois encher ele de toda essa besteira de Paz e Unidade."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "War? Where's the first move?",
+   "pt": "Guerra? Onde será o primeiro golpe?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Bullshit? Tell me you're joking! It must be true! [wink]",
+   "pt": "Besteira? Diga que está brincando! Só pode ser verdade! [piscando]"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Bullshit? Tell me you're joking! It must be true! [straight faced]",
+   "pt": "Besteira? Diga que está brincando! Só pode ser verdade! [sério]"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "If it's bullshit, why are you here?",
+   "pt": "Se é besteira, por que você está aqui?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Just as long as I get a chance to kill something.",
+   "pt": "Desde que eu tenha a chance de matar alguma coisa."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I don't know! The only person who's seen him is Morpheus, and he's up in his tower. Man, you're creeping me!",
+   "pt": "Não sei! A única pessoa que o viu é o Morpheus, e ele está lá na torre. Cara, você está me dando arrepios!"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I have that effect sometimes. You keep cooperating, and you'll have no reason to be afraid.",
+   "pt": "Às vezes tenho esse efeito. Continue cooperando e não terá motivo para ter medo."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Tell me more about Morpheus!",
+   "pt": "Fale mais sobre o Morpheus!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Who else is important in this joint?",
+   "pt": "Quem mais é importante neste antro?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "You've been helpful. Thank you friend.",
+   "pt": "Você ajudou. Valeu pela ajuda."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You need to be more social. You know where they stash the booze?",
+   "pt": "Você precisa ser mais sociável. Sabe onde guardam a bebida?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Too bad. I was hoping that you stiffs would have some balls.",
+   "pt": "Que pena. Eu esperava que vocês, mortos-vivos, tivessem coragem."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "And I thought I was nuts! You'd better get outta here before someone kills you!",
+   "pt": "E eu achando que era doido! É melhor sair daqui antes que alguém mate você!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Please don't kill me! I'll tell you what you want to know.",
+   "pt": "Por favor, não me mate! Eu conto o que você quer saber."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Who the Hell wants to know anything? I just like to smell a person's fear before I kill them. Man, what a high!",
+   "pt": "Quem diabos quer saber de alguma coisa? Eu só gosto de sentir o cheiro do medo de alguém antes de matar. Cara, que barato!"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I hear we're moving North, or planning to move North soon. They don 't tell us much except all the usual bullshit. But what are we doing talking about this out in the open? You must be nuts!",
+   "pt": "Ouvi dizer que vamos para o Norte, ou que vamos em breve. Eles não nos contam muita coisa além da besteira de sempre. Mas o que estamos fazendo falando disso em campo aberto? Você perdeu o juízo!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "[Laughs] Me, I'd rather screw someone rather than get screwed. But we shouldn't talk like this out in the open. The zombies don't like it.",
+   "pt": "[Ri] Eu prefiro foder alguém a ser fodido. Mas não devíamos falar assim em campo aberto. Os zumbis não gostam."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Ya know, there are a lot of other people around here who think like that. Go bother them.",
+   "pt": "Sabe, tem muita gente por aqui que pensa assim. Vá incomodar eles."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I ain't saying nothing to you, pal. Go to Hell.",
+   "pt": "Não vou falar nada para você. Vá para o inferno."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "The guy dresses in black, he does his preacher act, then he goes upstairs and counts his scripts. Man, I wish I had it that easy! But I better stop talking about him behind his back, or the Nightkin might hear.",
+   "pt": "O cara se veste de preto, faz o showzinho de pregador, depois sobe e conta os Hub Scripts dele. Cara, queria ter uma vida assim tão fácil! Mas é melhor eu parar de falar dele pelas costas, ou os Nightkin podem ouvir."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "What are you afraid of?",
+   "pt": "Do que você tem medo?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I want to know more.",
+   "pt": "Quero saber mais."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Where's all the caps around here?",
+   "pt": "Onde estão as Tampas por aqui?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "What's he preaching about?",
+   "pt": "O que ele prega?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Bring 'em on! I could use a little action!",
+   "pt": "Podem vir! Eu bem que queria um pouco de ação!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "There's Lasher. Man, stay away from him! He's completely.. I dunno if I can really describe him. Imagine the one person on Earth you don't wanna know. Lasher's worse.",
+   "pt": "Aí está o Lasher. Cara, fique longe dele! Ele é completamente... não sei se consigo descrever. Imagine a única pessoa no planeta que você não quer conhecer. O Lasher é pior."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Does he and Morpheus get along?",
+   "pt": "Ele e o Morpheus se dão bem?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "What's his role in the scheme of things?",
+   "pt": "Qual é o papel dele no esquema todo?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "So what's he done? What makes him so bad?",
+   "pt": "E o que ele fez? O que o torna tão ruim?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Hey, you ain't met me yet, pal!",
+   "pt": "Ei, você ainda não me conheceu!"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "In future, find somebody else to bug.",
+   "pt": "Da próxima vez, ache outra pessoa para encher."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Man, I wish we had some of that stuff! After hours of listening to 'Hail this' and 'Peace', 'Unity', and the Bullshitting Way, I wanna get drunk too!",
+   "pt": "Cara, eu queria ter um pouco dessa coisa! Depois de horas ouvindo \"Louvado seja isso\" e \"Paz\", \"Unidade\" e o Caminho da Besteira, eu também quero encher a cara!"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "You got to be kidding. This place is a Church! There's gotta be booze!",
+   "pt": "Está brincando. Isto aqui é uma Igreja! Tem que ter bebida!"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "No booze? Shit!",
+   "pt": "Sem bebida? Merda!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "If I don't get enough booze, I start drinking blood.",
+   "pt": "Se eu não tomo bebida suficiente, começo a beber sangue."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "That's Morpheus. Our leader. He's up in the tower, I think.",
+   "pt": "Aquele é o Morpheus. Nosso líder. Está lá na torre, acho."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Leader? What's he leading you to?",
+   "pt": "Líder? Para onde ele está levando vocês?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "C'mon, man. That tells me nothing. Share some of the dirt!",
+   "pt": "Qual é, cara. Isso não me diz nada. Conte as fofocas!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Who else is important in this joint?",
+   "pt": "Quem mais é importante neste antro?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "You've been helpful. Thank you friend.",
+   "pt": "Você ajudou. Valeu pela ajuda."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "He got any booze on him? Is there any smooch in the joint?",
+   "pt": "Ele tem bebida aí? Tem algum trago neste lugar?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Hmm, a nice private place, nobody to bother me when I kill him.",
+   "pt": "Hmm, um lugar reservado bacana, ninguém para me incomodar quando eu matá-lo."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "You gotta be joking. The Nightkin are killers. You look at them the wrong way, and they'll cut off your body parts, cook 'em, and feed them to you a piece at a time. They can't be killed. They're the Master's enforcers and they're gonna tear apart the world for him. And I ain't saying nothing else!",
+   "pt": "Você só pode estar brincando. Os Nightkin são assassinos. Se você olha torto para eles, cortam pedaços do seu corpo, cozinham e dão para você comer um a um. Eles não morrem. São os capangas do Mestre e vão rasgar o mundo ao meio por ele. E não vou dizer mais nada!"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "There ain't nothing else to tell, and if you're smart, you don't wanna know!",
+   "pt": "Não há mais nada para contar, e se você for esperto, não vai querer saber!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I dunno. I looked for them myself! I hear Morpheus got a stash, but the Nightkin guards the main one. I've known guys who went looking around for secret passages who were never seen again. I stopped looking after awhile, and if you're smart, you won't start! Ain't worth it!",
+   "pt": "Não sei. Eu mesmo procurei! Ouvi dizer que o Morpheus tem um estoque, mas os Nightkin vigiam o principal. Conheci uns caras que foram procurar passagens secretas e nunca mais foram vistos. Parei de procurar faz tempo, e se você for esperto, não vai começar! Não vale a pena!"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "You gotta be joking. Talk to the zombies, man!",
+   "pt": "Você só pode estar brincando. Fale com os zumbis, cara!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Maybe you belong together after all!",
+   "pt": "Talvez vocês combinem mesmo!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "There ain't any booze man! Life's a bigger bitch than Lasher! Now why don't you go find someone else to talk to you, you little puke? Get outta here!",
+   "pt": "Não tem bebida nenhuma, cara! A vida é mais cruel que o Lasher! Agora por que não vai achar outra pessoa para falar com você, sua pestinha? Suma daqui!"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Don't give me bullshit, pal. What do you really want?",
+   "pt": "Não me venha com besteira. O que você realmente quer?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Have you noticed any unusual happenings around here?",
+   "pt": "Notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Just looking for a friend.",
+   "pt": "Só procurando um amigo."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "All I want is some booze. Maybe some rad scorpion juice?",
+   "pt": "Tudo o que eu quero é bebida. Talvez um pouco de suco de Escorpião Radioativo?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I want some boy with a punk attitude to piss me off enough\r\n that I'll remove his tongue, preserve it, and wear it on\r\n a necklace as a reminder of just how stupid people can\r\n be.",
+   "pt": "Quero algum moleque com marra para me irritar a ponto de eu arrancar a língua dele, conservar e usar num colar, para lembrar como as pessoas podem ser burras."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "The Master can kiss my ass. Just as long as I end up on the winning side, I don't give a shit. You got that, zombie!",
+   "pt": "O Mestre pode beijar a minha bunda. Desde que eu acabe do lado vencedor, não ligo a mínima. Entendeu, zumbi!"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Finally! I've found a real human being in this place!",
+   "pt": "Finalmente! Achei um ser humano de verdade neste lugar!"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "My friend? Why is your life so filled with pain and suffering? Open your heart to the Master!",
+   "pt": "Por que a sua vida é tão cheia de dor e sofrimento? Abra o seu coração para o Mestre!"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "How can you survive around here with that attitude?",
+   "pt": "Como você sobrevive por aqui com essa atitude?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Yeah, you made it pretty clear.",
+   "pt": "É, você deixou isso bem claro."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "I give a shit. If someone called himself 'Master' and tried to kiss my ass, I'd kill him.",
+   "pt": "Eu ligo. Se alguém se chamasse de \"Mestre\" e tentasse beijar a minha bunda, eu mataria."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Because I do my job good. I've killed three Apocalypse scum in the last month. Nobody gives me shit. You want to?",
+   "pt": "Porque eu faço bem o meu trabalho. Matei três escórias do Apocalipse no último mês. Ninguém me enche. Quer tentar?"
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "I'm impressed. A guy like you must know the real story about what's going on around here..",
+   "pt": "Impressionante. Um cara como você deve saber a história real do que está acontecendo por aqui..."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Apocalypse, eh? They're supposed to be tough?",
+   "pt": "Apocalipse, é? Eles deviam ser durões?"
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Three? That's all? You should see my bodycount!",
+   "pt": "Três? Só isso? Você devia ver o meu número de mortos!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "I'll bet yours didn't scream as loudly as mine did. I like it when they scream.",
+   "pt": "Aposto que os seus não gritaram tão alto quanto os meus. Eu gosto quando gritam."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Hey! A guy with a weapon's still a guy with a weapon! You think you can do better?",
+   "pt": "Ei! Um cara armado ainda é um cara armado! Acha que consegue fazer melhor?"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "No, my friend. I am devoted to peace, love, and unity.",
+   "pt": "Não, meu amigo. Eu me dedico à paz, ao amor e à unidade."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "A guy with a weapon is dangerous. A guy or a woman with a weapon AND a brain is lethal.",
+   "pt": "Um cara com uma arma é perigoso. Um cara ou uma mulher com uma arma E um cérebro é letal."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "A guy with a weapon is dangerous. A guy with a weapon AND a brain is lethal.",
+   "pt": "Um cara com uma arma é perigoso. Um cara com uma arma E um cérebro é letal."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Yeah, I can do better.",
+   "pt": "É, eu consigo fazer melhor."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "No way to tell. You wanna get it on and find out?",
+   "pt": "Não tem como saber. Quer partir para o pau e descobrir?"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "Think? Who needs to think? I'll just show you what I can do. Die, asshole!",
+   "pt": "Pensar? Quem precisa pensar? Vou só mostrar o que eu sei fazer. Morra, babaca!"
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "I ain't heard anything about you, pal, so cut the bullshit and get out of my face.",
+   "pt": "Não ouvi nada sobre você, então corte a besteira e saia da minha frente."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Thought so. Why don't you just go back to your zombie chants and leave the real work to guys like me.",
+   "pt": "Imaginei. Por que não volta para os seus cantos de zumbi e deixa o trabalho de verdade para caras como eu?"
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Yeah. I heard that about you. You may've killed your share of rad scorpions, but I'm badder! What's your angle? Why are you here?",
+   "pt": "É. Ouvi isso sobre você. Pode ter matado a sua cota de Escorpiões Radioativos, mas eu sou mais perigoso! Qual é a sua? Por que está aqui?"
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "Have you noticed any unusual happenings around here?",
+   "pt": "Notou alguma coisa fora do comum por aqui?"
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Just looking for a friend.",
+   "pt": "Só procurando um amigo."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "I heard the booze is pretty good around here.",
+   "pt": "Ouvi dizer que a bebida daqui é muito boa."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Wait a minute, aren't you that guy who.. oh shit, I'm outta here!",
+   "pt": "Espere aí, você não é aquele cara que... ah, merda, estou fora!"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Wait a minute, aren't you that woman who.. oh shit, I'm outta here!",
+   "pt": "Espere aí, você não é aquela mulher que... ah, merda, estou fora!"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "I ain't anybody's friend. I ain't that type. [long pause] I'd suggest you get out of my way, now.",
+   "pt": "Eu não sou amigo de ninguém. Não sou desse tipo. [pausa longa] Sugiro que saia do meu caminho, agora."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "We try something here, and the Nightkin will tear us to pieces. Maybe we can meet outside later.",
+   "pt": "Se tentarmos alguma coisa aqui, os Nightkin nos despedaçam. Talvez possamos nos encontrar lá fora depois."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Maybe. Or maybe we can both can the attitude and just talk about stuff. Like what's going on around here.",
+   "pt": "Talvez. Ou talvez a gente possa largar a marra e só conversar. Sobre o que está acontecendo por aqui, por exemplo."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "Coward!",
+   "pt": "Covarde!"
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "Sure. Could be fun.",
+   "pt": "Claro. Pode ser divertido."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Let's do it now.",
+   "pt": "Vamos fazer isso agora."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "You asshole!",
+   "pt": "Babaca!"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "Because people who get on his bad side don't stay alive very long!",
+   "pt": "Porque quem cai nas más graças dele não fica vivo por muito tempo!"
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Pronto]"
+  }
+ ]
+}

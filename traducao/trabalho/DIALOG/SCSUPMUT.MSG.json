@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/SCSUPMUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a scout for the Nightkin.",
+   "pt": "Você vê um batedor dos Nightkin."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What have we here? A normal. I think you will come with me.",
+   "pt": "O que temos aqui? Um normal. Acho que você virá comigo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Nu.",
+   "pt": "Nã."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why should I?",
+   "pt": "Por que eu deveria?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Think again!",
+   "pt": "Pense de novo!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "It is really quite simple. If you come with me, I can help you.",
+   "pt": "É realmente bem simples. Se você vier comigo, posso ajudar você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ok. I will go with you.",
+   "pt": "Certo. Eu vou com você."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Just point me to the leader instead.",
+   "pt": "Basta me apontar o líder."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No way!",
+   "pt": "De jeito nenhum!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "With the quickest of haste. Look for Uthern. He will set you straight.",
+   "pt": "Com a maior presteza. Procure Uthern. Ele colocará você nos eixos."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uthern wants to see you. Seems he's heard of you.",
+   "pt": "Uthern quer ver você. Parece que ouviu falar de você."
+  }
+ ]
+}

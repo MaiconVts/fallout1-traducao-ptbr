@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_18.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The mutant armies, led into battle by the fierce Super Mutants, destroy the Followers of the Apocalypse.",
+   "pt": "Os exércitos mutantes, levados à batalha pelos ferozes Supermutantes, destroem os Seguidores do Apocalipse."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Barely human carrion feeders pick over the Followers’ remains.",
+   "pt": "Comedores de carniça, mal e mal humanos, reviram o que sobrou dos Seguidores."
+  }
+ ]
+}

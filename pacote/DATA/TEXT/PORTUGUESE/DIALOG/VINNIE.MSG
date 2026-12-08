@@ -1,0 +1,77 @@
+# TRANSLATION NOTES
+# Vinnie is a gang leader, who is young and ruthless. He tries to sound tough
+# and is quite mean. He only respects people who are as ruthless and violent as
+# himself.
+
+{100}{}{Você vê o Vinnie, da gangue dos Skulz.}
+{101}{}{Você vê um rapaz com tatuagem e cara de poucos amigos.}
+{102}{}{Quero entrar para a turma de vocês.}
+{103}{}{Você está no território dos Skulz, viajante. É melhor falar rápido.}
+{104}{}{Desculpe, quarto errado.}
+{105}{}{Skulz? Quem são vocês?}
+{106}{}{Urgh?}
+{107}{}{É, pode apostar que é o quarto errado!}
+{108}{}{Somos a única e inigualável gangue de Junktown. As ruas são nossas, e mandamos na cidade à noite.}
+{109}{}{Ah. Desculpe. Tchau.}
+{110}{}{Você não mandaria nem no pátio da escola, pateta.}
+{111}{}{Achei que esta cidade fosse comandada pelo Gizmo depois do expediente.}
+{112}{}{Saia daqui, idiota!}
+{113}{}{Aquele banha nem consegue ficar de pé sozinho. Nós somos os músculos desta cidade. A gente pega o que quer.}
+{114}{}{Entendi.}
+{115}{}{Vocês têm algum tipo de acordo com o Killian?}
+{116}{}{O quê?! Você vai pagar por essa piada!}
+{117}{}{Não incomodamos o Killian e ele não nos incomoda, desde que a gente mantenha a discrição. Entendeu?}
+{118}{}{É. Tchau.}
+{119}{}{Entendi, sim. Vocês têm que se esconder dele.}
+{120}{}{Nós não aceitamos isso de ninguém, muito menos do Killian! Só porque ele se acha um xerife de araque não quer dizer que controla os Skulz!}
+{121}{}{Desculpe, não quis te irritar.}
+{122}{}{Então ele atrapalha o seu estilo, é? O meu também. Aliás, estou pensando em apagar ele. Quer entrar nessa?}
+{123}{}{Quer apagar o Killian? Cara, você é maluco. Cara, não sei... tá bom, estou dentro.}
+{124}{}{Que fracasso, você disse que íamos apagar o Killian. Saia daqui.}
+{125}{}{Vamos lá, vamos apagar o Killian.}
+{126}{}{O que você quer agora?}
+{127}{}{Nada. Desculpe.}
+{128}{}{Estou procurando alguém que me ajude a eliminar o Killian. Os Skulz pareciam uma boa opção.}
+{129}{}{Droga, não achei que você fosse conseguir! Os Skulz mandam nesta cidade agora! Uhul!}
+{130}{}{Já passamos por isso antes. Você não teve culhão naquela hora, então dê o fora daqui!}
+{131}{}{Quer entrar para a nossa turma, é? Como a gente vai saber se você tem casca grossa o bastante para ser um Skul?}
+{132}{}{Eu mostro o quanto aguento, seu filho da puta!}
+{133}{}{Deixe-me provar a vocês o meu valor.}
+{134}{}{Confie em mim, aguento o tranco.}
+{135}{}{[Vinnie olha para você e ri.] Acho que não.}
+{136}{}{Eu vou provar.}
+{137}{}{Chega. Hora de você morrer.}
+{138}{}{Você tem razão, já estou indo.}
+{139}{}{O que torna os Skulz tão durões?}
+{140}{}{[Vinnie pensa por um segundo.] Se quer provar que merece estar nos Skulz, quero que roube as cinzas da mulher daquele velho desgraçado. Heh. [Vinnie murmura] Vamos fazer o Neal sofrer nas últimas horas dele...}
+{141}{}{Tá bom, eu faço isso.}
+{142}{}{Nem pensar.}
+{143}{}{Hã, acho que não consigo fazer isso.}
+{144}{}{Eu já roubei.}
+{145}{}{Não vai ser tão difícil quanto você pensa. Eu já matei o desgraçado.}
+{146}{}{Se você tem coragem para isso, talvez sirva para ser um Skul no fim das contas. Traga aqui quando pegar.}
+{147}{}{Eu sabia que você não tinha cara de Skul. Dê o fora daqui.}
+{148}{}{Pegou?}
+{149}{}{Peguei.}
+{150}{}{Não.}
+{151}{}{Tive que matar o Neal para pegar. Ele chorou feito uma menininha.}
+{152}{}{Ha ha! Deixe aquele velho babaca sofrer até a gente acabar com ele hoje à noite - está dentro?}
+{153}{}{Decidi que prefiro não ter nada a ver com vermes como você.}
+{154}{}{Vamos esmagar ele.}
+{155}{}{Tenho outras merdas para resolver antes disso - encontro vocês lá.}
+{156}{}{Por que está me fazendo perder tempo?}
+{157}{}{Isso vai ensinar aquele velho de merda. Valeu por cuidar dele para a gente. [Vinnie fica com uma lágrima no olho.] Agora você é um Skul.}
+{158}{}{Hã, tá bom... encontre a gente mais tarde, mas não demore muito.}
+{159}{}{Logo o Neal vai receber o que merece, hein?}
+{160}{}{Dissemos que voltaríamos, seu velho de merda!}
+{161}{}{Um grande grupo de pessoas está chegando ao bar...}
+{162}{}{Vá se foder, tira!}
+{163}{}{Você ganha 400 pontos de experiência por roubar a urna do Neal. Os mortos nunca descansarão em paz.}
+{164}{}{Você ganha 300 pontos de experiência por enfiar uma bala na bunda do Neal, Skul.}
+{165}{}{Vamos acabar com o Neal agora?}
+{166}{}{É, vamos dar um fim no desgraçado.}
+{167}{}{Nah, tenho mais coisa para fazer.}
+{168}{}{De jeito nenhum. Quero sair.}
+{169}{}{É tarde demais para isso. Quem sai, sai de vez.}
+{170}{}{Nós mandamos nesta cidade.}
+{171}{}{Ei, a gente manda nesta cidade!}

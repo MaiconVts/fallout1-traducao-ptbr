@@ -1,0 +1,1097 @@
+{
+ "arquivo": "GAME/PROTO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 10,
+   "som": "",
+   "en": "<None>",
+   "pt": "<Nenhum>"
+  },
+  {
+   "i": 1,
+   "n": 100,
+   "som": "",
+   "en": "Glass",
+   "pt": "Vidro"
+  },
+  {
+   "i": 2,
+   "n": 101,
+   "som": "",
+   "en": "Metal",
+   "pt": "Metal"
+  },
+  {
+   "i": 3,
+   "n": 102,
+   "som": "",
+   "en": "Plastic",
+   "pt": "Plástico"
+  },
+  {
+   "i": 4,
+   "n": 103,
+   "som": "",
+   "en": "Wood",
+   "pt": "Madeira"
+  },
+  {
+   "i": 5,
+   "n": 104,
+   "som": "",
+   "en": "Dirt",
+   "pt": "Terra"
+  },
+  {
+   "i": 6,
+   "n": 105,
+   "som": "",
+   "en": "Stone",
+   "pt": "Pedra"
+  },
+  {
+   "i": 7,
+   "n": 106,
+   "som": "",
+   "en": "Cement",
+   "pt": "Cimento"
+  },
+  {
+   "i": 8,
+   "n": 107,
+   "som": "",
+   "en": "Leather",
+   "pt": "Couro"
+  },
+  {
+   "i": 9,
+   "n": 150,
+   "som": "",
+   "en": "Armor",
+   "pt": "Armadura"
+  },
+  {
+   "i": 10,
+   "n": 151,
+   "som": "",
+   "en": "Container",
+   "pt": "Recipiente"
+  },
+  {
+   "i": 11,
+   "n": 152,
+   "som": "",
+   "en": "Drug",
+   "pt": "Droga"
+  },
+  {
+   "i": 12,
+   "n": 153,
+   "som": "",
+   "en": "Weapon",
+   "pt": "Arma"
+  },
+  {
+   "i": 13,
+   "n": 154,
+   "som": "",
+   "en": "Ammo",
+   "pt": "Munição"
+  },
+  {
+   "i": 14,
+   "n": 155,
+   "som": "",
+   "en": "Misc Item",
+   "pt": "Item Diverso"
+  },
+  {
+   "i": 15,
+   "n": 156,
+   "som": "",
+   "en": "Key",
+   "pt": "Chave"
+  },
+  {
+   "i": 16,
+   "n": 200,
+   "som": "",
+   "en": "Portal",
+   "pt": "Portal"
+  },
+  {
+   "i": 17,
+   "n": 201,
+   "som": "",
+   "en": "Stairs",
+   "pt": "Escada"
+  },
+  {
+   "i": 18,
+   "n": 202,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 19,
+   "n": 203,
+   "som": "",
+   "en": "Ladder Bottom",
+   "pt": "Base da Escada"
+  },
+  {
+   "i": 20,
+   "n": 204,
+   "som": "",
+   "en": "Ladder Top",
+   "pt": "Topo da Escada"
+  },
+  {
+   "i": 21,
+   "n": 205,
+   "som": "",
+   "en": "Generic Scenery",
+   "pt": "Cenário Genérico"
+  },
+  {
+   "i": 22,
+   "n": 250,
+   "som": "",
+   "en": "normal_dam",
+   "pt": "dano_normal"
+  },
+  {
+   "i": 23,
+   "n": 251,
+   "som": "",
+   "en": "laser",
+   "pt": "laser"
+  },
+  {
+   "i": 24,
+   "n": 252,
+   "som": "",
+   "en": "fire",
+   "pt": "fogo"
+  },
+  {
+   "i": 25,
+   "n": 253,
+   "som": "",
+   "en": "plasma",
+   "pt": "plasma"
+  },
+  {
+   "i": 26,
+   "n": 254,
+   "som": "",
+   "en": "electrical",
+   "pt": "elétrico"
+  },
+  {
+   "i": 27,
+   "n": 255,
+   "som": "",
+   "en": "emp",
+   "pt": "pem"
+  },
+  {
+   "i": 28,
+   "n": 256,
+   "som": "",
+   "en": "explosion",
+   "pt": "explosão"
+  },
+  {
+   "i": 29,
+   "n": 300,
+   "som": "",
+   "en": "None",
+   "pt": "Nenhum"
+  },
+  {
+   "i": 30,
+   "n": 301,
+   "som": "",
+   "en": "Rocket",
+   "pt": "Foguete"
+  },
+  {
+   "i": 31,
+   "n": 302,
+   "som": "",
+   "en": "Flamethrower Fuel",
+   "pt": "Combustível de Lança-Chamas"
+  },
+  {
+   "i": 32,
+   "n": 303,
+   "som": "",
+   "en": "C Energy Cell",
+   "pt": "Célula de Energia C"
+  },
+  {
+   "i": 33,
+   "n": 304,
+   "som": "",
+   "en": "D Energy Cell",
+   "pt": "Célula de Energia D"
+  },
+  {
+   "i": 34,
+   "n": 305,
+   "som": "",
+   "en": ".223",
+   "pt": ".223"
+  },
+  {
+   "i": 35,
+   "n": 306,
+   "som": "",
+   "en": "5mm",
+   "pt": "5mm"
+  },
+  {
+   "i": 36,
+   "n": 307,
+   "som": "",
+   "en": ".40 cal",
+   "pt": "Calibre .40"
+  },
+  {
+   "i": 37,
+   "n": 308,
+   "som": "",
+   "en": "10mm",
+   "pt": "10mm"
+  },
+  {
+   "i": 38,
+   "n": 309,
+   "som": "",
+   "en": ".44 cal",
+   "pt": "Calibre .44"
+  },
+  {
+   "i": 39,
+   "n": 310,
+   "som": "",
+   "en": "14mm",
+   "pt": "14mm"
+  },
+  {
+   "i": 40,
+   "n": 311,
+   "som": "",
+   "en": "12-gauge",
+   "pt": "Calibre 12"
+  },
+  {
+   "i": 41,
+   "n": 312,
+   "som": "",
+   "en": "9mm",
+   "pt": "9mm"
+  },
+  {
+   "i": 42,
+   "n": 313,
+   "som": "",
+   "en": "BB",
+   "pt": "BB"
+  },
+  {
+   "i": 43,
+   "n": 350,
+   "som": "",
+   "en": "Caucasian",
+   "pt": "Caucasiano"
+  },
+  {
+   "i": 44,
+   "n": 351,
+   "som": "",
+   "en": "African",
+   "pt": "Africano"
+  },
+  {
+   "i": 45,
+   "n": 400,
+   "som": "",
+   "en": "Biped",
+   "pt": "Bípede"
+  },
+  {
+   "i": 46,
+   "n": 401,
+   "som": "",
+   "en": "Quadruped",
+   "pt": "Quadrúpede"
+  },
+  {
+   "i": 47,
+   "n": 402,
+   "som": "",
+   "en": "Robotic",
+   "pt": "Robótico"
+  },
+  {
+   "i": 48,
+   "n": 450,
+   "som": "",
+   "en": "Men",
+   "pt": "Homens"
+  },
+  {
+   "i": 49,
+   "n": 451,
+   "som": "",
+   "en": "Women",
+   "pt": "Mulheres"
+  },
+  {
+   "i": 50,
+   "n": 452,
+   "som": "",
+   "en": "Children",
+   "pt": "Crianças"
+  },
+  {
+   "i": 51,
+   "n": 453,
+   "som": "",
+   "en": "Super Mutants",
+   "pt": "Supermutantes"
+  },
+  {
+   "i": 52,
+   "n": 454,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 53,
+   "n": 455,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 54,
+   "n": 456,
+   "som": "",
+   "en": "Radscorpions",
+   "pt": "Escorpiões Radioativos"
+  },
+  {
+   "i": 55,
+   "n": 457,
+   "som": "",
+   "en": "Rats",
+   "pt": "Ratos"
+  },
+  {
+   "i": 56,
+   "n": 458,
+   "som": "",
+   "en": "Floaters",
+   "pt": "Flutuadores"
+  },
+  {
+   "i": 57,
+   "n": 459,
+   "som": "",
+   "en": "Centaurs",
+   "pt": "Centauros"
+  },
+  {
+   "i": 58,
+   "n": 460,
+   "som": "",
+   "en": "Robots",
+   "pt": "Robôs"
+  },
+  {
+   "i": 59,
+   "n": 461,
+   "som": "",
+   "en": "Dogs",
+   "pt": "Cachorros"
+  },
+  {
+   "i": 60,
+   "n": 462,
+   "som": "",
+   "en": "Manti",
+   "pt": "Mantis"
+  },
+  {
+   "i": 61,
+   "n": 463,
+   "som": "",
+   "en": "DeathClaws",
+   "pt": "Destroçadores"
+  },
+  {
+   "i": 62,
+   "n": 464,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 63,
+   "n": 465,
+   "som": "",
+   "en": "This line shows the number of male humans you have killed during the course of your adventures.",
+   "pt": "Esta linha mostra o número de homens que você matou durante a sua aventura."
+  },
+  {
+   "i": 64,
+   "n": 466,
+   "som": "",
+   "en": "This line shows the number of female humans you have killed during the course of your adventures.",
+   "pt": "Esta linha mostra o número de mulheres que você matou durante a sua aventura."
+  },
+  {
+   "i": 65,
+   "n": 467,
+   "som": "",
+   "en": "This line shows the number of young human children you have killed during the course of your adventures.  You cad.",
+   "pt": "Esta linha mostra o número de crianças que você matou durante a sua aventura. Que baixeza."
+  },
+  {
+   "i": 66,
+   "n": 468,
+   "som": "",
+   "en": "The number of Super Mutants you have slain during the course of your adventures.",
+   "pt": "O número de Supermutantes que você abateu durante a sua aventura."
+  },
+  {
+   "i": 67,
+   "n": 469,
+   "som": "",
+   "en": "This line shows the number of male and female ghoul mutants you have killed during the course of your adventures.",
+   "pt": "Esta linha mostra o número de necróticos, homens e mulheres, que você matou durante a sua aventura."
+  },
+  {
+   "i": 68,
+   "n": 470,
+   "som": "",
+   "en": "This line shows the number of Brahmin (mutated cows) you have chopped up during your travels.",
+   "pt": "Esta linha mostra o número de Brahmin (vacas mutantes) que você esquartejou nas suas viagens."
+  },
+  {
+   "i": 69,
+   "n": 471,
+   "som": "",
+   "en": "The number of mutated Radscorpions that you have put to death during your adventure.",
+   "pt": "O número de Escorpiões Radioativos mutantes que você matou durante a sua aventura."
+  },
+  {
+   "i": 70,
+   "n": 472,
+   "som": "",
+   "en": "The number of rats you have killed.  Includes all members of the rat family.",
+   "pt": "O número de ratos que você matou. Inclui todos os membros da família dos ratos."
+  },
+  {
+   "i": 71,
+   "n": 473,
+   "som": "",
+   "en": "This is the number of mutant Floaters that you have put to death.",
+   "pt": "Este é o número de Flutuadores mutantes que você matou."
+  },
+  {
+   "i": 72,
+   "n": 474,
+   "som": "",
+   "en": "Your tally of dead mutant Centaurs.",
+   "pt": "A sua contagem de Centauros mutantes mortos."
+  },
+  {
+   "i": 73,
+   "n": 475,
+   "som": "",
+   "en": "This is the number of robots that you have destroyed or dismantled.",
+   "pt": "Este é o número de robôs que você destruiu ou desmontou."
+  },
+  {
+   "i": 74,
+   "n": 476,
+   "som": "",
+   "en": "The total number of dogs that you have sent to the great kennel in the sky.",
+   "pt": "O número total de cachorros que você mandou para o canil do além."
+  },
+  {
+   "i": 75,
+   "n": 477,
+   "som": "",
+   "en": "This line shows the total number of dead Manti, or large mutated mantis-like insects, that you have squashed so far.",
+   "pt": "Esta linha mostra o número total de Mantis, grandes insetos mutantes parecidos com louva-a-deus, que você esmagou até agora."
+  },
+  {
+   "i": 76,
+   "n": 478,
+   "som": "",
+   "en": "This line shows that you have slain the Deathclaw, and any of his spawn.",
+   "pt": "Esta linha mostra que você matou o Destroçador e toda a sua cria."
+  },
+  {
+   "i": 77,
+   "n": 479,
+   "som": "",
+   "en": "Not Displayed.  Error!",
+   "pt": "Não exibido. Erro!"
+  },
+  {
+   "i": 78,
+   "n": 480,
+   "som": "",
+   "en": "You see: %s.",
+   "pt": "Você vê: %s."
+  },
+  {
+   "i": 79,
+   "n": 485,
+   "som": "",
+   "en": "You search the %s.",
+   "pt": "Você revista: %s."
+  },
+  {
+   "i": 80,
+   "n": 486,
+   "som": "",
+   "en": "You close the %s.",
+   "pt": "Você fecha: %s."
+  },
+  {
+   "i": 81,
+   "n": 487,
+   "som": "",
+   "en": "It is locked.",
+   "pt": "Está trancado."
+  },
+  {
+   "i": 82,
+   "n": 490,
+   "som": "",
+   "en": "You see: %s.",
+   "pt": "Você vê: %s."
+  },
+  {
+   "i": 83,
+   "n": 491,
+   "som": "",
+   "en": "You see a dead: %s.",
+   "pt": "Você vê o corpo de: %s."
+  },
+  {
+   "i": 84,
+   "n": 492,
+   "som": "",
+   "en": "You see the remains of: %s.",
+   "pt": "Você vê os restos de: %s."
+  },
+  {
+   "i": 85,
+   "n": 493,
+   "som": "",
+   "en": "You see nothing out of the ordinary.",
+   "pt": "Você não vê nada de extraordinário."
+  },
+  {
+   "i": 86,
+   "n": 500,
+   "som": "",
+   "en": "Dead",
+   "pt": "Sem vida"
+  },
+  {
+   "i": 87,
+   "n": 501,
+   "som": "",
+   "en": "Almost Dead",
+   "pt": "À beira da morte"
+  },
+  {
+   "i": 88,
+   "n": 502,
+   "som": "",
+   "en": "Severely Wounded",
+   "pt": "Com ferimentos graves"
+  },
+  {
+   "i": 89,
+   "n": 503,
+   "som": "",
+   "en": "Wounded",
+   "pt": "Com ferimentos"
+  },
+  {
+   "i": 90,
+   "n": 504,
+   "som": "",
+   "en": "Unhurt",
+   "pt": "Sem um arranhão"
+  },
+  {
+   "i": 91,
+   "n": 518,
+   "som": "",
+   "en": "You look: %s ",
+   "pt": "Você parece estar: %s "
+  },
+  {
+   "i": 92,
+   "n": 519,
+   "som": "",
+   "en": "%s %s ",
+   "pt": "%s %s "
+  },
+  {
+   "i": 93,
+   "n": 520,
+   "som": "",
+   "en": "You look: %s.",
+   "pt": "Você parece estar: %s."
+  },
+  {
+   "i": 94,
+   "n": 521,
+   "som": "",
+   "en": "%s %s.",
+   "pt": "%s %s."
+  },
+  {
+   "i": 95,
+   "n": 522,
+   "som": "",
+   "en": "He looks: %s.",
+   "pt": "Ele parece estar: %s."
+  },
+  {
+   "i": 96,
+   "n": 523,
+   "som": "",
+   "en": "She looks: %s.",
+   "pt": "Ela parece estar: %s."
+  },
+  {
+   "i": 97,
+   "n": 524,
+   "som": "",
+   "en": "It looks: %s.",
+   "pt": "Parece estar: %s."
+  },
+  {
+   "i": 98,
+   "n": 525,
+   "som": "",
+   "en": "%s has %d/%d hps.",
+   "pt": "%s tem %d/%d PV."
+  },
+  {
+   "i": 99,
+   "n": 526,
+   "som": "",
+   "en": "It has %d/%d shots of %s.",
+   "pt": "Tem %d/%d tiros de %s."
+  },
+  {
+   "i": 100,
+   "n": 530,
+   "som": "",
+   "en": "and has crippled limbs.",
+   "pt": "e com membros aleijados."
+  },
+  {
+   "i": 101,
+   "n": 531,
+   "som": "",
+   "en": "but has crippled limbs.",
+   "pt": "mas com membros aleijados."
+  },
+  {
+   "i": 102,
+   "n": 532,
+   "som": "",
+   "en": "and have crippled limbs.",
+   "pt": "e com membros aleijados."
+  },
+  {
+   "i": 103,
+   "n": 533,
+   "som": "",
+   "en": "but have crippled limbs.",
+   "pt": "mas com membros aleijados."
+  },
+  {
+   "i": 104,
+   "n": 535,
+   "som": "",
+   "en": "He has %d/%d hps",
+   "pt": "Ele tem %d/%d PV"
+  },
+  {
+   "i": 105,
+   "n": 536,
+   "som": "",
+   "en": "She has %d/%d hps",
+   "pt": "Ela tem %d/%d PV"
+  },
+  {
+   "i": 106,
+   "n": 537,
+   "som": "",
+   "en": "It has %d/%d hps",
+   "pt": "Tem %d/%d PV"
+  },
+  {
+   "i": 107,
+   "n": 540,
+   "som": "",
+   "en": "It weighs %d pounds.",
+   "pt": "Pesa %d libras."
+  },
+  {
+   "i": 108,
+   "n": 541,
+   "som": "",
+   "en": "It weighs %d pound.",
+   "pt": "Pesa %d libra."
+  },
+  {
+   "i": 109,
+   "n": 544,
+   "som": "",
+   "en": ", ",
+   "pt": ", "
+  },
+  {
+   "i": 110,
+   "n": 545,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 111,
+   "n": 546,
+   "som": "",
+   "en": " and is wielding a %s.",
+   "pt": " e empunha: %s."
+  },
+  {
+   "i": 112,
+   "n": 547,
+   "som": "",
+   "en": " and is wielding a %s with %d/%d shots of %s.",
+   "pt": " e empunha: %s com %d/%d tiros de %s."
+  },
+  {
+   "i": 113,
+   "n": 550,
+   "som": "",
+   "en": "\\nError: lookup_val out of range!",
+   "pt": "\\nErro: lookup_val fora do intervalo!"
+  },
+  {
+   "i": 114,
+   "n": 551,
+   "som": "",
+   "en": "\\nError: obj_examine: proto_ptr failed!",
+   "pt": "\\nErro: obj_examine: proto_ptr falhou!"
+  },
+  {
+   "i": 115,
+   "n": 580,
+   "som": "",
+   "en": "You use the %s.",
+   "pt": "Você usa: %s."
+  },
+  {
+   "i": 116,
+   "n": 581,
+   "som": "",
+   "en": "You use the %s on %s.",
+   "pt": "Você usa: %s em %s."
+  },
+  {
+   "i": 117,
+   "n": 582,
+   "som": "",
+   "en": "That does nothing.",
+   "pt": "Isso não faz nada."
+  },
+  {
+   "i": 118,
+   "n": 583,
+   "som": "",
+   "en": "To your dismay, you realize that it is already dead.",
+   "pt": "Para a sua decepção, você percebe que já está morto."
+  },
+  {
+   "i": 119,
+   "n": 584,
+   "som": "",
+   "en": "As you reach down, you realize that it is already dead.",
+   "pt": "Ao se abaixar, você percebe que já morreu."
+  },
+  {
+   "i": 120,
+   "n": 585,
+   "som": "",
+   "en": "Alas, you are too late.",
+   "pt": "Que pena, é tarde demais."
+  },
+  {
+   "i": 121,
+   "n": 586,
+   "som": "",
+   "en": "That won't work on the dead.",
+   "pt": "Isso não funciona com mortos."
+  },
+  {
+   "i": 122,
+   "n": 587,
+   "som": "",
+   "en": "You light the flare.",
+   "pt": "Você acende a cápsula sinalizadora."
+  },
+  {
+   "i": 123,
+   "n": 588,
+   "som": "",
+   "en": "The flare is already lit.",
+   "pt": "A cápsula sinalizadora já está acesa."
+  },
+  {
+   "i": 124,
+   "n": 589,
+   "som": "",
+   "en": "You set the timer.",
+   "pt": "Você ajusta o timer."
+  },
+  {
+   "i": 125,
+   "n": 590,
+   "som": "",
+   "en": "The timer is already ticking!",
+   "pt": "O timer já está contando!"
+  },
+  {
+   "i": 126,
+   "n": 620,
+   "som": "",
+   "en": "You gain %d experience points for killing: %s.",
+   "pt": "Você ganha %d pontos de experiência por matar: %s."
+  },
+  {
+   "i": 127,
+   "n": 621,
+   "som": "",
+   "en": "%s you earn %d exp. points.",
+   "pt": "%s você ganha %d pontos de XP."
+  },
+  {
+   "i": 128,
+   "n": 622,
+   "som": "",
+   "en": "For defeating your enemies, ",
+   "pt": "Por derrotar os seus inimigos, "
+  },
+  {
+   "i": 129,
+   "n": 623,
+   "som": "",
+   "en": "For slaying your opponents, ",
+   "pt": "Por eliminar os seus adversários, "
+  },
+  {
+   "i": 130,
+   "n": 624,
+   "som": "",
+   "en": "You are victorious in combat, ",
+   "pt": "Vencendo o combate, "
+  },
+  {
+   "i": 131,
+   "n": 625,
+   "som": "",
+   "en": "For crushing your enemies, ",
+   "pt": "Por esmagar os seus inimigos, "
+  },
+  {
+   "i": 132,
+   "n": 626,
+   "som": "",
+   "en": "For destroying your enemies without taking a scratch, ",
+   "pt": "Por destruir os seus inimigos sem sofrer um arranhão, "
+  },
+  {
+   "i": 133,
+   "n": 650,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 134,
+   "n": 651,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 135,
+   "n": 652,
+   "som": "",
+   "en": "More",
+   "pt": "Mais"
+  },
+  {
+   "i": 136,
+   "n": 653,
+   "som": "",
+   "en": "[Back]",
+   "pt": "[Voltar]"
+  },
+  {
+   "i": 137,
+   "n": 654,
+   "som": "",
+   "en": "Back",
+   "pt": "Voltar"
+  },
+  {
+   "i": 138,
+   "n": 655,
+   "som": "",
+   "en": "Go on",
+   "pt": "Continuar"
+  },
+  {
+   "i": 139,
+   "n": 656,
+   "som": "",
+   "en": "Err...",
+   "pt": "Hã..."
+  },
+  {
+   "i": 140,
+   "n": 660,
+   "som": "",
+   "en": "You can't see there.",
+   "pt": "Você não consegue ver ali."
+  },
+  {
+   "i": 141,
+   "n": 661,
+   "som": "",
+   "en": "Too far away.",
+   "pt": "Longe demais."
+  },
+  {
+   "i": 142,
+   "n": 700,
+   "som": "",
+   "en": "You don't have enough action points.",
+   "pt": "Você não tem pontos de ação suficientes."
+  },
+  {
+   "i": 143,
+   "n": 800,
+   "som": "",
+   "en": "You read the book.",
+   "pt": "Você lê o livro."
+  },
+  {
+   "i": 144,
+   "n": 801,
+   "som": "",
+   "en": "You learn nothing new.",
+   "pt": "Você não aprende nada de novo."
+  },
+  {
+   "i": 145,
+   "n": 802,
+   "som": "",
+   "en": "You learn new science information.",
+   "pt": "Você aprende novas informações de ciência."
+  },
+  {
+   "i": 146,
+   "n": 803,
+   "som": "",
+   "en": "You learn a lot about repairing broken electronics.",
+   "pt": "Você aprende muito sobre como consertar eletrônicos quebrados."
+  },
+  {
+   "i": 147,
+   "n": 804,
+   "som": "",
+   "en": "You learn new ways to heal injury.",
+   "pt": "Você aprende novas formas de tratar ferimentos."
+  },
+  {
+   "i": 148,
+   "n": 805,
+   "som": "",
+   "en": "You learn how to handle your guns better.",
+   "pt": "Você aprende a manusear melhor as suas armas."
+  },
+  {
+   "i": 149,
+   "n": 806,
+   "som": "",
+   "en": "You learn a lot about wilderness survival.",
+   "pt": "Você aprende muito sobre sobrevivência na natureza."
+  },
+  {
+   "i": 150,
+   "n": 900,
+   "som": "",
+   "en": "The supplies in the Doctor's Bag run out.",
+   "pt": "Os suprimentos da Bolsa de Médico acabaram."
+  },
+  {
+   "i": 151,
+   "n": 901,
+   "som": "",
+   "en": "The supplies in the First Aid Kit run out.",
+   "pt": "Os suprimentos do Kit de Primeiros Socorros acabaram."
+  },
+  {
+   "i": 152,
+   "n": 902,
+   "som": "",
+   "en": "You cannot do that in combat.",
+   "pt": "Você não pode fazer isso em combate."
+  },
+  {
+   "i": 153,
+   "n": 903,
+   "som": "",
+   "en": "This person will not barter with you.",
+   "pt": "Esta pessoa não quer negociar com você."
+  },
+  {
+   "i": 154,
+   "n": 904,
+   "som": "",
+   "en": "This person has nothing to tell you about.",
+   "pt": "Esta pessoa não tem nada a lhe contar."
+  },
+  {
+   "i": 155,
+   "n": 905,
+   "som": "",
+   "en": "You cannot pick up that item. You are at your maximum weight capacity.",
+   "pt": "Você não pode pegar esse item. Você está no limite da capacidade de carga."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{100}{}{Você vê Theresa.}
+{101}{}{Olá, }
+{102}{}{. Como vai a sua jornada?}
+{103}{}{Está indo bem, valeu.}
+{104}{}{Não muito bem.}
+{105}{}{Hoogh!}
+{106}{}{Fico feliz em saber. Eu sabia que o mundo lá fora não podia ser tão ruim quanto todo mundo diz. Quer dizer, os nossos ancestrais viviam lá fora, certo? Mas aquele Supervisor paranoico não deixa a gente sair.}
+{107}{}{O Supervisor deve ter os motivos dele.}
+{108}{}{Na verdade, lá fora é bem ruim.}
+{109}{}{Você tem razão, o mundo lá fora não é tão ruim assim.}
+{110}{}{O Supervisor só está tentando nos proteger. O mundo lá fora é perigoso para quem não está preparado.}
+{111}{}{Ah, sinto muito por isso. Espero que você encontre o chip logo.}
+{112}{}{Não deve ser problema.}
+{113}{}{Com todos os perigos que estou enfrentando, pode demorar um pouco.}
+{114}{}{Hmm. Acho que foi esperar demais que o mundo lá fora tivesse te ensinado a se comunicar. Ah, deixa pra lá.}
+{115}{}{E aposto que ele escolheu você para ir lá fora porque sabia que você está na mão dele! Ele só não quer abrir mão do controle que tem sobre nós!}
+{116}{}{Eu me ofendo com esse comentário!}
+{117}{}{Na verdade, acho que ele acredita que não há motivo para arriscar a sobrevivência lá fora enquanto ainda é seguro aqui dentro.}
+{118}{}{Hmm. Pelo que li, lá fora não é tão perigoso assim. Mas imagino que você saiba melhor do que eu, não é?}
+{119}{}{Eu sabia que lá fora não podia ser tão ruim. Por isso venho tentando convencer algumas pessoas a sair comigo. Acho que temos mais chance de sobreviver lá.}
+{120}{}{O que você anda fumando?!}
+{121}{}{Provavelmente é uma boa ideia.}
+{122}{}{Pode ser. Eu sempre achei que ele só gostava de mandar. Mas acho que ele não seria o Supervisor se não se preocupasse de verdade com o nosso bem-estar, não é? Acho que devemos esperar e ver se você consegue achar o chip.}
+{123}{}{Fica tranquila, eu cuido disso.}
+{124}{}{Ah, fala sério! Acorda! Se ele acha o mundo lá fora tão perigoso, por que mandou você para lá? Esse homem tem mania de controle. Você é uma ferramenta idiota e nem percebe!}
+{125}{}{Sinceramente, se ele achasse mesmo que lá fora é tão perigoso, teria mandado uma equipe inteira com armas e equipamento, e não só você. Mas você é o peão dele, já que ele não quer que ninguém perceba o que está perdendo.}
+{126}{}{Ah, fala sério! Você acha mesmo que dá para viver neste Refúgio geração após geração? Talvez você ache um chip novo, mas o que acontece quando a próxima coisa quebrar? E a seguinte?}
+{127}{}{Hum. Acho que você tem razão.}
+{128}{}{Talvez a gente não possa ficar aqui para sempre. Mas sair para o mundo sem preparação e sem o consentimento do grupo não é a resposta.}
+{129}{}{Muitos de nós pensam assim. Por isso estamos planejando levar alguns suprimentos e partir daqui a alguns dias. Ei, você tem algum conselho para nós?}
+{130}{}{Desculpe, não encontrei muita coisa lá fora.}
+{131}{}{Vocês poderiam ir a uma vilinha chamada Shady Sands, a alguns dias a leste. Talvez eles ajudem.}
+{132}{}{Certo. Bem, valeu.}
+{133}{}{Ah, vai embora! Não precisamos da ajuda de um dos peões do Supervisor!}
+{134}{}{Boas-vindas à nossa reunião! Como o Supervisor escolheu você para sair, talvez possa nos dar alguns conselhos antes de também partirmos para o mundo lá fora.}
+{135}{}{Não beba água brilhante.}
+{136}{}{É... não vão.}
+{137}{}{Acho que os seus planos de partir são imprudentes.}
+{138}{}{Hoooot!}
+{139}{}{Muito obrigada. Dá para ver que você vai ser uma grande ajuda. Por que você não vai embora logo?}
+{140}{}{Desculpe, estou aqui para ouvir tudo isso.}
+{141}{}{Tudo bem, então.}
+{142}{}{Sério? Considerando a nossa situação, a falta de água e o propósito original deste Refúgio, por que você acha que devemos ficar?}
+{143}{}{É só uma má ideia, só isso.}
+{144}{}{O mundo lá fora é perigoso demais para quem não está preparado. O melhor é ter tempo para fazer os preparativos certos antes de partir. O Supervisor está tentando dar ao Refúgio esse tempo de que ele precisa.}
+{145}{}{Bem, considerando que você tem alguma experiência lá fora, talvez tenha pontos valiosos a apresentar.}
+{146}{}{Lá fora é perigoso e hostil demais. Vocês não durariam muito.}
+{147}{}{Só preciso de um pouco mais de tempo para achar o chip de água.}
+{148}{}{Se você não nos der bons motivos para não partirmos, não vamos ficar aqui esperando para morrer envenenados pela água. Por favor, não fique no nosso caminho.}
+{149}{}{Desculpem, pessoal, mas não posso deixar vocês fazerem isso.}
+{150}{}{Muito bem. A escolha é de vocês.}
+{151}{}{É só questão de tempo até a água acabar aqui. Mas o Refúgio nunca foi feito para manter as pessoas aqui dentro para sempre! Temos gente e suprimentos para sair agora. Temos mais chance lá fora.}
+{152}{}{Lá fora é perigoso demais.}
+{153}{}{O Refúgio foi feito para soltar os seus habitantes todos juntos, como um grupo, e não como um bando pequeno que seria rapidamente dominado.}
+{154}{}{Hmm. Talvez você tenha razão. Provavelmente há outros sobreviventes lá fora, e eles também podem ser hostis. Acho que vamos precisar esperar que todos estejam prontos.}
+{155}{}{Agora estamos bem preparados. Temos equipamento e treinamento nos simuladores. Alguns perigos lá fora são melhores do que morrer devagar de sede!}
+{156}{}{Desculpe, não posso deixar vocês partirem agora.}
+{157}{}{Bem, boa sorte então.}
+{158}{}{Não gosto disso, mas acho que vamos esperar até que todos estejam prontos para partir juntos.}
+{159}{}{É o melhor. Confie em mim, eu sei o que estou dizendo.}
+{160}{}{Obrigada a todos por virem de novo.}
+{161}{}{Os nossos planos continuam avançando.}
+{162}{}{Estamos ganhando mais adeptos a cada semana.}
+{163}{}{Logo teremos acesso ao equipamento de que precisamos.}
+{164}{}{O chip de água ainda não foi encontrado. Precisamos partir logo.}
+{165}{}{O Supervisor não pode se opor a um grupo tão grande.}
+{166}{}{Tenham paciência. Só precisaremos esperar mais algumas semanas.}
+{167}{}{Então, finalmente estaremos livres do Refúgio e do Supervisor.}
+{168}{}{Lembrem-se de praticar as suas habilidades de vida ao ar livre nos simuladores!}
+{169}{}{Fiquem bem, pessoal.}
+{170}{}{Por favor, corra e encontre o chip de água. Não podemos esperar muito mais.}
+{171}{}{Podem deixar, eu vou.}
+{172}{}{Eu não achei que você conseguiria, mas fez um bom trabalho. Obrigada por nos salvar a todos.}
+{173}{}{Você ganhou 750 pontos de experiência por acalmar pacificamente a facção revolucionária do Refúgio.}
+{174}{}{Traição! Por que você voltou aqui? Agora todo mundo vai morrer!}
+{175}{}{Já falamos sobre isso antes. Deixe-nos em paz.}
+
+# Theresa's tell-me-abouts
+{1000}{}{Chip}
+{1001}{}{Refúgio}
+{1002}{}{Guerra}
+{1003}{}{Lá fora}
+{1004}{}{Supervisor}
+{1005}{}{Água}
+{1006}{}{Chip de água}
+
+{1100}{}{Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes.}
+{1101}{}{O Refúgio foi nosso lar por muito tempo, mas agora é hora de seguirmos o nosso caminho lá fora.}
+{1102}{}{Acho que aprendemos a lição. É hora de construir um mundo novo, e não de nos preocuparmos com o antigo.}
+{1103}{}{É lá fora que devemos estar! É a grande aventura, recomeçar e viver com as nossas próprias habilidades e inteligência!}
+{1104}{}{Ele está preso ao passado. Não aceita que é hora de construirmos o nosso próprio futuro.}
+{1105}{}{Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes.}
+{1106}{}{Sem ele, não teremos água potável. Precisamos acabar com a nossa dependência desse tipo de equipamento e nos tornar autossuficientes.}

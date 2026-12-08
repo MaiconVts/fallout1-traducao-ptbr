@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/FIELDA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a shimmering force field.",
+   "pt": "Você vê um campo de força cintilante."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/VLASER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Laser fire strikes from the south end of the corridor!",
+   "pt": "Tiros de laser vêm da extremidade sul do corredor!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You notice a small trip plate at your feet.",
+   "pt": "Você nota uma pequena placa de pressão aos seus pés."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " Your knowledge of traps leads you to believe that this is a trigger of\r\n some kind.",
+   "pt": " O seu conhecimento de armadilhas faz você acreditar que isso é algum tipo de gatilho."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You carefully sever the pressure springs on the trip plate.",
+   "pt": "Você corta com cuidado as molas de pressão da placa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You're not quite sure how to prevent the plate from triggering.",
+   "pt": "Você não tem muita certeza de como impedir que a placa dispare."
+  }
+ ]
+}

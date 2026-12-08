@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/RUBCHIP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You are able to determine that the Command and the Control Center\r\n is definitely buried under even more rock. You will have to look for\r\n the water chip elsewhere.",
+   "pt": "Você consegue concluir que o Centro de Comando e Controle está soterrado sob ainda mais rocha. Vai ter que procurar o chip de água em outro lugar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The large amount of rubble blocking this corridor looks impressive.\r\n You don't think that it can be moved, even with high yield explosives.",
+   "pt": "A enorme quantidade de entulho que bloqueia este corredor impressiona. Você acha que não dá para movê-lo, nem com explosivos de alto rendimento."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganhou "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " experience points.",
+   "pt": " pontos de experiência."
+  }
+ ]
+}

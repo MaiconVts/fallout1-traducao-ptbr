@@ -1,0 +1,19 @@
+{
+ "arquivo": "CUTS/NAR_13.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "The ghouls of Necropolis learn how to maintain the repaired water pump,  and eventually rediscover many lost secrets of engineering.",
+   "pt": "Os necróticos de Necropolis aprendem a manter a bomba d'água consertada e, com o tempo, redescobrem muitos segredos perdidos da engenharia."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "They form a business selling this technology to other towns.",
+   "pt": "Eles abrem um negócio, vendendo essa tecnologia para outras cidades."
+  }
+ ]
+}

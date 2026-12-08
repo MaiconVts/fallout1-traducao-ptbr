@@ -1,0 +1,187 @@
+{
+ "arquivo": "DIALOG/MARNEY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Dr. Solone, M.D.",
+   "pt": "Você vê o Dr. Solone, médico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Nurse Marney.",
+   "pt": "Você vê a Enfermeira Marney."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a doctor.",
+   "pt": "Você vê um médico."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a nurse.",
+   "pt": "Você vê uma enfermeira."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Welcome. How might I help you today?",
+   "pt": "Boas-vindas. Como posso ajudar hoje?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hurrgh.",
+   "pt": "Urrgh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm hurt. Can you fix me up?",
+   "pt": "Estou com ferimentos. Pode me consertar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can you teach me about medicine?",
+   "pt": "Pode me ensinar sobre medicina?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yes, I see that you are suffering from some damage. This\r\n may take some time. Would you like me to try to mend your\r\n wounds?",
+   "pt": "Sim, vejo que você sofreu alguns danos. Isso pode levar algum tempo. Quer que eu tente tratar os seus ferimentos?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nuh uh.",
+   "pt": "Nã-ã."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yes, please.",
+   "pt": "Sim, por favor."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No, thank you.",
+   "pt": "Não, agradeço."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "There you go. That should have you all set. Please be more\r\n careful out there.",
+   "pt": "Pronto. Isso deve deixar você em ordem. Por favor, tenha mais cuidado lá fora."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You're good at that. Can you teach me about trauma care?",
+   "pt": "Você é competente nisso. Pode me ensinar sobre cuidados com traumas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Okay. Thank you.",
+   "pt": "Certo. Agradeço."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I can teach you a little. But it will take several hours. Are you\r\n willing to stay?",
+   "pt": "Posso ensinar um pouco. Mas vai levar várias horas. Você topa ficar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry, too busy.",
+   "pt": "Desculpe, estou sem tempo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You are a very good student. I hope you remain on our\r\n side. Good bye.",
+   "pt": "Você aprende muito bem. Espero que continue do nosso lado. Até logo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "As you wish. Good luck out there.",
+   "pt": "Como quiser. Boa sorte lá fora."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I can teach you a little, but not much. It will take some time.\r\n Are you willing to stay?",
+   "pt": "Posso ensinar um pouco, mas não muito. Vai levar algum tempo. Você topa ficar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm sorry, but I lack extra time.",
+   "pt": "Sinto muito, mas não tenho tempo sobrando."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You are an excellent student. Good luck to you.",
+   "pt": "Você tem muito talento. Boa sorte."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nothing right now. Thanks though.",
+   "pt": "Nada por enquanto. Mas agradeço."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+#
+#   Messages from trait.c
+#
+#
+#   TRAIT NAMES
+#
+{100}{}{Metabolismo Acelerado}
+{101}{}{Bruiser}
+{102}{}{Porte Pequeno}
+{103}{}{Mão Dominante}
+{104}{}{Sutileza}
+{105}{}{Kamikaze}
+{106}{}{Mão Pesada}
+{107}{}{Tiro Rápido}
+{108}{}{Caos Sangrento}
+{109}{}{Azarado}
+{110}{}{Bom Coração}
+{111}{}{Depend. de Narcos}
+{112}{}{Resistente a Narcos}
+{113}{}{Notívago}
+{114}{}{Habilidoso}
+{115}{}{Superdotado}
+#
+#   TRAIT DESCRIPTIONS
+#
+{200}{}{Seu metabolismo é o dobro do normal.  Isso significa que você resiste bem menos à radiação e a venenos, mas o seu corpo cura mais rápido.}
+{201}{}{Mais devagar, mas com mais corpo.  Você pode acertar menos, mas quem apanhar vai sentir!  Seus pontos de ação totais diminuem, mas a sua Força aumenta.}
+{202}{}{Você não é tão grande quanto os outros habitantes do Refúgio, mas isso nunca atrasou você.  Você carrega menos peso, mas é mais ágil.}
+{203}{}{Uma das suas mãos é muito dominante.  Você se sai muito bem com armas de uma mão, mas armas de duas mãos viram um problema.}
+{204}{}{Os seus ataques têm muita sutileza.  Você causa menos dano, mas provoca mais acertos críticos.}
+{205}{}{Sem prestar atenção em nenhuma ameaça, você age bem mais rápido no turno.  Isso reduz a sua classe de armadura ao que você está vestindo, mas a sua sequência no turno de combate fica muito mais rápida.}
+{206}{}{Você bate mais forte, não melhor.  Seus ataques são muito brutais, mas sem sutileza.  Você raramente causa um bom crítico, mas sempre causa mais dano corpo a corpo.}
+{207}{}{Você não tem tempo para mirar um ataque direcionado, porque ataca mais rápido que as pessoas normais.  Usar uma arma custa um ponto de ação a menos.}
+{208}{}{Por algum capricho do destino, as pessoas à sua volta morrem de forma violenta.  Você sempre vê o pior jeito de uma pessoa morrer.}
+{209}{}{A parte boa é que todos à sua volta têm mais falhas críticas em combate; a parte ruim é que você também!}
+{210}{}{Você estudou perícias menos combativas enquanto crescia.  Suas perícias de combate começam em um nível mais baixo, mas Primeiros Socorros, Médico, Oratória e Negociação melhoram bastante.}
+{211}{}{Você sente desejo por Narcos com mais facilidade.  Sua chance de desejá-los é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
+{212}{}{Os Narcos afetam você só pela metade do tempo normal, mas a sua chance de desejá-los também é só 50% do normal.}
+{213}{}{Como Notívago, você fica mais alerta quando o sol se põe.  Sua Inteligência e sua Percepção melhoram à noite, mas ficam embotadas durante o dia.}
+{214}{}{Como você passou mais tempo aprimorando suas perícias do que uma pessoa normal, começa com níveis de perícia melhores.  Em troca, você ganha menos habilidades extras.  Você ganha uma vantagem a cada quatro níveis.}
+{215}{}{Você tem mais habilidades inatas que a maioria, então não passou tanto tempo aprimorando suas perícias.  Cada um dos seus atributos principais ganha +1, mas você começa com -10% em todas as perícias e recebe 5 pontos de perícia a menos por nível.}
+

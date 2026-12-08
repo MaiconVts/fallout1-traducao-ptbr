@@ -1,0 +1,663 @@
+{
+ "arquivo": "DIALOG/GENCHAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": " experience points.",
+   "pt": " pontos de experiência."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh oh!",
+   "pt": "Ih!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Click!",
+   "pt": "Clique!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Opps!",
+   "pt": "Opa!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ouch!",
+   "pt": "Ai!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "See ya' around.",
+   "pt": "A gente se vê por aí."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Take it sleazy.",
+   "pt": "Vai na manha, malandro."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's been fun.",
+   "pt": "Foi divertido."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": " skill points in Small Guns.",
+   "pt": " pontos de perícia em Armas Pequenas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": " skill points in Big Guns.",
+   "pt": " pontos de perícia em Armas Pesadas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": " skill points in Energy Weapons.",
+   "pt": " pontos de perícia em Armas de Energia."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": " skill points in Unarmed Combat.",
+   "pt": " pontos de perícia em Desarmado."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": " skill points in Melee Weapons.",
+   "pt": " pontos de perícia em Armas Brancas."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": " skill points in Throwing.",
+   "pt": " pontos de perícia em Arremesso."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": " skill points in First Aid.",
+   "pt": " pontos de perícia em Primeiros Socorros."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " skill points in Doctor.",
+   "pt": " pontos de perícia em Médico."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": " skill points in Sneak.",
+   "pt": " pontos de perícia em Furtividade."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": " skill points in Steal.",
+   "pt": " pontos de perícia em Roubar."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": " skill points in Lockpick.",
+   "pt": " pontos de perícia em Arrombamento."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": " skill points in Traps.",
+   "pt": " pontos de perícia em Armadilhas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": " skill points in Science.",
+   "pt": " pontos de perícia em Ciência."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": " skill points in Repair.",
+   "pt": " pontos de perícia em Consertar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": " skill points in Speech.",
+   "pt": " pontos de perícia em Oratória."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": " skill points in Barter.",
+   "pt": " pontos de perícia em Negociação."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": " skill points in Gambling.",
+   "pt": " pontos de perícia em Apostas."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": " skill points in Outdoorsman.",
+   "pt": " pontos de perícia em Natureba."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You gain a skill point in Small Guns.",
+   "pt": "Você ganha um ponto de perícia em Armas Pequenas."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You gain a skill point in Big Guns.",
+   "pt": "Você ganha um ponto de perícia em Armas Pesadas."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You gain a skill point in Energy Weapons.",
+   "pt": "Você ganha um ponto de perícia em Armas de Energia."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You gain a skill point in Unarmed Combat.",
+   "pt": "Você ganha um ponto de perícia em Desarmado."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You gain a skill point in Melee Weapons.",
+   "pt": "Você ganha um ponto de perícia em Armas Brancas."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You gain a skill point in Throwing.",
+   "pt": "Você ganha um ponto de perícia em Arremesso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You gain a skill point in First Aid.",
+   "pt": "Você ganha um ponto de perícia em Primeiros Socorros."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You gain a skill point in Doctor.",
+   "pt": "Você ganha um ponto de perícia em Médico."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You gain a skill point in Sneak.",
+   "pt": "Você ganha um ponto de perícia em Furtividade."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You gain a skill point in Steal.",
+   "pt": "Você ganha um ponto de perícia em Roubar."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You gain a skill point in Lockpick.",
+   "pt": "Você ganha um ponto de perícia em Arrombamento."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You gain a skill point in Traps.",
+   "pt": "Você ganha um ponto de perícia em Armadilhas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You gain a skill point in Science.",
+   "pt": "Você ganha um ponto de perícia em Ciência."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You gain a skill point in Repair.",
+   "pt": "Você ganha um ponto de perícia em Consertar."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You gain a skill point in Speech.",
+   "pt": "Você ganha um ponto de perícia em Oratória."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You gain a skill point in Barter.",
+   "pt": "Você ganha um ponto de perícia em Negociação."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You gain a skill point in Gambling.",
+   "pt": "Você ganha um ponto de perícia em Apostas."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You gain a skill point in Outdoorsman.",
+   "pt": "Você ganha um ponto de perícia em Natureba."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Your Strength is increased by ",
+   "pt": "Sua Força aumentou em "
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Your Perception is increased by ",
+   "pt": "Sua Percepção aumentou em "
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Your Endurance is increased by ",
+   "pt": "Sua Resistência aumentou em "
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Your Charisma is increased by ",
+   "pt": "Seu Carisma aumentou em "
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Your Intelligence is increased by ",
+   "pt": "Sua Inteligência aumentou em "
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Your Agility is increased by ",
+   "pt": "Sua Agilidade aumentou em "
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Your Luck is increased by ",
+   "pt": "Sua Sorte aumentou em "
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "points.",
+   "pt": "pontos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Your Strength is increased by a point.",
+   "pt": "Sua Força aumentou em um ponto."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Your Perception is increased by a point.",
+   "pt": "Sua Percepção aumentou em um ponto."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Your Endurance is increased by a point.",
+   "pt": "Sua Resistência aumentou em um ponto."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Your Charisma is increased by a point.",
+   "pt": "Seu Carisma aumentou em um ponto."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Your Intelligence is increased by a point.",
+   "pt": "Sua Inteligência aumentou em um ponto."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Your Agility is increased by a point.",
+   "pt": "Sua Agilidade aumentou em um ponto."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Your Luck is increased by a point.",
+   "pt": "Sua Sorte aumentou em um ponto."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Thanks for nothing.",
+   "pt": "Valeu por nada."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Aradesh is furious and refuses to talk to you any more.",
+   "pt": "Aradesh está furioso e se recusa a falar com você."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I believe the Master wishes to speak with you.",
+   "pt": "Creio que o Mestre deseja falar com você."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You shall pay for your BLASPHEMY!",
+   "pt": "Você pagará pela sua BLASFÊMIA!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "This robot seems to be inoperable. This is possibly due to the lack of power.",
+   "pt": "Este robô parece estar inoperante. Possivelmente por falta de energia."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You see nothing special about this robot.",
+   "pt": "Você não vê nada de especial neste robô."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "This Blade refuses to talk to you.",
+   "pt": "Este Blade se recusa a falar com você."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "The suitcase is sealed and unopenable.",
+   "pt": "A mala está lacrada e não pode ser aberta."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Please, we must hurry. We don't have time to speak.",
+   "pt": "Por favor, precisamos nos apressar. Não temos tempo para conversar."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Only Morpheus has the key to this door. I must leave now to let Nicole\r\n know what is going on here.",
+   "pt": "Só o Morpheus tem a chave desta porta. Preciso ir agora para avisar a Nicole do que está acontecendo aqui."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Please, I have to get away from here before they find out who I am.",
+   "pt": "Por favor, preciso sair daqui antes que descubram quem eu sou."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You fail to steal anything and wonder if you got caught.",
+   "pt": "Você não consegue roubar nada e fica na dúvida se alguém percebeu."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "The Brotherhood members have caught you stealing.",
+   "pt": "Os membros da Irmandade pegaram você roubando."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Lets rock!",
+   "pt": "Vamos nessa!"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Looks like you could use some assistance.",
+   "pt": "Parece que você precisa de ajuda."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I will help thee.",
+   "pt": "Eu te ajudarei."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I don't talk much.",
+   "pt": "Eu não falo muito."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You hear over the loud speaker: Warning! Intruder Alert.",
+   "pt": "Você ouve pelo alto-falante: Atenção! Alerta de intruso."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "The goo has slowed down the transmission of your keystrokes.",
+   "pt": "A gosma atrasou a transmissão das suas teclas digitadas."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "The radscorpions are now sealed in their cave.",
+   "pt": "Os Escorpiões Radioativos agora estão trancados na caverna deles."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "The cave mouth beckons you deeper into the lair of the radscorpions.",
+   "pt": "A boca da caverna chama você para dentro do covil dos Escorpiões Radioativos."
+  },
+  {
+   "i": 90,
+   "n": 200,
+   "som": "",
+   "en": "You see a horribly damaged emitter field.",
+   "pt": "Você vê um campo emissor horrivelmente danificado."
+  },
+  {
+   "i": 91,
+   "n": 201,
+   "som": "",
+   "en": "The emitter is too damaged to use.",
+   "pt": "O emissor está danificado demais para ser usado."
+  },
+  {
+   "i": 92,
+   "n": 202,
+   "som": "",
+   "en": "The emitter to too damaged to repair.",
+   "pt": "O emissor está danificado demais para ser consertado."
+  },
+  {
+   "i": 93,
+   "n": 203,
+   "som": "",
+   "en": "You notice that the field is damaged enough to walk through.",
+   "pt": "Você nota que o campo está danificado o bastante para ser atravessado."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "arquivo": "GAME/DBOX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "YES",
+   "pt": "SIM"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "NO",
+   "pt": "NÃO"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "CANCEL",
+   "pt": "CANCELAR"
+  }
+ ]
+}

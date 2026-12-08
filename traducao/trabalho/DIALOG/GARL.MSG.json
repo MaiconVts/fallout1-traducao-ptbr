@@ -1,0 +1,880 @@
+{
+ "arquivo": "DIALOG/GARL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see before you, Garl, leader of the Raiders.",
+   "pt": "Diante de você está Garl, líder dos Invasores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You think you can come here without challenge?\r\n This, the home of your deadliest enemies? We will\r\n see you dead. I will personally tear your heart\r\n out of your chest and eat it before my proud\r\n warriors!",
+   "pt": "Acha que pode vir aqui sem ser desafiado? Esta é a casa dos seus piores inimigos! Vamos acabar com você. Eu mesmo arrancarei o seu coração do peito e o comerei diante dos meus orgulhosos guerreiros!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I killed you!",
+   "pt": "Eu matei você!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't get it.",
+   "pt": "Não entendi."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yes, you did. I've come back to haunt you.",
+   "pt": "Matou, sim. Voltei para assombrar você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You should not have done that.",
+   "pt": "Você não devia ter feito isso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I killed you!",
+   "pt": "Eu matei você!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I don't get it.",
+   "pt": "Não entendi."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yes, you did. I've come back to haunt you.",
+   "pt": "Matou, sim. Voltei para assombrar você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You should not have done that.",
+   "pt": "Você não devia ter feito isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You would if you were my father, but you are not.\r\n You look like he did, but act different. No image\r\n of him remains to this day. You will just have to\r\n be removed.",
+   "pt": "Entenderia, se fosse meu pai, mas não é. Você se parece com ele, mas age diferente. Nenhuma imagem dele resta até hoje. Terei de eliminar você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I don't believe it! I can't believe it!",
+   "pt": "Não acredito! Não consigo acreditar!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Believe this buddy, and you're about to join me in Hell!",
+   "pt": "Acredite nisto, amigo: você está prestes a se juntar a mim no Inferno!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Don't tell me what I should have done, father. I rule the\r\n Khans now, and you are but worm meat.",
+   "pt": "Não me diga o que eu devia ter feito, pai. Agora eu governo os Khans, e você não passa de comida de verme."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I still live.",
+   "pt": "Eu ainda vivo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I should have killed you when you were a child.",
+   "pt": "Eu devia ter matado você quando era criança."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Don't tell me what I should have done, father. I rule the\r\n Khans now, and you are but worm meat.",
+   "pt": "Não me diga o que eu devia ter feito, pai. Agora eu governo os Khans, e você não passa de comida de verme."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I still live.",
+   "pt": "Eu ainda vivo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I should have killed you when you were a child.",
+   "pt": "Eu devia ter matado você quando era criança."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You should have. Now it's too late. I am Garl Death-Hand.\r\n I rule the Khans. You should be dead in your grave, and\r\n you will be again!",
+   "pt": "Devia, sim. Agora é tarde demais. Eu sou Garl Death-Hand. Eu governo os Khans. O seu lugar é na cova, e você vai voltar para ela!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I can see you standing before me, but I don't believe\r\n it. What do you want?",
+   "pt": "Vejo você aí diante de mim, mas não acredito. O que você quer?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I want the girl set free. Now.",
+   "pt": "Quero que a garota seja libertada. Agora."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I want you to step down.",
+   "pt": "Quero que você renuncie."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I want riches to buy my way into Heaven.",
+   "pt": "Quero riquezas para comprar a minha entrada no Céu."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Pledge that you shall return to the grave, and it shall\r\n be so.",
+   "pt": "Jure que voltará para a cova, e assim será."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I swear that I will leave.",
+   "pt": "Juro que vou embora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "So be it. Release the Shady Sands woman and escort\r\n this one out of here . . .",
+   "pt": "Que seja. Soltem a mulher de Shady Sands e acompanhem esta pessoa até a saída..."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You don't rule here. You don't belong here. Death\r\n to the walking dead!",
+   "pt": "Você não manda aqui. Você não pertence a este lugar. Morte aos mortos-vivos!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Never!",
+   "pt": "Nunca!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "That's what I like. Initiative. But you should not have\r\n killed them without my orders. I don't like too much\r\n initiative.",
+   "pt": "É disso que eu gosto. Iniciativa. Mas você não devia tê-los matado sem as minhas ordens. Não gosto de iniciativa demais."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I want you to set the girl free.",
+   "pt": "Quero que liberte a garota."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I want you to die.",
+   "pt": "Quero que você morra."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I've come in peace to negotiate the release of Tandi.",
+   "pt": "Vim em paz negociar a libertação de Tandi."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hngh!",
+   "pt": "Hngh!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What makes you think I have her?",
+   "pt": "O que faz você pensar que estou com ela?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I know you do. I followed you here.",
+   "pt": "Eu sei que está. Segui você até aqui."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "One of your followers told me.",
+   "pt": "Um dos seus seguidores me contou."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I know.",
+   "pt": "Eu sei."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I hate it when they do that. I will have to make that\r\n loudmouth pay for his crimes. After I finish up with you.",
+   "pt": "Odeio quando fazem isso. Vou ter que fazer aquele linguarudo pagar pelos crimes dele. Depois que eu acabar com você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Hmmm. Well, then. What do you offer for her release?",
+   "pt": "Hmmm. Bem, então. O que você oferece pela libertação dela?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I represent a threat you don't even understand. Do you really\r\n want to risk our wrath.",
+   "pt": "Represento uma ameaça que você nem compreende. Quer mesmo arriscar a nossa ira?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I will give you something of equal value.",
+   "pt": "Darei algo de igual valor."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "It would be good for your eternal soul.",
+   "pt": "Faria bem à sua alma eterna."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Your blood, spilled on the ground.",
+   "pt": "O seu sangue, derramado no chão."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Hmmm. For some reason, I believe you. You may take the\r\n girl, but do not return unless you seek our wrath.",
+   "pt": "Hmmm. Por algum motivo, eu acredito em você. Pode levar a garota, mas não volte, a menos que busque a nossa ira."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Ha! You should not threaten your betters.",
+   "pt": "Ha! Você não deve ameaçar quem é melhor que você."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "It must be valuable indeed. Show me.",
+   "pt": "Deve ser mesmo valioso. Mostre."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "It pleases me. You may take the girl, but do not return.",
+   "pt": "Isso me agrada. Pode levar a garota, mas não volte."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Your bribe is not worth my time. Kill him.",
+   "pt": "O seu suborno não vale o meu tempo. Matem."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You think a man such as I believes in the afterlife?\r\n This world is dying, and I shall take what I want!\r\n You will never realize the strength required to make\r\n such a decision!",
+   "pt": "Acha que um homem como eu acredita em vida após a morte? Este mundo está morrendo, e eu tomarei o que quero! Você nunca compreenderá a força necessária para tomar uma decisão dessas!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I want the girl.",
+   "pt": "Quero a garota."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Lorrk.",
+   "pt": "Lorrk."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Then you disturb me. Leave.",
+   "pt": "Então você me incomoda. Vá embora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You are barely tolerated by us. Why should we give\r\n one of our most prized possessions to you?",
+   "pt": "Mal toleramos você. Por que daríamos a você um de nossos bens mais valiosos?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "It is only right.",
+   "pt": "Seria justo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I have something of equal value.",
+   "pt": "Tenho algo de igual valor."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You will be allowed to live.",
+   "pt": "Você terá permissão para viver."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Right?! I determine what is right around here. You\r\n are treading on dangerous ground.",
+   "pt": "Justo?! Quem determina o que é justo por aqui sou eu. Você está pisando em terreno perigoso."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I'm sorry.",
+   "pt": "Sinto muito."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Why should I care? I'm taking the girl.",
+   "pt": "Por que eu deveria me importar? Vou levar a garota."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yes, indeed you are. I don't tolerate frightened\r\n curs that have no backbone. And what we don't\r\n tolerate, we destroy. Kill him.",
+   "pt": "Sim, de fato vai. Não tolero cachorros covardes sem espinha dorsal. E o que não toleramos, destruímos. Matem."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Would you be willing to fight me over her?",
+   "pt": "Você aceitaria lutar comigo por ela?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No, I'm a lover, not a fighter.",
+   "pt": "Não, eu prefiro amar a lutar."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Of course. Right now, just you and me.",
+   "pt": "Claro. Agora mesmo, só você e eu."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I'll take you and your whole gang on.",
+   "pt": "Enfrento você e a sua gangue inteira."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Fine. We shall settle this with no weapons. Knock me\r\n out, and I'll let you take the woman and leave. I\r\n knock you out, you leave without her.",
+   "pt": "Muito bem. Resolveremos isto sem armas. Se você me nocautear, deixo que leve a mulher e vá embora. Se eu nocautear você, vai embora sem ela."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "This will be interesting, but not very sporting.\r\n Very well, let's do it.",
+   "pt": "Isso vai ser interessante, mas pouco esportivo. Muito bem, vamos lá."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "OK.",
+   "pt": "Certo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hmm, you fight better then I expected. I haven't\r\n had a good beating since my father slapped me\r\n around the room. You deserve the Shady Sands\r\n woman. Take her and leave. I wouldn't come back.",
+   "pt": "Hmm, você luta melhor do que eu esperava. Não levo uma surra boa desde que meu pai me jogou pelo quarto a tapas. Você merece a mulher de Shady Sands. Leve-a e vá embora. Eu não voltaria."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Take your miserable hide and leave. If you ever\r\n return, I will not be so gentle.",
+   "pt": "Pegue o seu couro miserável e vá embora. Se um dia voltar, não serei tão gentil."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm an explorer.",
+   "pt": "Eu exploro os Ermos."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I want to join.",
+   "pt": "Quero me juntar a vocês."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "We don't like those kind of people. We can't have that\r\n here. Kill him.",
+   "pt": "Não gostamos desse tipo de gente. Não podemos permitir isso aqui. Matem."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You? Want to join us? Whatever for?",
+   "pt": "Você? Quer se juntar a nós? Para quê?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "To kick some serious ass.",
+   "pt": "Para chutar uns traseiros de verdade."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I like you guys. I want to bond with you.",
+   "pt": "Gosto de vocês. Quero me unir a vocês."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "The Raiders only accept the meanest and toughest SOBs\r\n around. You have to be bloodthirsty, violent, extreme.\r\n I don't think you can handle that. Can you?",
+   "pt": "Os Invasores só aceitam os desgraçados mais cruéis e durões que existem. É preciso ser sanguinário, violento, extremo. Não acho que você aguente isso. Aguenta?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Then you had better leave. I would not return.",
+   "pt": "Então é melhor ir embora. Eu não voltaria."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I grow tired of these women. Kill them.",
+   "pt": "Estou cansado dessas mulheres. Matem todas."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "OK.",
+   "pt": "Certo."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You have proved my point. Only the Raiders posses\r\n the will to survive! You do not. Kill him.",
+   "pt": "Você provou o meu argumento. Só os Invasores têm a vontade de sobreviver! Você não tem. Matem."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You have proved my point. Only the Raiders posses\r\n the will to survive! You do not. Kill her.",
+   "pt": "Você provou o meu argumento. Só os Invasores têm a vontade de sobreviver! Você não tem. Matem."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Scum! You will pay for that!",
+   "pt": "Escória! Você vai pagar por isso!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Ha! I like your style. A little sloppy, but it works.\r\n Consider yourself a friend of the Raiders. Leave my\r\n sight now.",
+   "pt": "Ha! Gosto do seu estilo. Um pouco desleixado, mas funciona. Pode contar com os Invasores como amigos. Agora saia da minha vista."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I want some weapons and armor.",
+   "pt": "Quero algumas armas e armaduras."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Grawp.",
+   "pt": "Grawp."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You must fend for yourself.",
+   "pt": "Você terá que se virar por conta própria."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "How dare you return to my sight? Kill him!",
+   "pt": "Como ousa voltar à minha vista? Matem!"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "How dare you return to my sight? Kill her!",
+   "pt": "Como ousa voltar à minha vista? Matem!"
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "I came to party with you guys!",
+   "pt": "Vim farrear com vocês!"
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Well go get some more booze and women for our party.",
+   "pt": "Pois vá buscar mais bebida e mulheres para a nossa festa."
+  },
+  {
+   "i": 101,
+   "n": 203,
+   "som": "",
+   "en": "I'll fight you one-on-one for Tandi.",
+   "pt": "Lutarei com você, um contra um, por Tandi."
+  },
+  {
+   "i": 102,
+   "n": 204,
+   "som": "",
+   "en": "You're no Raider, you deserve no honor.",
+   "pt": "Você não é dos Invasores, não merece honra alguma."
+  },
+  {
+   "i": 103,
+   "n": 205,
+   "som": "",
+   "en": "Your bribe is not worth my time. Kill her.",
+   "pt": "O seu suborno não vale o meu tempo. Matem."
+  },
+  {
+   "i": 104,
+   "n": 206,
+   "som": "",
+   "en": "We don't like those kind of people. We can't have that\r\n here. Kill her.",
+   "pt": "Não gostamos desse tipo de gente. Não podemos permitir isso aqui. Matem."
+  },
+  {
+   "i": 105,
+   "n": 207,
+   "som": "",
+   "en": "Waaaug!",
+   "pt": "Waaaug!"
+  },
+  {
+   "i": 106,
+   "n": 208,
+   "som": "",
+   "en": "Ok, you win. Take the girl and get out of here.",
+   "pt": "Tá bom, você venceu. Leve a garota e saia daqui."
+  },
+  {
+   "i": 107,
+   "n": 1000,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 108,
+   "n": 1001,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 109,
+   "n": 1002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 110,
+   "n": 1003,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 111,
+   "n": 1004,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 112,
+   "n": 1005,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 113,
+   "n": 1006,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 114,
+   "n": 1007,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 115,
+   "n": 1008,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 116,
+   "n": 1000,
+   "som": "",
+   "en": "That's us, you lackey.",
+   "pt": "Somos nós, capacho."
+  },
+  {
+   "i": 117,
+   "n": 1101,
+   "som": "",
+   "en": "I am the leader of the Khans.  I am the most feared man in the\r\n wasteland.",
+   "pt": "Eu sou o líder dos Khans. Sou o homem mais temido dos Ermos."
+  },
+  {
+   "i": 118,
+   "n": 1102,
+   "som": "",
+   "en": "They are to the southwest.  We sometimes go there to relax after\r\n a hard day pillaging.",
+   "pt": "Ficam ao sudoeste. Às vezes vamos lá relaxar depois de um dia duro de pilhagem."
+  },
+  {
+   "i": 119,
+   "n": 1103,
+   "som": "",
+   "en": "Miserable little piss ant community. I could crush them.",
+   "pt": "Uma comunidade miserável de formigas insignificantes. Eu podia esmagar todos eles."
+  },
+  {
+   "i": 120,
+   "n": 1104,
+   "som": "",
+   "en": "They are to the south.  We trade with them.  Mostly for\r\n water and ammo, but sometimes for weapons.",
+   "pt": "Ficam ao sul. Negociamos com eles. Principalmente água e munição, mas às vezes armas."
+  },
+  {
+   "i": 121,
+   "n": 1105,
+   "som": "",
+   "en": "Why should I care?",
+   "pt": "Por que eu deveria me importar?"
+  },
+  {
+   "i": 122,
+   "n": 1106,
+   "som": "",
+   "en": "I don't know anyone by that name.",
+   "pt": "Não conheço ninguém com esse nome."
+  },
+  {
+   "i": 123,
+   "n": 1107,
+   "som": "",
+   "en": "Miserable little piss ant community. I could crush them.",
+   "pt": "Uma comunidade miserável de formigas insignificantes. Eu podia esmagar todos eles."
+  },
+  {
+   "i": 124,
+   "n": 1108,
+   "som": "",
+   "en": "A what?",
+   "pt": "Um o quê?"
+  }
+ ]
+}

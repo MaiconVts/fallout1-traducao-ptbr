@@ -1,0 +1,229 @@
+{
+ "arquivo": "DIALOG/SMITTY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Smitty.",
+   "pt": "Você vê Smitty."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a large, muscular man.",
+   "pt": "Você vê um homem grande e musculoso."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good day. What can I do for you?",
+   "pt": "Bom dia. O que posso fazer por você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "May I ask your name?",
+   "pt": "Posso saber o seu nome?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I need you to fix these parts for me, so that I can fix your hydroponic farms.",
+   "pt": "Preciso que você conserte estas peças para mim, para que eu possa consertar as suas fazendas hidropônicas."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'd like to buy something.",
+   "pt": "Gostaria de comprar algo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nothing, thanks. See you around.",
+   "pt": "Nada, valeu. A gente se vê."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uhhh . . .",
+   "pt": "Hã..."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'd recommend that you check out Tine's store, just to one side of the gates. I\r\ndon't actually sell anything here; I trade it to Tine or the Hub merchants for goods.",
+   "pt": "Recomendo dar uma olhada na loja do Tine, ao lado dos portões. Na verdade, eu não vendo nada aqui; troco com o Tine ou com os comerciantes do Hub por mercadorias."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Why, everyone just calls me 'Smitty'.\r\n Probably because I'm the local blacksmith.",
+   "pt": "Ora, todo mundo me chama de 'Smitty'. Provavelmente porque sou o ferreiro local."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ask away.",
+   "pt": "Pergunte."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Where did you get all of your shop equipment?",
+   "pt": "Onde conseguiu todo o equipamento da sua oficina?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What all do you make here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Can you make guns and bullets?",
+   "pt": "Pode fazer armas e balas?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Nothing else, thanks.",
+   "pt": "Mais nada, valeu."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm sorry, I don't think I can help you. Try Zimmerman.",
+   "pt": "Sinto muito, acho que não posso ajudar. Procure o Zimmerman."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Why, any competent blacksmith can make his own anvil!\r\n 'course, I really just sort of learned the craft by practice,\r\n but I made most of my own tools.",
+   "pt": "Ora, qualquer ferreiro competente consegue fazer a própria bigorna! Claro que eu aprendi o ofício mais ou menos na prática, mas fiz a maior parte das minhas ferramentas."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Mostly I make and repair tools and implements here.\r\n I also fix things for the Hub merchants. With the help of Miles,\r\n the chemist, I reload bullets from time to time.",
+   "pt": "Principalmente faço e conserto ferramentas e utensílios. Também conserto coisas para os comerciantes do Hub. Com a ajuda do Miles, o químico, recarrego balas de vez em quando."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well, building guns and making shells takes machining, and I just don't have\r\n the tools for that. But with the help of Miles, the chemist, I can reload old brass,\r\n since I can cast bullets.",
+   "pt": "Bem, fabricar armas e cartuchos exige usinagem, e não tenho as ferramentas para isso. Mas, com a ajuda do Miles, o químico, posso recarregar latão usado, já que consigo moldar balas."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yes, I can fix this. Give me some time.",
+   "pt": "Sim, consigo consertar isto. Dê-me um tempo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Here you are. [Smitty hands you the fixed parts.]",
+   "pt": "Aqui está. [Smitty entrega as peças consertadas.]"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I already fixed the parts. You need to give them to Miles now.",
+   "pt": "Já consertei as peças. Agora você precisa levá-las ao Miles."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thanks for fixin' the farms. If you ever find yourself a plasma rifle, bring\r\n it on back here. I know a few tricks that I can pull with the injectors.",
+   "pt": "Valeu por consertar as fazendas. Se algum dia arranjar um Fuzil de Plasma, traga aqui. Conheço uns truques que posso fazer com os injetores."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, I have one right here.",
+   "pt": "Bem, tenho um aqui mesmo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "So you found yourself a plasma rifle!",
+   "pt": "Então você arranjou um Fuzil de Plasma!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hand it over and I'll take a look at it. [Smitty takes a plasma rifle\r\n from you, pulls out his tools, and starts to tinker with it.]",
+   "pt": "Passe para cá que vou dar uma olhada. [Smitty pega o Fuzil de Plasma, saca as ferramentas e começa a mexer nele.]"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "There, I think that does it. [Smitty hands you back your plasma rifle.]\r\n Try that out for size.",
+   "pt": "Pronto, acho que está feito. [Smitty devolve o seu Fuzil de Plasma.] Experimente."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Like I said before, if you get yourself a plasma rifle\r\n and bring it back here, I can tweak it some for you.",
+   "pt": "Como eu disse antes, se arranjar um Fuzil de Plasma e trouxer aqui, posso ajustá-lo um pouco para você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Good seein' you again. Hope you're doing all right.",
+   "pt": "Bom ver você de novo. Espero que esteja bem."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{100}{}{Você vê o líder dos necróticos.}
+{101}{}{Agradeço por não atirar primeiro. Posso ajudar em alguma coisa?}
+{102}{}{Sim, estou procurando água.}
+{103}{}{Claro. Quem é você?}
+{104}{}{Não.}
+{105}{}{Ahh, se quiser, pode descansar aqui. Não vamos lhe fazer mal.}
+{106}{}{Ahh.}
+{107}{}{Eu sou o líder de um povo simples que deixou a superfície por causa dos outros.}
+{108}{}{Quem forçou vocês a vir para cá embaixo?}
+{109}{}{Nossa, que burrice.}
+{110}{}{Hmm. Tá. Tchau.}
+{111}{}{A superfície de Necropolis e a água são controladas por Set e pelos necróticos dele. Nós somos um grupo bem mais pacífico, o que enoja o Set.}
+{112}{}{Quem é esse Set?}
+{113}{}{Bem, eu já cuidei do Set. Ele não vai mais incomodar vocês.}
+{114}{}{Então como vocês sobrevivem aqui embaixo sem água?}
+{115}{}{Bem, eu também não gostaria de um bando de molengas. O Set parece ser um cara legal.}
+{116}{}{Set é um necrótico como nós, mas assumiu certo poder no mundo lá de cima. É um grosseirão.}
+{117}{}{Ele parece bem mais interessante do que vocês, esquisitões.}
+{118}{}{Por que ele deixa vocês viverem aqui embaixo?}
+{119}{}{Ele não fala disso, mas o Set tem medo de não ter gente suficiente para defender Necropolis, se algum dia for preciso. Por isso nos dá a água de que precisamos.}
+{120}{}{De onde vem toda essa água?}
+{121}{}{Eu preciso de água para o meu povo! Se sabe de onde ele tira, me diga agora!}
+{122}{}{Estou procurando um chip de água, para dar ao meu povo a água de que precisa. Você sabe onde posso encontrar um?}
+{123}{}{Eu não manteria vocês por perto nem para defender um saco de papel. Mas o que é essa história de água?}
+{124}{}{Até pouco tempo atrás, bombeávamos a nossa água do solo, com uma bomba no galpão de água.}
+{125}{}{Até pouco tempo atrás? O que aconteceu para mudar as coisas?}
+{126}{}{Como eu chego ao galpão de água?}
+{127}{}{O que é o galpão de água?}
+{128}{}{Desde que a nossa bomba parou de funcionar, estamos pegando água de um lugar debaixo da terra. Ouvi dizer que um computador de água está sendo usado para purificá-la.}
+{129}{}{Valeu.}
+{130}{}{Onde fica isso?}
+{131}{}{O galpão de água fica ao norte. Você vai precisar passar pelos esgotos para chegar lá.}
+{132}{}{Você não está pensando em tirar o chip de água de nós, está?}
+{133}{}{Hã... eu, não, eu jamais faria uma coisa dessas. Só vou ver como tudo funciona.}
+{134}{}{Claro, o meu povo precisa do chip de água para sobreviver.}
+{135}{}{Por quê?}
+{136}{}{Se tirar o chip de água de nós, todos nós vamos morrer. Com a nossa bomba quebrada, precisamos dele para sobreviver.}
+{137}{}{Bem, eu não ligo para vocês nem para o seu povo. Precisamos do chip de água para a nossa própria sobrevivência. Adeus.}
+{138}{}{Será que dá para consertar a sua bomba?}
+{139}{}{Se é assim, então não posso deixar que você saia daqui com vida.}
+{140}{}{Acho que não acredito em você.}
+{141}{}{Sinto muito, não quis enganar você. O que há de errado em levar o chip de água?}
+{142}{}{Bem, eu não ligo. Se você não sair da minha frente, vou tirar você daí à força.}
+{143}{}{Isso pode ser difícil. As peças necessárias para consertar a bomba se perderam nos esgotos debaixo do galpão de água.}
+{144}{}{Por que isso é tão difícil?}
+{145}{}{Você quer dizer estas peças? (Você mostra ao líder necrótico as peças que encontrou)}
+{146}{}{Os esgotos de lá estão cheios de monstros, e nenhum dos meus que mandei buscá-las voltou. Você aceita recuperar as peças, para que a bomba de água possa ser consertada?}
+{147}{}{Parece trabalho demais. Acho que vou simplesmente levar o chip de água.}
+{148}{}{Sim.}
+{149}{}{Já que vocês são incompetentes demais para fazer isso sozinhos, acho que vou ter que dar uma mão.}
+{150}{}{Agradeço. Quando pegar as peças, volte aqui. É possível que eu possa ajudar você mais.}
+{151}{}{Certo, então já vou indo.}
+{152}{}{Já encontrou as peças da bomba de água?}
+{153}{}{Ainda não.}
+{154}{}{Não. E decidi esquecer essa história toda.}
+{155}{}{Onde eu deveria encontrá-las mesmo?}
+{156}{}{Bem, então lhe desejo sorte.}
+{157}{}{Você voltou. Está com as peças necessárias para consertar a bomba de água?}
+{158}{}{Sim, aqui estão.}
+{159}{}{Sim, mas decidi esquecer o conserto da bomba de água.}
+{160}{}{Bem, parece que você pode precisar de ajuda com as peças. Aqui estão uns livros que encontramos jogados por aí. Eles podem ajudar. Agora, por favor, leve as peças ao galpão de água e conserte a bomba.}
+{161}{}{Infelizmente não poderei ajudar você mais. Boa sorte com a bomba de água. Por favor, leve as peças ao galpão de água e conserte a bomba.}
+{162}{}{Já consertou a bomba de água?}
+{163}{}{Ainda não, mas continuo trabalhando nisso.}
+{164}{}{Não, e não pretendo fazer isso agora.}
+{165}{}{Sim, são essas as peças de que eu falava. Agradeça ao fluxo por você já tê-las.}
+{166}{}{Há mais alguma coisa que eu deva saber?}
+{167}{}{Bem, é o mais perto que eles vão chegar da bomba de água.}
+{168}{}{Como já disse, elas podem ser encontradas nos esgotos debaixo do galpão de água. Vá para o leste daqui e depois para o norte. O galpão de água fica nessa direção.}
+{169}{}{Valeu pela dica do caminho. Adeus.}
+{170}{}{Bem, agradeço por esse serviço. Havia mais alguma coisa que você queria saber?}
+{171}{}{Como vocês sobrevivem aqui embaixo sem água?}
+{172}{}{É onde toda a água fica guardada e é distribuída para nós.}
+{173}{}{Onde fica?}
+{174}{}{Ultimamente ouvi boatos de que alguém tomou o controle do galpão de água. Mesmo assim, as nossas rações ainda estão sendo entregues, por algum motivo.}
+{175}{}{Como eu chego ao galpão de água?}
+{176}{}{O que é o galpão de água?}
+{177}{}{Agradeço por consertar a bomba de água. Espero que esteja tudo bem com o seu povo quando você voltar com o que encontrou.}
+{178}{}{Valeu pela ajuda. Adeus.}
+{179}{}{Você consertou a bomba de água e o fluxo voltou das profundezas. Porém, vejo que ainda não encontrou o que procura.}
+{180}{}{Sim, parece que não consigo achar onde fica o chip de água.}
+{181}{}{Ouvi dizer que ele fica bem fundo, abaixo do galpão de água. Desejo sorte na sua busca.}
+{182}{}{Vejo que você tem o que veio buscar. Sabe que vamos morrer se tirar o chip de água de nós.}
+{183}{}{Sim, mas ainda estou tentando consertar a bomba de água. Onde você disse que posso achar as peças?}
+{184}{}{Eu preciso do chip de água e não tenho tempo para lidar com os seus problemas.}
+{185}{}{Que outras opções eu tenho?}
+{186}{}{Cansei de aturar os seus comentários sarcásticos. Não quero mais falar com você.}
+{187}{}{Nós tínhamos uma bomba no galpão de água, que bombeava o fluxo das profundezas. Mas ela quebrou, e as peças necessárias para consertá-la se perderam nos esgotos logo abaixo do galpão de água.}
+{189}{}{Por que você não foi recuperar as peças pessoalmente?}
+{190}{}{Você não tem nada a temer de nós!}
+{191}{}{Vou falar com você antes de você ir embora.}
+{192}{}{Você não me deixou escolha, a não ser impedir a sua saída eu mesmo.}
+{193}{}{Espere. Não atire!}
+{194}{}{Você não tem nada a temer de nós!}
+{195}{}{Vou falar com você antes de você ir embora.}
+{196}{}{Você não me deixou escolha, a não ser impedir a sua saída eu mesmo.}
+{200}{}{Que azar.}
+{201}{}{A bomba de água não dá para consertar?}
+{202}{}{Sinto muito, mas o meu povo precisa do chip para sobreviver.}
+{203}{}{Por favor, não leve o nosso chip. Sem ele, vamos morrer.}
+{204}{}{Talvez, mas as peças estão perdidas nos esgotos debaixo do galpão de água. Com todos aqueles monstros lá, não conseguimos pegá-las de volta.}
+{205}{}{Sinto muito, queria poder ajudar.}
+{206}{}{Vou achar as peças.}
+
+
+############ Tell Me Abouts
+
+{1000}{}{Set}
+{1001}{}{Mestre}
+{1002}{}{Água}
+{1003}{}{Galpão de Água}
+{1004}{}{Salão}
+{1005}{}{Necropolis}
+{1006}{}{Chip}
+
+{1100}{}{Ele tenta controlar Necropolis e nos forçou a viver no subsolo.}
+{1101}{}{Ele tem algo a ver com os Mutantes. Não sei muito mais.}
+{1102}{}{Pegamos a nossa água do lugar debaixo do galpão de água. Pode ter algo a ver com isso.}
+{1103}{}{A bomba de água quebrada fica lá. Além disso, é de lá que os Mutantes distribuem a água da nova fonte deles.}
+{1104}{}{O tal palácio do Set.}
+{1105}{}{A Cidade dos Mortos, onde gostaríamos de viver em paz, se o Set ou os Mutantes deixarem.}
+{1106}{}{Pegamos a nossa água do lugar debaixo do galpão de água. Pode ter algo a ver com isso.}

@@ -1,0 +1,380 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/DECKER.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "DECK_1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então. Você procura trabalho. Que conveniente. Tenho um serviço que precisa ser feito. Ah, mas onde estão os meus modos? Qual é o seu nome?"
+  },
+  {
+   "som": "DECK_2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, as formalidades estão encerradas. Deseja ouvir sobre o trabalho?"
+  },
+  {
+   "som": "DECK_3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Contexto: há um certo comerciante que está... como dizer... não cooperando plenamente com o Underground."
+  },
+  {
+   "som": "DECK_4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem simples. Encontre o comerciante e a esposa dele e extermine os dois."
+  },
+  {
+   "som": "DECK_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Questão de semântica, mas sim. Matá-los. Aceita o trabalho?"
+  },
+  {
+   "som": "DECK_6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, excelente. O pagamento padrão é quinhentos Hub Scripts para abrir e mais dois mil e quinhentos... para fechar."
+  },
+  {
+   "som": "DECK_7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles moram nos Heights, na Barter Street com a Thunder Avenue. Cumpra o trabalho e volte."
+  },
+  {
+   "som": "DECK_8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Excelente. Meu assistente lhe pagará na saída. Por favor, feche a porta ao sair."
+  },
+  {
+   "som": "deck_9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode confiar. Eu saberei."
+  },
+  {
+   "som": "DECK_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Confesso que me sinto um tanto... decepcionado com você. Mas essas coisas acontecem. Lembre-se de que isto é confidencial. Bom dia."
+  },
+  {
+   "som": "DECK_11",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É o pagamento padrão. quinhentos tampas no início e mais dois mil e quinhentos quando o trabalho estiver feito. Vai aceitar?"
+  },
+  {
+   "som": "DECK_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem. O comerciante mora nos Heights, na Barter Street com a Thunder Avenue. O pagamento inicial será entregue a você na saída."
+  },
+  {
+   "som": "DECK_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "No Hub, tudo é da minha conta. Ou você me diz, ou pode se retirar."
+  },
+  {
+   "som": "DECK_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Entendo... Meu assistente lhe mostrará a porta."
+  },
+  {
+   "som": "DECK_15",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Estou muito orgulhoso de você. Você não tem piedade, uma qualidade que admiro. Kane entregará o seu pagamento. Espero que esteja disponível no futuro."
+  },
+  {
+   "som": "DECK_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Nas circunstâncias, sim."
+  },
+  {
+   "som": "Deck_16b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Seja breve, por favor."
+  },
+  {
+   "som": "DECK_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Merchant Market fica no centro da cidade, cercado por vários estabelecimentos. Os Heights ficam a oeste, e Old Town a leste."
+  },
+  {
+   "som": "DECK_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você está no Maltese Falcon. Há também a All-N-One Store, o Arsenal, a Friendly Lending Company, a polícia e, infelizmente, o hospital da Prole da Catedral."
+  },
+  {
+   "som": "DECK_19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles... se intrometem. Fiquemos por aqui, certo?"
+  },
+  {
+   "som": "DECK_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sou guia turístico. Vá ver com os seus próprios olhos."
+  },
+  {
+   "som": "DECK_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não. Pegue o seu pagamento e saia, por favor."
+  },
+  {
+   "som": "DECK_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Perdão?"
+  },
+  {
+   "som": "DECK_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é arrogante. Meu assistente vai levar você através... quer dizer... até a porta."
+  },
+  {
+   "som": "deck_24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não."
+  },
+  {
+   "som": "DECK_25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Parece que alguém está roubando caravanas inteiras dos Far Go Traders. E o Círculo dos Ladrões está causando suas pequenas dificuldades de sempre."
+  },
+  {
+   "som": "DECK_27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Excelente. Veja bem, o último trabalho que lhe dei era um teste, e você se saiu extremamente bem. Agora vem um trabalho importante."
+  },
+  {
+   "som": "DECK_28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como deve saber, a Prole da Catedral vem ganhando influência nesta cidade e, francamente, não vou tolerar isso."
+  },
+  {
+   "som": "DECK_29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um assunto pequeno. Mate a Suma Sacerdotisa, Jain. Quando ela se for, este pequeno incômodo estará encerrado. Interessa?"
+  },
+  {
+   "som": "DECK_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que estou começando a gostar de você. O pagamento é mil adiantados e quatro mil na conclusão. E acredite, saberei quando estiver feito."
+  },
+  {
+   "som": "DECK_31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com Kane ao sair. Ele lhe dará os detalhes."
+  },
+  {
+   "som": "DECK_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E matar o comerciante não era?"
+  },
+  {
+   "som": "DECK_33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O pagamento é mil adiantados e quatro mil na... execução. E acredite, saberei quando tudo estiver terminado."
+  },
+  {
+   "som": "DECK_35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Que pena. Tem certeza de que nem quer ouvir qual é o trabalho?"
+  },
+  {
+   "som": "DECK_36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então não temos mais nada a discutir."
+  },
+  {
+   "som": "DECK_37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Trabalho excepcional. Creio que a facção religiosa não vai mais interferir. Fale com Kane para receber a sua recompensa. Meus agradecimentos, e certamente me lembrarei de você no futuro."
+  },
+  {
+   "som": "DECK_38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Largue isso."
+  },
+  {
+   "som": "DECK_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sou um homem bastante paciente, mas até eu tenho limites. Kane, dê uma lição a esta pessoa simplória."
+  },
+  {
+   "som": "DECK_40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pare com isso."
+  },
+  {
+   "som": "DECK_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com Kane sobre isso. Ele pode lhe dizer mais."
+  },
+  {
+   "som": "DECK_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "DECK_44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "DECK_45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu já lhe disse..."
+  },
+  {
+   "som": "DECK_46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não estava me ouvindo? Eu disse..."
+  },
+  {
+   "som": "DECK_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Esteja avisado: não tenho o hábito de me repetir."
+  },
+  {
+   "som": "DECK_48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não direi isso de novo."
+  },
+  {
+   "som": "DECK_49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não precisa saber mais nada sobre mim."
+  },
+  {
+   "som": "DECK_50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Poucos pronunciam o nome da minha organização de maneira leviana. Nós controlamos o Hub."
+  },
+  {
+   "som": "DECK_51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Minha mãe, a melhor mulher que já conheci, me deu a ideia deste, o melhor estabelecimento de entretenimento de todo o Hub."
+  },
+  {
+   "som": "DECK_52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Roubam dos comerciantes para dar aos pobres, ou alguma bobagem do tipo. Não têm importância para mim. Aquele velho mutante, Harold, saberia mais."
+  },
+  {
+   "som": "DECK_53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o chefe da polícia. Sujeito simpático, se você gosta do tipo honesto e certinho. Não como o pai dele; aquele, sim, era um homem leal."
+  },
+  {
+   "som": "DECK_54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Harold está por aqui há bastante tempo. Fica em Old Town. Uma boa fonte para certos tipos de informação."
+  },
+  {
+   "som": "DECK_55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles controlam a água. Vá até o extremo sul do Merchant Market, vai encontrá-los lá."
+  },
+  {
+   "som": "DECK_56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o chefe dos Water Merchants."
+  },
+  {
+   "som": "DECK_57",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles controlavam o hospital até a Prole assumir. Agora ficam remoendo no armazém deles, muito estranho. Vai encontrá-los no extremo noroeste do Merchant Market."
+  },
+  {
+   "som": "DECK_58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele é o chefe da Crimson Caravan."
+  },
+  {
+   "som": "DECK_59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São os últimos dos comerciantes, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Merchant Market."
+  },
+  {
+   "som": "DECK_60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Divertido. Ele se considera o líder dos Far Go Traders. Mais um figurante, na verdade. Sabe que não deve interferir nos meus negócios."
+  },
+  {
+   "som": "DECK_61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ela é a responsável pela Loja de Armas."
+  },
+  {
+   "som": "DECK_62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Algo está fazendo as caravanas dos Far Go Traders desaparecerem. Gostaria de saber a causa, já que isso atrapalha parte dos meus negócios."
+  },
+  {
+   "som": "Deck_63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fica no centro da cidade."
+  },
+  {
+   "som": "DECK_64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mitos e lendas. O Destroçador seria supostamente um fantasma ou coisa assim."
+  },
+  {
+   "som": "DECK_65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Old Town ocupa todo o lado leste. Os skags moram lá."
+  },
+  {
+   "som": "DECK_66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A maioria dos comerciantes mora lá. É só ir para oeste daqui."
+  },
+  {
+   "som": "DECK_67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uma organização irritante. Em breve talvez precisem de uma demonstração sobre como se administra o poder."
+  },
+  {
+   "som": "DECK_68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Morpheus é o chefe da Prole da Catedral. Ele reside lá no Boneyard."
+  },
+  {
+   "som": "DECK_69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "No momento, ela é a chefe da Prole da Catedral no Hub. Tenho motivos para crer que isso pode mudar em breve."
+  },
+  {
+   "som": "DECK_70",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Uma das fabricações da Prole. Supostamente seria alguma divindade menor, ou coisa assim."
+  },
+  {
+   "som": "DECK_71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É um lugarzinho que vende... armas razoáveis. Fica perto dos Far Go Traders."
+  },
+  {
+   "som": "DECK_72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Saindo pela porta e seguindo para o norte. Você não vai errar."
+  },
+  {
+   "som": "DECK_73",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso não é importante."
+  },
+  {
+   "som": "DECK_74",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê? Isso não é importante agora."
+  },
+  {
+   "som": "DECK_75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sério. E por que eu faria isso?"
+  },
+  {
+   "som": "DECK_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom dia de novo. Tenho outro trabalho para você. Tem interesse?"
+  },
+  {
+   "som": "DECK_34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E eu tinha tantas esperanças em você! Mas não posso permitir que alerte a Prole. Kane, retire esta pessoa daqui e transmita algumas instruções sobre silêncio."
+  }
+ ]
+}

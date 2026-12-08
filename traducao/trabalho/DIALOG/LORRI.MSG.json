@@ -1,0 +1,600 @@
+{
+ "arquivo": "DIALOG/LORRI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a young woman with dark hair.",
+   "pt": "Você vê uma jovem de cabelo escuro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lorraine, a Scav from Adytum.",
+   "pt": "Você vê Lorraine, uma Saqueadora de Adytum."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hi. Are you new here?",
+   "pt": "Oi. É a sua primeira vez por aqui?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yeah. Can you fill me in a little?",
+   "pt": "É. Pode me explicar um pouco das coisas?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yes, I am. I'm called ",
+   "pt": "É, sim. Me chamam de "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": ". ",
+   "pt": ". "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Whuuu?",
+   "pt": "Quêê?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I suppose. What do you need to know about?",
+   "pt": "Acho que sim. O que você precisa saber?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can you give me some information about the Boneyard?",
+   "pt": "Pode me dar informações sobre o Boneyard?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Tell me a bit about the other residents of Adytum.",
+   "pt": "Fale um pouco sobre os outros moradores de Adytum."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What do you do for a living?",
+   "pt": "Como você ganha a vida?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Never mind, thanks.",
+   "pt": "Deixa pra lá, valeu pela atenção."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm Lorraine.",
+   "pt": "Eu sou a Lorraine."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm a Scav. I work with Sammael to collect stuff from the\r\n ruins, so that we can use it to build or trade.",
+   "pt": "Sou Saqueadora. Eu trabalho com o Sammael juntando coisas das ruínas, para a gente usar na construção ou na troca."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Why doesn't everybody here do that?",
+   "pt": "Por que não é todo mundo aqui que faz isso?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How many Scavs are there?",
+   "pt": "Quantos Saqueadores existem?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Can I ask you about something different?",
+   "pt": "Posso perguntar sobre outra coisa?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nice talking to you.",
+   "pt": "Foi bom conversar com você."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well you got the Deathclaws out there, plus the Regulators take a percentage\r\n off the top, plus some for protection here in Adytum. Guess people don't have the upfront\r\n cash, or the guts to stare a Deathclaw in the eye.",
+   "pt": "Bom, tem os Destroçadores lá fora, tem os Regulators, que ficam com uma parte de tudo, e mais uma parte pela proteção aqui em Adytum. Acho que o povo não tem o dinheiro adiantado, nem coragem de encarar um Destroçador olho no olho."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What's the deal with the Regulators?",
+   "pt": "Qual é a dos Regulators?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How do you avoid the Deathclaws?",
+   "pt": "Como vocês evitam os Destroçadores?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Can I ask you about some other stuff?",
+   "pt": "Posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Oh, there's half a dozen of us. Sammael was the first one, and\r\n he's still the best.",
+   "pt": "Ah, somos meia dúzia. O Sammael foi o primeiro, e ainda é o melhor."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Can I ask you about some other stuff?",
+   "pt": "Posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Interesting. Thanks.",
+   "pt": "Interessante. Valeu."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "They keep the peace around here, and control all the money coming in and going out.\r\n The rest of the people here pretty much work for the Regulators, and\r\n that ain't the most forgiving job. Many of them don't ever see\r\n beyond the fence that surrounds this place.",
+   "pt": "Eles mantêm a paz por aqui e controlam todo o dinheiro que entra e sai. O resto do povo basicamente trabalha para os Regulators, e esse não é o emprego mais camarada do mundo. Muitos nunca viram nada além da cerca que envolve este lugar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "All that makes you wonder what Julianna was thinking.",
+   "pt": "Isso tudo faz a gente se perguntar no que a Julianna estava pensando."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What do you mean about Julianna?",
+   "pt": "Como assim, a Julianna?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Very nasty. Can I ask some other things?",
+   "pt": "Que coisa feia. Posso perguntar outras coisas?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Thanks for the warning.",
+   "pt": "Valeu pelo aviso."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, she wound up falling for some Blade a while ago. Poor\r\n dear can't leave the town, of course, and Caleb would kill\r\n the young lad on sight. Very tragic.",
+   "pt": "Ah, ela acabou se apaixonando por um Blade faz um tempo. A coitadinha não pode sair da cidade, claro, e o Caleb mataria o rapaz assim que o visse. Muito trágico."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Uh . . . if you say so.",
+   "pt": "Hã... se você diz."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Can I ask some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hmm. Thanks for filling me in. Bye.",
+   "pt": "Hmm. Valeu por me explicar. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "We only scavenge after dark. And we're very good at what we\r\n do. Sammael's got a little test that he likes to throw out\r\n at people, before he lets them become Scavs.",
+   "pt": "A gente só recolhe as coisas depois de escurecer. E somos muito bons no que fazemos. O Sammael tem um teste que ele gosta de aplicar nas pessoas, antes de deixar que se tornem Saqueadores."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What's the test?",
+   "pt": "Qual é o teste?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Still sounds dangerous.",
+   "pt": "Ainda parece perigoso."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I see. Mind if we back up a bit?",
+   "pt": "Entendi. Podemos voltar um pouco?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Interesting. Bye.",
+   "pt": "Interessante. Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Sammael has the person hide somewhere within Adytum during the\r\n day. If he can't find the student in an hour, then he lets\r\n the person join the next scavenger party.",
+   "pt": "O Sammael manda a pessoa se esconder em algum lugar de Adytum durante o dia. Se ele não encontrar o aprendiz em uma hora, deixa a pessoa entrar no próximo grupo de saque."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What a stupid system!",
+   "pt": "Que sistema idiota!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Seems to work. You're still alive.",
+   "pt": "Parece funcionar. Você ainda está entre os vivos."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Huh. Can I ask you about some other things?",
+   "pt": "Hum. Posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Interesting. Bye.",
+   "pt": "Interessante. Tchau."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Come now, isn't there the faintest trace of a romantic in\r\n you? Really, it's too bad. Unrequited love and all of that.\r\n Tragic.",
+   "pt": "Ora, não existe nem um vestígio de romântico em você? Sério, é uma pena. Amor não correspondido e tudo mais. Trágico."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hmpf. Shows what you know. Tell that to Sammael. If you\r\n can find him.",
+   "pt": "Hmpf. Mostra o que você sabe. Diga isso ao Sammael. Se conseguir encontrá-lo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yes, although it can be rough. It's very dangerous, especially\r\n if you're caught.",
+   "pt": "É, mas pode ser duro. É muito perigoso, principalmente se alguém pegar você."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "No doubt. Can I ask about something else?",
+   "pt": "Sem dúvida. Posso perguntar sobre outra coisa?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for the info.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Wow, I think you're a little beyond my help.",
+   "pt": "Uau, acho que o seu caso está um pouco além da minha ajuda."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "This used to be a big city, called Los Angeles. But the\r\n bombs hit really hard. Now, there's just the Angel's\r\n Boneyard. We Adytowners are just trying to survive in the\r\n wreckage.",
+   "pt": "Isto aqui era uma cidade grande, chamada Los Angeles. Mas as bombas caíram com força. Agora só resta o Angel's Boneyard. Nós, de Adytum, só estamos tentando sobreviver no meio dos destroços."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Can you tell me more about Los Angeles?",
+   "pt": "Pode me contar mais sobre Los Angeles?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I see. Thanks.",
+   "pt": "Entendi. Valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Lots of people lived here. From what I hear, the survivors hid in\r\n a big place called a Vault, and came out years later. Some of\r\n them started the Regulators and then founded Adytum, while the ",
+   "pt": "Muita gente vivia aqui. Pelo que ouvi, os sobreviventes se esconderam num lugar enorme chamado Refúgio e saíram anos depois. Alguns deles fundaram os Regulators e depois Adytum, enquanto os "
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "others formed the Blades. The Gun Runners aren't from here originally.",
+   "pt": "outros formaram os Blades. Os Gun Runners não são daqui, na origem."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Where is this Vault?",
+   "pt": "Onde fica esse Refúgio?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "What's the deal with the Regulators?",
+   "pt": "Qual é a dos Regulators?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Where are the Gun Runners from?",
+   "pt": "De onde são os Gun Runners?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, supposedly it was somewhere south of here, but I don't\r\n know really. I think everyone left because it was broken.",
+   "pt": "Bom, dizem que ficava em algum lugar ao sul daqui, mas eu não sei direito. Acho que todo mundo foi embora porque estava quebrado."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Can I ask you some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Hmm. Thanks.",
+   "pt": "Hmm. Valeu."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm not really sure. I think they came from somewhere up\r\n north of here.",
+   "pt": "Não tenho certeza. Acho que vieram de algum lugar ao norte daqui."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What do you know abou the Regulators?",
+   "pt": "O que você sabe sobre os Regulators?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Can I ask about some other things?",
+   "pt": "Posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pelas informações."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Who do you want to know about?",
+   "pt": "Sobre quem você quer saber?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Jon Zimmerman.",
+   "pt": "Jon Zimmerman."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Caleb.",
+   "pt": "Caleb."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Miles.",
+   "pt": "Miles."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Tine.",
+   "pt": "Tine."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Smitty.",
+   "pt": "Smitty."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Nobody.",
+   "pt": "Ninguém."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Zimmerman watches over our town. He makes sure that everyone\r\n gets fed, and that everybody has a job to do.",
+   "pt": "O Zimmerman cuida da nossa cidade. Ele garante que todo mundo tenha o que comer e uma tarefa para fazer."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Caleb is the leader of the Regulators. It's his job to\r\n protect Adytum. He seems to enjoy it a litte more than he should.",
+   "pt": "O Caleb é o líder dos Regulators. É trabalho dele proteger Adytum. Parece que gosta disso um pouquinho mais do que deveria."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Ah, our resident chemist. Miles makes bullets, and he also\r\n built the water distiller that makes sure we get clean\r\n water from the well. He's working on an underground\r\n farm right now, but he's missing some parts.",
+   "pt": "Ah, o nosso químico. O Miles faz balas e também construiu o destilador de água que garante água limpa do poço. Agora está trabalhando numa fazenda subterrânea, mas faltam algumas peças."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Tine runs the shop. It's in the bunker near the gate.\r\n He trades with the Hub merchants for us.",
+   "pt": "O Tine cuida da loja. Fica no bunker perto do portão. Ele negocia com os comerciantes do Hub por nós."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Hmm. Smitty is a tinker of sorts. He's good at repair work.\r\n He casts bullets and fixes broken stuff around town.",
+   "pt": "Hmm. O Smitty é uma espécie de faz-tudo. É bom em consertos. Ele molda balas e conserta as coisas quebradas pela cidade."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Can I ask about someone else?",
+   "pt": "Posso perguntar sobre outra pessoa?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Can we talk about a different subject?",
+   "pt": "Podemos falar de outro assunto?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "",
+   "pt": ""
+  }
+ ]
+}

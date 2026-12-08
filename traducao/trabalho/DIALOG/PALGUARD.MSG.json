@@ -1,0 +1,145 @@
+{
+ "arquivo": "DIALOG/PALGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Paladin guard.",
+   "pt": "Você vê um guarda Paladino."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pssst, see any good deals?",
+   "pt": "Psiu, viu algum bom negócio?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Sorry, I'm on duty. Can't talk right now.",
+   "pt": "Desculpe, estou de serviço. Não posso conversar agora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What a nice day. I hope we don't have any attacks today.",
+   "pt": "Que dia bonito. Espero que não tenhamos ataques hoje."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Some of these Caravan traders are a little strange.",
+   "pt": "Alguns desses comerciantes da Caravana são meio estranhos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hi there, good looking.",
+   "pt": "Olá, belezura."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Greetings, initiate.",
+   "pt": "Saudações, Iniciante."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "If you have any questions about our order, you should\r\n talk to Cabbot, over by the door.",
+   "pt": "Se tiver alguma dúvida sobre a nossa Ordem, fale com o Cabbot, ali perto da porta."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Cabbot is the one you want to talk to; he's the\r\n young lad by the door.",
+   "pt": "O Cabbot é com quem você deve falar. É o rapaz ali perto da porta."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Pssst, see any good deals?",
+   "pt": "Psiu, viu algum bom negócio?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "If you're here to trade you're talking to the wrong person.",
+   "pt": "Se você veio negociar, está falando com a pessoa errada."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Don't bother me, worm.",
+   "pt": "Não me amole, verme."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Do I look like I'm interested in anything you might have\r\n to offer?",
+   "pt": "Eu pareço interessado em alguma coisa que você possa oferecer?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hmph. The nerve.",
+   "pt": "Hmph. Que audácia."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Initiate, you should know better than to bother us while\r\n we're on watch.",
+   "pt": "Iniciante, você sabe muito bem que não deve nos incomodar durante a guarda."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "If you have any questions about the Order, you should\r\n talk to Cabbot, by the door.",
+   "pt": "Se tiver alguma dúvida sobre a Ordem, fale com o Cabbot, perto da porta."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Initiate, shouldn't you be doing something useful?",
+   "pt": "Iniciante, você não deveria estar fazendo algo útil?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't think you should be here, stranger.",
+   "pt": "Acho que você não deveria estar aqui, viajante."
+  }
+ ]
+}

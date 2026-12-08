@@ -1,0 +1,140 @@
+{100}{}{Olá, o que posso fazer por você?}
+{101}{}{Quem é você?}
+{102}{}{Você é a líder desta gangue?}
+{103}{}{Deixa pra lá.}
+{104}{}{Ã...Quê?}
+{105}{}{Meu nome é Razor. Sou o que temos de mais parecido com uma líder.}
+{106}{}{Então você é a líder desta gangue?}
+{107}{}{Qual é a história da área cercada ao sul?}
+{108}{}{Prazer em conhecer você. Eu sou }
+{109}{}{Prazer em conhecer você. Mas preciso ir.}
+{110}{}{Gangue? Mal somos uma gangue. Mas sou a líder aqui.}
+{111}{}{Se vocês não são uma gangue, então o que são?}
+{112}{}{Bom, para mim vocês parecem uma gangue.}
+{113}{}{Tchau.}
+{114}{}{Aquilo é Adytum. É um campo de trabalho escravo dirigido por um grupo chamado Regulators, mas eles dizem a todo mundo que é uma "cidade". Eles vêm aqui, levam nosso povo para trabalhar até morrer e depois vêm buscar mais.}
+{115}{}{Você não pode entrar lá e libertar o seu povo?}
+{116}{}{Então por que estou falando com você? São esses caras que eu preciso encontrar.}
+{117}{}{Vou descobrir o que puder sobre Adytum. Tchau.}
+{118}{}{Então. O que traz você a este canto dos Ermos?}
+{119}{}{Estou procurando um chip de água. Sabe onde posso achar um?}
+{120}{}{Só estou andando pelo mundo.}
+{121}{}{Só dando uma olhada. Tchau.}
+{122}{}{Somos só gente tentando sobreviver. Foi Adytum que nos colocou nesta situação. Eles nos mantêm por baixo e usam nossos amigos e nossas famílias como animais. Nem meios de nos defender nós temos.}
+{123}{}{Por que vocês não lutam contra eles?}
+{124}{}{Se defender de quem?}
+{125}{}{Bem, o povo de Adytum é mais forte e mais esperto que vocês; têm o direito de explorar os fracos.}
+{126}{}{Vou dar uma olhada por aí para ver o que descubro. Tchau.}
+{127}{}{Eu queria que fôssemos uma gangue. Pelo menos teríamos armas decentes para nos defender.}
+{128}{}{Se defender de quem?}
+{129}{}{Ora, você não me engana. Vocês não passam de um bando de degenerados e acho que estão tramando algo.}
+{130}{}{Para mim, vocês parecem mesmo uma gangue.}
+{131}{}{Bom, não posso ajudar você com isso.}
+{132}{}{Qual é a história da área cercada ao sul?}
+{133}{}{Você é a líder desta gangue?}
+{134}{}{Precisamos de armas melhores. Os Gun Runners, um pouco longe daqui, têm armas, mas não conseguimos chegar até eles.}
+{135}{}{Por que não?}
+{136}{}{Vou descobrir o que puder sobre a situação.}
+{137}{}{Os Regulators. São eles que realmente mandam em Adytum, não o Zimmerman. Eles vêm aqui e arrastam o nosso povo de volta para Adytum como escravos. Matam a gente quando tentamos reagir. Às vezes só vêm matar uns dois de nós para levar ao Zimmerman e poder dizer que tentamos invadir a cidade, ou alguma outra história ridícula. Aqueles filhos da mãe mataram até o filho do Zimmerman!}
+{138}{}{O filho do Zimmerman? Por que eles iam querer matá-lo?}
+{139}{}{Está dizendo que vocês nunca fizeram nada contra Adytum?}
+{140}{}{Existe um ninho de Destroçadores entre nós e eles. Nunca nem falamos com os Gun Runners. Os Regulators têm poder de fogo para acabar com os Destroçadores, mas, por algum motivo, não acabam.}
+{141}{}{Onde posso encontrar os Gun Runners?}
+{142}{}{Certo. Tchau.}
+{143}{}{O Josh morava aqui comigo... com... eu... quer dizer, conosco. Ele sabia a verdade sobre o que estava acontecendo. Os Regulators disseram que, se ele tentasse falar com o pai ou voltar para Adytum, eles o matariam.}
+{144}{}{Eles o mataram? O que ele fez?}
+{145}{}{Vou a Adytum investigar isso.}
+{146}{}{Uma noite, bem tarde, ele tentou entrar escondido na cidade para contar ao pai o que realmente estava acontecendo. Eu estava monitorando as transmissões de rádio dos Regulators na noite em que... eles... ele foi... pego. [Ela olha para baixo e balança a cabeça devagar.] Aqui, está tudo neste holodisco.}
+{147}{}{Por que você não entregou isto ao pai do Josh?}
+{148}{}{Nenhum de nós consegue nem chegar perto de Adytum. Levaríamos tiro antes de alcançar os portões.}
+{149}{}{Por que eu não entrego o disco a ele?}
+{150}{}{Por que vocês não juntam um grupo grande e tomam Adytum à força?}
+{151}{}{Você arriscaria a vida para nos ajudar?}
+{152}{}{Claro. Qualquer coisa para ajudar.}
+{153}{}{Talvez. Preciso dar uma olhada nas coisas antes de fazer qualquer coisa.}
+{154}{}{Obrigada. Isto pode mesmo nos ajudar. Boa sorte. [Ela entrega o holodisco a você.]}
+{155}{}{Até mais.}
+{156}{}{Muito bem. Espero que você tome a decisão certa.}
+{157}{}{Tchau.}
+{158}{}{Os Gun Runners ficam a leste e depois ao norte daqui. Mas tome cuidado: Destroçadores não são para brincadeira. Já vi um Destroçador partir um homem ao meio com um golpe só.}
+{159}{}{Vou ver o que consigo descobrir.}
+{160}{}{Lamento que você pense assim. Acho que seria melhor você ir embora.}
+{161}{}{Tchau.}
+{162}{}{Posso ajudar?}
+{163}{}{Você é a líder desta gangue?}
+{164}{}{Deixa pra lá.}
+{165}{}{Ã...Quê?}
+{166}{}{Gangue? Mal somos uma gangue. Mas sou a pessoa a quem todos recorrem em busca de direção.}
+{167}{}{O Zimmerman me mandou.}
+{168}{}{Bom, para mim vocês parecem uma gangue.}
+{169}{}{Tchau.}
+{170}{}{(Um pouco nervosa) O quê? Ele...}
+{171}{}{Para meter uma bala na sua cabeça.}
+{172}{}{Para acertar as contas com você por ter matado o filho dele.}
+{173}{}{O QUÊ!!! AQUELES FILHOS DA PUTA, DESGRAÇADOS! VOU MATAR TODOS ELES, VOU MANDAR TODOS PARA O INFERNO!!}
+{174}{}{Não, quem vai para o inferno é você.}
+{175}{}{Hã... quem você vai mandar para o inferno?}
+{176}{}{... os Regulators. Foram eles que mataram o Josh! Eu jamais faria qualquer coisa para machucar o Josh. São os Regulators que mandam em Adytum, não o Zimmerman.}
+{177}{}{Essa é uma tentativa patética de se safar na conversa.}
+{178}{}{Por que os Regulators matariam o filho do Zimmerman?}
+{179}{}{O Josh morava aqui comigo... com... eu... quer dizer, conosco. Ele sabia a verdade sobre o que estava acontecendo. Os Regulators disseram que, se ele tentasse falar com o pai ou voltar para Adytum, eles o matariam. Eles riram dele... tinham tanta certeza de que ele não chegaria ao pai...}
+{180}{}{Eles o mataram? O que ele fez?}
+{181}{}{Como está indo o nosso plano?}
+{182}{}{Ainda estou tentando acertar tudo.}
+{183}{}{Ã...Quê?}
+{184}{}{Não tenho certeza de que ajudaria sem a ameaça de violência para sustentar. O que realmente precisamos é de algumas armas dos Gun Runners.}
+{185}{}{Bem, onde ficam esses Gun Runners? Por que você não pega algumas armas com eles?}
+{186}{}{Ah, bem, eu me ofereci. Tchau.}
+{187}{}{Ficam um pouco a leste daqui, mas existe um ninho de Destroçadores entre nós e eles. Nunca nem falamos com os Gun Runners.}
+{188}{}{Certo, me dê o holodisco, e vou falar com os Gun Runners antes de me aproximar do Zimmerman.}
+{189}{}{Espero que você consiga um jeito de nos ajudar. Tchau.}
+{190}{}{O que houve?}
+{191}{}{Mataram o Zimmerman!}
+{192}{}{Ã...Quê?}
+{193}{}{...Agora não temos escolha a não ser conseguir aquelas armas com os Gun Runners. Você nos ajuda?}
+{194}{}{Sim.}
+{195}{}{Não.}
+{196}{}{Obrigada. Que os deuses estejam com você na sua jornada.}
+{197}{}{Obrigada por toda a ajuda. Vamos invadir Adytum, e nos serviria ter alguém como você do nosso lado.}
+{198}{}{Não, valeu. Já vi ação demais esta semana.}
+{199}{}{Claro, vou adorar derrubar os Regulators.}
+{200}{}{Ã...Quê?}
+{201}{}{Quero falar com o Zimmerman primeiro.}
+{202}{}{Bem, obrigada de novo pela ajuda. Tchau.}
+{203}{}{Ótimo. Vamos.}
+{204}{}{Não acho que seja uma boa ideia, mas você pode tentar.}
+{205}{}{Imbecil! Com os Gun Runners fora do caminho, nunca teremos nem a chance de nos armar. Cai fora, aqui ninguém quer você.}
+{206}{}{Sinto muito.}
+{207}{}{Vá se ferrar.}
+{208}{}{Vou falar com o Zimmerman, dar a ele este holodisco, e vai ficar tudo bem.}
+{209}{}{Sabe de uma coisa? Vou matar você.}
+{210}{}{Ã...Quê?}
+{211}{}{Vá em frente. O funeral é seu. Sem aquelas armas, não temos nada que nos sustente.}
+{212}{}{Vá embora!}
+{213}{}{Ninguém quer você aqui.}
+{214}{}{Suma daqui.}
+{215}{}{Obrigada.}
+{216}{}{O meu povo está livre.}
+{217}{}{Olá.}
+{218}{}{O que aconteceu com você? Alguém deu um tiro na sua cabeça?}
+{219}{}{Hã?}
+{220}{}{Você vê Razor, líder dos Blades.}
+{221}{}{Você vê uma mulher muito bonita, com um olhar triste.}
+{222}{}{Por favor, vá embora. Estou muito ocupada.}
+{223}{}{Obrigada por nos ajudar com os Regulators. Fique o quanto quiser. Talvez valha a pena falar com o Miles e o Smitty; eles podem ajudar nas suas próximas viagens.}
+{224}{}{Oi, posso ajudar?}
+{225}{}{Quem é você?}
+{226}{}{Hootzpah!}
+{227}{}{Meu nome é Razor, sou a líder do povo que você vê aqui. Vivemos aqui ao bel-prazer dos Regulators de Adytum.}
+{228}{}{Regulators? Eu cuidei de todos eles. Isso é um problema?}
+{229}{}{Você matou todos eles? Não é problema nenhum. Agora o meu povo pode viver livre ao lado do povo de Adytum.}
+{230}{}{Não consigo acreditar. Você conseguiu matar todos eles. Os Blades e eu agradecemos.}
+{231}{}{Ouvi dizer que os Regulators ainda controlam Adytum. Você não conseguiu matar todos, como esperava?}
+{232}{}{Não se preocupe, eu resolvo isso.}
+{233}{}{Acho que não vou conseguir.}
+{234}{}{Iríamos com você, mas sem armas os Regulators matariam todos nós. Pode haver outra possibilidade. [Razor pensa por um instante.] Se você conseguisse que os Gun Runners nos fornecessem armas, vários de nós poderiam ir com você.}
+{235}{}{Parece bom. Vou falar com eles.}
+{236}{}{Vou tentar eliminar os Regulators por conta própria de novo.}
+{237}{}{Olá de novo. Soube que você andou se metendo com os Regulators. Queria agradecer por se livrar deles. Agora o meu povo poderá viver em liberdade ao lado do povo de Adytum.}
+{238}{}{Eu cuido dos Regulators por conta própria.}
+{239}{}{É mesmo? Bem, se precisar de ajuda, ou quando tiver feito isso, volte e fale comigo.}

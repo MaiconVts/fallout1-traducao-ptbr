@@ -1,0 +1,670 @@
+{
+ "arquivo": "DIALOG/SETH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Seth, leader of the guards of Shady Sands.",
+   "pt": "Você vê Seth, líder da guarda de Shady Sands."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You! You've plagued our village for long enough.\r\n I'll kill you myself!",
+   "pt": "Você! Já infernizou a nossa vila por tempo demais. Eu mesmo vou acabar com você!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Nothing good comes of your kind. I will kill you and\r\n rid the wasteland of one more monster.",
+   "pt": "Nada de bom vem da sua laia. Vou matar você e livrar os Ermos de mais um monstro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Not very bright, eh? Well, watch out for the Radscorpions,\r\n and stay out of trouble.",
+   "pt": "Você não é lá muito brilhante, hein? Bom, cuidado com os Escorpiões Radioativos e fique longe de encrenca."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Scorpin!",
+   "pt": "Escorpiu!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Bye-bye.",
+   "pt": "Tchau-tchau."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You look like one of those raiders. We keep a close watch\r\n here in Shady Sands. What do you want?",
+   "pt": "Você parece um daqueles invasores. Aqui em Shady Sands ficamos de olho em tudo. O que você quer?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I want all of your money!",
+   "pt": "Quero todo o seu dinheiro!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'd like some information.",
+   "pt": "Eu queria umas informações."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Bloop?",
+   "pt": "Bloop?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good day. I am called Seth. How can I help you?",
+   "pt": "Bom dia. Eu me chamo Seth. Em que posso ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'd like some information.",
+   "pt": "Eu queria umas informações."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Wub-wub!",
+   "pt": "Uub-uub!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Information? What do you want to know about?",
+   "pt": "Informações? Sobre o que você quer saber?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I want to know about the Radscorpions.",
+   "pt": "Quero saber sobre os Escorpiões Radioativos."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I want to know about the raiders.",
+   "pt": "Quero saber sobre os invasores."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I want to know about this place.",
+   "pt": "Quero saber sobre este lugar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Take me to the Radscorpion caves.",
+   "pt": "Me leve até as cavernas dos Escorpiões Radioativos."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Cave!",
+   "pt": "Caverna!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Nothing else, thanks.",
+   "pt": "Mais nada, valeu."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Those damn Radscorpions have been after our Brahmin since we moved here.\r\n Not a week goes by that someone doesn't get poisoned trying to keep them out of the\r\n pens. Last week they took my brother Jarvis. Razlo, our doctor, is looking for an\r\n antidote as quickly as he can. Hey, if you have the means to help us, why don't\r\n you talk to our leader, Aradesh.",
+   "pt": "Esses malditos Escorpiões Radioativos atacam os nossos Brahmin desde que nos mudamos para cá. Não passa uma semana sem que alguém seja envenenado tentando mantê-los longe dos currais. Semana passada levaram meu irmão Jarvis. Razlo, o nosso médico, está procurando um antídoto o mais rápido que pode. Ei, se você tem meios de nos ajudar, por que não fala com o nosso líder, Aradesh?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "There are several groups of raiders. I organize guards like Ian\r\n to help fight them off. There is one band to the southeast of here. Watch out for them.",
+   "pt": "Há vários grupos de invasores. Eu organizo guardas como o Ian para ajudar a combatê-los. Existe um bando a sudeste daqui. Cuidado com eles."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Shady Sands is a peaceful community. We have our own irrigation\r\n system, so we can grow our own food. If we were not plagued\r\n with raiders and Radscorpions, we would have no problems.",
+   "pt": "Shady Sands é uma comunidade pacífica. Temos o nosso próprio sistema de irrigação, então plantamos a nossa comida. Se não fôssemos atormentados por invasores e Escorpiões Radioativos, não teríamos problema nenhum."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Are you sure you want me to give you directions to the Radscorpion caves?  I can't go, but I can show you the way.",
+   "pt": "Tem certeza de que quer que eu mostre o caminho até as cavernas dos Escorpiões Radioativos? Eu não posso ir, mas posso mostrar o caminho."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Ok, just let me know when you are ready to go to the caves.",
+   "pt": "Certo, é só me avisar quando chegar a hora de ir às cavernas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Uh-uh.",
+   "pt": "Uh-uh."
+  },
+  {
+   "i": 32,
+   "n": 200,
+   "som": "",
+   "en": "Our entire town is grateful to you for destroying the\r\n radscorpions. Thank you.",
+   "pt": "A cidade inteira é grata a você por destruir os Escorpiões Radioativos. Obrigado."
+  },
+  {
+   "i": 33,
+   "n": 201,
+   "som": "",
+   "en": "Thanks to you, we are now safe from them.",
+   "pt": "Graças a você, agora estamos a salvo deles."
+  },
+  {
+   "i": 34,
+   "n": 202,
+   "som": "",
+   "en": "Are you sure you want to return there? It is a long journey,\r\n and you have removed the threat of them.",
+   "pt": "Tem certeza de que quer voltar lá? É uma viagem longa, e você já eliminou a ameaça."
+  },
+  {
+   "i": 35,
+   "n": 203,
+   "som": "",
+   "en": "Ok. Enjoy your stay here.",
+   "pt": "Certo. Aproveite a estadia."
+  },
+  {
+   "i": 36,
+   "n": 204,
+   "som": "",
+   "en": "Welcome to Shady Sands, stranger. Please holster that weapon\r\n while you are here.",
+   "pt": "Boas-vindas a Shady Sands, viajante. Guarde essa arma no coldre enquanto estiver aqui, por favor."
+  },
+  {
+   "i": 37,
+   "n": 205,
+   "som": "",
+   "en": "Hello stranger. Welcome to Shady Sands.",
+   "pt": "Olá, viajante. Boas-vindas a Shady Sands."
+  },
+  {
+   "i": 38,
+   "n": 206,
+   "som": "",
+   "en": "You should speak to Aradesh, our leader. He likes to meet\r\n all of our visitors. He should be in our Town Hall, the building\r\n to the south.",
+   "pt": "Você devia falar com Aradesh, o nosso líder. Ele gosta de conhecer todos os visitantes. Deve estar na nossa Prefeitura, o prédio ao sul."
+  },
+  {
+   "i": 39,
+   "n": 300,
+   "som": "",
+   "en": "Thank Dharma you're here wanderer. My girl . . . uh, Tandi,\r\n Aradesh's daughter, has been kidnapped. We believe the raiders have her.",
+   "pt": "Graças a Dharma você chegou, viajante. Minha menina... ãh, Tandi, a filha de Aradesh, foi sequestrada. Achamos que os invasores a levaram."
+  },
+  {
+   "i": 40,
+   "n": 301,
+   "som": "",
+   "en": "Where are these raiders?",
+   "pt": "Onde estão esses invasores?"
+  },
+  {
+   "i": 41,
+   "n": 302,
+   "som": "",
+   "en": "Wow. Tough break. Well, I'll see you later.",
+   "pt": "Uau. Que azar. Bom, até mais."
+  },
+  {
+   "i": 42,
+   "n": 303,
+   "som": "",
+   "en": "I'm sorry, I wish I could help.",
+   "pt": "Sinto muito, queria poder ajudar."
+  },
+  {
+   "i": 43,
+   "n": 304,
+   "som": "",
+   "en": "That's terrible, but I've got to take care of those\r\n radscorpions first. They pose a danger to your whole town.",
+   "pt": "Isso é terrível, mas primeiro preciso cuidar daqueles Escorpiões Radioativos. Eles são um perigo para a cidade inteira."
+  },
+  {
+   "i": 44,
+   "n": 305,
+   "som": "",
+   "en": "Where's Tandi? Why haven't you rescued her?",
+   "pt": "Cadê a Tandi? Por que você ainda não a resgatou?"
+  },
+  {
+   "i": 45,
+   "n": 306,
+   "som": "",
+   "en": "I need more supplies before I can tackle those guys.",
+   "pt": "Preciso de mais suprimentos antes de enfrentar aqueles caras."
+  },
+  {
+   "i": 46,
+   "n": 307,
+   "som": "",
+   "en": "I decided the little tramp wasn't worth the risk.",
+   "pt": "Decidi que a vagabundinha não valia o risco."
+  },
+  {
+   "i": 47,
+   "n": 308,
+   "som": "",
+   "en": "I'm working on it.",
+   "pt": "Estou trabalhando nisso."
+  },
+  {
+   "i": 48,
+   "n": 309,
+   "som": "",
+   "en": "I thought I'd take care of your radscorpion problem first.",
+   "pt": "Achei melhor resolver primeiro o problema com os Escorpiões Radioativos."
+  },
+  {
+   "i": 49,
+   "n": 310,
+   "som": "",
+   "en": "I thought you were a good person. So be it.",
+   "pt": "Achei que você fosse uma boa pessoa. Que seja."
+  },
+  {
+   "i": 50,
+   "n": 311,
+   "som": "",
+   "en": "They're to the southeast. Please, hurry. I don't know what they'll do to her.",
+   "pt": "Eles ficam a sudeste. Por favor, depressa. Não sei o que vão fazer com ela."
+  },
+  {
+   "i": 51,
+   "n": 312,
+   "som": "",
+   "en": "Okay, I'll get her back for you.",
+   "pt": "Certo, vou trazê-la de volta para vocês."
+  },
+  {
+   "i": 52,
+   "n": 313,
+   "som": "",
+   "en": "I didn't say I'd help, I've got my own problems to worry about.",
+   "pt": "Eu não disse que ia ajudar, tenho os meus próprios problemas."
+  },
+  {
+   "i": 53,
+   "n": 314,
+   "som": "",
+   "en": "How much is this job worth to you?",
+   "pt": "Quanto vale esse serviço para você?"
+  },
+  {
+   "i": 54,
+   "n": 315,
+   "som": "",
+   "en": "I've got to help my own people. I'm sorry.",
+   "pt": "Preciso ajudar o meu povo. Sinto muito."
+  },
+  {
+   "i": 55,
+   "n": 316,
+   "som": "",
+   "en": "I knew you were a heartless mercenary. We'll pay you well for saving her,\r\n rest assured.",
+   "pt": "Eu sabia que você tinha coração de mercenário. Pagaremos bem pelo resgate, pode ter certeza."
+  },
+  {
+   "i": 56,
+   "n": 317,
+   "som": "",
+   "en": "If you're not going to tell me how much you'll give me, I'm not going\r\n to take the job.",
+   "pt": "Se você não vai me dizer quanto vai pagar, não vou aceitar o serviço."
+  },
+  {
+   "i": 57,
+   "n": 318,
+   "som": "",
+   "en": "Alright, I'll take care of it for you.",
+   "pt": "Tudo bem, eu cuido disso para vocês."
+  },
+  {
+   "i": 58,
+   "n": 319,
+   "som": "",
+   "en": "Sorry, I've got to go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 59,
+   "n": 320,
+   "som": "",
+   "en": "You bastard!",
+   "pt": "Que falta de caráter!"
+  },
+  {
+   "i": 60,
+   "n": 321,
+   "som": "",
+   "en": "Please hurry. Only the gods know what they are doing to her.",
+   "pt": "Por favor, depressa. Só os deuses sabem o que estão fazendo com ela."
+  },
+  {
+   "i": 61,
+   "n": 322,
+   "som": "",
+   "en": "I wish you'd save Tandi first, stranger, but, if you're willing to help us\r\n with the radscorpions, I guess I'll show you the way.",
+   "pt": "Eu preferia que você salvasse a Tandi primeiro, viajante, mas, se quer nos ajudar com os Escorpiões Radioativos, acho que posso mostrar o caminho."
+  },
+  {
+   "i": 62,
+   "n": 323,
+   "som": "",
+   "en": "Okay, take me to the radscorpions.",
+   "pt": "Certo, me leve até os Escorpiões Radioativos."
+  },
+  {
+   "i": 63,
+   "n": 324,
+   "som": "",
+   "en": "I changed my mind. Good bye.",
+   "pt": "Mudei de ideia. Tchau."
+  },
+  {
+   "i": 64,
+   "n": 325,
+   "som": "",
+   "en": "Great. I'll be back in a while, and you can take me then.",
+   "pt": "Ótimo. Volto daqui a pouco e você pode me levar então."
+  },
+  {
+   "i": 65,
+   "n": 1000,
+   "som": "",
+   "en": "Khans",
+   "pt": "Khans"
+  },
+  {
+   "i": 66,
+   "n": 1001,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 67,
+   "n": 1002,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 68,
+   "n": 1003,
+   "som": "",
+   "en": "Shady",
+   "pt": "Shady"
+  },
+  {
+   "i": 69,
+   "n": 1004,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 70,
+   "n": 1005,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 71,
+   "n": 1006,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 72,
+   "n": 1007,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 73,
+   "n": 1008,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 74,
+   "n": 1009,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 75,
+   "n": 1010,
+   "som": "",
+   "en": "Sands",
+   "pt": "Sands"
+  },
+  {
+   "i": 76,
+   "n": 1011,
+   "som": "",
+   "en": "Scorpion",
+   "pt": "Escorpião"
+  },
+  {
+   "i": 77,
+   "n": 1012,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 78,
+   "n": 1013,
+   "som": "",
+   "en": "Scorpions",
+   "pt": "Escorpiões"
+  },
+  {
+   "i": 79,
+   "n": 1014,
+   "som": "",
+   "en": "Radscorpions",
+   "pt": "Escorpiões Radioativos"
+  },
+  {
+   "i": 80,
+   "n": 1100,
+   "som": "",
+   "en": "They are a lawless group who pretend to be some people from the\r\n far past.",
+   "pt": "É um bando sem lei que finge ser gente de um passado distante."
+  },
+  {
+   "i": 81,
+   "n": 1101,
+   "som": "",
+   "en": "He leads the Khans.  He is one of the most dangerous men that\r\n has ever set eyes on Shady Sands.  He leads the raider clans with a\r\n heavy fist.",
+   "pt": "Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Comanda os clãs de invasores com mão de ferro."
+  },
+  {
+   "i": 82,
+   "n": 1102,
+   "som": "",
+   "en": "It's 4-6 days to the southwest.  Good trading occasionally, but\r\n more often than not, they try to stiff us.",
+   "pt": "Ficam de 4 a 6 dias a sudoeste. Às vezes é bom para negociar, mas na maioria das vezes tentam nos passar a perna."
+  },
+  {
+   "i": 83,
+   "n": 1103,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está nela."
+  },
+  {
+   "i": 84,
+   "n": 1104,
+   "som": "",
+   "en": "Much farther to the south than Junktown.  The Hub is the largest\r\n city I've heard about.  Must be a thousand people there, at least.",
+   "pt": "Bem mais ao sul do que Junktown. O Hub é a maior cidade de que tenho notícia. Deve ter mil pessoas lá, no mínimo."
+  },
+  {
+   "i": 85,
+   "n": 1105,
+   "som": "",
+   "en": "Sorry, I can't help you.",
+   "pt": "Desculpe, não posso ajudar."
+  },
+  {
+   "i": 86,
+   "n": 1106,
+   "som": "",
+   "en": "She is the daughter of Aradesh.  Some day she could lead us, but\r\n she must learn to temper her ways.",
+   "pt": "É a filha de Aradesh. Um dia pode nos liderar, mas precisa aprender a controlar o seu temperamento."
+  },
+  {
+   "i": 87,
+   "n": 1107,
+   "som": "",
+   "en": "He is the leader of our community, and a true hero.  You can always\r\n find him at work in the communal hall.",
+   "pt": "É o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunal."
+  },
+  {
+   "i": 88,
+   "n": 1108,
+   "som": "",
+   "en": "That is me. I work with Aradesh to make sure everyone is safe.",
+   "pt": "Sou eu. Trabalho com Aradesh para garantir que todos estejam seguros."
+  },
+  {
+   "i": 89,
+   "n": 1109,
+   "som": "",
+   "en": "Our Doctor.  See him if you are hurt.",
+   "pt": "O nosso médico. Procure-o se precisar de cuidados."
+  },
+  {
+   "i": 90,
+   "n": 1110,
+   "som": "",
+   "en": "You're standing in it.",
+   "pt": "Você está nela."
+  },
+  {
+   "i": 91,
+   "n": 1111,
+   "som": "",
+   "en": "Nasty creatures with a deadly venom.",
+   "pt": "Criaturas asquerosas, com um veneno mortal."
+  },
+  {
+   "i": 92,
+   "n": 1112,
+   "som": "",
+   "en": "Nasty creatures with a deadly venom.",
+   "pt": "Criaturas asquerosas, com um veneno mortal."
+  },
+  {
+   "i": 93,
+   "n": 1113,
+   "som": "",
+   "en": "Nasty creatures with a deadly venom.",
+   "pt": "Criaturas asquerosas, com um veneno mortal."
+  },
+  {
+   "i": 94,
+   "n": 1114,
+   "som": "",
+   "en": "Nasty creatures with a deadly venom.",
+   "pt": "Criaturas asquerosas, com um veneno mortal."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/JUNKDOG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dog. He seems to be following you.",
+   "pt": "Você vê um cachorro. Ele parece estar seguindo você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a dog.",
+   "pt": "Você vê um cachorro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Grrr!",
+   "pt": "Grrr!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You gain 100 experience points for helping Phil solve his canine conundrum.",
+   "pt": "Você ganha 100 pontos de experiência por ajudar o Phil a resolver o enigma canino dele."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "It seems that you have made a friend of this dog.",
+   "pt": "Parece que você fez amizade com este cachorro."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The dog seems to think you are his owner.",
+   "pt": "O cachorro parece achar que pertence a você."
+  }
+ ]
+}

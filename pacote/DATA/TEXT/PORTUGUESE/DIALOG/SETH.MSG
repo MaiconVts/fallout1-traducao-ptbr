@@ -1,0 +1,99 @@
+{100}{}{Você vê Seth, líder da guarda de Shady Sands.}
+{101}{}{Você! Já infernizou a nossa vila por tempo demais. Eu mesmo vou acabar com você!}
+{102}{}{Nada de bom vem da sua laia. Vou matar você e livrar os Ermos de mais um monstro.}
+{103}{}{Você não é lá muito brilhante, hein? Bom, cuidado com os Escorpiões Radioativos e fique longe de encrenca.}
+{104}{}{Escorpiu!}
+{105}{}{Tchau-tchau.}
+{106}{}{Você parece um daqueles invasores. Aqui em Shady Sands ficamos de olho em tudo. O que você quer?}
+{107}{}{Quero todo o seu dinheiro!}
+{108}{}{Eu queria umas informações.}
+{109}{}{Bloop?}
+{110}{}{Bom dia. Eu me chamo Seth. Em que posso ajudar?}
+{111}{}{Eu queria umas informações.}
+{112}{}{Uub-uub!}
+{113}{}{Informações? Sobre o que você quer saber?}
+{114}{}{O que posso fazer por você?}
+{115}{}{Quero saber sobre os Escorpiões Radioativos.}
+{116}{}{Quero saber sobre os invasores.}
+{117}{}{Quero saber sobre este lugar.}
+{118}{}{Me leve até as cavernas dos Escorpiões Radioativos.}
+{119}{}{Caverna!}
+{120}{}{Mais nada, valeu.}
+{121}{}{O que você quer agora?}
+{122}{}{Esses malditos Escorpiões Radioativos atacam os nossos Brahmin desde que nos mudamos para cá. Não passa uma semana sem que alguém seja envenenado tentando mantê-los longe dos currais. Semana passada levaram meu irmão Jarvis. Razlo, o nosso médico, está procurando um antídoto o mais rápido que pode. Ei, se você tem meios de nos ajudar, por que não fala com o nosso líder, Aradesh?}
+{123}{}{Há vários grupos de invasores. Eu organizo guardas como o Ian para ajudar a combatê-los. Existe um bando a sudeste daqui. Cuidado com eles.}
+{124}{}{Shady Sands é uma comunidade pacífica. Temos o nosso próprio sistema de irrigação, então plantamos a nossa comida. Se não fôssemos atormentados por invasores e Escorpiões Radioativos, não teríamos problema nenhum.}
+{125}{}{Tem certeza de que quer que eu mostre o caminho até as cavernas dos Escorpiões Radioativos? Eu não posso ir, mas posso mostrar o caminho.}
+{126}{}{Sim.}
+{127}{}{Não.}
+{128}{}{Certo, é só me avisar quando chegar a hora de ir às cavernas.}
+{129}{}{[Pronto]}
+{130}{}{Aham.}
+{131}{}{Uh-uh.}
+
+{200}{}{A cidade inteira é grata a você por destruir os Escorpiões Radioativos. Obrigado.}
+{201}{}{Graças a você, agora estamos a salvo deles.}
+{202}{}{Tem certeza de que quer voltar lá? É uma viagem longa, e você já eliminou a ameaça.}
+{203}{}{Certo. Aproveite a estadia.}
+{204}{}{Boas-vindas a Shady Sands, viajante. Guarde essa arma no coldre enquanto estiver aqui, por favor.}
+{205}{}{Olá, viajante. Boas-vindas a Shady Sands.}
+{206}{}{Você devia falar com Aradesh, o nosso líder. Ele gosta de conhecer todos os visitantes. Deve estar na nossa Prefeitura, o prédio ao sul.}
+
+{300}{}{Graças a Dharma você chegou, viajante. Minha menina... ãh, Tandi, a filha de Aradesh, foi sequestrada. Achamos que os invasores a levaram.}
+{301}{}{Onde estão esses invasores?}
+{302}{}{Uau. Que azar. Bom, até mais.}
+{303}{}{Sinto muito, queria poder ajudar.}
+{304}{}{Isso é terrível, mas primeiro preciso cuidar daqueles Escorpiões Radioativos. Eles são um perigo para a cidade inteira.}
+{305}{}{Cadê a Tandi? Por que você ainda não a resgatou?}
+{306}{}{Preciso de mais suprimentos antes de enfrentar aqueles caras.}
+{307}{}{Decidi que a vagabundinha não valia o risco.}
+{308}{}{Estou trabalhando nisso.}
+{309}{}{Achei melhor resolver primeiro o problema com os Escorpiões Radioativos.}
+{310}{}{Achei que você fosse uma boa pessoa. Que seja.}
+{311}{}{Eles ficam a sudeste. Por favor, depressa. Não sei o que vão fazer com ela.}
+{312}{}{Certo, vou trazê-la de volta para vocês.}
+{313}{}{Eu não disse que ia ajudar, tenho os meus próprios problemas.}
+{314}{}{Quanto vale esse serviço para você?}
+{315}{}{Preciso ajudar o meu povo. Sinto muito.}
+{316}{}{Eu sabia que você tinha coração de mercenário. Pagaremos bem pelo resgate, pode ter certeza.}
+{317}{}{Se você não vai me dizer quanto vai pagar, não vou aceitar o serviço.}
+{318}{}{Tudo bem, eu cuido disso para vocês.}
+{319}{}{Desculpe, preciso ir.}
+{320}{}{Que falta de caráter!}
+{321}{}{Por favor, depressa. Só os deuses sabem o que estão fazendo com ela.}
+{322}{}{Eu preferia que você salvasse a Tandi primeiro, viajante, mas, se quer nos ajudar com os Escorpiões Radioativos, acho que posso mostrar o caminho.}
+{323}{}{Certo, me leve até os Escorpiões Radioativos.}
+{324}{}{Mudei de ideia. Tchau.}
+{325}{}{Ótimo. Volto daqui a pouco e você pode me levar então.}
+
+{1000}{}{Khans}
+{1001}{}{Garl}
+{1002}{}{Junktown}
+{1003}{}{Shady}
+{1004}{}{Hub}
+{1005}{}{Água}
+{1006}{}{Tandi}
+{1007}{}{Aradesh}
+{1008}{}{Seth}
+{1009}{}{Razlo}
+{1010}{}{Sands}
+{1011}{}{Escorpião}
+{1012}{}{Escorpião Radioativo}
+{1013}{}{Escorpiões}
+{1014}{}{Escorpiões Radioativos}
+
+{1100}{}{É um bando sem lei que finge ser gente de um passado distante.}
+{1101}{}{Ele lidera os Khans. É um dos homens mais perigosos que já puseram os olhos em Shady Sands. Comanda os clãs de invasores com mão de ferro.}
+{1102}{}{Ficam de 4 a 6 dias a sudoeste. Às vezes é bom para negociar, mas na maioria das vezes tentam nos passar a perna.}
+{1103}{}{Você está nela.}
+{1104}{}{Bem mais ao sul do que Junktown. O Hub é a maior cidade de que tenho notícia. Deve ter mil pessoas lá, no mínimo.}
+{1105}{}{Desculpe, não posso ajudar.}
+{1106}{}{É a filha de Aradesh. Um dia pode nos liderar, mas precisa aprender a controlar o seu temperamento.}
+{1107}{}{É o líder da nossa comunidade e um verdadeiro herói. Você sempre o encontra trabalhando no salão comunal.}
+{1108}{}{Sou eu. Trabalho com Aradesh para garantir que todos estejam seguros.}
+{1109}{}{O nosso médico. Procure-o se precisar de cuidados.}
+{1110}{}{Você está nela.}
+{1111}{}{Criaturas asquerosas, com um veneno mortal.}
+{1112}{}{Criaturas asquerosas, com um veneno mortal.}
+{1113}{}{Criaturas asquerosas, com um veneno mortal.}
+{1114}{}{Criaturas asquerosas, com um veneno mortal.}

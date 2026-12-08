@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/LADDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You open the manhole cover and climb out\r\n of the dank sewers.",
+   "pt": "Você abre a tampa do bueiro e sobe para fora dos esgotos úmidos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You strain your shoulders on the manhole\r\n cover, and then slip off the ladder.",
+   "pt": "Você força os ombros contra a tampa do bueiro e então escorrega da escada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You cannot budge the manhole cover.",
+   "pt": "Você não consegue mover a tampa do bueiro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You nearly slip off the ladder.",
+   "pt": "Você quase escorrega da escada."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You fall to the ground.",
+   "pt": "Você cai no chão."
+  }
+ ]
+}

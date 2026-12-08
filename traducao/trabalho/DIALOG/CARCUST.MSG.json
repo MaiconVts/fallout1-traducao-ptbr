@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/CARCUST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Caravan Customer.",
+   "pt": "Você vê um Cliente da Caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "They never have what I want.",
+   "pt": "Eles nunca têm o que eu quero."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I think the selection is getting worse.",
+   "pt": "Acho que a seleção está piorando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sorry, I'm not supposed to talk to outsiders.",
+   "pt": "Desculpe, não posso falar com forasteiros."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I can never find what I want.",
+   "pt": "Nunca encontro o que eu quero."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "If you see any Redalek's, let me know.",
+   "pt": "Se você vir algum Redalek, me avise."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "These prices are getting out of hand.",
+   "pt": "Esses preços estão saindo do controle."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm glad those Water Merchants don't come here anymore.",
+   "pt": "Ainda bem que aqueles Water Merchants não vêm mais aqui."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You should see Cabbot or Darrell if you have questions.",
+   "pt": "Você devia procurar o Cabbot ou o Darrell se tiver dúvidas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Cabbot's our Greeter. You should talk to him or Darrell.",
+   "pt": "O Cabbot é o nosso Recepcionista. Você devia falar com ele ou com o Darrell."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I like the Crimson Caravan's selection better.",
+   "pt": "Eu prefiro a seleção da Crimson Caravan."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Aren't the Far Go Traders a pleasant crowd?",
+   "pt": "Os Far Go Traders não são uma turma agradável?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "The Crimson Caravan is too vulgar for me.",
+   "pt": "A Crimson Caravan é vulgar demais para mim."
+  }
+ ]
+}

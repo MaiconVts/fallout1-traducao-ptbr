@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/GENMERCB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 101,
+   "som": "",
+   "en": "I do not need your services right now. Perhaps later.",
+   "pt": "Não preciso dos seus serviços agora. Talvez mais tarde."
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "Help! Save me!",
+   "pt": "Socorro! Salve-me!"
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "You must die for what you've done!",
+   "pt": "Você deve morrer pelo que fez!"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Spare me! Please!",
+   "pt": "Poupe-me! Por favor!"
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Are they dead yet? Maybe there's more of them!",
+   "pt": "Eles já morreram? Talvez haja mais deles!"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Your arrival was timely, my friend. Allow me to present you with a small\r\n token of my gratitude.",
+   "pt": "A sua chegada foi providencial. Permita-me presentear você com uma pequena lembrança da minha gratidão."
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "Your arrival was timely, my friend. Allow me to present you with a small\r\n token of my gratitude.",
+   "pt": "A sua chegada foi providencial. Permita-me presentear você com uma pequena lembrança da minha gratidão."
+  }
+ ]
+}

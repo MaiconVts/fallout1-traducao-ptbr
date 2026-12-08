@@ -1,0 +1,41 @@
+{100}{}{Você vê um camponês.}
+{101}{}{Você vê Phil.}
+{102}{}{Esse cachorro não é meu!}
+{103}{}{Isso mesmo, atira nessa fera!}
+{104}{}{Eu não confiaria nessa fera, se fosse você. Esse bicho é um assassino.}
+{105}{}{Senhor,}
+{106}{}{Senhora,}
+{107}{}{ eu ficaria muito feliz se você se livrasse daquele maldito cachorro.}
+{108}{}{Por quê?}
+{109}{}{Nada, eu só cuido de coisa importante.}
+{110}{}{De onde ele veio?}
+{111}{}{Hnnn.}
+{112}{}{Vai ver você consegue matar o bicho de tanto falar.}
+{113}{}{Ele não deixa a gente entrar em casa, por isso.}
+{114}{}{Tá bom.}
+{115}{}{Ele não é o seu cachorro?}
+{116}{}{Era o "bichinho" de um viajante. Quando o viajante morreu, esse maldito cachorro simplesmente sentou o rabo peludo na minha porta e não saiu mais. Tá lá há dias.}
+{117}{}{Ah.}
+{118}{}{Quem era esse viajante?}
+{119}{}{Como era o viajante?}
+{120}{}{Não sei. Um sujeito qualquer. Disse que veio do leste. Como se alguém conseguisse atravessar as terras mortas do leste. Se meteu com o Gizmo, tentando atrapalhar os negócios dele.}
+{121}{}{Aí o Gizmo mandou uns rapazes darem uma surra nele e jogarem do telhado do cassino. O viajante quebrou o pescoço de bobo e morreu. O cachorro ficou furioso.}
+{122}{}{Como era o viajante?}
+{123}{}{Ah, o sujeito era alto, de cabelo escuro com um pouco de grisalho nas laterais. Vestia tudo de couro preto, como se isso fosse boa ideia no deserto, e carregava uma escopeta.}
+{124}{}{Tinha um sotaque engraçado. O cachorro era o companheiro de todas as horas dele, seguia o homem por toda parte.}
+{125}{}{Valeu pela fofoca.}
+{126}{}{Eu odeio esse cachorro.}
+
+{127}{}{Valeu pela ajuda.}
+
+# For PEASVICT.SSL script mainly
+# KSW 9/9/97
+
+{128}{}{Ajudem a gente!}
+{129}{}{Estamos sendo atacados!}
+{130}{}{Agradecemos por nos ajudar a defender a cidade daqueles malditos invasores bêbados. Em recompensa, damos a você }
+{131}{}{ Tampas.}
+{132}{}{Agradecemos a ajuda! Juntamos }
+{133}{}{ Tampas e damos a você como recompensa por nos ajudar a nos defender contra aquela escória.}
+
+

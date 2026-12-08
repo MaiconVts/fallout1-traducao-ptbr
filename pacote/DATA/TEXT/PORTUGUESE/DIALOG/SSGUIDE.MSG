@@ -1,0 +1,52 @@
+{100}{}{Você vê Katrina. Ela tem um sorriso muito bonito.}
+{101}{}{Estou desarmada, por favor guarde a sua arma.}
+{102}{}{Hng!}
+{103}{}{Por que eu faria isso? Este mundo parece perigoso.}
+{104}{}{Por quê?}
+{105}{}{Talvez eu guarde, talvez não.}
+{106}{}{Vou entender isso como um sim.}
+{107}{}{Normalmente eu concordaria com você. É muito perigoso viajar sem armas. Mas aqui é Shady Sands, e somos um povo pacífico. Não há necessidade de armas aqui.}
+{108}{}{Ok. Valeu.}
+{109}{}{Se você não guardar a sua arma, não vou conversar com você. Há muita gente como eu. Você só deve usar a força se a situação exigir.}
+{110}{}{Hmm, ok.}
+{111}{}{Boas-vindas a Shady Sands, viajante. Meu nome é Katrina. O meu trabalho é receber os estranhos e ajudá-los a entender a nossa vila. Percebemos que há menos problemas quando você escuta o que tenho a dizer.}
+{112}{}{Uuba!}
+{113}{}{Fale mais sobre você.}
+{114}{}{Por favor, me ajude...}
+{115}{}{Estou procurando um chip de água. Viu algum?}
+{116}{}{Preciso de ajuda para encontrar Tandi.}
+{117}{}{Estou lidando com o problema de vocês com os Escorpiões Radioativos. Alguma pista?}
+{118}{}{Valeu, talvez mais tarde.}
+{119}{}{É uma pena que o seu raciocínio seja tão lento. Teremos dificuldade para nos entender. Espero que os outros do seu Refúgio não sejam como você.}
+{120}{}{Uuba-refúgio?}
+{121}{}{Sim, dá para ver que você é de um Refúgio. Tem esse jeito. Eu vim do Refúgio 15, a leste. Mas tive que deixar a minha casa e agora moro aqui. Que você encontre o que procura, mesmo que seja só outro lugar para viver. Espero que o seu Refúgio não tenha expulsado você por causa da sua inteligência. Espero que haja outro motivo.}
+{122}{}{Hng.}
+{123}{}{Você vai precisar encontrar outro jeito de obter as suas respostas, já que não consegue se comunicar bem o bastante. Espero que não machuque muita gente na sua jornada. Por favor, seja gentil com o povo daqui, não queremos mal a você.}
+{124}{}{Ahhh.}
+{125}{}{Ficarei feliz em ajudar você. Eu mesma já fui como você. Espero que o meu conhecimento seja útil.}
+{126}{}{O que eu faço se eu me ferir?}
+{127}{}{Onde posso arranjar equipamento melhor?}
+{128}{}{Fale sobre este lugar.}
+{129}{}{Fale sobre o resto do mundo.}
+{130}{}{Fale sobre você.}
+{131}{}{Por enquanto é só, valeu.}
+{132}{}{Bom, se você não puder chegar a um médico, vai precisar se curar por conta própria. Stimpaks são um item de cura comum. Use-os em você para curar ferimentos leves. A perícia Primeiros Socorros é um método mais lento, mas sempre está disponível. Para ferimentos graves, como uma perna quebrada, você vai precisar da perícia Médico.}
+{133}{}{Vai ter que fazer como nós. Recolher o que achar por aí ou trocar. E, se atacarem você, os seus inimigos podem fornecer equipamento, desde que você sobreviva tempo suficiente para saqueá-los. Somos uma comunidade pacífica, então, na maior parte das vezes, negociamos ou trocamos pelos itens que não conseguimos produzir.}
+{134}{}{Fale mais sobre negociação.}
+{135}{}{Você está em Shady Sands. Somos só uma cidadezinha num mundo enorme. Só queremos ser deixados em paz. Além de alguns animais mutantes e outras criaturas do deserto, só os Invasores nos causam problemas. Aradesh é o nosso líder. Ele está na casa grande do centro, fale com ele.}
+{136}{}{Sei muito pouco do mundo lá fora. Escapei de um Refúgio quando ele foi atacado. Infelizmente, fiquei muito ferida e não me lembro de muita coisa do que aconteceu. Mas Dharma estava cuidando de mim, e fui encontrada pelo povo de Shady Sands. Agora moro aqui. Já falou com Ian? Ele é um guarda de mercadores que se feriu. Está se recuperando no Posto da Guarda ali [Ela aponta para o leste]. Ele já viajou bem mais do que eu.}
+{137}{}{A minha vida era muito chata. Fui criada num Refúgio. Vivi lá por muitos anos. Infelizmente, éramos gente demais e a vida era muito ruim. Houve um cisma, e muita gente foi embora, levando o melhor equipamento. Mesmo assim, alguns de nós tentaram ficar no Refúgio. Mas então fomos atacados. Fiquei ferida e acabei aqui. Agora tento ajudar as pessoas...}
+{138}{}{Onde ficava esse seu Refúgio?}
+{139}{}{Negociação é a troca de mercadorias. Você me dá alguns itens e eu dou itens em troca. Como foi você quem iniciou a negociação, deixo você escolher o que quer. Mas o acordo precisa ser um que eu ache bom, então talvez você queira me dar bens mais valiosos de que não precise em troca de coisas mais baratas que você queira. E, se você não tiver itens suficientes para trocar, sempre há as Tampas. As Tampas de garrafa são a única moeda comum por aqui. Elas são garantidas pelos mercadores do Hub, então dá para trocá-las em qualquer lugar.}
+{140}{}{Era o Refúgio 15. Fica a leste daqui. Tentamos contato com outros Refúgios, mas sempre falhamos. Acho que foram os invasores que atacaram os meus companheiros de Refúgio. Cuidado!}
+{141}{}{Espero que você a encontre. Ela é como uma irmãzinha para mim. Acho que foi um dos grupos de invasores que a levou. Descubra o máximo que puder sobre eles e se equipe antes de ir atrás deles. Mas não se apresse em lutar, até eles às vezes escutam a razão...}
+{142}{}{Seth tem tentado seguir os Escorpiões Radioativos. Diz até que sabe o caminho para o covil deles, mas acho que está com um pouco de medo de ir até lá. O irmão dele foi gravemente ferido por um dos mutantes, e Seth não sabe bem o que fazer.}
+{143}{}{Na verdade, sim. A minha antiga casa, o Refúgio 15, tinha um. Não vou lá desde que me feri, mas talvez você encontre lá o que procura. Alguém disse que tentou ir até o Refúgio para dar uma olhada, mas estava escuro e o elevador estava quebrado. Espero que você vá com mais preparo.}
+{144}{}{Olá de novo. Espero que esteja tudo bem com você. Posso ajudar em alguma coisa?}
+{145}{}{Você nunca vai dormir?}
+{146}{}{Bom, tiro cochilos quando você não está por perto. Além disso, acho o ar do deserto muito revigorante e saudável. E nunca me canso de olhar as estrelas. Imagine nunca ver o céu da noite a vida inteira. [Ela faz uma pausa e olha para você] Ah, acho que você consegue.}
+{147}{}{Ah, é. Valeu.}
+{148}{}{Tem algum médico por aqui?}
+{149}{}{Lugares pequenos como Shady Sands não sobreviveriam sem a ajuda de um curandeiro. Nosso médico, Razlo, mora na casa mais ao sul. Em caso de ferimento grave, procure por ele. Tente não incomodá-lo à noite. Ele fica bem ranzinza sem o sono dele.}
+{150}{}{Você ganha 250 pontos de experiência pelo conhecimento que obteve com Katrina.}
+{151}{}{Por aqui costumam enforcar ladrões. Comporte-se.}

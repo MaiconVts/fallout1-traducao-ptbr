@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/SUPER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It's some kind of huge super mutant creature!\r\n And it has a very large gun!",
+   "pt": "Isso é uma espécie de criatura supermutante enorme!\n E ela tem uma arma muito grande!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You're on Unity soil. I'd better take you in.",
+   "pt": "Você estar em solo da Unidade. Melhor eu levar você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Wahh?",
+   "pt": "Hã?"
+  }
+ ]
+}

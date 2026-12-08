@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/GLOWCAGE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It appears as though this cage contained lab animals for\r\n for testing. Somehow, the bars have been torn off.",
+   "pt": "Parece que esta jaula abrigava animais de laboratório para testes. De algum modo, as grades foram arrancadas."
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/MEDIC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "I can't believe the things that you have done.",
+   "pt": "Não acredito nas coisas que você fez."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I don't care. I'm hurt. Heal me.",
+   "pt": "Não me importo. Estou com dor. Me cure."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hngh!",
+   "pt": "Hngh!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "No. I have taken a vow to not hurt life, but I will not\r\n help you.",
+   "pt": "Não. Fiz um voto de não ferir a vida, mas não vou ajudar você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Lack of intelligence is no excuse for what you have\r\n done. Go away, I will not speak to you anymore.",
+   "pt": "Falta de inteligência não é desculpa para o que você fez. Vá embora, não falarei mais com você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Oh my, you're seriously wounded. Here, let me help you.",
+   "pt": "Ai, nossa, você está com ferimentos graves. Venha, deixe-me ajudar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Welcome back, ",
+   "pt": "Que bom ver você de volta, "
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": ". How\r\n goes the search?",
+   "pt": ". Como vai a busca?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "It's going ok.",
+   "pt": "Está indo bem."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I need help.",
+   "pt": "Preciso de ajuda."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Lol?",
+   "pt": "Lô?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ah. Yes. Here, I found these. Try them when you need a\r\n boost.",
+   "pt": "Ah. Sim. Tome, encontrei isto. Experimente quando precisar de um impulso."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Good, keep up the good work. And let me know if you\r\n need anything.",
+   "pt": "Ótimo, continue assim. E me avise se precisar de alguma coisa."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I need some chems.",
+   "pt": "Preciso de alguns narcos."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I need some more stimpaks.",
+   "pt": "Preciso de mais Stimpaks."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Doh!",
+   "pt": "Doh!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Duh!",
+   "pt": "Duh!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'm not authorized to give you any. Sorry.",
+   "pt": "Não tenho autorização para dar nenhum. Desculpe."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks, anyways.",
+   "pt": "Valeu, mesmo assim."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I have an urgent need for them. Without the chems, the\r\n safety of the Vault is in jeopardy.",
+   "pt": "Preciso deles com urgência. Sem os narcos, a segurança do Refúgio corre perigo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Sorry, I can't give them to you.",
+   "pt": "Desculpe, não posso dá-los a você."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Well, since you put it that way. But don't tell anyone that\r\n I let you have these. They cause cravings and they are\r\n dangerous to use.",
+   "pt": "Bem, já que você coloca assim. Mas não conte a ninguém que deixei você ficar com eles. Causam vício e são perigosos de usar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Stimpaks are being rationed. You are welcome to what\r\n we have in the medical container on the wall. Take as\r\n many as you need, but use them sparingly. It will be a\r\n while before we can get you some more.",
+   "pt": "Os Stimpaks estão sendo racionados. Você pode pegar o que temos no armário médico da parede. Pegue quantos precisar, mas use com moderação. Vai demorar um pouco até conseguirmos mais."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Hmm. Let's see if you are hurt.",
+   "pt": "Hmm. Vamos ver se você tem algum ferimento."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You seem ok to me. Come back if you need some healing.",
+   "pt": "Você me parece bem. Volte se precisar de cura."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You look hurt. Here, let me help you.",
+   "pt": "Você está com ferimentos. Venha, deixe-me ajudar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "If you need healing, come back here to me or use some\r\n of the stimpaks we have. You can get more stimpaks\r\n from the wall.",
+   "pt": "Se precisar de cura, volte aqui comigo ou use alguns dos Stimpaks que temos. Você pode pegar mais Stimpaks na parede."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Lie down here, and we will start the healing process.",
+   "pt": "Deite-se aqui e começaremos o processo de cura."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You are fully healed. Take care of yourself in the\r\n future, but come back if you need any more healing. ",
+   "pt": "Sua cura está completa. Cuide-se daqui para a frente, mas volte se precisar de mais cuidados. "
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The medical scanners picked up some deadly radiation poisoning.\r\n Would you like us to attempt a healing? It will take a while.",
+   "pt": "Os scanners médicos detectaram envenenamento por radiação mortal. Quer que a gente tente tratar isso? Vai demorar um pouco."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The medical scanners picked up some serious radiation poisoning.\r\n Would you like us to attempt a healing? It will take a while.",
+   "pt": "Os scanners médicos detectaram envenenamento por radiação grave. Quer que a gente tente tratar isso? Vai demorar um pouco."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "The medical scanners picked up some major radiation poisoning.\r\n Would you like us to attempt a healing? It will take a while.",
+   "pt": "Os scanners médicos detectaram envenenamento por radiação forte. Quer que a gente tente tratar isso? Vai demorar um pouco."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "The medical scanners picked up some mild radiation poisoning.\r\n Would you like us to attempt a healing? It will take a while.",
+   "pt": "Os scanners médicos detectaram envenenamento por radiação leve. Quer que a gente tente tratar isso? Vai demorar um pouco."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You see the Vault-13 medic.",
+   "pt": "Você vê o médico do Refúgio 13."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Okay, do it.",
+   "pt": "Tá, faça."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "How long?",
+   "pt": "Quanto tempo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "How long will it take, and how much radiation can you\r\n remove?",
+   "pt": "Quanto tempo vai levar, e quanta radiação você consegue remover?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Na.",
+   "pt": "Nã."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Ya.",
+   "pt": "Ã-hã."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "It's your body.",
+   "pt": "O corpo é seu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "It will take ",
+   "pt": "Vai levar "
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": " minutes. Do you want to\r\n start the process?",
+   "pt": " minutos. Quer iniciar o processo?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "It will take ",
+   "pt": "Vai levar "
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": " minutes. It will be able to\r\n remove about ",
+   "pt": " minutos. Será possível remover cerca de "
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": " percent. Do you want to\r\n start the process?",
+   "pt": " por cento. Quer iniciar o processo?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "This is going to be really, really painful.",
+   "pt": "Isto vai doer muito, muito mesmo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Ok, this shouldn't hurt at all.",
+   "pt": "Certo, isto não deve doer nada."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Ok, you should be feeling much better. Be careful out\r\n there.",
+   "pt": "Pronto, você já deve estar se sentindo bem melhor. Cuidado lá fora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I heard what you did, saving the Vault. Thank you.",
+   "pt": "Soube o que você fez ao salvar o Refúgio. Agradeço."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "The medic refuses to speak with you.",
+   "pt": "O médico se recusa a falar com você."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Please don't do that.",
+   "pt": "Por favor, não faça isso."
+  },
+  {
+   "i": 61,
+   "n": 1000,
+   "som": "",
+   "en": "Medic",
+   "pt": "Médico"
+  },
+  {
+   "i": 62,
+   "n": 1001,
+   "som": "",
+   "en": "Healing",
+   "pt": "Cura"
+  },
+  {
+   "i": 63,
+   "n": 1100,
+   "som": "",
+   "en": "I'm here at all times, to offer assistance and healing.",
+   "pt": "Estou aqui o tempo todo, para oferecer ajuda e cura."
+  },
+  {
+   "i": 64,
+   "n": 1101,
+   "som": "",
+   "en": "I can heal you if you are injured.",
+   "pt": "Posso curar você se tiver ferimentos."
+  }
+ ]
+}

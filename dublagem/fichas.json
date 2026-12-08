@@ -1,0 +1,250 @@
+{
+ "_nota": "Fichas fixas de voz. Toda requisição fixa o voiceName do falante e envia a ficha, o ritmo global e o estilo da fala.",
+ "idioma": "pt-BR",
+ "ritmoGlobal": "ritmo que acompanha o sentido de cada fala: solene e com respiro antes das viradas, natural no resto; nunca arrastado e nunca acelerado para caber no tempo; sempre voz plena falada, nunca sussurro",
+ "pronuncia": "Vault, Vault-Tec, Hub, Junktown, Shady Sands e demais nomes próprios em inglês: pronunciar em inglês (Vault = 'vólt')",
+ "personagens": {
+  "narrador": {
+   "nome": "Narrador",
+   "papel": "Narrador da abertura e dos finais do Fallout 1: conta a história do mundo como um documentário sombrio.",
+   "sexo": "masculino",
+   "idadeAparente": "adulto de 45 a 60 anos",
+   "tom": "grave, solene e cansado, de quem já viu o mundo acabar; documental, sem melodrama; SEMPRE em voz plena (nunca sussurrado nem soprado)",
+   "timbre": "grave e encorpado, levemente rouco, voz de peito, com dicção clara",
+   "ritmo": "lento e firme, sem arrastar; pausas dramáticas curtas nas viradas",
+   "voiceName": "Algenib",
+   "origemDaVoz": "voz pré-pronta do Gemini (Algenib: Gravelly)"
+  },
+  "overseer": {
+   "nome": "Overseer",
+   "papel": "Líder da Vault 13: gerente, não herói; responsável, cansado, sem jeito com afeto, frio quando decide.",
+   "sexo": "masculino",
+   "idadeAparente": "adulto de 50 a 60 anos",
+   "tom": "de gerente cansado e preocupado, educado e contido, paternal e sem jeito nos momentos de afeto, gagueja quando se emociona; frio e firme quando decide; SEMPRE em voz plena",
+   "timbre": "médio-grave, seco, de escritório, dicção limpa",
+   "ritmo": "natural de conversa, sem arrastar; acelera quando nervoso",
+   "voiceName": "Schedar",
+   "origemDaVoz": "voz pré-pronta do Gemini (Schedar: Even), escolhida para soar mais comum e burocrática que o Narrador"
+  },
+  "aradesh": {
+   "nome": "Aradesh",
+   "papel": "Líder de Shady Sands: patriarca da vila, protetor do seu povo e da filha Tandi; cita os provérbios de Dharma.",
+   "sexo": "masculino",
+   "idadeAparente": "adulto de 50 a 60 anos",
+   "tom": "grave, pausado, desconfiado com estranhos e caloroso quando confia; autoridade serena de ancião; SEMPRE em voz plena",
+   "timbre": "grave e quente, voz de peito, dicção clara",
+   "ritmo": "pausado e firme, sem arrastar; mais rápido quando preocupado com a filha",
+   "voiceName": "Charon",
+   "origemDaVoz": "voz pré-pronta do Gemini (Charon: Informative)"
+  },
+  "tandi": {
+   "nome": "Tandi",
+   "papel": "Filha de Aradesh, de Shady Sands: jovem curiosa e cheia de energia, quer conhecer o mundo além da vila.",
+   "sexo": "feminino",
+   "idadeAparente": "jovem de 18 a 22 anos",
+   "tom": "enérgica, curiosa, impulsiva, ri fácil, provocadora e brincalhona, firme quando se irrita; SEMPRE em voz plena",
+   "timbre": "médio, claro e jovem",
+   "ritmo": "rápido e vivo, natural de conversa",
+   "voiceName": "Leda",
+   "origemDaVoz": "voz pré-pronta do Gemini (Leda: Youthful)"
+  },
+  "killian": {
+   "nome": "Killian Darkwater",
+   "papel": "Killian Darkwater (Junktown), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "seco, honesto, durão e cansado; SEMPRE em voz plena",
+   "timbre": "firme",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Orus",
+   "origemDaVoz": "biblia/vozes.md (Orus: Firm)"
+  },
+  "gizmo": {
+   "nome": "Gizmo",
+   "papel": "Gizmo (Junktown), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "45 a 55 anos, obeso",
+   "tom": "meloso, untuoso, ameaça sorrindo, respiração pesada; SEMPRE em voz plena",
+   "timbre": "macio",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Algieba",
+   "origemDaVoz": "biblia/vozes.md (Algieba: Smooth)"
+  },
+  "harold": {
+   "nome": "Harold",
+   "papel": "Harold (Andarilho ghoul), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "velho",
+   "tom": "rabugento e bem-humorado, ri de si mesmo; SEMPRE em voz plena",
+   "timbre": "áspero e cansado",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Enceladus",
+   "origemDaVoz": "biblia/vozes.md (Enceladus: Breathy)"
+  },
+  "set": {
+   "nome": "Set",
+   "papel": "Set (Necropolis), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "ghoul",
+   "tom": "arrogante, debochado, sibilante, chama todo mundo de \"normie\"; SEMPRE em voz plena",
+   "timbre": "agitado",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Fenrir",
+   "origemDaVoz": "biblia/vozes.md (Fenrir: Excitable)"
+  },
+  "harry": {
+   "nome": "Harry",
+   "papel": "Harry (Necropolis), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "super mutante",
+   "tom": "bruto, lento, fala errado de propósito; SEMPRE em voz plena",
+   "timbre": "grave e solto",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Umbriel",
+   "origemDaVoz": "biblia/vozes.md (Umbriel: Easy-going)"
+  },
+  "decker": {
+   "nome": "Decker",
+   "papel": "Decker (Hub), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "chefe do crime, frio e polido, ameaça baixo e sem pressa; SEMPRE em voz plena",
+   "timbre": "casual",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Zubenelgenubi",
+   "origemDaVoz": "biblia/vozes.md (Zubenelgenubi: Casual)"
+  },
+  "butch": {
+   "nome": "Butch Harris",
+   "papel": "Butch Harris (Hub), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "grosseiro, ranzinza, simplório, preconceituoso; SEMPRE em voz plena",
+   "timbre": "animado",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Puck",
+   "origemDaVoz": "biblia/vozes.md (Puck: Upbeat)"
+  },
+  "loxley": {
+   "nome": "Loxley",
+   "papel": "Loxley (Hub), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "teatral, cheio de floreio, \"inglês de palco\"; SEMPRE em voz plena",
+   "timbre": "culto",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Sadaltager",
+   "origemDaVoz": "biblia/vozes.md (Sadaltager: Knowledgeable)"
+  },
+  "jain": {
+   "nome": "Jain",
+   "papel": "Jain (Catedral), Fallout 1.",
+   "sexo": "feminino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "anciã solene, altiva, sacerdotal; SEMPRE em voz plena",
+   "timbre": "firme",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Kore",
+   "origemDaVoz": "biblia/vozes.md (Kore: Firm)"
+  },
+  "laura": {
+   "nome": "Laura",
+   "papel": "Laura (Catedral), Fallout 1.",
+   "sexo": "feminino",
+   "idadeAparente": "20 a 30 anos",
+   "tom": "doce, cautelosa, com medo de ser ouvida. Tem falas por gênero do jogador (`laura0m` e `laura0f`); SEMPRE em voz plena",
+   "timbre": "suave",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Achernar",
+   "origemDaVoz": "biblia/vozes.md (Achernar: Soft)"
+  },
+  "morpheus": {
+   "nome": "Morpheus",
+   "papel": "Morpheus (Catedral), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "40 a 50 anos",
+   "tom": "fanático carismático, sermão, sombrio; SEMPRE em voz plena",
+   "timbre": "claro e firme",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Rasalgethi",
+   "origemDaVoz": "biblia/vozes.md (Rasalgethi: Informative)"
+  },
+  "nicole": {
+   "nome": "Nicole",
+   "papel": "Nicole (Boneyard), Fallout 1.",
+   "sexo": "feminino",
+   "idadeAparente": "30 a 40 anos",
+   "tom": "líder dos Seguidores, serena, idealista, articulada; SEMPRE em voz plena",
+   "timbre": "caloroso",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Sulafat",
+   "origemDaVoz": "biblia/vozes.md (Sulafat: Warm)"
+  },
+  "cabbot": {
+   "nome": "Cabbot",
+   "papel": "Cabbot (Irmandade do Aço), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "25 a 35 anos",
+   "tom": "guarda do portão, sério e formal, simpático por baixo; SEMPRE em voz plena",
+   "timbre": "amigável",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Achird",
+   "origemDaVoz": "biblia/vozes.md (Achird: Friendly)"
+  },
+  "rhombus": {
+   "nome": "Rhombus",
+   "papel": "Rhombus (Irmandade do Aço), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "35 a 45 anos",
+   "tom": "chefe dos paladinos, durão, curto e direto; SEMPRE em voz plena",
+   "timbre": "vivo",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Sadachbia",
+   "origemDaVoz": "biblia/vozes.md (Sadachbia: Lively)"
+  },
+  "vree": {
+   "nome": "Vree",
+   "papel": "Vree (Irmandade do Aço), Fallout 1.",
+   "sexo": "feminino",
+   "idadeAparente": "35 a 45 anos",
+   "tom": "escriba-chefe, técnica, seca, didática; SEMPRE em voz plena",
+   "timbre": "claro",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Erinome",
+   "origemDaVoz": "biblia/vozes.md (Erinome: Clear)"
+  },
+  "maxson": {
+   "nome": "John Maxson",
+   "papel": "John Maxson (Irmandade do Aço), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "60 a 70 anos",
+   "tom": "general velho, autoritário, peso de comando; SEMPRE em voz plena",
+   "timbre": "firme",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Alnilam",
+   "origemDaVoz": "biblia/vozes.md (Alnilam: Firm)"
+  },
+  "lieutenant": {
+   "nome": "Lieutenant",
+   "papel": "Lieutenant (Base Militar), Fallout 1.",
+   "sexo": "masculino",
+   "idadeAparente": "super mutante inteligente",
+   "tom": "frio, clínico, desprezo calmo; SEMPRE em voz plena",
+   "timbre": "claro",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Iapetus",
+   "origemDaVoz": "biblia/vozes.md (Iapetus: Clear)"
+  },
+  "master": {
+   "nome": "The Master",
+   "papel": "The Master (Catedral (subsolo)), Fallout 1.",
+   "sexo": "masculino (vozes fundidas)",
+   "idadeAparente": "ser antigo, fusão de muitas pessoas e máquina",
+   "tom": "voz de comando, megalomaníaca, ora sedutora, ora furiosa; SEMPRE em voz plena",
+   "timbre": "maduro e encorpado",
+   "ritmo": "natural de conversa, acompanhando o sentido da fala",
+   "voiceName": "Gacrux",
+   "origemDaVoz": "biblia/vozes.md (Gacrux: Mature)"
+  }
+ }
+}

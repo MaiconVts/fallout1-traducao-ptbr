@@ -1,0 +1,6718 @@
+{
+ "arquivo": "GAME/SCRNAME.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "Elder.",
+   "pt": "Ancião."
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "Barterman",
+   "pt": "Negociante"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Bodyguard",
+   "pt": "Guarda-costas"
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Cow",
+   "pt": "Vaca"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Gunrunner Moat Guard",
+   "pt": "Guarda do Fosso dos Gun Runners"
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "Shady Sands Guard",
+   "pt": "Guarda de Shady Sands"
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Loser",
+   "pt": "Perdedor"
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "Shady Sands Peasant",
+   "pt": "Camponês de Shady Sands"
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "Gunrunner",
+   "pt": "Gun Runner"
+  },
+  {
+   "i": 10,
+   "n": 111,
+   "som": "",
+   "en": "Entrance to Map",
+   "pt": "Entrada do Mapa"
+  },
+  {
+   "i": 11,
+   "n": 112,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "Super Mutant Sentry",
+   "pt": "Sentinela Supermutante"
+  },
+  {
+   "i": 13,
+   "n": 114,
+   "som": "",
+   "en": "Shady Sands Well",
+   "pt": "Poço de Shady Sands"
+  },
+  {
+   "i": 14,
+   "n": 115,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 15,
+   "n": 116,
+   "som": "",
+   "en": "Harry",
+   "pt": "Harry"
+  },
+  {
+   "i": 16,
+   "n": 117,
+   "som": "",
+   "en": "Stimpak",
+   "pt": "Stimpak"
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "Manhole Cover",
+   "pt": "Tampa de Bueiro"
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Chair",
+   "pt": "Cadeira"
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Nuka Cola Machine",
+   "pt": "Máquina de Nuka-Cola"
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Manager's Desk",
+   "pt": "Mesa do Gerente"
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "Corpse",
+   "pt": "Cadáver"
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "Ghoul Corpse",
+   "pt": "Cadáver de necrótico"
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "Mole Rat",
+   "pt": "Rato-Toupeira"
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "Ghoul Manager",
+   "pt": "Gerente necrótico"
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "Map Script",
+   "pt": "Script de Mapa"
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "Ghoul",
+   "pt": "Necrótico"
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "Aradesh",
+   "pt": "Aradesh"
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "Cougar",
+   "pt": "Cougar"
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Flash",
+   "pt": "Flash"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "Junktown Guard",
+   "pt": "Guarda de Junktown"
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Junktown Peasant",
+   "pt": "Camponês de Junktown"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "Butch",
+   "pt": "Butch"
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "Cabbot",
+   "pt": "Cabbot"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Children of the Cathedral Member",
+   "pt": "Membro da Prole da Catedral"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "Decker",
+   "pt": "Decker"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "Harold",
+   "pt": "Harold"
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "Jain",
+   "pt": "Jain"
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "Laura",
+   "pt": "Laura"
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "Loxley",
+   "pt": "Loxley"
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Maxson",
+   "pt": "Maxson"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "Overseer",
+   "pt": "Supervisor"
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "Rhombus",
+   "pt": "Rhombus"
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "Vree",
+   "pt": "Vree"
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Mole Rat",
+   "pt": "Rato-Toupeira"
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Necropolis Airlock",
+   "pt": "Trava de Ar de Necropolis"
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Barry",
+   "pt": "Barry"
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Ganger Ghoul",
+   "pt": "Necrótico de Gangue"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "Gary",
+   "pt": "Gary"
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "Ghoul",
+   "pt": "Necrótico"
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "Ghoul",
+   "pt": "Necrótico"
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "Glowing One",
+   "pt": "Resplandecente"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Ghoul Corpse",
+   "pt": "Cadáver de necrótico"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "Ghoul Sentry",
+   "pt": "Sentinela necrótico"
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "Ghoul Corpse",
+   "pt": "Cadáver de necrótico"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "Set's Guard",
+   "pt": "Guarda de Set"
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Ghoul Manager",
+   "pt": "Gerente necrótico"
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "Ghoul Refugee",
+   "pt": "Refugiado necrótico"
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Ghoul Guard",
+   "pt": "Guarda necrótico"
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Caged Glowing One",
+   "pt": "Resplandecente Enjaulado"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Undergrounder",
+   "pt": "Morador do Subsolo"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Shady Sands Guard",
+   "pt": "Guarda de Shady Sands"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Harry",
+   "pt": "Harry"
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "Larry",
+   "pt": "Larry"
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "Ganger Leader",
+   "pt": "Líder de Gangue"
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Ghoul Manager",
+   "pt": "Gerente necrótico"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Mangled Corpse",
+   "pt": "Cadáver Mutilado"
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Ghoul Peasant",
+   "pt": "Camponês necrótico"
+  },
+  {
+   "i": 84,
+   "n": 185,
+   "som": "",
+   "en": "Super Mutant",
+   "pt": "Supermutante"
+  },
+  {
+   "i": 85,
+   "n": 186,
+   "som": "",
+   "en": "Water Computer",
+   "pt": "Computador da Água"
+  },
+  {
+   "i": 86,
+   "n": 187,
+   "som": "",
+   "en": "Water Pump",
+   "pt": "Bomba de Água"
+  },
+  {
+   "i": 87,
+   "n": 188,
+   "som": "",
+   "en": "Wall",
+   "pt": "Parede"
+  },
+  {
+   "i": 88,
+   "n": 189,
+   "som": "",
+   "en": "Ghoul Prisoner",
+   "pt": "Prisioneiro necrótico"
+  },
+  {
+   "i": 89,
+   "n": 190,
+   "som": "",
+   "en": "Sally",
+   "pt": "Sally"
+  },
+  {
+   "i": 90,
+   "n": 191,
+   "som": "",
+   "en": "Graffiti",
+   "pt": "Grafite"
+  },
+  {
+   "i": 91,
+   "n": 192,
+   "som": "",
+   "en": "Set's Cooler",
+   "pt": "Refrigerador de Set"
+  },
+  {
+   "i": 92,
+   "n": 193,
+   "som": "",
+   "en": "Set's Desk",
+   "pt": "Mesa de Set"
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Set's Bodyguard",
+   "pt": "Guarda-costas de Set"
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "Wall",
+   "pt": "Parede"
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "Odd Smell",
+   "pt": "Cheiro Estranho"
+  },
+  {
+   "i": 97,
+   "n": 198,
+   "som": "",
+   "en": "Stimpak",
+   "pt": "Stimpak"
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "Necorpolis Storeroom",
+   "pt": "Depósito de Necropolis"
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "Super Mutant",
+   "pt": "Supermutante"
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Terry",
+   "pt": "Terry"
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "Garret",
+   "pt": "Garret"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "Gretch",
+   "pt": "Gretch"
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "Morbid",
+   "pt": "Morbid"
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "Dumar",
+   "pt": "Dumar"
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "Barstow",
+   "pt": "Barstow"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Children of the Cathedral Initiate",
+   "pt": "Iniciante da Prole da Catedral"
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Children of the Cathedral Healer",
+   "pt": "Curandeiro da Prole da Catedral"
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Undergrounder Lookout",
+   "pt": "Vigia do Subsolo"
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "Blocked Room",
+   "pt": "Sala Bloqueada"
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "Shady Sands Guard",
+   "pt": "Guarda de Shady Sands"
+  },
+  {
+   "i": 113,
+   "n": 214,
+   "som": "",
+   "en": "Shady Sands Cook",
+   "pt": "Cozinheiro de Shady Sands"
+  },
+  {
+   "i": 114,
+   "n": 215,
+   "som": "",
+   "en": "Shady Sands Citizen",
+   "pt": "Cidadão de Shady Sands"
+  },
+  {
+   "i": 115,
+   "n": 216,
+   "som": "",
+   "en": "Chair",
+   "pt": "Cadeira"
+  },
+  {
+   "i": 116,
+   "n": 217,
+   "som": "",
+   "en": "Agatha's Bed",
+   "pt": "Cama de Agatha"
+  },
+  {
+   "i": 117,
+   "n": 218,
+   "som": "",
+   "en": "Razlo's Bed",
+   "pt": "Cama de Razlo"
+  },
+  {
+   "i": 118,
+   "n": 219,
+   "som": "",
+   "en": "Razlo's Wife",
+   "pt": "Esposa de Razlo"
+  },
+  {
+   "i": 119,
+   "n": 220,
+   "som": "",
+   "en": "Dresser",
+   "pt": "Cômoda"
+  },
+  {
+   "i": 120,
+   "n": 221,
+   "som": "",
+   "en": "Rug",
+   "pt": "Tapete"
+  },
+  {
+   "i": 121,
+   "n": 222,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 122,
+   "n": 223,
+   "som": "",
+   "en": "Fruit Jar",
+   "pt": "Pote de Frutas"
+  },
+  {
+   "i": 123,
+   "n": 224,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 124,
+   "n": 225,
+   "som": "",
+   "en": "Shelf",
+   "pt": "Prateleira"
+  },
+  {
+   "i": 125,
+   "n": 226,
+   "som": "",
+   "en": "Table",
+   "pt": "Mesa"
+  },
+  {
+   "i": 126,
+   "n": 227,
+   "som": "",
+   "en": "Mutated Fruit",
+   "pt": "Fruta Mutante"
+  },
+  {
+   "i": 127,
+   "n": 228,
+   "som": "",
+   "en": "Brahmin Pen Smell",
+   "pt": "Cheiro do Curral de Brahmin"
+  },
+  {
+   "i": 128,
+   "n": 229,
+   "som": "",
+   "en": "Razlo",
+   "pt": "Razlo"
+  },
+  {
+   "i": 129,
+   "n": 230,
+   "som": "",
+   "en": "Vault 13 Citizen",
+   "pt": "Cidadão do Refúgio 13"
+  },
+  {
+   "i": 130,
+   "n": 231,
+   "som": "",
+   "en": "Vault 13 Airlock",
+   "pt": "Trava de Ar do Refúgio 13"
+  },
+  {
+   "i": 131,
+   "n": 232,
+   "som": "",
+   "en": "Vault 13 Monitor",
+   "pt": "Monitor do Refúgio 13"
+  },
+  {
+   "i": 132,
+   "n": 233,
+   "som": "",
+   "en": "Vault 13 Central Core",
+   "pt": "Núcleo Central do Refúgio 13"
+  },
+  {
+   "i": 133,
+   "n": 234,
+   "som": "",
+   "en": "Vault 13 Library Computer",
+   "pt": "Computador da Biblioteca do Refúgio 13"
+  },
+  {
+   "i": 134,
+   "n": 235,
+   "som": "",
+   "en": "Kalnor",
+   "pt": "Kalnor"
+  },
+  {
+   "i": 135,
+   "n": 236,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 136,
+   "n": 237,
+   "som": "",
+   "en": "Garl",
+   "pt": "Garl"
+  },
+  {
+   "i": 137,
+   "n": 238,
+   "som": "",
+   "en": "Raider Prisoner",
+   "pt": "Invasor Prisioneiro"
+  },
+  {
+   "i": 138,
+   "n": 239,
+   "som": "",
+   "en": "Petrox",
+   "pt": "Petrox"
+  },
+  {
+   "i": 139,
+   "n": 240,
+   "som": "",
+   "en": "Tolya",
+   "pt": "Tolya"
+  },
+  {
+   "i": 140,
+   "n": 241,
+   "som": "",
+   "en": "Gwen",
+   "pt": "Gwen"
+  },
+  {
+   "i": 141,
+   "n": 242,
+   "som": "",
+   "en": "Diana",
+   "pt": "Diana"
+  },
+  {
+   "i": 142,
+   "n": 243,
+   "som": "",
+   "en": "Alya",
+   "pt": "Alya"
+  },
+  {
+   "i": 143,
+   "n": 244,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 144,
+   "n": 245,
+   "som": "",
+   "en": "Meeting Room",
+   "pt": "Sala de Reuniões"
+  },
+  {
+   "i": 145,
+   "n": 246,
+   "som": "",
+   "en": "Storeroom",
+   "pt": "Depósito"
+  },
+  {
+   "i": 146,
+   "n": 247,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 147,
+   "n": 248,
+   "som": "",
+   "en": "Central Core",
+   "pt": "Núcleo Central"
+  },
+  {
+   "i": 148,
+   "n": 249,
+   "som": "",
+   "en": "Meeting Room",
+   "pt": "Sala de Reuniões"
+  },
+  {
+   "i": 149,
+   "n": 250,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 150,
+   "n": 251,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 151,
+   "n": 252,
+   "som": "",
+   "en": "Blocked Passage",
+   "pt": "Passagem Bloqueada"
+  },
+  {
+   "i": 152,
+   "n": 253,
+   "som": "",
+   "en": "Blocked Passage",
+   "pt": "Passagem Bloqueada"
+  },
+  {
+   "i": 153,
+   "n": 254,
+   "som": "",
+   "en": "Airlock",
+   "pt": "Trava de Ar"
+  },
+  {
+   "i": 154,
+   "n": 255,
+   "som": "",
+   "en": "Hall of the Dead",
+   "pt": "Salão dos Mortos"
+  },
+  {
+   "i": 155,
+   "n": 256,
+   "som": "",
+   "en": "Gabriel",
+   "pt": "Gabriel"
+  },
+  {
+   "i": 156,
+   "n": 257,
+   "som": "",
+   "en": "Craps Table",
+   "pt": "Mesa de Dados"
+  },
+  {
+   "i": 157,
+   "n": 258,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 158,
+   "n": 259,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 159,
+   "n": 260,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 160,
+   "n": 261,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 161,
+   "n": 262,
+   "som": "",
+   "en": "Gate Guard",
+   "pt": "Guarda do Portão"
+  },
+  {
+   "i": 162,
+   "n": 263,
+   "som": "",
+   "en": "Water Ration Guard",
+   "pt": "Guarda da Ração de Água"
+  },
+  {
+   "i": 163,
+   "n": 264,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 164,
+   "n": 265,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 165,
+   "n": 266,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 166,
+   "n": 267,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 167,
+   "n": 268,
+   "som": "",
+   "en": "Vault 13 Citizen",
+   "pt": "Cidadão do Refúgio 13"
+  },
+  {
+   "i": 168,
+   "n": 269,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 169,
+   "n": 270,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 170,
+   "n": 271,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 171,
+   "n": 272,
+   "som": "",
+   "en": "Andrew",
+   "pt": "Andrew"
+  },
+  {
+   "i": 172,
+   "n": 273,
+   "som": "",
+   "en": "Hotel of the Dead",
+   "pt": "Hotel dos Mortos"
+  },
+  {
+   "i": 173,
+   "n": 274,
+   "som": "",
+   "en": "Lorriane",
+   "pt": "Lorriane"
+  },
+  {
+   "i": 174,
+   "n": 275,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 175,
+   "n": 276,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 176,
+   "n": 277,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 177,
+   "n": 278,
+   "som": "",
+   "en": "Vault 13 Officer",
+   "pt": "Oficial do Refúgio 13"
+  },
+  {
+   "i": 178,
+   "n": 279,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 179,
+   "n": 280,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 180,
+   "n": 281,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 181,
+   "n": 282,
+   "som": "",
+   "en": "Radscorpion Caves",
+   "pt": "Cavernas dos Escorpiões Radioativos"
+  },
+  {
+   "i": 182,
+   "n": 283,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 183,
+   "n": 284,
+   "som": "",
+   "en": "Vault 13 Medic",
+   "pt": "Médico do Refúgio 13"
+  },
+  {
+   "i": 184,
+   "n": 285,
+   "som": "",
+   "en": "Vault 13 Citizen",
+   "pt": "Cidadão do Refúgio 13"
+  },
+  {
+   "i": 185,
+   "n": 286,
+   "som": "",
+   "en": "Junktown Casino",
+   "pt": "Cassino de Junktown"
+  },
+  {
+   "i": 186,
+   "n": 287,
+   "som": "",
+   "en": "Junktown Crashhouse",
+   "pt": "Crash House de Junktown"
+  },
+  {
+   "i": 187,
+   "n": 288,
+   "som": "",
+   "en": "Junktown Entrance",
+   "pt": "Entrada de Junktown"
+  },
+  {
+   "i": 188,
+   "n": 289,
+   "som": "",
+   "en": "Blocked Passage",
+   "pt": "Passagem Bloqueada"
+  },
+  {
+   "i": 189,
+   "n": 290,
+   "som": "",
+   "en": "Airlock",
+   "pt": "Trava de Ar"
+  },
+  {
+   "i": 190,
+   "n": 291,
+   "som": "",
+   "en": "Medical Cache",
+   "pt": "Depósito Médico"
+  },
+  {
+   "i": 191,
+   "n": 292,
+   "som": "",
+   "en": "Vault 15 Entrance",
+   "pt": "Entrada do Refúgio 15"
+  },
+  {
+   "i": 192,
+   "n": 293,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 193,
+   "n": 294,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 194,
+   "n": 295,
+   "som": "",
+   "en": "Medical Lab",
+   "pt": "Laboratório Médico"
+  },
+  {
+   "i": 195,
+   "n": 296,
+   "som": "",
+   "en": "Abandonned Shack",
+   "pt": "Barraco Abandonado"
+  },
+  {
+   "i": 196,
+   "n": 297,
+   "som": "",
+   "en": "Seth",
+   "pt": "Seth"
+  },
+  {
+   "i": 197,
+   "n": 298,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 198,
+   "n": 299,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 199,
+   "n": 300,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 200,
+   "n": 301,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 201,
+   "n": 302,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 202,
+   "n": 303,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 203,
+   "n": 304,
+   "som": "",
+   "en": "Broken Elevator",
+   "pt": "Elevador Quebrado"
+  },
+  {
+   "i": 204,
+   "n": 305,
+   "som": "",
+   "en": "Brotherhood of Steel Entrance",
+   "pt": "Entrada da Irmandade do Aço"
+  },
+  {
+   "i": 205,
+   "n": 306,
+   "som": "",
+   "en": "Rat Breeding Pit",
+   "pt": "Fosso de Criação de Ratos"
+  },
+  {
+   "i": 206,
+   "n": 307,
+   "som": "",
+   "en": "Darkness",
+   "pt": "Escuridão"
+  },
+  {
+   "i": 207,
+   "n": 308,
+   "som": "",
+   "en": "Cave Openning",
+   "pt": "Entrada da Caverna"
+  },
+  {
+   "i": 208,
+   "n": 309,
+   "som": "",
+   "en": "Vault 13 Citizen",
+   "pt": "Cidadão do Refúgio 13"
+  },
+  {
+   "i": 209,
+   "n": 310,
+   "som": "",
+   "en": "Your Living Quarters",
+   "pt": "Seu Alojamento"
+  },
+  {
+   "i": 210,
+   "n": 311,
+   "som": "",
+   "en": "Katrina",
+   "pt": "Katrina"
+  },
+  {
+   "i": 211,
+   "n": 312,
+   "som": "",
+   "en": "Cave Openning",
+   "pt": "Entrada da Caverna"
+  },
+  {
+   "i": 212,
+   "n": 313,
+   "som": "",
+   "en": "Vault 13 Central Core",
+   "pt": "Núcleo Central do Refúgio 13"
+  },
+  {
+   "i": 213,
+   "n": 314,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 214,
+   "n": 315,
+   "som": "",
+   "en": "Vault 13 Operations Room",
+   "pt": "Sala de Operações do Refúgio 13"
+  },
+  {
+   "i": 215,
+   "n": 316,
+   "som": "",
+   "en": "Vautl 13 Security Room",
+   "pt": "Sala de Segurança do Refúgio 13"
+  },
+  {
+   "i": 216,
+   "n": 317,
+   "som": "",
+   "en": "Vault 13 Storage",
+   "pt": "Depósito do Refúgio 13"
+  },
+  {
+   "i": 217,
+   "n": 318,
+   "som": "",
+   "en": "Vault 13 Meeting Room",
+   "pt": "Sala de Reuniões do Refúgio 13"
+  },
+  {
+   "i": 218,
+   "n": 319,
+   "som": "",
+   "en": "Vault 13 Medical Lab",
+   "pt": "Laboratório Médico do Refúgio 13"
+  },
+  {
+   "i": 219,
+   "n": 320,
+   "som": "",
+   "en": "Scrapheap",
+   "pt": "Ferro-Velho"
+  },
+  {
+   "i": 220,
+   "n": 321,
+   "som": "",
+   "en": "Junktown Guard",
+   "pt": "Guarda de Junktown"
+  },
+  {
+   "i": 221,
+   "n": 322,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 222,
+   "n": 323,
+   "som": "",
+   "en": "Flare",
+   "pt": "Cápsula Sinalizadora"
+  },
+  {
+   "i": 223,
+   "n": 324,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 224,
+   "n": 325,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 225,
+   "n": 326,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 226,
+   "n": 327,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 227,
+   "n": 328,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 228,
+   "n": 329,
+   "som": "",
+   "en": "Dog",
+   "pt": "Cachorro"
+  },
+  {
+   "i": 229,
+   "n": 330,
+   "som": "",
+   "en": "Ghoul Guard",
+   "pt": "Guarda necrótico"
+  },
+  {
+   "i": 230,
+   "n": 331,
+   "som": "",
+   "en": "Angry Ghoul",
+   "pt": "Necrótico Furioso"
+  },
+  {
+   "i": 231,
+   "n": 332,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 232,
+   "n": 333,
+   "som": "",
+   "en": "Super Mutant Sentry",
+   "pt": "Sentinela Supermutante"
+  },
+  {
+   "i": 233,
+   "n": 334,
+   "som": "",
+   "en": "Super Mutant",
+   "pt": "Supermutante"
+  },
+  {
+   "i": 234,
+   "n": 335,
+   "som": "",
+   "en": "Ian",
+   "pt": "Ian"
+  },
+  {
+   "i": 235,
+   "n": 336,
+   "som": "",
+   "en": "Curtis",
+   "pt": "Curtis"
+  },
+  {
+   "i": 236,
+   "n": 337,
+   "som": "",
+   "en": "Child",
+   "pt": "Criança"
+  },
+  {
+   "i": 237,
+   "n": 338,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 238,
+   "n": 339,
+   "som": "",
+   "en": "Mutated Fruit",
+   "pt": "Fruta Mutante"
+  },
+  {
+   "i": 239,
+   "n": 340,
+   "som": "",
+   "en": "Raider Guard",
+   "pt": "Guarda Invasor"
+  },
+  {
+   "i": 240,
+   "n": 341,
+   "som": "",
+   "en": "Avellone",
+   "pt": "Avellone"
+  },
+  {
+   "i": 241,
+   "n": 342,
+   "som": "",
+   "en": "Dog",
+   "pt": "Cachorro"
+  },
+  {
+   "i": 242,
+   "n": 343,
+   "som": "",
+   "en": "Duc",
+   "pt": "Duc"
+  },
+  {
+   "i": 243,
+   "n": 344,
+   "som": "",
+   "en": "City",
+   "pt": "Cidade"
+  },
+  {
+   "i": 244,
+   "n": 345,
+   "som": "",
+   "en": "Coast",
+   "pt": "Costa"
+  },
+  {
+   "i": 245,
+   "n": 346,
+   "som": "",
+   "en": "Mountain",
+   "pt": "Montanha"
+  },
+  {
+   "i": 246,
+   "n": 347,
+   "som": "",
+   "en": "Hernandez",
+   "pt": "Hernandez"
+  },
+  {
+   "i": 247,
+   "n": 348,
+   "som": "",
+   "en": "Caves",
+   "pt": "Cavernas"
+  },
+  {
+   "i": 248,
+   "n": 349,
+   "som": "",
+   "en": "Miles",
+   "pt": "Miles"
+  },
+  {
+   "i": 249,
+   "n": 350,
+   "som": "",
+   "en": "Smitty",
+   "pt": "Smitty"
+  },
+  {
+   "i": 250,
+   "n": 351,
+   "som": "",
+   "en": "Adytowner",
+   "pt": "Morador de Adytum"
+  },
+  {
+   "i": 251,
+   "n": 352,
+   "som": "",
+   "en": "Regulator",
+   "pt": "Regulator"
+  },
+  {
+   "i": 252,
+   "n": 353,
+   "som": "",
+   "en": "Lorri",
+   "pt": "Lorri"
+  },
+  {
+   "i": 253,
+   "n": 354,
+   "som": "",
+   "en": "Sammael",
+   "pt": "Sammael"
+  },
+  {
+   "i": 254,
+   "n": 355,
+   "som": "",
+   "en": "Caleb",
+   "pt": "Caleb"
+  },
+  {
+   "i": 255,
+   "n": 356,
+   "som": "",
+   "en": "Taylor",
+   "pt": "Taylor"
+  },
+  {
+   "i": 256,
+   "n": 357,
+   "som": "",
+   "en": "Julianna",
+   "pt": "Julianna"
+  },
+  {
+   "i": 257,
+   "n": 358,
+   "som": "",
+   "en": "Followers Scholar",
+   "pt": "Erudito dos Seguidores"
+  },
+  {
+   "i": 258,
+   "n": 359,
+   "som": "",
+   "en": "Followers Initiate",
+   "pt": "Iniciante dos Seguidores"
+  },
+  {
+   "i": 259,
+   "n": 360,
+   "som": "",
+   "en": "Nightkin Scout",
+   "pt": "Batedor Nightkin"
+  },
+  {
+   "i": 260,
+   "n": 361,
+   "som": "",
+   "en": "Children of the Cathedral Scholar",
+   "pt": "Erudito da Prole da Catedral"
+  },
+  {
+   "i": 261,
+   "n": 362,
+   "som": "",
+   "en": "Children of the Cathedral Initiate",
+   "pt": "Iniciante da Prole da Catedral"
+  },
+  {
+   "i": 262,
+   "n": 363,
+   "som": "",
+   "en": "Followers Scout",
+   "pt": "Batedor dos Seguidores"
+  },
+  {
+   "i": 263,
+   "n": 364,
+   "som": "",
+   "en": "Followers Guard",
+   "pt": "Guarda dos Seguidores"
+  },
+  {
+   "i": 264,
+   "n": 365,
+   "som": "",
+   "en": "Thinker Super Mutant",
+   "pt": "Supermutante Pensador"
+  },
+  {
+   "i": 265,
+   "n": 366,
+   "som": "",
+   "en": "Heather",
+   "pt": "Heather"
+  },
+  {
+   "i": 266,
+   "n": 367,
+   "som": "",
+   "en": "Peter",
+   "pt": "Peter"
+  },
+  {
+   "i": 267,
+   "n": 368,
+   "som": "",
+   "en": "Jake",
+   "pt": "Jake"
+  },
+  {
+   "i": 268,
+   "n": 369,
+   "som": "",
+   "en": "Orfeo",
+   "pt": "Orfeo"
+  },
+  {
+   "i": 269,
+   "n": 370,
+   "som": "",
+   "en": "Marney",
+   "pt": "Marney"
+  },
+  {
+   "i": 270,
+   "n": 371,
+   "som": "",
+   "en": "Neil",
+   "pt": "Neil"
+  },
+  {
+   "i": 271,
+   "n": 372,
+   "som": "",
+   "en": "Amber",
+   "pt": "Amber"
+  },
+  {
+   "i": 272,
+   "n": 373,
+   "som": "",
+   "en": "Uthern",
+   "pt": "Uthern"
+  },
+  {
+   "i": 273,
+   "n": 374,
+   "som": "",
+   "en": "Talius",
+   "pt": "Talius"
+  },
+  {
+   "i": 274,
+   "n": 375,
+   "som": "",
+   "en": "Children of the Cathedral Guard",
+   "pt": "Guarda da Prole da Catedral"
+  },
+  {
+   "i": 275,
+   "n": 376,
+   "som": "",
+   "en": "Children of the Cathedral Scout",
+   "pt": "Batedor da Prole da Catedral"
+  },
+  {
+   "i": 276,
+   "n": 377,
+   "som": "",
+   "en": "Super Mutant Scout",
+   "pt": "Batedor Supermutante"
+  },
+  {
+   "i": 277,
+   "n": 378,
+   "som": "",
+   "en": "Razor",
+   "pt": "Razor"
+  },
+  {
+   "i": 278,
+   "n": 379,
+   "som": "",
+   "en": "Blades Ganger",
+   "pt": "Membro dos Blades"
+  },
+  {
+   "i": 279,
+   "n": 380,
+   "som": "",
+   "en": "Fire",
+   "pt": "Fogo"
+  },
+  {
+   "i": 280,
+   "n": 381,
+   "som": "",
+   "en": "Beca",
+   "pt": "Beca"
+  },
+  {
+   "i": 281,
+   "n": 382,
+   "som": "",
+   "en": "Blades' Weaponsmaster",
+   "pt": "Mestre de Armas dos Blades"
+  },
+  {
+   "i": 282,
+   "n": 383,
+   "som": "",
+   "en": "Michelle",
+   "pt": "Michelle"
+  },
+  {
+   "i": 283,
+   "n": 384,
+   "som": "",
+   "en": "Blades' Nightwatchman",
+   "pt": "Vigia Noturno dos Blades"
+  },
+  {
+   "i": 284,
+   "n": 385,
+   "som": "",
+   "en": "Romero",
+   "pt": "Romero"
+  },
+  {
+   "i": 285,
+   "n": 386,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 286,
+   "n": 387,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 287,
+   "n": 388,
+   "som": "",
+   "en": "Jon",
+   "pt": "Jon"
+  },
+  {
+   "i": 288,
+   "n": 389,
+   "som": "",
+   "en": "Prisoner",
+   "pt": "Prisioneiro"
+  },
+  {
+   "i": 289,
+   "n": 390,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 290,
+   "n": 391,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 291,
+   "n": 392,
+   "som": "",
+   "en": "Charred Body",
+   "pt": "Corpo Carbonizado"
+  },
+  {
+   "i": 292,
+   "n": 393,
+   "som": "",
+   "en": "Dried Bones",
+   "pt": "Ossos Secos"
+  },
+  {
+   "i": 293,
+   "n": 394,
+   "som": "",
+   "en": "Corpse encased in odd armor",
+   "pt": "Cadáver preso em armadura estranha"
+  },
+  {
+   "i": 294,
+   "n": 395,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 295,
+   "n": 396,
+   "som": "",
+   "en": "Radiation Hotspot",
+   "pt": "Foco de Radiação"
+  },
+  {
+   "i": 296,
+   "n": 397,
+   "som": "",
+   "en": "Corpse encase in odd armor",
+   "pt": "Cadáver preso em armadura estranha"
+  },
+  {
+   "i": 297,
+   "n": 398,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 298,
+   "n": 399,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 299,
+   "n": 400,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 300,
+   "n": 401,
+   "som": "",
+   "en": "Generator",
+   "pt": "Gerador"
+  },
+  {
+   "i": 301,
+   "n": 402,
+   "som": "",
+   "en": "Water Pump",
+   "pt": "Bomba de Água"
+  },
+  {
+   "i": 302,
+   "n": 403,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 303,
+   "n": 404,
+   "som": "",
+   "en": "Sentry Gun",
+   "pt": "Arma Sentinela"
+  },
+  {
+   "i": 304,
+   "n": 405,
+   "som": "",
+   "en": "Door with red paint on it",
+   "pt": "Porta com tinta vermelha"
+  },
+  {
+   "i": 305,
+   "n": 406,
+   "som": "",
+   "en": "Door with blue paint on it",
+   "pt": "Porta com tinta azul"
+  },
+  {
+   "i": 306,
+   "n": 407,
+   "som": "",
+   "en": "Secure door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 307,
+   "n": 408,
+   "som": "",
+   "en": "Secured lockbox",
+   "pt": "Cofre Trancado"
+  },
+  {
+   "i": 308,
+   "n": 409,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 309,
+   "n": 410,
+   "som": "",
+   "en": "Cage",
+   "pt": "Jaula"
+  },
+  {
+   "i": 310,
+   "n": 411,
+   "som": "",
+   "en": "Table",
+   "pt": "Mesa"
+  },
+  {
+   "i": 311,
+   "n": 412,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 312,
+   "n": 413,
+   "som": "",
+   "en": "Unusual skeleton",
+   "pt": "Esqueleto Incomum"
+  },
+  {
+   "i": 313,
+   "n": 414,
+   "som": "",
+   "en": "Note",
+   "pt": "Bilhete"
+  },
+  {
+   "i": 314,
+   "n": 415,
+   "som": "",
+   "en": "Farli",
+   "pt": "Farli"
+  },
+  {
+   "i": 315,
+   "n": 416,
+   "som": "",
+   "en": "Darrel",
+   "pt": "Darrel"
+  },
+  {
+   "i": 316,
+   "n": 417,
+   "som": "",
+   "en": "Brotherhood Paladin Guard",
+   "pt": "Guarda Paladino da Irmandade"
+  },
+  {
+   "i": 317,
+   "n": 418,
+   "som": "",
+   "en": "Talus",
+   "pt": "Talus"
+  },
+  {
+   "i": 318,
+   "n": 419,
+   "som": "",
+   "en": "Sophia",
+   "pt": "Sophia"
+  },
+  {
+   "i": 319,
+   "n": 420,
+   "som": "",
+   "en": "Michael",
+   "pt": "Michael"
+  },
+  {
+   "i": 320,
+   "n": 421,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 321,
+   "n": 422,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 322,
+   "n": 423,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 323,
+   "n": 424,
+   "som": "",
+   "en": "Brotherhood Paladin Sentry",
+   "pt": "Sentinela Paladino da Irmandade"
+  },
+  {
+   "i": 324,
+   "n": 425,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 325,
+   "n": 426,
+   "som": "",
+   "en": "Brotherhood Paladin Guard",
+   "pt": "Guarda Paladino da Irmandade"
+  },
+  {
+   "i": 326,
+   "n": 427,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 327,
+   "n": 428,
+   "som": "",
+   "en": "Elevator with blue paint on it",
+   "pt": "Elevador com tinta azul"
+  },
+  {
+   "i": 328,
+   "n": 429,
+   "som": "",
+   "en": "Brotherhood Knight",
+   "pt": "Cavaleiro da Irmandade"
+  },
+  {
+   "i": 329,
+   "n": 430,
+   "som": "",
+   "en": "Brotherhood Knight",
+   "pt": "Cavaleiro da Irmandade"
+  },
+  {
+   "i": 330,
+   "n": 431,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 331,
+   "n": 432,
+   "som": "",
+   "en": "Weapons Systems Armed",
+   "pt": "Sistemas de Armas Armados"
+  },
+  {
+   "i": 332,
+   "n": 433,
+   "som": "",
+   "en": "Strange Holodisk",
+   "pt": "Holodisco Estranho"
+  },
+  {
+   "i": 333,
+   "n": 434,
+   "som": "",
+   "en": "Cabinet",
+   "pt": "Gabinete"
+  },
+  {
+   "i": 334,
+   "n": 435,
+   "som": "",
+   "en": "Noxious Fumes",
+   "pt": "Gases Nocivos"
+  },
+  {
+   "i": 335,
+   "n": 436,
+   "som": "",
+   "en": "Lasers",
+   "pt": "Lasers"
+  },
+  {
+   "i": 336,
+   "n": 437,
+   "som": "",
+   "en": "Crazed Raider",
+   "pt": "Invasor Enlouquecido"
+  },
+  {
+   "i": 337,
+   "n": 438,
+   "som": "",
+   "en": "Sinthia",
+   "pt": "Sinthia"
+  },
+  {
+   "i": 338,
+   "n": 439,
+   "som": "",
+   "en": "Marcelles",
+   "pt": "Marcelles"
+  },
+  {
+   "i": 339,
+   "n": 440,
+   "som": "",
+   "en": "Secure Safe",
+   "pt": "Cofre Seguro"
+  },
+  {
+   "i": 340,
+   "n": 441,
+   "som": "",
+   "en": "Bob",
+   "pt": "Bob"
+  },
+  {
+   "i": 341,
+   "n": 442,
+   "som": "",
+   "en": "Trish",
+   "pt": "Trish"
+  },
+  {
+   "i": 342,
+   "n": 443,
+   "som": "",
+   "en": "Vault 13 Door",
+   "pt": "Porta do Refúgio 13"
+  },
+  {
+   "i": 343,
+   "n": 444,
+   "som": "",
+   "en": "Door Computer",
+   "pt": "Computador da Porta"
+  },
+  {
+   "i": 344,
+   "n": 445,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 345,
+   "n": 446,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 346,
+   "n": 447,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 347,
+   "n": 448,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 348,
+   "n": 449,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 349,
+   "n": 450,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 350,
+   "n": 451,
+   "som": "",
+   "en": "Gambler",
+   "pt": "Apostador"
+  },
+  {
+   "i": 351,
+   "n": 452,
+   "som": "",
+   "en": "Phil",
+   "pt": "Phil"
+  },
+  {
+   "i": 352,
+   "n": 453,
+   "som": "",
+   "en": "Dogmeat",
+   "pt": "Dogmeat"
+  },
+  {
+   "i": 353,
+   "n": 454,
+   "som": "",
+   "en": "Slot Machine",
+   "pt": "Caça-Níquel"
+  },
+  {
+   "i": 354,
+   "n": 455,
+   "som": "",
+   "en": "Slot Machine",
+   "pt": "Caça-Níquel"
+  },
+  {
+   "i": 355,
+   "n": 456,
+   "som": "",
+   "en": "Blackjack Table",
+   "pt": "Mesa de Blackjack"
+  },
+  {
+   "i": 356,
+   "n": 457,
+   "som": "",
+   "en": "Blackjack Table",
+   "pt": "Mesa de Blackjack"
+  },
+  {
+   "i": 357,
+   "n": 458,
+   "som": "",
+   "en": "Children of the Cathedral Technician",
+   "pt": "Técnico da Prole da Catedral"
+  },
+  {
+   "i": 358,
+   "n": 459,
+   "som": "",
+   "en": "Abel",
+   "pt": "Abel"
+  },
+  {
+   "i": 359,
+   "n": 460,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 360,
+   "n": 461,
+   "som": "",
+   "en": "Radio",
+   "pt": "Rádio"
+  },
+  {
+   "i": 361,
+   "n": 462,
+   "som": "",
+   "en": "Sign",
+   "pt": "Placa"
+  },
+  {
+   "i": 362,
+   "n": 463,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 363,
+   "n": 464,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 364,
+   "n": 465,
+   "som": "",
+   "en": "Robobrain",
+   "pt": "Robomente"
+  },
+  {
+   "i": 365,
+   "n": 466,
+   "som": "",
+   "en": "Robobrain",
+   "pt": "Robomente"
+  },
+  {
+   "i": 366,
+   "n": 467,
+   "som": "",
+   "en": "Flip",
+   "pt": "Flip"
+  },
+  {
+   "i": 367,
+   "n": 468,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 368,
+   "n": 469,
+   "som": "",
+   "en": "Nightkin Sargeant",
+   "pt": "Sargento Nightkin"
+  },
+  {
+   "i": 369,
+   "n": 470,
+   "som": "",
+   "en": "Nightkin Sentry",
+   "pt": "Sentinela Nightkin"
+  },
+  {
+   "i": 370,
+   "n": 471,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 371,
+   "n": 472,
+   "som": "",
+   "en": "Lenore",
+   "pt": "Lenore"
+  },
+  {
+   "i": 372,
+   "n": 473,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 373,
+   "n": 474,
+   "som": "",
+   "en": "Dog",
+   "pt": "Cachorro"
+  },
+  {
+   "i": 374,
+   "n": 475,
+   "som": "",
+   "en": "Lenore",
+   "pt": "Lenore"
+  },
+  {
+   "i": 375,
+   "n": 476,
+   "som": "",
+   "en": "Phil",
+   "pt": "Phil"
+  },
+  {
+   "i": 376,
+   "n": 477,
+   "som": "",
+   "en": "Zack",
+   "pt": "Zack"
+  },
+  {
+   "i": 377,
+   "n": 478,
+   "som": "",
+   "en": "Theresa",
+   "pt": "Theresa"
+  },
+  {
+   "i": 378,
+   "n": 479,
+   "som": "",
+   "en": "Upset Vault 13 Citizen",
+   "pt": "Cidadão Chateado do Refúgio 13"
+  },
+  {
+   "i": 379,
+   "n": 480,
+   "som": "",
+   "en": "Refridgerator",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 380,
+   "n": 481,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 381,
+   "n": 482,
+   "som": "",
+   "en": "Jason",
+   "pt": "Jason"
+  },
+  {
+   "i": 382,
+   "n": 483,
+   "som": "",
+   "en": "Thug",
+   "pt": "Bandido"
+  },
+  {
+   "i": 383,
+   "n": 484,
+   "som": "",
+   "en": "Lasher",
+   "pt": "Lasher"
+  },
+  {
+   "i": 384,
+   "n": 485,
+   "som": "",
+   "en": "Vinnie",
+   "pt": "Vinnie"
+  },
+  {
+   "i": 385,
+   "n": 486,
+   "som": "",
+   "en": "Victor",
+   "pt": "Victor"
+  },
+  {
+   "i": 386,
+   "n": 487,
+   "som": "",
+   "en": "Shark",
+   "pt": "Shark"
+  },
+  {
+   "i": 387,
+   "n": 488,
+   "som": "",
+   "en": "Sherry",
+   "pt": "Sherry"
+  },
+  {
+   "i": 388,
+   "n": 489,
+   "som": "",
+   "en": "Tycho",
+   "pt": "Tycho"
+  },
+  {
+   "i": 389,
+   "n": 490,
+   "som": "",
+   "en": "Skulz Ganger",
+   "pt": "Membro dos Skulz"
+  },
+  {
+   "i": 390,
+   "n": 491,
+   "som": "",
+   "en": "Slummer",
+   "pt": "Morador do Cortiço"
+  },
+  {
+   "i": 391,
+   "n": 492,
+   "som": "",
+   "en": "Zark",
+   "pt": "Zark"
+  },
+  {
+   "i": 392,
+   "n": 493,
+   "som": "",
+   "en": "Calder",
+   "pt": "Calder"
+  },
+  {
+   "i": 393,
+   "n": 494,
+   "som": "",
+   "en": "Nightkin Sentry",
+   "pt": "Sentinela Nightkin"
+  },
+  {
+   "i": 394,
+   "n": 495,
+   "som": "",
+   "en": "Child with an Attitude",
+   "pt": "Criança Atrevida"
+  },
+  {
+   "i": 395,
+   "n": 496,
+   "som": "",
+   "en": "Chanter",
+   "pt": "Entoador"
+  },
+  {
+   "i": 396,
+   "n": 497,
+   "som": "",
+   "en": "Ton",
+   "pt": "Ton"
+  },
+  {
+   "i": 397,
+   "n": 498,
+   "som": "",
+   "en": "Chanter",
+   "pt": "Entoador"
+  },
+  {
+   "i": 398,
+   "n": 499,
+   "som": "",
+   "en": "Sister Francis",
+   "pt": "Irmã Francis"
+  },
+  {
+   "i": 399,
+   "n": 500,
+   "som": "",
+   "en": "Dr. Wu",
+   "pt": "Dr. Wu"
+  },
+  {
+   "i": 400,
+   "n": 501,
+   "som": "",
+   "en": "Rutger",
+   "pt": "Rutger"
+  },
+  {
+   "i": 401,
+   "n": 502,
+   "som": "",
+   "en": "Phrax",
+   "pt": "Phrax"
+  },
+  {
+   "i": 402,
+   "n": 503,
+   "som": "",
+   "en": "Generator",
+   "pt": "Gerador"
+  },
+  {
+   "i": 403,
+   "n": 504,
+   "som": "",
+   "en": "Crypt Ganger",
+   "pt": "Membro dos Crypts"
+  },
+  {
+   "i": 404,
+   "n": 505,
+   "som": "",
+   "en": "Fool Ganger",
+   "pt": "Membro dos Fools"
+  },
+  {
+   "i": 405,
+   "n": 506,
+   "som": "",
+   "en": "Lenny",
+   "pt": "Lenny"
+  },
+  {
+   "i": 406,
+   "n": 507,
+   "som": "",
+   "en": "Icepick",
+   "pt": "Icepick"
+  },
+  {
+   "i": 407,
+   "n": 508,
+   "som": "",
+   "en": "Skizzer",
+   "pt": "Skizzer"
+  },
+  {
+   "i": 408,
+   "n": 509,
+   "som": "",
+   "en": "Scrapheap Citizen",
+   "pt": "Cidadão do Ferro-Velho"
+  },
+  {
+   "i": 409,
+   "n": 510,
+   "som": "",
+   "en": "Rock",
+   "pt": "Rock"
+  },
+  {
+   "i": 410,
+   "n": 511,
+   "som": "",
+   "en": "Lex",
+   "pt": "Lex"
+  },
+  {
+   "i": 411,
+   "n": 512,
+   "som": "",
+   "en": "Rayze",
+   "pt": "Rayze"
+  },
+  {
+   "i": 412,
+   "n": 513,
+   "som": "",
+   "en": "Skippy",
+   "pt": "Skippy"
+  },
+  {
+   "i": 413,
+   "n": 514,
+   "som": "",
+   "en": "Baka",
+   "pt": "Baka"
+  },
+  {
+   "i": 414,
+   "n": 515,
+   "som": "",
+   "en": "Scout the Crypts",
+   "pt": "Batedor dos Crypts"
+  },
+  {
+   "i": 415,
+   "n": 516,
+   "som": "",
+   "en": "Scout the Fools",
+   "pt": "Batedor dos Fools"
+  },
+  {
+   "i": 416,
+   "n": 517,
+   "som": "",
+   "en": "Follower of the Apocalypse",
+   "pt": "Seguidor do Apocalipse"
+  },
+  {
+   "i": 417,
+   "n": 518,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 418,
+   "n": 519,
+   "som": "",
+   "en": "Irradiated Rat",
+   "pt": "Rato Radioativo"
+  },
+  {
+   "i": 419,
+   "n": 520,
+   "som": "",
+   "en": "Refridgerator",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 420,
+   "n": 521,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 421,
+   "n": 522,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 422,
+   "n": 523,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 423,
+   "n": 524,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 424,
+   "n": 525,
+   "som": "",
+   "en": "Necropolis Vault",
+   "pt": "Refúgio de Necropolis"
+  },
+  {
+   "i": 425,
+   "n": 526,
+   "som": "",
+   "en": "Town Map",
+   "pt": "Mapa da Cidade"
+  },
+  {
+   "i": 426,
+   "n": 527,
+   "som": "",
+   "en": "Airlock Door",
+   "pt": "Porta da Trava de Ar"
+  },
+  {
+   "i": 427,
+   "n": 528,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 428,
+   "n": 529,
+   "som": "",
+   "en": "Bookshelf",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 429,
+   "n": 530,
+   "som": "",
+   "en": "Caves",
+   "pt": "Cavernas"
+  },
+  {
+   "i": 430,
+   "n": 531,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 431,
+   "n": 532,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 432,
+   "n": 533,
+   "som": "",
+   "en": "Super Mutant Sentry",
+   "pt": "Sentinela Supermutante"
+  },
+  {
+   "i": 433,
+   "n": 534,
+   "som": "",
+   "en": "Krupper",
+   "pt": "Krupper"
+  },
+  {
+   "i": 434,
+   "n": 535,
+   "som": "",
+   "en": "VanHaggen",
+   "pt": "VanHaggen"
+  },
+  {
+   "i": 435,
+   "n": 536,
+   "som": "",
+   "en": "Vasquez",
+   "pt": "Vasquez"
+  },
+  {
+   "i": 436,
+   "n": 537,
+   "som": "",
+   "en": "Junktown Scout",
+   "pt": "Batedor de Junktown"
+  },
+  {
+   "i": 437,
+   "n": 538,
+   "som": "",
+   "en": "Junktown Citizen",
+   "pt": "Cidadão de Junktown"
+  },
+  {
+   "i": 438,
+   "n": 539,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 439,
+   "n": 540,
+   "som": "",
+   "en": "Jarvis",
+   "pt": "Jarvis"
+  },
+  {
+   "i": 440,
+   "n": 541,
+   "som": "",
+   "en": "Stronghold",
+   "pt": "Fortaleza"
+  },
+  {
+   "i": 441,
+   "n": 542,
+   "som": "",
+   "en": "Vats",
+   "pt": "Tanques"
+  },
+  {
+   "i": 442,
+   "n": 543,
+   "som": "",
+   "en": "Military Base Entrance",
+   "pt": "Entrada da Base Militar"
+  },
+  {
+   "i": 443,
+   "n": 544,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 444,
+   "n": 545,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 445,
+   "n": 546,
+   "som": "",
+   "en": "Master's Vault",
+   "pt": "Refúgio do Mestre"
+  },
+  {
+   "i": 446,
+   "n": 547,
+   "som": "",
+   "en": "Master's Vault",
+   "pt": "Refúgio do Mestre"
+  },
+  {
+   "i": 447,
+   "n": 548,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 448,
+   "n": 549,
+   "som": "",
+   "en": "Nuclear Warhead",
+   "pt": "Ogiva Nuclear"
+  },
+  {
+   "i": 449,
+   "n": 550,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 450,
+   "n": 551,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 451,
+   "n": 552,
+   "som": "",
+   "en": "Stairwell",
+   "pt": "Escadaria"
+  },
+  {
+   "i": 452,
+   "n": 553,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 453,
+   "n": 554,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 454,
+   "n": 555,
+   "som": "",
+   "en": "Stairwell",
+   "pt": "Escadaria"
+  },
+  {
+   "i": 455,
+   "n": 556,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 456,
+   "n": 557,
+   "som": "",
+   "en": "Caves",
+   "pt": "Cavernas"
+  },
+  {
+   "i": 457,
+   "n": 558,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 458,
+   "n": 559,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 459,
+   "n": 560,
+   "som": "",
+   "en": "Spotlights",
+   "pt": "Holofotes"
+  },
+  {
+   "i": 460,
+   "n": 561,
+   "som": "",
+   "en": "Water Thief",
+   "pt": "Ladrão de Água"
+  },
+  {
+   "i": 461,
+   "n": 562,
+   "som": "",
+   "en": "Jennifer",
+   "pt": "Jennifer"
+  },
+  {
+   "i": 462,
+   "n": 563,
+   "som": "",
+   "en": "Explosion",
+   "pt": "Explosão"
+  },
+  {
+   "i": 463,
+   "n": 564,
+   "som": "",
+   "en": "Chair",
+   "pt": "Cadeira"
+  },
+  {
+   "i": 464,
+   "n": 565,
+   "som": "",
+   "en": "Cave wall",
+   "pt": "Parede da Caverna"
+  },
+  {
+   "i": 465,
+   "n": 566,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 466,
+   "n": 567,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 467,
+   "n": 568,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 468,
+   "n": 569,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 469,
+   "n": 570,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 470,
+   "n": 571,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 471,
+   "n": 572,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 472,
+   "n": 573,
+   "som": "",
+   "en": "Barfly",
+   "pt": "Beberrão"
+  },
+  {
+   "i": 473,
+   "n": 574,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 474,
+   "n": 575,
+   "som": "",
+   "en": "Nuka Cola Truck",
+   "pt": "Caminhão da Nuka-Cola"
+  },
+  {
+   "i": 475,
+   "n": 576,
+   "som": "",
+   "en": "Flying Saucer",
+   "pt": "Disco Voador"
+  },
+  {
+   "i": 476,
+   "n": 577,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 477,
+   "n": 578,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 478,
+   "n": 579,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 479,
+   "n": 580,
+   "som": "",
+   "en": "L.A. Boneyard",
+   "pt": "Boneyard de L.A."
+  },
+  {
+   "i": 480,
+   "n": 581,
+   "som": "",
+   "en": "L.A. Boneyard",
+   "pt": "Boneyard de L.A."
+  },
+  {
+   "i": 481,
+   "n": 582,
+   "som": "",
+   "en": "L.A. Boneyard",
+   "pt": "Boneyard de L.A."
+  },
+  {
+   "i": 482,
+   "n": 583,
+   "som": "",
+   "en": "L.A. Boneyard",
+   "pt": "Boneyard de L.A."
+  },
+  {
+   "i": 483,
+   "n": 584,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 484,
+   "n": 585,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 485,
+   "n": 586,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 486,
+   "n": 587,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 487,
+   "n": 588,
+   "som": "",
+   "en": "The Hub",
+   "pt": "O Hub"
+  },
+  {
+   "i": 488,
+   "n": 589,
+   "som": "",
+   "en": "Cave",
+   "pt": "Caverna"
+  },
+  {
+   "i": 489,
+   "n": 590,
+   "som": "",
+   "en": "Strange Call Box",
+   "pt": "Caixa de Chamada Estranha"
+  },
+  {
+   "i": 490,
+   "n": 591,
+   "som": "",
+   "en": "Large Footprint",
+   "pt": "Pegada Grande"
+  },
+  {
+   "i": 491,
+   "n": 592,
+   "som": "",
+   "en": "Used Car Lot",
+   "pt": "Loja de Carros Usados"
+  },
+  {
+   "i": 492,
+   "n": 593,
+   "som": "",
+   "en": "Herd of Brahmin",
+   "pt": "Rebanho de Brahmin"
+  },
+  {
+   "i": 493,
+   "n": 594,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 494,
+   "n": 595,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 495,
+   "n": 596,
+   "som": "",
+   "en": "Viola",
+   "pt": "Viola"
+  },
+  {
+   "i": 496,
+   "n": 597,
+   "som": "",
+   "en": "Surf",
+   "pt": "Ondas"
+  },
+  {
+   "i": 497,
+   "n": 598,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 498,
+   "n": 599,
+   "som": "",
+   "en": "Dane",
+   "pt": "Dane"
+  },
+  {
+   "i": 499,
+   "n": 600,
+   "som": "",
+   "en": "Jonathan",
+   "pt": "Jonathan"
+  },
+  {
+   "i": 500,
+   "n": 601,
+   "som": "",
+   "en": "Brotherhood Student",
+   "pt": "Estudante da Irmandade"
+  },
+  {
+   "i": 501,
+   "n": 602,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 502,
+   "n": 603,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 503,
+   "n": 604,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgoto"
+  },
+  {
+   "i": 504,
+   "n": 605,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgoto"
+  },
+  {
+   "i": 505,
+   "n": 606,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgoto"
+  },
+  {
+   "i": 506,
+   "n": 607,
+   "som": "",
+   "en": "Lyle",
+   "pt": "Lyle"
+  },
+  {
+   "i": 507,
+   "n": 608,
+   "som": "",
+   "en": "Neal",
+   "pt": "Neal"
+  },
+  {
+   "i": 508,
+   "n": 609,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 509,
+   "n": 610,
+   "som": "",
+   "en": "Kenji",
+   "pt": "Kenji"
+  },
+  {
+   "i": 510,
+   "n": 611,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 511,
+   "n": 612,
+   "som": "",
+   "en": "The Glow",
+   "pt": "O Glow"
+  },
+  {
+   "i": 512,
+   "n": 613,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 513,
+   "n": 614,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 514,
+   "n": 615,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 515,
+   "n": 616,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 516,
+   "n": 617,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 517,
+   "n": 618,
+   "som": "",
+   "en": "Lars",
+   "pt": "Lars"
+  },
+  {
+   "i": 518,
+   "n": 619,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 519,
+   "n": 620,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 520,
+   "n": 621,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 521,
+   "n": 622,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 522,
+   "n": 623,
+   "som": "",
+   "en": "Elevator",
+   "pt": "Elevador"
+  },
+  {
+   "i": 523,
+   "n": 624,
+   "som": "",
+   "en": "Super Mutant Soldier",
+   "pt": "Soldado Supermutante"
+  },
+  {
+   "i": 524,
+   "n": 625,
+   "som": "",
+   "en": "Super Mutant Sargeant",
+   "pt": "Sargento Supermutante"
+  },
+  {
+   "i": 525,
+   "n": 626,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 526,
+   "n": 627,
+   "som": "",
+   "en": "Trophy",
+   "pt": "Troféu"
+  },
+  {
+   "i": 527,
+   "n": 628,
+   "som": "",
+   "en": "Saul",
+   "pt": "Saul"
+  },
+  {
+   "i": 528,
+   "n": 629,
+   "som": "",
+   "en": "Gustofer",
+   "pt": "Gustofer"
+  },
+  {
+   "i": 529,
+   "n": 630,
+   "som": "",
+   "en": "Robot",
+   "pt": "Robô"
+  },
+  {
+   "i": 530,
+   "n": 631,
+   "som": "",
+   "en": "Nightkin Sentry",
+   "pt": "Sentinela Nightkin"
+  },
+  {
+   "i": 531,
+   "n": 632,
+   "som": "",
+   "en": "Nightkin Sargeant",
+   "pt": "Sargento Nightkin"
+  },
+  {
+   "i": 532,
+   "n": 633,
+   "som": "",
+   "en": "Nightkin Sentry",
+   "pt": "Sentinela Nightkin"
+  },
+  {
+   "i": 533,
+   "n": 634,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 534,
+   "n": 635,
+   "som": "",
+   "en": "Garret",
+   "pt": "Garret"
+  },
+  {
+   "i": 535,
+   "n": 636,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 536,
+   "n": 637,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 537,
+   "n": 638,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 538,
+   "n": 639,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 539,
+   "n": 640,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 540,
+   "n": 641,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 541,
+   "n": 642,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 542,
+   "n": 643,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 543,
+   "n": 644,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 544,
+   "n": 645,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 545,
+   "n": 646,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 546,
+   "n": 647,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 547,
+   "n": 648,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 548,
+   "n": 649,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 549,
+   "n": 650,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 550,
+   "n": 651,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 551,
+   "n": 652,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 552,
+   "n": 653,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 553,
+   "n": 654,
+   "som": "",
+   "en": "Lorenzo's Guard",
+   "pt": "Guarda de Lorenzo"
+  },
+  {
+   "i": 554,
+   "n": 655,
+   "som": "",
+   "en": "Lorenzo's Guard",
+   "pt": "Guarda de Lorenzo"
+  },
+  {
+   "i": 555,
+   "n": 656,
+   "som": "",
+   "en": "Billy",
+   "pt": "Billy"
+  },
+  {
+   "i": 556,
+   "n": 657,
+   "som": "",
+   "en": "Bob",
+   "pt": "Bob"
+  },
+  {
+   "i": 557,
+   "n": 658,
+   "som": "",
+   "en": "Sign",
+   "pt": "Placa"
+  },
+  {
+   "i": 558,
+   "n": 659,
+   "som": "",
+   "en": "Lorenzo's Guard",
+   "pt": "Guarda de Lorenzo"
+  },
+  {
+   "i": 559,
+   "n": 660,
+   "som": "",
+   "en": "Cleo",
+   "pt": "Cleo"
+  },
+  {
+   "i": 560,
+   "n": 661,
+   "som": "",
+   "en": "Caravan Driver",
+   "pt": "Motorista de Caravana"
+  },
+  {
+   "i": 561,
+   "n": 662,
+   "som": "",
+   "en": "Dan",
+   "pt": "Dan"
+  },
+  {
+   "i": 562,
+   "n": 663,
+   "som": "",
+   "en": "Dan's Wife",
+   "pt": "Esposa de Dan"
+  },
+  {
+   "i": 563,
+   "n": 664,
+   "som": "",
+   "en": "Hubbian",
+   "pt": "Habitante do Hub"
+  },
+  {
+   "i": 564,
+   "n": 665,
+   "som": "",
+   "en": "Decker's Guard",
+   "pt": "Guarda de Decker"
+  },
+  {
+   "i": 565,
+   "n": 666,
+   "som": "",
+   "en": "Demetre",
+   "pt": "Demetre"
+  },
+  {
+   "i": 566,
+   "n": 667,
+   "som": "",
+   "en": "Deputy Fry",
+   "pt": "Agente Fry"
+  },
+  {
+   "i": 567,
+   "n": 668,
+   "som": "",
+   "en": "Dogmeat",
+   "pt": "Dogmeat"
+  },
+  {
+   "i": 568,
+   "n": 669,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 569,
+   "n": 670,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 570,
+   "n": 671,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 571,
+   "n": 672,
+   "som": "",
+   "en": "Far Go Trader Guard",
+   "pt": "Guarda dos Far Go Traders"
+  },
+  {
+   "i": 572,
+   "n": 673,
+   "som": "",
+   "en": "Hub Police Officer",
+   "pt": "Policial do Hub"
+  },
+  {
+   "i": 573,
+   "n": 674,
+   "som": "",
+   "en": "Far Go Trader Merchant",
+   "pt": "Comerciante dos Far Go Traders"
+  },
+  {
+   "i": 574,
+   "n": 675,
+   "som": "",
+   "en": "Skag",
+   "pt": "Skag"
+  },
+  {
+   "i": 575,
+   "n": 676,
+   "som": "",
+   "en": "Guido",
+   "pt": "Guido"
+  },
+  {
+   "i": 576,
+   "n": 677,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 577,
+   "n": 678,
+   "som": "",
+   "en": "Bodyguard",
+   "pt": "Guarda-costas"
+  },
+  {
+   "i": 578,
+   "n": 679,
+   "som": "",
+   "en": "Children of the Cathedral Guard",
+   "pt": "Guarda da Prole da Catedral"
+  },
+  {
+   "i": 579,
+   "n": 680,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 580,
+   "n": 681,
+   "som": "",
+   "en": "Hubbian Guard",
+   "pt": "Guarda do Hub"
+  },
+  {
+   "i": 581,
+   "n": 682,
+   "som": "",
+   "en": "Daren Hightower",
+   "pt": "Daren Hightower"
+  },
+  {
+   "i": 582,
+   "n": 683,
+   "som": "",
+   "en": "Hightower's Guard",
+   "pt": "Guarda de Hightower"
+  },
+  {
+   "i": 583,
+   "n": 684,
+   "som": "",
+   "en": "Hightower's Wife",
+   "pt": "Esposa de Hightower"
+  },
+  {
+   "i": 584,
+   "n": 685,
+   "som": "",
+   "en": "Hubber",
+   "pt": "Habitante do Hub"
+  },
+  {
+   "i": 585,
+   "n": 686,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 586,
+   "n": 687,
+   "som": "",
+   "en": "Hubbian Police Officer",
+   "pt": "Policial do Hub"
+  },
+  {
+   "i": 587,
+   "n": 688,
+   "som": "",
+   "en": "Flower Child",
+   "pt": "Hippie"
+  },
+  {
+   "i": 588,
+   "n": 689,
+   "som": "",
+   "en": "Jake",
+   "pt": "Jake"
+  },
+  {
+   "i": 589,
+   "n": 690,
+   "som": "",
+   "en": "Children of the Cathedral Patient",
+   "pt": "Paciente da Prole da Catedral"
+  },
+  {
+   "i": 590,
+   "n": 691,
+   "som": "",
+   "en": "Smitty",
+   "pt": "Smitty"
+  },
+  {
+   "i": 591,
+   "n": 692,
+   "som": "",
+   "en": "Jasmine",
+   "pt": "Jasmine"
+  },
+  {
+   "i": 592,
+   "n": 693,
+   "som": "",
+   "en": "Job Post",
+   "pt": "Quadro de Empregos"
+  },
+  {
+   "i": 593,
+   "n": 694,
+   "som": "",
+   "en": "Kane",
+   "pt": "Kane"
+  },
+  {
+   "i": 594,
+   "n": 695,
+   "som": "",
+   "en": "Keri",
+   "pt": "Keri"
+  },
+  {
+   "i": 595,
+   "n": 696,
+   "som": "",
+   "en": "Lorenzo's Guard",
+   "pt": "Guarda de Lorenzo"
+  },
+  {
+   "i": 596,
+   "n": 697,
+   "som": "",
+   "en": "Lorenzo",
+   "pt": "Lorenzo"
+  },
+  {
+   "i": 597,
+   "n": 698,
+   "som": "",
+   "en": "Master Merchant",
+   "pt": "Mestre Comerciante"
+  },
+  {
+   "i": 598,
+   "n": 699,
+   "som": "",
+   "en": "Richie",
+   "pt": "Richie"
+  },
+  {
+   "i": 599,
+   "n": 700,
+   "som": "",
+   "en": "Rufus",
+   "pt": "Rufus"
+  },
+  {
+   "i": 600,
+   "n": 701,
+   "som": "",
+   "en": "Rutger",
+   "pt": "Rutger"
+  },
+  {
+   "i": 601,
+   "n": 702,
+   "som": "",
+   "en": "Sid",
+   "pt": "Sid"
+  },
+  {
+   "i": 602,
+   "n": 703,
+   "som": "",
+   "en": "Thorndyke",
+   "pt": "Thorndyke"
+  },
+  {
+   "i": 603,
+   "n": 704,
+   "som": "",
+   "en": "Troy",
+   "pt": "Troy"
+  },
+  {
+   "i": 604,
+   "n": 705,
+   "som": "",
+   "en": "Water Merchant Trader",
+   "pt": "Comerciante dos Water Merchants"
+  },
+  {
+   "i": 605,
+   "n": 706,
+   "som": "",
+   "en": "Water Merchant Guard",
+   "pt": "Guarda dos Water Merchants"
+  },
+  {
+   "i": 606,
+   "n": 707,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 607,
+   "n": 708,
+   "som": "",
+   "en": "Super Mutant Sentry",
+   "pt": "Sentinela Supermutante"
+  },
+  {
+   "i": 608,
+   "n": 709,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 609,
+   "n": 710,
+   "som": "",
+   "en": "Warning",
+   "pt": "Aviso"
+  },
+  {
+   "i": 610,
+   "n": 711,
+   "som": "",
+   "en": "Alarm",
+   "pt": "Alarme"
+  },
+  {
+   "i": 611,
+   "n": 712,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 612,
+   "n": 713,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 613,
+   "n": 714,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 614,
+   "n": 715,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 615,
+   "n": 716,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 616,
+   "n": 717,
+   "som": "",
+   "en": "Beth",
+   "pt": "Beth"
+  },
+  {
+   "i": 617,
+   "n": 718,
+   "som": "",
+   "en": "Brotherhood Guard",
+   "pt": "Guarda da Irmandade"
+  },
+  {
+   "i": 618,
+   "n": 719,
+   "som": "",
+   "en": "Brotherhood Guard",
+   "pt": "Guarda da Irmandade"
+  },
+  {
+   "i": 619,
+   "n": 720,
+   "som": "",
+   "en": "Brotherhood Trainer",
+   "pt": "Treinador da Irmandade"
+  },
+  {
+   "i": 620,
+   "n": 721,
+   "som": "",
+   "en": "QA Cheat",
+   "pt": "Trapaça de QA"
+  },
+  {
+   "i": 621,
+   "n": 722,
+   "som": "",
+   "en": "Izo",
+   "pt": "Izo"
+  },
+  {
+   "i": 622,
+   "n": 723,
+   "som": "",
+   "en": "Katja",
+   "pt": "Katja"
+  },
+  {
+   "i": 623,
+   "n": 724,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 624,
+   "n": 725,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 625,
+   "n": 726,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 626,
+   "n": 727,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 627,
+   "n": 728,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 628,
+   "n": 729,
+   "som": "",
+   "en": "Stairwell",
+   "pt": "Escadaria"
+  },
+  {
+   "i": 629,
+   "n": 730,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 630,
+   "n": 731,
+   "som": "",
+   "en": "Mr. Handy",
+   "pt": "Mr. Handy"
+  },
+  {
+   "i": 631,
+   "n": 732,
+   "som": "",
+   "en": "Brotherhood Student",
+   "pt": "Estudante da Irmandade"
+  },
+  {
+   "i": 632,
+   "n": 733,
+   "som": "",
+   "en": "Thomas",
+   "pt": "Thomas"
+  },
+  {
+   "i": 633,
+   "n": 734,
+   "som": "",
+   "en": "Modify Reaction",
+   "pt": "Modificar Reação"
+  },
+  {
+   "i": 634,
+   "n": 735,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 635,
+   "n": 736,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 636,
+   "n": 737,
+   "som": "",
+   "en": "Manhole",
+   "pt": "Bueiro"
+  },
+  {
+   "i": 637,
+   "n": 738,
+   "som": "",
+   "en": "Ladder",
+   "pt": "Escada"
+  },
+  {
+   "i": 638,
+   "n": 739,
+   "som": "",
+   "en": "Gizmo's Guard",
+   "pt": "Guarda de Gizmo"
+  },
+  {
+   "i": 639,
+   "n": 740,
+   "som": "",
+   "en": "Ripper Ganger",
+   "pt": "Membro dos Rippers"
+  },
+  {
+   "i": 640,
+   "n": 741,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 641,
+   "n": 742,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 642,
+   "n": 743,
+   "som": "",
+   "en": "Deathclaw Spawn",
+   "pt": "Cria de Destroçador"
+  },
+  {
+   "i": 643,
+   "n": 744,
+   "som": "",
+   "en": "Fisherman",
+   "pt": "Pescador"
+  },
+  {
+   "i": 644,
+   "n": 745,
+   "som": "",
+   "en": "Fisherman's Son",
+   "pt": "Filho do Pescador"
+  },
+  {
+   "i": 645,
+   "n": 746,
+   "som": "",
+   "en": "Unusual Call Box",
+   "pt": "Caixa de Chamada Incomum"
+  },
+  {
+   "i": 646,
+   "n": 747,
+   "som": "",
+   "en": "Large Footprint",
+   "pt": "Pegada Grande"
+  },
+  {
+   "i": 647,
+   "n": 748,
+   "som": "",
+   "en": "Unusual Call Box",
+   "pt": "Caixa de Chamada Incomum"
+  },
+  {
+   "i": 648,
+   "n": 749,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 649,
+   "n": 750,
+   "som": "",
+   "en": "Herd of Brahmin",
+   "pt": "Rebanho de Brahmin"
+  },
+  {
+   "i": 650,
+   "n": 751,
+   "som": "",
+   "en": "Injured Peasant",
+   "pt": "Camponês Ferido"
+  },
+  {
+   "i": 651,
+   "n": 752,
+   "som": "",
+   "en": "Rough Guard",
+   "pt": "Guarda Bruto"
+  },
+  {
+   "i": 652,
+   "n": 753,
+   "som": "",
+   "en": "Animate Forever",
+   "pt": "Animar para Sempre"
+  },
+  {
+   "i": 653,
+   "n": 754,
+   "som": "",
+   "en": "Stairwell",
+   "pt": "Escadaria"
+  },
+  {
+   "i": 654,
+   "n": 755,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 655,
+   "n": 756,
+   "som": "",
+   "en": "Newspaper Machine",
+   "pt": "Máquina de Jornais"
+  },
+  {
+   "i": 656,
+   "n": 757,
+   "som": "",
+   "en": "Used Car Salesman",
+   "pt": "Vendedor de Carros Usados"
+  },
+  {
+   "i": 657,
+   "n": 758,
+   "som": "",
+   "en": "Used Car Lot",
+   "pt": "Loja de Carros Usados"
+  },
+  {
+   "i": 658,
+   "n": 759,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 659,
+   "n": 760,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 660,
+   "n": 761,
+   "som": "",
+   "en": "Military Base Entrance",
+   "pt": "Entrada da Base Militar"
+  },
+  {
+   "i": 661,
+   "n": 762,
+   "som": "",
+   "en": "Sarah",
+   "pt": "Sarah"
+  },
+  {
+   "i": 662,
+   "n": 763,
+   "som": "",
+   "en": "Agatha",
+   "pt": "Agatha"
+  },
+  {
+   "i": 663,
+   "n": 764,
+   "som": "",
+   "en": "Chuck",
+   "pt": "Chuck"
+  },
+  {
+   "i": 664,
+   "n": 765,
+   "som": "",
+   "en": "Alan",
+   "pt": "Alan"
+  },
+  {
+   "i": 665,
+   "n": 766,
+   "som": "",
+   "en": "Brenden",
+   "pt": "Brenden"
+  },
+  {
+   "i": 666,
+   "n": 767,
+   "som": "",
+   "en": "Patrick",
+   "pt": "Patrick"
+  },
+  {
+   "i": 667,
+   "n": 768,
+   "som": "",
+   "en": "Ismarc",
+   "pt": "Ismarc"
+  },
+  {
+   "i": 668,
+   "n": 769,
+   "som": "",
+   "en": "Angry At You",
+   "pt": "Irritado com Você"
+  },
+  {
+   "i": 669,
+   "n": 770,
+   "som": "",
+   "en": "Alex",
+   "pt": "Alex"
+  },
+  {
+   "i": 670,
+   "n": 771,
+   "som": "",
+   "en": "Gideon",
+   "pt": "Gideon"
+  },
+  {
+   "i": 671,
+   "n": 772,
+   "som": "",
+   "en": "Jeremiah",
+   "pt": "Jeremiah"
+  },
+  {
+   "i": 672,
+   "n": 773,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 673,
+   "n": 774,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 674,
+   "n": 775,
+   "som": "",
+   "en": "Dr. Lorri",
+   "pt": "Dra. Lorri"
+  },
+  {
+   "i": 675,
+   "n": 776,
+   "som": "",
+   "en": "Moore",
+   "pt": "Moore"
+  },
+  {
+   "i": 676,
+   "n": 777,
+   "som": "",
+   "en": "Lucy",
+   "pt": "Lucy"
+  },
+  {
+   "i": 677,
+   "n": 778,
+   "som": "",
+   "en": "Wiggup",
+   "pt": "Wiggup"
+  },
+  {
+   "i": 678,
+   "n": 779,
+   "som": "",
+   "en": "Mad Scientist",
+   "pt": "Cientista Maluco"
+  },
+  {
+   "i": 679,
+   "n": 780,
+   "som": "",
+   "en": "Vincent",
+   "pt": "Vincent"
+  },
+  {
+   "i": 680,
+   "n": 781,
+   "som": "",
+   "en": "Farm Parts",
+   "pt": "Peças de Fazenda"
+  },
+  {
+   "i": 681,
+   "n": 782,
+   "som": "",
+   "en": "Prisoner",
+   "pt": "Prisioneiro"
+  },
+  {
+   "i": 682,
+   "n": 783,
+   "som": "",
+   "en": "Prisoner",
+   "pt": "Prisioneiro"
+  },
+  {
+   "i": 683,
+   "n": 784,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 684,
+   "n": 785,
+   "som": "",
+   "en": "Thomas",
+   "pt": "Thomas"
+  },
+  {
+   "i": 685,
+   "n": 786,
+   "som": "",
+   "en": "Master's Pet",
+   "pt": "Mascote do Mestre"
+  },
+  {
+   "i": 686,
+   "n": 787,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 687,
+   "n": 788,
+   "som": "",
+   "en": "Rae",
+   "pt": "Rae"
+  },
+  {
+   "i": 688,
+   "n": 789,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 689,
+   "n": 790,
+   "som": "",
+   "en": "Doctor's Assistant",
+   "pt": "Assistente do Médico"
+  },
+  {
+   "i": 690,
+   "n": 791,
+   "som": "",
+   "en": "Your Roommate",
+   "pt": "Colega de Quarto"
+  },
+  {
+   "i": 691,
+   "n": 792,
+   "som": "",
+   "en": "Brotherhood of Steel Initiate",
+   "pt": "Iniciante da Irmandade do Aço"
+  },
+  {
+   "i": 692,
+   "n": 793,
+   "som": "",
+   "en": "Coyote",
+   "pt": "Coiote"
+  },
+  {
+   "i": 693,
+   "n": 794,
+   "som": "",
+   "en": "Super Mutant Senty",
+   "pt": "Sentinela Supermutante"
+  },
+  {
+   "i": 694,
+   "n": 795,
+   "som": "",
+   "en": "Super Mutant Guard",
+   "pt": "Guarda Supermutante"
+  },
+  {
+   "i": 695,
+   "n": 796,
+   "som": "",
+   "en": "Sherrif Greene",
+   "pt": "Xerife Greene"
+  },
+  {
+   "i": 696,
+   "n": 797,
+   "som": "",
+   "en": "Bartender",
+   "pt": "Barman"
+  },
+  {
+   "i": 697,
+   "n": 798,
+   "som": "",
+   "en": "Hubbian Merchant",
+   "pt": "Comerciante do Hub"
+  },
+  {
+   "i": 698,
+   "n": 799,
+   "som": "",
+   "en": "Lance",
+   "pt": "Lance"
+  },
+  {
+   "i": 699,
+   "n": 800,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 700,
+   "n": 801,
+   "som": "",
+   "en": "Hubbian Merchant",
+   "pt": "Comerciante do Hub"
+  },
+  {
+   "i": 701,
+   "n": 802,
+   "som": "",
+   "en": "Brotherhood Paladin Scout",
+   "pt": "Batedor Paladino da Irmandade"
+  },
+  {
+   "i": 702,
+   "n": 803,
+   "som": "",
+   "en": "Trent",
+   "pt": "Trent"
+  },
+  {
+   "i": 703,
+   "n": 804,
+   "som": "",
+   "en": "Craps Dealer",
+   "pt": "Carteador de Dados"
+  },
+  {
+   "i": 704,
+   "n": 805,
+   "som": "",
+   "en": "Slot Machine",
+   "pt": "Caça-Níquel"
+  },
+  {
+   "i": 705,
+   "n": 806,
+   "som": "",
+   "en": "Drunk",
+   "pt": "Bêbado"
+  },
+  {
+   "i": 706,
+   "n": 807,
+   "som": "",
+   "en": "Gambler",
+   "pt": "Apostador"
+  },
+  {
+   "i": 707,
+   "n": 808,
+   "som": "",
+   "en": "Hooker",
+   "pt": "Prostituta"
+  },
+  {
+   "i": 708,
+   "n": 809,
+   "som": "",
+   "en": "John",
+   "pt": "John"
+  },
+  {
+   "i": 709,
+   "n": 810,
+   "som": "",
+   "en": "Dealer",
+   "pt": "Carteador"
+  },
+  {
+   "i": 710,
+   "n": 811,
+   "som": "",
+   "en": "Praying Super Mutant",
+   "pt": "Supermutante Rezando"
+  },
+  {
+   "i": 711,
+   "n": 812,
+   "som": "",
+   "en": "Praying Child of the Cathedral",
+   "pt": "Membro da Prole Rezando"
+  },
+  {
+   "i": 712,
+   "n": 813,
+   "som": "",
+   "en": "Peasant",
+   "pt": "Camponês"
+  },
+  {
+   "i": 713,
+   "n": 814,
+   "som": "",
+   "en": "Roulette Dealer",
+   "pt": "Crupiê da Roleta"
+  },
+  {
+   "i": 714,
+   "n": 815,
+   "som": "",
+   "en": "Junktown Peasant",
+   "pt": "Camponês de Junktown"
+  },
+  {
+   "i": 715,
+   "n": 816,
+   "som": "",
+   "en": "Brotherhood Instructor",
+   "pt": "Instrutor da Irmandade"
+  },
+  {
+   "i": 716,
+   "n": 817,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 717,
+   "n": 818,
+   "som": "",
+   "en": "Brotherhood Knight",
+   "pt": "Cavaleiro da Irmandade"
+  },
+  {
+   "i": 718,
+   "n": 819,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 719,
+   "n": 820,
+   "som": "",
+   "en": "Slot Machine",
+   "pt": "Caça-Níquel"
+  },
+  {
+   "i": 720,
+   "n": 821,
+   "som": "",
+   "en": "Staircase",
+   "pt": "Escada"
+  },
+  {
+   "i": 721,
+   "n": 822,
+   "som": "",
+   "en": "Stairwell",
+   "pt": "Escadaria"
+  },
+  {
+   "i": 722,
+   "n": 823,
+   "som": "",
+   "en": "Brotherhood Scribe",
+   "pt": "Escriba da Irmandade"
+  },
+  {
+   "i": 723,
+   "n": 824,
+   "som": "",
+   "en": "Brotherhood Knight",
+   "pt": "Cavaleiro da Irmandade"
+  },
+  {
+   "i": 724,
+   "n": 825,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 725,
+   "n": 826,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 726,
+   "n": 827,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 727,
+   "n": 828,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 728,
+   "n": 829,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 729,
+   "n": 830,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 730,
+   "n": 831,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 731,
+   "n": 832,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 732,
+   "n": 833,
+   "som": "",
+   "en": "Computer Terminal",
+   "pt": "Terminal de Computador"
+  },
+  {
+   "i": 733,
+   "n": 834,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 734,
+   "n": 835,
+   "som": "",
+   "en": "Mantis",
+   "pt": "Mantis"
+  },
+  {
+   "i": 735,
+   "n": 836,
+   "som": "",
+   "en": "Work Table",
+   "pt": "Bancada"
+  },
+  {
+   "i": 736,
+   "n": 837,
+   "som": "",
+   "en": "Mad Scientist",
+   "pt": "Cientista Maluco"
+  },
+  {
+   "i": 737,
+   "n": 838,
+   "som": "",
+   "en": "Woman Prisoner",
+   "pt": "Prisioneira"
+  },
+  {
+   "i": 738,
+   "n": 839,
+   "som": "",
+   "en": "Sink",
+   "pt": "Pia"
+  },
+  {
+   "i": 739,
+   "n": 840,
+   "som": "",
+   "en": "Corridor of Revulsion",
+   "pt": "Corredor da Repulsa"
+  },
+  {
+   "i": 740,
+   "n": 841,
+   "som": "",
+   "en": "Generator",
+   "pt": "Gerador"
+  },
+  {
+   "i": 741,
+   "n": 842,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 742,
+   "n": 843,
+   "som": "",
+   "en": "Briefcase",
+   "pt": "Maleta"
+  },
+  {
+   "i": 743,
+   "n": 844,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 744,
+   "n": 845,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 745,
+   "n": 846,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 746,
+   "n": 847,
+   "som": "",
+   "en": "Refridgerator",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 747,
+   "n": 848,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 748,
+   "n": 849,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 749,
+   "n": 850,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 750,
+   "n": 851,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 751,
+   "n": 852,
+   "som": "",
+   "en": "Merchant",
+   "pt": "Comerciante"
+  },
+  {
+   "i": 752,
+   "n": 853,
+   "som": "",
+   "en": "Merchant",
+   "pt": "Comerciante"
+  },
+  {
+   "i": 753,
+   "n": 854,
+   "som": "",
+   "en": "Merchant",
+   "pt": "Comerciante"
+  },
+  {
+   "i": 754,
+   "n": 855,
+   "som": "",
+   "en": "Guard",
+   "pt": "Guarda"
+  },
+  {
+   "i": 755,
+   "n": 856,
+   "som": "",
+   "en": "Guard",
+   "pt": "Guarda"
+  },
+  {
+   "i": 756,
+   "n": 857,
+   "som": "",
+   "en": "Guard",
+   "pt": "Guarda"
+  },
+  {
+   "i": 757,
+   "n": 858,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 758,
+   "n": 859,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 759,
+   "n": 860,
+   "som": "",
+   "en": "Brotherhood Paladin",
+   "pt": "Paladino da Irmandade"
+  },
+  {
+   "i": 760,
+   "n": 861,
+   "som": "",
+   "en": "Caravaner",
+   "pt": "Caravaneiro"
+  },
+  {
+   "i": 761,
+   "n": 862,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 762,
+   "n": 863,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 763,
+   "n": 864,
+   "som": "",
+   "en": "Wares For Sale",
+   "pt": "Mercadorias à Venda"
+  },
+  {
+   "i": 764,
+   "n": 865,
+   "som": "",
+   "en": "Caravan Travelling",
+   "pt": "Caravana em Viagem"
+  },
+  {
+   "i": 765,
+   "n": 866,
+   "som": "",
+   "en": "Commonly Said Things",
+   "pt": "Frases Comuns"
+  },
+  {
+   "i": 766,
+   "n": 867,
+   "som": "",
+   "en": "Temporary Place",
+   "pt": "Lugar Temporário"
+  },
+  {
+   "i": 767,
+   "n": 868,
+   "som": "",
+   "en": "Temporary Place",
+   "pt": "Lugar Temporário"
+  },
+  {
+   "i": 768,
+   "n": 869,
+   "som": "",
+   "en": "Temporary Place",
+   "pt": "Lugar Temporário"
+  },
+  {
+   "i": 769,
+   "n": 870,
+   "som": "",
+   "en": "Knight Larry",
+   "pt": "Cavaleiro Larry"
+  },
+  {
+   "i": 770,
+   "n": 871,
+   "som": "",
+   "en": "Vree's Scribe",
+   "pt": "Escriba de Vree"
+  },
+  {
+   "i": 771,
+   "n": 872,
+   "som": "",
+   "en": "Vree's Guard",
+   "pt": "Guarda de Vree"
+  },
+  {
+   "i": 772,
+   "n": 873,
+   "som": "",
+   "en": "Maxson's Guard",
+   "pt": "Guarda de Maxson"
+  },
+  {
+   "i": 773,
+   "n": 874,
+   "som": "",
+   "en": "Jeremiah",
+   "pt": "Jeremiah"
+  },
+  {
+   "i": 774,
+   "n": 875,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 775,
+   "n": 876,
+   "som": "",
+   "en": "Sturdy Door",
+   "pt": "Porta Resistente"
+  },
+  {
+   "i": 776,
+   "n": 877,
+   "som": "",
+   "en": "Caravan Travelling",
+   "pt": "Caravana em Viagem"
+  },
+  {
+   "i": 777,
+   "n": 878,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 778,
+   "n": 879,
+   "som": "",
+   "en": "Far Go Traders Merchant",
+   "pt": "Comerciante dos Far Go Traders"
+  },
+  {
+   "i": 779,
+   "n": 880,
+   "som": "",
+   "en": "Crimson Caravans Merchant",
+   "pt": "Comerciante da Crimson Caravan"
+  },
+  {
+   "i": 780,
+   "n": 881,
+   "som": "",
+   "en": "Water Merchants Trader",
+   "pt": "Comerciante dos Water Merchants"
+  },
+  {
+   "i": 781,
+   "n": 882,
+   "som": "",
+   "en": "Mitch",
+   "pt": "Mitch"
+  },
+  {
+   "i": 782,
+   "n": 883,
+   "som": "",
+   "en": "Shopkeeper",
+   "pt": "Lojista"
+  },
+  {
+   "i": 783,
+   "n": 884,
+   "som": "",
+   "en": "Wares For Sale",
+   "pt": "Mercadorias à Venda"
+  },
+  {
+   "i": 784,
+   "n": 885,
+   "som": "",
+   "en": "Diminishing Light",
+   "pt": "Luz Minguante"
+  },
+  {
+   "i": 785,
+   "n": 886,
+   "som": "",
+   "en": "Rope",
+   "pt": "Corda"
+  },
+  {
+   "i": 786,
+   "n": 887,
+   "som": "",
+   "en": "Jake",
+   "pt": "Jake"
+  },
+  {
+   "i": 787,
+   "n": 888,
+   "som": "",
+   "en": "Ghoul Guard",
+   "pt": "Guarda necrótico"
+  },
+  {
+   "i": 788,
+   "n": 889,
+   "som": "",
+   "en": "Junktown Jail Cell",
+   "pt": "Cela da Prisão de Junktown"
+  },
+  {
+   "i": 789,
+   "n": 890,
+   "som": "",
+   "en": "Ghoul Sentry",
+   "pt": "Sentinela necrótico"
+  },
+  {
+   "i": 790,
+   "n": 891,
+   "som": "",
+   "en": "Ghoul Sentry",
+   "pt": "Sentinela necrótico"
+  },
+  {
+   "i": 791,
+   "n": 892,
+   "som": "",
+   "en": "Glowing One",
+   "pt": "Resplandecente"
+  },
+  {
+   "i": 792,
+   "n": 893,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 793,
+   "n": 894,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 794,
+   "n": 895,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 795,
+   "n": 896,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 796,
+   "n": 897,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 797,
+   "n": 898,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 798,
+   "n": 899,
+   "som": "",
+   "en": "Caravan Merchant",
+   "pt": "Comerciante de Caravana"
+  },
+  {
+   "i": 799,
+   "n": 900,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 800,
+   "n": 901,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 801,
+   "n": 902,
+   "som": "",
+   "en": "Mat",
+   "pt": "Mat"
+  },
+  {
+   "i": 802,
+   "n": 903,
+   "som": "",
+   "en": "Luke",
+   "pt": "Luke"
+  },
+  {
+   "i": 803,
+   "n": 904,
+   "som": "",
+   "en": "John",
+   "pt": "John"
+  },
+  {
+   "i": 804,
+   "n": 905,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 805,
+   "n": 906,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 806,
+   "n": 907,
+   "som": "",
+   "en": "Rented Room",
+   "pt": "Quarto Alugado"
+  },
+  {
+   "i": 807,
+   "n": 908,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 808,
+   "n": 909,
+   "som": "",
+   "en": "Desk",
+   "pt": "Mesa"
+  },
+  {
+   "i": 809,
+   "n": 910,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 810,
+   "n": 911,
+   "som": "",
+   "en": "Children of the Cathedral Technician",
+   "pt": "Técnico da Prole da Catedral"
+  },
+  {
+   "i": 811,
+   "n": 912,
+   "som": "",
+   "en": "Viscious",
+   "pt": "Viscious"
+  },
+  {
+   "i": 812,
+   "n": 913,
+   "som": "",
+   "en": "Water Rations Storage Box",
+   "pt": "Caixa de Ração de Água"
+  },
+  {
+   "i": 813,
+   "n": 914,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 814,
+   "n": 915,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 815,
+   "n": 916,
+   "som": "",
+   "en": "Julio",
+   "pt": "Julio"
+  },
+  {
+   "i": 816,
+   "n": 917,
+   "som": "",
+   "en": "Caravan Teamster",
+   "pt": "Motorista de Caravana"
+  },
+  {
+   "i": 817,
+   "n": 918,
+   "som": "",
+   "en": "Bookcase",
+   "pt": "Estante de Livros"
+  },
+  {
+   "i": 818,
+   "n": 919,
+   "som": "",
+   "en": "Crack Assault Paladin",
+   "pt": "Paladino de Assalto de Elite"
+  },
+  {
+   "i": 819,
+   "n": 920,
+   "som": "",
+   "en": "Follower Scout",
+   "pt": "Batedor dos Seguidores"
+  },
+  {
+   "i": 820,
+   "n": 921,
+   "som": "",
+   "en": "Mike",
+   "pt": "Mike"
+  },
+  {
+   "i": 821,
+   "n": 922,
+   "som": "",
+   "en": "Vance",
+   "pt": "Vance"
+  },
+  {
+   "i": 822,
+   "n": 923,
+   "som": "",
+   "en": "Chem Junkie",
+   "pt": "Viciado em Narcos"
+  },
+  {
+   "i": 823,
+   "n": 924,
+   "som": "",
+   "en": "Debris",
+   "pt": "Destroços"
+  },
+  {
+   "i": 824,
+   "n": 925,
+   "som": "",
+   "en": "Debris",
+   "pt": "Destroços"
+  },
+  {
+   "i": 825,
+   "n": 926,
+   "som": "",
+   "en": "Debris",
+   "pt": "Destroços"
+  },
+  {
+   "i": 826,
+   "n": 927,
+   "som": "",
+   "en": "Debris",
+   "pt": "Destroços"
+  },
+  {
+   "i": 827,
+   "n": 928,
+   "som": "",
+   "en": "Power Terminal",
+   "pt": "Terminal de Energia"
+  },
+  {
+   "i": 828,
+   "n": 929,
+   "som": "",
+   "en": "Footprints",
+   "pt": "Pegadas"
+  },
+  {
+   "i": 829,
+   "n": 930,
+   "som": "",
+   "en": "Water Merchant Guard",
+   "pt": "Guarda dos Water Merchants"
+  },
+  {
+   "i": 830,
+   "n": 931,
+   "som": "",
+   "en": "Sentry Robot",
+   "pt": "Robô Sentinela"
+  },
+  {
+   "i": 831,
+   "n": 932,
+   "som": "",
+   "en": "Secure Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 832,
+   "n": 933,
+   "som": "",
+   "en": "Merchant",
+   "pt": "Comerciante"
+  },
+  {
+   "i": 833,
+   "n": 934,
+   "som": "",
+   "en": "Crimson Caravan Guard",
+   "pt": "Guarda da Crimson Caravan"
+  },
+  {
+   "i": 834,
+   "n": 935,
+   "som": "",
+   "en": "Boxing Guard",
+   "pt": "Guarda do Boxe"
+  },
+  {
+   "i": 835,
+   "n": 936,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 836,
+   "n": 937,
+   "som": "",
+   "en": "Very Solid Door",
+   "pt": "Porta Muito Sólida"
+  },
+  {
+   "i": 837,
+   "n": 938,
+   "som": "",
+   "en": "Stupid Mutant",
+   "pt": "Mutante Burro"
+  },
+  {
+   "i": 838,
+   "n": 939,
+   "som": "",
+   "en": "Bulletin Board",
+   "pt": "Quadro de Avisos"
+  },
+  {
+   "i": 839,
+   "n": 940,
+   "som": "",
+   "en": "Gunrunners' Suitcase",
+   "pt": "Maleta dos Gun Runners"
+  },
+  {
+   "i": 840,
+   "n": 941,
+   "som": "",
+   "en": "Gunther",
+   "pt": "Gunther"
+  },
+  {
+   "i": 841,
+   "n": 942,
+   "som": "",
+   "en": "Slappy",
+   "pt": "Slappy"
+  },
+  {
+   "i": 842,
+   "n": 943,
+   "som": "",
+   "en": "Shopkeeper",
+   "pt": "Lojista"
+  },
+  {
+   "i": 843,
+   "n": 944,
+   "som": "",
+   "en": "Table",
+   "pt": "Mesa"
+  },
+  {
+   "i": 844,
+   "n": 945,
+   "som": "",
+   "en": "Kyle",
+   "pt": "Kyle"
+  },
+  {
+   "i": 845,
+   "n": 946,
+   "som": "",
+   "en": "Lemmy",
+   "pt": "Lemmy"
+  },
+  {
+   "i": 846,
+   "n": 947,
+   "som": "",
+   "en": "Guard",
+   "pt": "Guarda"
+  },
+  {
+   "i": 847,
+   "n": 948,
+   "som": "",
+   "en": "Super Mutant Scout",
+   "pt": "Batedor Supermutante"
+  },
+  {
+   "i": 848,
+   "n": 949,
+   "som": "",
+   "en": "Far Go Trader Caravanner",
+   "pt": "Caravaneiro dos Far Go Traders"
+  },
+  {
+   "i": 849,
+   "n": 950,
+   "som": "",
+   "en": "Super Mutant Patroller",
+   "pt": "Patrulheiro Supermutante"
+  },
+  {
+   "i": 850,
+   "n": 951,
+   "som": "",
+   "en": "Lockbox",
+   "pt": "Cofre"
+  },
+  {
+   "i": 851,
+   "n": 952,
+   "som": "",
+   "en": "Refridgerator",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 852,
+   "n": 953,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 853,
+   "n": 954,
+   "som": "",
+   "en": "Super Mutant Patroller",
+   "pt": "Patrulheiro Supermutante"
+  },
+  {
+   "i": 854,
+   "n": 955,
+   "som": "",
+   "en": "Toxic sludge",
+   "pt": "Lodo Tóxico"
+  },
+  {
+   "i": 855,
+   "n": 956,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 856,
+   "n": 957,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 857,
+   "n": 958,
+   "som": "",
+   "en": "Very Secure Door",
+   "pt": "Porta de Alta Segurança"
+  },
+  {
+   "i": 858,
+   "n": 959,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 859,
+   "n": 960,
+   "som": "",
+   "en": "Brotherhood Locker",
+   "pt": "Armário da Irmandade"
+  },
+  {
+   "i": 860,
+   "n": 961,
+   "som": "",
+   "en": "Vault Data Holodisk",
+   "pt": "Holodisco de Dados do Refúgio"
+  },
+  {
+   "i": 861,
+   "n": 962,
+   "som": "",
+   "en": "Mrs. Staple",
+   "pt": "Sra. Staple"
+  },
+  {
+   "i": 862,
+   "n": 963,
+   "som": "",
+   "en": "Alarm Light",
+   "pt": "Luz de Alarme"
+  },
+  {
+   "i": 863,
+   "n": 964,
+   "som": "",
+   "en": "Toggle Switch",
+   "pt": "Interruptor"
+  },
+  {
+   "i": 864,
+   "n": 965,
+   "som": "",
+   "en": "Knight Paul",
+   "pt": "Cavaleiro Paul"
+  },
+  {
+   "i": 865,
+   "n": 966,
+   "som": "",
+   "en": "Leon",
+   "pt": "Leon"
+  },
+  {
+   "i": 866,
+   "n": 967,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 867,
+   "n": 968,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 868,
+   "n": 969,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 869,
+   "n": 970,
+   "som": "",
+   "en": "George",
+   "pt": "George"
+  },
+  {
+   "i": 870,
+   "n": 971,
+   "som": "",
+   "en": "Rick",
+   "pt": "Rick"
+  },
+  {
+   "i": 871,
+   "n": 972,
+   "som": "",
+   "en": "Strongbox",
+   "pt": "Cofre"
+  },
+  {
+   "i": 872,
+   "n": 973,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 873,
+   "n": 974,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 874,
+   "n": 975,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 875,
+   "n": 976,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 876,
+   "n": 977,
+   "som": "",
+   "en": "Cooler",
+   "pt": "Refrigerador"
+  },
+  {
+   "i": 877,
+   "n": 978,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 878,
+   "n": 979,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 879,
+   "n": 980,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 880,
+   "n": 981,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 881,
+   "n": 982,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 882,
+   "n": 983,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 883,
+   "n": 984,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 884,
+   "n": 985,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 885,
+   "n": 986,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 886,
+   "n": 987,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 887,
+   "n": 988,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 888,
+   "n": 989,
+   "som": "",
+   "en": "Floater",
+   "pt": "Flutuador"
+  },
+  {
+   "i": 889,
+   "n": 990,
+   "som": "",
+   "en": "Lenore",
+   "pt": "Lenore"
+  },
+  {
+   "i": 890,
+   "n": 991,
+   "som": "",
+   "en": "Bob",
+   "pt": "Bob"
+  },
+  {
+   "i": 891,
+   "n": 992,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 892,
+   "n": 993,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 893,
+   "n": 994,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 894,
+   "n": 995,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 895,
+   "n": 996,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 896,
+   "n": 997,
+   "som": "",
+   "en": "Pain Field",
+   "pt": "Campo de Dor"
+  },
+  {
+   "i": 897,
+   "n": 998,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 898,
+   "n": 999,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 899,
+   "n": 1000,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 900,
+   "n": 1001,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 901,
+   "n": 1002,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 902,
+   "n": 1003,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 903,
+   "n": 1004,
+   "som": "",
+   "en": "Elevator Door",
+   "pt": "Porta do Elevador"
+  },
+  {
+   "i": 904,
+   "n": 1005,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 905,
+   "n": 1006,
+   "som": "",
+   "en": "Secured Door",
+   "pt": "Porta de Segurança"
+  },
+  {
+   "i": 906,
+   "n": 1007,
+   "som": "",
+   "en": "Regulator Guard",
+   "pt": "Guarda Regulator"
+  },
+  {
+   "i": 907,
+   "n": 1008,
+   "som": "",
+   "en": "Ghoul",
+   "pt": "Necrótico"
+  },
+  {
+   "i": 908,
+   "n": 1009,
+   "som": "",
+   "en": "Lt.'s Guard",
+   "pt": "Guarda do Tenente"
+  },
+  {
+   "i": 909,
+   "n": 1010,
+   "som": "",
+   "en": "Computer",
+   "pt": "Computador"
+  },
+  {
+   "i": 910,
+   "n": 1011,
+   "som": "",
+   "en": "Wall",
+   "pt": "Parede"
+  },
+  {
+   "i": 911,
+   "n": 1012,
+   "som": "",
+   "en": "Invasion Mutant",
+   "pt": "Mutante da Invasão"
+  },
+  {
+   "i": 912,
+   "n": 1013,
+   "som": "",
+   "en": "Regulator Guard",
+   "pt": "Guarda Regulator"
+  },
+  {
+   "i": 913,
+   "n": 1014,
+   "som": "",
+   "en": "Deputy Fry",
+   "pt": "Agente Fry"
+  },
+  {
+   "i": 914,
+   "n": 1015,
+   "som": "",
+   "en": "Mutant Guard",
+   "pt": "Guarda Mutante"
+  },
+  {
+   "i": 915,
+   "n": 1016,
+   "som": "",
+   "en": "Master's Soldier",
+   "pt": "Soldado do Mestre"
+  },
+  {
+   "i": 916,
+   "n": 1017,
+   "som": "",
+   "en": "Dugan",
+   "pt": "Dugan"
+  },
+  {
+   "i": 917,
+   "n": 1018,
+   "som": "",
+   "en": "MacRae",
+   "pt": "MacRae"
+  },
+  {
+   "i": 918,
+   "n": 1019,
+   "som": "",
+   "en": "Crimson Caravan Guard",
+   "pt": "Guarda da Crimson Caravan"
+  },
+  {
+   "i": 919,
+   "n": 1020,
+   "som": "",
+   "en": "Crimson Caravan Guard",
+   "pt": "Guarda da Crimson Caravan"
+  },
+  {
+   "i": 920,
+   "n": 1021,
+   "som": "",
+   "en": "Mother Deathclaw",
+   "pt": "Destroçador Fêmea"
+  },
+  {
+   "i": 921,
+   "n": 1022,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 922,
+   "n": 1023,
+   "som": "",
+   "en": "Micheal",
+   "pt": "Micheal"
+  },
+  {
+   "i": 923,
+   "n": 1024,
+   "som": "",
+   "en": "Christine",
+   "pt": "Christine"
+  },
+  {
+   "i": 924,
+   "n": 1025,
+   "som": "",
+   "en": "Greg",
+   "pt": "Greg"
+  },
+  {
+   "i": 925,
+   "n": 1026,
+   "som": "",
+   "en": "Blade",
+   "pt": "Blade"
+  },
+  {
+   "i": 926,
+   "n": 1027,
+   "som": "",
+   "en": "Deathclaw Egg",
+   "pt": "Ovo de Destroçador"
+  },
+  {
+   "i": 927,
+   "n": 1028,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 928,
+   "n": 1029,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 929,
+   "n": 1030,
+   "som": "",
+   "en": "Box",
+   "pt": "Caixa"
+  },
+  {
+   "i": 930,
+   "n": 1031,
+   "som": "",
+   "en": "Force Field Emitter",
+   "pt": "Emissor de Campo de Força"
+  },
+  {
+   "i": 931,
+   "n": 1032,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 932,
+   "n": 1033,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 933,
+   "n": 1034,
+   "som": "",
+   "en": "Rat",
+   "pt": "Rato"
+  },
+  {
+   "i": 934,
+   "n": 1035,
+   "som": "",
+   "en": "Irwin",
+   "pt": "Irwin"
+  },
+  {
+   "i": 935,
+   "n": 1036,
+   "som": "",
+   "en": "Power Armor",
+   "pt": "Armadura Potente"
+  },
+  {
+   "i": 936,
+   "n": 1037,
+   "som": "",
+   "en": "Lockbox",
+   "pt": "Cofre"
+  },
+  {
+   "i": 937,
+   "n": 1038,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 938,
+   "n": 1039,
+   "som": "",
+   "en": "Mathia",
+   "pt": "Mathia"
+  },
+  {
+   "i": 939,
+   "n": 1040,
+   "som": "",
+   "en": "Floor",
+   "pt": "Piso"
+  },
+  {
+   "i": 940,
+   "n": 1041,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 941,
+   "n": 1042,
+   "som": "",
+   "en": "Brotherhood Elder",
+   "pt": "Ancião da Irmandade"
+  },
+  {
+   "i": 942,
+   "n": 1043,
+   "som": "",
+   "en": "Mole Rat",
+   "pt": "Rato-Toupeira"
+  },
+  {
+   "i": 943,
+   "n": 1044,
+   "som": "",
+   "en": "Brotherhood Elder",
+   "pt": "Ancião da Irmandade"
+  },
+  {
+   "i": 944,
+   "n": 1045,
+   "som": "",
+   "en": "Ghoul",
+   "pt": "Necrótico"
+  },
+  {
+   "i": 945,
+   "n": 1046,
+   "som": "",
+   "en": "Ice Chest",
+   "pt": "Caixa de Gelo"
+  },
+  {
+   "i": 946,
+   "n": 1047,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 947,
+   "n": 1048,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 948,
+   "n": 1049,
+   "som": "",
+   "en": "Force Field",
+   "pt": "Campo de Força"
+  },
+  {
+   "i": 949,
+   "n": 1050,
+   "som": "",
+   "en": "Kenny",
+   "pt": "Kenny"
+  },
+  {
+   "i": 950,
+   "n": 1051,
+   "som": "",
+   "en": "Brotherhood Guard",
+   "pt": "Guarda da Irmandade"
+  },
+  {
+   "i": 951,
+   "n": 1052,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 952,
+   "n": 1053,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 953,
+   "n": 1054,
+   "som": "",
+   "en": "Locker",
+   "pt": "Armário"
+  },
+  {
+   "i": 954,
+   "n": 1055,
+   "som": "",
+   "en": "Holodisk",
+   "pt": "Holodisco"
+  },
+  {
+   "i": 955,
+   "n": 1056,
+   "som": "",
+   "en": "Prisoner",
+   "pt": "Prisioneiro"
+  },
+  {
+   "i": 956,
+   "n": 1057,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 957,
+   "n": 1058,
+   "som": "",
+   "en": "Door",
+   "pt": "Porta"
+  },
+  {
+   "i": 958,
+   "n": 1031,
+   "som": "",
+   "en": "Damaged Force Field Emitter",
+   "pt": "Emissor de Campo de Força Danificado"
+  }
+ ]
+}

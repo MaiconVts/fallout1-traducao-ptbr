@@ -1,0 +1,2399 @@
+{
+ "arquivo": "GAME/MAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "DESERT1.MAP",
+   "pt": "DESERT1.MAP"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "DESERT2.MAP",
+   "pt": "DESERT2.MAP"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "DESERT3.MAP",
+   "pt": "DESERT3.MAP"
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "HALLDED.MAP",
+   "pt": "HALLDED.MAP"
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "HOTEL.MAP",
+   "pt": "HOTEL.MAP"
+  },
+  {
+   "i": 5,
+   "n": 5,
+   "som": "",
+   "en": "WATRSHD.MAP",
+   "pt": "WATRSHD.MAP"
+  },
+  {
+   "i": 6,
+   "n": 6,
+   "som": "",
+   "en": "VAULT13.MAP",
+   "pt": "VAULT13.MAP"
+  },
+  {
+   "i": 7,
+   "n": 7,
+   "som": "",
+   "en": "VAULTENT.MAP",
+   "pt": "VAULTENT.MAP"
+  },
+  {
+   "i": 8,
+   "n": 8,
+   "som": "",
+   "en": "VAULTBUR.MAP",
+   "pt": "VAULTBUR.MAP"
+  },
+  {
+   "i": 9,
+   "n": 9,
+   "som": "",
+   "en": "VAULTNEC.MAP",
+   "pt": "VAULTNEC.MAP"
+  },
+  {
+   "i": 10,
+   "n": 10,
+   "som": "",
+   "en": "JUNKENT.MAP",
+   "pt": "JUNKENT.MAP"
+  },
+  {
+   "i": 11,
+   "n": 11,
+   "som": "",
+   "en": "JUNKCSNO.MAP",
+   "pt": "JUNKCSNO.MAP"
+  },
+  {
+   "i": 12,
+   "n": 12,
+   "som": "",
+   "en": "JUNKKILL.MAP",
+   "pt": "JUNKKILL.MAP"
+  },
+  {
+   "i": 13,
+   "n": 13,
+   "som": "",
+   "en": "BROHDENT.MAP",
+   "pt": "BROHDENT.MAP"
+  },
+  {
+   "i": 14,
+   "n": 14,
+   "som": "",
+   "en": "BROHD12.MAP",
+   "pt": "BROHD12.MAP"
+  },
+  {
+   "i": 15,
+   "n": 15,
+   "som": "",
+   "en": "BROHD34.MAP",
+   "pt": "BROHD34.MAP"
+  },
+  {
+   "i": 16,
+   "n": 16,
+   "som": "",
+   "en": "CAVES.MAP",
+   "pt": "CAVES.MAP"
+  },
+  {
+   "i": 17,
+   "n": 17,
+   "som": "",
+   "en": "CHILDRN1.MAP",
+   "pt": "CHILDRN1.MAP"
+  },
+  {
+   "i": 18,
+   "n": 18,
+   "som": "",
+   "en": "CHILDRN2.MAP",
+   "pt": "CHILDRN2.MAP"
+  },
+  {
+   "i": 19,
+   "n": 19,
+   "som": "",
+   "en": "CITY1.MAP",
+   "pt": "CITY1.MAP"
+  },
+  {
+   "i": 20,
+   "n": 20,
+   "som": "",
+   "en": "COAST1.MAP",
+   "pt": "COAST1.MAP"
+  },
+  {
+   "i": 21,
+   "n": 21,
+   "som": "",
+   "en": "COAST2.MAP",
+   "pt": "COAST2.MAP"
+  },
+  {
+   "i": 22,
+   "n": 22,
+   "som": "",
+   "en": "COLATRUK.MAP",
+   "pt": "COLATRUK.MAP"
+  },
+  {
+   "i": 23,
+   "n": 23,
+   "som": "",
+   "en": "FSAUSER.MAP",
+   "pt": "FSAUSER.MAP"
+  },
+  {
+   "i": 24,
+   "n": 24,
+   "som": "",
+   "en": "RAIDERS.MAP",
+   "pt": "RAIDERS.MAP"
+  },
+  {
+   "i": 25,
+   "n": 25,
+   "som": "",
+   "en": "SHADYE.MAP",
+   "pt": "SHADYE.MAP"
+  },
+  {
+   "i": 26,
+   "n": 26,
+   "som": "",
+   "en": "SHADYW.MAP",
+   "pt": "SHADYW.MAP"
+  },
+  {
+   "i": 27,
+   "n": 27,
+   "som": "",
+   "en": "GLOWENT.MAP",
+   "pt": "GLOWENT.MAP"
+  },
+  {
+   "i": 28,
+   "n": 28,
+   "som": "",
+   "en": "LAADYTUM.MAP",
+   "pt": "LAADYTUM.MAP"
+  },
+  {
+   "i": 29,
+   "n": 29,
+   "som": "",
+   "en": "LAFOLLWR.MAP",
+   "pt": "LAFOLLWR.MAP"
+  },
+  {
+   "i": 30,
+   "n": 30,
+   "som": "",
+   "en": "MBENT.MAP",
+   "pt": "MBENT.MAP"
+  },
+  {
+   "i": 31,
+   "n": 31,
+   "som": "",
+   "en": "MBSTRG12.MAP",
+   "pt": "MBSTRG12.MAP"
+  },
+  {
+   "i": 32,
+   "n": 32,
+   "som": "",
+   "en": "MBVATS12.MAP",
+   "pt": "MBVATS12.MAP"
+  },
+  {
+   "i": 33,
+   "n": 33,
+   "som": "",
+   "en": "MSTRLR12.MAP",
+   "pt": "MSTRLR12.MAP"
+  },
+  {
+   "i": 34,
+   "n": 34,
+   "som": "",
+   "en": "MSTRLR34.MAP",
+   "pt": "MSTRLR34.MAP"
+  },
+  {
+   "i": 35,
+   "n": 35,
+   "som": "",
+   "en": "V13ENT.MAP",
+   "pt": "V13ENT.MAP"
+  },
+  {
+   "i": 36,
+   "n": 36,
+   "som": "",
+   "en": "HUBENT.MAP",
+   "pt": "HUBENT.MAP"
+  },
+  {
+   "i": 37,
+   "n": 37,
+   "som": "",
+   "en": "DETHCLAW.MAP",
+   "pt": "DETHCLAW.MAP"
+  },
+  {
+   "i": 38,
+   "n": 38,
+   "som": "",
+   "en": "HUBDWNTN.MAP",
+   "pt": "HUBDWNTN.MAP"
+  },
+  {
+   "i": 39,
+   "n": 39,
+   "som": "",
+   "en": "HUBHEIGT.MAP",
+   "pt": "HUBHEIGT.MAP"
+  },
+  {
+   "i": 40,
+   "n": 40,
+   "som": "",
+   "en": "HUBOLDTN.MAP",
+   "pt": "HUBOLDTN.MAP"
+  },
+  {
+   "i": 41,
+   "n": 41,
+   "som": "",
+   "en": "HUBWATER.MAP",
+   "pt": "HUBWATER.MAP"
+  },
+  {
+   "i": 42,
+   "n": 42,
+   "som": "",
+   "en": "GLOW1.MAP",
+   "pt": "GLOW1.MAP"
+  },
+  {
+   "i": 43,
+   "n": 43,
+   "som": "",
+   "en": "GLOW2.MAP",
+   "pt": "GLOW2.MAP"
+  },
+  {
+   "i": 44,
+   "n": 44,
+   "som": "",
+   "en": "LABLADES.MAP",
+   "pt": "LABLADES.MAP"
+  },
+  {
+   "i": 45,
+   "n": 45,
+   "som": "",
+   "en": "LARIPPER.MAP",
+   "pt": "LARIPPER.MAP"
+  },
+  {
+   "i": 46,
+   "n": 46,
+   "som": "",
+   "en": "LAGUNRUN.MAP",
+   "pt": "LAGUNRUN.MAP"
+  },
+  {
+   "i": 47,
+   "n": 47,
+   "som": "",
+   "en": "CHILDEAD.MAP",
+   "pt": "CHILDEAD.MAP"
+  },
+  {
+   "i": 48,
+   "n": 48,
+   "som": "",
+   "en": "MBDEAD.MAP",
+   "pt": "MBDEAD.MAP"
+  },
+  {
+   "i": 49,
+   "n": 49,
+   "som": "",
+   "en": "MOUNTN1.MAP",
+   "pt": "MOUNTN1.MAP"
+  },
+  {
+   "i": 50,
+   "n": 50,
+   "som": "",
+   "en": "MOUNTN2.MAP",
+   "pt": "MOUNTN2.MAP"
+  },
+  {
+   "i": 51,
+   "n": 51,
+   "som": "",
+   "en": "FOOT.MAP",
+   "pt": "FOOT.MAP"
+  },
+  {
+   "i": 52,
+   "n": 52,
+   "som": "",
+   "en": "TARDIS.MAP",
+   "pt": "TARDIS.MAP"
+  },
+  {
+   "i": 53,
+   "n": 53,
+   "som": "",
+   "en": "TALKCOW.MAP",
+   "pt": "TALKCOW.MAP"
+  },
+  {
+   "i": 54,
+   "n": 54,
+   "som": "",
+   "en": "USEDCAR.MAP",
+   "pt": "USEDCAR.MAP"
+  },
+  {
+   "i": 55,
+   "n": 55,
+   "som": "",
+   "en": "BRODEAD.MAP",
+   "pt": "BRODEAD.MAP"
+  },
+  {
+   "i": 56,
+   "n": 56,
+   "som": "",
+   "en": "DESCRVN1.MAP",
+   "pt": "DESCRVN1.MAP"
+  },
+  {
+   "i": 57,
+   "n": 57,
+   "som": "",
+   "en": "DESCRVN2.MAP",
+   "pt": "DESCRVN2.MAP"
+  },
+  {
+   "i": 58,
+   "n": 58,
+   "som": "",
+   "en": "MNTCRVN1.MAP",
+   "pt": "MNTCRVN1.MAP"
+  },
+  {
+   "i": 59,
+   "n": 59,
+   "som": "",
+   "en": "MNTCRVN2.MAP",
+   "pt": "MNTCRVN2.MAP"
+  },
+  {
+   "i": 60,
+   "n": 60,
+   "som": "",
+   "en": "VIPERS.MAP",
+   "pt": "VIPERS.MAP"
+  },
+  {
+   "i": 61,
+   "n": 61,
+   "som": "",
+   "en": "DESCRVN3.MAP",
+   "pt": "DESCRVN3.MAP"
+  },
+  {
+   "i": 62,
+   "n": 62,
+   "som": "",
+   "en": "MNTCRVN3.MAP",
+   "pt": "MNTCRVN3.MAP"
+  },
+  {
+   "i": 63,
+   "n": 63,
+   "som": "",
+   "en": "DESCRVN4.MAP",
+   "pt": "DESCRVN4.MAP"
+  },
+  {
+   "i": 64,
+   "n": 64,
+   "som": "",
+   "en": "MNTCRVN4.MAP",
+   "pt": "MNTCRVN4.MAP"
+  },
+  {
+   "i": 65,
+   "n": 65,
+   "som": "",
+   "en": "HUBMIS1.MAP",
+   "pt": "HUBMIS1.MAP"
+  },
+  {
+   "i": 66,
+   "n": 100,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 67,
+   "n": 101,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 68,
+   "n": 102,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 69,
+   "n": 103,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 70,
+   "n": 104,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 71,
+   "n": 105,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 72,
+   "n": 106,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 73,
+   "n": 107,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 74,
+   "n": 108,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 75,
+   "n": 109,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 76,
+   "n": 110,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 77,
+   "n": 111,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 78,
+   "n": 112,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 79,
+   "n": 113,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 80,
+   "n": 114,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 81,
+   "n": 115,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 82,
+   "n": 116,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 83,
+   "n": 117,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 84,
+   "n": 118,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 85,
+   "n": 119,
+   "som": "",
+   "en": "City Ruins",
+   "pt": "Ruínas da Cidade"
+  },
+  {
+   "i": 86,
+   "n": 120,
+   "som": "",
+   "en": "Coast",
+   "pt": "Costa"
+  },
+  {
+   "i": 87,
+   "n": 121,
+   "som": "",
+   "en": "Coast",
+   "pt": "Costa"
+  },
+  {
+   "i": 88,
+   "n": 122,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 89,
+   "n": 123,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 90,
+   "n": 124,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 91,
+   "n": 125,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 92,
+   "n": 126,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 93,
+   "n": 127,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 94,
+   "n": 128,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 95,
+   "n": 129,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 96,
+   "n": 130,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 97,
+   "n": 131,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 98,
+   "n": 132,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 99,
+   "n": 133,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 100,
+   "n": 134,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 101,
+   "n": 135,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 102,
+   "n": 136,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 103,
+   "n": 137,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 104,
+   "n": 138,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 105,
+   "n": 139,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 106,
+   "n": 140,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 107,
+   "n": 141,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 108,
+   "n": 142,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 109,
+   "n": 143,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 110,
+   "n": 144,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 111,
+   "n": 145,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 112,
+   "n": 146,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 113,
+   "n": 147,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 114,
+   "n": 148,
+   "som": "",
+   "en": "Military",
+   "pt": "Militar"
+  },
+  {
+   "i": 115,
+   "n": 149,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 116,
+   "n": 150,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 117,
+   "n": 151,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 118,
+   "n": 152,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 119,
+   "n": 153,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 120,
+   "n": 154,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 121,
+   "n": 155,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 122,
+   "n": 156,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 123,
+   "n": 157,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 124,
+   "n": 158,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 125,
+   "n": 159,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 126,
+   "n": 160,
+   "som": "",
+   "en": "Viper Camp",
+   "pt": "Acampamento dos Vipers"
+  },
+  {
+   "i": 127,
+   "n": 161,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 128,
+   "n": 162,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 129,
+   "n": 163,
+   "som": "",
+   "en": "Desert",
+   "pt": "Deserto"
+  },
+  {
+   "i": 130,
+   "n": 164,
+   "som": "",
+   "en": "Mountains",
+   "pt": "Montanhas"
+  },
+  {
+   "i": 131,
+   "n": 200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 132,
+   "n": 201,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 133,
+   "n": 202,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 134,
+   "n": 203,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 135,
+   "n": 204,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 136,
+   "n": 205,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 137,
+   "n": 206,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 138,
+   "n": 207,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 139,
+   "n": 208,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 140,
+   "n": 209,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgotos"
+  },
+  {
+   "i": 141,
+   "n": 210,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 142,
+   "n": 211,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 143,
+   "n": 212,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgotos"
+  },
+  {
+   "i": 144,
+   "n": 213,
+   "som": "",
+   "en": "Hotel",
+   "pt": "Hotel"
+  },
+  {
+   "i": 145,
+   "n": 214,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 146,
+   "n": 215,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgotos"
+  },
+  {
+   "i": 147,
+   "n": 216,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 148,
+   "n": 217,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 149,
+   "n": 218,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 150,
+   "n": 219,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 151,
+   "n": 220,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 152,
+   "n": 221,
+   "som": "",
+   "en": "Cave Entrance",
+   "pt": "Entrada da Caverna"
+  },
+  {
+   "i": 153,
+   "n": 222,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 154,
+   "n": 223,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 155,
+   "n": 224,
+   "som": "",
+   "en": "Caverns",
+   "pt": "Cavernas"
+  },
+  {
+   "i": 156,
+   "n": 225,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 157,
+   "n": 226,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 158,
+   "n": 227,
+   "som": "",
+   "en": "Sewers",
+   "pt": "Esgotos"
+  },
+  {
+   "i": 159,
+   "n": 228,
+   "som": "",
+   "en": "Living Quarters",
+   "pt": "Alojamentos"
+  },
+  {
+   "i": 160,
+   "n": 229,
+   "som": "",
+   "en": "Command Center",
+   "pt": "Centro de Comando"
+  },
+  {
+   "i": 161,
+   "n": 230,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 162,
+   "n": 231,
+   "som": "",
+   "en": "Lab",
+   "pt": "Laboratório"
+  },
+  {
+   "i": 163,
+   "n": 232,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 164,
+   "n": 233,
+   "som": "",
+   "en": "Casino",
+   "pt": "Cassino"
+  },
+  {
+   "i": 165,
+   "n": 234,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 166,
+   "n": 235,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 167,
+   "n": 236,
+   "som": "",
+   "en": "Crash House",
+   "pt": "Crash House"
+  },
+  {
+   "i": 168,
+   "n": 237,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 169,
+   "n": 238,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 170,
+   "n": 239,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 171,
+   "n": 240,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 172,
+   "n": 241,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 173,
+   "n": 242,
+   "som": "",
+   "en": "Level 1",
+   "pt": "Nível 1"
+  },
+  {
+   "i": 174,
+   "n": 243,
+   "som": "",
+   "en": "Level 2",
+   "pt": "Nível 2"
+  },
+  {
+   "i": 175,
+   "n": 244,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 176,
+   "n": 245,
+   "som": "",
+   "en": "Level 3",
+   "pt": "Nível 3"
+  },
+  {
+   "i": 177,
+   "n": 246,
+   "som": "",
+   "en": "Level 4",
+   "pt": "Nível 4"
+  },
+  {
+   "i": 178,
+   "n": 247,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 179,
+   "n": 248,
+   "som": "",
+   "en": "Caves",
+   "pt": "Cavernas"
+  },
+  {
+   "i": 180,
+   "n": 249,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 181,
+   "n": 250,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 182,
+   "n": 251,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 183,
+   "n": 252,
+   "som": "",
+   "en": "Tower Level 1",
+   "pt": "Torre Nível 1"
+  },
+  {
+   "i": 184,
+   "n": 253,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 185,
+   "n": 254,
+   "som": "",
+   "en": "Tower Level 2",
+   "pt": "Torre Nível 2"
+  },
+  {
+   "i": 186,
+   "n": 255,
+   "som": "",
+   "en": "Tower Level 3",
+   "pt": "Torre Nível 3"
+  },
+  {
+   "i": 187,
+   "n": 256,
+   "som": "",
+   "en": "Tower Level 4",
+   "pt": "Torre Nível 4"
+  },
+  {
+   "i": 188,
+   "n": 257,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 189,
+   "n": 258,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 190,
+   "n": 259,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 191,
+   "n": 260,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 192,
+   "n": 261,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 193,
+   "n": 262,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 194,
+   "n": 263,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 195,
+   "n": 264,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 196,
+   "n": 265,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 197,
+   "n": 266,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 198,
+   "n": 267,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 199,
+   "n": 268,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 200,
+   "n": 269,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 201,
+   "n": 270,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 202,
+   "n": 271,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 203,
+   "n": 272,
+   "som": "",
+   "en": "Base",
+   "pt": "Base"
+  },
+  {
+   "i": 204,
+   "n": 273,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 205,
+   "n": 274,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 206,
+   "n": 275,
+   "som": "",
+   "en": "Garden",
+   "pt": "Hortas"
+  },
+  {
+   "i": 207,
+   "n": 276,
+   "som": "",
+   "en": "Brahmin Pen",
+   "pt": "Curral de Brahmin"
+  },
+  {
+   "i": 208,
+   "n": 277,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 209,
+   "n": 278,
+   "som": "",
+   "en": "Town Hall",
+   "pt": "Prefeitura"
+  },
+  {
+   "i": 210,
+   "n": 279,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 211,
+   "n": 280,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 212,
+   "n": 281,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 213,
+   "n": 282,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 214,
+   "n": 283,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 215,
+   "n": 284,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 216,
+   "n": 285,
+   "som": "",
+   "en": "Underground",
+   "pt": "Subsolo"
+  },
+  {
+   "i": 217,
+   "n": 286,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 218,
+   "n": 287,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 219,
+   "n": 288,
+   "som": "",
+   "en": "Underground",
+   "pt": "Subsolo"
+  },
+  {
+   "i": 220,
+   "n": 289,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 221,
+   "n": 290,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 222,
+   "n": 291,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 223,
+   "n": 292,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 224,
+   "n": 293,
+   "som": "",
+   "en": "Stronghold Level 1",
+   "pt": "Fortaleza Nível 1"
+  },
+  {
+   "i": 225,
+   "n": 294,
+   "som": "",
+   "en": "Stronghold Level 2",
+   "pt": "Fortaleza Nível 2"
+  },
+  {
+   "i": 226,
+   "n": 295,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 227,
+   "n": 296,
+   "som": "",
+   "en": "Vats Level 1",
+   "pt": "Tanques Nível 1"
+  },
+  {
+   "i": 228,
+   "n": 297,
+   "som": "",
+   "en": "Vats Level 2",
+   "pt": "Tanques Nível 2"
+  },
+  {
+   "i": 229,
+   "n": 298,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 230,
+   "n": 299,
+   "som": "",
+   "en": "Lair Level 1",
+   "pt": "Covil Nível 1"
+  },
+  {
+   "i": 231,
+   "n": 300,
+   "som": "",
+   "en": "Lair Level 2",
+   "pt": "Covil Nível 2"
+  },
+  {
+   "i": 232,
+   "n": 301,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 233,
+   "n": 302,
+   "som": "",
+   "en": "Lair Level 3",
+   "pt": "Covil Nível 3"
+  },
+  {
+   "i": 234,
+   "n": 303,
+   "som": "",
+   "en": "Lair Level 4",
+   "pt": "Covil Nível 4"
+  },
+  {
+   "i": 235,
+   "n": 304,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 236,
+   "n": 305,
+   "som": "",
+   "en": "Cave Entrance",
+   "pt": "Entrada da Caverna"
+  },
+  {
+   "i": 237,
+   "n": 306,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 238,
+   "n": 307,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 239,
+   "n": 308,
+   "som": "",
+   "en": "Entrance",
+   "pt": "Entrada"
+  },
+  {
+   "i": 240,
+   "n": 309,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 241,
+   "n": 310,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 242,
+   "n": 311,
+   "som": "",
+   "en": "Lair",
+   "pt": "Covil"
+  },
+  {
+   "i": 243,
+   "n": 312,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 244,
+   "n": 313,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 245,
+   "n": 314,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 246,
+   "n": 315,
+   "som": "",
+   "en": "Decker's Hideout",
+   "pt": "Esconderijo de Decker"
+  },
+  {
+   "i": 247,
+   "n": 316,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 248,
+   "n": 317,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 249,
+   "n": 318,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 250,
+   "n": 319,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 251,
+   "n": 320,
+   "som": "",
+   "en": "Old Town",
+   "pt": "Old Town"
+  },
+  {
+   "i": 252,
+   "n": 321,
+   "som": "",
+   "en": "Thieves Circle",
+   "pt": "Círculo dos Ladrões"
+  },
+  {
+   "i": 253,
+   "n": 322,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 254,
+   "n": 323,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 255,
+   "n": 324,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 256,
+   "n": 325,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 257,
+   "n": 326,
+   "som": "",
+   "en": "Level 1",
+   "pt": "Nível 1"
+  },
+  {
+   "i": 258,
+   "n": 327,
+   "som": "",
+   "en": "Level 2",
+   "pt": "Nível 2"
+  },
+  {
+   "i": 259,
+   "n": 328,
+   "som": "",
+   "en": "Level 3",
+   "pt": "Nível 3"
+  },
+  {
+   "i": 260,
+   "n": 329,
+   "som": "",
+   "en": "Level 4",
+   "pt": "Nível 4"
+  },
+  {
+   "i": 261,
+   "n": 330,
+   "som": "",
+   "en": "Level 5",
+   "pt": "Nível 5"
+  },
+  {
+   "i": 262,
+   "n": 331,
+   "som": "",
+   "en": "Level 6",
+   "pt": "Nível 6"
+  },
+  {
+   "i": 263,
+   "n": 332,
+   "som": "",
+   "en": "Downtown",
+   "pt": "Downtown"
+  },
+  {
+   "i": 264,
+   "n": 333,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 265,
+   "n": 334,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 266,
+   "n": 335,
+   "som": "",
+   "en": "Warehouse",
+   "pt": "Armazém"
+  },
+  {
+   "i": 267,
+   "n": 336,
+   "som": "",
+   "en": "Underground",
+   "pt": "Subsolo"
+  },
+  {
+   "i": 268,
+   "n": 337,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 269,
+   "n": 338,
+   "som": "",
+   "en": "Fortress",
+   "pt": "Fortaleza"
+  },
+  {
+   "i": 270,
+   "n": 339,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 271,
+   "n": 340,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 272,
+   "n": 341,
+   "som": "",
+   "en": "Crater",
+   "pt": "Cratera"
+  },
+  {
+   "i": 273,
+   "n": 342,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 274,
+   "n": 343,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 275,
+   "n": 344,
+   "som": "",
+   "en": "Ruins",
+   "pt": "Ruínas"
+  },
+  {
+   "i": 276,
+   "n": 345,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 277,
+   "n": 346,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 278,
+   "n": 347,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 279,
+   "n": 348,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 280,
+   "n": 349,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 281,
+   "n": 350,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 282,
+   "n": 351,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 283,
+   "n": 352,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 284,
+   "n": 353,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 285,
+   "n": 354,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 286,
+   "n": 355,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 287,
+   "n": 356,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 288,
+   "n": 357,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 289,
+   "n": 358,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 290,
+   "n": 359,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 291,
+   "n": 360,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 292,
+   "n": 361,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 293,
+   "n": 362,
+   "som": "",
+   "en": "Special",
+   "pt": "Especial"
+  },
+  {
+   "i": 294,
+   "n": 363,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 295,
+   "n": 364,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 296,
+   "n": 365,
+   "som": "",
+   "en": "Ruins",
+   "pt": "Ruínas"
+  },
+  {
+   "i": 297,
+   "n": 366,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 298,
+   "n": 367,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 299,
+   "n": 368,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 300,
+   "n": 369,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 301,
+   "n": 370,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 302,
+   "n": 371,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 303,
+   "n": 372,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 304,
+   "n": 373,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 305,
+   "n": 374,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 306,
+   "n": 375,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 307,
+   "n": 376,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 308,
+   "n": 377,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 309,
+   "n": 378,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 310,
+   "n": 379,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 311,
+   "n": 380,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 312,
+   "n": 381,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 313,
+   "n": 382,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 314,
+   "n": 383,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 315,
+   "n": 384,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 316,
+   "n": 385,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 317,
+   "n": 386,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 318,
+   "n": 387,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 319,
+   "n": 388,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 320,
+   "n": 389,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 321,
+   "n": 390,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 322,
+   "n": 391,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 323,
+   "n": 392,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 324,
+   "n": 393,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 325,
+   "n": 394,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 326,
+   "n": 395,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 327,
+   "n": 396,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 328,
+   "n": 397,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 329,
+   "n": 500,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 330,
+   "n": 501,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 331,
+   "n": 502,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 332,
+   "n": 503,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 333,
+   "n": 504,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 334,
+   "n": 505,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 335,
+   "n": 506,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 336,
+   "n": 507,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 337,
+   "n": 508,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 338,
+   "n": 509,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 339,
+   "n": 510,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 340,
+   "n": 511,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 341,
+   "n": 1000,
+   "som": "",
+   "en": "Error: Not enough disk space to save map!",
+   "pt": "Erro: espaço em disco insuficiente para salvar o mapa!"
+  }
+ ]
+}

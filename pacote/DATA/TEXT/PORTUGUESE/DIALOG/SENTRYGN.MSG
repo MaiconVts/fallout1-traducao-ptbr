@@ -1,0 +1,12 @@
+{100}{}{Você nota uma câmera de segurança que parece estar ativa.}
+{101}{}{Você nota armas escondidas acompanhando o seu movimento.}
+{102}{}{Aberturas de tiro ocultas abrem fogo! Girando e se esquivando, você consegue evitar ferimentos!}
+{103}{}{Aberturas de tiro ocultas abrem fogo! Girando e se esquivando, você leva um tiro de raspão.}
+{104}{}{Você sofre }
+{105}{}{ de dano.}
+{106}{}{Aberturas de tiro ocultas abrem fogo! Num susto, você tropeça e cai, sofrendo apenas ferimentos leves.}
+{107}{}{Você sofre }
+{108}{}{ de dano.}
+{109}{}{Aberturas de tiro ocultas abrem fogo! Os tiros acertam você!}
+{110}{}{Você sofre }
+{111}{}{ de dano.}

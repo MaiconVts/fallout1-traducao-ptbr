@@ -1,0 +1,57 @@
+{100}{}{Você vê o Motorista da Caravana.}
+{101}{}{Quer voltar para o Hub? Eu pago mais 400 Hub Scripts.}
+{102}{}{O Rutger vai ficar satisfeito: chegamos sem nenhuma baixa. Quer voltar com a gente? Já estamos quase prontos para partir. O pagamento é mais 400 Hub Scripts.}
+{103}{}{Foi mais fácil do que eu esperava. Vai voltar com a gente? Tenho certeza de que mais 400 Hub Scripts vêm a calhar.}
+{104}{}{Até que não foi ruim. Se quiser voltar com a gente para o Hub, fique à vontade. Pagamos mais 400 Hub Scripts.}
+{105}{}{É sempre uma pena perder alguém. O Rutger não vai levar isso numa boa, mas a gente precisa da sua ajuda na volta. Tem interesse? O pagamento continua sendo 400 Hub Scripts.}
+{106}{}{Droga! Odeio perder bons guardas. Temos que tomar mais cuidado na volta. Precisamos nos cobrir uns aos outros. Não podemos deixar isso acontecer de novo. Eu pago mais 400 Hub Scripts. Topa?}
+{107}{}{Dá para voltar para o Hub com a gente? Não posso arriscar perder outro guarda. O pagamento é 400 Hub Scripts. O que me diz?}
+{108}{}{Eu preciso mesmo da sua ajuda na volta. O Rutger vai me matar e não sei se consigo voltar sozinho. Se tiver interesse, o pagamento continua sendo 400 Hub Scripts. Então, o que me diz?}
+{109}{}{Vai ser uma viagem difícil de volta sozinho. Você voltaria para o Hub comigo por mais 400 Hub Scripts?}
+{110}{}{Não acredito que perdemos os outros dois guardas. O Rutger e o Butch vão ter a minha cabeça.}
+{111}{}{Sim.}
+{112}{}{Não.}
+{113}{}{Ug.}
+{114}{}{Ótimo. Vamos lá.}
+{115}{}{O que foi, está com medo?}
+{116}{}{Ah, você está perdendo um pouco de ação.}
+{117}{}{Tudo bem. Tenho certeza de que voltamos sem problema. Obrigado por ajudar a gente a chegar aqui sem um arranhão.}
+{118}{}{Tudo bem, eu entendo. Vai ser difícil com um guarda só, mas a gente chega lá.}
+{119}{}{Hã, certo. Tenho certeza de que consigo voltar sozinho.}
+{120}{}{Você está bem? A viagem deve ter sido mais pesada para você do que eu imaginava.}
+{121}{}{Você está sob efeito de Narcos?}
+{122}{}{Talvez eu não queira você na minha caravana.}
+{123}{}{Então, mudou de ideia? Quer o trabalho?}
+{124}{}{Sim.}
+{125}{}{Não.}
+{126}{}{Ru?}
+{127}{}{Dinheiro fácil. Então, quer voltar com a gente para o Hub? O pagamento é o mesmo de qualquer jeito, mas o perigo também.}
+{128}{}{Então, topa mais 600 Tampas? Preciso voltar para o Hub. Com sorte vai ser mais uma viagem tranquila.}
+{129}{}{Eu sabia que você voltaria com a gente. Serão 600 Tampas de novo. Tem interesse?}
+{130}{}{Odeio perder alguém assim; é por isso que pagamos bem. Esta rota é perigosa. Enfim, o Demetre espera a gente de volta logo. O pagamento é o mesmo. Quer voltar com a gente?}
+{131}{}{Quer mais ação? Dessa vez a gente nem vai levar um arranhão! Pago 600 Tampas pela viagem de volta ao Hub.}
+{132}{}{Eu sei. É uma pena perder alguém, mas pelo menos foi em combate. Topa mais uma rodada? Estamos voltando para o Hub. Pago 600 Tampas de novo.}
+{133}{}{Droga, não acredito que perdemos aqueles dois guardas. O Demetre vai ficar furioso. O pagamento será o mesmo, mas vou voltar logo. Então, o que me diz? Você e eu, descendo a mão neles?}
+{134}{}{Aquilo sim foi uma luta, e é uma pena pelos outros dois. O Demetre não vai gostar dessas perdas, mas pelo menos chegamos. Vai me acompanhar de volta ao Hub? Claro que o pagamento é de 600 Tampas.}
+{135}{}{Adoro o gosto de uma batalha, mas odeio perder meus homens. Acha que você e eu damos conta deles de novo? Vou partir logo - o único porém é que o pagamento é o mesmo. Desculpe, sem bônus.}
+{136}{}{Mug.}
+{137}{}{Certo. Tenho certeza de que voltamos numa boa.}
+{138}{}{Para falar a verdade, eu só preciso mesmo de um guarda.}
+{139}{}{Ah, eu dou conta de todos eles sozinho.}
+{140}{}{Ah, você voltou! Quer o trabalho, então, certo?}
+{141}{}{Arg.}
+{142}{}{Ora, olá! Procurando trabalho? Precisamos de alguém para ajudar a guardar as nossas caravanas na volta para o Hub. O pagamento é 400 Hub Scripts.}
+{143}{}{Certo.}
+{144}{}{Não, valeu.}
+{145}{}{Zuk.}
+{146}{}{Ora, olá! Procurando trabalho? Precisamos de alguém para ajudar a guardar as nossas caravanas na volta para o Hub. O pagamento é 600 Tampas, mas já aviso que normalmente a viagem é bem perigosa.}
+{147}{}{Claro.}
+{148}{}{Yek.}
+{149}{}{Avise se mudar de ideia. Saímos às 14h.}
+{150}{}{Desculpe, mas você não parece estar em condições para o serviço de caravana.}
+{151}{}{Se você não consegue falar direito, não posso contratar.}
+{152}{}{Se quer trabalho, largue os Narcos.}
+{153}{}{Mudou de ideia sobre o trabalho?}
+{154}{}{Sim. Eu aceito.}
+{155}{}{Lum?}
+{156}{}{Aqui está o seu pagamento. Avise se for voltar com a gente.}

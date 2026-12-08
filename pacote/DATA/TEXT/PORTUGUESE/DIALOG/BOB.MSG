@@ -1,0 +1,111 @@
+{100}{}{Você vê Bob.}
+{101}{}{Nem pensar que vou deixar você me depenar!}
+{102}{}{Ei, eu não quero confusão!}
+{103}{}{Me dá uma Iguana no Espeto.}
+{104}{}{O que você sabe sobre um chip de água?}
+{105}{}{O que você sabe sobre Decker?}
+{106}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{107}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{108}{}{Como assim, eu, problema? De onde você tirou essa ideia?}
+{109}{}{Eu fome! Grrrr!}
+{110}{}{Oi. Boas-vindas ao Bob's Iguana Bits, o restaurante da família. Posso anotar o seu pedido?}
+{111}{}{Me dá uma Iguana no Espeto.}
+{112}{}{O que você sabe sobre um chip de água?}
+{113}{}{O que você sabe sobre Decker?}
+{114}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{115}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{116}{}{Está acontecendo algo interessante no Hub?}
+{117}{}{Eu fome! Grrrr!}
+{118}{}{Desculpe, acabou a iguana.}
+{119}{}{Só temos iguana inteira no espeto. Vinte pratas cada.}
+{120}{}{Só temos a seleção especial. Mas é uma delícia. Oito pratas cada.}
+{121}{}{Claro. Temos iguana inteira no espeto por vinte pratas, e os pedaços da seleção especial por oito.}
+{122}{}{Quero uma iguana inteira.}
+{123}{}{Quero a sua seleção especial.}
+{124}{}{Sabe, dizem que a sua seleção especial tem gosto de frango.}
+{125}{}{Sem porção de fracote! Eu querer iguana toda! Ugh!}
+{126}{}{Hmm, cheiro bom! Seleção especial deixar barriga feliz!}
+{127}{}{Isso não servimos aqui. Mais alguma coisa?}
+{128}{}{Me dá uma Iguana no Espeto.}
+{129}{}{O que você sabe sobre Decker?}
+{130}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{131}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{132}{}{Está acontecendo algo interessante no Hub?}
+{133}{}{Eu fome! Grrrr!}
+{134}{}{O Sr. Decker é um empresário distinto num negócio nem tão distinto. Mais alguma coisa?}
+{135}{}{Quero informações sobre Doc Morbid.}
+{136}{}{Me dá uma Iguana no Espeto.}
+{137}{}{Nada.}
+{138}{}{Era um filho da puta malvado, e quem não está feliz que ele morreu é um mentiroso dos diabos. Posso anotar o seu pedido?}
+{139}{}{Me dá uma Iguana no Espeto.}
+{140}{}{Me conte um pouco sobre os Water Merchants.}
+{141}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{142}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{143}{}{Está acontecendo algo interessante no Hub?}
+{144}{}{Eu fome! Grrrr!}
+{145}{}{Não sei do que você está falando. Tudo bem. Eu te pago cem pratas se você ficar de boca fechada. Pegue e saia daqui.}
+{146}{}{Quero duzentas.}
+{147}{}{Fico com as cem.}
+{148}{}{Vou à polícia.}
+{149}{}{Pare de vendê-los. Agora.}
+{150}{}{Que tragédia. Aquelas pobres pessoas. Ah, aquelas pobres pessoas. Perder a vida de um jeito tão horrível! Posso fazer mais alguma coisa por você? Tipo servir uma refeição, quem sabe?}
+{151}{}{Me dá uma Iguana no Espeto.}
+{152}{}{O que você sabe sobre um chip de água?}
+{153}{}{O que você sabe sobre Decker?}
+{154}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{155}{}{Está acontecendo algo interessante no Hub?}
+{156}{}{Nada. Desculpe ter tocado no assunto. Eu só ouço histórias. Agora, posso fazer mais alguma coisa por você?}
+{157}{}{Me dá uma Iguana no Espeto.}
+{158}{}{O que você sabe sobre um chip de água?}
+{159}{}{O que você sabe sobre Decker?}
+{160}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{161}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{162}{}{Está acontecendo algo interessante no Hub?}
+{163}{}{Mataram o Decker. Estamos de luto, pelo menos até a bebida do Hub acabar.}
+{164}{}{Alguém atirou no Xerife Greene. Do agente eu não sei.}
+{165}{}{Daren Hightower foi assassinado. E todo aquele dinheiro não o salvou. Irônico, não é?}
+{166}{}{Alguém irritou muito alguém importante, porque ouvi dizer que tem uma grande encomenda de morte pra um coitado.}
+{167}{}{Alguém roubou um colar dos Hightower. Rapaz, que erro enorme. Estão mortos, com certeza.}
+{168}{}{Mataram Jain lá na Catedral. Ouvi dizer que ela era uma vaca!}
+{169}{}{Bom, a única novidade é que a Prole da Catedral tomou o Hospital. Anda tudo bem chato por aqui ultimamente. Mas olha, eles são uma turma esquisita.}
+{170}{}{Mais alguma coisa?}
+{171}{}{Me dá uma Iguana no Espeto.}
+{172}{}{O que você sabe sobre um chip de água?}
+{173}{}{O que você sabe sobre Decker?}
+{174}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{175}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{176}{}{Desculpe, você não tem como pagar.}
+{177}{}{Uma iguana inteira saindo! Mais alguma coisa?}
+{178}{}{Me dá mais uma Iguana no Espeto.}
+{179}{}{O que você sabe sobre um chip de água?}
+{180}{}{O que você sabe sobre Decker?}
+{181}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{182}{}{Está acontecendo algo interessante no Hub?}
+{183}{}{Eu querer mais uma iguana!}
+{184}{}{Eu cheio! URRRP!}
+{185}{}{Desculpe, você não tem como pagar.}
+{186}{}{Uma iguana da seleção especial saindo! Mais alguma coisa?}
+{187}{}{Me dá mais uma Iguana no Espeto.}
+{188}{}{O que você sabe sobre um chip de água?}
+{189}{}{O que você sabe sobre Decker?}
+{190}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{191}{}{Está acontecendo algo interessante no Hub?}
+{192}{}{Eu querer mais uma iguana!}
+{193}{}{Eu cheio! URRRP!}
+{194}{}{Obrigado. Volte sempre!}
+{195}{}{Você deve ter chegado há pouco na cidade, se está me perguntando sobre os Water Merchants. Água é vida. E não existe muito poder maior do que a vida e a morte.}
+{196}{}{Me dá uma Iguana no Espeto.}
+{197}{}{Acho que precisamos conversar sobre Doc Morbid e alguns dos seus ingredientes secretos.}
+{198}{}{Você sabe alguma coisa sobre as caravanas desaparecidas?}
+{199}{}{Está acontecendo algo interessante no Hub?}
+{200}{}{Eu fome! Grrrr!}
+{201}{}{Seu filho da puta ganancioso!}
+{202}{}{Sua vagabunda gananciosa!}
+{203}{}{Tudo bem, você venceu. Aqui está o seu dinheiro. Pegue e não volte mais!}
+{204}{}{Eu mudaria de ideia se fosse você. Já morreu gente por menos no Hub. Agora saia e não volte mais!}
+{205}{}{Talvez eu tenha usado umas porções duvidosas. Mas não é como se eu estivesse cometendo assassinato. O material do Morbid já está morto mesmo, não está?}
+{206}{}{Tenho certeza que sim, Bob. E tenho certeza que a polícia vai concordar.}
+{207}{}{Canibalismo é um crime contra a humanidade, Bob. Vou garantir que você pague por isso.}
+{208}{}{Talvez seja, talvez não. Não me importo. É imoral. Pare com isso.}
+{209}{}{Nem pensar! Não vou deixar você me ferrar! Coma isto!}
+{210}{}{Eu não vou à falência por causa dos seus escrúpulos, mas você vai morrer por causa deles! Coma isto!}

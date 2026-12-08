@@ -1,0 +1,1139 @@
+{
+ "arquivo": "DIALOG/CRVNDRVR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Caravan Driver.",
+   "pt": "Você vê um Motorista de Caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Sorry, I don't know you.  If you want a job you need to talk to Rutger.",
+   "pt": "Desculpe, não conheço você. Se quer trabalho, fale com o Rutger."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Don't talk to me about a job, talk to Rutger.",
+   "pt": "Não venha falar comigo sobre trabalho, fale com o Rutger."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What, did you spend all your money on chems? If you keep that up you'll find your new home in old town\r\n surrounded by skags.",
+   "pt": "E aí, gastou todo o seu dinheiro com narcos? Se continuar assim, vai arranjar um lar novo em Old Town, cercado de skags."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You'd better sober up.  Come back when you're ready and able to work.",
+   "pt": "É melhor curar essa bebedeira. Volte quando estiver em condições de trabalhar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Looking for another job?",
+   "pt": "Procurando outro trabalho?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No, maybe later.",
+   "pt": "Não, talvez mais tarde."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Lug.",
+   "pt": "Lug."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Rok!",
+   "pt": "Rok!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ready to go?  We leave today.",
+   "pt": "Tudo pronto? Saímos hoje."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yep!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hrurra?",
+   "pt": "Hrurra?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sorry, we won't deal with you anymore.  Try your luck with another caravan; maybe they'll put up with\r\n you.",
+   "pt": "Desculpe, não vamos mais fazer negócio com você. Tente a sorte com outra caravana; talvez aguentem você."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sorry, we're not hiring.",
+   "pt": "Desculpe, não estamos contratando."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You've got a lot of nerve showing your face here again.  I think you should leave.",
+   "pt": "Você tem muita cara de pau de aparecer aqui de novo. Acho melhor ir embora."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I said beat it!",
+   "pt": "Eu disse vaza!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What do you want?  Hiring you was a disaster.",
+   "pt": "O que você quer? Contratar você foi um desastre."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Please give me another chance!  I had no choice!",
+   "pt": "Por favor, me dê outra chance! Eu não tive escolha!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh, yeah? I could care less.",
+   "pt": "Ah, é? Pra mim tanto faz."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Kah.",
+   "pt": "Kah."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Moo.",
+   "pt": "Muuu."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Look, I don't know what happened out there but we lost the entire caravan!  You shouldn't have come\r\n back if you couldn't protect it.",
+   "pt": "Olha, não sei o que aconteceu lá, mas perdemos a caravana inteira! Você não devia ter voltado se não podia protegê-la."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "No way, get lost!",
+   "pt": "Nem pensar, some!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I said get lost!",
+   "pt": "Eu disse some!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Ah, shut up and get out of my way!",
+   "pt": "Ah, cala a boca e sai da minha frente!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I want another job.",
+   "pt": "Quero outro trabalho."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Zug.",
+   "pt": "Zug."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "What?  After you abandoned that last job?  You're lucky they survived.",
+   "pt": "O quê? Depois de abandonar o último serviço? Tem sorte de eles terem sobrevivido."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I'm lucky?  You're lucky I don't pound your face in!",
+   "pt": "Eu tenho sorte? Você é que tem sorte de eu não esmagar a sua cara!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Hey!  I had places to go and people to see.",
+   "pt": "Ei! Eu tinha lugares pra ir e gente pra ver."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I didn't know I wasn't allowed to leave. Everything seemed okay.",
+   "pt": "Eu não sabia que não podia sair. Parecia tudo bem."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Talk straight or get out.",
+   "pt": "Fale direito ou saia."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Skag.",
+   "pt": "Skag."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "We don't hire drunks.",
+   "pt": "Não contratamos bêbados."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "We don't hire chemgies.",
+   "pt": "Não contratamos viciados em narcos."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "(You're ignored)",
+   "pt": "(Ignoram você)"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Come back when you've slept it off.",
+   "pt": "Volte quando a bebedeira passar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You sicko. Go back to the pens.",
+   "pt": "Doente. Volte pros currais."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Seemed okay? You never leave a caravan, not even if it's a mile from its rendezvous. You were\r\n hired to guard it for the entire trip, otherwise we would have gotten someone else.",
+   "pt": "Parecia tudo bem? Você nunca deixa uma caravana, nem que esteja a um quilômetro do ponto de encontro. Pagamos você pra proteger a caravana na viagem inteira, senão teríamos chamado outra pessoa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Well, no one told me I couldn't leave!",
+   "pt": "Bom, ninguém me disse que eu não podia sair!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'm sorry, it will never happen again.",
+   "pt": "Desculpe, nunca mais vai acontecer."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Up yours.",
+   "pt": "Vai se ferrar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What?  Is this your first caravan?  How did you get hired? This is a very delicate and important job;\r\n it's to be taken seriously. Lives are at stake, both the caravan and the towns we supply.",
+   "pt": "O quê? É a sua primeira caravana? Como foi que contrataram você? Este é um trabalho muito delicado e importante; tem que ser levado a sério. Há vidas em jogo, tanto da caravana quanto das cidades que abastecemos."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "And you must be so proud of yourself.",
+   "pt": "E você deve estar se achando, né."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What?  Do you want a medal or something?",
+   "pt": "O quê? Quer uma medalha ou o quê?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Let me save lives, please! I want to help!",
+   "pt": "Deixe eu salvar vidas, por favor! Eu quero ajudar!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I hope so!  This is a very delicate and important job; it's to be taken seriously. Lives are at\r\n stake! The caravans and the towns we supply depend on us!",
+   "pt": "Espero que sim! Este é um trabalho muito delicado e importante; tem que ser levado a sério. Há vidas em jogo! As caravanas e as cidades que abastecemos dependem de nós!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You must be so proud of yourself.",
+   "pt": "Você deve estar se achando, né."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What?  Do you want a medal or something?",
+   "pt": "O quê? Quer uma medalha ou o quê?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Let me save lives, please!  I want to help!",
+   "pt": "Deixe eu salvar vidas, por favor! Eu quero ajudar!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Of course I am.",
+   "pt": "É claro que sim."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "So, can I have another job?",
+   "pt": "Então, posso ter outro trabalho?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You're an idiot!",
+   "pt": "Você é idiota!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I've got to go.  Bye.",
+   "pt": "Preciso ir. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Uh, yeah.  This is hard and dirty work! We risk our lives for those in less fortunate places.",
+   "pt": "Hã, sim. Este trabalho é duro e sujo! Arriscamos a vida por quem vive em lugares menos afortunados."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Get a life! ",
+   "pt": "Arranja uma vida!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Oh?  And what about all the less fortunate people right under your nose?",
+   "pt": "Ah, é? E que tal as pessoas menos afortunadas bem debaixo do seu nariz?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You're right.  Can I have another job or what?",
+   "pt": "Você tem razão. Posso ter outro trabalho ou não?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What?  I don't know what you're talking about! Oh, you mean the skags?  They don't count.  They choose\r\n to live that way.",
+   "pt": "O quê? Não sei do que você está falando! Ah, está falando dos skags? Esses não contam. Eles escolheram viver assim."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I guess you're right.",
+   "pt": "Acho que você tem razão."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You make me sick.",
+   "pt": "Você me dá nojo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I've got to go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "What? What'd I say?",
+   "pt": "O quê? O que eu disse?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Of course I am. I'm a good person at heart . . . most of the time.",
+   "pt": "É claro que sim. Sou uma boa pessoa no fundo... na maior parte do tempo."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Of course you are.  Can I have another job or what?",
+   "pt": "Claro que é. Posso ter outro trabalho ou não?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm out of here.",
+   "pt": "Estou indo embora."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "That's the attitude!  To bad I can't give you another job.",
+   "pt": "É essa a atitude! Pena eu não poder dar outro trabalho pra você."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What? After all that?  Oh come on!  Please can I have another job?",
+   "pt": "O quê? Depois de tudo isso? Ah, vamos lá! Por favor, posso ter outro trabalho?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Well, back to saving the world then.",
+   "pt": "Bom, de volta a salvar o mundo, então."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "That's just fine. But don't ever expect to work for us again!",
+   "pt": "Tudo bem. Mas nunca espere trabalhar pra nós de novo!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Oh, please!  It will never happen again!",
+   "pt": "Ah, por favor! Isso nunca mais vai acontecer!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Like I'd want to!",
+   "pt": "Como se eu quisesse!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Well okay, one more chance.  Our next caravan is leaving ",
+   "pt": "Bom, tudo bem, mais uma chance. A nossa próxima caravana parte "
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "today",
+   "pt": "hoje"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "tomorrow",
+   "pt": "amanhã"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "on the",
+   "pt": "no dia"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": ". Let me know when you're ready to leave. It pays the standard 400 scripts.",
+   "pt": ". Avise quando quiser partir. Paga os 400 Hub Scripts de sempre."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Sorry, but I already made a bad mistake about giving you a chance the last time you messed up.",
+   "pt": "Desculpe, mas eu já cometi um erro grave ao dar uma chance pra você da última vez que errou."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Great, which route did you want to take?",
+   "pt": "Ótimo, qual rota você quer pegar?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Hi there.  The caravan doesn't leave until tomorrow.  You should come back then if you still want the\r\n job.",
+   "pt": "Olá. A caravana só sai amanhã. Volte então se ainda quiser o trabalho."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "I don't want the job.",
+   "pt": "Não quero o trabalho."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I'll try to make it.",
+   "pt": "Vou tentar vir."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Okay, I'll see you then.",
+   "pt": "Certo, até lá."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Da.",
+   "pt": "Da."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Hi there.  You're early.  Quite early.  The next caravan doesn't leave until the ",
+   "pt": "Olá. Você chegou cedo. Bem cedo. A próxima caravana só sai no dia "
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": ". Come back then if you're still interested.",
+   "pt": ". Volte nesse dia se ainda tiver interesse."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I don't want the job.",
+   "pt": "Não quero o trabalho."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I'll try to make it.",
+   "pt": "Vou tentar vir."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Certo. Tchau."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Da.",
+   "pt": "Da."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Okay.  It doesn't matter to me.",
+   "pt": "Certo. Pra mim tanto faz."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Hell, it doesn't matter to me if you show or not. We have people looking for jobs every day.  If you\r\n don't show, that's okay.",
+   "pt": "Pra mim tanto faz se você aparecer ou não. Todo dia tem gente procurando trabalho. Se não aparecer, tudo bem."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I already told you.  Don't worry about it.  If you can't make it, I can make do.",
+   "pt": "Eu já disse. Não se preocupe. Se você não puder vir, eu me viro."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Boneyard ",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Never mind.  I don't want the job after all.",
+   "pt": "Deixa pra lá. Não quero mais o trabalho."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Great timing, our caravans are leaving today. It pays the standard 400 scripts.  Which caravan route\r\n did you want to take?",
+   "pt": "Ótima hora, as nossas caravanas saem hoje. Pagam os 400 Hub Scripts de sempre. Qual rota de caravana você quer pegar?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Great.  Our next caravan is going out on the ",
+   "pt": "Ótimo. A nossa próxima caravana sai no dia "
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": ".  Come back then and we'll assign you to a caravan.  It pays the standard 400 scripts.",
+   "pt": ". Volte nesse dia e a gente coloca você numa caravana. Paga os 400 Hub Scripts de sempre."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Sorry, I can't wait that long.",
+   "pt": "Desculpe, não posso esperar tanto."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Great. I'll get your driver and the rest of the crew.  Be careful out there, it's been a little rough\r\n lately.",
+   "pt": "Ótimo. Vou chamar o seu motorista e o resto da equipe. Cuidado lá fora, as coisas andam meio pesadas ultimamente."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "The crew's ready.  We'll leave right away.",
+   "pt": "A equipe está pronta. Saímos agora mesmo."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "All right, it'll just take a few minutes to get the crew together.",
+   "pt": "Tudo bem, só vai levar uns minutos pra reunir a equipe."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "All right. We'll leave for the Brotherhood as soon as I get the rest of the crew together.",
+   "pt": "Tudo bem. Partimos para a Irmandade assim que eu reunir o resto da equipe."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Okay, you'll be off to the Brotherhood as soon as I assemble the crew.",
+   "pt": "Certo, você vai pra Irmandade assim que eu montar a equipe."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Ready to go! Be sure to stay away from the mountains.",
+   "pt": "Tudo pronto! Fique longe das montanhas."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "The Boneyard's a rough place -- be careful. Make sure everyone sticks to their shifts.",
+   "pt": "O Boneyard é um lugar barra-pesada -- tome cuidado. Garanta que todos respeitem os seus turnos."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "The crew's almost ready. I heard there was some trouble around the Boneyard recently -- watch your back.",
+   "pt": "A equipe está quase pronta. Ouvi falar que teve confusão no Boneyard recentemente -- cuidado com as costas."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Okay, the caravan crew for the Boneyard is ready and waiting.",
+   "pt": "Certo, a equipe da caravana do Boneyard está pronta e esperando."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Junktown is normally a short and easy trip -- you shouldn't have any problems.",
+   "pt": "Junktown costuma ser uma viagem curta e fácil -- você não deve ter problemas."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Good, the crew for Junktown's caravan is ready.",
+   "pt": "Ótimo, a equipe da caravana de Junktown está pronta."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "All right.  Junktown's waiting, let's get going.",
+   "pt": "Certo. Junktown está esperando, vamos lá."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Why, hello.  I understand you are looking for a job.  I'm surprised Rutger hired you, but I'm sure he\r\n has his reasons.  Our caravans leave here three times a month:  on the 8th, 18th and 28th.  There are three\r\n places we go to on a regular basis: the Brotherhood of Steel, Junktown, and the Boneyard. The pay is\r\n always 400 scripts, and that's one way.  You can come back with the caravan for another 400 scripts.",
+   "pt": "Olá. Pelo que entendi, você procura trabalho. Me surpreende que o Rutger tenha contratado você, mas tenho certeza de que ele tem seus motivos. Nossas caravanas saem daqui três vezes por mês: nos dias 8, 18 e 28. Há três lugares aonde vamos com regularidade: a Irmandade do Aço, Junktown e o Boneyard. O pagamento é sempre de 400 Hub Scripts, só de ida. Você pode voltar com a caravana por mais 400 Hub Scripts."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "You've got great timing because they're all heading out today.",
+   "pt": "Você chegou em ótima hora, porque estão todos saindo hoje."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "They're all going out tomorrow.",
+   "pt": "Estão todos saindo amanhã."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "They aren't leaving for ",
+   "pt": "Eles só saem daqui a "
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": " days.",
+   "pt": " dias."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Are you interested?",
+   "pt": "Tem interesse?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "So, do you want the job? ",
+   "pt": "Então, quer o trabalho?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "They're all heading out today.",
+   "pt": "Estão todos saindo hoje."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "They're all going out tomorrow.",
+   "pt": "Estão todos saindo amanhã."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "They aren't leaving for ",
+   "pt": "Eles só saem daqui a "
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": " days.",
+   "pt": " dias."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "I suppose you want a job.  I might give you one.  Are you interested?",
+   "pt": "Imagino que você queira trabalho. Posso arranjar um. Tem interesse?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "You know where you can stick your caravan.",
+   "pt": "Você sabe onde pode enfiar a sua caravana."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "I don't know. I'll have to get back to you.",
+   "pt": "Não sei. Preciso pensar e depois falo com você."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "Which route did you want to take?",
+   "pt": "Qual rota você quer pegar?"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Brotherhood of Steel.",
+   "pt": "Irmandade do Aço."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Boneyard.",
+   "pt": "Boneyard."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Junktown.",
+   "pt": "Junktown."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Sorry, I changed by mind.",
+   "pt": "Desculpe, mudei de ideia."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Well, come back on the ",
+   "pt": "Bom, volte no dia "
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "8th",
+   "pt": "8"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "18th",
+   "pt": "18"
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "28th",
+   "pt": "28"
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": " and we'll get the crew together.",
+   "pt": " e a gente reúne a equipe."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "What's your problem?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "You're the problem, and my fist is the solution. ",
+   "pt": "Você é o problema, e o meu punho é a solução."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "You'd better watch it.",
+   "pt": "É melhor tomar cuidado."
+  },
+  {
+   "i": 159,
+   "n": 260,
+   "som": "",
+   "en": "You are.",
+   "pt": "Você é."
+  },
+  {
+   "i": 160,
+   "n": 261,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 161,
+   "n": 262,
+   "som": "",
+   "en": "Yeah, okay.  Come back if you change your mind.",
+   "pt": "Certo, tudo bem. Volte se mudar de ideia."
+  }
+ ]
+}

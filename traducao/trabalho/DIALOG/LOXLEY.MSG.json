@@ -1,0 +1,1692 @@
+{
+ "arquivo": "DIALOG/LOXLEY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Loxley, leader of the Thieves' Guild.",
+   "pt": "Você vê Loxley, líder da Guilda dos Ladrões."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "LOX_0",
+   "en": "It's a little gift from me Da and Mum.  Actually, a few generations before that.  Do you like it?",
+   "pt": "É um presentinho dos meus pais. Aliás, de umas gerações antes deles. Gostou?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It suits you.",
+   "pt": "Combina com você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "No, it hurts my ears.",
+   "pt": "Não, ofende os meus ouvidos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "LOX_0A",
+   "en": "Why, thank you.  Have to work a bit to keep it with so little refinement about, don't you know.  But enough of that. Loxley's the name.  And yours is?",
+   "pt": "Ora, obrigado. Dá um certo trabalho mantê-lo, com tão pouco refinamento por aqui, sabe como é. Mas chega disso. Loxley é o nome. E o seu?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Me chamo "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem a ver com isso?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "LOX_1F",
+   "en": "Bloody impressive making it through the defenses like that!  What's your name, luv?",
+   "pt": "Que façanha admirável atravessar as defesas assim! Qual é o seu nome, querida?"
+  },
+  {
+   "i": 10,
+   "n": 109,
+   "som": "LOX_1M",
+   "en": "Bloody fine job making it through the defenses, mate!  I'm rather impressed.  Toss me your name!",
+   "pt": "Que belo feito atravessar as defesas, meu caro! Estou deveras impressionado. Diga-me o seu nome!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Me chamo "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem a ver com isso?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You got a real interesting accent, my friend.",
+   "pt": "Você tem um sotaque bem interessante, sabia?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You talk like an idiot.",
+   "pt": "Você fala feito um idiota."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Nuhhh?",
+   "pt": "Nuhhh?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "LOX_2F",
+   "en": "Quite pleased to make your acquaintance actually...for now.  Let's get the other bit of politeness taken care of, shall we?  What the bloody, bloody, bloody hell are you doing here!",
+   "pt": "Um prazer conhecer você, na verdade... por ora. Vamos despachar logo a outra cortesia, sim? Que diabos, diabos, diabos você faz aqui?!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I want to join the Circle.",
+   "pt": "Quero entrar para o Círculo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I need to ask you a few things.",
+   "pt": "Preciso te perguntar algumas coisas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm taking you all off to jail.",
+   "pt": "Estou levando vocês todos para a cadeia."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "LOX_3",
+   "en": "Oh, how nice.  A joiner.  Well, you've worked hard enough for a look-see.  But if you really want to join, then you'll have to take the Second Test.",
+   "pt": "Ah, que gentil. Alguém querendo entrar. Pois bem, você trabalhou o bastante para merecer uma espiada. Mas se quer mesmo entrar, terá de fazer o Segundo Teste."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What's that?",
+   "pt": "O que é isso?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sounds scary . . . How about I pass?",
+   "pt": "Parece assustador... que tal eu passar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Uh . . . what was the first test?",
+   "pt": "Hã... qual foi o primeiro teste?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "LOX_4",
+   "en": "Quite simple, really.  You prove yourself as a thief.  Succeed, and the world is yours!  If not, then you'll never see us again.  Except if you come looking.  And if you don't understand, that last bit is a threat.",
+   "pt": "Bastante simples, na verdade. Você prova que leva jeito para o roubo. Se conseguir, o mundo é seu! Se não, nunca mais nos verá. A menos que venha nos procurar. E se não entendeu, essa última parte é uma ameaça."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What's the test?",
+   "pt": "Qual é o teste?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Do you mean you'll move this whole place if I fail, or try to kill me.",
+   "pt": "Quer dizer que vocês vão mudar este lugar todo de endereço se eu falhar, ou tentar me matar?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Are you threatening me?",
+   "pt": "Você está me ameaçando?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "LOX_5",
+   "en": "It's so, so simple.  In the Heights you'll find Daren Hightower's home all plump and ripe for the picking.  Are you ready for life!  Do you accept the challenge?",
+   "pt": "É tão, tão simples. Em Heights você encontra a casa de Daren Hightower, gorda e madura, pronta para a colheita. Vai encarar a vida?! Aceita o desafio?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm ready!",
+   "pt": "Estou nessa!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hell, no!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "LOX_6F",
+   "en": "That's the spirit, luv!",
+   "pt": "Esse é o espírito, querida!"
+  },
+  {
+   "i": 34,
+   "n": 133,
+   "som": "LOX_6M",
+   "en": "That's the spirit, mate!",
+   "pt": "Esse é o espírito, meu caro!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "LOX_6B",
+   "en": "Just talk to Jasmine in the room outside this chamber.  She'll give you details, a map, and a few little goodies to help you on your way.  But remember, if you even think about ratting us out to the cops, we'll be a memory before they arrive.  But enough gloom.  Cheerio, good luck, and ta-ta!",
+   "pt": "Fale com a Jasmine, na sala aqui fora. Ela dará os detalhes, um mapa e umas lembrancinhas para ajudar no caminho. Mas lembre-se: se pensar sequer em nos entregar à polícia, seremos uma lembrança antes de eles chegarem. Mas chega de tristeza. Até logo, boa sorte e tchauzinho!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "LOX_7",
+   "en": "Well, then why the bloody hell are you here?  Sightseeing?  The ambiance?  My handsome face?",
+   "pt": "Pois então, por que diabos você está aqui? Turismo? O ambiente? Meu belo rosto?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No, I came to ask you a few questions.",
+   "pt": "Não, vim fazer algumas perguntas."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Certainly not the face.",
+   "pt": "O rosto, certamente não."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You're right, I'd like to join the Circle.",
+   "pt": "Você tem razão, quero entrar para o Círculo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "LOX_8",
+   "en": "That's it?  A few questions!  Well, you're either incredibly brave or a total moron.  Ask away, ask away!...and then we'll show you to the door, shall we?",
+   "pt": "Só isso? Algumas perguntas! Pois bem, ou você tem uma coragem incrível ou é de uma burrice sem tamanho. Pergunte, pergunte!... e depois lhe mostraremos a porta, certo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "LOX_9",
+   "en": "You must be joking!  You think I'd fall for a line like that!  Get out, you commoner!",
+   "pt": "Só pode estar brincando! Acha que eu cairia numa conversa dessas! Fora, ralé!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "LOX_10",
+   "en": "Oh, quite the little attitude!  But, we're all friends here, aren't we?",
+   "pt": "Ora, que atitudezinha! Mas aqui somos todos amigos, não somos?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I don't see why.",
+   "pt": "Não vejo por quê."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Your're right. I'm sorry.",
+   "pt": "Você tem razão. Desculpe."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "LOX_11",
+   "en": "Ohhh, broken heart.  Our chance for camaraderie lost. [Sigh] Jasmine, show this little sod the door.",
+   "pt": "Ohhh, coração partido. Perdemos a chance de camaradagem. [Suspiro] Jasmine, acompanhe esta criaturinha até a porta."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "LOX_12",
+   "en": "Ooh, a little back and forth.  I like someone who plays the edge.  I think you'll be a great addition to our merry little band.  What say you?",
+   "pt": "Ooh, uma troca de farpas. Gosto de quem joga no limite. Creio que você será uma ótima adição ao nosso alegre grupinho. O que me diz?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Okay!",
+   "pt": "Certo!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I say you're a total lunatic.",
+   "pt": "Digo que você é um lunático."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "lox_12b",
+   "en": "Okay!",
+   "pt": "Certo!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "LOX_13",
+   "en": "Oh, bosh and bother.  Well, quite sorry to hear that, actually.  You would've made a fine thief.  But the Circle's not for the terminally stupid.  So, Jasmine, show our guest the door, please.",
+   "pt": "Ora, que besteira. Lamento ouvir isso, na verdade. Você teria se dado muito bem no ramo. Mas o Círculo não é para os terminalmente estúpidos. Então, Jasmine, mostre a porta à nossa visita, por favor."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "LOX_14",
+   "en": "Oh, what do you take me for?  If you want cold blooded murder, talk to Decker and his lot.  If you fail, which seems much more likely at this point, we will simple disappear.  Now, then care to try or not?",
+   "pt": "Ora, o que pensa que eu sou? Se quer assassinato a sangue-frio, fale com Decker e seu bando. Se você falhar, o que parece muito mais provável a esta altura, simplesmente desapareceremos. Agora, então, quer tentar ou não?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Not.",
+   "pt": "Não."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "LOX_16",
+   "en": "Oh, no.  I'm so afraid.  Life is so hard. Loxley, I'd rather be a coward for all of my life than to have a single moment of triumph.  Ah, just another wanker, aren't you.  Out!",
+   "pt": "Oh, não. Estou tão assustado. A vida é tão difícil. Loxley, prefiro ser covarde a vida inteira a ter um único momento de triunfo. Ah, é só mais gente sem coragem, não é? Fora!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "LOX_17",
+   "en": "Haven't figured it out yet, have we?  The First Test was just getting here!  That's the only reason I'm considering you.",
+   "pt": "Ainda não percebeu, não é? O Primeiro Teste era só chegar até aqui! É a única razão pela qual estou considerando você."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Okay, I'll do whatever you want!!",
+   "pt": "Certo, farei o que você quiser!!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "What's the next test?",
+   "pt": "Qual é o próximo teste?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Well, all I need to do is ask you a few questions.",
+   "pt": "Bom, só preciso te fazer algumas perguntas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "LOX_18",
+   "en": "Ha ha ha.  Ooh, that's quite amusing.  Take us to jail, will you?  And how, may I ask, do you plan this feat?",
+   "pt": "Ha ha ha. Ooh, isso é bastante divertido. Nos levar para a cadeia, é? E como, posso perguntar, você pretende realizar tal proeza?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Just come along quietly and no one will get hurt.",
+   "pt": "Venham em silêncio e ninguém se machuca."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Well, maybe I'll let you off this time.",
+   "pt": "Bom, talvez eu deixe vocês em paz desta vez."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "LOX_21",
+   "en": "What's it to me?  It's simple, really.  Tell me your name, or we show you the door.",
+   "pt": "O que tenho a ver com isso? É simples, na verdade. Diga-me o seu nome, ou lhe mostramos a porta."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Okay. I'm ",
+   "pt": "Certo. Me chamo "
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "How about I show you my boot?",
+   "pt": "Que tal eu mostrar a minha bota?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "LOX_22",
+   "en": "This is the famous Thieves' Circle!  I thought you would've known this, seeing's how you made it through all the defenses and whatnot.  But no matter.  You're quite promising, and the Circle could use someone like you.",
+   "pt": "Este é o famoso Círculo dos Ladrões! Pensei que soubesse, já que atravessou todas as defesas e afins. Mas não importa. Você tem bastante potencial, e o Círculo bem que precisa de alguém como você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Okay, what do I have to do?",
+   "pt": "Certo, o que eu tenho que fazer?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "No thanks. I would like to ask you some questions, though.",
+   "pt": "Não, valeu. Mas gostaria de fazer algumas perguntas."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Not a chance.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "LOX_23",
+   "en": "Well, you made it through my defenses so you certainly have skills.  What's your name?",
+   "pt": "Pois bem, você atravessou as minhas defesas, então certamente tem talento. Qual é o seu nome?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Me chamo "
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "What's it to you?",
+   "pt": "E o que você tem a ver com isso?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You got a real interesting accent, my friend.",
+   "pt": "Você tem um sotaque bem interessante, sabia?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You talk like an idiot.",
+   "pt": "Você fala feito um idiota."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "LOX_24",
+   "en": "What the hell do you want?",
+   "pt": "O que diabos você quer?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "What did I do? Why so hostile?",
+   "pt": "O que eu fiz? Por que tanta hostilidade?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "To be away from you.",
+   "pt": "Ficar longe de você."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Hey, I'm on your side. I'm here as a friend.",
+   "pt": "Ei, estou do seu lado. Vim com boas intenções."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "LOX_25",
+   "en": "I don't like you. Don't know why, don't care.",
+   "pt": "Não gosto de você. Não sei por quê, e não me importo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Give me a chance!",
+   "pt": "Me dê uma chance!"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Well, you're just an idiot then, aren't you?",
+   "pt": "Bom, então você é só um idiota, não é?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "LOX_26",
+   "en": "Thanks for such a lovely moment.  Jasmine, show our guest out.",
+   "pt": "Obrigado por um momento tão encantador. Jasmine, acompanhe a nossa visita até a saída."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "LOX_27",
+   "en": "Oh, how nice to see you again.  Do you have a little something for me?",
+   "pt": "Oh, que bom ver você de novo. Tem algo para mim?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "My resignation. I decided not to take your stupid test.",
+   "pt": "Minha demissão. Decidi não fazer o seu teste idiota."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I didn't get it yet.",
+   "pt": "Ainda não consegui."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Here's the necklace . . .",
+   "pt": "Aqui está o colar..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "LOX_29",
+   "en": "Ha!  Ha!  Well, done!  Congratulations.  You're now a member of the world famous Thieves' Circle.  Let's get Jasmine over here, and throw a topper, shall we?",
+   "pt": "Ha! Ha! Muito bem! Parabéns. Você agora é membro do mundialmente famoso Círculo dos Ladrões. Vamos chamar a Jasmine e brindar, certo?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "LOX_30",
+   "en": "Oh, how funny.  I really must tell you, though, that I don't care much for this kind of a joke.  Kind of a chuckle.  Kind of a put-one-over-on-the-old-Loxley thing huh.  Tell you what.  One more chance.  Bring the necklace here.",
+   "pt": "Oh, que engraçado. Preciso lhe dizer, porém, que não aprecio muito esse tipo de brincadeira. Uma risadinha. Uma tentativa de passar a perna no velho Loxley, é isso? Vou lhe dizer uma coisa. Mais uma chance. Traga o colar aqui."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "LOX_31",
+   "en": "You're really just a complete pain in the ass, aren't you?",
+   "pt": "Você é mesmo um completo estorvo, não é?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "LOX_32",
+   "en": "Stupid!  Oh.  I'm so disappointed you feel this way.  Ah, well, our little Circle will just have to carry on without your scintillating presence.  So sad.  Jasmine, the door for our guest.  And no return privileges, hmm?",
+   "pt": "Que estupidez! Oh. Estou tão decepcionado que se sinta assim. Ah, bem, o nosso pequeno Círculo terá de prosseguir sem a sua presença cintilante. Que triste. Jasmine, a porta para a nossa visita. E sem direito a retorno, hein?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "LOX_33",
+   "en": "Then what the bloody, bloody hell are you doing here?  Shoo!  Go away.  Only this time come back with the necklace.",
+   "pt": "Então o que diabos, diabos você está fazendo aqui? Xô! Vá embora. Só que desta vez volte com o colar."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Anything interesting go on around here?",
+   "pt": "Acontece algo interessante por aqui?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Tell me about the Hub.",
+   "pt": "Fale-me do Hub."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Heard any good rumors lately?",
+   "pt": "Ouviu algum boato bom ultimamente?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Tell me more about the Circle.",
+   "pt": "Conte-me mais sobre o Círculo."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I'm looking for the missing caravans. Any suggestions?",
+   "pt": "Estou procurando as caravanas desaparecidas. Alguma sugestão?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "LOX_35",
+   "en": "Well, the whole bloody town's in an uproar, what with the missing caravans and all.  Something of a pain.  Cuts into the Circle's business, don't you know?",
+   "pt": "Bem, a cidade inteira está em polvorosa, com as caravanas desaparecidas e tudo. Um tanto incômodo. Prejudica os negócios do Círculo, sabe como é?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Do you know who might be responsible?",
+   "pt": "Sabe quem pode ser o responsável?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Thanks. Can I ask you some more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "LOX_36",
+   "en": "I don't know, but I hope they find out soon.  People are edgy and it makes our job a bit more sticky, say what?  Not to mention all the superstitious nonsense floating about.",
+   "pt": "Não sei, mas espero que descubram logo. O povo está inquieto e isso torna o nosso ofício um pouco mais espinhoso, não acha? Sem falar em toda essa bobagem supersticiosa que anda circulando."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "What kind of nonsense?",
+   "pt": "Que tipo de bobagem?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Thanks. Can I ask you some more questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "LOX_37",
+   "en": "Oh, some bosh and bother that the Death Claw grabbed the caravans, and brought them up to its lair for an afternoon tea.",
+   "pt": "Ora, uma besteira de que o Destroçador levou as caravanas e as carregou para o covil dele, para um chá da tarde."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Sounds yummy. Can I ask you a few more questions?",
+   "pt": "Parece delicioso. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "LOX_38A",
+   "en": "Oh, absolutely.  We're all friends here.",
+   "pt": "Oh, certamente. Somos todos amigos aqui."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "lox_38b",
+   "en": "[Sigh]  Why not?",
+   "pt": "[Suspiro] Por que não?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "LOX_38C",
+   "en": "Ask away, ask away.",
+   "pt": "Pergunte, pergunte."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "LOX_39",
+   "en": "No, actually.  You had one.  Consider yourself lucky.  Goodbye, ta-ta.",
+   "pt": "Não, na verdade. Você teve uma. Considere-se com sorte. Adeus, tchauzinho."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "lox_40",
+   "en": "Nothing you'd be interested in.",
+   "pt": "Nada que lhe interesse."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Try me.",
+   "pt": "Tente a sorte."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Okay, thanks. Can I ask you a few more questions?",
+   "pt": "Certo, valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "LOX_41",
+   "en": "Oh nothing.  Just the whole damn town's been up in arms with all the missing caravans.  That's all.",
+   "pt": "Oh, nada. Só que a cidade inteira está de cabelo em pé com as caravanas desaparecidas. Só isso."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Gee, thanks. Can I ask you a few more questions?",
+   "pt": "Nossa, valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "LOX_42",
+   "en": "Oh, just the usual.  The merchant caravans get fat off the poor, while that villain Decker plays off everyone.",
+   "pt": "Oh, o de sempre. As caravanas de comerciantes engordam à custa dos pobres, enquanto aquele vilão do Decker manipula todo mundo."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "LOX_43",
+   "en": "Well, you've got the usual numbers of shops and things.  Mix in some Children of the Cathedral nut cases.  Add a dollop of Decker and his underground making life hard for us all.  Top it with a sprinkle of greedy merchants and that will just about cover it.",
+   "pt": "Bem, tem o número de sempre de lojas e afins. Misture uns malucos da Prole da Catedral. Acrescente uma porção de Decker e seu Underground tornando a vida difícil para todos nós. Cubra com uma pitada de comerciantes gananciosos e isso quase resume tudo."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Merchants are pretty much scum, huh?",
+   "pt": "Comerciantes são basicamente escória, não é?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Sounds like you're a real Decker supporter.",
+   "pt": "Parece que você apoia o Decker de verdade."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "LOX_43A",
+   "en": "Next question, please.",
+   "pt": "Próxima pergunta, por favor."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "LOX_44",
+   "en": "Too right!  That's why the Circle was formed, you see.  You got all those rich buggers, feeding off the poor.  And those poor are just waiting for a hero.  Because of the help we give them, they practically bow at our feet.",
+   "pt": "Exatamente! Foi por isso que o Círculo foi fundado, entende? Você tem todos esses ricaços se alimentando dos pobres. E esses pobres estão só esperando por um herói. Por causa da ajuda que damos a eles, quase se curvam aos nossos pés."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "What's wrong with making money?",
+   "pt": "O que há de errado em ganhar dinheiro?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Just like Robin Hood.",
+   "pt": "Igualzinho a Robin Hood."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "LOX_47",
+   "en": "What's the harm?!  you little...well, I was wrong about you, wasn't I?  Jasmine, show this merchant's boot licker the door!",
+   "pt": "Qual é o mal?! seu pequeno... bem, eu me enganei a seu respeito, não foi? Jasmine, mostre a porta a quem lambe as botas dos comerciantes!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "LOX_48",
+   "en": "You know the story!  I knew there was something special about you.  Ah, me granddad told that one a long time ago.  Now there was a thief!  But enough of that.  Anything else you need to ask?",
+   "pt": "Você conhece a história! Eu sabia que havia algo de especial em você. Ah, meu avô contava essa há muito tempo. Aquilo sim era um ladrão! Mas chega disso. Mais alguma pergunta?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "LOX_51",
+   "en": "Other than the missing caravans, not much.  Oh, wait.  One of my lads came back yesterday all a-glow with a touch of radiation poisoning.  Nasty business.  Probably tip-toed a bit too close to the old Hot Spot.",
+   "pt": "Além das caravanas desaparecidas, não muito. Ah, espere. Um dos meus rapazes voltou ontem todo brilhando, com um toque de envenenamento por radiação. Negócio feio. Provavelmente chegou perto demais do velho Hot Spot."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "LOX_53",
+   "en": "We steal from the rich, plain and simple.  We give about, oh, ten to twenty percent to the poor folks over in Old Town.  The Circle keeps twenty, which leaves the rest for the thief.  Not a bad deal all round.",
+   "pt": "Roubamos dos ricos, simples assim. Damos uns, ora, dez a vinte por cento aos pobres de Old Town. O Círculo fica com vinte, e o resto vai para o ladrão. Nada mau para todos."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "LOX_54",
+   "en": "We're a bunch of crooks!  What did you think we were, a bunch of cooks?",
+   "pt": "Somos um bando de vigaristas! O que pensou que éramos, um bando de cozinheiros?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "LOX_55A",
+   "en": "You could check with the merchants, although your time would be better spent sizing them up for some night removal work.  While I think it's absolute bunk, ask around about the Death Claw.  Or even follow a caravan out, if you've totally lost your mind.",
+   "pt": "Você pode perguntar aos comerciantes, embora o seu tempo fosse mais bem gasto avaliando-os para um serviço de remoção noturna. Embora eu ache uma absoluta bobagem, pergunte por aí sobre o Destroçador. Ou até siga uma caravana para fora, se perdeu totalmente o juízo."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "LOX_55B",
+   "en": "Well, how the bloody hell should I know?  Do I look like a merchant?",
+   "pt": "Ora, como diabos eu haveria de saber? Tenho cara de comerciante?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "LOX_56",
+   "en": "Couple of ground rules.  One, don't ever get caught, and two, never, ever steal from the Circle.  Put it down.",
+   "pt": "Duas regras básicas. Um, nunca seja pego; e dois, nunca, jamais, roube do Círculo. Largue isso."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "LOX_57",
+   "en": "You just don't have the hang of this, do you?  Jasmine, the door for our foolish friend and don't let me see that face again.",
+   "pt": "Você simplesmente não pegou o jeito, não é? Jasmine, a porta para a nossa visita sem juízo, e não deixe que eu veja esse rosto de novo."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "LOX_58",
+   "en": "I don't think you quite understand.  Save it for the merchants, yes?",
+   "pt": "Acho que você não entendeu bem. Guarde isso para os comerciantes, sim?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "LOX_59",
+   "en": "What the bloody hell are you doing in here?  Get out!",
+   "pt": "O que diabos você está fazendo aqui dentro? Fora!"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "LOX_60",
+   "en": "You see, it's like I said...",
+   "pt": "Veja bem, é como eu disse..."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "LOX_61",
+   "en": "Well, as I said...",
+   "pt": "Bem, como eu disse..."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "LOX_62",
+   "en": "Are you just thick?  I told you...",
+   "pt": "Você tem a cabeça oca? Eu já disse..."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "LOX_63",
+   "en": "Which are you, deaf or stupid?  Like I said...",
+   "pt": "Qual é o problema, falta de ouvido ou de miolo? Como eu disse..."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "LOX_64",
+   "en": "It's no fun repeating myself.",
+   "pt": "Não é nada divertido me repetir."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "LOX_65",
+   "en": "Ugh!  It's no use.  Obviously no amount of pounding can possibly get that information into your thick skull.",
+   "pt": "Ugh! Não adianta. Obviamente, nenhuma martelada consegue enfiar essa informação no seu crânio grosso."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "LOX_66",
+   "en": "No.  Decker's a slick one.  He's got the whole town in his pocket, he does.  He gives his 'protection' to the merchants, all the while pitting them against each other.  Not someone you want to mess with, but he can usually be found in the Maltese Falcon.",
+   "pt": "Não. O Decker é esperto. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos comerciantes, enquanto os coloca uns contra os outros. Não é alguém com quem se queira mexer, mas geralmente pode ser encontrado no Maltese Falcon."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "LOX_67",
+   "en": "He's a gun dealer up in the north part of Old Town.  Damn dangerous bloke, some of his hardware's a bit too lethal.",
+   "pt": "É um vendedor de armas na parte norte de Old Town. Sujeito perigosíssimo, algumas das armas dele são letais demais."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "LOX_68",
+   "en": "Not too fond of us actually.",
+   "pt": "Na verdade, não gosta muito de nós."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "LOX_69",
+   "en": "Harold?  He's a good enough sort, for being a ghoul an all.  Lives on the south side.",
+   "pt": "O Harold? É boa gente, para um necrótico e tudo mais. Mora no lado sul."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "LOX_70",
+   "en": "Decker's right hand man, definitely not one to mess with.  You can usually find him at the Maltese Falcon.",
+   "pt": "O braço direito do Decker, definitivamente não é alguém com quem se meter. Costuma ser encontrado no Maltese Falcon."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "LOX_71",
+   "en": "Them.  Sitting high and mighty in their Water Tower south of downtown, charging all us decent folks for any drop of water that springs from the ground.  They should all be bloody shot, they should.",
+   "pt": "Eles. Sentados lá, altivos e poderosos, na sua Torre d'Água ao sul de Downtown, cobrando de todos nós, gente decente, por cada gota de água que brota do chão. Deviam levar um tiro, todos eles, deviam."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "LOX_72",
+   "en": "They have a little general shop downtown.  Can't trust'em, though.  Hiding in their bloody warehouse most of the time.  They do sell some mean chems and medkits, though.  A lot cheaper than the stupid Children of the Cathedral, I can tell you that.",
+   "pt": "Têm uma lojinha geral em Downtown. Não dá para confiar neles, porém. Escondidos no maldito armazém a maior parte do tempo. Vendem uns Narcos e kits de primeiros socorros de primeira, é verdade. Bem mais baratos que os idiotas da Prole da Catedral, posso lhe garantir."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "LOX_73",
+   "en": "The closest thing to decent of all the three caravans.  Only missed it by a few miles.",
+   "pt": "A coisa mais próxima de decente entre as três caravanas. Errou por poucas milhas."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "LOX_74",
+   "en": "Criminals.  Absolute criminals.  They're squeezing the life out of the town.  The Far Go Traders, the Crimson Caravan, and the worst of the bunch, the Water Merchants.  You can have the lot.",
+   "pt": "Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "lox_75",
+   "en": "It's down in the middle of town.",
+   "pt": "Fica no meio da cidade."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "LOX_76",
+   "en": "Not much to tell, really.  Nighttime, scare your children stories about a beastie living up north and feeding on the flesh of bad little children everywhere.",
+   "pt": "Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "LOX_77",
+   "en": "Seems like every day another one turns up missing.  People are afraid to leave town without protection.  Some even blame it on the Death Claw.",
+   "pt": "Parece que todo dia some mais uma. O povo tem medo de sair da cidade sem proteção. Alguns até culpam o Destroçador."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "LOX_78",
+   "en": "About three years ago, one of the merchants went way down south looking for other towns.  He came back all hair and teeth falling out, babbling about some huge span of radiation.  Who knows, maybe something special down there before the war.",
+   "pt": "Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "LOX_79",
+   "en": "Most of the poor who work for the merchants live here, in buildings so thin they don't block the sun.  Meanwhile, those rich bastards are comfortable in their nice homes over in the Heights.  Makes me ill.",
+   "pt": "A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "LOX_80",
+   "en": "Fancy buildings.  Bought with the blood of the poor.",
+   "pt": "Prédios chiques. Comprados com o sangue dos pobres."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "LOX_81",
+   "en": "You can always find Bob in the direct center of the Merchant's Market.  He'll probably be selling those Iguana Bits of his till he keels over dead.",
+   "pt": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "LOX_82",
+   "en": "Now there's a scary bunch.  They strut around all day talking about their Night God, as if he's the next best thing since merchant pockets with holes.  They can heal you up pretty cheap.  I'll give'em that.  You can find'em in that hospital of theirs downtown.",
+   "pt": "Aquele sim é um grupo assustador. Desfilam o dia todo falando do seu Deus Sombrio, como se ele fosse a melhor coisa desde bolso de comerciante furado. Eles curam por um preço bem baixo, isso eu admito. Você os encontra naquele hospital deles em Downtown."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "LOX_83",
+   "en": "Oh, another bunch of wackos.  They sit up in their big black fortress to the north, just waiting for another war.",
+   "pt": "Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "LOX_84",
+   "en": "Need to be a bit careful there.  The Rippers and the Blades like to carve you up just for fun.  While the town there, Adytum, just tries to stay alive.  If you find yourself traipsing around there and happen on the Blades, make sure to say cheers to Razor for me.  Thinking of her brings back memories, it does.",
+   "pt": "É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "LOX_85",
+   "en": "They're the scrapheads down in the Boneyard.  They've been fighting for years, and they don't even know what for anymore.  Bloody stupid it is.",
+   "pt": "São os cabeças-de-lata do Boneyard. Brigam há anos e nem sabem mais por quê. Uma estupidez, é o que é."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "LOX_86",
+   "en": "Oh, what a woman!  She used to be a thief here, until she decided to move down south to the Boneyard.  Last I heard she joined up with the Blades.  Ah, well, brains weren't her strongest part.",
+   "pt": "Oh, que mulher! Foi ladra aqui, até decidir se mudar para o sul, para o Boneyard. A última notícia é que se juntou aos Blades. Ah, bem, o cérebro não era o seu forte."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "LOX_87",
+   "en": "Hmm, I haven't the foggiest.",
+   "pt": "Hmm, não faço a mais vaga ideia."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "LOX_88",
+   "en": "I really don't know.",
+   "pt": "Realmente não sei."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "LOX_89",
+   "en": "Hmm.  Haven't a clue actually.",
+   "pt": "Hmm. Não tenho pista alguma, na verdade."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "LOX_90",
+   "en": "Well, [Derisive sound], how did a total moron, such as yourself, get past my defenses?  Sorry, no idiot savants allowed, we like good conversation here.  Jasmine, show our drooling friend the door please.",
+   "pt": "Bem, [Som de desdém], como é que alguém tão completamente idiota passou pelas minhas defesas? Sinto muito, gênios idiotas não são permitidos, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "LOX_91",
+   "en": "Talk to Jasmine and she'll fill you in on the details.",
+   "pt": "Fale com a Jasmine e ela lhe dará os detalhes."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Loxley looks too busy to talk.",
+   "pt": "Loxley parece ocupado demais para conversar."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "Jasmine will give you your reward.",
+   "pt": "A Jasmine lhe dará a sua recompensa."
+  },
+  {
+   "i": 169,
+   "n": 980,
+   "som": "LOX_87",
+   "en": "Hmm, I haven't the foggiest.",
+   "pt": "Hmm, não faço a mais vaga ideia."
+  },
+  {
+   "i": 170,
+   "n": 981,
+   "som": "LOX_88",
+   "en": "I really don't know.",
+   "pt": "Realmente não sei."
+  },
+  {
+   "i": 171,
+   "n": 982,
+   "som": "LOX_89",
+   "en": "Hmm.  Haven't a clue actually.",
+   "pt": "Hmm. Não tenho pista alguma, na verdade."
+  },
+  {
+   "i": 172,
+   "n": 983,
+   "som": "LOX_90",
+   "en": "Well, [Derisive sound], how did a total moron, such as yourself, get past my defenses?  Sorry, no idiot savants allowed, we like good conversation here.  Jasmine, show our drooling friend the door please.",
+   "pt": "Bem, [Som de desdém], como é que alguém tão completamente idiota passou pelas minhas defesas? Sinto muito, gênios idiotas não são permitidos, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor."
+  },
+  {
+   "i": 173,
+   "n": 1000,
+   "som": "",
+   "en": "Decker",
+   "pt": "Decker"
+  },
+  {
+   "i": 174,
+   "n": 1001,
+   "som": "",
+   "en": "Jacob",
+   "pt": "Jacob"
+  },
+  {
+   "i": 175,
+   "n": 1002,
+   "som": "",
+   "en": "Police",
+   "pt": "Polícia"
+  },
+  {
+   "i": 176,
+   "n": 1003,
+   "som": "",
+   "en": "Harold",
+   "pt": "Harold"
+  },
+  {
+   "i": 177,
+   "n": 1004,
+   "som": "",
+   "en": "Kane",
+   "pt": "Kane"
+  },
+  {
+   "i": 178,
+   "n": 1006,
+   "som": "",
+   "en": "Crimson",
+   "pt": "Crimson"
+  },
+  {
+   "i": 179,
+   "n": 1007,
+   "som": "",
+   "en": "Traders",
+   "pt": "Traders"
+  },
+  {
+   "i": 180,
+   "n": 1008,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 181,
+   "n": 1009,
+   "som": "",
+   "en": "Market",
+   "pt": "Market"
+  },
+  {
+   "i": 182,
+   "n": 1010,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 183,
+   "n": 1011,
+   "som": "",
+   "en": "Missing",
+   "pt": "Desaparecidos"
+  },
+  {
+   "i": 184,
+   "n": 1012,
+   "som": "",
+   "en": "Hot",
+   "pt": "Hot"
+  },
+  {
+   "i": 185,
+   "n": 1013,
+   "som": "",
+   "en": "Town",
+   "pt": "Town"
+  },
+  {
+   "i": 186,
+   "n": 1014,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 187,
+   "n": 1015,
+   "som": "",
+   "en": "Bob's",
+   "pt": "Bob's"
+  },
+  {
+   "i": 188,
+   "n": 1016,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 189,
+   "n": 1017,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 190,
+   "n": 1018,
+   "som": "",
+   "en": "Angel's",
+   "pt": "Angel's"
+  },
+  {
+   "i": 191,
+   "n": 1019,
+   "som": "",
+   "en": "Blades",
+   "pt": "Blades"
+  },
+  {
+   "i": 192,
+   "n": 1020,
+   "som": "",
+   "en": "Razor",
+   "pt": "Razor"
+  },
+  {
+   "i": 193,
+   "n": 1021,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Merchants"
+  },
+  {
+   "i": 194,
+   "n": 1022,
+   "som": "",
+   "en": "Spot",
+   "pt": "Spot"
+  },
+  {
+   "i": 195,
+   "n": 1023,
+   "som": "",
+   "en": "Iguana",
+   "pt": "Iguana"
+  },
+  {
+   "i": 196,
+   "n": 1024,
+   "som": "",
+   "en": "Bits",
+   "pt": "Bits"
+  },
+  {
+   "i": 197,
+   "n": 1025,
+   "som": "",
+   "en": "Bobs",
+   "pt": "Bobs"
+  },
+  {
+   "i": 198,
+   "n": 1026,
+   "som": "",
+   "en": "Steel",
+   "pt": "Aço"
+  },
+  {
+   "i": 199,
+   "n": 1027,
+   "som": "",
+   "en": "Angels",
+   "pt": "Angels"
+  },
+  {
+   "i": 200,
+   "n": 1028,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 201,
+   "n": 1029,
+   "som": "",
+   "en": "Caravan",
+   "pt": "Caravan"
+  },
+  {
+   "i": 202,
+   "n": 1030,
+   "som": "",
+   "en": "Death",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 203,
+   "n": 1031,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 204,
+   "n": 1032,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 205,
+   "n": 1033,
+   "som": "",
+   "en": "Oldtown",
+   "pt": "Oldtown"
+  },
+  {
+   "i": 206,
+   "n": 1034,
+   "som": "",
+   "en": "Old",
+   "pt": "Old"
+  },
+  {
+   "i": 207,
+   "n": 1100,
+   "som": "LOX_66",
+   "en": "No.  Decker's a slick one.  He's got the whole town in his pocket, he does.  He gives his 'protection' to the merchants, all the while pitting them against each other.  Not someone you want to mess with, but he can usually be found in the Maltese Falcon.",
+   "pt": "Não. O Decker é esperto. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos comerciantes, enquanto os coloca uns contra os outros. Não é alguém com quem se queira mexer, mas geralmente pode ser encontrado no Maltese Falcon."
+  },
+  {
+   "i": 208,
+   "n": 1101,
+   "som": "LOX_67",
+   "en": "He's a gun dealer up in the north part of Old Town.  Damn dangerous bloke, some of his hardware's a bit too lethal.",
+   "pt": "É um vendedor de armas na parte norte de Old Town. Sujeito perigosíssimo, algumas das armas dele são letais demais."
+  },
+  {
+   "i": 209,
+   "n": 1102,
+   "som": "LOX_68",
+   "en": "Not too fond of us actually.",
+   "pt": "Na verdade, não gosta muito de nós."
+  },
+  {
+   "i": 210,
+   "n": 1103,
+   "som": "LOX_69",
+   "en": "Harold?  He's a good enough sort, for being a ghoul an all.  Lives on the south side.",
+   "pt": "O Harold? É boa gente, para um necrótico e tudo mais. Mora no lado sul."
+  },
+  {
+   "i": 211,
+   "n": 1104,
+   "som": "LOX_70",
+   "en": "Decker's right hand man, definitely not one to mess with.  You can usually find him at the Maltese Falcon.",
+   "pt": "O braço direito do Decker, definitivamente não é alguém com quem se meter. Costuma ser encontrado no Maltese Falcon."
+  },
+  {
+   "i": 212,
+   "n": 1106,
+   "som": "LOX_72",
+   "en": "They have a little general shop downtown.  Can't trust'em, though.  Hiding in their bloody warehouse most of the time.  They do sell some mean chems and medkits, though.  A lot cheaper than the stupid Children of the Cathedral, I can tell you that.",
+   "pt": "Têm uma lojinha geral em Downtown. Não dá para confiar neles, porém. Escondidos no maldito armazém a maior parte do tempo. Vendem uns Narcos e kits de primeiros socorros de primeira, é verdade. Bem mais baratos que os idiotas da Prole da Catedral, posso lhe garantir."
+  },
+  {
+   "i": 213,
+   "n": 1107,
+   "som": "LOX_73",
+   "en": "The closest thing to decent of all the three caravans.  Only missed it by a few miles.",
+   "pt": "A coisa mais próxima de decente entre as três caravanas. Errou por poucas milhas."
+  },
+  {
+   "i": 214,
+   "n": 1108,
+   "som": "LOX_74",
+   "en": "Criminals.  Absolute criminals.  They're squeezing the life out of the town.  The Far Go Traders, the Crimson Caravan, and the worst of the bunch, the Water Merchants.  You can have the lot.",
+   "pt": "Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo."
+  },
+  {
+   "i": 215,
+   "n": 1109,
+   "som": "lox_75",
+   "en": "It's down in the middle of town.",
+   "pt": "Fica no meio da cidade."
+  },
+  {
+   "i": 216,
+   "n": 1110,
+   "som": "LOX_76",
+   "en": "Not much to tell, really.  Nighttime, scare your children stories about a beastie living up north and feeding on the flesh of bad little children everywhere.",
+   "pt": "Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo."
+  },
+  {
+   "i": 217,
+   "n": 1111,
+   "som": "LOX_77",
+   "en": "Seems like every day another one turns up missing.  People are afraid to leave town without protection.  Some even blame it on the Death Claw.",
+   "pt": "Parece que todo dia some mais uma. O povo tem medo de sair da cidade sem proteção. Alguns até culpam o Destroçador."
+  },
+  {
+   "i": 218,
+   "n": 1112,
+   "som": "LOX_78",
+   "en": "About three years ago, one of the merchants went way down south looking for other towns.  He came back all hair and teeth falling out, babbling about some huge span of radiation.  Who knows, maybe something special down there before the war.",
+   "pt": "Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra."
+  },
+  {
+   "i": 219,
+   "n": 1113,
+   "som": "LOX_79",
+   "en": "Most of the poor who work for the merchants live here, in buildings so thin they don't block the sun.  Meanwhile, those rich bastards are comfortable in their nice homes over in the Heights.  Makes me ill.",
+   "pt": "A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado."
+  },
+  {
+   "i": 220,
+   "n": 1114,
+   "som": "LOX_80",
+   "en": "Fancy buildings.  Bought with the blood of the poor.",
+   "pt": "Prédios chiques. Comprados com o sangue dos pobres."
+  },
+  {
+   "i": 221,
+   "n": 1115,
+   "som": "LOX_81",
+   "en": "You can always find Bob in the direct center of the Merchant's Market.  He'll probably be selling those Iguana Bits of his till he keels over dead.",
+   "pt": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "i": 222,
+   "n": 1116,
+   "som": "LOX_82",
+   "en": "Now there's a scary bunch.  They strut around all day talking about their Night God, as if he's the next best thing since merchant pockets with holes.  They can heal you up pretty cheap.  I'll give'em that.  You can find'em in that hospital of theirs downtown.",
+   "pt": "Aquele sim é um grupo assustador. Desfilam o dia todo falando do seu Deus Sombrio, como se ele fosse a melhor coisa desde bolso de comerciante furado. Eles curam por um preço bem baixo, isso eu admito. Você os encontra naquele hospital deles em Downtown."
+  },
+  {
+   "i": 223,
+   "n": 1117,
+   "som": "LOX_83",
+   "en": "Oh, another bunch of wackos.  They sit up in their big black fortress to the north, just waiting for another war.",
+   "pt": "Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra."
+  },
+  {
+   "i": 224,
+   "n": 1118,
+   "som": "LOX_84",
+   "en": "Need to be a bit careful there.  The Rippers and the Blades like to carve you up just for fun.  While the town there, Adytum, just tries to stay alive.  If you find yourself traipsing around there and happen on the Blades, make sure to say cheers to Razor for me.  Thinking of her brings back memories, it does.",
+   "pt": "É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo."
+  },
+  {
+   "i": 225,
+   "n": 1119,
+   "som": "LOX_85",
+   "en": "They're the scrapheads down in the Boneyard.  They've been fighting for years, and they don't even know what for anymore.  Bloody stupid it is.",
+   "pt": "São os cabeças-de-lata do Boneyard. Brigam há anos e nem sabem mais por quê. Uma estupidez, é o que é."
+  },
+  {
+   "i": 226,
+   "n": 1120,
+   "som": "LOX_86",
+   "en": "Oh, what a woman!  She used to be a thief here, until she decided to move down south to the Boneyard.  Last I heard she joined up with the Blades.  Ah, well, brains weren't her strongest part.",
+   "pt": "Oh, que mulher! Foi ladra aqui, até decidir se mudar para o sul, para o Boneyard. A última notícia é que se juntou aos Blades. Ah, bem, o cérebro não era o seu forte."
+  },
+  {
+   "i": 227,
+   "n": 1121,
+   "som": "LOX_71",
+   "en": "Them.  Sitting high and mighty in their Water Tower south of downtown, charging all us decent folks for any drop of water that springs from the ground.  They should all be bloody shot, they should.",
+   "pt": "Eles. Sentados lá, altivos e poderosos, na sua Torre d'Água ao sul de Downtown, cobrando de todos nós, gente decente, por cada gota de água que brota do chão. Deviam levar um tiro, todos eles, deviam."
+  },
+  {
+   "i": 228,
+   "n": 1122,
+   "som": "LOX_78",
+   "en": "About three years ago, one of the merchants went way down south looking for other towns.  He came back all hair and teeth falling out, babbling about some huge span of radiation.  Who knows, maybe something special down there before the war.",
+   "pt": "Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra."
+  },
+  {
+   "i": 229,
+   "n": 1123,
+   "som": "LOX_81",
+   "en": "You can always find Bob in the direct center of the Merchant's Market.  He'll probably be selling those Iguana Bits of his till he keels over dead.",
+   "pt": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "i": 230,
+   "n": 1124,
+   "som": "LOX_81",
+   "en": "You can always find Bob in the direct center of the Merchant's Market.  He'll probably be selling those Iguana Bits of his till he keels over dead.",
+   "pt": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "i": 231,
+   "n": 1125,
+   "som": "LOX_81",
+   "en": "You can always find Bob in the direct center of the Merchant's Market.  He'll probably be selling those Iguana Bits of his till he keels over dead.",
+   "pt": "Você sempre encontra o Bob bem no centro do Merchant Market. Provavelmente vai vender aqueles Iguana Bits dele até cair morto."
+  },
+  {
+   "i": 232,
+   "n": 1126,
+   "som": "LOX_83",
+   "en": "Oh, another bunch of wackos.  They sit up in their big black fortress to the north, just waiting for another war.",
+   "pt": "Oh, outro bando de malucos. Ficam lá na sua grande fortaleza negra ao norte, só esperando outra guerra."
+  },
+  {
+   "i": 233,
+   "n": 1127,
+   "som": "LOX_84",
+   "en": "Need to be a bit careful there.  The Rippers and the Blades like to carve you up just for fun.  While the town there, Adytum, just tries to stay alive.  If you find yourself traipsing around there and happen on the Blades, make sure to say cheers to Razor for me.  Thinking of her brings back memories, it does.",
+   "pt": "É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo."
+  },
+  {
+   "i": 234,
+   "n": 1128,
+   "som": "LOX_84",
+   "en": "Need to be a bit careful there.  The Rippers and the Blades like to carve you up just for fun.  While the town there, Adytum, just tries to stay alive.  If you find yourself traipsing around there and happen on the Blades, make sure to say cheers to Razor for me.  Thinking of her brings back memories, it does.",
+   "pt": "É preciso ter um pouco de cuidado por lá. Os Rippers e os Blades gostam de te retalhar só por diversão. Já a cidade, Adytum, só tenta se manter viva. Se você se vir vagando por lá e topar com os Blades, mande um abraço à Razor por mim. Pensar nela traz lembranças, traz mesmo."
+  },
+  {
+   "i": 235,
+   "n": 1129,
+   "som": "LOX_74",
+   "en": "Criminals.  Absolute criminals.  They're squeezing the life out of the town.  The Far Go Traders, the Crimson Caravan, and the worst of the bunch, the Water Merchants.  You can have the lot.",
+   "pt": "Criminosos. Absolutos criminosos. Estão sugando a vida da cidade. Os Far Go Traders, a Crimson Caravan e o pior do bando, os Water Merchants. Podem ficar com o pacote todo."
+  },
+  {
+   "i": 236,
+   "n": 1130,
+   "som": "LOX_76",
+   "en": "Not much to tell, really.  Nighttime, scare your children stories about a beastie living up north and feeding on the flesh of bad little children everywhere.",
+   "pt": "Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo."
+  },
+  {
+   "i": 237,
+   "n": 1131,
+   "som": "LOX_76",
+   "en": "Not much to tell, really.  Nighttime, scare your children stories about a beastie living up north and feeding on the flesh of bad little children everywhere.",
+   "pt": "Não há muito a contar, na verdade. Histórias noturnas para assustar crianças, sobre um monstrinho que mora no norte e se alimenta da carne de criancinhas más do mundo todo."
+  },
+  {
+   "i": 238,
+   "n": 1132,
+   "som": "LOX_78",
+   "en": "About three years ago, one of the merchants went way down south looking for other towns.  He came back all hair and teeth falling out, babbling about some huge span of radiation.  Who knows, maybe something special down there before the war.",
+   "pt": "Há uns três anos, um dos comerciantes foi bem para o sul em busca de outras cidades. Voltou com o cabelo e os dentes caindo, balbuciando sobre uma imensa extensão de radiação. Quem sabe, talvez houvesse algo especial lá antes da guerra."
+  },
+  {
+   "i": 239,
+   "n": 1133,
+   "som": "LOX_79",
+   "en": "Most of the poor who work for the merchants live here, in buildings so thin they don't block the sun.  Meanwhile, those rich bastards are comfortable in their nice homes over in the Heights.  Makes me ill.",
+   "pt": "A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado."
+  },
+  {
+   "i": 240,
+   "n": 1134,
+   "som": "LOX_79",
+   "en": "Most of the poor who work for the merchants live here, in buildings so thin they don't block the sun.  Meanwhile, those rich bastards are comfortable in their nice homes over in the Heights.  Makes me ill.",
+   "pt": "A maior parte dos pobres que trabalham para os comerciantes mora aqui, em prédios tão finos que nem bloqueiam o sol. Enquanto isso, aqueles ricaços desgraçados vivem confortáveis nas belas casas de Heights. Me deixa enjoado."
+  }
+ ]
+}

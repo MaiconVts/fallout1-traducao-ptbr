@@ -1,0 +1,320 @@
+{
+ "arquivo": "DIALOG/MERCH1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mephisto, an angry merchant.",
+   "pt": "Você vê Mephisto, um comerciante irritado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a merchant named Harms.",
+   "pt": "Você vê um comerciante chamado Harms."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see an upset merchant named Fowler.",
+   "pt": "Você vê um comerciante aborrecido chamado Fowler."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Dixon, an angry merchant.",
+   "pt": "Você vê Dixon, um comerciante irritado."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see Morgan, a merchant.",
+   "pt": "Você vê Morgan, um comerciante."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see Marco, an angry merchant.",
+   "pt": "Você vê Marco, um comerciante irritado."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see Kjolnir, a merchant.",
+   "pt": "Você vê Kjolnir, um comerciante."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see Marzen, a merchant.",
+   "pt": "Você vê Marzen, um comerciante."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see Joshua, an upset merchant.",
+   "pt": "Você vê Joshua, um comerciante aborrecido."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see Anthony, a merchant.",
+   "pt": "Você vê Anthony, um comerciante."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You see Clark, a merchant.",
+   "pt": "Você vê Clark, um comerciante."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You see Malantic, an upset merchant.",
+   "pt": "Você vê Malantic, um comerciante aborrecido."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You see Orlando, a merchant.",
+   "pt": "Você vê Orlando, um comerciante."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You see a merchant named Ilya.",
+   "pt": "Você vê um comerciante chamado Ilya."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You see Tracy, an upset merchant.",
+   "pt": "Você vê Tracy, uma comerciante aborrecida."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Can you believe this chaos?",
+   "pt": "Dá para acreditar nesse caos?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Get in line.",
+   "pt": "Entre na fila."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You're not of this house.",
+   "pt": "Você não é desta casa."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Have you had your caravan delayed too?",
+   "pt": "A sua caravana também atrasou?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Good luck getting anything done.",
+   "pt": "Boa sorte para conseguir resolver alguma coisa."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Have you seen Hightower?",
+   "pt": "Você viu o Hightower?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'd see the Far Go Traders if I were you.",
+   "pt": "Se eu fosse você, procurava os Far Go Traders."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Looking for the master merchant? She's right over there.",
+   "pt": "Procurando a Mestre Comerciante? Ela está logo ali."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "If my cargo doesn't leave soon, there'll be hell to pay.",
+   "pt": "Se a minha carga não sair logo, vai ter o diabo para pagar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Martha's right over there.",
+   "pt": "A Martha está logo ali."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You're no merchant, beat it.",
+   "pt": "Você não é comerciante, dê o fora."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "The guard quarters are on the other side.",
+   "pt": "Os alojamentos da guarda ficam do outro lado."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I'm not giving you any money, so leave.",
+   "pt": "Não vou lhe dar dinheiro nenhum, então vá embora."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "My cargo is never going to leave.",
+   "pt": "A minha carga nunca vai sair."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Don't even think about moving in on my territory.",
+   "pt": "Nem pense em invadir o meu território."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Why hasn't my cargo left yet?",
+   "pt": "Por que a minha carga ainda não saiu?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Where are my supplies?",
+   "pt": "Cadê os meus suprimentos?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Your prices are terrible!",
+   "pt": "Os seus preços são péssimos!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Where's Hightower?",
+   "pt": "Cadê o Hightower?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I'm suppose to get priority!",
+   "pt": "Eu devia ter prioridade!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "My cargo's two weeks late!",
+   "pt": "A minha carga está duas semanas atrasada!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I want my money back!",
+   "pt": "Quero o meu dinheiro de volta!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I want to speak with Hightower.",
+   "pt": "Quero falar com o Hightower."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'll take my business to the Crimson Caravan.",
+   "pt": "Vou levar o meu negócio para a Crimson Caravan."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What's wrong with you people?",
+   "pt": "O que há de errado com vocês?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I'm tired of waiting!",
+   "pt": "Cansei de esperar!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'm sick of excuses!",
+   "pt": "Chega de desculpas!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "My cargo is more important than his!",
+   "pt": "A minha carga é mais importante que a dele!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What don't you understand?",
+   "pt": "O que você não entendeu?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Do it or I'll go elsewhere!",
+   "pt": "Faça isso ou vou procurar outro lugar!"
+  }
+ ]
+}

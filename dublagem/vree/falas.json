@@ -1,0 +1,265 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/VREE.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Vree00",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Desculpe, você está atrapalhando a minha meditação. Por favor, retire-se."
+  },
+  {
+   "som": "Vree01",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não levante a voz para mim. Preciso pedir a um dos Irmãos que lhe ensine boas maneiras?"
+  },
+  {
+   "som": "Vree02",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Saudações. É um ótimo dia para aprender. Posso ajudar?"
+  },
+  {
+   "som": "Vree03",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu registro o conhecimento dos nossos ancestrais para as gerações futuras."
+  },
+  {
+   "som": "Vree03a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sim. Acho que dá para dizer que eu sei 'coisas'."
+  },
+  {
+   "som": "Vree17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Em que posso ajudar?"
+  },
+  {
+   "som": "Vree17a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Pode falar."
+  },
+  {
+   "som": "Vree18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fale com os Cavaleiros. Peça que lhe mostrem uma das pistolas laser mais recentes que projetei."
+  },
+  {
+   "som": "Vree19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você ainda não é capaz de usar corretamente o conhecimento sagrado."
+  },
+  {
+   "som": "Vree21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Use o seu Pip-Boy dois mil para ler os discos. Insira o disco no leitor. Se tiver as habilidades de informática adequadas, deve conseguir examinar os dados."
+  },
+  {
+   "som": "Vree22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A Irmandade tem alguns cursos automatizados que você pode fazer. Venha, vou lhe mostrar."
+  },
+  {
+   "som": "Vree23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Use este terminal para aprender o básico de operação de computadores."
+  },
+  {
+   "som": "Vree24",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você não é lá muito brilhante, não é? Está usando um leitor de holodisco no braço."
+  },
+  {
+   "som": "Vree25",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você precisaria de alguns Narcos antirradiação. Eu tenho alguns. Tome estes imediatamente se achar que está perto de radiação."
+  },
+  {
+   "som": "Vree26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não beba a água que brilha."
+  },
+  {
+   "som": "Vree27",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Entre as armas nucleares e biogenéticas usadas na Grande Guerra, é surpreendente que não tenhamos mais mutações. No entanto, se conseguirmos resistir, tudo vai ficar bem."
+  },
+  {
+   "som": "Vree28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Todos os mutantes que estudei são estéreis: não conseguem se reproduzir com outra criatura. Se conseguirmos eliminar as fontes de mutação, poderemos simplesmente sobreviver aos mutantes."
+  },
+  {
+   "som": "Vree29",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tome, leve este holodisco. Ele tem cópias das minhas autópsias de cadáveres de mutantes. Mostra claramente que nenhum mutante poderia se reproduzir com sucesso."
+  },
+  {
+   "som": "Vree30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Acho que não devo lhe dizer nada. Talvez mais tarde, se você provar o seu valor para a causa da Irmandade."
+  },
+  {
+   "som": "Vree31",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tenho quase certeza de que você está no lugar errado. Por favor, retire-se, estou bastante ocupada."
+  },
+  {
+   "som": "Vree32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você vai destruir o conhecimento que pode salvar o mundo!"
+  },
+  {
+   "som": "Vree33",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Jamais! A Irmandade vai garantir que isso nunca mais aconteça!"
+  },
+  {
+   "som": "Vree34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Em que posso ajudar?"
+  },
+  {
+   "som": "Vree35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Muito bem. Dá para ver mesmo que as lições ajudaram."
+  },
+  {
+   "som": "Vree36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Kedrick? Ele é um membro leal da Irmandade desde sempre. Duvido que você sequer saiba o que isso significa."
+  },
+  {
+   "som": "Vree37",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você tem certeza disso? Talvez devêssemos ir falar com o Alto Ancião."
+  },
+  {
+   "som": "Vree38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não me incomode com insinuações. Leve provas ao Alto Ancião ou não diga nada sobre isso."
+  },
+  {
+   "som": "Vree39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Faça o que precisa ser feito. Acabe com a heresia e afaste os responsáveis pela mancha."
+  },
+  {
+   "som": "Vree40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mesmo assim. Mas seria preciso apresentar provas."
+  },
+  {
+   "som": "Vree41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então devemos ir ao Alto Ancião. Traga as suas provas e iremos conversar com ele."
+  },
+  {
+   "som": "Vree42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Alto Ancião e Rhombus, é claro."
+  },
+  {
+   "som": "Vree43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você ficou sabendo do Iniciante desaparecido? É terrível!"
+  },
+  {
+   "som": "Vree44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Se você puder ajudá-lo, ficarei muito agradecida."
+  },
+  {
+   "som": "Vree45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Boas ações devem ser recompensadas. Por ter ajudado o Iniciante, por favor, aceite isto."
+  },
+  {
+   "som": "Vree46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é você. O que você quer?"
+  },
+  {
+   "som": "Vree47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Agradeço pelo seu pedido de desculpas."
+  },
+  {
+   "som": "Vree47a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom dia."
+  },
+  {
+   "som": "Vree48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Isso parece um problema de fabricação. Nós cuidamos apenas de teoria e projeto. Peça a um dos Cavaleiros que ajude você."
+  },
+  {
+   "som": "Vree200",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Por favor, fale com um dos outros Escribas. Estou tentando terminar os relatórios para os outros Anciões."
+  },
+  {
+   "som": "Vree201",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei nada sobre isso. Mas parece algo que eu deveria pesquisar."
+  },
+  {
+   "som": "Vree202",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sinto muito, não é uma das minhas especialidades. Talvez um dos outros Irmãos saiba."
+  },
+  {
+   "som": "Vree203",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Guardas! Guardas!"
+  },
+  {
+   "som": "Vree204",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você destruiu o meu quarto!"
+  },
+  {
+   "som": "Vree205",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você pensa que está fazendo com as minhas coisas?"
+  },
+  {
+   "som": "Vree300)",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem? Espere, esse nome me soa familiar. Talvez seja um líder de alguns dos mutantes."
+  },
+  {
+   "som": "Vree301",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Presumo que você esteja se referindo à última guerra nuclear. A Irmandade está fazendo tudo o que pode para restaurar o que foi perdido."
+  },
+  {
+   "som": "Vree302",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São dispositivos de armazenamento de cristal fabricado, de alta densidade, legíveis por laser. Cada um guarda mais de quatro mil gigabytes de informação."
+  },
+  {
+   "som": "Vree303",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A única salvação que este planeta torturado e o seu povo têm. Sem nós, a humanidade certamente perecerá."
+  },
+  {
+   "som": "Vree304",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não sei. Pergunte à Fabricação sobre isso."
+  },
+  {
+   "som": "Vree305",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele garante que a Irmandade continue no caminho da retidão."
+  },
+  {
+   "som": "Vree306",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ele faz cumprir os desejos do Alto Ancião. Com força, se necessário."
+  },
+  {
+   "som": "Vree300",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quem? Espere, esse nome me soa familiar. Talvez seja um líder de alguns dos mutantes."
+  }
+ ]
+}

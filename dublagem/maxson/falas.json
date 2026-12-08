@@ -1,0 +1,455 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/MAXSON.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Gen_1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olá, jovem. Cabbot disse que você queria falar comigo. Olha, eu estou... estou com a agenda lotada agora, então eu... eu te ajudo, desde que você não comece a ficar de lenga-lenga. Sabe como é, forasteiro é assim, vive tagarelando... Hehehe. Um pouco como eu, né?"
+  },
+  {
+   "som": "Gen_2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não posso. Eu só presido essas reuniões intermináveis. São quatro Anciões e eu, entende? Separo briga e desempato votação. Agora, se os quatro votarem para ficar coçando o nariz enquanto um exército invade isto aqui e nos dá uma surra coletiva, não tem muito o que eu possa fazer."
+  },
+  {
+   "som": "Gen_2a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tradição. É difícil mudar os nossos costumes. Agora, se os Anciões tivessem informação concreta, talvez saíssem da inércia e fizessem alguma coisa."
+  },
+  {
+   "som": "Gen_3",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos."
+  },
+  {
+   "som": "Gen_4",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Porque precisamos fazer alguma coisa. Há um exército se reunindo, as caravanas do Hub estão sumindo, e os nossos batedores não estão dando conta do recado, isso eu garanto. Então, pela primeira vez, os Anciões fizeram alguma coisa e concluíram que a pessoa de fora certa poderia ter algo a oferecer. Essa pessoa é você... Esperamos."
+  },
+  {
+   "som": "Gen_5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Quando soubemos das caravanas desaparecidas, mandamos alguns batedores para o leste e para o norte. Os que foram para o norte nunca voltaram. Um voltou do leste. Falou de umas vinte criaturas estranhas, só músculo, com olhos em chamas. Os Anciões não estão fazendo nada, mas eu já estou me preparando mesmo assim."
+  },
+  {
+   "som": "Gen_6",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento."
+  },
+  {
+   "som": "Gen_7",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chega. Avisei aos Anciões que trazer alguém de fora podia dar problema. (aos gritos, para o lado) Guardas! Tem alguém aqui que precisa de um tempo quieto para aprender boas maneiras."
+  },
+  {
+   "som": "Gen_8",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você veio de fora, mas espero que aprenda os nossos costumes. Estarei de olho. Agora, faça as suas perguntas."
+  },
+  {
+   "som": "Gen_9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ótimo. Mais alguma coisa que precise perguntar?"
+  },
+  {
+   "som": "Gen_10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "No fundo das montanhas. Ele não soube ser mais específico."
+  },
+  {
+   "som": "Gen_11a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro, manda ver."
+  },
+  {
+   "som": "Gen_11b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Claro."
+  },
+  {
+   "som": "Gen_11c",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Diga."
+  },
+  {
+   "som": "Gen_12",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Tenho um pressentimento de que há uma força pequena no leste e uma bem maior no norte. Os Anciões estão acumulando poeira porque nenhum dos batedores voltou do norte. Não posso fazer nada além de observar."
+  },
+  {
+   "som": "Gen_13",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, os Comerciantes do Hub nos contaram que um monte de caravanas sumiu a caminho do norte. Acho que há um exército nas montanhas, mas os Anciões, bem, não querem agir enquanto não tiverem certeza."
+  },
+  {
+   "som": "Gen_14",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ouvi dizer que as caravanas sumiram na ponta sul das montanhas a leste. Imagino que os comerciantes do Hub possam lhe contar mais."
+  },
+  {
+   "som": "Gen_15g",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Até mais, Iniciante. Você não é tão ruim assim... para quem veio de fora."
+  },
+  {
+   "som": "Gen_15n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Adeus, Iniciante."
+  },
+  {
+   "som": "Gen_15b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Adeus!"
+  },
+  {
+   "som": "Gen_16",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu cresci isolado demais aqui. Imagine passar a vida inteira num lugar pequeno e depois ter que sair para o mundo."
+  },
+  {
+   "som": "Gen_17",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então você entende o problema. Para sobreviver, precisamos de alguém que conheça o lado de fora. Como você."
+  },
+  {
+   "som": "Gen_18",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem... com o que eu acho que vem por aí, não temos tempo para quem não vai... contribuir. Ou você trabalha com a gente, ou vai dar uma volta."
+  },
+  {
+   "som": "Gen_19",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "A escolha é sua. Espero que consiga viver com ela."
+  },
+  {
+   "som": "Gen_20",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O quê? É quem nós somos e aquilo por que vivemos. São ideais. Conforme passar mais tempo conosco, espero que você entenda."
+  },
+  {
+   "som": "Gen_21",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O nosso objetivo principal é sobreviver. Os Escribas copiam projetos antigos de armas ou criam novos, e os Cavaleiros fabricam as armas a partir deles. A maioria das armas vem de nós."
+  },
+  {
+   "som": "Gen_22",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É assim que conseguimos os nossos suprimentos."
+  },
+  {
+   "som": "Gen_23",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Só isso? É muito importante. É fundamental para a nossa sobrevivência."
+  },
+  {
+   "som": "Gen_26",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então trate de ter certeza. Porque a dúvida vai acabar matando você."
+  },
+  {
+   "som": "Gen_28",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olha, não tenho tempo para uma história tão longa agora. Tome. Todos nós crescemos com isto."
+  },
+  {
+   "som": "Gen_29n",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Há boatos sobre as caravanas desaparecidas no Hub, e também sobre o estranho exército que está se formando nas montanhas do leste."
+  },
+  {
+   "som": "Gen_29b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não dou crédito a boatos."
+  },
+  {
+   "som": "Gen_30",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ahh... Olá de novo, Iniciante. As coisas estão indo bem?"
+  },
+  {
+   "som": "Gen_32",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Lamento que não sejamos como você está acostumado, mas você poderia mostrar um pouco de autodisciplina."
+  },
+  {
+   "som": "Gen_34",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que diabos você quer agora?"
+  },
+  {
+   "som": "Gen_35",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você tem?"
+  },
+  {
+   "som": "Gen_36",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você os viu? Isso pode finalmente fazer os Anciões agirem. Vou cuidar disso, obrigado!"
+  },
+  {
+   "som": "Gen_38",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hã... E o que ele pretende fazer com esse... exército dele?"
+  },
+  {
+   "som": "Gen_39",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Finalmente! Isto vai tirar os Anciões da preguiça. Vamos fortificar a Fortaleza e pegar esses malditos mutantes de surpresa."
+  },
+  {
+   "som": "Gen_40",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "E daí?"
+  },
+  {
+   "som": "Gen_41",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então qual é a sua alternativa?"
+  },
+  {
+   "som": "Gen_42",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hmmm. Não é um plano ruim. Vou te dizer uma coisa: vou tentar enfiar isso na cabeça dos Anciões. Sem garantias, mas vou tentar."
+  },
+  {
+   "som": "Gen_43",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Então saia. Tenho trabalho a fazer."
+  },
+  {
+   "som": "Gen_44",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um conjunto de prioridades e lealdades bem interessante o seu."
+  },
+  {
+   "som": "Gen_44a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Fechado. Precisamos da informação para salvar vidas."
+  },
+  {
+   "som": "Gen_44b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, se ele conseguir, espero que você ache um lugar para gastar os seus Hub Scripts."
+  },
+  {
+   "som": "Gen_45",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, que tal nada! Guardas, ponham este tolo para fora. Por Deus! Defenderemos a Irmandade sem a sua maldita ajuda."
+  },
+  {
+   "som": "Gen_46",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você pensa que está fazendo? Largue isso. Largue agora!"
+  },
+  {
+   "som": "Gen_47",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Chega. Guardas! Levem este idiota daqui!"
+  },
+  {
+   "som": "Gen_48",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ei, ei, ei, ei! Calma aí. Pare com isso. Pare agora mesmo!"
+  },
+  {
+   "som": "Gen_49",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Gen_50",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu disse..."
+  },
+  {
+   "som": "Gen_51",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Eu não tenho o hábito de me repetir. Então abra bem os ouvidos."
+  },
+  {
+   "som": "Gen_52",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Olha, eu já disse. Não é culpa minha se você não entendeu."
+  },
+  {
+   "som": "Gen_52a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É onde você está. Se quiser a versão longa, vá falar com Vree."
+  },
+  {
+   "som": "Gen_52b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Mathia é o meu assistente."
+  },
+  {
+   "som": "Gen_53",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, é um bom garoto, mesmo querendo ser Escriba."
+  },
+  {
+   "som": "Gen_54",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vree é a Escriba-Chefe. Costuma ficar na Biblioteca, e adora conversar."
+  },
+  {
+   "som": "Gen_55",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Guardamos lá as especificações das armas e a nossa história."
+  },
+  {
+   "som": "Gen_56",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto."
+  },
+  {
+   "som": "Gen_58",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Hehehe. Um homem fino, bonito e íntegro. O cargo de Alto Ancião é mediar as reuniões entre os Anciões. Veja bem, há dois anos me convenceram a aceitar. Se eu soubesse na época..."
+  },
+  {
+   "som": "Gen_59",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, veja só, são quatro, e é só nisso que eles conseguem concordar. Nem se entendem se querem mijar, quanto mais em que penico mijar."
+  },
+  {
+   "som": "Gen_60",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, é isso que você é. Os Iniciantes treinam e aprendem para se tornarem cavaleiros ou escribas."
+  },
+  {
+   "som": "Gen_61",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, os Escribas copiam as especificações das armas. Temos informações que vêm desde o meu avô. Às vezes um escriba tem uma ideia nova para uma arma. Hehehe. Não acontece com frequência. Todos respondem a Vree."
+  },
+  {
+   "som": "Gen_62",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Cavaleiros fabricam as armas. E, quando está bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, Rhombus é o chefe dos Cavaleiros."
+  },
+  {
+   "som": "Gen_63",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Os Paladinos cuidam de toda a segurança e das atividades externas. Lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, rapaz, aqueles eram bons tempos."
+  },
+  {
+   "som": "Gen_64",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O Hub fica ao sudeste. Eles nos trocam comida e outras coisas pelas armas que fazemos aqui. Agora, se algum dia você for lá, fale com Butch Harris."
+  },
+  {
+   "som": "Gen_65",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles."
+  },
+  {
+   "som": "Gen_66",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "São os principais com quem negociamos. Não são totalmente confiáveis, mas não são tão ruins quanto os outros."
+  },
+  {
+   "som": "Gen_67",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Não dá para confiar neles. Há alguns anos, ofereceram Água em troca de um estoque enorme de armas. Dissemos não, e sabe o que fizeram? Mandaram ladrões roubar as armas! Pegamos os sujeitos, mas os Anciões votaram contra ir ao Hub dar uma lição nos comerciantes."
+  },
+  {
+   "som": "Gen_68",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Holodiscos? Hmm? Faz tempo que não vejo um desses."
+  },
+  {
+   "som": "Gen_69",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Vree guarda isso em algum lugar da Biblioteca."
+  },
+  {
+   "som": "Gen_70",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder."
+  },
+  {
+   "som": "Gen_71",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar."
+  },
+  {
+   "som": "Gen_72",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, acredito que haja um exército se reunindo ao norte e nas montanhas do leste, mas não tenho como provar. Os Anciões nem querem ouvir."
+  },
+  {
+   "som": "Gen_73",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Um bando de fanáticos religiosos, se quer saber. Acho que a igreja principal deles fica no Boneyard."
+  },
+  {
+   "som": "Gen_75",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga."
+  },
+  {
+   "som": "Gen_76",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, não há muito o que contar. Nunca topei com nenhum deles. Ouvi dizer que são um problema para o povo de Adytum."
+  },
+  {
+   "som": "Gen_77",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "É um povoado no Boneyard. Fui até lá... ah... faz muito tempo. Era uma missão de reconhecimento para os Anciões."
+  },
+  {
+   "som": "Gen_78",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah. Só mais um boato idiota. Uns dizem que é um monstro enorme de presas, outros dizem que é um vampiro."
+  },
+  {
+   "som": "Gen_79",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, não sei nada sobre isso."
+  },
+  {
+   "som": "Gen_80",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que foi isso? Não. Acho que nunca ouvi falar."
+  },
+  {
+   "som": "Gen_81a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sei lá, droga."
+  },
+  {
+   "som": "Gen_82a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente, meu amigo."
+  },
+  {
+   "som": "Gen_83",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "O que você está fazendo aqui? Isto é para os Anciões."
+  },
+  {
+   "som": "Gen_84",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bom, agora feche a porta ao sair."
+  },
+  {
+   "som": "Gen_84a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Estou avisando: não interfira."
+  },
+  {
+   "som": "Gen_85",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ha! Você esquece. Eu costumava ensinar isso."
+  },
+  {
+   "som": "Gen_86",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Ao contrário do que dizem, não queremos soldados sem cérebro nenhum."
+  },
+  {
+   "som": "Gen_87",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Bem, sugiro que fale com a minha assistente, Mathia, sobre isso."
+  }
+ ]
+}

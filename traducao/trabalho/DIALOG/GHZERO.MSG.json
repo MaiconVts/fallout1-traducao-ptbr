@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/GHZERO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul guard.",
+   "pt": "Você vê um guarda necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm on duty. If you want to see Set, you gotta do it inside.",
+   "pt": "Estou em serviço. Se quer ver Set, tem que ser lá dentro."
+  }
+ ]
+}

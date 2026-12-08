@@ -1,0 +1,1139 @@
+{
+ "arquivo": "DIALOG/LORENZO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Lorenzo.",
+   "pt": "Você vê o Lorenzo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Mister, this is a respectable establishment. We don't do business with your kind. Go away.",
+   "pt": "Senhor, este é um estabelecimento respeitável. Não fazemos negócios com gente da sua laia. Vá embora."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Madame, this is a respectable establishment. We don't do business with your kind. Go away.",
+   "pt": "Senhora, este é um estabelecimento respeitável. Não fazemos negócios com gente da sua laia. Vá embora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You're overdue on your loan. Please pay it now or I will become very upset.  I dislike being upset.",
+   "pt": "O seu empréstimo está vencido. Por favor, pague agora ou ficarei muito aborrecido. Eu detesto ficar aborrecido."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't threaten me, pal. You're not the only one with friends.",
+   "pt": "Não me ameace, camarada. Você não é o único que tem amigos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I need more time. Please!",
+   "pt": "Preciso de mais tempo. Por favor!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I want to pay off my loan of ",
+   "pt": "Quero pagar o meu empréstimo de "
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " bucks.",
+   "pt": " pratas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I don't have it with me.",
+   "pt": "Não estou com esse dinheiro aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hi. So you've come to pay off your loan?",
+   "pt": "Olá. Então você veio quitar o seu empréstimo?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Actually I was hoping you could share some information…",
+   "pt": "Na verdade, eu esperava que você pudesse me passar algumas informações..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I came for another loan.",
+   "pt": "Vim pedir outro empréstimo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Maybe later.",
+   "pt": "Talvez mais tarde."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Runk?",
+   "pt": "Runk?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I warned you never to come back here. Okay boys, you know what to do!",
+   "pt": "Eu avisei para nunca mais voltar aqui. Muito bem, rapazes, vocês sabem o que fazer!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, if it isn't a potential customer! I'm Lorenzo the Munificent, at your service. I give out loans.\r\n Only ten percent daily interest, a maximum of ten days to repay. You won't find a more generous lending\r\n institution anywhere in the Hub!",
+   "pt": "Ora, ora, se não é um possível cliente! Sou Lorenzo, o Munificente, ao seu dispor. Eu faço empréstimos. Apenas dez por cento de juros ao dia, e no máximo dez dias para pagar. Você não vai encontrar uma instituição de crédito mais generosa em todo o Hub!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I came for a loan.",
+   "pt": "Vim pedir um empréstimo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You sound like a rip-off artist to me!",
+   "pt": "Pra mim você parece um vigarista!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, I suppose. What do you need to know about?",
+   "pt": "Bem, suponho que sim. O que você quer saber?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sorry. I don't do rumors. Don't ask me again.",
+   "pt": "Sinto muito. Não faço fofoca. Não me pergunte de novo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I warned you I don't do rumors. If you think I was just blowing smoke,\r\n you're wrong. Get out of here and don't come back, punk.",
+   "pt": "Eu avisei que não faço fofoca. Se você achou que era da boca para fora, errou feio. Fora daqui e não volte nunca mais, sua peste."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry pal, but I don't do more than one loan at a time. You want more, you gotta start paying. This\r\n is a business, not a charity.",
+   "pt": "Sinto muito, camarada, mas só faço um empréstimo de cada vez. Se quer mais, comece a pagar. Isto é um negócio, não uma caridade."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Fine. A pleasure doing business. Anything else?",
+   "pt": "Ótimo. Foi um prazer fazer negócios. Mais alguma coisa?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Idiot! You don't have enough to pay it off! Maybe you were thinking of something else…",
+   "pt": "Idiota! Você não tem o suficiente para quitar! Talvez estivesse pensando em outra coisa..."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Actually I was hoping you could share some information…",
+   "pt": "Na verdade, eu esperava que você pudesse me passar algumas informações..."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I came for another loan.",
+   "pt": "Vim pedir outro empréstimo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Maybe later.",
+   "pt": "Talvez mais tarde."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Sure! Feel free to drop on by. We're always willing to help.",
+   "pt": "Claro! Fique à vontade para dar uma passada. Estamos sempre dispostos a ajudar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Why don't you go run along and runk somewhere else. Get out of here! And don't come back.",
+   "pt": "Por que não vai passear e se danar em outro lugar? Fora daqui! E não volte."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Hey, no threats! We're all civilized around here. Guido, Leone, why don't you show this gentleman\r\n how civilized we can be.",
+   "pt": "Ei, sem ameaças! Aqui somos todos civilizados. Guido, Leone, que tal mostrarem a este cavalheiro como podemos ser civilizados."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hey, no threats! We're all civilized around here. Guido, Leone, why don't you show this lady how\r\n civilized we can be.",
+   "pt": "Ei, sem ameaças! Aqui somos todos civilizados. Guido, Leone, que tal mostrarem a esta dama como podemos ser civilizados."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Time's up, pal. Guido, Leone, why don't you boys entertain me for a minute…",
+   "pt": "O tempo acabou, camarada. Guido, Leone, que tal vocês dois me divertirem um minuto..."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You're lucky, friend.",
+   "pt": "Você tem sorte."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Actually I was hoping you could share some information…",
+   "pt": "Na verdade, eu esperava que você pudesse me passar algumas informações..."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I'd like another loan.",
+   "pt": "Gostaria de outro empréstimo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Maybe later.",
+   "pt": "Talvez mais tarde."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You don't have enough! How dare you try to cheat me! Guido, Leone, let's bury this loser.",
+   "pt": "Você não tem o suficiente! Como ousa tentar me enganar! Guido, Leone, vamos enterrar quem tenta me passar a perna."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Fine.  You have no loans outstanding with us. We lend in units of two hundred\r\n Hub Bucks, with a maximum of one thousand Hub Bucks.  Remember, though, I'm not gonna lend you the big bucks\r\n until you've proven you can repay the smaller loans.",
+   "pt": "Certo. Você não tem nenhum empréstimo pendente conosco. Emprestamos em múltiplos de duzentos Hub Bucks, até o máximo de mil Hub Bucks. Lembre-se, porém, de que não vou emprestar a bolada até você provar que consegue pagar os empréstimos menores."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'd like ",
+   "pt": "Quero "
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "1000",
+   "pt": "1000"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "800",
+   "pt": "800"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "600",
+   "pt": "600"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "400",
+   "pt": "400"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "200",
+   "pt": "200"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": " Hub Bucks.",
+   "pt": " Hub Bucks."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I'd better pass on the loan.",
+   "pt": "Melhor eu deixar o empréstimo para lá."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Guido, Leone, why don't you show him what ripping off really means. Start with his arms.",
+   "pt": "Guido, Leone, mostrem o que é passar a perna de verdade. Comecem pelos braços."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sorry pal, but idiots are too big of a credit risk. Get out of here.",
+   "pt": "Sinto muito, camarada, mas idiotas são um risco de crédito alto demais. Fora daqui."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Deathclaw. It's got to be the Deathclaw. No one's safe anymore!",
+   "pt": "Destroçador. Só pode ser o Destroçador. Ninguém está mais seguro!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "What about the Deathclaw?",
+   "pt": "E o Destroçador?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "He's a great guy. A good source of jobs to pay off my loans. Tell him I sent you, you might get a bonus!",
+   "pt": "Ele é um cara ótimo. Uma boa fonte de trabalhos para pagar os empréstimos. Diga que fui eu que mandei, e você pode ganhar um bônus!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Bonus? What do you mean?",
+   "pt": "Bônus? Como assim?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "They're great guys! It's true we have the occasional misunderstanding, but I think they're a credit to\r\n their species… [sotto voce] …whichever one that is…",
+   "pt": "São uns caras ótimos! É verdade que de vez em quando temos algum mal-entendido, mas acho que são um orgulho para a espécie... [em voz baixa] ...seja lá qual for..."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Misunderstandings? Like what?",
+   "pt": "Mal-entendidos? Tipo o quê?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I can't say I'm too impressed. I run an honest, respectable business, and they accuse me of being a\r\n thief! The nerve of those people. They think a vow of poverty gives them the right to judge me!",
+   "pt": "Não posso dizer que estou muito impressionado. Eu toco um negócio honesto e respeitável, e eles me acusam de ser um ladrão! Que audácia! Acham que um voto de pobreza lhes dá o direito de me julgar!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Vow of poverty?",
+   "pt": "Voto de pobreza?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I'm just a respectable businessman, that's all. We Giovannis have been respectable businessmen since\r\n the days before the holocaust – now that's tradition!",
+   "pt": "Sou apenas um empresário respeitável, só isso. Nós, os Giovanni, somos empresários respeitáveis desde antes do holocausto... isso é que é tradição!"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "What's your idea of respectable?",
+   "pt": "O que você entende por respeitável?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You should try Mr. Decker. Exciting work at great prices! The best in town! And he's just across the\r\n street! You can't get better convenience than that!",
+   "pt": "Você devia procurar o Sr. Decker. Trabalho emocionante a preços ótimos! O melhor da cidade! E fica logo do outro lado da rua! Não existe comodidade melhor!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "What kind of excitement?",
+   "pt": "Que tipo de emoção?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Forget it, you're too big of a credit risk. Get outta my sight and don't come back.",
+   "pt": "Esqueça, você é um risco de crédito alto demais. Suma da minha frente e não volte."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Fine. One thousand bucks.  You've got 10 days to repay it.",
+   "pt": "Certo. Mil pratas. Você tem 10 dias para pagar."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Fine. Eight hundred bucks.  You've got 10 days to repay it.",
+   "pt": "Certo. Oitocentas pratas. Você tem 10 dias para pagar."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Fine. Six hundred bucks.  You've got 10 days to repay it.",
+   "pt": "Certo. Seiscentas pratas. Você tem 10 dias para pagar."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Fine. Four hundred bucks.  You've got 10 days to repay it.",
+   "pt": "Certo. Quatrocentas pratas. Você tem 10 dias para pagar."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Fine. Two hundred bucks.  You've got 10 days to repay it.",
+   "pt": "Certo. Duzentas pratas. Você tem 10 dias para pagar."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Too bad. Feel free to employ our services at a later time.",
+   "pt": "Que pena. Fique à vontade para usar os nossos serviços mais tarde."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Man, some of the stories they say about that thing are just… well, they're something!",
+   "pt": "Nossa, algumas das histórias que contam sobre aquela coisa são... bem, são de arrepiar!"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Well maybe not a bonus. But he's a great guy, trust me on that one!",
+   "pt": "Bom, talvez não um bônus. Mas ele é um cara ótimo, pode confiar em mim!"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Can you believe someone accused me of extortion? Fortunately, my good friend Decker set them straight!",
+   "pt": "Dá para acreditar que alguém me acusou de extorsão? Felizmente, o meu bom amigo Decker colocou essa gente no seu lugar!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I'll bet their leader, this Morpheus character, he's not broke! No sir! I'll bet that over in the\r\n Boneyard, he's just living it up!",
+   "pt": "Aposto que o líder deles, esse tal de Morpheus, não está duro! Isso não! Aposto que lá no Boneyard ele está é vivendo na mordomia!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "You don't show us respect, you get hurt. How much more respectability can a man ask for?",
+   "pt": "Quem não nos mostra respeito acaba machucado. O que mais alguém pode querer em matéria de respeitabilidade?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Where does a person find work around here?",
+   "pt": "Onde se arruma trabalho por aqui?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Adventure, danger. You can really make a killing!",
+   "pt": "Aventura, perigo. Dá para ganhar uma fortuna!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "What about those missing caravans?",
+   "pt": "E aquelas caravanas desaparecidas?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Tell me about Decker.",
+   "pt": "Fale sobre o Decker."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "What about the local police?",
+   "pt": "E a polícia daqui?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "What about the Children of the Cathedral?",
+   "pt": "E a Prole da Catedral?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Well, bye!",
+   "pt": "Bom, tchau!"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "See you around, pal!",
+   "pt": "Até mais, camarada!"
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "Hey, hey, hey... take your hands off that door, freak!",
+   "pt": "Ei, ei, ei... tire as mãos dessa porta, aberração!"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "That's it, freak! You will pay for that!",
+   "pt": "Chega, aberração! Você vai pagar por isso!"
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "I'm sorry, but I don't have the time for this.  If you can't pay the full amount, give me what money\r\n you do have and our business relationship will be terminated permanently.",
+   "pt": "Sinto muito, mas não tenho tempo para isso. Se você não pode pagar o valor total, me dê o dinheiro que tiver e a nossa relação comercial será encerrada em definitivo."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Well, OK.  You can have all of my caps.",
+   "pt": "Tudo bem. Pode ficar com todas as minhas Tampas."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Oh!  I just remembered!  I have just enough to cover the whole loan!",
+   "pt": "Ah! Acabei de me lembrar! Tenho justamente o suficiente para quitar o empréstimo inteiro!"
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "[Attempt to fool Lorenzo by giving him only ",
+   "pt": "[Tentar enganar o Lorenzo dando só "
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": " caps]",
+   "pt": " Tampas]"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Forget it!  You're not getting one single cap out of me.",
+   "pt": "Esqueça! Você não vai arrancar nem uma Tampa de mim."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "[You give Lorenzo all of your caps]",
+   "pt": "[Você dá todas as suas Tampas ao Lorenzo]"
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "[You give Lorenzo ",
+   "pt": "[Você dá ao Lorenzo "
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": " caps]",
+   "pt": " Tampas]"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "You're full of crap!  You've been holding out on me!  I'm gonna to beat that money out of you!",
+   "pt": "Que papo furado é esse! Você estava escondendo dinheiro de mim! Vou arrancar esse dinheiro de você na pancada!"
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "What a pity.  I guess we'll just have to put some caps into you instead.  Guido!  Leone!",
+   "pt": "Que pena. Acho que vamos ter que enfiar uns chumbos em você, então. Guido! Leone!"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "All right.  I suppose this will have to do.  You do realize I can never deal with you again?  If I see\r\n you in here again I will be forced to exact a much more severe penalty upon you.",
+   "pt": "Muito bem. Suponho que isso terá que bastar. Você entende que nunca mais poderei fazer negócios com você? Se eu vir você aqui de novo, serei forçado a aplicar uma penalidade muito mais severa."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "You make me sick.  Give me the money and get out!  Don't ever let me see you in here again!",
+   "pt": "Você me dá nojo. Passe o dinheiro e rua! Nunca mais me deixe ver você aqui!"
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "You don't have enough!",
+   "pt": "Você não tem o suficiente!"
+  }
+ ]
+}

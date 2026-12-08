@@ -1,0 +1,1888 @@
+{
+ "arquivo": "DIALOG/NICOLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Nicole.",
+   "pt": "Você vê Nicole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Tell me a little history behind the Followers.",
+   "pt": "Conte-me um pouco da história dos Seguidores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What do you worship?",
+   "pt": "O que vocês adoram?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What's around here?",
+   "pt": "O que há por aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I have some information for you.",
+   "pt": "Tenho uma informação para vocês."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "Nic_1",
+   "en": "Greetings. Hey! We're very glad you could join us. We hope you have found our humble abode to your satisfaction.",
+   "pt": "Saudações. Que bom que você pôde se juntar a nós! Esperamos que tenha achado a nossa humilde morada do seu agrado."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Thanks. Can you tell me more about what you worship here?",
+   "pt": "Valeu. Pode me contar mais sobre o que vocês adoram aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "'Humble' is a good word. 'Dump' would be better.",
+   "pt": "\"Humilde\" é uma boa palavra. \"Pocilga\" seria melhor."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I have. Can I ask you a few questions?",
+   "pt": "Achei. Posso lhe fazer algumas perguntas?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "It's okay, I guess.",
+   "pt": "Tudo bem, eu acho."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nuhh? Uh, nuh, nuh. Huh?",
+   "pt": "Hã? Uh, hã, hã. Hein?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "Nic_2",
+   "en": "We don't worship so much as follow a set of principles. We want to bring peace back to this wasteland. The world tends toward destruction, so we try to make a difference.",
+   "pt": "Não é bem adoração: seguimos um conjunto de princípios. Queremos trazer a paz de volta aos Ermos. O mundo tende à destruição, então tentamos fazer a diferença."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "How?",
+   "pt": "Como?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "Nic_4",
+   "en": "We try to remind people why the Great War happened in the first place. And help insure it won't ever happen again.",
+   "pt": "Tentamos lembrar às pessoas por que a Grande Guerra aconteceu, para começar. E ajudar a garantir que nunca aconteça de novo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Have you been successful at all?",
+   "pt": "Vocês tiveram algum sucesso?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sounds like wishful thinking - not very realistic.",
+   "pt": "Parece ilusão, nada realista."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Nic_5",
+   "en": "We never give up hope. We never will, even though most live by the gun these days. And we are concerned with the Children of the Cathedral...",
+   "pt": "Nunca perdemos a esperança. E nunca vamos perder, mesmo que hoje a maioria viva pela arma. E nos preocupamos com a Prole da Catedral..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What about them?",
+   "pt": "O que têm eles?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "Nic_6",
+   "en": "They claim to want peace, like us. But anyone who disagrees with them just disappears. Their Dark God is not what he seems, believe me.",
+   "pt": "Eles dizem querer a paz, como nós. Mas quem discorda deles simplesmente desaparece. O Deus Sombrio deles não é o que parece, acredite."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "How do you know?",
+   "pt": "Como você sabe?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Don't you think you're being a bit paranoid?",
+   "pt": "Você não acha que está sendo um pouco paranoica?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "'Us?' Is this what all the Followers think or just you?",
+   "pt": "\"Nós\"? Isso é o que todos os Seguidores pensam ou só você?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "Nic_7",
+   "en": "Call it instinct. We've seen Morpheus and the Nightkin and they don't look like peace makers to us. Their hospitals and message of peace make them attractive, but we know there's evil there.",
+   "pt": "Chame de instinto. Vimos Morpheus e os Nightkin e eles não parecem pacificadores para nós. Os hospitais e a mensagem de paz os tornam atraentes, mas sabemos que há maldade ali."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Don't you think you're being a little bit paranoid?",
+   "pt": "Você não acha que está sendo um pouco paranoica?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Do you have any clues?",
+   "pt": "Vocês têm alguma pista?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Well, I'll make sure to tell you anything I find out.",
+   "pt": "Bem, vou contar a vocês tudo o que eu descobrir."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "'We' this and 'we' that. Are you trying to put words in everyone's mouths?",
+   "pt": "\"Nós\" isso, \"nós\" aquilo. Você está tentando colocar palavras na boca de todo mundo?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "Nic_8",
+   "en": "Maybe, but it's what kept us alive this long.",
+   "pt": "Talvez, mas foi isso que nos manteve vivos até agora."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "Nic_8a",
+   "en": "We are united. If not, we'll perish. Now forgive me if that irritates you.",
+   "pt": "Somos unidos. Se não formos, perecemos. Agora perdoe-me se isso irrita você."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "Nic_8b",
+   "en": "Is there anything else you need to know?",
+   "pt": "Há mais alguma coisa que você precise saber?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Yeah.",
+   "pt": "Sim."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "No, thanks. I'll be going now.",
+   "pt": "Não, valeu. Já vou indo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Nic_9",
+   "en": "Ask, and I'll answer if I can.",
+   "pt": "Pergunte, e eu respondo se puder."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "Nic_10",
+   "en": "We don't have time for questions from the likes of you. My assistant will show you out.",
+   "pt": "Não temos tempo para perguntas de gente como você. Meu assistente vai mostrar a saída."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "Nic_11",
+   "en": "Hey! I don't appreciate that, but I'll overlook it if you apologize.",
+   "pt": "Ei! Não gosto disso, mas vou relevar se você pedir desculpas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'm sorry I ever talked to you.",
+   "pt": "Me arrependo de ter falado com você."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Okay, I'm sorry.",
+   "pt": "Tudo bem, desculpe."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "Nic_12",
+   "en": "Fine. We don't have time to baby-sit. Leave us.",
+   "pt": "Certo. Não temos tempo para bancar a babá. Deixe-nos."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "Nic_13",
+   "en": "Apology accepted. Please remember you are a guest here. Now, is there anything else?",
+   "pt": "Desculpas aceitas. Lembre-se de que a hospitalidade aqui é um favor nosso. Agora, mais alguma coisa?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "No, I'll be going now.",
+   "pt": "Não, já vou indo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "Nic_14",
+   "en": "We wish you the best in the journeys ahead. Please feel free to use our base as much as you like.",
+   "pt": "Desejamos o melhor nas jornadas que virão. Sinta-se à vontade para usar a nossa base o quanto quiser."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "Nic_15",
+   "en": "We know it could be better. But when you're preparing for war...",
+   "pt": "Sabemos que poderia ser melhor. Mas quando se está preparando para a guerra..."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "War with who?",
+   "pt": "Guerra com quem?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "Nic_16",
+   "en": "The Children of the Cathedral. We believe in bringing peace to the land, but there's some things that just can't be helped.",
+   "pt": "A Prole da Catedral. Acreditamos em trazer a paz à terra, mas há coisas que simplesmente não se pode evitar."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What do you mean? What did they do?",
+   "pt": "Como assim? O que eles fizeram?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Why do you believe in peace?",
+   "pt": "Por que vocês acreditam na paz?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "Nic_17",
+   "en": "Ever since the Children showed up, anyone who doesn't believe in their vision disappears. They say that they are here for peace, but we know differently.",
+   "pt": "Desde que a Prole apareceu, todo mundo que não acredita na visão deles desaparece. Dizem que estão aqui pela paz, mas sabemos que não é assim."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "How do you know?",
+   "pt": "Como vocês sabem?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "So what are you going to do about it?",
+   "pt": "Então o que vão fazer a respeito?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Where did the Children come from?",
+   "pt": "De onde veio a Prole?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "Nic_18",
+   "en": "All we can do is prepare. But the time will come when we must fight these Children and their Dark God.",
+   "pt": "Tudo o que podemos fazer é nos preparar. Mas chegará a hora em que teremos de lutar contra essa Prole e o Deus Sombrio deles."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Sounds dangerous. I'll let you know anything I find out.",
+   "pt": "Parece perigoso. Aviso vocês se eu descobrir alguma coisa."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I thought you said you believed in peace?",
+   "pt": "Pensei que vocês acreditassem na paz."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "Nic_19",
+   "en": "Good! We could use any information. Now, is there anything else you'd like to ask?",
+   "pt": "Ótimo! Qualquer informação nos serve. Agora, há mais alguma coisa que queira perguntar?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yes, there is.",
+   "pt": "Sim, há."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "No, thank you.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Nic_20",
+   "en": "We do believe in peace, but we will defend this land if we have to. If that means the Followers go to war, so be it.",
+   "pt": "Acreditamos na paz, mas defenderemos esta terra se for preciso. Se isso significar que os Seguidores vão à guerra, que seja."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Sounds contradictory to me.",
+   "pt": "Parece contraditório para mim."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "That's kind of two-faced, isn't it?",
+   "pt": "Isso é meio hipócrita, não é?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Okay. Can I ask you a few more questions?",
+   "pt": "Certo. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "Nic_21",
+   "en": "Not really. We came to teach peace, but we will defend ourselves, if necessary. That includes our beliefs",
+   "pt": "Nem tanto. Viemos ensinar a paz, mas nos defenderemos, se necessário. Isso inclui as nossas crenças."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "Nic_21b",
+   "en": "You would not understand.",
+   "pt": "Você não entenderia."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Hmm, okay. Can I ask you a few more questions?",
+   "pt": "Hum, certo. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "All right. I think it's time for me to go.",
+   "pt": "Tudo bem. Acho que está na hora de eu ir."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Nic_22",
+   "en": "They showed up around the same time we did, but no one knows how they came about. We've heard rumors that their leader, Morpheus, was part of the Rippers before he was 'enlightened' by their Dark God.",
+   "pt": "Apareceram mais ou menos na mesma época que nós, mas ninguém sabe como surgiram. Ouvimos boatos de que o líder deles, Morpheus, fazia parte dos Rippers antes de ser \"iluminado\" pelo Deus Sombrio."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Hey, a guy can change.",
+   "pt": "Ei, uma pessoa pode mudar."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Sounds like he's not a nice fellow.",
+   "pt": "Parece que ele não é boa gente."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I think I'll check it out.",
+   "pt": "Acho que vou dar uma olhada."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Nic_23",
+   "en": "That's a very charitable description. Now, is there anything else?",
+   "pt": "Essa é uma descrição muito caridosa. Agora, mais alguma coisa?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Yes, there is.",
+   "pt": "Sim, há."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "No, thank you.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Nic_24",
+   "en": "Be very careful. Of course, we would love to know what's going on over there.",
+   "pt": "Tome muito cuidado. É claro que adoraríamos saber o que está acontecendo por lá."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Thanks, I'll go now.",
+   "pt": "Valeu, já vou."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "Nic_25",
+   "en": "We started this group after seeing that bloodshed still ruled the land. There seemed to be no hope left. Man can't live without hope.",
+   "pt": "Fundamos este grupo depois de ver que o derramamento de sangue ainda dominava a terra. Parecia não haver mais esperança. O ser humano não vive sem esperança."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "And you give hope?",
+   "pt": "E vocês dão esperança?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You sound like one of the Children!",
+   "pt": "Você fala como alguém da Prole!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "When did you start this group?",
+   "pt": "Quando vocês fundaram este grupo?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Nic_26",
+   "en": "We try. We try our best. Most people don't want to listen, but a few do.",
+   "pt": "Tentamos. Fazemos o nosso melhor. A maioria das pessoas não quer ouvir, mas algumas querem."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Well, I hope I can ask another question.",
+   "pt": "Bem, espero poder fazer outra pergunta."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "It's time for me to leave.",
+   "pt": "Está na hora de eu ir."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Nic_27",
+   "en": "I'm sure you'd be bored with the telling of the entire history of the Followers. There a number of books in here with that information.",
+   "pt": "Acho que contar toda a história dos Seguidores seria entediante. Há vários livros aqui com essas informações."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Well, thanks. I need to go now.",
+   "pt": "Bem, valeu. Preciso ir agora."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "Nic_28",
+   "en": "A number of our spies have seen Nightkin coming in and out of the back room of the Children's temple. Something important is back there.",
+   "pt": "Vários dos nossos espiões viram Nightkin entrando e saindo da sala dos fundos do templo da Prole. Há algo importante lá atrás."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Well, I'll report back anything I hear.",
+   "pt": "Bem, relato a vocês qualquer coisa que eu ouvir."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Interesting, but I gotta go.",
+   "pt": "Interessante, mas preciso ir."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "Nic_29",
+   "en": "What would you like to know?",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Where did the Followers start?",
+   "pt": "Onde os Seguidores começaram?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Who started it?",
+   "pt": "Quem os fundou?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "What are your goals?",
+   "pt": "Quais são os seus objetivos?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Nic_30",
+   "en": "Far to the south, near the Great Glow. The times were hard, but we managed to survive. We realized then the Great War must never happen again.",
+   "pt": "Bem ao sul, perto do Great Glow. Eram tempos difíceis, mas conseguimos sobreviver. Foi ali que percebemos que a Grande Guerra jamais deve se repetir."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "So, you started the Followers of the Apocalypse?",
+   "pt": "Então foi você que fundou os Seguidores do Apocalipse?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "What made you come up north?",
+   "pt": "O que fez vocês virem para o norte?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "Nic_31",
+   "en": "After my parents were killed by a marauders, [sigh] it was time the killing stopped. It's our goal to make this land the way it used to be, before the war.",
+   "pt": "Depois que meus pais foram mortos por bandidos, [suspiro] chegou a hora de o massacre acabar. Nosso objetivo é deixar esta terra como era antes da guerra."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I'm sorry about your parents.",
+   "pt": "Sinto muito pelos seus pais."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "So it could happen again? That's stupid!",
+   "pt": "Então pode acontecer de novo? Que idiotice!"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Who were the marauders?",
+   "pt": "Quem eram os bandidos?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "What made you bring the Followers up north?",
+   "pt": "O que fez vocês trazerem os Seguidores para o norte?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "Nic_32",
+   "en": "We've never found out, although we've heard a group live up north in an old ruined city. We've let it rest.",
+   "pt": "Nunca descobrimos, embora tenhamos ouvido que um grupo vive no norte, em uma velha cidade em ruínas. Deixamos isso de lado."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Why not? You could get revenge!",
+   "pt": "Por que não? Você poderia se vingar!"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Why did you end up bringing the Followers north?",
+   "pt": "Por que vocês acabaram trazendo os Seguidores para o norte?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "Nic_33",
+   "en": "We're here to make peace, not kill in hatred.",
+   "pt": "Estamos aqui para fazer a paz, não para matar por ódio."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Sounds more like fear.",
+   "pt": "Parece mais medo."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Very noble of you. If it was me I'd kill them all.",
+   "pt": "Muito nobre da sua parte. Eu mataria todos eles."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Why are you up here now?",
+   "pt": "Por que vocês estão aqui no norte agora?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "Nic_34",
+   "en": "I'm not surprised. The Followers are here to talk sense into people like you.",
+   "pt": "Não me surpreende. Os Seguidores estão aqui para botar juízo em gente como você."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Good luck, it's a tough sell. Is that why you're up north now?",
+   "pt": "Boa sorte, é uma venda difícil. É por isso que vocês estão no norte agora?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "And you don't think violence is ever good?",
+   "pt": "E você acha que a violência nunca é boa?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Then answering more questions can't hurt, right?",
+   "pt": "Então responder a mais perguntas não faz mal, certo?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Well, I gotta go.",
+   "pt": "Bem, preciso ir."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "Nic_35",
+   "en": "[Sigh] You're simply not ready to understand the differences. Okay. So why don't you just think about it, then come back to talk.",
+   "pt": "[Suspiro] As diferenças ainda não estão ao seu alcance. Tudo bem. Então por que não pensa a respeito e volta para conversar?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "Nic_36",
+   "en": "There aren't many left down south. The radiation has polluted almost everything. Most of the remaining people followed us to start the organization.",
+   "pt": "Não restam muitos no sul. A radiação contaminou quase tudo. A maioria dos que sobraram nos seguiu para formar a organização."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "How did your family survive?",
+   "pt": "Como a sua família sobreviveu?"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "It's still that radioactive? After 80 years?",
+   "pt": "Ainda é tão radioativo? Depois de 80 anos?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "Nic_37",
+   "en": "We lived on the outskirts of the Great Glow. Sickness had started spreading, so we gathered all the people and we made our way north. [Sigh] That's when my parents were killed.",
+   "pt": "Vivíamos nos arredores do Great Glow. A doença começou a se espalhar, então reunimos todo mundo e seguimos para o norte. [Suspiro] Foi quando meus pais foram mortos."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I'm sorry.",
+   "pt": "Sinto muito."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Why is the area down there still that radioactive after all this time?",
+   "pt": "Por que a região lá embaixo ainda é tão radioativa depois de todo esse tempo?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "Nic_39",
+   "en": "Thank you, I appreciate that. Now, is there anything else you needed to ask me?",
+   "pt": "Obrigada, eu agradeço. Agora, há mais alguma coisa que você precisava me perguntar?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Yes, there is.",
+   "pt": "Sim, há."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "No, I need to run.",
+   "pt": "Não, preciso correr."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "Nic_41",
+   "en": "Well, the rumor is that there was something so important there, that the area was saturated with bombs to insure everything was wiped out.",
+   "pt": "Bem, o boato é que havia algo tão importante ali que a área foi saturada de bombas para garantir que tudo fosse varrido."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Interesting. But I have to go now.",
+   "pt": "Interessante. Mas preciso ir agora."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "Nic_42",
+   "en": "Well, the Boneyard is pretty scarce as you can see. Adytum is to the west. The Children of the Cathedral are to the north. I wouldn't advise going too far south into the city, though, the Rippers and the Blades have made it into a battlefield.",
+   "pt": "Bem, o Boneyard é bem desolado, como você pode ver. Adytum fica a oeste. A Prole da Catedral fica ao norte. Eu não aconselharia ir muito ao sul, para dentro da cidade, os Rippers e os Blades a transformaram em um campo de batalha."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "Nic_43",
+   "en": "About what?",
+   "pt": "Sobre o quê?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I know what's behind the Children of the Cathedral.",
+   "pt": "Sei o que está por trás da Prole da Catedral."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "How much are you willing to pay me?",
+   "pt": "Quanto você está disposta a me pagar?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Nothing, never mind.",
+   "pt": "Nada, deixa pra lá."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "Nic_44",
+   "en": "Finally! What'd you find out?",
+   "pt": "Finalmente! O que você descobriu?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "I'm now the leader of the Children!",
+   "pt": "Agora quem lidera a Prole sou eu!"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Morpheus is not the leader of the Children. It's actually run by the Master.",
+   "pt": "Morpheus não é o líder da Prole. Quem comanda é o Mestre."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "You know the Nightkin?",
+   "pt": "Você conhece os Nightkin?"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "Nic_45",
+   "en": "Wait a s...the Dark God? You're not telling me he's real.",
+   "pt": "Espere aí... o Deus Sombrio? Você não vai me dizer que ele existe."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Oh, he's real all right, just not a god. He's a mutant who wants to make everyone a Nightkin, for their own good.",
+   "pt": "Ah, existe sim, só que não é um deus. É um mutante que quer transformar todo mundo em Nightkin, para o bem de todos."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Yes, he is! You should fear the all-mighty Dark God!",
+   "pt": "Sim, existe! Você deve temer o todo-poderoso Deus Sombrio!"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "Nic_46",
+   "en": "What do the Nightkin have to do with this?",
+   "pt": "O que os Nightkin têm a ver com isso?"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "They're actually a race of super mutants. The Master is their leader.",
+   "pt": "Na verdade, eles são uma raça de Supermutantes. O Mestre é o líder deles."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "Nic_47",
+   "en": "What do they plan to do? ",
+   "pt": "O que eles planejam fazer?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "The Master wants to make everyone a Nightkin. He thinks they're superior, and he thinks that turning everyone into them will save humanity!",
+   "pt": "O Mestre quer transformar todo mundo em Nightkin. Ele acha que eles são superiores e que transformar todos neles vai salvar a humanidade!"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "I'm not sure. I just know that the Master is turning people into Nightkin.",
+   "pt": "Não sei ao certo. Só sei que o Mestre está transformando pessoas em Nightkin."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "Nic_49",
+   "en": "What should we do?",
+   "pt": "O que devemos fazer?"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "I'm going to talk to the Master.",
+   "pt": "Vou conversar com o Mestre."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "I'm going to take out the Cathedral right now.",
+   "pt": "Vou acabar com a Catedral agora mesmo."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "I've destroyed the place where they make more Super Mutants, but I need help in taking out the Cathedral.",
+   "pt": "Destruí o lugar onde eles fazem mais Supermutantes, mas preciso de ajuda para acabar com a Catedral."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "Nic_50",
+   "en": "We can't let this opportunity pass. You scout the Cathedral. We'll meet you there and help you storm the place.",
+   "pt": "Não podemos deixar essa oportunidade passar. Faça o reconhecimento da Catedral. Nós nos encontramos lá e ajudamos você a invadir o lugar."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "No, not that. Do you know if there's a secret way in?",
+   "pt": "Não, isso não. Você sabe se existe uma entrada secreta?"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Okay. Meet me there.",
+   "pt": "Certo. Encontro vocês lá."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "No! I don't want anyone else to be hurt.",
+   "pt": "Não! Não quero que mais ninguém se machuque."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "Nic_52a",
+   "en": "No, but I know someone who will. Go to the Cathedral and find a woman named Laura. Tell her 'Red Rider'. We'll create a diversion if we can.",
+   "pt": "Não, mas conheço alguém que sabe. Vá até a Catedral e procure uma mulher chamada Laura. Diga a ela \"Red Rider\". Vamos criar uma distração, se pudermos."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Thanks. I hope luck is with us.",
+   "pt": "Valeu. Espero que a sorte esteja conosco."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "Nic_53",
+   "en": "Luck has nothing to do with it. I have faith in you.",
+   "pt": "A sorte não tem nada a ver com isso. Eu tenho fé em você."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "Nic_56",
+   "en": "Our destiny lies before us. Let us hope we are worthy.",
+   "pt": "O nosso destino está diante de nós. Esperemos que sejamos dignos."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "Nic_57",
+   "en": "What? This is our destiny. The Followers will fight this evil so that the healing of the land can finally begin.",
+   "pt": "O quê? Este é o nosso destino. Os Seguidores combaterão esse mal para que a cura da terra possa finalmente começar."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "No. I forbid it.",
+   "pt": "Não. Eu proíbo."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "Okay. Meet me at the Cathedral.",
+   "pt": "Certo. Encontro vocês na Catedral."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "Nic_58",
+   "en": "[Chuckle] You don't control us. We will attack, with or without your blessing!",
+   "pt": "[Risada] Você não nos controla. Vamos atacar, com ou sem a sua bênção!"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "Nic_59",
+   "en": "Talk to him?! Are you crazy?",
+   "pt": "Conversar com ele?! Perdeu o juízo?"
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Aren't you the one that preaches peace?",
+   "pt": "Você não é quem prega a paz?"
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "No, and you can't stop me.",
+   "pt": "Não, e você não pode me impedir."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "Nic_60",
+   "en": "Well, yes, but...",
+   "pt": "Bem, sim, mas..."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "I think I can end this without bloodshed. Be ready, though, in case I fail.",
+   "pt": "Acho que posso acabar com isso sem derramamento de sangue. Mas fiquem prontos, caso eu falhe."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "Nic_61a",
+   "en": "Obviously, your mind is made up. This might help you. Go to the Cathedral and find a woman named Laura. Say the phrase 'Red Rider'. And please...come back safely.",
+   "pt": "É óbvio que você já se decidiu. Isto pode ajudar. Vá até a Catedral e procure uma mulher chamada Laura. Diga a frase \"Red Rider\". E por favor... volte são e salvo."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "Nic_63",
+   "en": "You have a strange sense of humor. Why don't you come back when you have something serious to say.",
+   "pt": "Você tem um senso de humor estranho. Por que não volta quando tiver algo sério a dizer?"
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Sorry, it was just a joke. It has to do with the Nightkin.",
+   "pt": "Desculpe, foi só uma piada. Tem a ver com os Nightkin."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "Nic_65a",
+   "en": "So you're a mercenary. Fine, I'll give you 100 caps.",
+   "pt": "Então você trabalha por dinheiro. Tudo bem, dou a você 100 Tampas."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "Nic_66b",
+   "en": "Now, what do you have for me?",
+   "pt": "Agora, o que você tem para mim?"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "I know someone is planning to con you out of some money. Thanks.",
+   "pt": "Sei que alguém planeja aplicar um golpe em vocês para tirar dinheiro. Valeu."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Morpheus is not the leader of the Children. It's actually run by the Master.",
+   "pt": "Morpheus não é o líder da Prole. Quem comanda é o Mestre."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "You know the Nightkin?",
+   "pt": "Você conhece os Nightkin?"
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "The Children are controlled by space aliens.",
+   "pt": "A Prole é controlada por alienígenas."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "Nic_67",
+   "en": "Good luck. Now we've got to examine our options.",
+   "pt": "Boa sorte. Agora precisamos examinar as nossas opções."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "Nic_68",
+   "en": "How noble, how impressive. And we thought you were different. Now take your money and leave.",
+   "pt": "Que nobre, que impressionante. E nós achávamos que você era diferente. Agora pegue o seu dinheiro e vá embora."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "Nic_69",
+   "en": "Well hi. What can I help you with now?",
+   "pt": "Olá. Em que posso ajudar agora?"
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "I need to ask a few questions.",
+   "pt": "Preciso fazer algumas perguntas."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "Sorry, I gotta go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Nuh, nuh, uh?",
+   "pt": "Hã, hã, uh?"
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "Nic_70",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "I wanted to say I'm sorry.",
+   "pt": "Queria dizer que sinto muito."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "I just wanted to see you again.",
+   "pt": "Só queria ver você de novo."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "Nic_70a",
+   "en": "Just leave",
+   "pt": "Apenas vá embora."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "Nic_71",
+   "en": "Apology accepted. What can I help you with?",
+   "pt": "Desculpas aceitas. Em que posso ajudar?"
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "Can I ask a few more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "That was all for now. I gotta go.",
+   "pt": "Por enquanto era só isso. Preciso ir."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "Nic_72",
+   "en": "Please, we're busy. Don't you have things to do?",
+   "pt": "Por favor, estamos ocupados. Você não tem o que fazer?"
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "Nic_74",
+   "en": "What are you doing? Put that down!",
+   "pt": "O que você está fazendo? Largue isso!"
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "Nic_75",
+   "en": "Stop!",
+   "pt": "Pare!"
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "Nic_76",
+   "en": "Stop that!",
+   "pt": "Pare com isso!"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "Nic_77",
+   "en": "Hey! Get out of here!",
+   "pt": "Ei! Saia daqui!"
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "Nic_78",
+   "en": "Well, if you say so. Now run along, because we have work to do.",
+   "pt": "Bem, se você diz. Agora vá, porque temos trabalho a fazer."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "Nic_79",
+   "en": "Talk to Jake. He knows more about that.",
+   "pt": "Fale com Jake. Ele sabe mais sobre isso."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "Nic_80",
+   "en": "As I said...",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "Nic_81",
+   "en": "As I mentioned before...",
+   "pt": "Como mencionei antes..."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "Nic_82",
+   "en": "I said...",
+   "pt": "Eu disse..."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "Nic_83",
+   "en": "Well, as I said...",
+   "pt": "Bem, como eu disse..."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "Nic_84",
+   "en": "Hi! Are you an idiot?",
+   "pt": "Oi! Você é idiota?"
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "Nic_85",
+   "en": "I've told you that numerous times. Maybe you should work on your memory.",
+   "pt": "Já falei isso várias vezes. Talvez você devesse trabalhar a memória."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "Nic_86",
+   "en": "Morpheus is the leader of the Children of the Cathedral. He is evil, and that fact must be exposed.",
+   "pt": "Morpheus é o líder da Prole da Catedral. Ele é mau, e esse fato precisa ser exposto."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "Nic_87",
+   "en": "There's not much to tell.",
+   "pt": "Não há muito a dizer."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "Nic_87a",
+   "en": "Laura is one of our insiders within the Cathedral. She's extremely loyal to our cause",
+   "pt": "Laura é uma das nossas informantes dentro da Catedral. É extremamente leal à nossa causa."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "Nic_87b",
+   "en": "Jake is second in command.",
+   "pt": "Jake é o segundo em comando."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "Nic_88",
+   "en": "In here, you'll find historical texts and philosophical texts...almost anything. Feel free to look around.",
+   "pt": "Aqui dentro você encontra textos históricos e filosóficos... quase tudo. Fique à vontade para olhar."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "Nic_89",
+   "en": "The Children of the Cathedral worship him. They say he only wants to heal humanity, but that's a lie.",
+   "pt": "A Prole da Catedral o adora. Dizem que ele só quer curar a humanidade, mas isso é mentira."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "Nic_90",
+   "en": "I've heard very little about him.",
+   "pt": "Ouvi muito pouco sobre ele."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "Nic_91",
+   "en": "They're the personal servants of Morpheus. They're huge, hulking creatures. Ugh!",
+   "pt": "São os servos pessoais de Morpheus. São criaturas enormes e brutas. Argh!"
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "Nic_92",
+   "en": "You've probably seen their hospitals around. They preach peace, but there is something wrong with them. We need to find out what.",
+   "pt": "Você provavelmente já viu os hospitais deles por aí. Pregam a paz, mas há algo errado com eles. Precisamos descobrir o quê."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "Nic_93",
+   "en": "It's a small settlement. You'll find it to the west in the Boneyard.",
+   "pt": "É um pequeno povoado. Fica a oeste, no Boneyard."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "Nic_94",
+   "en": "Before the Great War, this was a huge, thriving city. My mother told stories, but there's hardly anything left now. Just ruins and death.",
+   "pt": "Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "Nic_95",
+   "en": "They war with the Blades down south. The Rippers are the most ruthless gang in the Boneyard. When we sent people to convert them, the only thing we got back were their heads.",
+   "pt": "Eles estão em guerra com os Blades ao sul. Os Rippers são a gangue mais impiedosa do Boneyard. Quando mandamos gente para convertê-los, tudo o que recebemos de volta foram as cabeças."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "Nic_96",
+   "en": "The Blades fight the Rippers down south. They're the most agreeable of the two gangs, though that's not saying much. We've converted a few of them.",
+   "pt": "Os Blades lutam contra os Rippers ao sul. São os mais afáveis das duas gangues, embora isso não queira dizer muito. Convertemos alguns deles."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "Nic_97",
+   "en": "Our history is in the last case, top shelf.",
+   "pt": "Nossa história está na última estante, na prateleira de cima."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "Nic_98",
+   "en": "Everything was burned, everything destroyed. We try to teach people peace, so that it will never happen again.",
+   "pt": "Tudo foi queimado, tudo foi destruído. Tentamos ensinar a paz às pessoas, para que isso nunca mais aconteça."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "Nic_99",
+   "en": "That's the trading city to the north. We're trying to set up a table there.",
+   "pt": "É a cidade comercial ao norte. Estamos tentando montar uma banca por lá."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "Nic_100",
+   "en": "We're not sure about them. They sell guns, we sell peace. But their motives...",
+   "pt": "Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles..."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "Nic_101",
+   "en": "We know nothing about that.",
+   "pt": "Não sabemos nada sobre isso."
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "Nic_102",
+   "en": "We've never heard of that.",
+   "pt": "Nunca ouvimos falar disso."
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "Nic_103",
+   "en": "We don't know what you're talking about.",
+   "pt": "Não sabemos do que você está falando."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "What else do you know about the Children of the Cathedral?",
+   "pt": "O que mais você sabe sobre a Prole da Catedral?"
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "Can I ask you a few more questions about them?",
+   "pt": "Posso fazer mais algumas perguntas sobre eles?"
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "Can I ask you about something else?",
+   "pt": "Posso perguntar sobre outra coisa?"
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "Do you know who their leader is?",
+   "pt": "Você sabe quem é o líder deles?"
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "",
+   "en": "Do you have any suspicions about them?",
+   "pt": "Vocês têm alguma suspeita sobre eles?"
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "",
+   "en": "Can you help me destroy them?",
+   "pt": "Vocês podem me ajudar a destruí-los?"
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "",
+   "en": "Thanks I can use all the help I can get!",
+   "pt": "Valeu, preciso de toda a ajuda que puder conseguir!"
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "Thanks for the information. I'll be going now.",
+   "pt": "Valeu pela informação. Já vou indo."
+  },
+  {
+   "i": 227,
+   "n": 980,
+   "som": "Nic_101",
+   "en": "We know nothing about that.",
+   "pt": "Não sabemos nada sobre isso."
+  },
+  {
+   "i": 228,
+   "n": 981,
+   "som": "Nic_102",
+   "en": "We've never heard of that.",
+   "pt": "Nunca ouvimos falar disso."
+  },
+  {
+   "i": 229,
+   "n": 982,
+   "som": "Nic_103",
+   "en": "We don't know what you're talking about.",
+   "pt": "Não sabemos do que você está falando."
+  },
+  {
+   "i": 230,
+   "n": 1000,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 231,
+   "n": 1001,
+   "som": "",
+   "en": "Nicole",
+   "pt": "Nicole"
+  },
+  {
+   "i": 232,
+   "n": 1002,
+   "som": "",
+   "en": "Laura",
+   "pt": "Laura"
+  },
+  {
+   "i": 233,
+   "n": 1003,
+   "som": "",
+   "en": "Jake",
+   "pt": "Jake"
+  },
+  {
+   "i": 234,
+   "n": 1004,
+   "som": "",
+   "en": "Library",
+   "pt": "Biblioteca"
+  },
+  {
+   "i": 235,
+   "n": 1005,
+   "som": "",
+   "en": "God",
+   "pt": "Deus"
+  },
+  {
+   "i": 236,
+   "n": 1006,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 237,
+   "n": 1007,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 238,
+   "n": 1008,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 239,
+   "n": 1009,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 240,
+   "n": 1010,
+   "som": "",
+   "en": "Angel's",
+   "pt": "Angel's"
+  },
+  {
+   "i": 241,
+   "n": 1011,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 242,
+   "n": 1012,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 243,
+   "n": 1013,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 244,
+   "n": 1014,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 245,
+   "n": 1015,
+   "som": "",
+   "en": "Angels",
+   "pt": "Angels"
+  },
+  {
+   "i": 246,
+   "n": 1016,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 247,
+   "n": 1017,
+   "som": "",
+   "en": "Steel",
+   "pt": "Aço"
+  },
+  {
+   "i": 248,
+   "n": 1100,
+   "som": "Nic_86",
+   "en": "Morpheus is the leader of the Children of the Cathedral. He is evil, and that fact must be exposed.",
+   "pt": "Morpheus é o líder da Prole da Catedral. Ele é mau, e esse fato precisa ser exposto."
+  },
+  {
+   "i": 249,
+   "n": 1101,
+   "som": "Nic_87",
+   "en": "There's not much to tell.",
+   "pt": "Não há muito a dizer."
+  },
+  {
+   "i": 250,
+   "n": 1102,
+   "som": "Nic_87a",
+   "en": "Laura is one of our insiders within the Cathedral. She's extremely loyal to our cause.",
+   "pt": "Laura é uma das nossas informantes dentro da Catedral. É extremamente leal à nossa causa."
+  },
+  {
+   "i": 251,
+   "n": 1103,
+   "som": "Nic_87b",
+   "en": "Jake is second in command.",
+   "pt": "Jake é o segundo em comando."
+  },
+  {
+   "i": 252,
+   "n": 1104,
+   "som": "Nic_88",
+   "en": "In here, you'll find historical texts and philosophical texts...almost anything. Feel free to look around.",
+   "pt": "Aqui dentro você encontra textos históricos e filosóficos... quase tudo. Fique à vontade para olhar."
+  },
+  {
+   "i": 253,
+   "n": 1105,
+   "som": "Nic_89",
+   "en": "The Children of the Cathedral worship him. They say he only wants to heal humanity, but that's a lie.",
+   "pt": "A Prole da Catedral o adora. Dizem que ele só quer curar a humanidade, mas isso é mentira."
+  },
+  {
+   "i": 254,
+   "n": 1106,
+   "som": "Nic_90",
+   "en": "I've heard very little about him.",
+   "pt": "Ouvi muito pouco sobre ele."
+  },
+  {
+   "i": 255,
+   "n": 1107,
+   "som": "Nic_91",
+   "en": "They're the personal servants of Morpheus. They're huge, hulking creatures. Ugh!",
+   "pt": "São os servos pessoais de Morpheus. São criaturas enormes e brutas. Argh!"
+  },
+  {
+   "i": 256,
+   "n": 1108,
+   "som": "Nic_92",
+   "en": "You've probably seen their hospitals around. They preach peace, but there is something wrong with them. We need to find out what.",
+   "pt": "Você provavelmente já viu os hospitais deles por aí. Pregam a paz, mas há algo errado com eles. Precisamos descobrir o quê."
+  },
+  {
+   "i": 257,
+   "n": 1109,
+   "som": "Nic_93",
+   "en": "It's a small settlement. You'll find it to the west in the Boneyard.",
+   "pt": "É um pequeno povoado. Fica a oeste, no Boneyard."
+  },
+  {
+   "i": 258,
+   "n": 1110,
+   "som": "Nic_94",
+   "en": "Before the Great War, this was a huge, thriving city. My mother told stories, but there's hardly anything left now. Just ruins and death.",
+   "pt": "Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte."
+  },
+  {
+   "i": 259,
+   "n": 1111,
+   "som": "Nic_97",
+   "en": "Our history is in the last case, top shelf.",
+   "pt": "Nossa história está na última estante, na prateleira de cima."
+  },
+  {
+   "i": 260,
+   "n": 1112,
+   "som": "Nic_98",
+   "en": "Everything was burned, everything destroyed. We try to teach people peace, so that it will never happen again.",
+   "pt": "Tudo foi queimado, tudo foi destruído. Tentamos ensinar a paz às pessoas, para que isso nunca mais aconteça."
+  },
+  {
+   "i": 261,
+   "n": 1113,
+   "som": "Nic_99",
+   "en": "That's the trading city to the north. We're trying to set up a table there.",
+   "pt": "É a cidade comercial ao norte. Estamos tentando montar uma banca por lá."
+  },
+  {
+   "i": 262,
+   "n": 1114,
+   "som": "Nic_100",
+   "en": "We're not sure about them. They sell guns, we sell peace. But their motives...",
+   "pt": "Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles..."
+  },
+  {
+   "i": 263,
+   "n": 1115,
+   "som": "Nic_94",
+   "en": "Before the Great War, this was a huge, thriving city. My mother told stories, but there's hardly anything left now. Just ruins and death.",
+   "pt": "Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte."
+  },
+  {
+   "i": 264,
+   "n": 1116,
+   "som": "Nic_94",
+   "en": "Before the Great War, this was a huge, thriving city. My mother told stories, but there's hardly anything left now. Just ruins and death.",
+   "pt": "Antes da Grande Guerra, esta era uma cidade enorme e próspera. Minha mãe contava histórias, mas agora quase não resta nada. Só ruínas e morte."
+  },
+  {
+   "i": 265,
+   "n": 1117,
+   "som": "Nic_100",
+   "en": "We're not sure about them. They sell guns, we sell peace. But their motives...",
+   "pt": "Não temos certeza sobre eles. Eles vendem armas, nós vendemos paz. Mas os motivos deles..."
+  },
+  {
+   "i": 266,
+   "n": 1118,
+   "som": "Nic_101",
+   "en": "We know nothing about that.",
+   "pt": "Não sabemos nada sobre isso."
+  },
+  {
+   "i": 267,
+   "n": 1119,
+   "som": "Nic_102",
+   "en": "We've never heard of that.",
+   "pt": "Nunca ouvimos falar disso."
+  },
+  {
+   "i": 268,
+   "n": 1120,
+   "som": "Nic_103",
+   "en": "We don't know what you're talking about.",
+   "pt": "Não sabemos do que você está falando."
+  }
+ ]
+}

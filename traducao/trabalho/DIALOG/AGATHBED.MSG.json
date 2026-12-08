@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/AGATHBED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The bed looks neatly made despite its tattered nature.",
+   "pt": "A cama parece bem arrumada, apesar de esfarrapada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a tattered bed.",
+   "pt": "Você vê uma cama esfarrapada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Agatha would not be happy if you messed up her bed.",
+   "pt": "Agatha não ficaria feliz se você bagunçasse a cama dela."
+  }
+ ]
+}

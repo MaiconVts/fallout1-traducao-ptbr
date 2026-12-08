@@ -1,0 +1,43 @@
+{100}{}{Você vê Leon, um guarda.}
+{101}{}{Qual é o seu assunto aqui?}
+{102}{}{Preciso falar com o Sr. Hightower.}
+{103}{}{Vim matar o Sr. Hightower.}
+{104}{}{E isso lá é da sua conta?}
+{105}{}{Ok. Mas estou de olho em você. Ele está no escritório.}
+{106}{}{Agradeço.}
+{107}{}{Sei... aposto que está mesmo.}
+{108}{}{Não gostei da sua atitude. Vou ter que pedir que se retire.}
+{109}{}{Eu saio quando eu bem entender, camarada!}
+{110}{}{Ok, eu saio.}
+{111}{}{Atitude? Eu mostro o que é atitude!!!}
+{112}{}{Seja o que for, pode me contar. O Sr. H está ocupado agora.}
+{113}{}{Por que você tem que ser tão difícil?}
+{114}{}{Prefiro contar a ele pessoalmente. É uma questão de vida ou morte.}
+{115}{}{O Decker contratou alguém para matar o Hightower.}
+{116}{}{Pode me contar, ou pode ir embora.}
+{117}{}{Quem morreu e te fez Deus?}
+{118}{}{O Decker contratou alguém para matar o Hightower.}
+{119}{}{Olha, não vou te contar nada, droga!}
+{120}{}{Eu saio.}
+{121}{}{De novo? Que idiota o Decker. Bom... acho que ele não é tão idiota quanto os caras que contrata para esses serviços. Veja só, dê uma olhada na minha arma.}
+{122}{}{[Leon mostra o lado da arma, onde se veem 5 riscos profundos.]}
+{123}{}{Cada uma dessas marcas é de uma tentativa anterior contra a vida do Hightower. Eu acabei com cada uma delas. Diga... você sabe como é o idiota que o Decker contratou?}
+{124}{}{Não.}
+{125}{}{Sou eu, seu imbecil!}
+{126}{}{Ei! Uau! Você tem marcas na sua arma! Você é maaaaneiro!}
+{127}{}{Obrigado pelo aviso antecipado, mas o Sr. Hightower não gosta de estranhos rondando por aqui. Vou ter que pedir que se retire.}
+{128}{}{Só isso? Nenhuma recompensa? Qual é o problema de vocês?}
+{129}{}{De nada. Adeus.}
+{130}{}{O Sr. Hightower não está recebendo visitas. Agora saia!}
+{131}{}{Eu saio quando eu bem entender, camarada!}
+{132}{}{Ok, eu saio.}
+{133}{}{Eu preciso mesmo falar com o Sr. Hightower.}
+{134}{}{Ok, amigo. Vamos. [Leon agarra o seu braço.]}
+{135}{}{Tire as suas malditas mãos de mim!}
+{136}{}{Está bem, está bem! Eu estou indo.}
+{137}{}{Espere! Eu não terminei!}
+{138}{}{Ug!}
+{139}{}{Rookl!}
+{140}{}{Tenho notícias urgentes para o Sr. Hightower.}
+{141}{}{O que você está fazendo aqui? Já estou fora do serviço. Vá incomodar outra pessoa.}
+{142}{}{Eu esperava que o seu couro imprestável aparecesse por aqui um dia! Guardas!}

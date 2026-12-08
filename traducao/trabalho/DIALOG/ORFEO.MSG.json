@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/ORFEO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Orfeo, a Senior Member of the Children of the Cathedral.",
+   "pt": "Você vê Orfeo, um Membro Sênior da Prole da Catedral."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ah. A new convert. Welcome.",
+   "pt": "Ah. Uma nova conversão. Boas-vindas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Me kill!!!",
+   "pt": "Eu matar!!!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I am not a convert!",
+   "pt": "Não vim me converter!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Thank you, Brother.",
+   "pt": "Agradeço, irmão."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Then we shall take care of that problem shortly.",
+   "pt": "Então cuidaremos desse problema em breve."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "We must first cleanse you from the impurities of the wastelands. Come.",
+   "pt": "Primeiro precisamos purificar você das impurezas dos Ermos. Venha."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "We will cleanse you!",
+   "pt": "Vamos purificar você!"
+  }
+ ]
+}

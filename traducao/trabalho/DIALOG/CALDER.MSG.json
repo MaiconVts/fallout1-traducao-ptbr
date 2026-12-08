@@ -1,0 +1,768 @@
+{
+ "arquivo": "DIALOG/CALDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a teenager.",
+   "pt": "Você vê um adolescente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You! You did it! When I grow up I'm gonna get you!\r\n I'm gonna hunt you down and kill you! You killed them\r\n all! Aaaaaalllll! [Uncontrolled sobbing].",
+   "pt": "Você! Foi você! Quando eu crescer, vou pegar você! Vou caçar você e matar você! Você matou todos eles! Todooooos! [Soluços incontroláveis]."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It was the only way. The only way to stop them.",
+   "pt": "Era o único jeito. O único jeito de detê-los."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "How in Hell did you survive the nuke?",
+   "pt": "Como diabos você sobreviveu à bomba nuclear?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It's a lie, kid. I didn't do it!",
+   "pt": "É mentira, garoto. Eu não fiz isso!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You'd better go find a doctor, kid. You've got radiation sickness.",
+   "pt": "É melhor você procurar um médico, garoto. Você está com envenenamento por radiação."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You know kid, I don't need some tough guy trying to take me out twenty years down the road. Say good-night, brat.",
+   "pt": "Sabe, garoto, não preciso de um valentão querendo me eliminar daqui a vinte anos. Diga boa-noite, pirralho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I heard about you. You run around the Wastes killing kids! Help! Nightkin!",
+   "pt": "Ouvi falar de você. Você anda pelos Ermos matando crianças! Socorro! Nightkin!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You're mistaken, child. I'm a good man.",
+   "pt": "Você se engana, criança. Sou uma boa pessoa."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yeah, and if you don't shut up, you won't live long enough to have nightmares.",
+   "pt": "É, e se você não calar a boca, não vai viver o bastante para ter pesadelos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I ain't here to bother you kid, so just be quiet.",
+   "pt": "Não vim aqui para incomodar você, garoto, então fique quieto."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I do what? They not just small guys?",
+   "pt": "Eu fazer o quê? Eles não ser só gente pequena?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Okay. I'll be quiet. But I hope the Nightkin get you!",
+   "pt": "Tá bom. Vou ficar quieto. Mas espero que os Nightkin peguem você!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nightkin! Nightkin!",
+   "pt": "Nightkin! Nightkin!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Maybe it was someone else. But if it was you, I'll find you one day when I get older, and I'll make you pay!",
+   "pt": "Talvez tenha sido outra pessoa. Mas se foi você, um dia eu encontro você, quando eu for mais velho, e você vai pagar!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hello, sir. Do you need a meditation flower?",
+   "pt": "Olá, senhor. Quer uma flor de meditação?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hello, ma'am. Do you need a meditation flower?",
+   "pt": "Olá, senhora. Quer uma flor de meditação?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Child, has anything interesting happened here lately?",
+   "pt": "Criança, aconteceu alguma coisa interessante por aqui ultimamente?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Of course, child.",
+   "pt": "Claro, criança."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Flower pretty?",
+   "pt": "Flor bonita?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Get that weed out of my face, you little brat!",
+   "pt": "Tire esse mato da minha cara, seu pirralho!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I heard Father Morpheus had a visit from the Master himself. He's real happy right now.",
+   "pt": "Ouvi dizer que o Padre Morpheus recebeu uma visita do próprio Mestre. Ele está superfeliz agora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'll bet.",
+   "pt": "Aposto que sim."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Flower pretty?",
+   "pt": "Flor bonita?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Get that weed out of my face, you little brat!",
+   "pt": "Tire esse mato da minha cara, seu pirralho!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Father Lasher says I have to keep my big mouth shut. He's no fun!",
+   "pt": "O Padre Lasher diz que eu tenho que manter a boca grande fechada. Ele é um chato!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "C'mon kid. Surely, you've seen something!",
+   "pt": "Vamos, garoto. Com certeza você viu alguma coisa!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Father Lasher?",
+   "pt": "Padre Lasher?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Fun good.",
+   "pt": "Diversão boa."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sounds like he and I have a lot in common.",
+   "pt": "Parece que ele e eu temos muito em comum."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That's great! May the Master bless you. [He hands you a flower.]",
+   "pt": "Que ótimo! Que o Mestre abençoe você. [Ele lhe entrega uma flor.]"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Aw! You're no fun. Maybe I should tell the Nightkin about you!",
+   "pt": "Ah! Você é um chato! Talvez eu devesse contar aos Nightkin sobre você!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "The Nightkin are my friends.",
+   "pt": "Os Nightkin são meus amigos."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You're a little too young to understand how much fun I can be.",
+   "pt": "Você é novo demais para entender como eu posso ser divertido."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Go ahead. And I'll tell them about you.",
+   "pt": "Pode contar. E eu conto a eles sobre você."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You start telling anyone about me, kid, and you're dead!",
+   "pt": "Se você começar a falar de mim para alguém, garoto, está morto!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Sure is. I picked it myself from a grove across town. Well, it was nice meeting you. May the Master bless you.",
+   "pt": "É mesmo. Eu mesmo a colhi num bosque do outro lado da cidade. Bem, foi um prazer conhecer você. Que o Mestre abençoe você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What'd I do? What'd I do?!",
+   "pt": "O que eu fiz? O que eu fiz?!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Are you sure you don't want a flower?",
+   "pt": "Tem certeza de que não quer uma flor?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'll take it if you tell me what's going on around here.",
+   "pt": "Eu aceito se você me contar o que anda acontecendo por aqui."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Fine. I'll take it.",
+   "pt": "Tudo bem. Eu aceito."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Sorry kid. I'm not a flower kinda guy.",
+   "pt": "Desculpe, garoto. Não sou do tipo que gosta de flor."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Sorry kid. You're a little too young to be giving me flowers.",
+   "pt": "Desculpe, garoto. Você é novo demais para me dar flores."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I dunno. Why you ask?",
+   "pt": "Sei lá. Por que você pergunta?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I can't tell you that! The Nightkin would eat me!",
+   "pt": "Não posso contar isso! Os Nightkin me comeriam!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "He's my teacher. He says every lash we receive brings us closer to the Master!",
+   "pt": "Ele é o meu professor. Ele diz que cada chibatada que levamos nos aproxima do Mestre!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What a charming man. We really must talk.",
+   "pt": "Que homem encantador. Precisamos mesmo conversar."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Don't believe him kid.",
+   "pt": "Não acredite nele, garoto."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Where is this bastard? I'll kill him.",
+   "pt": "Cadê esse desgraçado? Eu vou matar ele."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Teacher? What need teacher?",
+   "pt": "Professor? Pra que precisar de professor?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "And you still haven't learned when to shut up? You must have dung for brains, kid.",
+   "pt": "E você ainda não aprendeu a hora de calar a boca? Você deve ter esterco no lugar do cérebro, garoto."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Uh, bye!",
+   "pt": "Hã, tchau!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yeah. It is. Well good-bye_ ur_ may the Master bless you!",
+   "pt": "É, é sim. Bem, tchau... hã... que o Mestre abençoe você!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "But the Nightkin like me! They told me that if anyone bothered me, they'd kill 'em. So there!",
+   "pt": "Mas os Nightkin gostam de mim! Eles disseram que, se alguém me incomodar, eles matam. Então pronto!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I heard there's a secret passage around here, but I haven't\r\n found it yet. Supposed to be real dangerous. Only\r\n Morpheus and the Nightkin are allowed there.\r\n Well, I'd better go. Praise the Master!",
+   "pt": "Ouvi dizer que existe uma passagem secreta por aqui, mas ainda não achei. Dizem que é perigosíssima. Só Morpheus e os Nightkin podem ir lá. Bem, é melhor eu ir. Louvado seja o Mestre!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "That's too bad. May the Master bless you anyway.",
+   "pt": "Que pena. Que o Mestre abençoe você mesmo assim."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Please don't tell him I said anything to you! Please!",
+   "pt": "Por favor, não diga a ele que eu falei alguma coisa! Por favor!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Don't worry. When I'm through with him, he won't remember a thing.",
+   "pt": "Não se preocupe. Quando eu terminar com ele, ele não vai se lembrar de nada."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I won't. I promise.",
+   "pt": "Não vou. Prometo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Mind your own business, kid.",
+   "pt": "Cuide da sua vida, garoto."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Rar! What you say?",
+   "pt": "Rar! O que você dizer?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Life is tough. Learn to take it, kid, and quit whining.",
+   "pt": "A vida é dura. Aprenda a aguentar, garoto, e pare de choramingar."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "But I must! I must! Disbelief is pain!",
+   "pt": "Mas eu preciso! Eu preciso! Descrença é dor!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Please don't! He loves me! He's the only one who does.",
+   "pt": "Por favor, não faça isso! Ele gosta de mim! É o único que gosta."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "That's okay, I guess. May the Master bless you. Bye.",
+   "pt": "Tudo bem, acho. Que o Mestre abençoe você. Tchau."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Thank you! Oh thank you! May the Master bless you. Bye.",
+   "pt": "Obrigado! Ah, obrigado! Que o Mestre abençoe você. Tchau."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Okay I will . . . (sniff) Maybe Father Lasher will be more kind to me after the Master takes over the world.",
+   "pt": "Tá bom, eu vou... (fungada) Talvez o Padre Lasher seja mais gentil comigo depois que o Mestre dominar o mundo."
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "And when's the Master going to take over the world?",
+   "pt": "E quando é que o Mestre vai dominar o mundo?"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "Tell me more about this, kid.",
+   "pt": "Conte-me mais sobre isso, garoto."
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "He won't be. He'll get worse. But if you're smart, make yourself her favorite and he'll let you torture the new kids that come in.",
+   "pt": "Não vai. Vai ficar pior. Mas se você for esperto, vire o favorito dele, e ele deixa você torturar as crianças novas que chegarem."
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "Ugh! Me like kindness.",
+   "pt": "Ugh! Eu gostar de bondade."
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Soon, or so they tell me. We're going to have peace, and unity and the Holy Flame will be lit. And maybe Father Morpheus won't be quite so loud, either.",
+   "pt": "Em breve, ou foi o que me disseram. Vamos ter paz, e unidade, e a Chama Sagrada será acesa. E talvez o Padre Morpheus não fique tão barulhento também."
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Father Morpheus?",
+   "pt": "Padre Morpheus?"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Loud sucks!",
+   "pt": "Barulho ser ruim!"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Uh, I really don't know very much. Honest. Bless the Master! Bye!",
+   "pt": "Hã, eu não sei muita coisa, de verdade. Juro. Louvado seja o Mestre! Tchau!"
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "Hi. How are you?",
+   "pt": "Oi. Como vai?"
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "Fine, kid. What's the good news?",
+   "pt": "Bem, garoto. Quais são as boas novas?"
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Okay. So you got any dirt for your old friend?",
+   "pt": "Tá. Então você tem alguma fofoca para o seu velho amigo?"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Pretty good. How about you?",
+   "pt": "Muito bem. E você?"
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "I dunno. Bored.",
+   "pt": "Sei lá. Entediado."
+  },
+  {
+   "i": 84,
+   "n": 185,
+   "som": "",
+   "en": "I feel lousy. Do you know how long it's been since I killed anything?",
+   "pt": "Estou péssimo. Sabe há quanto tempo eu não mato nada?"
+  },
+  {
+   "i": 85,
+   "n": 186,
+   "som": "",
+   "en": "Uh, hello.",
+   "pt": "Hã, olá."
+  },
+  {
+   "i": 86,
+   "n": 187,
+   "som": "",
+   "en": "Hello kid. Can you tell me what this place is about?",
+   "pt": "Olá, garoto. Pode me dizer do que se trata este lugar?"
+  },
+  {
+   "i": 87,
+   "n": 188,
+   "som": "",
+   "en": "Hi kid. What're you doing in this joint?",
+   "pt": "Oi, garoto. O que você está fazendo neste buraco?"
+  },
+  {
+   "i": 88,
+   "n": 189,
+   "som": "",
+   "en": "Hi kid. How're you doing?",
+   "pt": "Oi, garoto. Como vai?"
+  },
+  {
+   "i": 89,
+   "n": 190,
+   "som": "",
+   "en": "Out of my face, brat, or I'll turn you into a belt!",
+   "pt": "Sai da minha frente, pirralho, ou eu te transformo em cinto!"
+  },
+  {
+   "i": 90,
+   "n": 191,
+   "som": "",
+   "en": "Hello? Rhyme with yellow! Funny!",
+   "pt": "Oi? Rima com boi! Engraçado!"
+  },
+  {
+   "i": 91,
+   "n": 192,
+   "som": "",
+   "en": "This is the Cathedral of the Children of the Cathedral.\r\n I don't know why they say Cathedral twice. We worship the\r\n Master, and we yell a lot about Peace and Unity.\r\n It sounds kind of dumb, but the Master's real smart,\r\n so I guess it must be okay.",
+   "pt": "Esta é a Catedral da Prole da Catedral. Não sei por que dizem Catedral duas vezes. Nós adoramos o Mestre e gritamos muito sobre Paz e Unidade. Parece meio bobo, mas o Mestre é muito inteligente, então acho que deve estar certo."
+  },
+  {
+   "i": 92,
+   "n": 193,
+   "som": "",
+   "en": "Tell me more about the Master.",
+   "pt": "Conte-me mais sobre o Mestre."
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "Sounds dumb to me, too. What are you doing here?",
+   "pt": "Para mim também parece bobo. O que você faz aqui?"
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Don't talk about your elders that way, okay?",
+   "pt": "Não fale assim dos mais velhos, tá?"
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "What kind of a brainwashed little fool are you? You're going to grow up to be one of these zombies! I should kill you now!",
+   "pt": "Que tipo de bobinho de cérebro lavado é você? Você vai crescer e virar um desses zumbis! Eu devia matar você agora mesmo!"
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "I give out flowers. Every petal is peace, and the stem is unity. Or are the petals unity and the stem peace? Oh no, I don't remember! Do you want one?",
+   "pt": "Eu distribuo flores. Cada pétala é a paz, e o caule é a unidade. Ou as pétalas são a unidade e o caule é a paz? Ah, não, não lembro! Quer uma?"
+  },
+  {
+   "i": 97,
+   "n": 198,
+   "som": "",
+   "en": "I'll take one if you tell me what's going on around here.",
+   "pt": "Aceito uma se você me contar o que anda acontecendo por aqui."
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Screw peace. Screw unity. And get that flower out of my face!",
+   "pt": "Que se dane a paz. Que se dane a unidade. E tire essa flor da minha cara!"
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "Father Lasher says I shouldn't talk to strangers . . . until we have Unity, of course; then nobody'll be a stranger. Bye!",
+   "pt": "O Padre Lasher diz que não devo falar com estranhos... até termos a Unidade, é claro; aí ninguém mais vai ser estranho. Tchau!"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "I'm okay. At least until Father Lasher's next lesson.",
+   "pt": "Estou bem. Pelo menos até a próxima lição do Padre Lasher."
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "Maybe if you studied harder, the lessons wouldn't be so bad.",
+   "pt": "Talvez, se você estudasse com mais afinco, as lições não seriam tão ruins."
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "Tell me more about Father Lasher.",
+   "pt": "Conte-me mais sobre o Padre Lasher."
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "What kind of lesson?",
+   "pt": "Que tipo de lição?"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Stop whining, you little brat, and be grateful that somebody's bothering to teach you!",
+   "pt": "Pare de choramingar, seu pirralho, e agradeça por alguém se dar ao trabalho de ensinar você!"
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "I never do good enough! Never!",
+   "pt": "Nunca me saio bem o bastante! Nunca!"
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "[done]",
+   "pt": "[pronto]"
+  }
+ ]
+}

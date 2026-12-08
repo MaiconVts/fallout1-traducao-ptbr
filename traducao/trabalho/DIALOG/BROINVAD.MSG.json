@@ -1,0 +1,117 @@
+{
+ "arquivo": "DIALOG/BROINVAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "I'm here to kick ass and chew bubble gum. I'm all out of gum.",
+   "pt": "Vim aqui para chutar traseiros e mascar chiclete. E o chiclete acabou."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The Brotherhood is praying for our success, sir.",
+   "pt": "A Irmandade está rezando pelo nosso sucesso, senhor."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Let's move out.",
+   "pt": "Vamos avançar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Maintain your tactical presence, sir.",
+   "pt": "Mantenha a presença tática, senhor."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We'd better get going.",
+   "pt": "É melhor irmos andando."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No time to chat, sir.",
+   "pt": "Sem tempo para conversa, senhor."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm here to kick ass and chew bubble gum. I'm all out of gum.",
+   "pt": "Vim aqui para chutar traseiros e mascar chiclete. E o chiclete acabou."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The Brotherhood is praying for our success, ma'am.",
+   "pt": "A Irmandade está rezando pelo nosso sucesso, senhora."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Let's move out.",
+   "pt": "Vamos avançar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Maintain your tactical presence, ma'am.",
+   "pt": "Mantenha a presença tática, senhora."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "We'd better get going.",
+   "pt": "É melhor irmos andando."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "No time to chat, ma'am.",
+   "pt": "Sem tempo para conversa, senhora."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Good, you're here. Let's torch this place.",
+   "pt": "Ótimo, você chegou. Vamos queimar este lugar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "There is something wrong about this room.",
+   "pt": "Tem algo errado com esta sala."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This place is starting to give me the heebee-jeebies.",
+   "pt": "Este lugar está começando a me dar arrepios."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Time for us to head back to the Brotherhood now.",
+   "pt": "Hora de voltarmos para a Irmandade."
+  }
+ ]
+}

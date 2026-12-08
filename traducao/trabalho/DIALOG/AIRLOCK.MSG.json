@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/AIRLOCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This vault looks particularly scavenged. You\r\n think to yourself that nothing of value could\r\n possibly remain.",
+   "pt": "Este Refúgio foi especialmente vasculhado. Você conclui que não deve ter sobrado nada de valor."
+  }
+ ]
+}

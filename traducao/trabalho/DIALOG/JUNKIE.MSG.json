@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/JUNKIE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a junkie.",
+   "pt": "Você vê um viciado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Look at the colors!",
+   "pt": "Olha só as cores!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Ohhhhh wowwwwwww!  I'm eating my own face...",
+   "pt": "Ohhhhh uauuuuu! Estou comendo a minha própria cara..."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Mother?",
+   "pt": "Mãe?"
+  }
+ ]
+}

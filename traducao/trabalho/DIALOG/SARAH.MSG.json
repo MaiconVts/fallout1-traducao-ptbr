@@ -1,0 +1,173 @@
+{
+ "arquivo": "DIALOG/SARAH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Oh, my god! You killed him!",
+   "pt": "Ai, meu Deus! Você o matou!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Tough luck.",
+   "pt": "Azar o dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "He was my enemy. I had to kill him.",
+   "pt": "Ele era meu inimigo. Eu tive que matá-lo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm sorry. I didn't know that he was so close to you.",
+   "pt": "Sinto muito. Eu não sabia que ele era tão próximo de você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You didn't have to kill him! [Sarah sobs.] Leave me alone.",
+   "pt": "Você não precisava matá-lo! [Sarah soluça.] Me deixe em paz."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "He was my lover. He was my best friend. I can't believe that you\r\n did that to him.",
+   "pt": "Ele era meu amor. Era meu melhor amigo. Não acredito que você fez isso com ele."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Again, I apologize. How could I tell that he meant so much to you?\r\n Look at him. He's a mutant.",
+   "pt": "De novo, peço desculpas. Como eu ia saber que ele significava tanto para você? Olhe só para ele. É um mutante."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm going to kill all of his kind.",
+   "pt": "Vou matar todos da espécie dele."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "He was a human being. The only way he could survive was by being dipped.\r\n You killed him.",
+   "pt": "Ele era um ser humano. A única forma de ele sobreviver era sendo mergulhado. Você o matou."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpe."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oh, well. At least it's one guy for my kill counter.",
+   "pt": "Ah, bem. Pelo menos é mais um para o meu placar de mortes."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Asshole.",
+   "pt": "Babaca."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What are you doing out of your protective cell?",
+   "pt": "O que você está fazendo fora da sua cela de proteção?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Zug-zug!",
+   "pt": "Zug-zug!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Walking around.",
+   "pt": "Dando uma volta."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm not a prisoner here.",
+   "pt": "Eu não sou prisioneira aqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No thanks, I already have a boyfriend.",
+   "pt": "Não, obrigada, eu já tenho namorado."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You should be in your cell. The guards are keeping us here for our\r\n protection. The robots have been programmed to attack unescorted normals.\r\n Once I've been dipped, I'll be able to spend time helping the Unity.",
+   "pt": "Você deveria estar na sua cela. Os guardas mantêm a gente aqui para a nossa proteção. Os robôs foram programados para atacar normais sem escolta. Depois que eu for mergulhada, vou poder passar o tempo ajudando a Unidade."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yeah, okay. Whatever. Have fun.",
+   "pt": "Tá, tudo bem. Tanto faz. Divirta-se."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You want to do that?",
+   "pt": "Você quer fazer isso?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Of course, it's the best chance humanity has to survive.",
+   "pt": "Claro, é a melhor chance de sobrevivência da humanidade."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Wow! I think you could get into a lot of trouble. Please don't\r\n hang out near me.",
+   "pt": "Nossa! Acho que você pode se meter em muita encrenca. Por favor, não fique por perto."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Can you excuse us, we're talking here!",
+   "pt": "Dá licença, estamos conversando aqui!"
+  }
+ ]
+}

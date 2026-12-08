@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/MRHANDYA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a broken robot.",
+   "pt": "Você vê um robô quebrado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a functional robot.",
+   "pt": "Você vê um robô funcionando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You fix the broken robot. It immediately powers up\r\n and comes to life.",
+   "pt": "Você conserta o robô quebrado. Ele liga na hora e ganha vida."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The repairs are beyond your skills.",
+   "pt": "Os reparos estão além das suas habilidades."
+  }
+ ]
+}

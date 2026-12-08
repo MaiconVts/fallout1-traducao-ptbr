@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/COMPUTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is a badly worn-out desk with a dusty, cracked computer\r\n seated precariously atop it.",
+   "pt": "Esta é uma mesa muito gasta, com um computador empoeirado e rachado equilibrado precariamente em cima."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The computer looks badly damaged and unrepairable.",
+   "pt": "O computador parece muito danificado e sem conserto."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Many circuits are fried from an EMP burst.",
+   "pt": "Muitos circuitos estão fritos por um pulso eletromagnético."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It doesn't work.",
+   "pt": "Não funciona."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You slice your hands on the case.",
+   "pt": "Você corta as mãos na carcaça."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "arquivo": "DIALOG/HGENFARM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a farmer.",
+   "pt": "Você vê um fazendeiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I need better soil.",
+   "pt": "Preciso de um solo melhor."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I'm not hiring.",
+   "pt": "Não estou contratando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't need more water, please leave.",
+   "pt": "Não preciso de mais água, por favor, vá embora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This soil is too hard.",
+   "pt": "Este solo é duro demais."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "These stupid plants aren't going to survive.",
+   "pt": "Essas plantas idiotas não vão sobreviver."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Why did I become a farmer?",
+   "pt": "Por que fui virar fazendeiro?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Those mutts better not be pissing on my crops.",
+   "pt": "É bom aqueles vira-latas não estarem mijando nas minhas plantações."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I hate dogs!",
+   "pt": "Eu odeio cachorros!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I hate dogs! Uh, except yours.",
+   "pt": "Eu odeio cachorros! Ah, exceto o seu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This isn't your home.",
+   "pt": "Aqui não é a sua casa."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What? Do you go around bothering everyone?",
+   "pt": "O quê? Você vai por aí incomodando todo mundo?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What a day. I'm exhausted.",
+   "pt": "Que dia. Estou exausto."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'll call the police.",
+   "pt": "Vou chamar a polícia."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm tired. Please leave.",
+   "pt": "Estou cansado. Por favor, vá embora."
+  }
+ ]
+}

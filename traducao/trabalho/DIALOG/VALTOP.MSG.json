@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/VALTOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This is the Operations room. All command and control operations\r\n are performed here. These people are the leaders of the Vault.",
+   "pt": "Esta é a sala de Operações. Todas as operações de comando e controle são feitas aqui. Estas pessoas são os líderes do Refúgio."
+  }
+ ]
+}

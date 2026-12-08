@@ -1,0 +1,159 @@
+{
+ "arquivo": "DIALOG/JARVIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The man tosses about fitfully.",
+   "pt": "O homem se revira, inquieto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Oohhh . . .",
+   "pt": "Oohhh..."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a pale, wiry young man.",
+   "pt": "Você vê um jovem pálido e magro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see Jarvis, the younger brother of Seth.",
+   "pt": "Você vê Jarvis, o irmão mais novo de Seth."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello. I'm sorry, but I'm not feeling too well right now.\r\n Please, if you can help find a way to fight the radscorpions,\r\n talk to my brother, Seth.",
+   "pt": "Olá. Sinto muito, mas não estou me sentindo muito bem agora. Por favor, se puder ajudar a achar um jeito de combater os Escorpiões Radioativos, fale com o meu irmão, Seth."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Thank you so much for helping me. My name is Jarvis, and I'm\r\n Seth's younger brother. Please, if there's anything you need to\r\n know, just ask.",
+   "pt": "Muito obrigado por me ajudar. Meu nome é Jarvis, sou o irmão mais novo do Seth. Por favor, se precisar saber de alguma coisa, é só perguntar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hello again. Can I help you with something?",
+   "pt": "Olá de novo. Posso ajudar com alguma coisa?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can you tell me more about your brother?",
+   "pt": "Pode me falar mais sobre o seu irmão?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Tell me a bit about the town.",
+   "pt": "Fale um pouco sobre a cidade."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Just chatting, thanks.",
+   "pt": "Só batendo papo, valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Seth's a very good fighter. He's very determined. A little too much,\r\n sometimes. Still, he's devoted to the welfare of our village.",
+   "pt": "Seth é um ótimo lutador. É muito determinado. Às vezes até demais. Mesmo assim, é dedicado ao bem-estar da nossa vila."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, Shady Sands was founded by a great ancestor of our current\r\n leader, Aradesh. He could tell you more of the story. We have a\r\n well and irrigation, so we do well for ourselves.",
+   "pt": "Bom, Shady Sands foi fundada por um grande ancestral do nosso atual líder, Aradesh. Ele poderia contar mais da história. Temos poço e irrigação, então vivemos bem."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This man is suffering from a virulent poison.",
+   "pt": "Este homem sofre de um veneno virulento."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You can't figure out what is affecting this man.",
+   "pt": "Você não consegue descobrir o que está afetando este homem."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This man is suffering from radscorpion venom.",
+   "pt": "Este homem sofre de veneno de Escorpião Radioativo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You can't figure out what is affecting this man.",
+   "pt": "Você não consegue descobrir o que está afetando este homem."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That skill won't help here.",
+   "pt": "Essa perícia não ajuda aqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Over the next few minutes, the man shows definite\r\n improvement.",
+   "pt": "Nos minutos seguintes, o homem apresenta uma melhora nítida."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sef is brover?",
+   "pt": "Sef é irmão?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Dis pwace?",
+   "pt": "Esse lugá?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Duh.",
+   "pt": "Duh."
+  },
+  {
+   "i": 21,
+   "n": 200,
+   "som": "",
+   "en": "You gain 400 experience points for curing Jarvis of his poisoning.",
+   "pt": "Você ganha 400 pontos de experiência por curar o envenenamento de Jarvis."
+  }
+ ]
+}

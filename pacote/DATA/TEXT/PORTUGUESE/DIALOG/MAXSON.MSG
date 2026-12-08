@@ -1,0 +1,331 @@
+{100}{}{Você vê o General Maxson.}
+{101}{}{Qual é, de verdade, a razão de ser da Irmandade?}
+{102}{}{Aposto que você sabe muito da história da Irmandade.}
+{103}{}{Ouviu algum boato interessante?}
+{104}{}{Tenho uma informação para relatar.}
+{105}{}{É só isso. Valeu.}
+{106}{Gen_1}{Olá, jovem. Cabbot disse que você queria falar comigo. Olha, eu estou... estou com a agenda lotada agora, então eu... eu te ajudo, desde que você não comece a ficar de lenga-lenga. Sabe como é, forasteiro é assim, vive tagarelando... Hehehe. Um pouco como eu, né?}
+{107}{}{Forasteiros? O que quer dizer com isso?}
+{108}{}{Que tal umas perguntas, então?}
+{109}{Gen_2}{Não posso. Eu só presido essas reuniões intermináveis. São quatro Anciões e eu, entende? Separo briga e desempato votação. Agora, se os quatro votarem para ficar coçando o nariz enquanto um exército invade isto aqui e nos dá uma surra coletiva, não tem muito o que eu possa fazer.}
+{110}{}{Ah, tudo bem.}
+{111}{}{Que droga. Por que você não faz alguma coisa?}
+{112}{Gen_2a}{Tradição. É difícil mudar os nossos costumes. Agora, se os Anciões tivessem informação concreta, talvez saíssem da inércia e fizessem alguma coisa.}
+{113}{Gen_3}{Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos.}
+{114}{}{Por que eu?}
+{115}{}{Que honra. Que tal umas daquelas perguntas agora?}
+{116}{Gen_4}{Porque precisamos fazer alguma coisa. Há um exército se reunindo, as caravanas do Hub estão sumindo, e os nossos batedores não estão dando conta do recado, isso eu garanto. Então, pela primeira vez, os Anciões fizeram alguma coisa e concluíram que a pessoa de fora certa poderia ter algo a oferecer. Essa pessoa é você... Esperamos.}
+{117}{}{Que exército?}
+{118}{}{E essas caravanas desaparecidas?}
+{119}{}{Hmm. Acho que ainda tenho outras coisas a perguntar, então.}
+{120}{}{Qual é o problema com os batedores?}
+{121}{}{Tenho uma informação que talvez lhe interesse.}
+{122}{Gen_5}{Quando soubemos das caravanas desaparecidas, mandamos alguns batedores para o leste e para o norte. Os que foram para o norte nunca voltaram. Um voltou do leste. Falou de umas vinte criaturas estranhas, só músculo, com olhos em chamas. Os Anciões não estão fazendo nada, mas eu já estou me preparando mesmo assim.}
+{123}{}{Vinte não é um exército. Por que está preocupado?}
+{124}{}{Parece que o seu homem tomou sol demais.}
+{125}{}{Vou fazer o que puder.}
+{126}{}{Ele disse em que parte do leste?}
+{127}{}{Tenho uma informação que talvez lhe interesse.}
+{128}{Gen_6}{Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento.}
+{129}{}{Parece que você precisa mais de mim do que eu de você.}
+{130}{}{Desculpe.}
+{131}{Gen_7}{Chega. Avisei aos Anciões que trazer alguém de fora podia dar problema. (aos gritos, para o lado) Guardas! Tem alguém aqui que precisa de um tempo quieto para aprender boas maneiras.}
+{132}{Gen_8}{Você veio de fora, mas espero que aprenda os nossos costumes. Estarei de olho. Agora, faça as suas perguntas.}
+{133}{Gen_9}{Ótimo. Mais alguma coisa que precise perguntar?}
+{134}{Gen_10}{No fundo das montanhas. Ele não soube ser mais específico.}
+{135}{}{Que pena. Posso fazer mais algumas perguntas?}
+{136}{}{E ao norte?}
+{137}{}{Pode falar.}
+{138}{Gen_11a}{Claro, manda ver.}
+{139}{Gen_11b}{Claro.}
+{140}{Gen_11c}{Diga.}
+{141}{Gen_12}{Tenho um pressentimento de que há uma força pequena no leste e uma bem maior no norte. Os Anciões estão acumulando poeira porque nenhum dos batedores voltou do norte. Não posso fazer nada além de observar.}
+{142}{}{Bem, vou fazer o que puder.}
+{143}{}{Por que você não faz alguma coisa?}
+{144}{}{Acho que me meti em coisa grande demais. Pode me tirar dessa.}
+{145}{}{Tenho informações sobre isso.}
+{146}{Gen_13}{Bem, os Comerciantes do Hub nos contaram que um monte de caravanas sumiu a caminho do norte. Acho que há um exército nas montanhas, mas os Anciões, bem, não querem agir enquanto não tiverem certeza.}
+{147}{}{Onde elas desapareceram?}
+{148}{}{Você não é o Alto Ancião? Por que não faz alguma coisa?}
+{149}{}{Você não fez nada?}
+{150}{}{Tenho informações sobre isso.}
+{151}{Gen_14}{Ouvi dizer que as caravanas sumiram na ponta sul das montanhas a leste. Imagino que os comerciantes do Hub possam lhe contar mais.}
+{152}{}{Valeu. Tenho mais algumas perguntas, se não se importa.}
+{153}{}{Valeu. Falo com você mais tarde.}
+{154}{}{Tenho informações sobre isso.}
+{155}{Gen_15g}{Até mais, Iniciante. Você não é tão ruim assim... para quem veio de fora.}
+{156}{Gen_15n}{Adeus, Iniciante.}
+{157}{Gen_15b}{Adeus!}
+{158}{Gen_16}{Eu cresci isolado demais aqui. Imagine passar a vida inteira num lugar pequeno e depois ter que sair para o mundo.}
+{159}{}{Bem, na verdade...}
+{160}{}{Acho que estou destinado a ser o seu batedor, então.}
+{161}{}{Ou seja, como eles não saíram de lá, sobra para mim o seu trabalho sujo. Esqueça.}
+{162}{Gen_17}{Então você entende o problema. Para sobreviver, precisamos de alguém que conheça o lado de fora. Como você.}
+{163}{}{Está bem, eu faço.}
+{164}{}{Já tenho os meus próprios problemas. Passo.}
+{165}{Gen_18}{Bem... com o que eu acho que vem por aí, não temos tempo para quem não vai... contribuir. Ou você trabalha com a gente, ou vai dar uma volta.}
+{166}{}{Bem, se você coloca assim, eu entro.}
+{167}{}{Parece um bom dia para um passeio.}
+{168}{Gen_19}{A escolha é sua. Espero que consiga viver com ela.}
+{169}{Gen_20}{O quê? É quem nós somos e aquilo por que vivemos. São ideais. Conforme passar mais tempo conosco, espero que você entenda.}
+{170}{}{Sim, mas o que vocês fazem de fato?}
+{171}{}{Não tenho muita certeza disso.}
+{172}{Gen_21}{O nosso objetivo principal é sobreviver. Os Escribas copiam projetos antigos de armas ou criam novos, e os Cavaleiros fabricam as armas a partir deles. A maioria das armas vem de nós.}
+{173}{}{Vocês trocam as armas com o Hub?}
+{174}{}{É só isso que vocês fazem?}
+{175}{}{Faz sentido. Há mais algumas coisas que preciso perguntar.}
+{176}{Gen_22}{É assim que conseguimos os nossos suprimentos.}
+{177}{}{Certo, entendi. Há mais algumas coisas que preciso perguntar.}
+{178}{}{Certo. Mas preciso ir agora.}
+{179}{}{Não estou com muita certeza disso.}
+{180}{Gen_23}{Só isso? É muito importante. É fundamental para a nossa sobrevivência.}
+{181}{}{Tanto faz. Preciso fazer mais algumas perguntas.}
+{182}{}{Pois é, é uma bobagem.}
+{183}{}{Certo, valeu. Mas eu preciso mesmo ir agora.}
+{184}{Gen_26}{Então trate de ter certeza. Porque a dúvida vai acabar matando você.}
+{185}{}{Quanto mais eu souber, mais certeza vou ter.}
+{186}{Gen_28}{Olha, não tenho tempo para uma história tão longa agora. Tome. Todos nós crescemos com isto.}
+{187}{Gen_29n}{Há boatos sobre as caravanas desaparecidas no Hub, e também sobre o estranho exército que está se formando nas montanhas do leste.}
+{188}{}{Certo.}
+{189}{}{Que exército?}
+{190}{}{E essas caravanas desaparecidas?}
+{191}{}{Tenho informações sobre isso.}
+{192}{Gen_29b}{Eu não dou crédito a boatos.}
+{193}{Gen_30}{Ahh... Olá de novo, Iniciante. As coisas estão indo bem?}
+{194}{}{Muito bem. Posso fazer mais algumas perguntas?}
+{195}{}{Bem, na verdade, está uma droga.}
+{196}{}{Sim, valeu, mas preciso ir.}
+{197}{Gen_32}{Lamento que não sejamos como você está acostumado, mas você poderia mostrar um pouco de autodisciplina.}
+{198}{}{Desculpe. Posso fazer mais algumas perguntas?}
+{199}{}{Por quê? Este lugar é uma piada?}
+{200}{}{Preciso ir. Tchau.}
+{201}{Gen_34}{O que diabos você quer agora?}
+{202}{}{Quero saber por que um idiota está no comando aqui.}
+{203}{}{Preciso fazer mais algumas perguntas.}
+{204}{}{Deixa para lá, valeu.}
+{205}{Gen_35}{O que você tem?}
+{206}{}{Desculpe, na verdade eu não tinha nada.}
+{207}{}{As caravanas do Hub estão sendo levadas por mutantes enormes e verdes. Eles estão reunindo um exército.}
+{208}{}{Há um grande exército ao norte, controlado por alguém chamado o Mestre.}
+{209}{Gen_36}{Você os viu? Isso pode finalmente fazer os Anciões agirem. Vou cuidar disso, obrigado!}
+{210}{Gen_38}{Hã... E o que ele pretende fazer com esse... exército dele?}
+{211}{}{Ele pretende dominar a Irmandade, o Hub, Junktown... todo mundo.}
+{212}{}{Quanto você vai pagar por essa informação?}
+{213}{Gen_39}{Finalmente! Isto vai tirar os Anciões da preguiça. Vamos fortificar a Fortaleza e pegar esses malditos mutantes de surpresa.}
+{214}{}{Não! Você não entende. Eles estão transformando pessoas em mutantes e acrescentando-as ao exército.}
+{215}{}{Certo.}
+{216}{Gen_40}{E daí?}
+{217}{}{E daí que, quando chegarem aqui, serão imparáveis. E têm armas avançadas, como a sua. Vocês não têm chance.}
+{218}{}{Bem, certo. Talvez se entrincheirar seja a coisa certa.}
+{219}{Gen_41}{Então qual é a sua alternativa?}
+{220}{}{Ajude-me a atacar a base do Mestre. Eu sei onde fica.}
+{221}{Gen_42}{Hmmm. Não é um plano ruim. Vou te dizer uma coisa: vou tentar enfiar isso na cabeça dos Anciões. Sem garantias, mas vou tentar.}
+{222}{Gen_43}{Então saia. Tenho trabalho a fazer.}
+{223}{Gen_44}{Um conjunto de prioridades e lealdades bem interessante o seu.}
+{224}{}{Minha lealdade é só comigo. 500 Hub Scripts. Pegue ou largue.}
+{225}{}{Ah... certo. Está bem, eu conto. Ele pretende dominar todo mundo e tudo.}
+{226}{Gen_44a}{Fechado. Precisamos da informação para salvar vidas.}
+{227}{}{Bem simples. Ele está transformando humanos em mutantes e tem armas avançadas. Pretende dominar tudo.}
+{228}{Gen_44b}{Bem, se ele conseguir, espero que você ache um lugar para gastar os seus Hub Scripts.}
+{229}{Gen_45}{Bem, que tal nada! Guardas, ponham este tolo para fora. Por Deus! Defenderemos a Irmandade sem a sua maldita ajuda.}
+{230}{Gen_46}{O que você pensa que está fazendo? Largue isso. Largue agora!}
+{231}{Gen_47}{Chega. Guardas! Levem este idiota daqui!}
+{232}{Gen_48}{Ei, ei, ei, ei! Calma aí. Pare com isso. Pare agora mesmo!}
+{233}{Gen_49}{Como eu disse...}
+{234}{Gen_50}{Eu disse...}
+{235}{Gen_51}{Eu não tenho o hábito de me repetir. Então abra bem os ouvidos.}
+{236}{Gen_52}{Olha, eu já disse. Não é culpa minha se você não entendeu.}
+{237}{Gen_52a}{É onde você está. Se quiser a versão longa, vá falar com Vree.}
+{238}{Gen_52b}{Mathia é o meu assistente.}
+{239}{Gen_53}{Ah, é um bom garoto, mesmo querendo ser Escriba.}
+{240}{Gen_54}{Vree é a Escriba-Chefe. Costuma ficar na Biblioteca, e adora conversar.}
+{241}{Gen_55}{Guardamos lá as especificações das armas e a nossa história.}
+{242}{Gen_56}{Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto.}
+{243}{Gen_58}{Hehehe. Um homem fino, bonito e íntegro. O cargo de Alto Ancião é mediar as reuniões entre os Anciões. Veja bem, há dois anos me convenceram a aceitar. Se eu soubesse na época...}
+{244}{Gen_59}{Bem, veja só, são quatro, e é só nisso que eles conseguem concordar. Nem se entendem se querem mijar, quanto mais em que penico mijar.}
+{245}{Gen_60}{Bem, é isso que você é. Os Iniciantes treinam e aprendem para se tornarem cavaleiros ou escribas.}
+{246}{Gen_61}{Bem, os Escribas copiam as especificações das armas. Temos informações que vêm desde o meu avô. Às vezes um escriba tem uma ideia nova para uma arma. Hehehe. Não acontece com frequência. Todos respondem a Vree.}
+{247}{Gen_62}{Os Cavaleiros fabricam as armas. E, quando está bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, Rhombus é o chefe dos Cavaleiros.}
+{248}{Gen_63}{Os Paladinos cuidam de toda a segurança e das atividades externas. Lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, rapaz, aqueles eram bons tempos.}
+{249}{Gen_64}{O Hub fica ao sudeste. Eles nos trocam comida e outras coisas pelas armas que fazemos aqui. Agora, se algum dia você for lá, fale com Butch Harris.}
+{250}{Gen_65}{Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles.}
+{251}{Gen_66}{São os principais com quem negociamos. Não são totalmente confiáveis, mas não são tão ruins quanto os outros.}
+{252}{Gen_67}{Não dá para confiar neles. Há alguns anos, ofereceram Água em troca de um estoque enorme de armas. Dissemos não, e sabe o que fizeram? Mandaram ladrões roubar as armas! Pegamos os sujeitos, mas os Anciões votaram contra ir ao Hub dar uma lição nos comerciantes.}
+{253}{Gen_68}{Holodiscos? Hmm? Faz tempo que não vejo um desses.}
+{254}{Gen_69}{Vree guarda isso em algum lugar da Biblioteca.}
+{255}{Gen_70}{Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder.}
+{256}{Gen_71}{Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar.}
+{257}{Gen_72}{Bem, acredito que haja um exército se reunindo ao norte e nas montanhas do leste, mas não tenho como provar. Os Anciões nem querem ouvir.}
+{258}{Gen_73}{Um bando de fanáticos religiosos, se quer saber. Acho que a igreja principal deles fica no Boneyard.}
+{259}{Gen_75}{Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga.}
+{260}{Gen_76}{Bem, não há muito o que contar. Nunca topei com nenhum deles. Ouvi dizer que são um problema para o povo de Adytum.}
+{261}{Gen_77}{É um povoado no Boneyard. Fui até lá... ah... faz muito tempo. Era uma missão de reconhecimento para os Anciões.}
+{262}{Gen_78}{Ah. Só mais um boato idiota. Uns dizem que é um monstro enorme de presas, outros dizem que é um vampiro.}
+{263}{Gen_79}{Ah, não sei nada sobre isso.}
+{264}{Gen_80}{O que foi isso? Não. Acho que nunca ouvi falar.}
+{265}{Gen_81a}{Sei lá, droga.}
+{266}{}{Surpreso de me ver? E deixar você ter toda a diversão?}
+{267}{}{Como você convenceu os Anciões?}
+{268}{Gen_82a}{Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente, meu amigo.}
+{269}{Gen_83}{O que você está fazendo aqui? Isto é para os Anciões.}
+{270}{}{Desculpe, já vou sair.}
+{271}{}{Não me importo, vou ficar.}
+{272}{Gen_84}{Bom, agora feche a porta ao sair.}
+{273}{Gen_84a}{Estou avisando: não interfira.}
+{274}{Gen_85}{Ha! Você esquece. Eu costumava ensinar isso.}
+{275}{Gen_86}{Ao contrário do que dizem, não queremos soldados sem cérebro nenhum.}
+{276}{Gen_87}{Bem, sugiro que fale com a minha assistente, Mathia, sobre isso.}
+
+
+{300}{}{Talvez você possa me dizer. Todo mundo aqui parece tenso. É como se estivessem se preparando para a guerra, mas ninguém sabe contra quem.}
+{301}{}{Você faz ideia do que está por trás do desaparecimento das caravanas?}
+{302}{}{Vou explorar a região ao norte e depois relatar o que encontrar.}
+{303}{}{Por 500 Tampas, eu vou ver o que está acontecendo lá.}
+{304}{}{Por 1000 Tampas, eu vou ver o que está acontecendo no norte.}
+{305}{}{Não sei se quero me envolver agora.}
+{306}{}{Seria possível arranjar armas melhores?}
+{307}{}{Só algumas perguntas antes.}
+{308}{}{Não, vejo você depois que descobrir o que está acontecendo lá.}
+{309}{}{Certo, tchau.}
+{310}{}{Como sabe que os seus batedores não desertaram?}
+{311}{}{Acredito que já topei com essas criaturas que você descreve. Não devem ser subestimadas.}
+{312}{}{Perdoe-me. O que você acha que causou o desaparecimento?}
+{313}{}{Vá em frente. Revogue. Veja se eu ligo.}
+{314}{}{Desculpe, mas seria arriscado demais eu ir até lá agora.}
+{315}{}{Certo, eu vou, mas posso ter armas melhores antes?}
+{316}{}{Certo, eu faço por 1000 Tampas.}
+{317}{}{Pegar ou largar.}
+{318}{}{Deixa para lá.}
+{319}{}{Está bem, está bem, eu faço de graça.}
+{320}{}{Muito bem, vejo você quando voltar.}
+{321}{}{Encontrei provas de que é esse exército que está causando o desaparecimento das caravanas. É um exército de mutantes. Você tem bons motivos para se preocupar. Parecem muito formidáveis.}
+{322}{}{É evidente que alguém precisa ir lá e verificar.}
+{323}{}{Vai ser preciso mais do que um "pressentimento" para eu arriscar a vida indo até lá.}
+{324}{}{Considero a minha vida uma prioridade bastante importante.}
+{325}{}{Simplesmente não acho que estou à altura da tarefa.}
+{326}{}{Só sou leal a uma pessoa.}
+{327}{}{Posso.}
+{328}{}{Dã?}
+{329}{}{Por que todo mundo aqui parece tenso? É como se estivessem se preparando para a guerra, mas ninguém sabe contra quem.}
+{330}{}{Preciso falar com você sobre o desaparecimento das caravanas. Você tem alguma ideia a respeito?}
+{331}{}{Deixa para lá.}
+{332}{}{Preciso fazer algumas perguntas.}
+{333}{}{Dã?}
+{334}{}{Tenho informações sobre a região ao norte daqui.}
+{335}{}{Posso fazer algumas perguntas?}
+{336}{}{Deixa para lá.}
+{337}{}{Desculpe, na verdade eu não tinha nada.}
+{338}{}{Vi a base deles. Está infestada de mutantes.}
+{339}{}{Vi a base dos mutantes ao norte. Eles seguem um líder que chamam de Mestre.}
+{340}{}{Você não pode se limitar a defender nesta, Maxson.}
+{341}{}{Bem, é óbvio que algo precisa ser feito. O melhor seria atacar os mutantes antes que eles nos ataquem. Vamos precisar dos Anciões do nosso lado nesta.}
+{342}{}{Não tenho certeza do que devemos fazer a respeito agora. Deixe-me reunir mais informações e volto a falar com você.}
+{343}{}{Ele pretende dominar todos os povoados humanos que puder.}
+{344}{}{O que pode me contar sobre a história da Irmandade?}
+{345}{}{Qual é o propósito principal da Irmandade?}
+{346}{}{Quem são os Anciões?}
+{347}{}{Sabe alguma coisa sobre o Destroçador?}
+{348}{}{Deixa para lá.}
+{349}{}{Posso fazer outra pergunta?}
+{350}{}{Valeu.}
+{351}{}{Você ganha }
+{352}{}{ pontos de experiência por explorar a região norte.}
+
+#
+# TRANSLATION NOTE: The following groups of  lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{353}{Gen_3}{Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos.}
+{354}{Gen_3}{Um Iniciante que não nasceu aqui. Você é a primeira pessoa de fora que deixamos entrar em muito, muito tempo. Faz quase vinte anos.}
+{355}{Gen_6}{Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento.}
+{356}{Gen_6}{Eles podem ser bons batedores ou não, mas não ponha em dúvida a palavra dos meus homens. Podemos revogar o seu status de Iniciante a qualquer momento.}
+{357}{Gen_15n}{Adeus, Iniciante.}
+{358}{Gen_15n}{Adeus, Iniciante.}
+{359}{Gen_30}{Ahh... Olá de novo, Iniciante. As coisas estão indo bem?}
+{360}{Gen_30}{Ahh... Olá de novo, Iniciante. As coisas estão indo bem?}
+
+{400}{}{Estive na base dos mutantes no norte. Digamos apenas que eles não são mais uma ameaça.}
+
+
+# General Maxson Tell-Me-Abouts generic responses
+{980}{Gen_79}{Ah, não sei nada sobre isso.}
+{981}{Gen_80}{O que foi isso? Não. Acho que nunca ouvi falar.}
+{982}{Gen_81a}{Sei lá, droga.}
+
+#
+# General Maxson Tell-Me-Abouts
+#
+
+
+{1000}{}{Irmandade}
+{1001}{}{Mathia}
+{1002}{}{Cabbot}
+{1003}{}{Vree}
+{1004}{}{Biblioteca}
+{1005}{}{Rhombus}
+{1006}{}{Ancião}
+{1007}{}{Anciões}
+{1008}{}{Iniciantes}
+{1009}{}{Escribas}
+{1010}{}{Cavaleiros}
+{1011}{}{Paladinos}
+{1012}{}{Hub}
+{1013}{}{Butch}
+{1014}{}{Traders}
+{1015}{}{Comerciantes}
+{1016}{}{Holodiscos}
+{1017}{}{Jogador}
+{1018}{}{Roger}
+{1019}{}{Êxodo}
+{1020}{}{Exército}
+{1021}{}{Catedral}
+{1022}{}{Angel's}
+{1023}{}{Gangues}
+{1024}{}{Adytum}
+{1025}{}{Destroçador}
+{1026}{}{Harris}
+{1027}{}{Maxson}
+{1028}{}{Angels}
+{1029}{}{Boneyard}
+{1030}{}{Mestre}
+{1031}{}{Guerra}
+{1032}{}{Caravanas}
+{1033}{}{Chip}
+
+{1100}{Gen_52a}{É onde você está. Se quiser a versão longa, vá falar com Vree.}
+{1101}{Gen_52b}{Mathia é o meu assistente.}
+{1102}{Gen_53}{Ah, é um bom garoto, mesmo querendo ser Escriba.}
+{1103}{Gen_54}{Vree é a Escriba-Chefe. Costuma ficar na Biblioteca, e adora conversar.}
+{1104}{Gen_55}{Guardamos lá as especificações das armas e a nossa história.}
+{1105}{Gen_56}{Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto.}
+{1106}{Gen_58}{Hehehe. Um homem fino, bonito e íntegro. O cargo de Alto Ancião é mediar as reuniões entre os Anciões. Veja bem, há dois anos me convenceram a aceitar. Se eu soubesse na época...}
+{1107}{Gen_59}{Bem, veja só, são quatro, e é só nisso que eles conseguem concordar. Nem se entendem se querem mijar, quanto mais em que penico mijar.}
+{1108}{Gen_60}{Bem, é isso que você é. Os Iniciantes treinam e aprendem para se tornarem cavaleiros ou escribas.}
+{1109}{Gen_61}{Bem, os Escribas copiam as especificações das armas. Temos informações que vêm desde o meu avô. Às vezes um escriba tem uma ideia nova para uma arma. Hehehe. Não acontece com frequência. Todos respondem a Vree.}
+{1110}{Gen_62}{Os Cavaleiros fabricam as armas. E, quando está bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, Rhombus é o chefe dos Cavaleiros.}
+{1111}{Gen_63}{Os Paladinos cuidam de toda a segurança e das atividades externas. Lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, rapaz, aqueles eram bons tempos.}
+{1112}{Gen_64}{O Hub fica ao sudeste. Eles nos trocam comida e outras coisas pelas armas que fazemos aqui. Agora, se algum dia você for lá, fale com Butch Harris.}
+{1113}{Gen_65}{Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles.}
+{1114}{Gen_66}{São os principais com quem negociamos. Não são totalmente confiáveis, mas não são tão ruins quanto os outros.}
+{1115}{Gen_67}{Quer saber dos Water Merchants. Hehehe, bem, não dá para confiar neles. Há alguns anos, ofereceram Água em troca de um estoque enorme de armas. Dissemos não, e sabe o que fizeram? Mandaram ladrões roubar as armas! Pegamos os sujeitos, mas os Anciões votaram contra ir ao Hub dar uma lição nos comerciantes.}
+{1116}{Gen_68}{Holodiscos? Hmm? Faz tempo que não vejo um desses.}
+{1117}{Gen_69}{Vree guarda isso em algum lugar da Biblioteca.}
+{1118}{Gen_70}{Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder.}
+{1119}{Gen_71}{Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar.}
+{1120}{Gen_72}{Bem, acredito que haja um exército se reunindo ao norte e nas montanhas do leste, mas não tenho como provar. Os Anciões nem querem ouvir.}
+{1121}{Gen_73}{Um bando de fanáticos religiosos, se quer saber. Acho que a igreja principal deles fica no Boneyard.}
+{1122}{Gen_75}{Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga.}
+{1123}{Gen_76}{Bem, não há muito o que contar. Nunca topei com nenhum deles. Ouvi dizer que são um problema para o povo de Adytum.}
+{1124}{Gen_77}{É um povoado no Boneyard. Fui até lá... ah... faz muito tempo. Era uma missão de reconhecimento para os Anciões.}
+{1125}{Gen_78}{Ah. Só mais um boato idiota. Uns dizem que é um monstro enorme de presas, outros dizem que é um vampiro.}
+{1126}{Gen_65}{Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles.}
+{1127}{Gen_70}{Roger Maxson, é? Pois bem, ele liderou o nosso povo até aqui no grande Êxodo, e fundou a Irmandade do zero. Um grande líder.}
+{1128}{Gen_75}{Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga.}
+{1129}{Gen_75}{Bem, não sei muito. Há um bando de gangues por lá, além de Adytum e da Prole da Catedral. Não muito mais. É um lugar muito desolado, droga.}
+{1130}{Gen_80}{O que foi isso? Não. Acho que nunca ouvi falar.}
+{1131}{Gen_71}{Bem, foi quando o meu avô, Roger Maxson, trouxe os seus soldados até aqui e fundou a Irmandade. Nunca disse de onde vieram, mas isso não importa de verdade, porque... bem, agora este é o nosso lar.}
+{1132}{Gen_65}{Butch é o chefe dos Far Go Traders. É meio escorregadio, mas não é de se jogar fora. Diferente daqueles Water Merchants. Um bando de abutres malditos, todos eles.}
+{1133}{Gen_81a}{Sei lá, droga.}

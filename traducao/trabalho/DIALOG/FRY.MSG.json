@@ -1,0 +1,348 @@
+{
+ "arquivo": "DIALOG/FRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Deputy Fry.",
+   "pt": "Você vê o Agente Fry."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I’ve been hoping to run into you, child killer. I hope your stay isn’t long. I’ll be playing close attention to you while you’re here. Keep your nose clean in my city, I’m just dying for an excuse to get rid of scum like you.",
+   "pt": "Eu esperava mesmo cruzar com você, infanticida. Espero que sua estadia não seja longa. Vou ficar de olho em você enquanto estiver aqui. Comporte-se na minha cidade, estou morrendo de vontade de ter uma desculpa para me livrar de escória como você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello friend, Deputy Tony Fry at your service.",
+   "pt": "Olá! Agente Tony Fry às suas ordens."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nice to meet you. Bye.",
+   "pt": "Prazer em conhecer. Tchau."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Wug.",
+   "pt": "Wug."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ack!",
+   "pt": "Ack!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Oh, a newcomer! Welcome to the Hub! You've reached the biggest city on\r\n the coast. Heck, maybe the biggest city in the world for all we know.\r\n I thought you were part of the caravan, did you come in with them?",
+   "pt": "Ah, um recém-chegado! Boas-vindas ao Hub! Você chegou à maior cidade da costa. Quem sabe até a maior do mundo, pelo que sabemos. Achei que você fosse da caravana. Veio junto com eles?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I’m not surprised. Most of the new members of our city come in with\r\n the caravans, even with the missing caravans we’ve had. It’s a fine city\r\n but be careful who you associate with. People like Decker and his thugs\r\n can get you into a lot of trouble.",
+   "pt": "Não me surpreende. A maioria dos novos membros da nossa cidade chega com as caravanas, mesmo com as caravanas desaparecidas que tivemos. É uma boa cidade, mas tome cuidado com quem você anda. Gente como o Decker e os capangas dele pode meter você em muita encrenca."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That’s surprising. It’s been pretty rough out there, especially\r\n with the missing caravans. But you’re safe now, just stay away from the\r\n Maltese Falcon. They're a bunch of trouble makers, Decker and his crew.",
+   "pt": "Isso é surpreendente. Tem sido bem difícil lá fora, principalmente com as caravanas desaparecidas. Mas agora você está a salvo, só fique longe do Maltese Falcon. São um bando de encrenqueiros, o Decker e a turma dele."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Who's Decker?",
+   "pt": "Quem é o Decker?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yeah, well . . . I'm pretty rough.",
+   "pt": "É, bem... eu sou casca-grossa."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What was that about missing caravans?",
+   "pt": "Que história é essa de caravanas desaparecidas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Where can I make some money?",
+   "pt": "Onde posso ganhar dinheiro?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That's it, thanks.",
+   "pt": "É só isso, valeu."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "If you say so. So, did you have any other questions?",
+   "pt": "Se você diz. Então, tinha mais alguma pergunta?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It’s a tragedy really. Some caravans have turned up missing.\r\n Butch over at the Far Go Traders is offering a reward for information or something.\r\n You should check at the merchant market if you’re interested.",
+   "pt": "É uma tragédia, de verdade. Algumas caravanas sumiram. O Butch, dos Far Go Traders, está oferecendo uma recompensa por informações, ou algo assim. Dê uma olhada no Merchant Market se tiver interesse."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "He owns the Maltese Falcon in the merchant market, but I wouldn’t\r\n associate with him if you want to stay out of trouble. He’s nothing but a\r\n murdering animal, but the Sheriff won’t let me arrest him without proof.",
+   "pt": "Ele é dono do Maltese Falcon, no Merchant Market, mas eu não me envolveria com ele se quiser ficar longe de encrenca. Não passa de um animal assassino, mas o Xerife não me deixa prendê-lo sem provas."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No problem. Believe it or not, our city is quite safe and our police\r\n are all very highly trained peace keepers. You shouldn’t have any problems,\r\n just avoid the Maltese Falcon.",
+   "pt": "Sem problema. Acredite ou não, a nossa cidade é bem segura e a nossa polícia é toda formada por guardiões da paz muito bem treinados. Você não deve ter problemas, é só evitar o Maltese Falcon."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I’m sorry, I don’t understand. Maybe you need healing?\r\n The Children of the Cathedral are south. Head straight down past the\r\n Merchant Market down to the Water Merchants. They’re right next to the Water\r\n Merchants.",
+   "pt": "Desculpe, não entendi. Será que você precisa de cura? A Prole da Catedral fica ao sul. Siga direto pelo Merchant Market até os Water Merchants. Eles ficam bem ao lado dos Water Merchants."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm still watching you, child killer.",
+   "pt": "Ainda estou de olho em você, infanticida."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Murdering animal!",
+   "pt": "Animal assassino!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I can't believe the Sheriff's dead . . .",
+   "pt": "Não acredito que o Xerife está morto..."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "There you are, you thieving little snake! I almost didn’t recognize you.\r\n Guards!",
+   "pt": "Aí está você, sua cobrinha ladra! Quase não reconheci. Guardas!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Catch me if you can.",
+   "pt": "Me pegue se for capaz."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "ARG!",
+   "pt": "ARG!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hello again. I hope you like our town. A nice young man such as yourself,\r\n is always welcome. If you should decide to stay, I’m sure you would make a\r\n valuable addition to the Hub.",
+   "pt": "Olá de novo. Espero que esteja gostando da nossa cidade. Um jovem educado como você é sempre bem-vindo. Se decidir ficar, tenho certeza de que será uma adição valiosa ao Hub."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Hello again. I hope you like our town. A lovely lady such as yourself,\r\n is always welcome. If you should decide to stay, I’m sure you would make a\r\n valuable addition to the Hub.",
+   "pt": "Olá de novo. Espero que esteja gostando da nossa cidade. Uma bela dama como você é sempre bem-vinda. Se decidir ficar, tenho certeza de que será uma adição valiosa ao Hub."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hello again. What can I do for you?",
+   "pt": "Olá de novo. O que posso fazer por você?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yes? I don't have all day. I'm trying to watch the front gate.",
+   "pt": "Sim? Não tenho o dia todo. Estou tentando vigiar o portão da frente."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I have a crime to report!",
+   "pt": "Tenho um crime para denunciar!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Do you have a hospital, I'm injured.",
+   "pt": "Vocês têm um hospital? Preciso de atendimento médico."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Where are the shops?",
+   "pt": "Onde ficam as lojas?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Where's there work around here?",
+   "pt": "Onde há trabalho por aqui?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Garro?",
+   "pt": "Garro?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Ooga.",
+   "pt": "Ooga."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Really? I, uh, you should talk to the Sheriff. I can’t leave my post\r\n right now. I’ve got to . . . uh, fend off any raiders that might come.\r\n Plus, I’m not very good with reports.",
+   "pt": "Sério? Eu, hã, você deveria falar com o Xerife. Não posso deixar o meu posto agora. Tenho que... hã, afastar qualquer invasor que possa aparecer. Além disso, não sou muito bom com denúncias."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Oh, sorry. I hadn’t noticed. The Children run the Hospital next\r\n to the Water Merchants. Go south past the Merchant market and you’ll see it\r\n just northwest of the Water Merchants. I hope everything goes okay.",
+   "pt": "Ah, desculpe. Não tinha percebido. A Prole administra o Hospital, ao lado dos Water Merchants. Vá ao sul, passando pelo Merchant Market, e você vai ver o hospital logo a noroeste dos Water Merchants. Espero que tudo corra bem."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "That’s hard to miss. It’s by far the busiest part of town.\r\n The Merchant Market is a few miles south of here. You’ll be most interested\r\n in the northern section, that’s where most of our locals buy and sell\r\n to the public.",
+   "pt": "É difícil não ver. É de longe a parte mais movimentada da cidade. O Merchant Market fica a algumas milhas ao sul daqui. Você vai se interessar mais pela seção norte, onde a maioria dos moradores compra e vende para o público."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Why that would be in the Merchant Market, a few miles south of here.\r\n Two of the caravan houses are located there, the third is further south.\r\n I’d recommend the Far Go Traders. They pay well and they're not too crazy.",
+   "pt": "Ora, isso seria no Merchant Market, a algumas milhas ao sul daqui. Duas das casas de caravana ficam lá, a terceira fica mais ao sul. Eu recomendo os Far Go Traders. Pagam bem e não são tão malucos."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Dead… they’re all dead . . .",
+   "pt": "Mortos... estão todos mortos..."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Pfffftttt . . . Chrrrr . . .",
+   "pt": "Pfffftttt... Chrrrr..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Do you know where I could find a Water Chip? My vault's chip\r\n malfunctioned, and we need another immediately.",
+   "pt": "Você sabe onde eu poderia achar um chip de água? O chip do meu Refúgio pifou e precisamos de outro imediatamente."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Water Chip? Well, I've never heard of one. If it has to do with water,\r\n though, you should talk to the Water Merchants. Their headquarters are\r\n located further south, past the Downtown area.",
+   "pt": "Chip de água? Bem, nunca ouvi falar. Mas, se tem a ver com água, você deveria falar com os Water Merchants. A sede deles fica mais ao sul, depois da região de Downtown."
+  }
+ ]
+}

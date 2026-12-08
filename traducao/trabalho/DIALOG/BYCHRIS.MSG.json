@@ -1,0 +1,131 @@
+{
+ "arquivo": "DIALOG/BYCHRIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a very beautiful young woman.",
+   "pt": "Você vê uma jovem muito bonita."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Christine, Michael's wife.",
+   "pt": "Você vê Christine, a esposa do Michael."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello?  Can I help you?",
+   "pt": "Olá? Posso ajudar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Who's in charge around here?",
+   "pt": "Quem manda por aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Can you tell me a little bit about the area?",
+   "pt": "Pode me contar um pouco sobre a região?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "No Thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You my Mommie?",
+   "pt": "Você é a minha mamãe?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "My name is Christine, I live here with my husband Michael.",
+   "pt": "Meu nome é Christine, moro aqui com o meu marido, o Michael."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Razor keeps track of most things with the Blades, and helps us organize ourselves.",
+   "pt": "A Razor cuida da maior parte das coisas dos Blades e ajuda a gente a se organizar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Michael and I just moved here, so I haven't seem much of the area.  I've heard about a large church to the South, but it sounds mostly like rumors.",
+   "pt": "O Michael e eu acabamos de nos mudar para cá, então não vi muita coisa da região. Ouvi falar de uma igreja grande ao sul, mas parece mais boato."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Is there somthing else I should know?",
+   "pt": "Tem mais alguma coisa que eu deveria saber?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "C D E D B D Ducks",
+   "pt": "C D E D B D Ducks"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "M R Not Ducks",
+   "pt": "M R Not Ducks"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "O S M R                                                                   C D E D B D Wings",
+   "pt": "O S M R                                                                   C D E D B D Wings"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Y I B M R Ducks",
+   "pt": "Y I B M R Ducks"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What else can I help you with?",
+   "pt": "Em que mais posso ajudar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No I'm not your Mommie.  Now run along and play.",
+   "pt": "Não, não sou a sua mamãe. Agora vá brincar."
+  }
+ ]
+}

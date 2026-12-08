@@ -1,0 +1,68 @@
+{
+ "arquivo": "DIALOG/RUFUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Rufus.",
+   "pt": "Você vê Rufus."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Please don't kill me…",
+   "pt": "Por favor, não me mate..."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Shhhh! I'm trying to play my game!",
+   "pt": "Shhhh! Estou tentando jogar o meu jogo!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Quiet! I'm trying to play my game. Cyberhood, Prince of the Matrix, what a classic!",
+   "pt": "Quieto! Estou tentando jogar o meu jogo. Cyberhood, Prince of the Matrix, que clássico!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Damn! My character got beat up again. Roger is such a wimp…",
+   "pt": "Droga! O meu personagem apanhou de novo. O Roger é um molenga..."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Where is the key to Cyberspace? I've been all over the damn Kruz building…",
+   "pt": "Cadê a chave do Cyberspace? Já procurei no maldito prédio Kruz inteiro..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You wouldn't happen to know the password into Malibu Stu's? Oh, never mind…",
+   "pt": "Você por acaso não saberia a senha do Malibu Stu's? Ah, deixa pra lá..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That Kaira, what a fox!",
+   "pt": "Aquela Kaira, que gata!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Don't bother me. I'm trying to solve this damn duck puzzle…",
+   "pt": "Não me incomode. Estou tentando resolver esse maldito enigma do pato..."
+  }
+ ]
+}

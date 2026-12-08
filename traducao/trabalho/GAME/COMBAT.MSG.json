@@ -1,0 +1,4429 @@
+{
+ "arquivo": "GAME/COMBAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You need %d action points.",
+   "pt": "Você precisa de %d pontos de ação."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Out of ammo.",
+   "pt": "Sem munição."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Target out of range.",
+   "pt": "Alvo fora de alcance."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Combat cannot end with nearby hostile creatures.",
+   "pt": "O combate não pode terminar com criaturas hostis por perto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Your aim is blocked.",
+   "pt": "A sua mira está bloqueada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You cannot use weapons with both arms crippled.",
+   "pt": "Você não pode usar armas com os dois braços aleijados."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You cannot use two-handed weapons with a crippled arm.",
+   "pt": "Você não pode usar armas de duas mãos com um braço aleijado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You are not strong enough to use this weapon properly.",
+   "pt": "Você não tem força suficiente para usar esta arma direito."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " and ",
+   "pt": " e "
+  },
+  {
+   "i": 9,
+   "n": 200,
+   "som": "",
+   "en": "knocked out",
+   "pt": "perdeu os sentidos"
+  },
+  {
+   "i": 10,
+   "n": 201,
+   "som": "",
+   "en": "knocked down",
+   "pt": "caiu no chão"
+  },
+  {
+   "i": 11,
+   "n": 202,
+   "som": "",
+   "en": "crippled your left leg",
+   "pt": "teve a perna esquerda aleijada"
+  },
+  {
+   "i": 12,
+   "n": 203,
+   "som": "",
+   "en": "crippled your right leg",
+   "pt": "teve a perna direita aleijada"
+  },
+  {
+   "i": 13,
+   "n": 204,
+   "som": "",
+   "en": "crippled your left arm",
+   "pt": "teve o braço esquerdo aleijado"
+  },
+  {
+   "i": 14,
+   "n": 205,
+   "som": "",
+   "en": "crippled your right arm",
+   "pt": "teve o braço direito aleijado"
+  },
+  {
+   "i": 15,
+   "n": 206,
+   "som": "",
+   "en": "blinded",
+   "pt": "perdeu a visão"
+  },
+  {
+   "i": 16,
+   "n": 207,
+   "som": "",
+   "en": "were killed",
+   "pt": "morreu"
+  },
+  {
+   "i": 17,
+   "n": 208,
+   "som": "",
+   "en": "hit",
+   "pt": "acertou"
+  },
+  {
+   "i": 18,
+   "n": 209,
+   "som": "",
+   "en": "critical",
+   "pt": "crítico"
+  },
+  {
+   "i": 19,
+   "n": 210,
+   "som": "",
+   "en": "on fire",
+   "pt": "pegou fogo"
+  },
+  {
+   "i": 20,
+   "n": 211,
+   "som": "",
+   "en": "had your armor bypassed",
+   "pt": "teve a armadura ignorada"
+  },
+  {
+   "i": 21,
+   "n": 212,
+   "som": "",
+   "en": "your weapon exploded",
+   "pt": "a sua arma explodiu"
+  },
+  {
+   "i": 22,
+   "n": 213,
+   "som": "",
+   "en": "your weapon destroyed",
+   "pt": "a sua arma foi destruída"
+  },
+  {
+   "i": 23,
+   "n": 214,
+   "som": "",
+   "en": "your weapon dropped",
+   "pt": "a sua arma caiu"
+  },
+  {
+   "i": 24,
+   "n": 215,
+   "som": "",
+   "en": "lost your next turn",
+   "pt": "perdeu o próximo turno"
+  },
+  {
+   "i": 25,
+   "n": 216,
+   "som": "",
+   "en": "hit yourself",
+   "pt": "se acertou"
+  },
+  {
+   "i": 26,
+   "n": 217,
+   "som": "",
+   "en": "lost the rest of your ammo",
+   "pt": "perdeu o resto da munição"
+  },
+  {
+   "i": 27,
+   "n": 218,
+   "som": "",
+   "en": "fired a dud shot",
+   "pt": "deu um tiro falho"
+  },
+  {
+   "i": 28,
+   "n": 219,
+   "som": "",
+   "en": "hurt yourself",
+   "pt": "se feriu"
+  },
+  {
+   "i": 29,
+   "n": 220,
+   "som": "",
+   "en": "hit randomly",
+   "pt": "acertou ao acaso"
+  },
+  {
+   "i": 30,
+   "n": 221,
+   "som": "",
+   "en": "crippled a random limb",
+   "pt": "aleijou um membro ao acaso"
+  },
+  {
+   "i": 31,
+   "n": 222,
+   "som": "",
+   "en": "peppered with fragments",
+   "pt": "levou uma saraivada de fragmentos"
+  },
+  {
+   "i": 32,
+   "n": 250,
+   "som": "",
+   "en": "knocked out",
+   "pt": "perdeu os sentidos"
+  },
+  {
+   "i": 33,
+   "n": 251,
+   "som": "",
+   "en": "knocked down",
+   "pt": "caiu no chão"
+  },
+  {
+   "i": 34,
+   "n": 252,
+   "som": "",
+   "en": "crippled your left leg",
+   "pt": "teve a perna esquerda aleijada"
+  },
+  {
+   "i": 35,
+   "n": 253,
+   "som": "",
+   "en": "crippled your right leg",
+   "pt": "teve a perna direita aleijada"
+  },
+  {
+   "i": 36,
+   "n": 254,
+   "som": "",
+   "en": "crippled your left arm",
+   "pt": "teve o braço esquerdo aleijado"
+  },
+  {
+   "i": 37,
+   "n": 255,
+   "som": "",
+   "en": "crippled your right arm",
+   "pt": "teve o braço direito aleijado"
+  },
+  {
+   "i": 38,
+   "n": 256,
+   "som": "",
+   "en": "blinded",
+   "pt": "perdeu a visão"
+  },
+  {
+   "i": 39,
+   "n": 257,
+   "som": "",
+   "en": "were killed",
+   "pt": "morreu"
+  },
+  {
+   "i": 40,
+   "n": 258,
+   "som": "",
+   "en": "hit",
+   "pt": "acertou"
+  },
+  {
+   "i": 41,
+   "n": 259,
+   "som": "",
+   "en": "critical",
+   "pt": "crítico"
+  },
+  {
+   "i": 42,
+   "n": 260,
+   "som": "",
+   "en": "on fire",
+   "pt": "pegou fogo"
+  },
+  {
+   "i": 43,
+   "n": 261,
+   "som": "",
+   "en": "had your armor bypassed",
+   "pt": "teve a armadura ignorada"
+  },
+  {
+   "i": 44,
+   "n": 262,
+   "som": "",
+   "en": "your weapon exploded",
+   "pt": "a sua arma explodiu"
+  },
+  {
+   "i": 45,
+   "n": 263,
+   "som": "",
+   "en": "your weapon destroyed",
+   "pt": "a sua arma foi destruída"
+  },
+  {
+   "i": 46,
+   "n": 264,
+   "som": "",
+   "en": "your weapon dropped",
+   "pt": "a sua arma caiu"
+  },
+  {
+   "i": 47,
+   "n": 265,
+   "som": "",
+   "en": "lost your next turn",
+   "pt": "perdeu o próximo turno"
+  },
+  {
+   "i": 48,
+   "n": 266,
+   "som": "",
+   "en": "hit yourself",
+   "pt": "se acertou"
+  },
+  {
+   "i": 49,
+   "n": 267,
+   "som": "",
+   "en": "lost the rest of your ammo",
+   "pt": "perdeu o resto da munição"
+  },
+  {
+   "i": 50,
+   "n": 268,
+   "som": "",
+   "en": "fired a dud shot",
+   "pt": "deu um tiro falho"
+  },
+  {
+   "i": 51,
+   "n": 269,
+   "som": "",
+   "en": "hurt yourself",
+   "pt": "se feriu"
+  },
+  {
+   "i": 52,
+   "n": 270,
+   "som": "",
+   "en": "hit randomly",
+   "pt": "acertou ao acaso"
+  },
+  {
+   "i": 53,
+   "n": 271,
+   "som": "",
+   "en": "crippled a random limb",
+   "pt": "aleijou um membro ao acaso"
+  },
+  {
+   "i": 54,
+   "n": 272,
+   "som": "",
+   "en": "peppered with fragments",
+   "pt": "levou uma saraivada de fragmentos"
+  },
+  {
+   "i": 55,
+   "n": 300,
+   "som": "",
+   "en": "knocked out",
+   "pt": "foi nocauteado"
+  },
+  {
+   "i": 56,
+   "n": 301,
+   "som": "",
+   "en": "knocked down",
+   "pt": "foi derrubado"
+  },
+  {
+   "i": 57,
+   "n": 302,
+   "som": "",
+   "en": "crippled his left leg",
+   "pt": "teve a perna esquerda aleijada"
+  },
+  {
+   "i": 58,
+   "n": 303,
+   "som": "",
+   "en": "crippled his right leg",
+   "pt": "teve a perna direita aleijada"
+  },
+  {
+   "i": 59,
+   "n": 304,
+   "som": "",
+   "en": "crippled his left arm",
+   "pt": "teve o braço esquerdo aleijado"
+  },
+  {
+   "i": 60,
+   "n": 305,
+   "som": "",
+   "en": "crippled his right arm",
+   "pt": "teve o braço direito aleijado"
+  },
+  {
+   "i": 61,
+   "n": 306,
+   "som": "",
+   "en": "blinded",
+   "pt": "ficou cego"
+  },
+  {
+   "i": 62,
+   "n": 307,
+   "som": "",
+   "en": "was killed",
+   "pt": "foi morto"
+  },
+  {
+   "i": 63,
+   "n": 308,
+   "som": "",
+   "en": "hit",
+   "pt": "acertou"
+  },
+  {
+   "i": 64,
+   "n": 309,
+   "som": "",
+   "en": "critical",
+   "pt": "crítico"
+  },
+  {
+   "i": 65,
+   "n": 310,
+   "som": "",
+   "en": "on fire",
+   "pt": "pegou fogo"
+  },
+  {
+   "i": 66,
+   "n": 311,
+   "som": "",
+   "en": "had his armor bypassed",
+   "pt": "teve a armadura ignorada"
+  },
+  {
+   "i": 67,
+   "n": 312,
+   "som": "",
+   "en": "his weapon exploded",
+   "pt": "a arma dele explodiu"
+  },
+  {
+   "i": 68,
+   "n": 313,
+   "som": "",
+   "en": "his weapon destroyed",
+   "pt": "a arma dele foi destruída"
+  },
+  {
+   "i": 69,
+   "n": 314,
+   "som": "",
+   "en": "his weapon dropped",
+   "pt": "a arma dele caiu"
+  },
+  {
+   "i": 70,
+   "n": 315,
+   "som": "",
+   "en": "lost his next turn",
+   "pt": "perdeu o próximo turno"
+  },
+  {
+   "i": 71,
+   "n": 316,
+   "som": "",
+   "en": "hit himself",
+   "pt": "se acertou"
+  },
+  {
+   "i": 72,
+   "n": 317,
+   "som": "",
+   "en": "lost the rest of his ammo",
+   "pt": "perdeu o resto da munição"
+  },
+  {
+   "i": 73,
+   "n": 318,
+   "som": "",
+   "en": "fired a dud shot",
+   "pt": "deu um tiro falho"
+  },
+  {
+   "i": 74,
+   "n": 319,
+   "som": "",
+   "en": "hurt himself",
+   "pt": "se feriu"
+  },
+  {
+   "i": 75,
+   "n": 320,
+   "som": "",
+   "en": "hit randomly",
+   "pt": "acertou ao acaso"
+  },
+  {
+   "i": 76,
+   "n": 321,
+   "som": "",
+   "en": "crippled a random limb",
+   "pt": "aleijou um membro ao acaso"
+  },
+  {
+   "i": 77,
+   "n": 322,
+   "som": "",
+   "en": "peppered with fragments",
+   "pt": "foi crivado de fragmentos"
+  },
+  {
+   "i": 78,
+   "n": 400,
+   "som": "",
+   "en": "knocked out",
+   "pt": "foi nocauteada"
+  },
+  {
+   "i": 79,
+   "n": 401,
+   "som": "",
+   "en": "knocked down",
+   "pt": "foi derrubada"
+  },
+  {
+   "i": 80,
+   "n": 402,
+   "som": "",
+   "en": "crippled her left leg",
+   "pt": "teve a perna esquerda aleijada"
+  },
+  {
+   "i": 81,
+   "n": 403,
+   "som": "",
+   "en": "crippled her right leg",
+   "pt": "teve a perna direita aleijada"
+  },
+  {
+   "i": 82,
+   "n": 404,
+   "som": "",
+   "en": "crippled her left arm",
+   "pt": "teve o braço esquerdo aleijado"
+  },
+  {
+   "i": 83,
+   "n": 405,
+   "som": "",
+   "en": "crippled her right arm",
+   "pt": "teve o braço direito aleijado"
+  },
+  {
+   "i": 84,
+   "n": 406,
+   "som": "",
+   "en": "blinded",
+   "pt": "ficou cega"
+  },
+  {
+   "i": 85,
+   "n": 407,
+   "som": "",
+   "en": "was killed",
+   "pt": "foi morta"
+  },
+  {
+   "i": 86,
+   "n": 408,
+   "som": "",
+   "en": "hit",
+   "pt": "acertou"
+  },
+  {
+   "i": 87,
+   "n": 409,
+   "som": "",
+   "en": "critical",
+   "pt": "crítico"
+  },
+  {
+   "i": 88,
+   "n": 410,
+   "som": "",
+   "en": "on fire",
+   "pt": "pegou fogo"
+  },
+  {
+   "i": 89,
+   "n": 411,
+   "som": "",
+   "en": "had her armor bypassed",
+   "pt": "teve a armadura ignorada"
+  },
+  {
+   "i": 90,
+   "n": 412,
+   "som": "",
+   "en": "her weapon exploded",
+   "pt": "a arma dela explodiu"
+  },
+  {
+   "i": 91,
+   "n": 413,
+   "som": "",
+   "en": "her weapon destroyed",
+   "pt": "a arma dela foi destruída"
+  },
+  {
+   "i": 92,
+   "n": 414,
+   "som": "",
+   "en": "her weapon dropped",
+   "pt": "a arma dela caiu"
+  },
+  {
+   "i": 93,
+   "n": 415,
+   "som": "",
+   "en": "lost her next turn",
+   "pt": "perdeu o próximo turno"
+  },
+  {
+   "i": 94,
+   "n": 416,
+   "som": "",
+   "en": "hit herself",
+   "pt": "se acertou"
+  },
+  {
+   "i": 95,
+   "n": 417,
+   "som": "",
+   "en": "lost the rest of her ammo",
+   "pt": "perdeu o resto da munição"
+  },
+  {
+   "i": 96,
+   "n": 418,
+   "som": "",
+   "en": "fired a dud shot",
+   "pt": "deu um tiro falho"
+  },
+  {
+   "i": 97,
+   "n": 419,
+   "som": "",
+   "en": "hurt herself",
+   "pt": "se feriu"
+  },
+  {
+   "i": 98,
+   "n": 420,
+   "som": "",
+   "en": "hit randomly",
+   "pt": "acertou ao acaso"
+  },
+  {
+   "i": 99,
+   "n": 421,
+   "som": "",
+   "en": "crippled a random limb",
+   "pt": "aleijou um membro ao acaso"
+  },
+  {
+   "i": 100,
+   "n": 422,
+   "som": "",
+   "en": "peppered with fragments",
+   "pt": "foi crivada de fragmentos"
+  },
+  {
+   "i": 101,
+   "n": 506,
+   "som": "",
+   "en": "You",
+   "pt": "Você"
+  },
+  {
+   "i": 102,
+   "n": 509,
+   "som": "",
+   "en": "Oops! %s were hit instead of %s!",
+   "pt": "Ops! %s levou o golpe no lugar de %s!"
+  },
+  {
+   "i": 103,
+   "n": 511,
+   "som": "",
+   "en": "%s were critically hit in %s for %d hit points",
+   "pt": "%s levou um acerto crítico %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 104,
+   "n": 512,
+   "som": "",
+   "en": "%s were hit in %s for %d hit points",
+   "pt": "%s levou um acerto %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 105,
+   "n": 513,
+   "som": "",
+   "en": "%s were hit for %d hit points",
+   "pt": "%s levou um acerto e perdeu %d pontos de vida"
+  },
+  {
+   "i": 106,
+   "n": 514,
+   "som": "",
+   "en": "%s critically missed",
+   "pt": "%s errou feio"
+  },
+  {
+   "i": 107,
+   "n": 515,
+   "som": "",
+   "en": "%s missed",
+   "pt": "%s errou"
+  },
+  {
+   "i": 108,
+   "n": 520,
+   "som": "",
+   "en": "%s were critically hit for %d hit points",
+   "pt": "%s levou um acerto crítico e perdeu %d pontos de vida"
+  },
+  {
+   "i": 109,
+   "n": 521,
+   "som": "",
+   "en": "%s were critically hit in %s for 1 hit point",
+   "pt": "%s levou um acerto crítico %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 110,
+   "n": 522,
+   "som": "",
+   "en": "%s were hit in %s for 1 hit point",
+   "pt": "%s levou um acerto %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 111,
+   "n": 523,
+   "som": "",
+   "en": "%s were hit for 1 hit point",
+   "pt": "%s levou um acerto e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 112,
+   "n": 524,
+   "som": "",
+   "en": "%s were critically hit for 1 hit point",
+   "pt": "%s levou um acerto crítico e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 113,
+   "n": 525,
+   "som": "",
+   "en": "%s were critically hit in %s for no damage",
+   "pt": "%s levou um acerto crítico %s sem sofrer dano"
+  },
+  {
+   "i": 114,
+   "n": 526,
+   "som": "",
+   "en": "%s were hit in %s for no damage",
+   "pt": "%s levou um acerto %s sem sofrer dano"
+  },
+  {
+   "i": 115,
+   "n": 527,
+   "som": "",
+   "en": "%s were hit for no damage",
+   "pt": "%s levou um acerto sem sofrer dano"
+  },
+  {
+   "i": 116,
+   "n": 528,
+   "som": "",
+   "en": "%s were critically hit for no damage",
+   "pt": "%s levou um acerto crítico sem sofrer dano"
+  },
+  {
+   "i": 117,
+   "n": 533,
+   "som": "",
+   "en": "%s critically missed and took 1 hit point",
+   "pt": "%s errou feio e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 118,
+   "n": 534,
+   "som": "",
+   "en": "%s critically missed and took %d hit points",
+   "pt": "%s errou feio e perdeu %d pontos de vida"
+  },
+  {
+   "i": 119,
+   "n": 556,
+   "som": "",
+   "en": "You",
+   "pt": "Você"
+  },
+  {
+   "i": 120,
+   "n": 559,
+   "som": "",
+   "en": "Oops! %s were hit instead of %s!",
+   "pt": "Ops! %s levou o golpe no lugar de %s!"
+  },
+  {
+   "i": 121,
+   "n": 561,
+   "som": "",
+   "en": "%s were critically hit in %s for %d hit points",
+   "pt": "%s levou um acerto crítico %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 122,
+   "n": 562,
+   "som": "",
+   "en": "%s were hit in %s for %d hit points",
+   "pt": "%s levou um acerto %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 123,
+   "n": 563,
+   "som": "",
+   "en": "%s were hit for %d hit points",
+   "pt": "%s levou um acerto e perdeu %d pontos de vida"
+  },
+  {
+   "i": 124,
+   "n": 564,
+   "som": "",
+   "en": "%s critically missed",
+   "pt": "%s errou feio"
+  },
+  {
+   "i": 125,
+   "n": 565,
+   "som": "",
+   "en": "%s missed",
+   "pt": "%s errou"
+  },
+  {
+   "i": 126,
+   "n": 570,
+   "som": "",
+   "en": "%s were critically hit for %d hit points",
+   "pt": "%s levou um acerto crítico e perdeu %d pontos de vida"
+  },
+  {
+   "i": 127,
+   "n": 571,
+   "som": "",
+   "en": "%s were critically hit in %s for 1 hit point",
+   "pt": "%s levou um acerto crítico %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 128,
+   "n": 572,
+   "som": "",
+   "en": "%s were hit in %s for 1 hit point",
+   "pt": "%s levou um acerto %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 129,
+   "n": 573,
+   "som": "",
+   "en": "%s were hit for 1 hit point",
+   "pt": "%s levou um acerto e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 130,
+   "n": 574,
+   "som": "",
+   "en": "%s were critically hit for 1 hit point",
+   "pt": "%s levou um acerto crítico e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 131,
+   "n": 575,
+   "som": "",
+   "en": "%s were critically hit in %s for no damage",
+   "pt": "%s levou um acerto crítico %s sem sofrer dano"
+  },
+  {
+   "i": 132,
+   "n": 576,
+   "som": "",
+   "en": "%s were hit in %s for no damage",
+   "pt": "%s levou um acerto %s sem sofrer dano"
+  },
+  {
+   "i": 133,
+   "n": 577,
+   "som": "",
+   "en": "%s were hit for no damage",
+   "pt": "%s levou um acerto sem sofrer dano"
+  },
+  {
+   "i": 134,
+   "n": 578,
+   "som": "",
+   "en": "%s were critically hit for no damage",
+   "pt": "%s levou um acerto crítico sem sofrer dano"
+  },
+  {
+   "i": 135,
+   "n": 583,
+   "som": "",
+   "en": "%s critically missed and took 1 hit point",
+   "pt": "%s errou feio e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 136,
+   "n": 584,
+   "som": "",
+   "en": "%s critically missed and took %d hit points",
+   "pt": "%s errou feio e perdeu %d pontos de vida"
+  },
+  {
+   "i": 137,
+   "n": 608,
+   "som": "",
+   "en": "Oops! %s was hit instead of you!",
+   "pt": "Ops! %s levou o golpe no seu lugar!"
+  },
+  {
+   "i": 138,
+   "n": 609,
+   "som": "",
+   "en": "Oops! %s was hit instead of %s!",
+   "pt": "Ops! %s levou o golpe no lugar de %s!"
+  },
+  {
+   "i": 139,
+   "n": 611,
+   "som": "",
+   "en": "%s was critically hit in %s for %d hit points",
+   "pt": "%s levou um acerto crítico %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 140,
+   "n": 612,
+   "som": "",
+   "en": "%s was hit in %s for %d hit points",
+   "pt": "%s levou um acerto %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 141,
+   "n": 613,
+   "som": "",
+   "en": "%s was hit for %d hit points",
+   "pt": "%s levou um acerto e perdeu %d pontos de vida"
+  },
+  {
+   "i": 142,
+   "n": 614,
+   "som": "",
+   "en": "%s critically missed",
+   "pt": "%s errou feio"
+  },
+  {
+   "i": 143,
+   "n": 615,
+   "som": "",
+   "en": "%s missed",
+   "pt": "%s errou"
+  },
+  {
+   "i": 144,
+   "n": 620,
+   "som": "",
+   "en": "%s was critically hit for %d hit points",
+   "pt": "%s levou um acerto crítico e perdeu %d pontos de vida"
+  },
+  {
+   "i": 145,
+   "n": 621,
+   "som": "",
+   "en": "%s was critically hit in %s for 1 hit point",
+   "pt": "%s levou um acerto crítico %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 146,
+   "n": 622,
+   "som": "",
+   "en": "%s was hit in %s for 1 hit point",
+   "pt": "%s levou um acerto %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 147,
+   "n": 623,
+   "som": "",
+   "en": "%s was hit for 1 hit point",
+   "pt": "%s levou um acerto e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 148,
+   "n": 624,
+   "som": "",
+   "en": "%s was critically hit for 1 hit point",
+   "pt": "%s levou um acerto crítico e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 149,
+   "n": 625,
+   "som": "",
+   "en": "%s was critically hit in %s for no damage",
+   "pt": "%s levou um acerto crítico %s sem sofrer dano"
+  },
+  {
+   "i": 150,
+   "n": 626,
+   "som": "",
+   "en": "%s was hit in %s for no damage",
+   "pt": "%s levou um acerto %s sem sofrer dano"
+  },
+  {
+   "i": 151,
+   "n": 627,
+   "som": "",
+   "en": "%s was hit for no damage",
+   "pt": "%s levou um acerto sem sofrer dano"
+  },
+  {
+   "i": 152,
+   "n": 628,
+   "som": "",
+   "en": "%s was critically hit for no damage",
+   "pt": "%s levou um acerto crítico sem sofrer dano"
+  },
+  {
+   "i": 153,
+   "n": 633,
+   "som": "",
+   "en": "%s critically missed and took 1 hit point",
+   "pt": "%s errou feio e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 154,
+   "n": 634,
+   "som": "",
+   "en": "%s critically missed and took %d hit points",
+   "pt": "%s errou feio e perdeu %d pontos de vida"
+  },
+  {
+   "i": 155,
+   "n": 708,
+   "som": "",
+   "en": "Oops! %s was hit instead of you!",
+   "pt": "Ops! %s levou o golpe no seu lugar!"
+  },
+  {
+   "i": 156,
+   "n": 709,
+   "som": "",
+   "en": "Oops! %s was hit instead of %s!",
+   "pt": "Ops! %s levou o golpe no lugar de %s!"
+  },
+  {
+   "i": 157,
+   "n": 711,
+   "som": "",
+   "en": "%s was critically hit in %s for %d hit points",
+   "pt": "%s levou um acerto crítico %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 158,
+   "n": 712,
+   "som": "",
+   "en": "%s was hit in %s for %d hit points",
+   "pt": "%s levou um acerto %s e perdeu %d pontos de vida"
+  },
+  {
+   "i": 159,
+   "n": 713,
+   "som": "",
+   "en": "%s was hit for %d hit points",
+   "pt": "%s levou um acerto e perdeu %d pontos de vida"
+  },
+  {
+   "i": 160,
+   "n": 714,
+   "som": "",
+   "en": "%s critically missed",
+   "pt": "%s errou feio"
+  },
+  {
+   "i": 161,
+   "n": 715,
+   "som": "",
+   "en": "%s missed",
+   "pt": "%s errou"
+  },
+  {
+   "i": 162,
+   "n": 720,
+   "som": "",
+   "en": "%s was critically hit for %d hit points",
+   "pt": "%s levou um acerto crítico e perdeu %d pontos de vida"
+  },
+  {
+   "i": 163,
+   "n": 721,
+   "som": "",
+   "en": "%s was critically hit in %s for 1 hit point",
+   "pt": "%s levou um acerto crítico %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 164,
+   "n": 722,
+   "som": "",
+   "en": "%s was hit in %s for 1 hit point",
+   "pt": "%s levou um acerto %s e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 165,
+   "n": 723,
+   "som": "",
+   "en": "%s was hit for 1 hit point",
+   "pt": "%s levou um acerto e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 166,
+   "n": 724,
+   "som": "",
+   "en": "%s was critically hit for 1 hit point",
+   "pt": "%s levou um acerto crítico e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 167,
+   "n": 725,
+   "som": "",
+   "en": "%s was critically hit in %s for no damage",
+   "pt": "%s levou um acerto crítico %s sem sofrer dano"
+  },
+  {
+   "i": 168,
+   "n": 726,
+   "som": "",
+   "en": "%s was hit in %s for no damage",
+   "pt": "%s levou um acerto %s sem sofrer dano"
+  },
+  {
+   "i": 169,
+   "n": 727,
+   "som": "",
+   "en": "%s was hit for no damage",
+   "pt": "%s levou um acerto sem sofrer dano"
+  },
+  {
+   "i": 170,
+   "n": 728,
+   "som": "",
+   "en": "%s was critically hit for no damage",
+   "pt": "%s levou um acerto crítico sem sofrer dano"
+  },
+  {
+   "i": 171,
+   "n": 733,
+   "som": "",
+   "en": "%s critically missed and took 1 hit point",
+   "pt": "%s errou feio e perdeu 1 ponto de vida"
+  },
+  {
+   "i": 172,
+   "n": 734,
+   "som": "",
+   "en": "%s critically missed and took %d hit points",
+   "pt": "%s errou feio e perdeu %d pontos de vida"
+  },
+  {
+   "i": 173,
+   "n": 1110,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 174,
+   "n": 1111,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 175,
+   "n": 1112,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 176,
+   "n": 1113,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 177,
+   "n": 1114,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 178,
+   "n": 1115,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 179,
+   "n": 1116,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 180,
+   "n": 1117,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 181,
+   "n": 1118,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 182,
+   "n": 1150,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 183,
+   "n": 1151,
+   "som": "",
+   "en": "the left hindleg",
+   "pt": "na pata traseira esquerda"
+  },
+  {
+   "i": 184,
+   "n": 1152,
+   "som": "",
+   "en": "the right hindleg",
+   "pt": "na pata traseira direita"
+  },
+  {
+   "i": 185,
+   "n": 1153,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 186,
+   "n": 1154,
+   "som": "",
+   "en": "the right foreleg",
+   "pt": "na pata dianteira direita"
+  },
+  {
+   "i": 187,
+   "n": 1155,
+   "som": "",
+   "en": "the left foreleg",
+   "pt": "na pata dianteira esquerda"
+  },
+  {
+   "i": 188,
+   "n": 1156,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 189,
+   "n": 1157,
+   "som": "",
+   "en": "the udder",
+   "pt": "no úbere"
+  },
+  {
+   "i": 190,
+   "n": 1158,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 191,
+   "n": 1160,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 192,
+   "n": 1161,
+   "som": "",
+   "en": "the hindleg",
+   "pt": "na pata traseira"
+  },
+  {
+   "i": 193,
+   "n": 1162,
+   "som": "",
+   "en": "the hindleg",
+   "pt": "na pata traseira"
+  },
+  {
+   "i": 194,
+   "n": 1163,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 195,
+   "n": 1164,
+   "som": "",
+   "en": "the foreleg",
+   "pt": "na pata dianteira"
+  },
+  {
+   "i": 196,
+   "n": 1165,
+   "som": "",
+   "en": "the foreleg",
+   "pt": "na pata dianteira"
+  },
+  {
+   "i": 197,
+   "n": 1166,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 198,
+   "n": 1167,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 199,
+   "n": 1168,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 200,
+   "n": 1170,
+   "som": "",
+   "en": "the CPU",
+   "pt": "na CPU"
+  },
+  {
+   "i": 201,
+   "n": 1171,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 202,
+   "n": 1172,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 203,
+   "n": 1173,
+   "som": "",
+   "en": "the frame",
+   "pt": "na estrutura"
+  },
+  {
+   "i": 204,
+   "n": 1174,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 205,
+   "n": 1175,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 206,
+   "n": 1176,
+   "som": "",
+   "en": "the sensors",
+   "pt": "nos sensores"
+  },
+  {
+   "i": 207,
+   "n": 1177,
+   "som": "",
+   "en": "the regulator",
+   "pt": "no regulador"
+  },
+  {
+   "i": 208,
+   "n": 1178,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 209,
+   "n": 1180,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 210,
+   "n": 1181,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 211,
+   "n": 1182,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 212,
+   "n": 1183,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 213,
+   "n": 1184,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 214,
+   "n": 1185,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 215,
+   "n": 1186,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 216,
+   "n": 1187,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 217,
+   "n": 1188,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 218,
+   "n": 1190,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 219,
+   "n": 1191,
+   "som": "",
+   "en": "the left paw",
+   "pt": "na pata esquerda"
+  },
+  {
+   "i": 220,
+   "n": 1192,
+   "som": "",
+   "en": "the right paw",
+   "pt": "na pata direita"
+  },
+  {
+   "i": 221,
+   "n": 1193,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 222,
+   "n": 1194,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 223,
+   "n": 1195,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 224,
+   "n": 1196,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 225,
+   "n": 1197,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 226,
+   "n": 1198,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 227,
+   "n": 1210,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 228,
+   "n": 1211,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 229,
+   "n": 1212,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 230,
+   "n": 1213,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 231,
+   "n": 1214,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 232,
+   "n": 1215,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 233,
+   "n": 1216,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 234,
+   "n": 1217,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 235,
+   "n": 1218,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 236,
+   "n": 1220,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 237,
+   "n": 1221,
+   "som": "",
+   "en": "the tail",
+   "pt": "na cauda"
+  },
+  {
+   "i": 238,
+   "n": 1222,
+   "som": "",
+   "en": "the claw",
+   "pt": "na garra"
+  },
+  {
+   "i": 239,
+   "n": 1223,
+   "som": "",
+   "en": "the carapace",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 240,
+   "n": 1224,
+   "som": "",
+   "en": "the forelegs",
+   "pt": "nas patas dianteiras"
+  },
+  {
+   "i": 241,
+   "n": 1225,
+   "som": "",
+   "en": "the hindlegs",
+   "pt": "nas patas traseiras"
+  },
+  {
+   "i": 242,
+   "n": 1226,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 243,
+   "n": 1227,
+   "som": "",
+   "en": "the brain",
+   "pt": "no cérebro"
+  },
+  {
+   "i": 244,
+   "n": 1228,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 245,
+   "n": 1230,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 246,
+   "n": 1231,
+   "som": "",
+   "en": "the mouth",
+   "pt": "na boca"
+  },
+  {
+   "i": 247,
+   "n": 1232,
+   "som": "",
+   "en": "the fore mouth",
+   "pt": "na boca frontal"
+  },
+  {
+   "i": 248,
+   "n": 1233,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 249,
+   "n": 1234,
+   "som": "",
+   "en": "the float sac",
+   "pt": "na bolsa de flutuação"
+  },
+  {
+   "i": 250,
+   "n": 1235,
+   "som": "",
+   "en": "the tail",
+   "pt": "na cauda"
+  },
+  {
+   "i": 251,
+   "n": 1236,
+   "som": "",
+   "en": "the ganglion",
+   "pt": "no gânglio"
+  },
+  {
+   "i": 252,
+   "n": 1237,
+   "som": "",
+   "en": "the ovipositor",
+   "pt": "no ovipositor"
+  },
+  {
+   "i": 253,
+   "n": 1238,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 254,
+   "n": 1240,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 255,
+   "n": 1241,
+   "som": "",
+   "en": "the left paw",
+   "pt": "na pata esquerda"
+  },
+  {
+   "i": 256,
+   "n": 1242,
+   "som": "",
+   "en": "the right paw",
+   "pt": "na pata direita"
+  },
+  {
+   "i": 257,
+   "n": 1243,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 258,
+   "n": 1244,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 259,
+   "n": 1245,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 260,
+   "n": 1246,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 261,
+   "n": 1247,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 262,
+   "n": 1248,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 263,
+   "n": 1250,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 264,
+   "n": 1251,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 265,
+   "n": 1252,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 266,
+   "n": 1253,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 267,
+   "n": 1254,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 268,
+   "n": 1255,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 269,
+   "n": 1256,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 270,
+   "n": 1257,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 271,
+   "n": 1258,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 272,
+   "n": 1270,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 273,
+   "n": 1271,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 274,
+   "n": 1272,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 275,
+   "n": 1273,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 276,
+   "n": 1274,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 277,
+   "n": 1275,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 278,
+   "n": 1276,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 279,
+   "n": 1277,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 280,
+   "n": 1278,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 281,
+   "n": 1460,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 282,
+   "n": 1461,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 283,
+   "n": 1462,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 284,
+   "n": 1463,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 285,
+   "n": 1464,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 286,
+   "n": 1465,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 287,
+   "n": 1466,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 288,
+   "n": 1467,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 289,
+   "n": 1468,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 290,
+   "n": 1490,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 291,
+   "n": 1491,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 292,
+   "n": 1492,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 293,
+   "n": 1493,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 294,
+   "n": 1494,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 295,
+   "n": 1495,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 296,
+   "n": 1496,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 297,
+   "n": 1497,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 298,
+   "n": 1498,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 299,
+   "n": 1500,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 300,
+   "n": 1501,
+   "som": "",
+   "en": "???",
+   "pt": "???"
+  },
+  {
+   "i": 301,
+   "n": 1502,
+   "som": "",
+   "en": "???",
+   "pt": "???"
+  },
+  {
+   "i": 302,
+   "n": 1503,
+   "som": "",
+   "en": "the frame",
+   "pt": "na estrutura"
+  },
+  {
+   "i": 303,
+   "n": 1504,
+   "som": "",
+   "en": "???",
+   "pt": "???"
+  },
+  {
+   "i": 304,
+   "n": 1505,
+   "som": "",
+   "en": "???",
+   "pt": "???"
+  },
+  {
+   "i": 305,
+   "n": 1506,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 306,
+   "n": 1507,
+   "som": "",
+   "en": "the CPU",
+   "pt": "na CPU"
+  },
+  {
+   "i": 307,
+   "n": 1508,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 308,
+   "n": 1510,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 309,
+   "n": 1511,
+   "som": "",
+   "en": "the left arm",
+   "pt": "no braço esquerdo"
+  },
+  {
+   "i": 310,
+   "n": 1512,
+   "som": "",
+   "en": "the right arm",
+   "pt": "no braço direito"
+  },
+  {
+   "i": 311,
+   "n": 1513,
+   "som": "",
+   "en": "the torso",
+   "pt": "no torso"
+  },
+  {
+   "i": 312,
+   "n": 1514,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 313,
+   "n": 1515,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 314,
+   "n": 1516,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 315,
+   "n": 1517,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 316,
+   "n": 1518,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 317,
+   "n": 1520,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 318,
+   "n": 1521,
+   "som": "",
+   "en": "the raptorial leg",
+   "pt": "na pata raptora"
+  },
+  {
+   "i": 319,
+   "n": 1522,
+   "som": "",
+   "en": "the raptorial leg",
+   "pt": "na pata raptora"
+  },
+  {
+   "i": 320,
+   "n": 1523,
+   "som": "",
+   "en": "the abdomen",
+   "pt": "no abdômen"
+  },
+  {
+   "i": 321,
+   "n": 1524,
+   "som": "",
+   "en": "the legs",
+   "pt": "nas patas"
+  },
+  {
+   "i": 322,
+   "n": 1525,
+   "som": "",
+   "en": "the wings",
+   "pt": "nas asas"
+  },
+  {
+   "i": 323,
+   "n": 1526,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 324,
+   "n": 1527,
+   "som": "",
+   "en": "the metathorax",
+   "pt": "no metatórax"
+  },
+  {
+   "i": 325,
+   "n": 1528,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 326,
+   "n": 1530,
+   "som": "",
+   "en": "the CPU",
+   "pt": "na CPU"
+  },
+  {
+   "i": 327,
+   "n": 1531,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 328,
+   "n": 1532,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 329,
+   "n": 1533,
+   "som": "",
+   "en": "the frame",
+   "pt": "na estrutura"
+  },
+  {
+   "i": 330,
+   "n": 1534,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 331,
+   "n": 1535,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 332,
+   "n": 1536,
+   "som": "",
+   "en": "the sensors",
+   "pt": "nos sensores"
+  },
+  {
+   "i": 333,
+   "n": 1537,
+   "som": "",
+   "en": "the regulator",
+   "pt": "no regulador"
+  },
+  {
+   "i": 334,
+   "n": 1538,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 335,
+   "n": 1540,
+   "som": "",
+   "en": "the CPU",
+   "pt": "na CPU"
+  },
+  {
+   "i": 336,
+   "n": 1541,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 337,
+   "n": 1542,
+   "som": "",
+   "en": "the manipulator",
+   "pt": "no manipulador"
+  },
+  {
+   "i": 338,
+   "n": 1543,
+   "som": "",
+   "en": "the frame",
+   "pt": "na estrutura"
+  },
+  {
+   "i": 339,
+   "n": 1544,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 340,
+   "n": 1545,
+   "som": "",
+   "en": "the motivator",
+   "pt": "no motivador"
+  },
+  {
+   "i": 341,
+   "n": 1546,
+   "som": "",
+   "en": "the sensors",
+   "pt": "nos sensores"
+  },
+  {
+   "i": 342,
+   "n": 1547,
+   "som": "",
+   "en": "the regulator",
+   "pt": "no regulador"
+  },
+  {
+   "i": 343,
+   "n": 1548,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 344,
+   "n": 1550,
+   "som": "",
+   "en": "the head",
+   "pt": "na cabeça"
+  },
+  {
+   "i": 345,
+   "n": 1551,
+   "som": "",
+   "en": "the left paw",
+   "pt": "na pata esquerda"
+  },
+  {
+   "i": 346,
+   "n": 1552,
+   "som": "",
+   "en": "the right paw",
+   "pt": "na pata direita"
+  },
+  {
+   "i": 347,
+   "n": 1553,
+   "som": "",
+   "en": "the body",
+   "pt": "no corpo"
+  },
+  {
+   "i": 348,
+   "n": 1554,
+   "som": "",
+   "en": "the right leg",
+   "pt": "na perna direita"
+  },
+  {
+   "i": 349,
+   "n": 1555,
+   "som": "",
+   "en": "the left leg",
+   "pt": "na perna esquerda"
+  },
+  {
+   "i": 350,
+   "n": 1556,
+   "som": "",
+   "en": "the eyes",
+   "pt": "nos olhos"
+  },
+  {
+   "i": 351,
+   "n": 1557,
+   "som": "",
+   "en": "the groin",
+   "pt": "na virilha"
+  },
+  {
+   "i": 352,
+   "n": 1558,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 353,
+   "n": 1580,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 354,
+   "n": 1581,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 355,
+   "n": 1582,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 356,
+   "n": 1583,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 357,
+   "n": 1584,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 358,
+   "n": 1585,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 359,
+   "n": 1586,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 360,
+   "n": 1587,
+   "som": "",
+   "en": "the shell",
+   "pt": "na carapaça"
+  },
+  {
+   "i": 361,
+   "n": 1588,
+   "som": "",
+   "en": "uncalled",
+   "pt": "em um ponto qualquer"
+  },
+  {
+   "i": 362,
+   "n": 5000,
+   "som": "",
+   "en": " and really hurts",
+   "pt": " e dói muito"
+  },
+  {
+   "i": 363,
+   "n": 5001,
+   "som": "",
+   "en": ". A serious wound is inflicted",
+   "pt": ". Um ferimento grave é infligido"
+  },
+  {
+   "i": 364,
+   "n": 5002,
+   "som": "",
+   "en": " with no armor defenses",
+   "pt": " sem nenhuma defesa de armadura"
+  },
+  {
+   "i": 365,
+   "n": 5003,
+   "som": "",
+   "en": ". The damaging attack knocks him unconscious",
+   "pt": ". O ataque devastador o deixa inconsciente"
+  },
+  {
+   "i": 366,
+   "n": 5004,
+   "som": "",
+   "en": ". The blow knocks him to the ground",
+   "pt": ". O golpe o derruba no chão"
+  },
+  {
+   "i": 367,
+   "n": 5005,
+   "som": "",
+   "en": ". The strong blow to the head knocks him out",
+   "pt": ". O golpe forte na cabeça o nocauteia"
+  },
+  {
+   "i": 368,
+   "n": 5006,
+   "som": "",
+   "en": ". The attack crushes the temple. Good night, Gracie",
+   "pt": ". O ataque esmaga a têmpora. Boa noite, Cinderela"
+  },
+  {
+   "i": 369,
+   "n": 5007,
+   "som": "",
+   "en": ", death is instantaneous",
+   "pt": ", a morte é instantânea"
+  },
+  {
+   "i": 370,
+   "n": 5008,
+   "som": "",
+   "en": ", causing severe tennis elbow",
+   "pt": ", causando um sério caso de cotovelo de tenista"
+  },
+  {
+   "i": 371,
+   "n": 5009,
+   "som": "",
+   "en": ", pushing the arm out of the way",
+   "pt": ", empurrando o braço para fora do caminho"
+  },
+  {
+   "i": 372,
+   "n": 5010,
+   "som": "",
+   "en": ", leaving a big bruise",
+   "pt": ", deixando um belo hematoma"
+  },
+  {
+   "i": 373,
+   "n": 5011,
+   "som": "",
+   "en": ", crippling the left arm",
+   "pt": ", aleijando o braço esquerdo"
+  },
+  {
+   "i": 374,
+   "n": 5012,
+   "som": "",
+   "en": ", leaving the left arm dangling by the skin",
+   "pt": ", deixando o braço esquerdo pendurado só pela pele"
+  },
+  {
+   "i": 375,
+   "n": 5013,
+   "som": "",
+   "en": ". That arm now looks like a bloody stump",
+   "pt": ". Aquele braço agora parece um toco sangrento"
+  },
+  {
+   "i": 376,
+   "n": 5014,
+   "som": "",
+   "en": ", leaving a crippled right arm",
+   "pt": ", deixando o braço direito aleijado"
+  },
+  {
+   "i": 377,
+   "n": 5015,
+   "som": "",
+   "en": ". His right arm is pulverized by this powerful blow",
+   "pt": ". O braço direito dele é pulverizado por este golpe poderoso"
+  },
+  {
+   "i": 378,
+   "n": 5016,
+   "som": "",
+   "en": " in a forceful blow",
+   "pt": " num golpe violento"
+  },
+  {
+   "i": 379,
+   "n": 5017,
+   "som": "",
+   "en": " blowing through the armor",
+   "pt": ", atravessando a armadura"
+  },
+  {
+   "i": 380,
+   "n": 5018,
+   "som": "",
+   "en": ", inflicting an extra helping of damage",
+   "pt": ", causando uma dose extra de dano"
+  },
+  {
+   "i": 381,
+   "n": 5019,
+   "som": "",
+   "en": " with no armor, knocking the combatant to the ground",
+   "pt": " sem armadura, derrubando o combatente no chão"
+  },
+  {
+   "i": 382,
+   "n": 5020,
+   "som": "",
+   "en": " knocking the air out, he slumps to the ground out of the fight",
+   "pt": ", tirando o ar dele, que desaba no chão, fora da luta"
+  },
+  {
+   "i": 383,
+   "n": 5021,
+   "som": "",
+   "en": ". Unfortunately, his spine is now clearly visible from the front",
+   "pt": ". Infelizmente, a espinha dele agora está bem visível pela frente"
+  },
+  {
+   "i": 384,
+   "n": 5022,
+   "som": "",
+   "en": " putting a major hurt on his leg",
+   "pt": ", machucando feio a perna dele"
+  },
+  {
+   "i": 385,
+   "n": 5023,
+   "som": "",
+   "en": ", knocking him to the ground like a bowling pin in a league game",
+   "pt": ", derrubando-o no chão como um pino de boliche em dia de campeonato"
+  },
+  {
+   "i": 386,
+   "n": 5024,
+   "som": "",
+   "en": ", bowling him over and crippling that leg",
+   "pt": ", derrubando-o e aleijando aquela perna"
+  },
+  {
+   "i": 387,
+   "n": 5025,
+   "som": "",
+   "en": ", smashing the knee into the next town. He falls",
+   "pt": ", mandando o joelho para a cidade vizinha. Ele cai"
+  },
+  {
+   "i": 388,
+   "n": 5026,
+   "som": "",
+   "en": ". The intense pain of having a leg removed causes him to quit",
+   "pt": ". A dor intensa de ter uma perna arrancada o faz desistir"
+  },
+  {
+   "i": 389,
+   "n": 5027,
+   "som": "",
+   "en": " inflicting some extra pain",
+   "pt": ", causando um pouco mais de dor"
+  },
+  {
+   "i": 390,
+   "n": 5028,
+   "som": "",
+   "en": " causing blindness, unluckily for him",
+   "pt": ", causando cegueira, azar o dele"
+  },
+  {
+   "i": 391,
+   "n": 5029,
+   "som": "",
+   "en": ", and with no protection there, causing serious pain",
+   "pt": ", e, sem proteção ali, causando muita dor"
+  },
+  {
+   "i": 392,
+   "n": 5030,
+   "som": "",
+   "en": ", and blinding him with a stunning blow",
+   "pt": ", e cegando-o com um golpe atordoante"
+  },
+  {
+   "i": 393,
+   "n": 5031,
+   "som": "",
+   "en": ". The loss of an eye is too much for him, and he falls to the ground",
+   "pt": ". A perda de um olho é demais para ele, que cai no chão"
+  },
+  {
+   "i": 394,
+   "n": 5032,
+   "som": "",
+   "en": ", sadly, he is too busy feeling the rush of air on the brain to notice death approaching",
+   "pt": ", e, coitado, ele está ocupado demais sentindo o vento no cérebro para notar a morte se aproximando"
+  },
+  {
+   "i": 395,
+   "n": 5033,
+   "som": "",
+   "en": ". Ouch! That had to hurt",
+   "pt": ". Ai! Isso deve ter doído"
+  },
+  {
+   "i": 396,
+   "n": 5034,
+   "som": "",
+   "en": ", and he's not wearing a cup, either",
+   "pt": ", e ele nem está usando protetor"
+  },
+  {
+   "i": 397,
+   "n": 5035,
+   "som": "",
+   "en": " and without protection, he falls over, groaning in agony",
+   "pt": " e, sem proteção, ele cai gemendo de agonia"
+  },
+  {
+   "i": 398,
+   "n": 5036,
+   "som": "",
+   "en": ". The pain is too much for him and he collapses like a rag",
+   "pt": ". A dor é demais para ele, que desaba como um trapo"
+  },
+  {
+   "i": 399,
+   "n": 5037,
+   "som": "",
+   "en": ". He mumbles \"Mother\", as his eyes roll into the back of his head",
+   "pt": ". Ele murmura \"Mamãe\", enquanto os olhos reviram para trás"
+  },
+  {
+   "i": 400,
+   "n": 5100,
+   "som": "",
+   "en": " and really hurts",
+   "pt": " e dói muito"
+  },
+  {
+   "i": 401,
+   "n": 5101,
+   "som": "",
+   "en": ". A serious wound is inflicted",
+   "pt": ". Um ferimento grave é infligido"
+  },
+  {
+   "i": 402,
+   "n": 5102,
+   "som": "",
+   "en": " with no armor",
+   "pt": " sem armadura"
+  },
+  {
+   "i": 403,
+   "n": 5103,
+   "som": "",
+   "en": ". The damaging attack knocks her unconscious",
+   "pt": ". O ataque devastador a deixa inconsciente"
+  },
+  {
+   "i": 404,
+   "n": 5104,
+   "som": "",
+   "en": ". The blow knocks her to the ground",
+   "pt": ". O golpe a derruba no chão"
+  },
+  {
+   "i": 405,
+   "n": 5105,
+   "som": "",
+   "en": ". The strong blow to the head knocks her out",
+   "pt": ". O golpe forte na cabeça a nocauteia"
+  },
+  {
+   "i": 406,
+   "n": 5106,
+   "som": "",
+   "en": ". The attack crushes her temple. Good night, Gracie",
+   "pt": ". O ataque esmaga a têmpora dela. Boa noite, Cinderela"
+  },
+  {
+   "i": 407,
+   "n": 5107,
+   "som": "",
+   "en": ", death is instantaneous",
+   "pt": ", a morte é instantânea"
+  },
+  {
+   "i": 408,
+   "n": 5108,
+   "som": "",
+   "en": ", causing severe tennis elbow",
+   "pt": ", causando um sério caso de cotovelo de tenista"
+  },
+  {
+   "i": 409,
+   "n": 5109,
+   "som": "",
+   "en": ", pushing the arm out of the way",
+   "pt": ", empurrando o braço para fora do caminho"
+  },
+  {
+   "i": 410,
+   "n": 5110,
+   "som": "",
+   "en": ", leaving a big bruise",
+   "pt": ", deixando um belo hematoma"
+  },
+  {
+   "i": 411,
+   "n": 5111,
+   "som": "",
+   "en": ", crippling the left arm",
+   "pt": ", aleijando o braço esquerdo"
+  },
+  {
+   "i": 412,
+   "n": 5112,
+   "som": "",
+   "en": ". The left arm is barely attached to her shoulder",
+   "pt": ". O braço esquerdo mal está preso ao ombro dela"
+  },
+  {
+   "i": 413,
+   "n": 5113,
+   "som": "",
+   "en": ". That arm now looks like a bloody stump",
+   "pt": ". Aquele braço agora parece um toco sangrento"
+  },
+  {
+   "i": 414,
+   "n": 5114,
+   "som": "",
+   "en": ", leaving a crippled right arm",
+   "pt": ", deixando o braço direito aleijado"
+  },
+  {
+   "i": 415,
+   "n": 5115,
+   "som": "",
+   "en": ". Her right arm is turned into hamburger by the blow",
+   "pt": ". O braço direito dela vira carne moída com o golpe"
+  },
+  {
+   "i": 416,
+   "n": 5116,
+   "som": "",
+   "en": " in a forceful blow",
+   "pt": " num golpe violento"
+  },
+  {
+   "i": 417,
+   "n": 5117,
+   "som": "",
+   "en": " piercing through her defenses",
+   "pt": ", rompendo as defesas dela"
+  },
+  {
+   "i": 418,
+   "n": 5118,
+   "som": "",
+   "en": ", inflicting an extra helping of damage",
+   "pt": ", causando uma dose extra de dano"
+  },
+  {
+   "i": 419,
+   "n": 5119,
+   "som": "",
+   "en": " with no armor, knocking the female fighter to the ground",
+   "pt": " sem armadura, derrubando a lutadora no chão"
+  },
+  {
+   "i": 420,
+   "n": 5120,
+   "som": "",
+   "en": " knocking the air out, she slumps to the ground",
+   "pt": ", tirando o ar dela, que desaba no chão"
+  },
+  {
+   "i": 421,
+   "n": 5121,
+   "som": "",
+   "en": ". Unfortunately, her major organs have been exposed to the light",
+   "pt": ". Infelizmente, os órgãos vitais dela foram expostos à luz"
+  },
+  {
+   "i": 422,
+   "n": 5122,
+   "som": "",
+   "en": " putting a major hurt on her leg",
+   "pt": ", machucando feio a perna dela"
+  },
+  {
+   "i": 423,
+   "n": 5123,
+   "som": "",
+   "en": ", knocking her over like a bad blind date",
+   "pt": ", derrubando-a como um péssimo encontro às cegas"
+  },
+  {
+   "i": 424,
+   "n": 5124,
+   "som": "",
+   "en": ", knocking her down and crippling that leg",
+   "pt": ", derrubando-a e aleijando aquela perna"
+  },
+  {
+   "i": 425,
+   "n": 5125,
+   "som": "",
+   "en": ", smashing the knee into the next town. She takes the fast track to the ground",
+   "pt": ", mandando o joelho para a cidade vizinha. Ela vai ao chão num instante"
+  },
+  {
+   "i": 426,
+   "n": 5126,
+   "som": "",
+   "en": ". She screams in pain from the broken leg",
+   "pt": ". Ela grita de dor com a perna quebrada"
+  },
+  {
+   "i": 427,
+   "n": 5127,
+   "som": "",
+   "en": " inflicting some extra pain",
+   "pt": ", causando um pouco mais de dor"
+  },
+  {
+   "i": 428,
+   "n": 5128,
+   "som": "",
+   "en": " causing blindness. She grimaces",
+   "pt": ", causando cegueira. Ela faz uma careta"
+  },
+  {
+   "i": 429,
+   "n": 5129,
+   "som": "",
+   "en": ", and with no protection there, causing serious pain",
+   "pt": ", e, sem proteção ali, causando muita dor"
+  },
+  {
+   "i": 430,
+   "n": 5130,
+   "som": "",
+   "en": ". The wound causes severe blindness, as if there is any other kind",
+   "pt": ". O ferimento causa cegueira severa, como se existisse outro tipo"
+  },
+  {
+   "i": 431,
+   "n": 5131,
+   "som": "",
+   "en": ". She faints from the blinding attack",
+   "pt": ". Ela desmaia com o ataque ofuscante"
+  },
+  {
+   "i": 432,
+   "n": 5132,
+   "som": "",
+   "en": ", sadly, she doesn't get to pray to her gods before she meets them",
+   "pt": ", e, coitada, ela não chega a rezar aos seus deuses antes de encontrá-los"
+  },
+  {
+   "i": 433,
+   "n": 5133,
+   "som": "",
+   "en": ". She takes it like a man. That is to say, it hurts",
+   "pt": ". Ela aguenta como um homem. Ou seja, dói"
+  },
+  {
+   "i": 434,
+   "n": 5134,
+   "som": "",
+   "en": ", knocking her to the ground",
+   "pt": ", derrubando-a no chão"
+  },
+  {
+   "i": 435,
+   "n": 5135,
+   "som": "",
+   "en": ". Her childbearing days are in trouble as she collapses in a limp heap",
+   "pt": ". Os planos dela de ter filhos correm perigo enquanto ela desaba num monte mole"
+  },
+  {
+   "i": 436,
+   "n": 5200,
+   "som": "",
+   "en": ". The little kid starts to cry",
+   "pt": ". A criancinha começa a chorar"
+  },
+  {
+   "i": 437,
+   "n": 5201,
+   "som": "",
+   "en": ". Unconscious, the small child falls over",
+   "pt": ". Inconsciente, a criança pequena cai"
+  },
+  {
+   "i": 438,
+   "n": 5202,
+   "som": "",
+   "en": ". Ouchie!",
+   "pt": ". Ai, ai!"
+  },
+  {
+   "i": 439,
+   "n": 5203,
+   "som": "",
+   "en": ". The blow is true, and the child is knocked unconscious",
+   "pt": ". O golpe é certeiro, e a criança fica inconsciente"
+  },
+  {
+   "i": 440,
+   "n": 5204,
+   "som": "",
+   "en": ", smashing the small child around like a limp rag",
+   "pt": ", arremessando a criança pequena como um trapo mole"
+  },
+  {
+   "i": 441,
+   "n": 5205,
+   "som": "",
+   "en": ". The left arm of this kid now has an owie",
+   "pt": ". O braço esquerdo desta criança agora tem um dodói"
+  },
+  {
+   "i": 442,
+   "n": 5206,
+   "som": "",
+   "en": ", throwing the small child off balance",
+   "pt": ", jogando a criança pequena fora de equilíbrio"
+  },
+  {
+   "i": 443,
+   "n": 5207,
+   "som": "",
+   "en": ", breaking that arm with a loud snap. Some serious tears start to flow",
+   "pt": ", quebrando aquele braço com um estalo alto. Começam a rolar lágrimas de verdade"
+  },
+  {
+   "i": 444,
+   "n": 5208,
+   "som": "",
+   "en": ", easily snapping that arm like a small piece of candy",
+   "pt": ", partindo aquele braço com facilidade, como um docinho"
+  },
+  {
+   "i": 445,
+   "n": 5209,
+   "som": "",
+   "en": ". The right arm starts to swell, like a balloon",
+   "pt": ". O braço direito começa a inchar, como um balão"
+  },
+  {
+   "i": 446,
+   "n": 5210,
+   "som": "",
+   "en": ", and starts to cry",
+   "pt": ", e começa a chorar"
+  },
+  {
+   "i": 447,
+   "n": 5211,
+   "som": "",
+   "en": " in a sensitive spot",
+   "pt": " num ponto sensível"
+  },
+  {
+   "i": 448,
+   "n": 5212,
+   "som": "",
+   "en": ". The attack to a vital organ knocks the kid over",
+   "pt": ". O ataque a um órgão vital derruba a criança"
+  },
+  {
+   "i": 449,
+   "n": 5213,
+   "som": "",
+   "en": ", knocking the little kid over like a toy",
+   "pt": ", derrubando a criancinha como um brinquedo"
+  },
+  {
+   "i": 450,
+   "n": 5214,
+   "som": "",
+   "en": ". Now this young child will never really experience life",
+   "pt": ". Agora esta criança jamais conhecerá a vida de verdade"
+  },
+  {
+   "i": 451,
+   "n": 5215,
+   "som": "",
+   "en": ", inflicting a deep cut",
+   "pt": ", abrindo um corte profundo"
+  },
+  {
+   "i": 452,
+   "n": 5216,
+   "som": "",
+   "en": ". The attack bowls the child over, and breaks the leg",
+   "pt": ". O ataque derruba a criança e quebra a perna"
+  },
+  {
+   "i": 453,
+   "n": 5217,
+   "som": "",
+   "en": ", inflicting great harm to the small child",
+   "pt": ", causando grande dano à criança pequena"
+  },
+  {
+   "i": 454,
+   "n": 5218,
+   "som": "",
+   "en": ". The young child looks up and starts to cry",
+   "pt": ". A criança pequena olha para cima e começa a chorar"
+  },
+  {
+   "i": 455,
+   "n": 5219,
+   "som": "",
+   "en": ", which blinds the youth",
+   "pt": ", cegando a criança"
+  },
+  {
+   "i": 456,
+   "n": 5220,
+   "som": "",
+   "en": ", bashing in the youthful looking nose",
+   "pt": ", esmagando o narizinho de aparência jovem"
+  },
+  {
+   "i": 457,
+   "n": 5221,
+   "som": "",
+   "en": ". A cut appears above the eyes and the blood starts to flow freely",
+   "pt": ". Um corte aparece acima dos olhos e o sangue começa a escorrer à vontade"
+  },
+  {
+   "i": 458,
+   "n": 5222,
+   "som": "",
+   "en": ", which opens an eye like an exploding grape. The child looks bewildered",
+   "pt": ", abrindo um olho como uma uva que explode. A criança fica perplexa"
+  },
+  {
+   "i": 459,
+   "n": 5223,
+   "som": "",
+   "en": " causing blindness. The young child drops to the ground",
+   "pt": " causando cegueira. A criança pequena cai no chão"
+  },
+  {
+   "i": 460,
+   "n": 5224,
+   "som": "",
+   "en": ", the blow continues into the small brain",
+   "pt": ", e o golpe segue até o cérebro pequenino"
+  },
+  {
+   "i": 461,
+   "n": 5225,
+   "som": "",
+   "en": ". The child looks confused and shaken",
+   "pt": ". A criança parece confusa e abalada"
+  },
+  {
+   "i": 462,
+   "n": 5226,
+   "som": "",
+   "en": ", knocking this young target to the ground",
+   "pt": ", derrubando este alvo jovem no chão"
+  },
+  {
+   "i": 463,
+   "n": 5300,
+   "som": "",
+   "en": ", hurting the mighty mutant",
+   "pt": ", ferindo o poderoso mutante"
+  },
+  {
+   "i": 464,
+   "n": 5301,
+   "som": "",
+   "en": ", striking a vital spot",
+   "pt": ", acertando um ponto vital"
+  },
+  {
+   "i": 465,
+   "n": 5302,
+   "som": "",
+   "en": ", striking a vital spot and knocking the giant to the ground",
+   "pt": ", acertando um ponto vital e derrubando o gigante no chão"
+  },
+  {
+   "i": 466,
+   "n": 5303,
+   "som": "",
+   "en": ". The giant mutant looks around for a moment, and then slumps to the ground",
+   "pt": ". O mutante gigante olha ao redor por um instante e depois desaba no chão"
+  },
+  {
+   "i": 467,
+   "n": 5304,
+   "som": "",
+   "en": ". The head explodes like a giant, bloody watermelon",
+   "pt": ". A cabeça explode como uma melancia gigante e sangrenta"
+  },
+  {
+   "i": 468,
+   "n": 5305,
+   "som": "",
+   "en": ", severely hurting the mighty mutant",
+   "pt": ", ferindo gravemente o poderoso mutante"
+  },
+  {
+   "i": 469,
+   "n": 5306,
+   "som": "",
+   "en": ", causing the giant to spend a moment cursing the universe",
+   "pt": ", fazendo o gigante gastar um instante xingando o universo"
+  },
+  {
+   "i": 470,
+   "n": 5307,
+   "som": "",
+   "en": ", striking a nerve and forcing the giant to grab his arm in pain",
+   "pt": ", acertando um nervo e forçando o gigante a agarrar o braço de dor"
+  },
+  {
+   "i": 471,
+   "n": 5308,
+   "som": "",
+   "en": ". The blow breaks the elbow and probably didn't feel too good",
+   "pt": ". O golpe quebra o cotovelo e provavelmente não foi nada agradável"
+  },
+  {
+   "i": 472,
+   "n": 5309,
+   "som": "",
+   "en": ", breaking the thick arm and spewing mutant blood over the ground",
+   "pt": ", quebrando o braço grosso e espirrando sangue de mutante pelo chão"
+  },
+  {
+   "i": 473,
+   "n": 5310,
+   "som": "",
+   "en": ", causing the giant to stumble for a moment and then collapse like a felled tree",
+   "pt": ", fazendo o gigante cambalear por um instante e desabar como uma árvore derrubada"
+  },
+  {
+   "i": 474,
+   "n": 5311,
+   "som": "",
+   "en": ", and gallons of viscera splurt to the ground",
+   "pt": ", e galões de vísceras esguicham no chão"
+  },
+  {
+   "i": 475,
+   "n": 5312,
+   "som": "",
+   "en": ", sending the giant flying to the floor",
+   "pt": ", mandando o gigante voando para o chão"
+  },
+  {
+   "i": 476,
+   "n": 5313,
+   "som": "",
+   "en": ". The mutant stumbles and falls, his leg barely able to support him",
+   "pt": ". O mutante tropeça e cai, com a perna mal conseguindo sustentá-lo"
+  },
+  {
+   "i": 477,
+   "n": 5314,
+   "som": "",
+   "en": ", striking a vital location. The mutant crumples under a broken leg",
+   "pt": ", acertando um ponto vital. O mutante desaba com a perna quebrada"
+  },
+  {
+   "i": 478,
+   "n": 5315,
+   "som": "",
+   "en": ". The pain of a broken leg overwhelms the mighty giant",
+   "pt": ". A dor da perna quebrada domina o poderoso gigante"
+  },
+  {
+   "i": 479,
+   "n": 5316,
+   "som": "",
+   "en": ", nearly blinding the mutant",
+   "pt": ", quase cegando o mutante"
+  },
+  {
+   "i": 480,
+   "n": 5317,
+   "som": "",
+   "en": ", blinding the now-furious mutant",
+   "pt": ", cegando o mutante, agora furioso"
+  },
+  {
+   "i": 481,
+   "n": 5318,
+   "som": "",
+   "en": ", nearly blinding the mutant but throwing him off balance",
+   "pt": ", quase cegando o mutante, mas desequilibrando-o"
+  },
+  {
+   "i": 482,
+   "n": 5319,
+   "som": "",
+   "en": ". The blinded mutant stumbles back, unprepared for the next attack",
+   "pt": ". O mutante cego cambaleia para trás, despreparado para o próximo ataque"
+  },
+  {
+   "i": 483,
+   "n": 5320,
+   "som": "",
+   "en": ", blinding the now-unconscious mutant",
+   "pt": ", cegando o mutante, agora inconsciente"
+  },
+  {
+   "i": 484,
+   "n": 5321,
+   "som": "",
+   "en": ". The eyes of the mutant glow for a moment, and then the light fades - permanently",
+   "pt": ". Os olhos do mutante brilham por um instante, e então a luz se apaga - para sempre"
+  },
+  {
+   "i": 485,
+   "n": 5400,
+   "som": "",
+   "en": ". The ghoul is surprised, and fails to defend against this attack",
+   "pt": ". O necrótico é pego de surpresa e não consegue se defender deste ataque"
+  },
+  {
+   "i": 486,
+   "n": 5401,
+   "som": "",
+   "en": ". This blow buries this ghoul",
+   "pt": ". Este golpe enterra este necrótico"
+  },
+  {
+   "i": 487,
+   "n": 5402,
+   "som": "",
+   "en": ". The stunned ghoul's hand flies open",
+   "pt": ". A mão do necrótico atordoado se abre de repente"
+  },
+  {
+   "i": 488,
+   "n": 5403,
+   "som": "",
+   "en": ", sneaking through his armor and striking a critical joint",
+   "pt": ", passando pela armadura dele e acertando uma articulação crítica"
+  },
+  {
+   "i": 489,
+   "n": 5404,
+   "som": "",
+   "en": ", sneaking through his armor and lopping the arm off",
+   "pt": ", passando pela armadura dele e decepando o braço"
+  },
+  {
+   "i": 490,
+   "n": 5405,
+   "som": "",
+   "en": ". The ghoul moves the wrong way at the wrong moment, and loses an eye",
+   "pt": ". O necrótico se mexe para o lado errado na hora errada e perde um olho"
+  },
+  {
+   "i": 491,
+   "n": 5406,
+   "som": "",
+   "en": ". The ghoul is wearing no armor there",
+   "pt": ". O necrótico não está usando armadura ali"
+  },
+  {
+   "i": 492,
+   "n": 5407,
+   "som": "",
+   "en": ", and without armor, the ghoul is blinded",
+   "pt": ", e, sem armadura, o necrótico fica cego"
+  },
+  {
+   "i": 493,
+   "n": 5408,
+   "som": "",
+   "en": ", causing the ghoul to look bewildered in his final moments",
+   "pt": ", fazendo o necrótico parecer perplexo em seus últimos momentos"
+  },
+  {
+   "i": 494,
+   "n": 5500,
+   "som": "",
+   "en": ", knocking the big beast to the ground",
+   "pt": ", derrubando o grande animal no chão"
+  },
+  {
+   "i": 495,
+   "n": 5501,
+   "som": "",
+   "en": ", stunning both brains and felling the giant animal",
+   "pt": ", atordoando os dois cérebros e abatendo o animal gigante"
+  },
+  {
+   "i": 496,
+   "n": 5502,
+   "som": "",
+   "en": ". The mutant cow gives a loud, startled cry",
+   "pt": ". A vaca mutante solta um grito alto, assustada"
+  },
+  {
+   "i": 497,
+   "n": 5503,
+   "som": "",
+   "en": ", breaking one of the Brahmin's legs",
+   "pt": ", quebrando uma das pernas do Brahmin"
+  },
+  {
+   "i": 498,
+   "n": 5504,
+   "som": "",
+   "en": ", seriously hurting the mutant cow",
+   "pt": ", ferindo gravemente a vaca mutante"
+  },
+  {
+   "i": 499,
+   "n": 5505,
+   "som": "",
+   "en": ", easily penetrating the thick hide of the giant beast",
+   "pt": ", penetrando com facilidade o couro grosso da besta gigante"
+  },
+  {
+   "i": 500,
+   "n": 5506,
+   "som": "",
+   "en": ", penetrating straight through both hearts of the mutant cow",
+   "pt": ", atravessando os dois corações da vaca mutante"
+  },
+  {
+   "i": 501,
+   "n": 5507,
+   "som": "",
+   "en": ", blinding both sets of eyes with a single blow",
+   "pt": ", cegando os dois pares de olhos com um único golpe"
+  },
+  {
+   "i": 502,
+   "n": 5508,
+   "som": "",
+   "en": ", blinding both heads and stunning the mutant cow",
+   "pt": ", cegando as duas cabeças e atordoando a vaca mutante"
+  },
+  {
+   "i": 503,
+   "n": 5509,
+   "som": "",
+   "en": ", completely blinding the Brahmin and knocking it out",
+   "pt": ", cegando por completo o Brahmin e o nocauteando"
+  },
+  {
+   "i": 504,
+   "n": 5510,
+   "som": "",
+   "en": ", the large mutant bovine stumbles for a moment",
+   "pt": ", o grande bovino mutante cambaleia por um instante"
+  },
+  {
+   "i": 505,
+   "n": 5511,
+   "som": "",
+   "en": ". The Brahmin shakes with rage",
+   "pt": ". O Brahmin treme de raiva"
+  },
+  {
+   "i": 506,
+   "n": 5512,
+   "som": "",
+   "en": ". The Brahmin snorts with pain",
+   "pt": ". O Brahmin bufa de dor"
+  },
+  {
+   "i": 507,
+   "n": 5513,
+   "som": "",
+   "en": ". The Brahmin is most upset with this udderly devastating attack",
+   "pt": ". O Brahmin está furioso com este ataque absolutamente devastador, de arrepiar o úbere"
+  },
+  {
+   "i": 508,
+   "n": 5600,
+   "som": "",
+   "en": ", sending the Radscorpion flying on it's back",
+   "pt": ", mandando o Escorpião Radioativo voando de costas"
+  },
+  {
+   "i": 509,
+   "n": 5601,
+   "som": "",
+   "en": ", separating the head from the carapace",
+   "pt": ", separando a cabeça da carapaça"
+  },
+  {
+   "i": 510,
+   "n": 5602,
+   "som": "",
+   "en": ", seriously damaging the tail",
+   "pt": ", danificando gravemente a cauda"
+  },
+  {
+   "i": 511,
+   "n": 5603,
+   "som": "",
+   "en": ", putting a major hurt on it's claws",
+   "pt": ", machucando feio as garras dele"
+  },
+  {
+   "i": 512,
+   "n": 5604,
+   "som": "",
+   "en": ". The blow slips between the cracks of the Radscorpion's tough carapace",
+   "pt": ". O golpe passa pelas frestas da carapaça resistente do Escorpião Radioativo"
+  },
+  {
+   "i": 513,
+   "n": 5605,
+   "som": "",
+   "en": ", striking through the tough carapace without pausing",
+   "pt": ", atravessando a carapaça resistente sem nem pausar"
+  },
+  {
+   "i": 514,
+   "n": 5606,
+   "som": "",
+   "en": ", passing through the natural armor and knocking the Radscorpion over",
+   "pt": ", passando pela armadura natural e derrubando o Escorpião Radioativo"
+  },
+  {
+   "i": 515,
+   "n": 5607,
+   "som": "",
+   "en": ". The Radscorpion cannot cope with a new sensation, like missing internal organs",
+   "pt": ". O Escorpião Radioativo não sabe lidar com uma sensação nova, como estar sem órgãos internos"
+  },
+  {
+   "i": 516,
+   "n": 5608,
+   "som": "",
+   "en": ", sending the 'scorpion flying and crippling some of it's legs",
+   "pt": ", mandando o escorpião voando e aleijando algumas das patas"
+  },
+  {
+   "i": 517,
+   "n": 5609,
+   "som": "",
+   "en": ". The attack cuts through an unprotected joint on the leg, severing it",
+   "pt": ". O ataque corta uma articulação desprotegida da pata, decepando-a"
+  },
+  {
+   "i": 518,
+   "n": 5610,
+   "som": "",
+   "en": ", seriously wounding and blinding the mutant creature",
+   "pt": ", ferindo gravemente e cegando a criatura mutante"
+  },
+  {
+   "i": 519,
+   "n": 5611,
+   "som": "",
+   "en": ", penetrating almost to the brain. Talk about squashing a bug",
+   "pt": ", penetrando quase até o cérebro. Isso é que é esmagar um bicho"
+  },
+  {
+   "i": 520,
+   "n": 5612,
+   "som": "",
+   "en": ", almost penetrating to the brain, but blinding the creature instead",
+   "pt": ", quase penetrando até o cérebro, mas cegando a criatura"
+  },
+  {
+   "i": 521,
+   "n": 5613,
+   "som": "",
+   "en": ". The attack is fiendish, and far too sophisticated for this simple creature",
+   "pt": ". O ataque é diabólico, e sofisticado demais para esta criatura simples"
+  },
+  {
+   "i": 522,
+   "n": 5614,
+   "som": "",
+   "en": ". If it was human, you would swear it's pretty pissed off",
+   "pt": ". Se fosse humana, você juraria que ela está bem furiosa"
+  },
+  {
+   "i": 523,
+   "n": 5615,
+   "som": "",
+   "en": ", knocking the poor creature senseless",
+   "pt": ", deixando a pobre criatura sem sentidos"
+  },
+  {
+   "i": 524,
+   "n": 5616,
+   "som": "",
+   "en": ", spiking the brain to the floor",
+   "pt": ", cravando o cérebro no chão"
+  },
+  {
+   "i": 525,
+   "n": 5700,
+   "som": "",
+   "en": ". The rodent's skull makes several unhealthy sounds",
+   "pt": ". O crânio do roedor faz vários barulhos pouco saudáveis"
+  },
+  {
+   "i": 526,
+   "n": 5701,
+   "som": "",
+   "en": ", squashing the rodent's skull like a wet paper bag",
+   "pt": ", esmagando o crânio do roedor como um saco de papel molhado"
+  },
+  {
+   "i": 527,
+   "n": 5702,
+   "som": "",
+   "en": ", and the left paw now looks a little flat",
+   "pt": ", e a pata esquerda agora parece um pouco achatada"
+  },
+  {
+   "i": 528,
+   "n": 5703,
+   "som": "",
+   "en": ". The left paw of the rat is blown off",
+   "pt": ". A pata esquerda do rato é arrancada"
+  },
+  {
+   "i": 529,
+   "n": 5704,
+   "som": "",
+   "en": ". The right paw is heavily damaged",
+   "pt": ". A pata direita fica bem danificada"
+  },
+  {
+   "i": 530,
+   "n": 5705,
+   "som": "",
+   "en": ", blowing the right paw off",
+   "pt": ", arrancando a pata direita"
+  },
+  {
+   "i": 531,
+   "n": 5706,
+   "som": "",
+   "en": ". The rat is seriously wounded by this attack",
+   "pt": ". O rato é gravemente ferido por este ataque"
+  },
+  {
+   "i": 532,
+   "n": 5707,
+   "som": "",
+   "en": ", seriously wounding the rat and knocking it around",
+   "pt": ", ferindo gravemente o rato e o jogando de um lado para o outro"
+  },
+  {
+   "i": 533,
+   "n": 5708,
+   "som": "",
+   "en": ", splattering the rat across the floor",
+   "pt": ", espalhando o rato pelo chão"
+  },
+  {
+   "i": 534,
+   "n": 5709,
+   "som": "",
+   "en": ", crippling the right leg",
+   "pt": ", aleijando a perna direita"
+  },
+  {
+   "i": 535,
+   "n": 5710,
+   "som": "",
+   "en": ", putting a big hole in the left leg",
+   "pt": ", abrindo um buraco enorme na perna esquerda"
+  },
+  {
+   "i": 536,
+   "n": 5711,
+   "som": "",
+   "en": ", doing some extra damage due to the sensitive location",
+   "pt": ", causando dano extra por causa do local sensível"
+  },
+  {
+   "i": 537,
+   "n": 5712,
+   "som": "",
+   "en": ", summoning this creature to the great ratcatcher in the sky",
+   "pt": ", enviando esta criatura para o grande caçador de ratos no céu"
+  },
+  {
+   "i": 538,
+   "n": 5800,
+   "som": "",
+   "en": ", the floater drops to the ground",
+   "pt": ", o flutuador cai no chão"
+  },
+  {
+   "i": 539,
+   "n": 5801,
+   "som": "",
+   "en": ", the floater falls to the ground, seemingly lifeless",
+   "pt": ", o flutuador cai no chão, aparentemente sem vida"
+  },
+  {
+   "i": 540,
+   "n": 5802,
+   "som": "",
+   "en": ", with serious consequences to the creatures continued existance",
+   "pt": ", com sérias consequências para a continuidade da existência da criatura"
+  },
+  {
+   "i": 541,
+   "n": 5803,
+   "som": "",
+   "en": ", stunning the foul creature",
+   "pt": ", atordoando a criatura imunda"
+  },
+  {
+   "i": 542,
+   "n": 5804,
+   "som": "",
+   "en": ", hitting a sensitive spot there and stunning the floater",
+   "pt": ", acertando um ponto sensível ali e atordoando o flutuador"
+  },
+  {
+   "i": 543,
+   "n": 5805,
+   "som": "",
+   "en": ". The blow causes the floater to shudder violently in a spray of crimson",
+   "pt": ". O golpe faz o flutuador estremecer violentamente num jato carmesim"
+  },
+  {
+   "i": 544,
+   "n": 5806,
+   "som": "",
+   "en": ", the blow causing some sort of violent reaction in the creature",
+   "pt": ", e o golpe causa uma espécie de reação violenta na criatura"
+  },
+  {
+   "i": 545,
+   "n": 5807,
+   "som": "",
+   "en": ". The floater suddenly bursts into flames",
+   "pt": ". O flutuador de repente pega fogo"
+  },
+  {
+   "i": 546,
+   "n": 5808,
+   "som": "",
+   "en": " then it jerks wildly and quivers like a pudding surprise",
+   "pt": " e então se contorce descontrolado e treme como um pudim surpresa"
+  },
+  {
+   "i": 547,
+   "n": 5809,
+   "som": "",
+   "en": ", with the blow hitting a sensitive spot",
+   "pt": ", com o golpe atingindo um ponto sensível"
+  },
+  {
+   "i": 548,
+   "n": 5810,
+   "som": "",
+   "en": ". The creature is obviously agitated",
+   "pt": ". A criatura está obviamente agitada"
+  },
+  {
+   "i": 549,
+   "n": 5900,
+   "som": "",
+   "en": ", pushed like a bad habit, the centaur falls over and is stunned",
+   "pt": ", empurrado como um mau hábito, o centauro cai e fica atordoado"
+  },
+  {
+   "i": 550,
+   "n": 5901,
+   "som": "",
+   "en": " as the blow strikes a critical spot",
+   "pt": " quando o golpe acerta um ponto crítico"
+  },
+  {
+   "i": 551,
+   "n": 5902,
+   "som": "",
+   "en": ", causing a massive neurological failure",
+   "pt": ", causando uma falha neurológica maciça"
+  },
+  {
+   "i": 552,
+   "n": 5903,
+   "som": "",
+   "en": ", stunning it with your violent attack",
+   "pt": ", atordoando-o com o seu ataque violento"
+  },
+  {
+   "i": 553,
+   "n": 5904,
+   "som": "",
+   "en": ", crippling the arm",
+   "pt": ", aleijando o braço"
+  },
+  {
+   "i": 554,
+   "n": 5905,
+   "som": "",
+   "en": " striking a critical spot, and crippling the arm",
+   "pt": " acertando um ponto crítico e aleijando o braço"
+  },
+  {
+   "i": 555,
+   "n": 5906,
+   "som": "",
+   "en": ", knocking the creature over and crippling the leg",
+   "pt": ", derrubando a criatura e aleijando a perna"
+  },
+  {
+   "i": 556,
+   "n": 5907,
+   "som": "",
+   "en": ", stunning the centaur as it is knocked over with a crippled leg",
+   "pt": ", atordoando o centauro, que cai com a perna aleijada"
+  },
+  {
+   "i": 557,
+   "n": 5908,
+   "som": "",
+   "en": ", blinding a head",
+   "pt": ", cegando uma cabeça"
+  },
+  {
+   "i": 558,
+   "n": 5909,
+   "som": "",
+   "en": ", surprising the centaur. It blindly stumbles for a moment",
+   "pt": ", surpreendendo o centauro. Ele cambaleia às cegas por um instante"
+  },
+  {
+   "i": 559,
+   "n": 5910,
+   "som": "",
+   "en": ", surprising the centaur. It collapses in a heap",
+   "pt": ", surpreendendo o centauro. Ele desaba num monte"
+  },
+  {
+   "i": 560,
+   "n": 5911,
+   "som": "",
+   "en": ", surprising the centaur. It collapses in a pile of goo",
+   "pt": ", surpreendendo o centauro. Ele desaba numa poça de gosma"
+  },
+  {
+   "i": 561,
+   "n": 5912,
+   "som": "",
+   "en": ". The attack was not as effective as it could have been",
+   "pt": ". O ataque não foi tão eficaz quanto poderia ter sido"
+  },
+  {
+   "i": 562,
+   "n": 6000,
+   "som": "",
+   "en": ", inflicting some structural damage",
+   "pt": ", causando alguns danos estruturais"
+  },
+  {
+   "i": 563,
+   "n": 6001,
+   "som": "",
+   "en": ", sparks fly and the robot goes momentarily out of control",
+   "pt": ", faíscas voam e o robô perde o controle por um instante"
+  },
+  {
+   "i": 564,
+   "n": 6002,
+   "som": "",
+   "en": ", hitting a critical component and forcing the robot out of control",
+   "pt": ", acertando um componente crítico e fazendo o robô perder o controle"
+  },
+  {
+   "i": 565,
+   "n": 6003,
+   "som": "",
+   "en": ", hitting a critical component and causing a massive malfunction",
+   "pt": ", acertando um componente crítico e causando um defeito enorme"
+  },
+  {
+   "i": 566,
+   "n": 6004,
+   "som": "",
+   "en": ". The robot attempts to compensate",
+   "pt": ". O robô tenta compensar"
+  },
+  {
+   "i": 567,
+   "n": 6005,
+   "som": "",
+   "en": ". The robot strains to compensate",
+   "pt": ". O robô se esforça para compensar"
+  },
+  {
+   "i": 568,
+   "n": 6006,
+   "som": "",
+   "en": ", hitting some key part and causing heavy damage",
+   "pt": ", acertando uma peça-chave e causando danos pesados"
+  },
+  {
+   "i": 569,
+   "n": 6007,
+   "som": "",
+   "en": ", inflicting heavy structural damage",
+   "pt": ", causando danos estruturais pesados"
+  },
+  {
+   "i": 570,
+   "n": 6008,
+   "som": "",
+   "en": ", hitting a critical component and causing severe damage",
+   "pt": ", acertando um componente crítico e causando danos graves"
+  },
+  {
+   "i": 571,
+   "n": 6009,
+   "som": "",
+   "en": ". The robot shudders under this intense attack",
+   "pt": ". O robô estremece sob este ataque intenso"
+  },
+  {
+   "i": 572,
+   "n": 6010,
+   "som": "",
+   "en": ", dismantling the robot",
+   "pt": ", desmontando o robô"
+  },
+  {
+   "i": 573,
+   "n": 6011,
+   "som": "",
+   "en": ". The robot attempts to compensate, but fails, falling to the ground",
+   "pt": ". O robô tenta compensar, mas falha, e cai no chão"
+  },
+  {
+   "i": 574,
+   "n": 6012,
+   "som": "",
+   "en": ". The robot strains under the pressure, falling to the ground",
+   "pt": ". O robô se esforça sob a pressão e cai no chão"
+  },
+  {
+   "i": 575,
+   "n": 6013,
+   "som": "",
+   "en": ", breaking the sensor lenses",
+   "pt": ", quebrando as lentes dos sensores"
+  },
+  {
+   "i": 576,
+   "n": 6100,
+   "som": "",
+   "en": ", knocking the pooch to the ground",
+   "pt": ", derrubando o cachorrinho no chão"
+  },
+  {
+   "i": 577,
+   "n": 6101,
+   "som": "",
+   "en": ", right across the snout",
+   "pt": ", bem no focinho"
+  },
+  {
+   "i": 578,
+   "n": 6102,
+   "som": "",
+   "en": ". The dog falls over, but it is still breathing",
+   "pt": ". O cachorro cai, mas ainda está respirando"
+  },
+  {
+   "i": 579,
+   "n": 6103,
+   "som": "",
+   "en": ", the animal coughs up a splurt of blood",
+   "pt": ", o animal tosse e cospe um jato de sangue"
+  },
+  {
+   "i": 580,
+   "n": 6104,
+   "som": "",
+   "en": ", crippling the leg",
+   "pt": ", aleijando a perna"
+  },
+  {
+   "i": 581,
+   "n": 6105,
+   "som": "",
+   "en": ", crippling the leg. The animal tries to remain standing, but fails",
+   "pt": ", aleijando a perna. O animal tenta continuar de pé, mas não consegue"
+  },
+  {
+   "i": 582,
+   "n": 6106,
+   "som": "",
+   "en": ". The blinded animal howls in pain",
+   "pt": ". O animal cego uiva de dor"
+  },
+  {
+   "i": 583,
+   "n": 6107,
+   "som": "",
+   "en": ", neutering the poor animal",
+   "pt": ", castrando o pobre animal"
+  },
+  {
+   "i": 584,
+   "n": 6200,
+   "som": "",
+   "en": ", knocking down this mutated insect",
+   "pt": ", derrubando este inseto mutante"
+  },
+  {
+   "i": 585,
+   "n": 6201,
+   "som": "",
+   "en": ", which collapses",
+   "pt": ", que desaba"
+  },
+  {
+   "i": 586,
+   "n": 6202,
+   "som": "",
+   "en": ". The manti ponders whether to continue living",
+   "pt": ". A mantis pondera se deve continuar vivendo"
+  },
+  {
+   "i": 587,
+   "n": 6203,
+   "som": "",
+   "en": ", crippling the limb",
+   "pt": ", aleijando o membro"
+  },
+  {
+   "i": 588,
+   "n": 6204,
+   "som": "",
+   "en": ", causing the Manti to lick it's wounds. It holds the limb oddly",
+   "pt": ", fazendo a mantis lamber as feridas. Ela segura o membro de um jeito estranho"
+  },
+  {
+   "i": 589,
+   "n": 6205,
+   "som": "",
+   "en": ", bypassing the chitinous armor",
+   "pt": ", ignorando a armadura quitinosa"
+  },
+  {
+   "i": 590,
+   "n": 6206,
+   "som": "",
+   "en": ". The manti shrieks and shivers must unhuman like",
+   "pt": ". A mantis guincha e se contorce de um jeito bem pouco humano"
+  },
+  {
+   "i": 591,
+   "n": 6207,
+   "som": "",
+   "en": ", which causes the manti to fall over. A limb is bent at an odd shape",
+   "pt": ", o que faz a mantis cair. Um membro fica dobrado num ângulo estranho"
+  },
+  {
+   "i": 592,
+   "n": 6208,
+   "som": "",
+   "en": ", shredding the wings",
+   "pt": ", rasgando as asas"
+  },
+  {
+   "i": 593,
+   "n": 6209,
+   "som": "",
+   "en": ", bypassing the chitinous armor and throwing the manti around",
+   "pt": ", ignorando a armadura quitinosa e arremessando a mantis de um lado para o outro"
+  },
+  {
+   "i": 594,
+   "n": 6210,
+   "som": "",
+   "en": ", blinding the insect with an accurate blow",
+   "pt": ", cegando o inseto com um golpe preciso"
+  },
+  {
+   "i": 595,
+   "n": 6300,
+   "som": "",
+   "en": ". Even this beast seems fazed by that stunning attack",
+   "pt": ". Até esta fera parece abalada com esse ataque atordoante"
+  },
+  {
+   "i": 596,
+   "n": 6301,
+   "som": "",
+   "en": ", slipping past the huge claws to strike the monster. The Deathclaw shakes and growls",
+   "pt": ", passando pelas garras enormes para acertar o monstro. O Destroçador sacode o corpo e rosna"
+  },
+  {
+   "i": 597,
+   "n": 6302,
+   "som": "",
+   "en": ". The result is massive damage to the Deathclaw's eyes",
+   "pt": ". O resultado é um dano enorme aos olhos do Destroçador"
+  },
+  {
+   "i": 598,
+   "n": 6400,
+   "som": "",
+   "en": ", breaking past the bio-organic defenses",
+   "pt": ", rompendo as defesas bioorgânicas"
+  },
+  {
+   "i": 599,
+   "n": 6401,
+   "som": "",
+   "en": ", causing the Master some serious grief",
+   "pt": ", causando ao Mestre um sofrimento sério"
+  },
+  {
+   "i": 600,
+   "n": 6402,
+   "som": "",
+   "en": ", breaking past the bio-organic defenses and putting the pressure on the Master",
+   "pt": ", rompendo as defesas bioorgânicas e pressionando o Mestre"
+  },
+  {
+   "i": 601,
+   "n": 6403,
+   "som": "",
+   "en": ", stunning the Master with a solid offensive plan",
+   "pt": ", atordoando o Mestre com um sólido plano ofensivo"
+  },
+  {
+   "i": 602,
+   "n": 6404,
+   "som": "",
+   "en": ", causing an overload of cataclysmic proportions in the Master's systems",
+   "pt": ", causando uma sobrecarga de proporções cataclísmicas nos sistemas do Mestre"
+  },
+  {
+   "i": 603,
+   "n": 6405,
+   "som": "",
+   "en": ". The attack against the Master seems to do less damage than it should have",
+   "pt": ". O ataque contra o Mestre parece causar menos dano do que deveria"
+  },
+  {
+   "i": 604,
+   "n": 6406,
+   "som": "",
+   "en": ". The blow gets by the bio-organic defenses, actually blinding the Master",
+   "pt": ". O golpe passa pelas defesas bioorgânicas e chega a cegar o Mestre"
+  },
+  {
+   "i": 605,
+   "n": 6500,
+   "som": "",
+   "en": ". You'll have a headache tomorrow, if you live that long",
+   "pt": ". Você vai ficar com dor de cabeça amanhã, se viver até lá"
+  },
+  {
+   "i": 606,
+   "n": 6501,
+   "som": "",
+   "en": ". Your armor provides no protection from this well-aimed blow",
+   "pt": ". A sua armadura não oferece nenhuma proteção contra este golpe bem mirado"
+  },
+  {
+   "i": 607,
+   "n": 6502,
+   "som": "",
+   "en": ". You feel the pain for just a moment, and then darkness takes you..",
+   "pt": ". Você sente a dor por apenas um instante, e então a escuridão leva você..."
+  },
+  {
+   "i": 608,
+   "n": 6503,
+   "som": "",
+   "en": ", bypassing your armor. The blow knocks you off your feet",
+   "pt": ", ignorando a sua armadura. O golpe derruba você"
+  },
+  {
+   "i": 609,
+   "n": 6504,
+   "som": "",
+   "en": ", the shock makes your vision go dark. After a moment, you notice that your vision has not returned",
+   "pt": ", o choque escurece a sua visão. Depois de um momento, você percebe que ela não voltou"
+  },
+  {
+   "i": 610,
+   "n": 6505,
+   "som": "",
+   "en": ". You get a nice view of your body as your head sails through the air",
+   "pt": ". Você tem uma bela vista do seu corpo enquanto a sua cabeça voa pelo ar"
+  },
+  {
+   "i": 611,
+   "n": 6506,
+   "som": "",
+   "en": ". Surprisingly, the damage feels no worse than normal",
+   "pt": ". Surpreendentemente, o dano não parece pior que o normal"
+  },
+  {
+   "i": 612,
+   "n": 6507,
+   "som": "",
+   "en": ", stunning you for a moment",
+   "pt": ", atordoando você por um instante"
+  },
+  {
+   "i": 613,
+   "n": 6508,
+   "som": "",
+   "en": ". Feel the pain",
+   "pt": ". Sinta a dor"
+  },
+  {
+   "i": 614,
+   "n": 6509,
+   "som": "",
+   "en": ". The attack leaves your arm useless",
+   "pt": ". O ataque deixa o seu braço inútil"
+  },
+  {
+   "i": 615,
+   "n": 6510,
+   "som": "",
+   "en": ", slipping past your armor. The blow cracks the bones in your arm like deadwood",
+   "pt": ", passando pela sua armadura. O golpe racha os ossos do seu braço como madeira seca"
+  },
+  {
+   "i": 616,
+   "n": 6511,
+   "som": "",
+   "en": ", bypassing your armor. Your arm now hangs limply at your side",
+   "pt": ", ignorando a sua armadura. O seu braço agora pende mole ao lado do corpo"
+  },
+  {
+   "i": 617,
+   "n": 6512,
+   "som": "",
+   "en": ". The bruise will look nice, and maybe the scars will make good party talk",
+   "pt": ". O hematoma vai ficar bonito, e talvez as cicatrizes rendam bons assuntos de festa"
+  },
+  {
+   "i": 618,
+   "n": 6513,
+   "som": "",
+   "en": ", crushing your internal organs. All you can do is gurgle blood",
+   "pt": ", esmagando os seus órgãos internos. Tudo o que você consegue é gorgolejar sangue"
+  },
+  {
+   "i": 619,
+   "n": 6514,
+   "som": "",
+   "en": ", sending head over heels",
+   "pt": ", fazendo você dar uma cambalhota"
+  },
+  {
+   "i": 620,
+   "n": 6515,
+   "som": "",
+   "en": ", sending you flying and breaking your leg",
+   "pt": ", mandando você pelos ares e quebrando a sua perna"
+  },
+  {
+   "i": 621,
+   "n": 6516,
+   "som": "",
+   "en": ", melting through your armor. The blow knocks you over and seriously hurts your knee",
+   "pt": ", derretendo a sua armadura. O golpe derruba você e fere seriamente o seu joelho"
+  },
+  {
+   "i": 622,
+   "n": 6517,
+   "som": "",
+   "en": ". The pain from your broken leg sends you into unconsciousness",
+   "pt": ". A dor da perna quebrada faz você perder a consciência"
+  },
+  {
+   "i": 623,
+   "n": 6518,
+   "som": "",
+   "en": ". The painful blow makes you flinch, but does little else",
+   "pt": ". O golpe doloroso faz você se encolher, mas pouco mais que isso"
+  },
+  {
+   "i": 624,
+   "n": 6519,
+   "som": "",
+   "en": ". Unlucky for you, it also causes immediate vision loss",
+   "pt": ". Azar o seu, também causa perda imediata da visão"
+  },
+  {
+   "i": 625,
+   "n": 6520,
+   "som": "",
+   "en": ". It takes you a moment to wipe the blood from your eyes",
+   "pt": ". Você leva um instante para limpar o sangue dos olhos"
+  },
+  {
+   "i": 626,
+   "n": 6521,
+   "som": "",
+   "en": ", slipping past your armor. You stand stunned as your realize you cannot see anymore",
+   "pt": ", passando pela sua armadura. Você paralisa ao perceber que não enxerga mais"
+  },
+  {
+   "i": 627,
+   "n": 6522,
+   "som": "",
+   "en": ". You feel a strange sensation in your head. You realize it's imminent brain-death",
+   "pt": ". Você sente uma sensação estranha na cabeça. Você percebe que é morte cerebral iminente"
+  },
+  {
+   "i": 628,
+   "n": 6523,
+   "som": "",
+   "en": ", making you cringe",
+   "pt": ", fazendo você se encolher de dor"
+  },
+  {
+   "i": 629,
+   "n": 6524,
+   "som": "",
+   "en": ". You cup your groin and fall to the floor in pain",
+   "pt": ". Você protege a virilha e cai no chão de dor"
+  },
+  {
+   "i": 630,
+   "n": 6525,
+   "som": "",
+   "en": ". The pain is sufficient to knock you out. Ouch",
+   "pt": ". A dor é suficiente para nocautear você. Ai"
+  },
+  {
+   "i": 631,
+   "n": 6526,
+   "som": "",
+   "en": ". There are not enough words in the universe to describe the pain your are feeling at this moment",
+   "pt": ". Não existem palavras suficientes no universo para descrever a dor que você sente neste momento"
+  }
+ ]
+}

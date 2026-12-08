@@ -1,0 +1,440 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/ARADESH.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "Ara_1g",
+   "estilo": "cordial, pausado; cita Dharma com tom de provérbio; pergunta final com cautela",
+   "texto": "Saudações, viajante. Não se ofenda se o povo daqui parecer rude. Como dizia Dharma: \"Tempos duros curtem a pele do homem.\" E o seu assunto em Shady Sands seria...?"
+  },
+  {
+   "som": "Ara_1n",
+   "estilo": "neutro, formal, grave",
+   "texto": "Saudações. E o seu assunto em Shady Sands seria...?"
+  },
+  {
+   "som": "Ara_1b",
+   "estilo": "seco, desconfiado; pergunta com pressão",
+   "texto": "Não costumamos receber bem estranhos. Qual é o seu assunto em Shady Sands?"
+  },
+  {
+   "som": "Ara_2",
+   "estilo": "firme, curto, descartando",
+   "texto": "Não conheço nenhuma vila a oeste."
+  },
+  {
+   "som": "Ara_3",
+   "estilo": "pausado, desconfiado; 'como cruzou' com peso",
+   "texto": "Ah, pois lamento, mas não. O que levanta a pergunta: como você fez essa travessia?"
+  },
+  {
+   "som": "Ara_4",
+   "estilo": "hesitante, ponderando; ameaça velada no final, mais baixo",
+   "texto": "Hmm, sim, sim, sim. Vou acreditar em você... por enquanto. Mas nós não confiamos com facilidade, ainda mais em quem pode ser perigoso. Saiba que Seth e eu estaremos de olho em você."
+  },
+  {
+   "som": "Ara_5",
+   "estilo": "autoridade firme, sem espaço para recusa",
+   "texto": "A cidade é minha, viajante. Você responde às minhas perguntas ou vai embora. Não é questão de escolha."
+  },
+  {
+   "som": "Ara_6",
+   "estilo": "frio, irritado, sentença final",
+   "texto": "Você é muito insolente. Acho melhor ir embora. Não volte. Ninguém aqui vai receber você bem."
+  },
+  {
+   "som": "Ara_7",
+   "estilo": "seco, encerrando a conversa",
+   "texto": "Que seja assim, viajante. Seth vai acompanhar você até a saída."
+  },
+  {
+   "som": "Ara_8",
+   "estilo": "incrédulo, quase irônico, pausado",
+   "texto": "Você deve me achar muito ingênuo, viajante. Atravessou as montanhas sem companhia?"
+  },
+  {
+   "som": "Ara_9",
+   "estilo": "grave, citando Dharma; contraste 'origem' e 'intenção'",
+   "texto": "Como dizia Dharma: \"Cautela é vida em tempos difíceis.\" De onde você veio não é a questão. O que você pretende, é."
+  },
+  {
+   "som": "Ara_9A",
+   "estilo": "conciso, firme, aviso protetor; 'bem de perto' lento",
+   "texto": "Vou deixar você passar, mas saiba: Seth e eu vamos vigiar você muito, muito de perto. Nem pense em trazer problemas para cá."
+  },
+  {
+   "som": "Ara_10",
+   "estilo": "pausado, firme; 'Junktown' seco; permissão com ressalva",
+   "texto": "Pode ficar com elas, sim. Mas esta não é uma cidade de hospitalidade aberta. Se é isso que você quer, vá para Junktown. Pode entrar, mas saiba que estamos de olho em você."
+  },
+  {
+   "som": "Ara_11",
+   "estilo": "desconfiado, decepcionado; pergunta pesada",
+   "texto": "Um Refúgio. Como vou confiar em você, viajante, se você não fala a verdade comigo?"
+  },
+  {
+   "som": "Ara_12",
+   "estilo": "ponderando, 'hmmm' pensativo, curioso",
+   "texto": "Hmmm, sim, sim, sim. Então me fale desse Refúgio."
+  },
+  {
+   "som": "Ara_13",
+   "estilo": "grave, concessão contida; aviso final mais baixo",
+   "texto": "Viajante, vou acreditar em você... por enquanto. Pode entrar em Shady Sands, mas saiba que cada movimento seu será vigiado."
+  },
+  {
+   "som": "Ara_14",
+   "estilo": "firme, ofendido, curto",
+   "texto": "Não vou aceitar mentiras, viajante."
+  },
+  {
+   "som": "Ara_15",
+   "estilo": "ponderando, depois autoritário curto",
+   "texto": "Hmmm. Pode entrar. Mas fique longe de encrenca."
+  },
+  {
+   "som": "Ara_17",
+   "estilo": "caloroso e comedido, cortês",
+   "texto": "Saudações de novo, jovem viajante. Espero que a sua estadia aqui tenha sido agradável."
+  },
+  {
+   "som": "Ara_18n",
+   "estilo": "cordial, neutro",
+   "texto": "Saudações. Em que posso ajudar neste belo dia?"
+  },
+  {
+   "som": "Ara_18b",
+   "estilo": "seco, impaciente",
+   "texto": "Quer alguma coisa?"
+  },
+  {
+   "som": "Ara_19",
+   "estilo": "receptivo, calmo",
+   "texto": "Claro. O que você deseja saber?"
+  },
+  {
+   "som": "Ara_19b",
+   "estilo": "impaciente, apressando; 'tempo' com peso",
+   "texto": "Pode perguntar, mas por favor, depressa. Tenho usos mais importantes para o meu tempo."
+  },
+  {
+   "som": "Ara_20g",
+   "estilo": "caloroso, despedida gentil",
+   "texto": "Ah. Boa viagem, viajante."
+  },
+  {
+   "som": "Ara_20n",
+   "estilo": "neutro, curto",
+   "texto": "Até logo."
+  },
+  {
+   "som": "Ara_20b",
+   "estilo": "seco, frio",
+   "texto": "Assim espero."
+  },
+  {
+   "som": "Ara_21",
+   "estilo": "severo, citando Dharma; repreensão paterna",
+   "texto": "Dharma dizia: \"O homem e a língua desgovernada logo se separam.\" Volte quando tiver aprendido boas maneiras."
+  },
+  {
+   "som": "Ara_22",
+   "estilo": "irritado, sentença final dura; aviso mais baixo",
+   "texto": "Já chega, viajante. Seth vai acompanhar você para fora da cidade. Não volte. A sua recepção não será agradável."
+  },
+  {
+   "som": "Ara_23g",
+   "estilo": "caloroso, orgulhoso, pausado",
+   "texto": "Shady Sands é como uma família, uma que vive para si mesma."
+  },
+  {
+   "som": "Ara_23b",
+   "estilo": "grave, protetor; provérbio com peso",
+   "texto": "Somos uma comunidade muito protetora. Como dizia Dharma: \"Muitos gravetos se quebram. Um feixe, não.\""
+  },
+  {
+   "som": "Ara_24",
+   "estilo": "explicando com paciência; 'cheiro' com leve humor seco",
+   "texto": "As Hortas ficam ao sul. Os Currais de Brahmin ficam ao norte, embora o cheiro, receio, esteja bem forte nesta época do ano."
+  },
+  {
+   "som": "Ara_24a",
+   "estilo": "simples, afável",
+   "texto": "Somos pequenos e nos bastamos, então há pouco mais a contar."
+  },
+  {
+   "som": "Ara_24b",
+   "estilo": "seco, sarcástico, curto",
+   "texto": "É um lugar pequeno. Você tem pés."
+  },
+  {
+   "som": "Ara_25b",
+   "estilo": "grave, enigmático, citando Dharma",
+   "texto": "Dharma dizia: \"Não dê ouvidos ao chamado do lobo quando a raposa ataca o galinheiro.\""
+  },
+  {
+   "som": "Ara_25g",
+   "estilo": "pausado, informativo, incerto no final",
+   "texto": "Junktown fica ao sul daqui, embora quase ninguém vá até lá. Pelo que contam, tenho certeza de que há cidades mais ao sul."
+  },
+  {
+   "som": "Ara_26",
+   "estilo": "aliviado, calmo",
+   "texto": "É um tempo tranquilo, graças a Deus."
+  },
+  {
+   "som": "Ara_27",
+   "estilo": "afirmativo, satisfeito",
+   "texto": "Sim. Gostamos assim."
+  },
+  {
+   "som": "Ara_28",
+   "estilo": "preocupado, crescente aflição; 'sempre mais!' impotente",
+   "texto": "Ah, e como! Grandes bandos de Escorpiões Radioativos estão matando os nossos rebanhos. Não sabemos de onde vêm, e por mais que a gente mate, sempre aparecem mais!"
+  },
+  {
+   "som": "Ara_28a",
+   "estilo": "angustiado, protetor; dúvida no final",
+   "texto": "E agora os monstros estão atacando o meu povo! Razlo está tentando achar a cura para o veneno deles, mas não sei bem como vai indo."
+  },
+  {
+   "som": "Ara_29",
+   "estilo": "hesitante, atrapalhado, depois claro",
+   "texto": "Hmmm, sim, sim, sim, sim, sim! Por favor, fale com Razlo. Ele sabe muito mais sobre essas criaturas do que eu."
+  },
+  {
+   "som": "Ara_30",
+   "estilo": "grave, citando Dharma",
+   "texto": "Como dizia Dharma: \"Quem cuida do próprio rebanho conhece o pastor.\""
+  },
+  {
+   "som": "Ara_30a",
+   "estilo": "urgente, apelo",
+   "texto": "Por favor, depressa, livre a gente desses Escorpiões Radioativos!"
+  },
+  {
+   "som": "Ara_31",
+   "estilo": "aliviado, esperançoso; pausado",
+   "texto": "As coisas estão bem mais calmas agora. Razlo vem trabalhando numa cura para o veneno dos Escorpiões Radioativos e, com ela, devemos conseguir enfrentar o que sobrou deles."
+  },
+  {
+   "som": "Ara_32",
+   "estilo": "emocionado, gratidão sincera",
+   "texto": "O que você fez foi heroico! Saiba que o povo de Shady Sands é muito grato."
+  },
+  {
+   "som": "Ara_33",
+   "estilo": "aflito, suplicante, voz embargada",
+   "texto": "Se você consegue me entender, por favor, tente encontrar a minha filha."
+  },
+  {
+   "som": "Ara_35",
+   "estilo": "caloroso, aliviado, gratidão profunda",
+   "texto": "Desde que você trouxe a minha Tandi de volta, as coisas estão muito bem. A minha eterna gratidão, viajante."
+  },
+  {
+   "som": "Ara_36",
+   "estilo": "hesitante, cortês, tímido",
+   "texto": "Sim, sim. Hmm. Tenha uma boa estadia."
+  },
+  {
+   "som": "Ara_37",
+   "estilo": "esperançoso e tenso, pergunta contida",
+   "texto": "Ah, viajante. Como vai a busca pela minha filha?"
+  },
+  {
+   "som": "Ara_37a",
+   "estilo": "abatido, triste, voz baixa",
+   "texto": "Obrigado por tentar. Por favor, deixe-me com a minha dor."
+  },
+  {
+   "som": "Ara_38",
+   "estilo": "afetuoso, suplicante, apressado no final",
+   "texto": "Que os meus pensamentos sejam asas nos seus pés. Por favor, depressa."
+  },
+  {
+   "som": "Ara_39",
+   "estilo": "desesperado, aliviado ao ver o jogador; pânico no final",
+   "texto": "Graças a Deus você veio! Preciso desesperadamente de ajuda. A minha filha, Tandi, desapareceu. Não sei o que fazer!"
+  },
+  {
+   "som": "Ara_39a",
+   "estilo": "aflito, voz falhando; pergunta final como súplica",
+   "texto": "O meu povo não tem prática nisso. Três patrulhas já saíram para procurar, e nenhuma voltou. Você vai nos ajudar?"
+  },
+  {
+   "som": "Ara_40",
+   "estilo": "sério, grave, entregando a lança com peso",
+   "texto": "Seth e eu acreditamos que um dos clãs de invasores é o responsável, uma retaliação pela nossa resistência a eles. Pegue esta lança. Foi encontrada onde a minha filha foi vista pela última vez."
+  },
+  {
+   "som": "Ara_40A",
+   "estilo": "urgente, bênção no final, mais baixo",
+   "texto": "Por favor, fale com Seth. Ele sabe muito sobre esses invasores. E que Deus acompanhe você, viajante."
+  },
+  {
+   "som": "Ara_41",
+   "estilo": "firme, negociando, pergunta com esperança",
+   "texto": "Claro que vou recompensar você. Traga-a de volta e receberá quinhentos em Hub Scripts. Você vai nos ajudar?"
+  },
+  {
+   "som": "Ara_42",
+   "estilo": "duro, citando Dharma; ultimato final",
+   "texto": "Como dizia Dharma: \"Enquanto caça os lobos, não leve o leão para a sua toca.\" Se não vai ajudar, precisa deixar este lugar."
+  },
+  {
+   "som": "Ara_43",
+   "estilo": "comovido, solene, gratidão plena",
+   "texto": "Serei eternamente grato pela sua coragem e bravura, viajante. Aqui está a sua recompensa."
+  },
+  {
+   "som": "Ara_44",
+   "estilo": "caloroso, despedida de amigo, solene e lenta",
+   "texto": "Até nos encontrarmos de novo, viajante. Que a água que você achar no deserto não brilhe para você no escuro."
+  },
+  {
+   "som": "Ara_45",
+   "estilo": "indignado, ordem imediata",
+   "texto": "O que você está fazendo? Ponha isso de volta agora mesmo!"
+  },
+  {
+   "som": "Ara_46",
+   "estilo": "firme, reprovando",
+   "texto": "Isso não é seu. Por favor, não pegue."
+  },
+  {
+   "som": "Ara_47",
+   "estilo": "brusco, voz alta, curto",
+   "texto": "Pare com isso agora mesmo!"
+  },
+  {
+   "som": "Ara_48",
+   "estilo": "sonolento, irritado, voz rouca",
+   "texto": "O que você faz aqui? Estou descansando, volte de manhã!"
+  },
+  {
+   "som": "Ara_49",
+   "estilo": "digno, orgulhoso, humilde",
+   "texto": "Sou eu. Eu lidero esta humilde cidade de Shady Sands."
+  },
+  {
+   "som": "Ara_49A",
+   "estilo": "respeitoso, recomendação grave",
+   "texto": "Dharma foi um grande homem, e religioso. Faria bem em ouvir com atenção os ditos dele."
+  },
+  {
+   "som": "Ara_50",
+   "estilo": "terno, voz amolecida, devoção",
+   "texto": "Ela é minha filha. É ela que faz esta vida dura valer a pena."
+  },
+  {
+   "som": "Ara_51",
+   "estilo": "explicativo, pausado, leve humor",
+   "texto": "Hmm, sim, sim. Razlo é o nosso médico. Se você está doente, ele cura. Aposto que ele está um pouco ao norte daqui agora."
+  },
+  {
+   "som": "Ara_52",
+   "estilo": "elogioso, orgulhoso",
+   "texto": "Um bom rapaz, o Seth. Capitão da nossa guarda. Provavelmente está no Posto da Guarda."
+  },
+  {
+   "som": "Ara_53",
+   "estilo": "carinhoso, divertido, admirado",
+   "texto": "Uma mulher maravilhosa. Acabou de fazer sessenta anos! Passa muito tempo com Razlo, enchendo os ouvidos dele com o seu verdadeiro tesouro de histórias."
+  },
+  {
+   "som": "Ara_54",
+   "estilo": "hesitante, preocupado, grave",
+   "texto": "Hmm, hum, hum. Muito ruim. Há dois bandos de invasores que conhecemos. Eles se chamam Vipers e Khans."
+  },
+  {
+   "som": "Ara_55",
+   "estilo": "grave, aviso sério",
+   "texto": "Tenha muito cuidado com gente assim. Invasores fanaticamente religiosos podem ser muito perigosos. Ninguém aqui sabe onde fica a base deles."
+  },
+  {
+   "som": "Ara_56",
+   "estilo": "hesitante, depois duro; 'bárbaros' com desprezo",
+   "texto": "Hmm, sim, sim. Os Khans são mais cruéis que os Vipers, pode acreditar. Esses bárbaros atacam pelo sudeste."
+  },
+  {
+   "som": "Ara_57",
+   "estilo": "sombrio, advertindo",
+   "texto": "Criaturas más, são. Cuidado com a cauda. O veneno delas pode ser mortal se não for tratado."
+  },
+  {
+   "som": "Ara_58",
+   "estilo": "hesitante, desconfiado, como boato",
+   "texto": "Sim, sim, sim. É um boato sobre um monstro criado durante a Guerra."
+  },
+  {
+   "som": "Ara_60",
+   "estilo": "informativo, calmo",
+   "texto": "Junktown fica ao sul daqui. Os mercadores de lá vêm trocar de vez em quando, mas não com frequência."
+  },
+  {
+   "som": "Ara_61",
+   "estilo": "sério, objetivo",
+   "texto": "Os Vipers e os Khans usam lanças. Sabemos disso pelos ataques deles."
+  },
+  {
+   "som": "Ara_62",
+   "estilo": "prestativo, simples",
+   "texto": "Você vai encontrar na entrada da cidade. Seth provavelmente está lá."
+  },
+  {
+   "som": "Ara_63",
+   "estilo": "incerto, pensativo",
+   "texto": "Ninguém sabe com certeza, mas os bandos parecem vir do nordeste."
+  },
+  {
+   "som": "Ara_64",
+   "estilo": "curto, honesto",
+   "texto": "Não sei."
+  },
+  {
+   "som": "Ara_65",
+   "estilo": "curto, pensativo",
+   "texto": "Não posso dizer que já ouvi falar disso."
+  },
+  {
+   "som": "Ara_66",
+   "estilo": "pensativo, negando",
+   "texto": "Hm, não. Não, nunca ouvi falar disso."
+  },
+  {
+   "som": "Ara_67",
+   "estilo": "retomando com paciência, reticente",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Ara_68",
+   "estilo": "retomando, paciente",
+   "texto": "Como mencionei antes..."
+  },
+  {
+   "som": "Ara_69",
+   "estilo": "curto, retomando",
+   "texto": "Como eu disse..."
+  },
+  {
+   "som": "Ara_70",
+   "estilo": "retomando, mais seco",
+   "texto": "Como eu já tinha dito..."
+  },
+  {
+   "som": "Ara_71",
+   "estilo": "irritado, controlado; 'ouça' com peso",
+   "texto": "Não vou me repetir tantas vezes a ponto de parecer tolo. Por favor, ouça da próxima vez."
+  },
+  {
+   "som": "Ara_72",
+   "estilo": "impaciente, frio, ironia grave",
+   "texto": "Não vou ficar aqui parado, chiando como uma vela, só porque você não sabe ouvir."
+  },
+  {
+   "som": "Ara_73",
+   "estilo": "prestativo, passando a pergunta",
+   "texto": "Converse com Seth sobre isso. Ele sabe mais do que eu."
+  }
+ ]
+}

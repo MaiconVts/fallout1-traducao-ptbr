@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/BARFLY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hey buddy, can you spare some change?",
+   "pt": "Ei, amigo, tem uns trocados sobrando?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I'm tryin' to drink here!",
+   "pt": "Estou tentando beber aqui!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I don't feel so good.",
+   "pt": "Não estou me sentindo bem."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Man, I gotta get some work.",
+   "pt": "Cara, preciso arranjar trabalho."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Could you pass the peanuts?",
+   "pt": "Pode passar o amendoim?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Not drunk enough . . .",
+   "pt": "Ainda não bebi o bastante..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Jaeger . . . jaeger . . .",
+   "pt": "Jaeger... jaeger..."
+  }
+ ]
+}

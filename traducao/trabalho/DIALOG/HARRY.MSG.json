@@ -1,0 +1,1083 @@
+{
+ "arquivo": "DIALOG/HARRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Harry, the Super Mutant.",
+   "pt": "Você vê Harry, o Supermutante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "Harry_0",
+   "en": "Hey! You not look like ghoul. How come?",
+   "pt": "Ei! Você não parecer necrótico. Por quê?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "That's because I dressed up really snazzy today.",
+   "pt": "É porque hoje eu me vesti bem elegante."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "But I am a ghoul!",
+   "pt": "Mas eu sou um necrótico!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Let me guess . . . because I'm not a ghoul?",
+   "pt": "Deixa eu adivinhar... porque eu não sou um necrótico?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "Harry_0a",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "Harry_0a",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "Harry_0b",
+   "en": "Whuh?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mamãe?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "Harry_01",
+   "en": "Oooo...That was snazzy like, huh?",
+   "pt": "Ooooh... Isso ser elegante, né?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nah, I was just fooling you, I'm not a ghoul",
+   "pt": "Nada, eu só estava enganando você, não sou necrótico"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "Harry_02",
+   "en": "You not ghoul! I knew, I knew! Not fool Harry!",
+   "pt": "Você não necrótico! Harry saber, Harry saber! Não enganar Harry!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yeahhh, that's pretty obvious.",
+   "pt": "Éééé, isso é bem óbvio."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You're right. And now that you know, I'll have to kill you.",
+   "pt": "Você tem razão. E agora que sabe, vou ter que matar você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Harry_03",
+   "en": "You not ghoul. Orders say not-ghoul, not be here.",
+   "pt": "Você não necrótico. Ordem dizer não-necrótico não ficar aqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Who's giving you orders?",
+   "pt": "Quem dá as ordens para você?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ok, thanks. I'll be leaving now.",
+   "pt": "Tá bom, valeu. Já vou indo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "Harry_04",
+   "en": "Lou tell me watch place. Not let no one in. Not\r\n normals most. Take normals to the Lou. Hey...",
+   "pt": "O Tene mandar Harry vigiar lugar. Não deixar ninguém entrar. Normais principalmente não. Levar normal pro Tene. Ei..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "But I'm not a normal!",
+   "pt": "Mas eu não sou normal!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "OK, let's go see Lou.",
+   "pt": "Ok, vamos ver o Tene."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Frag it. How about, 'Not let you live.'",
+   "pt": "Que droga. Que tal: 'Não deixar você viver.'"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "Harry_05",
+   "en": "Oh ho-ho, you find out soooon.",
+   "pt": "Oh ho-ho, você descobrir logooo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "Harry_06",
+   "en": "Oh, uh, OK.  Have nice...day.",
+   "pt": "Ah, é, tá. Ter bom...dia."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "Harry_07",
+   "en": "Harry think he beat your head now.",
+   "pt": "Harry achar que agora bater na sua cabeça."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "Harry_08",
+   "en": "Ooo...Harry confused. You not ghoul. You not normal.  Hmm, what you? [Mumbling]",
+   "pt": "Ooo...Harry confuso. Você não necrótico. Você não normal. Hmm, o que você ser? [Resmungando]"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I'm a new race of super mutant.",
+   "pt": "Eu sou uma nova raça de Supermutante."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm a highly advanced robot.",
+   "pt": "Eu sou um robô altamente avançado."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Alright, I am a normal.",
+   "pt": "Tá bom, eu sou normal."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "Harry_09",
+   "en": "No! Harry know you not. Not like you!",
+   "pt": "Não! Harry saber que você não. Não gostar de você!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "Harry_10",
+   "en": "Oh, ok. Harry think what to do.",
+   "pt": "Ah, tá. Harry pensar o que fazer."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Harry_11",
+   "en": "Not like you. Hurt you now. Bad.",
+   "pt": "Não gostar de você. Machucar você agora. Ruim."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "Harry_12",
+   "en": "Uh, hello, pretty lady. You look real nice.",
+   "pt": "Ãh, olá, moça bonita. Você estar muito bonita."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Are you busy? I could use a big, strong man.",
+   "pt": "Você está ocupado? Eu bem que precisava de um homem grande e forte."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Move a little closer. I've got something for you.",
+   "pt": "Chegue um pouquinho mais perto. Tenho uma coisa para você."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "Harry_13",
+   "en": "Harry gotta guard this place. Gotta stay right here.",
+   "pt": "Harry ter que vigiar lugar. Ter que ficar bem aqui."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Ahh, I understand. You have a good day, then.",
+   "pt": "Ahh, entendo. Tenha um bom dia, então."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That makes me sad.",
+   "pt": "Isso me deixa triste."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "Harry_14",
+   "en": "Hey, you a normal! Gotta take you to Lou. Now!",
+   "pt": "Ei, você normal! Ter que levar você pro Tene. Agora!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Please, don't do it. Let me go.",
+   "pt": "Por favor, não faça isso. Me deixe ir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Ah, heck with it! Watch these feminine wiles, mutie! . . .",
+   "pt": "Ah, dane-se! Olhe só estes meus encantos femininos, mutante!..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "Harry_15",
+   "en": "Ohhh...Go away quick or Harry be in trouble.",
+   "pt": "Ohhh...Ir embora rápido ou Harry ficar encrencado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Harry_16",
+   "en": "OK. Go now. Gotta keep eyes out for humans. Not have\r\n time for you.",
+   "pt": "Tá. Ir agora. Ter que ficar de olho em humano. Não ter tempo para você."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "Harry_17",
+   "en": "What do you have for me?",
+   "pt": "O que você ter para mim?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "A whittle smack just for you...",
+   "pt": "Um tapinha bem pequenininho só pra você..."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "A whittle kiss just for you.",
+   "pt": "Um beijinho só pra você."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "Harry_18",
+   "en": "You hurt Harry's friends! I...hurt...you!",
+   "pt": "Você machucar amigos do Harry! Eu...machucar...você!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "Harry_19",
+   "en": "Ohhh...You again?  What want now?",
+   "pt": "Ohhh...Você de novo? O que querer agora?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I want you to take me to your superiors.",
+   "pt": "Quero que você me leve até os seus superiores."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Nothing, just passing through.",
+   "pt": "Nada, só estou de passagem."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I came back to kick your ass.",
+   "pt": "Voltei para chutar a sua bunda."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "Harry_20",
+   "en": "Um..OK. Move along then.",
+   "pt": "Hã..Tá. Então circular."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "Harry_21",
+   "en": "Hey, you a normal! You come with Harry!",
+   "pt": "Ei, você normal! Você vir com Harry!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "Harry_22",
+   "en": "Hmm...OK. Take ya to Lou.",
+   "pt": "Hmm...Tá. Levar você pro Tene."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "Harry_23",
+   "en": "Ummm...yes. You prime normal.  The Lou will be happy.  Take away, take away.",
+   "pt": "Hmmm...sim. Você normal primário. O Tene ficar feliz. Levar embora, levar embora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Wait, wait! You don't understand.",
+   "pt": "Espere, espere! Você não entende."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'll kill you with my bare hands.",
+   "pt": "Vou matar você com as minhas próprias mãos."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "Harry_24",
+   "en": "Not have to. Harry follow orders. Take to the Lou.",
+   "pt": "Não precisar. Harry seguir ordem. Levar pro Tene."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "Harry_25",
+   "en": "Harry not think so, but you can try. Let go, guys.",
+   "pt": "Harry não achar, mas você poder tentar. Soltar, pessoal."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "Harry_26",
+   "en": "Hey, Harry hear about you. You break the Vats!",
+   "pt": "Ei, Harry ouvir falar de você. Você quebrar os Tanques!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yep, I did. And now I'm going to take you out.",
+   "pt": "Foi, fui eu. E agora vou acabar com você."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Yes, I'm the one. What are you going to do about it?",
+   "pt": "Sim, sou eu. E o que você vai fazer a respeito?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Han-han."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "Harry_27",
+   "en": "Uhh, me let you go. OK? You not show face here again? Please?",
+   "pt": "Hã, eu deixar você ir. Tá? Você não mostrar cara aqui de novo? Por favor?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Not good enough.",
+   "pt": "Não é o bastante."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Goodbye. I don't expect to see you again.",
+   "pt": "Adeus. Não espero ver você de novo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Uhh.",
+   "pt": "Uhh."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Harry201",
+   "en": "You kill Larry!",
+   "pt": "Você matar o Larry!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Harry202",
+   "en": "You kill Gary!",
+   "pt": "Você matar o Gary!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "Harry203",
+   "en": "You kill my brother, Barry!",
+   "pt": "Você matar meu irmão, Barry!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "Harry204",
+   "en": "You kill Terry!",
+   "pt": "Você matar o Terry!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "Harry205",
+   "en": "You kill Sally! He did have lousy name. But not reason to kill him!",
+   "pt": "Você matar o Sally! Ele ter nome ruim mesmo. Mas não ser motivo para matar ele!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "Harry26",
+   "en": "Not bother me. Leave alone!",
+   "pt": "Não incomodar. Deixar em paz!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "Harry207",
+   "en": "Uhhh...Not know.",
+   "pt": "Uhhh...Não saber."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Harry300",
+   "en": "I dunno, but think he like a boss people.",
+   "pt": "Não saber, mas achar que ele ser tipo chefe de gente."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "Harry302",
+   "en": "Set a wuss. He think he run place, but we run.",
+   "pt": "Set ser frouxo. Ele achar que mandar no lugar, mas nós mandar."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Harry303",
+   "en": "The what?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Harry304",
+   "en": "Hmph! Punies.",
+   "pt": "Hmph! Fracotes."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "Harry305",
+   "en": "Weak. Not know why the Lou want normals. They suck!",
+   "pt": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Harry306",
+   "en": "Here, dummy. [Sigh] You stupid?",
+   "pt": "Toma, bobo. [Suspiro] Você burro?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "Harry307",
+   "en": "The U' U' U' Un, I don't know.",
+   "pt": "A U-U-U-Uni, não saber."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "Harry308",
+   "en": "Nice for little guys. Harry hurt once and they make better.\r\n Make perfect again!",
+   "pt": "Legal para os pequenos. Harry machucar uma vez e eles deixar melhor. Deixar perfeito de novo!"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "HARRY FIGHT NOW",
+   "pt": "HARRY LUTAR AGORA"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "HARRY FIGHT NOW",
+   "pt": "HARRY LUTAR AGORA"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "HARRY FIGHT NOW",
+   "pt": "HARRY LUTAR AGORA"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "HARRY FIGHT NOW",
+   "pt": "HARRY LUTAR AGORA"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "HARRY WAIT 30 SECONDS",
+   "pt": "HARRY ESPERAR 30 SEGUNDOS"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "HARRY LEAVE NOW",
+   "pt": "HARRY IR EMBORA AGORA"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You're not taking me anywhere!",
+   "pt": "Você não vai me levar para lugar nenhum!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Ok, take me to your boss.",
+   "pt": "Tá, me leve até o seu chefe."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "The mutant ignores you.",
+   "pt": "O mutante ignora você."
+  },
+  {
+   "i": 94,
+   "n": 970,
+   "som": "Harry_0b",
+   "en": "Whuh?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 95,
+   "n": 980,
+   "som": "Harry_0a",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 96,
+   "n": 981,
+   "som": "Harry_0b",
+   "en": "Whuh?",
+   "pt": "Quê?"
+  },
+  {
+   "i": 97,
+   "n": 982,
+   "som": "Harry207",
+   "en": "Uhhh...Not know.",
+   "pt": "Uhhh...Não saber."
+  },
+  {
+   "i": 98,
+   "n": 983,
+   "som": "Harry303",
+   "en": "The what?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 99,
+   "n": 984,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 100,
+   "n": 1000,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 101,
+   "n": 1001,
+   "som": "",
+   "en": "Lou",
+   "pt": "Tene"
+  },
+  {
+   "i": 102,
+   "n": 1002,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 103,
+   "n": 1003,
+   "som": "",
+   "en": "Shed",
+   "pt": "Galpão"
+  },
+  {
+   "i": 104,
+   "n": 1004,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 105,
+   "n": 1005,
+   "som": "",
+   "en": "Norms",
+   "pt": "Normies"
+  },
+  {
+   "i": 106,
+   "n": 1006,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 107,
+   "n": 1007,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 108,
+   "n": 1008,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 109,
+   "n": 1009,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 110,
+   "n": 1010,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 111,
+   "n": 1011,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 112,
+   "n": 1012,
+   "som": "",
+   "en": "Human",
+   "pt": "Humano"
+  },
+  {
+   "i": 113,
+   "n": 1013,
+   "som": "",
+   "en": "Normies",
+   "pt": "Normies"
+  },
+  {
+   "i": 114,
+   "n": 1014,
+   "som": "",
+   "en": "Normals",
+   "pt": "Normais"
+  },
+  {
+   "i": 115,
+   "n": 1015,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 116,
+   "n": 1016,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 117,
+   "n": 1017,
+   "som": "",
+   "en": "Water Shed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 118,
+   "n": 1018,
+   "som": "",
+   "en": "Lieutenant",
+   "pt": "Tenente"
+  },
+  {
+   "i": 119,
+   "n": 1019,
+   "som": "",
+   "en": "Lutenant",
+   "pt": "Tenenti"
+  },
+  {
+   "i": 120,
+   "n": 1020,
+   "som": "",
+   "en": "Loo",
+   "pt": "Tê"
+  },
+  {
+   "i": 121,
+   "n": 1021,
+   "som": "",
+   "en": "Lou Tenant",
+   "pt": "Tene Nente"
+  },
+  {
+   "i": 122,
+   "n": 1022,
+   "som": "",
+   "en": "Larry",
+   "pt": "Larry"
+  },
+  {
+   "i": 123,
+   "n": 1023,
+   "som": "",
+   "en": "Barry",
+   "pt": "Barry"
+  },
+  {
+   "i": 124,
+   "n": 1024,
+   "som": "",
+   "en": "Gary",
+   "pt": "Gary"
+  },
+  {
+   "i": 125,
+   "n": 1025,
+   "som": "",
+   "en": "Terry",
+   "pt": "Terry"
+  },
+  {
+   "i": 126,
+   "n": 1026,
+   "som": "",
+   "en": "Sally",
+   "pt": "Sally"
+  },
+  {
+   "i": 127,
+   "n": 1100,
+   "som": "Harry300",
+   "en": "I don't know, but think he like a boss people.",
+   "pt": "Não saber, mas achar que ele ser tipo chefe de gente."
+  },
+  {
+   "i": 128,
+   "n": 1101,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 129,
+   "n": 1102,
+   "som": "Harry302",
+   "en": "Set a wuss. He think he run place, but we run.",
+   "pt": "Set ser frouxo. Ele achar que mandar no lugar, mas nós mandar."
+  },
+  {
+   "i": 130,
+   "n": 1103,
+   "som": "Harry306",
+   "en": "Here, dummy. Hmpf. You stupid?",
+   "pt": "Toma, bobo. Hmpf. Você burro?"
+  },
+  {
+   "i": 131,
+   "n": 1104,
+   "som": "Harry304",
+   "en": "Hmpf! Punies.",
+   "pt": "Hmpf! Fracotes."
+  },
+  {
+   "i": 132,
+   "n": 1105,
+   "som": "Harry305",
+   "en": "Weak. Not know why the Lou want normals. They suck!",
+   "pt": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "i": 133,
+   "n": 1106,
+   "som": "Harry306",
+   "en": "Here, dummy. Hmpf. You stupid?",
+   "pt": "Toma, bobo. Hmpf. Você burro?"
+  },
+  {
+   "i": 134,
+   "n": 1107,
+   "som": "Harry307",
+   "en": "The U-U-U-Un, I don't know.",
+   "pt": "A U-U-U-Uni, não saber."
+  },
+  {
+   "i": 135,
+   "n": 1108,
+   "som": "Harry308",
+   "en": "Nice for little guys. Harry hurt once and they make better.\r\n Make perfect again!",
+   "pt": "Legal para os pequenos. Harry machucar uma vez e eles deixar melhor. Deixar perfeito de novo!"
+  },
+  {
+   "i": 136,
+   "n": 1109,
+   "som": "Harry303",
+   "en": "The what?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 137,
+   "n": 1110,
+   "som": "Harry207",
+   "en": "Uhhh...Not know.",
+   "pt": "Uhhh...Não saber."
+  },
+  {
+   "i": 138,
+   "n": 1111,
+   "som": "Harry207",
+   "en": "Uhhh...Not know.",
+   "pt": "Uhhh...Não saber."
+  },
+  {
+   "i": 139,
+   "n": 1112,
+   "som": "Harry305",
+   "en": "Weak. Not know why the Lou want normals. They suck!",
+   "pt": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "i": 140,
+   "n": 1113,
+   "som": "Harry305",
+   "en": "Weak. Not know why the Lou want normals. They suck!",
+   "pt": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "i": 141,
+   "n": 1114,
+   "som": "Harry305",
+   "en": "Weak. Not know why the Lou want normals. They suck!",
+   "pt": "Fracos. Não saber por que o Tene querer normais. Eles ser uma droga!"
+  },
+  {
+   "i": 142,
+   "n": 1115,
+   "som": "Harry308",
+   "en": "Nice for little guys. Harry hurt once and they make better.\r\n Make perfect again!",
+   "pt": "Legal para os pequenos. Harry machucar uma vez e eles deixar melhor. Deixar perfeito de novo!"
+  },
+  {
+   "i": 143,
+   "n": 1116,
+   "som": "Harry308",
+   "en": "Nice for little guys. Harry hurt once and they make better.\r\n Make perfect again!",
+   "pt": "Legal para os pequenos. Harry machucar uma vez e eles deixar melhor. Deixar perfeito de novo!"
+  },
+  {
+   "i": 144,
+   "n": 1117,
+   "som": "Harry306",
+   "en": "Here, dummy. Hmpf. You stupid?",
+   "pt": "Toma, bobo. Hmpf. Você burro?"
+  },
+  {
+   "i": 145,
+   "n": 1118,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 146,
+   "n": 1119,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 147,
+   "n": 1120,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 148,
+   "n": 1121,
+   "som": "Harry301",
+   "en": "He Lou Tenant. He my boss. Not tell him, but Harry could take on good day.",
+   "pt": "Ele Tene Nente. Ele ser meu chefe. Não contar pra ele, mas Harry poder vencer ele em dia bom."
+  },
+  {
+   "i": 149,
+   "n": 1122,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 150,
+   "n": 1123,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 151,
+   "n": 1124,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 152,
+   "n": 1125,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  },
+  {
+   "i": 153,
+   "n": 1126,
+   "som": "Harry200",
+   "en": "Not have to tell you anything!",
+   "pt": "Não precisar contar nada para você!"
+  }
+ ]
+}

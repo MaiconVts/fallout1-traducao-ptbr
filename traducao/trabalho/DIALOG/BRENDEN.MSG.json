@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/BRENDEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a stern, young initiate with a book.",
+   "pt": "Você vê um jovem iniciante de ar severo, com um livro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Initiate Brenden.",
+   "pt": "Você vê o Iniciante Brenden."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Good day. How may I be of assistance?",
+   "pt": "Bom dia. Como posso ajudar?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm looking for Master Scribe Vree.",
+   "pt": "Estou procurando a Mestre Escriba Vree."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I'm looking for General Maxson.",
+   "pt": "Estou procurando o General Maxson."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm looking for Paladin Rhombus.",
+   "pt": "Estou procurando o Paladino Rhombus."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What're you reading?",
+   "pt": "O que você está lendo?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Gaahh.",
+   "pt": "Gaahh."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hmm. Apparently I may not be of assistance.",
+   "pt": "Hmm. Pelo visto não posso ser de ajuda."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Master Scribe Vree is on level three, in the computer lab.",
+   "pt": "A Mestre Escriba Vree está no terceiro andar, no laboratório de computação."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "General Maxson is usually on level four, in the council chambers.",
+   "pt": "O General Maxson costuma ficar no quarto andar, nas câmaras do conselho."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Paladin Rhombus spends most of his time on level one, in the supply room.",
+   "pt": "O Paladino Rhombus passa a maior parte do tempo no primeiro andar, no almoxarifado."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Is there anything else I can help you with?",
+   "pt": "Há mais alguma coisa em que eu possa ajudar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks. Good day.",
+   "pt": "Valeu. Bom dia."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Actually, it is a journal that I am keeping. I'm working on a treatise on\r\n the social dynamics of the Brotherhood.",
+   "pt": "Na verdade, é um diário que estou mantendo. Estou trabalhando num tratado sobre a dinâmica social da Irmandade."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hmm. Sounds interesting.",
+   "pt": "Hmm. Parece interessante."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "So, what's the point?",
+   "pt": "Qual é o objetivo?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Indeed. I've been researching information about our predecessors from\r\n before the war and about the societies of the outside world. I think that the\r\n Brotherhood comes closest in organization to the Knights Templar of the so-called\r\n 'Dark Ages'.",
+   "pt": "De fato. Tenho pesquisado informações sobre os nossos predecessores de antes da guerra e sobre as sociedades do mundo lá fora. Acho que a Irmandade se aproxima, na organização, dos Cavaleiros Templários da chamada \"Idade das Trevas\"."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Why did you decide to study this?",
+   "pt": "Por que você decidiu estudar isso?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "The Knights Templar?",
+   "pt": "Os Cavaleiros Templários?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Although the Brotherhood places a high emphasis on hard sciences and\r\n applications technology, there has been little in the way of research into the\r\n soft sciences, like psychology and sociology. For a well-rounded education, we\r\n must apply scientific thought to all endeavors.",
+   "pt": "Embora a Irmandade dê grande ênfase às ciências exatas e à tecnologia aplicada, houve pouca pesquisa nas ciências humanas, como a psicologia e a sociologia. Para uma educação completa, precisamos aplicar o pensamento científico a todos os empreendimentos."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "So what have you discovered?",
+   "pt": "Então o que você descobriu?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I've come to the conclusion that the Brotherhood functions mostly like a\r\n pseudo-religious organization. We have the strong military hierarchy, combined\r\n with codes of honor passed down from our ancestors. Combine this with our\r\n technical skills and I think that there are two paths of development for the\r\n Brotherhood: a techno-religious dictatorship or a benevolent research society.",
+   "pt": "Cheguei à conclusão de que a Irmandade funciona principalmente como uma organização pseudorreligiosa. Temos uma forte hierarquia militar, combinada com códigos de honra herdados dos nossos ancestrais. Junte isso às nossas habilidades técnicas e acho que há dois caminhos de desenvolvimento para a Irmandade: uma ditadura tecnorreligiosa ou uma sociedade de pesquisa benevolente."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What could influence the development of the Brotherhood?",
+   "pt": "O que poderia influenciar o desenvolvimento da Irmandade?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Ultimately we have a command heirarchy, with the Elders at the top. The\r\n most influential positions, then, are the Elders and the High Elder. A charismatic\r\n High Elder could direct the Brotherhood almost completely. We need to be careful\r\n to make sure that we have a leader who is both strong and visionary. Thankfully,\r\n I think that General Maxson fits that description.",
+   "pt": "Em última análise, temos uma hierarquia de comando, com os Anciãos no topo. As posições mais influentes, então, são as dos Anciãos e a do Alto Ancião. Um Alto Ancião carismático poderia dirigir a Irmandade quase por completo. Precisamos ter cuidado para garantir um líder que seja ao mesmo tempo forte e visionário. Felizmente, acho que o General Maxson se encaixa nessa descrição."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "According to my research, the Knights Templar were a military brotherhood\r\n which focused upon the acquisition of wealth and knowledge. Although they had\r\n some religious overtones in their structure, their quest for knowledge ultimately\r\n made them a secular organization. I think that they would have been a more\r\n theocratic organization if they had a greater interest in wealth and power, since\r\n the church of that era was primarily involved in control of gold and land.",
+   "pt": "Segundo a minha pesquisa, os Cavaleiros Templários eram uma irmandade militar voltada para a aquisição de riqueza e conhecimento. Embora tivessem alguns traços religiosos na estrutura, a busca pelo conhecimento acabou por torná-los uma organização secular. Acho que teriam sido uma organização mais teocrática se tivessem maior interesse em riqueza e poder, já que a igreja daquela época se ocupava principalmente do controle do ouro e das terras."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "And how does this relate to the Brotherhood?",
+   "pt": "E como isso se relaciona com a Irmandade?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "We must understand our past if we are to recognize our directions for the\r\n future . . . but I'm sure you wouldn't understand that.",
+   "pt": "Precisamos entender o nosso passado para reconhecer os nossos rumos para o futuro... mas tenho certeza de que você não entenderia isso."
+  }
+ ]
+}

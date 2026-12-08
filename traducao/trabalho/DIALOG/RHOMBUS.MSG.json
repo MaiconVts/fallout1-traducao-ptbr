@@ -1,0 +1,1055 @@
+{
+ "arquivo": "DIALOG/RHOMBUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Rhombus.",
+   "pt": "Você vê Rhombus."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale-me sobre você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Can you give me some history behind the Brotherhood?",
+   "pt": "Pode me contar a história da Irmandade?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Heard any good rumors?",
+   "pt": "Ouviu algum boato interessante?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What can you tell me about the surrounding area?",
+   "pt": "O que pode me dizer sobre os arredores?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "Rhom1",
+   "en": "May I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso lhe fazer algumas perguntas?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You don't look like much of a fighter.",
+   "pt": "Você não parece ter muito jeito para a luta."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "Rhom2",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "Rhom3",
+   "en": "Insolent pup. Apologize now and you'll not be hurt.",
+   "pt": "Insolente! Peça desculpas agora e nada lhe acontecerá."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I was trying to make a joke. I'm very sorry.",
+   "pt": "Eu estava tentando fazer uma piada. Sinto muito."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What, by you?",
+   "pt": "O quê, por você?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "Rhom4",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Can I ask a few questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Just how cowardly are you?",
+   "pt": "Você é mesmo tão covarde assim?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Rhom5",
+   "en": "You are a disgrace to the Brotherhood. I will teach you manners.",
+   "pt": "Você é uma vergonha para a Irmandade. Vou lhe ensinar boas maneiras."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "Rhom6",
+   "en": "I will waste no more time with you.",
+   "pt": "Não vou perder mais tempo com você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "Rhom7",
+   "en": "I am Rhombus, head of the Paladins. I train those willing to learn.",
+   "pt": "Eu sou Rhombus, chefe dos Paladinos. Treino quem está disposto a aprender."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Okay, can you teach me some stuff?",
+   "pt": "Certo, pode me ensinar algumas coisas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Is that it? That's your life?",
+   "pt": "Só isso? Essa é a sua vida?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What do the Paladins do?",
+   "pt": "O que os Paladinos fazem?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "Rhom8",
+   "en": "Stuff? I could teach you how to fight...if you had any ability. But the High Elder decreed no training of new recruits until the threat of invasion passes.",
+   "pt": "Coisas? Eu poderia ensinar você a lutar... se tivesse alguma aptidão. Mas o Alto Ancião decretou que não haja treinamento de novos recrutas até a ameaça de invasão passar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What threat?",
+   "pt": "Que ameaça?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Why has he stopped the training?",
+   "pt": "Por que ele suspendeu o treinamento?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I could easily defeat you in battle.",
+   "pt": "Eu poderia derrotar você facilmente numa batalha."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "Rhom9",
+   "en": "It is not my place to answer. See the High Elder if you wish.",
+   "pt": "Não cabe a mim responder. Procure o Alto Ancião, se quiser."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Oh come on, please?",
+   "pt": "Ah, vai, por favor?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "All right, fine. Can I ask you a few more questions?",
+   "pt": "Tudo bem, tá. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "Rhom10",
+   "en": "There are rumors of a strange army gathering. I will not say more.",
+   "pt": "Há boatos de que um exército estranho está se reunindo. Não direi mais nada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Oh, come on, pretty please?",
+   "pt": "Ah, vai, por favorzinho?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Can I ask you a few more questions though?",
+   "pt": "Posso fazer mais algumas perguntas, então?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "Rhom11",
+   "en": " No.",
+   "pt": "Não."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh come on, pretty please?",
+   "pt": "Ah, vai, por favorzinho?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay. Can I ask you a few more questions though?",
+   "pt": "Certo. Posso fazer mais algumas perguntas, então?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "Rhom12",
+   "en": "Yes. That is all there needs to be.",
+   "pt": "Sim. É tudo o que precisa haver."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Your life sounds really empty.",
+   "pt": "A sua vida parece muito vazia."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "Rhom13",
+   "en": "You do not understand what it is to be a Paladin. Too bad.",
+   "pt": "Você não entende o que é ser um Paladino. Pena."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You think I could become a paladin?",
+   "pt": "Acha que eu poderia entrar para os Paladinos?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Being a knight sounds stupid.",
+   "pt": "Ser Cavaleiro parece idiotice."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Nope, I guess not. Can you some more questions?",
+   "pt": "Não, acho que não. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "Rhom14",
+   "en": "Possibly. When the invading army is vanquished, come back to be trained.",
+   "pt": "Possivelmente. Quando o exército invasor for derrotado, volte para receber treinamento."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I think I'll do that, thanks.",
+   "pt": "Acho que vou fazer isso, valeu."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "By you? I could wipe the floor with you!",
+   "pt": "Por você? Eu poderia esfregar o chão com você!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "Rhom15",
+   "en": "Was there anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Yes. Can I ask you a few more questions?",
+   "pt": "Sim. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "Rhom16",
+   "en": "Goodbye then.",
+   "pt": "Então até logo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "Rhom17",
+   "en": "It takes too long. I spend my time improving those  already trained.",
+   "pt": "Demora demais. Passo o meu tempo aprimorando quem já foi treinado."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sounds very boring.",
+   "pt": "Parece muito chato."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "That's it? That's your life?",
+   "pt": "Só isso? Essa é a sua vida?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Darn. Can I ask you a few more questions?",
+   "pt": "Que pena. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "Rhom18",
+   "en": "Ha ha ha! Let's see.",
+   "pt": "Ha ha ha! Vejamos."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "Rhom19",
+   "en": "The Scribes copy the plans for the weapons, and the Knights make them. The Paladins protect the Brotherhood from harm.",
+   "pt": "Os Escribas copiam os projetos das armas e os Cavaleiros as fabricam. Os Paladinos protegem a Irmandade de qualquer mal."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "What kind of harm can there be?",
+   "pt": "Que tipo de mal pode haver?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "God, that sounds boring.",
+   "pt": "Nossa, que chatice."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "Rhom20",
+   "en": "Many covet our technology. We have at least four attacks a week, from raiders to just people who want to steal what we have.",
+   "pt": "Muitos cobiçam a nossa tecnologia. Sofremos pelo menos quatro ataques por semana, de invasores a gente que só quer roubar o que temos."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Oh. Can I ask you a few more questions?",
+   "pt": "Ah. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "Rhom21",
+   "en": "Talk to Vree in the main library.",
+   "pt": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "Rhom22",
+   "en": "I do not put stock in rumors.",
+   "pt": "Não dou crédito a boatos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Oh come on, just one? Please?",
+   "pt": "Ah, vai, só uma? Por favor?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "Rhom23",
+   "en": "The Hub and the Boneyard are south, mountains are east, and desolate wasteland north. Whoever goes there never returns.",
+   "pt": "O Hub e o Boneyard ficam ao sul, as montanhas a leste e os Ermos desolados ao norte. Quem vai para lá nunca volta."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "Rhom24",
+   "en": "Put that back now!",
+   "pt": "Ponha isso de volta agora!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Rhom25",
+   "en": "This is what we do to criminals...",
+   "pt": "É isto o que fazemos com criminosos..."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "Rhom26",
+   "en": "Stop that!",
+   "pt": "Pare com isso!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "Rhom27",
+   "en": "So you are a thief? I will show you what we do with thieves...",
+   "pt": "Então você veio roubar? Vou lhe mostrar o que fazemos com ladrões..."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "No wait! I can explain!",
+   "pt": "Espere! Eu posso explicar!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Go ahead. Take your best shot.",
+   "pt": "Pode vir. Dê o seu melhor golpe."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "Rhom28",
+   "en": "All right, explain yourself, Initiate.",
+   "pt": "Muito bem, explique-se, Iniciante."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I was just looking around!",
+   "pt": "Eu só estava dando uma olhada!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'm sorry. I didn't know this was your room.",
+   "pt": "Desculpe. Eu não sabia que este era o seu quarto."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "Rhom29",
+   "en": "Then leave, and I will forget this little incident.",
+   "pt": "Então saia, e esquecerei este pequeno incidente."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Darn right, you will.",
+   "pt": "Pode apostar que vai."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Rhom30",
+   "en": "You lie, Initiate! This is how we deal with thieves...",
+   "pt": "Você mente, Iniciante! É assim que lidamos com ladrões..."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "Rhom32",
+   "en": "You are either stupid or making fun of me. Either way, I will not waste my time.",
+   "pt": "Ou isso é estupidez, ou você está zombando de mim. Seja como for, não vou perder o meu tempo."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "Rhom33",
+   "en": "Talk to Talus, my second in command. He can tell you more about that.",
+   "pt": "Fale com Talus, o meu subcomandante. Ele pode lhe contar mais sobre isso."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Rhom34",
+   "en": "I said...",
+   "pt": "Eu disse..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Rhom35",
+   "en": "Like I just told you...",
+   "pt": "Como acabei de lhe dizer..."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "Rhom36",
+   "en": "I will not repeat myself again.",
+   "pt": "Não vou me repetir de novo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Rhom37",
+   "en": "Do you not hear? I will not say it again!",
+   "pt": "Você não ouve? Não vou dizer de novo!"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "Rhom38",
+   "en": "She is the Head Scribe. You can find her in the library.",
+   "pt": "Ela é a Escriba-Chefe. Você a encontra na biblioteca."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "Rhom39b",
+   "en": "That is me.",
+   "pt": "Sou eu."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Talus is my second-in-command.",
+   "pt": "Talus é o meu subcomandante."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "Rhom40",
+   "en": "Ah, General Maxson was the finest Head Paladin ever. When he took over as High Elder, I became Head Paladin.",
+   "pt": "Ah, o General Maxson foi o melhor Paladino-Chefe de todos. Quando ele assumiu como Alto Ancião, eu me tornei Paladino-Chefe."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "Rhom41",
+   "en": "They copy the weapon documents down and come up with new ideas. What they research, the Knights make.",
+   "pt": "Eles copiam os documentos das armas e criam ideias novas. O que eles pesquisam, os Cavaleiros fabricam."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Rhom42",
+   "en": "They are the makers of the weapons.",
+   "pt": "Eles são os fabricantes das armas."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "Rhom43",
+   "en": "The Hub is south. We trade with them.",
+   "pt": "O Hub fica ao sul. Negociamos com eles."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "Rhom44",
+   "en": "Ask Vree. She would know.",
+   "pt": "Pergunte a Vree. Ela saberia."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "Rhom45",
+   "en": "I am not authorized to discuss that. Talk to the High Elder.",
+   "pt": "Não tenho autorização para discutir isso. Fale com o Alto Ancião."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Rhom46",
+   "en": "The Boneyard is far south. You will find only violence there.",
+   "pt": "O Boneyard fica bem ao sul. Lá você só encontrará violência."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Rhom47",
+   "en": "I do not know of that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "Rhom48",
+   "en": "I have never heard of that.",
+   "pt": "Nunca ouvi falar disso."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "Rhom49",
+   "en": "I have no knowledge of such a thing.",
+   "pt": "Não tenho conhecimento de tal coisa."
+  },
+  {
+   "i": 96,
+   "n": 200,
+   "som": "",
+   "en": "I'm new here and I don't know my way around.",
+   "pt": "Cheguei há pouco e não conheço o lugar."
+  },
+  {
+   "i": 97,
+   "n": 201,
+   "som": "",
+   "en": "I need not explain anything to you freak.",
+   "pt": "Não preciso explicar nada a você, esquisito."
+  },
+  {
+   "i": 98,
+   "n": 202,
+   "som": "",
+   "en": "Thank you. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 99,
+   "n": 203,
+   "som": "",
+   "en": "Go to Hell.",
+   "pt": "Vá para o inferno."
+  },
+  {
+   "i": 100,
+   "n": 204,
+   "som": "",
+   "en": "The door creaks when you try to open it.",
+   "pt": "A porta range quando você tenta abri-la."
+  },
+  {
+   "i": 101,
+   "n": 205,
+   "som": "",
+   "en": "Your skill allows you to steal silently. You make no sound\r\n while opening the locker.",
+   "pt": "A sua habilidade permite que você roube em silêncio. Você não faz nenhum barulho ao abrir o armário."
+  },
+  {
+   "i": 102,
+   "n": 206,
+   "som": "",
+   "en": "Who is there?",
+   "pt": "Quem está aí?"
+  },
+  {
+   "i": 103,
+   "n": 207,
+   "som": "",
+   "en": "You were startled and dropped your loot.",
+   "pt": "Você se assustou e deixou cair o que tinha roubado."
+  },
+  {
+   "i": 104,
+   "n": 208,
+   "som": "",
+   "en": "This locker is not locked.",
+   "pt": "Este armário não está trancado."
+  },
+  {
+   "i": 105,
+   "n": 209,
+   "som": "",
+   "en": "Stay out of my quarters!",
+   "pt": "Fique longe dos meus aposentos!"
+  },
+  {
+   "i": 106,
+   "n": 210,
+   "som": "",
+   "en": "I'm innocent!",
+   "pt": "Sou inocente!"
+  },
+  {
+   "i": 107,
+   "n": 980,
+   "som": "Rhom47",
+   "en": "I do not know of that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 108,
+   "n": 981,
+   "som": "Rhom48",
+   "en": "I have never heard of that.",
+   "pt": "Nunca ouvi falar disso."
+  },
+  {
+   "i": 109,
+   "n": 982,
+   "som": "Rhom49",
+   "en": "I have no knowledge of such a thing.",
+   "pt": "Não tenho conhecimento de tal coisa."
+  },
+  {
+   "i": 110,
+   "n": 1000,
+   "som": "",
+   "en": "Vree",
+   "pt": "Vree"
+  },
+  {
+   "i": 111,
+   "n": 1001,
+   "som": "",
+   "en": "Rhombus",
+   "pt": "Rhombus"
+  },
+  {
+   "i": 112,
+   "n": 1002,
+   "som": "",
+   "en": "Talus",
+   "pt": "Talus"
+  },
+  {
+   "i": 113,
+   "n": 1003,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 114,
+   "n": 1004,
+   "som": "",
+   "en": "Scribes",
+   "pt": "Escribas"
+  },
+  {
+   "i": 115,
+   "n": 1005,
+   "som": "",
+   "en": "Knights",
+   "pt": "Cavaleiros"
+  },
+  {
+   "i": 116,
+   "n": 1006,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 117,
+   "n": 1007,
+   "som": "",
+   "en": "Disks",
+   "pt": "Discos"
+  },
+  {
+   "i": 118,
+   "n": 1008,
+   "som": "",
+   "en": "Army",
+   "pt": "Exército"
+  },
+  {
+   "i": 119,
+   "n": 1009,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 120,
+   "n": 1010,
+   "som": "",
+   "en": "Paladins",
+   "pt": "Paladinos"
+  },
+  {
+   "i": 121,
+   "n": 1011,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 122,
+   "n": 1012,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 123,
+   "n": 1013,
+   "som": "",
+   "en": "Exodus",
+   "pt": "Êxodo"
+  },
+  {
+   "i": 124,
+   "n": 1014,
+   "som": "",
+   "en": "Strange Army",
+   "pt": "Exército Estranho"
+  },
+  {
+   "i": 125,
+   "n": 1015,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Comerciantes"
+  },
+  {
+   "i": 126,
+   "n": 1016,
+   "som": "",
+   "en": "Missing Caravans",
+   "pt": "Caravanas Desaparecidas"
+  },
+  {
+   "i": 127,
+   "n": 1017,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 128,
+   "n": 1018,
+   "som": "",
+   "en": "Initiates",
+   "pt": "Iniciantes"
+  },
+  {
+   "i": 129,
+   "n": 1019,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 130,
+   "n": 1100,
+   "som": "Rhom38",
+   "en": "She is the Head Scribe. You can find her in the library.",
+   "pt": "Ela é a Escriba-Chefe. Você a encontra na biblioteca."
+  },
+  {
+   "i": 131,
+   "n": 1101,
+   "som": "Rhom39b",
+   "en": "That is me.",
+   "pt": "Sou eu."
+  },
+  {
+   "i": 132,
+   "n": 1102,
+   "som": "Rhom39a",
+   "en": "Talus is my second-in-command.",
+   "pt": "Talus é o meu subcomandante."
+  },
+  {
+   "i": 133,
+   "n": 1103,
+   "som": "Rhom40",
+   "en": "Ah, General Maxson was the finest Head Paladin ever. When he took over as High Elder, I became Head Paladin.",
+   "pt": "Ah, o General Maxson foi o melhor Paladino-Chefe de todos. Quando ele assumiu como Alto Ancião, eu me tornei Paladino-Chefe."
+  },
+  {
+   "i": 134,
+   "n": 1104,
+   "som": "Rhom41",
+   "en": "They copy the weapon documents down and come up with new ideas. What they research, the Knights make.",
+   "pt": "Eles copiam os documentos das armas e criam ideias novas. O que eles pesquisam, os Cavaleiros fabricam."
+  },
+  {
+   "i": 135,
+   "n": 1105,
+   "som": "Rhom42",
+   "en": "They are the makers of the weapons.",
+   "pt": "Eles são os fabricantes das armas."
+  },
+  {
+   "i": 136,
+   "n": 1106,
+   "som": "Rhom23",
+   "en": "The Hub and the Boneyard are south, mountains are east, and desolate wasteland north. Whoever goes there never returns.",
+   "pt": "O Hub e o Boneyard ficam ao sul, as montanhas a leste e os Ermos desolados ao norte. Quem vai para lá nunca volta."
+  },
+  {
+   "i": 137,
+   "n": 1107,
+   "som": "Rhom44",
+   "en": "Ask Vree. She would know.",
+   "pt": "Pergunte a Vree. Ela saberia."
+  },
+  {
+   "i": 138,
+   "n": 1108,
+   "som": "Rhom45",
+   "en": "I am not authorized to discuss that. Talk to the High Elder.",
+   "pt": "Não tenho autorização para discutir isso. Fale com o Alto Ancião."
+  },
+  {
+   "i": 139,
+   "n": 1109,
+   "som": "Rhom46",
+   "en": "The Boneyard is far south. You will find only violence there.",
+   "pt": "O Boneyard fica bem ao sul. Lá você só encontrará violência."
+  },
+  {
+   "i": 140,
+   "n": 1110,
+   "som": "Rhom13",
+   "en": "You do not understand what it is to be a Paladin. Too bad.",
+   "pt": "Você não entende o que é ser um Paladino. Pena."
+  },
+  {
+   "i": 141,
+   "n": 1111,
+   "som": "Rhom44",
+   "en": "Ask Vree. She would know.",
+   "pt": "Pergunte a Vree. Ela saberia."
+  },
+  {
+   "i": 142,
+   "n": 1112,
+   "som": "Rhom21",
+   "en": "Talk to Vree in the main library.",
+   "pt": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "i": 143,
+   "n": 1113,
+   "som": "Rhom21",
+   "en": "Talk to Vree in the main library.",
+   "pt": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "i": 144,
+   "n": 1114,
+   "som": "Rhom10",
+   "en": "There are rumors of a strange army gathering. I will not say more.",
+   "pt": "Há boatos de que um exército estranho está se reunindo. Não direi mais nada."
+  },
+  {
+   "i": 145,
+   "n": 1115,
+   "som": "Rhom21",
+   "en": "Talk to Vree in the main library.",
+   "pt": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "i": 146,
+   "n": 1116,
+   "som": "Rhom47",
+   "en": "I do not know of that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 147,
+   "n": 1117,
+   "som": "Rhom49",
+   "en": "I have no knowledge of such a thing.",
+   "pt": "Não tenho conhecimento de tal coisa."
+  },
+  {
+   "i": 148,
+   "n": 1118,
+   "som": "Rhom21",
+   "en": "Talk to Vree in the main library.",
+   "pt": "Fale com Vree na biblioteca principal."
+  },
+  {
+   "i": 149,
+   "n": 1119,
+   "som": "Rhom49",
+   "en": "I have no knowledge of such a thing.",
+   "pt": "Não tenho conhecimento de tal coisa."
+  }
+ ]
+}

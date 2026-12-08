@@ -1,0 +1,75 @@
+{
+ "arquivo": "GAME/SKILLDEX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "SKILLDEX",
+   "pt": "SKILLDEX"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "CANCEL",
+   "pt": "CANCELAR"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "SNEAK",
+   "pt": "FURTIVIDADE"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "LOCKPICK",
+   "pt": "ARROMBAMENTO"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "STEAL",
+   "pt": "ROUBAR"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "TRAPS",
+   "pt": "ARMADILHAS"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "FIRST AID",
+   "pt": "PRIM. SOCORROS"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "DOCTOR",
+   "pt": "MÉDICO"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "SCIENCE",
+   "pt": "CIÊNCIA"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "REPAIR",
+   "pt": "CONSERTAR"
+  }
+ ]
+}

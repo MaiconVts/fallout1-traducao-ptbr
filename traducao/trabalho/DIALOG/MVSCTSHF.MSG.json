@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/MVSCTSHF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You find a hidden latch and unlock it.",
+   "pt": "Você encontra um trinco escondido e o destrava."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The bookshelf slides quietly out of the way.",
+   "pt": "A estante de livros desliza silenciosamente para o lado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It shows signs of being recently greased.",
+   "pt": "Há sinais de que foi lubrificada recentemente."
+  }
+ ]
+}

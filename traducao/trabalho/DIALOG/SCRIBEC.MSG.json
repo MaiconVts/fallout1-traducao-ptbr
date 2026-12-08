@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/SCRIBEC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Scribe",
+   "pt": "Escriba"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Greetings, Brother ",
+   "pt": "Saudações, Irmão "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": ". Why don't you join us in meditation?",
+   "pt": ". Por que não se junta a nós na meditação?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sorry, Brother ",
+   "pt": "Desculpe, Irmão "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": ". We are meditating.",
+   "pt": ". Estamos meditando."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Technology must be preserved.",
+   "pt": "A tecnologia precisa ser preservada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Meditation calms the spirit and clears the mind.",
+   "pt": "A meditação acalma o espírito e clareia a mente."
+  }
+ ]
+}

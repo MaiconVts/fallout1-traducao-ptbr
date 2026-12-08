@@ -1,0 +1,299 @@
+{
+ "arquivo": "DIALOG/MACRAE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a strong, stout man with a bushy beard.",
+   "pt": "Você vê um homem forte e robusto, de barba espessa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see MacRae.",
+   "pt": "Você vê MacRae."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hello Lad, what might you be looking for today?",
+   "pt": "Olá, rapaz. O que veio procurar hoje?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello Lass, what might you be looking for today?",
+   "pt": "Olá, moça. O que veio procurar hoje?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ai, What else would you be looking to know?",
+   "pt": "Ai, o que mais você quer saber?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What can you tell me about the Blades?",
+   "pt": "O que pode me dizer sobre os Blades?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, I'm MacRae.  I help the Blades some against the Deathclaws and that Regulator bunch.\r\n  Teach'em a bit about protectin 'emselves against those nasties.",
+   "pt": "Bem, sou MacRae. Ajudo os Blades contra os Destroçadores e aquele bando de Regulators. Ensino um pouco a eles como se proteger daquelas pragas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What kind of stuff do you teach them?",
+   "pt": "Que tipo de coisa você ensina a eles?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Have you seen the Deathclaws?",
+   "pt": "Você já viu os Destroçadores?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What's the deal with the Regulators",
+   "pt": "Qual é o problema com os Regulators?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well m' specialty is fightin with my fists, and takin a punch or two more than \r\nthe guy throwin 'em at me.",
+   "pt": "Bem, minha especialidade é lutar com os punhos e aguentar um soco ou dois a mais que o sujeito que os joga em mim."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sounds like a dumb idea, I'd rather use a gun.",
+   "pt": "Parece uma ideia idiota, prefiro usar uma arma."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Do you think you could teach me anything?",
+   "pt": "Acha que poderia me ensinar alguma coisa?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well if that's how you be feeling, you can just turn yourself around and walk away.",
+   "pt": "Bem, se é assim que pensa, pode dar meia-volta e ir embora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You seem to be an alright lad, but me times busy with keeping the Blades schooled.  If \r\nthings were to straighten themselves, I might be havin the time then.",
+   "pt": "Você parece boa gente, mas meu tempo anda ocupado em manter os Blades bem ensinados. Se as coisas se ajeitarem, talvez eu tenha tempo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Alright, can I ask you something else?",
+   "pt": "Certo, posso perguntar outra coisa?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanx for the info.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Seen em I have.  Ran like hell, I did.  If yer lookin for 'em, you'll find 'em over there. \r\n[MacRae points over to the east]",
+   "pt": "Já vi, sim. Corri feito o diabo. Se está procurando por eles, vai achá-los ali. [MacRae aponta para o leste]"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I was thinkin the Deathclaws were the spawn of an unnatural act, but 'em Regulators are evil.  \r\nCome once a month or so and they shows their ugly faces and drag a father away from is wee ones.",
+   "pt": "Eu achava que os Destroçadores eram cria de um ato antinatural, mas aqueles Regulators são maus. Aparecem mais ou menos uma vez por mês, mostram as caras feias e arrastam um pai para longe dos seus pequenos."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Anything I could do to help?",
+   "pt": "Posso fazer alguma coisa para ajudar?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sounds bad, could I ask you another question?",
+   "pt": "Que coisa ruim. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Thanks for the info.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You be wantin to talk to Razor.  A good lass if there ever was one.",
+   "pt": "Você vai querer falar com a Razor. Uma moça de ouro, se é que já existiu uma."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "A good group of people is what the Blades are.  Stuck ere between the damn Regulators and the \r\nDeathclaws ain't meant the happiest life for em, but they survive.",
+   "pt": "Gente boa, é o que são os Blades. Presos aqui entre os malditos Regulators e os Destroçadores, não é a vida mais feliz para eles, mas sobrevivem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "[MacRae claps you on the back] Thanks to you, the Blades are going to live a better life.  So, \r\nwhat can an old Scotsman do for ya?",
+   "pt": "[MacRae dá um tapa nas suas costas] Graças a você, os Blades vão ter uma vida melhor. Então, o que um velho escocês pode fazer por você?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You had said earlier that if you had some free time, you could teach me a few things.",
+   "pt": "Você disse antes que, se tivesse tempo livre, poderia me ensinar umas coisas."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What have you been doing lately?",
+   "pt": "O que anda fazendo ultimamente?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What do you do around here?",
+   "pt": "O que você faz por aqui?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Not a problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well it's been a wee bit quiet since the Blades helped out Adytum with the Regulators.  Me \r\nteaching services haven't been in such demand.",
+   "pt": "Bem, anda tudo meio quieto desde que os Blades ajudaram Adytum contra os Regulators. Meus serviços de ensino não têm sido tão procurados."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What do you teach?",
+   "pt": "O que você ensina?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Sorry to hear that, hope things get more interesting?",
+   "pt": "Sinto muito. Espero que as coisas fiquem mais interessantes."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Could you teach me?",
+   "pt": "Poderia me ensinar?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Sounds interesting, but I gotta get going.",
+   "pt": "Parece interessante, mas preciso ir."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well I guess I do have the time.  Might as well start right now. [MacRae starts showing you some \r\nfighting stances, and ways to take punches like a true Scotsman.]",
+   "pt": "Bem, acho que tenho tempo, sim. Podemos começar agora mesmo. [MacRae começa a mostrar algumas posições de luta e jeitos de aguentar socos como um verdadeiro escocês.]"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You be a quick learner.  Hope that helps you in your travels.",
+   "pt": "Você aprende rápido. Espero que ajude nas suas viagens."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well I used to be helpin the Blades out by teachin them a few things about protectin themselves \r\nagainst the DeathClaws and the Regulators.  Now with you takin care of all that, things have been a wee \r\nbit on the boring side lately.",
+   "pt": "Bem, eu costumava ajudar os Blades ensinando umas coisas sobre como se proteger dos Destroçadores e dos Regulators. Agora, com você cuidando de tudo isso, as coisas têm andado um pouquinho entediantes."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Good seein ya.",
+   "pt": "Bom ver você."
+  }
+ ]
+}

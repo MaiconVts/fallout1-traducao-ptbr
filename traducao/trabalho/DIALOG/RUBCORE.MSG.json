@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/RUBCORE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The rest of the vault in this direction had delicate equipment\r\n that has probably been ruined and destroyed. There is a very\r\n low chance of anything remaining of value.",
+   "pt": "O resto do Refúgio nesta direção tinha equipamentos delicados que provavelmente foram arruinados e destruídos. A chance de sobrar algo de valor é bem baixa."
+  }
+ ]
+}

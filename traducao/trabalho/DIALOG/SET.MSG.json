@@ -1,0 +1,1860 @@
+{
+ "arquivo": "DIALOG/SET.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Set, the Leader of Necropolis.",
+   "pt": "Você vê Set, o líder de Necropolis."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "Set00",
+   "en": "There'd better be a killer reason for standin' in my\r\n shadow. Does 'next on the menu' ring a bell for ya . . .\r\n normie.",
+   "pt": "É bom você ter um motivo matador para ficar na minha sombra. \"Próximo do cardápio\" te lembra alguma coisa... normie?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Oh, killer it is, no doubt. Obviously I've found the\r\n head, uh, man.",
+   "pt": "Matador, sem dúvida. Pelo visto encontrei o chefe, hã, o cara."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Whoa, what happened to your face?",
+   "pt": "Nossa, o que houve com o seu rosto?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Wow, you're pretty smart for a ghoul.",
+   "pt": "Uau, você é bem esperto para um necrótico."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nuh-uh?",
+   "pt": "Nada disso?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "Set01",
+   "en": "Simple time. I'm Set. I'm in charge. Get it?",
+   "pt": "Hora simples. Eu sou Set. Eu mando. Entendeu?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "According to my info you're just a second rate minion.",
+   "pt": "Segundo as minhas informações, você é só um lacaio de segunda categoria."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Got it. ",
+   "pt": "Entendi."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Anything else I should know?",
+   "pt": "Mais alguma coisa que eu deva saber?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "Set01a",
+   "en": "Good.",
+   "pt": "Bom."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "Set02",
+   "en": "What is that? Sucking up? Listen, walker, I don't do\r\n the deal with norms, so blowing smoke up the tail\r\n ain't going to get you head seat at the table.",
+   "pt": "O que é isso? Puxa-saco? Escute, andarilho, eu não faço negócio com normies, então bajulação não vai te dar lugar na mesa principal."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "The smoke will be coming out a lotta holes when I'm\r\n through.",
+   "pt": "A fumaça vai sair por um monte de buracos quando eu terminar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "My apologies. I wanted to make a good impression.",
+   "pt": "Minhas desculpas. Eu queria causar uma boa impressão."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Didn't mean nothin'.",
+   "pt": "Não quis dizer nada com isso."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "Set03",
+   "en": "[Groan] I'm gonna to eat you up and be singing that 'Happy Tummy'\r\n song. I got that happy tummy . . .",
+   "pt": "[Gemido] Vou te comer inteiro e cantar aquela musiquinha da \"Barriga Feliz\". Eu tenho uma barriga feliz..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "Set04",
+   "en": "Fact-time, bitch? I'm gonna enjoy squeezing you.",
+   "pt": "Hora da verdade, lixo? Vou adorar te espremer."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Whatever's in your holster better be bigger than your\r\n mouth . . . Unlikely as that is.",
+   "pt": "O que estiver no seu coldre é melhor ser maior que a sua boca... Coisa que duvido."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Squeeze this...",
+   "pt": "Esprema isto..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Nuh-uh?",
+   "pt": "Nada disso?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "Set05",
+   "en": "Well. I see some potential here . . . heh . . . I have playmates\r\n for you, my sparkling normie. Punish the mutants at the water shed for me.\r\n Yeah, yeah, can do . . . yes?",
+   "pt": "Bem. Vejo algum potencial aqui... hehe... Tenho companheiros de brincadeira para você, meu brilhante normie. Castigue os mutantes do galpão de água por mim. É, é, dá para fazer... sim?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Uh, OK.",
+   "pt": "Hã, tá bom."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Nuh-uh.",
+   "pt": "Nada disso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "Set06",
+   "en": "Excellent. Teach those mutants the last lesson, then\r\n amble back . . . Hmm. If I say to my ghouls to hold\r\n off you, the muties might hear and know. So I tell you what,\r\n it's favor-time. I keep shut. Got it?",
+   "pt": "Excelente. Dê aos mutantes a última lição e depois volte caminhando... Hmm. Se eu mandar os meus necróticos ficarem longe de você, os mutantes podem ouvir e saber. Então olha só, é hora do favor. Eu fico quieto. Entendeu?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What about the ghouls?",
+   "pt": "E os necróticos?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Duh, ok!",
+   "pt": "Hã, tá bom!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "Set07",
+   "en": "Avoid my ghouls, if you like your skin on. Any of mine that can't\r\n stop a normie deserve last rest. Get by as you need.",
+   "pt": "Evite os meus necróticos, se você gosta da sua pele no lugar. Os meus que não conseguirem parar um normie merecem o último descanso. Vá como puder."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "Set08",
+   "en": "You eat my time! Cease to be, one way or the other!",
+   "pt": "Você está comendo o meu tempo! Deixe de existir, de um jeito ou de outro!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "Set09",
+   "en": "You have no idea whose shadow you stomp.",
+   "pt": "Você não faz ideia de quem é a sombra que está pisando."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "A second-rate minion. I know your boss. Not happy.",
+   "pt": "Um lacaio de segunda categoria. Conheço o seu chefe. Ele não está contente."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Neither do you.",
+   "pt": "Nem você."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Sorry, I have an odd sense of humor.",
+   "pt": "Desculpe, tenho um senso de humor esquisito."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "Set10",
+   "en": "You walk for him? You're his sneak, straight? Here to skin me?\r\n Oh, I swear, you'll tombstone too.",
+   "pt": "Você anda para ele? É o espião dele, certo? Veio para me esfolar? Ah, eu juro, você também vai virar lápide."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Whoa, Don't misinterpret. I'm not his. I'm here to help.",
+   "pt": "Opa, não entenda errado. Eu não sou dele. Vim ajudar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Try it spaghetti face.",
+   "pt": "Tente, cara de espaguete."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "Set10a",
+   "en": "It didn't sound it.",
+   "pt": "Não pareceu."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I understand. He's my problem, too. Talk to me.",
+   "pt": "Entendo. Ele é um problema meu também. Fale comigo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "Set11",
+   "en": "The Necropolis was mine. Not an all-things-great,\r\n but a straight-place for my kind. Then the Master\r\n showed. He could've fragged me good, but it was easy\r\n for him to just stand some muties and keep an eye on.",
+   "pt": "Necropolis era minha. Não era grande coisa, mas era um lugar decente para a minha gente. Aí o Mestre apareceu. Ele podia ter me destruído, mas foi mais fácil para ele só deixar uns mutantes por aqui para ficar de olho."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What can I do, and what will you do for me?",
+   "pt": "O que eu posso fazer, e o que você vai fazer por mim?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Sounds a bit out of my league. I'm outta this.",
+   "pt": "Parece grande demais para mim. Estou fora."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "Set12",
+   "en": "The Mutants at the water shed need dirt-naps. Makes\r\n my shadow grow. You slice 'em and rewards run to\r\n you. Info, too.",
+   "pt": "Os mutantes do galpão de água precisam de um cochilo na terra. Faz a minha sombra crescer. Você os corta e as recompensas correm para você. Informação também."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Too much trouble. See ya around.",
+   "pt": "É muito trabalho. A gente se vê por aí."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "Set13",
+   "en": "You want employ, walker? Show me you can scuffle.\r\n Take down the mutants at the water shed. Show 'em\r\n the bad time and you're good.",
+   "pt": "Quer emprego, andarilho? Me mostre que sabe brigar. Derrube os mutantes do galpão de água. Dê a eles uma hora ruim e você está dentro."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'm on it.",
+   "pt": "Pode deixar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No way, spaghetti face.",
+   "pt": "De jeito nenhum, cara de espaguete."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "Set14",
+   "en": "No. More questions? ",
+   "pt": "Não. Mais perguntas?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Ahhh, guess not. What can I do for you?",
+   "pt": "Ahhh, acho que não. O que posso fazer por você?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Yeah. Do find it difficult to floss?",
+   "pt": "É. Tem dificuldade de usar fio dental?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "Set15",
+   "en": "So funny my face hurts. Try again, and my Elites will\r\n juice you. Got it?",
+   "pt": "Tão engraçado que o meu rosto dói. Tente de novo e os meus Elites vão te espremer. Entendeu?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'm still a little unclear . . .",
+   "pt": "Ainda não estou muito claro..."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Your face hurts alright.",
+   "pt": "O seu rosto dói mesmo."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "Set16",
+   "en": "My name's Set. Yours is World-a-hurt. Take a deal, I\r\n change your handle. Listening?",
+   "pt": "Meu nome é Set. O seu é Dor-no-Mundo. Aceite um acordo e eu troco o seu apelido. Está ouvindo?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Sure. Beats bleeding all over your floor.",
+   "pt": "Claro. Melhor que sangrar no seu chão."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Naww. Bring on the goons.",
+   "pt": "Nada disso. Mande os capangas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Nuh-uh!",
+   "pt": "Nada disso!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "Set17",
+   "en": "Stride to the water shed, dirt-nap the mutants there.\r\n Do it, you continue a walker. Don't, you rest.",
+   "pt": "Marche até o galpão de água, deixe os mutantes de cochilo na terra. Faça isso e você continua andarilho. Não faça e você descansa."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You sound a little scared by these guys, want to\r\n talk about it?",
+   "pt": "Parece que esses caras te assustam um pouco. Quer falar sobre isso?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I'm easy. Deal.",
+   "pt": "Por mim, tudo bem. Fechado."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You look funny, and you talk funny.",
+   "pt": "Você tem cara engraçada, e fala engraçado."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "Set18",
+   "en": "Well done. You've earned my sight, walker. Follow\r\n Garret for your reward. Now. I'm busy.",
+   "pt": "Muito bem. Você ganhou o meu olhar, andarilho. Siga Garret para receber a sua recompensa. Agora. Estou ocupado."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "OK. Thanks.",
+   "pt": "Tá bom. Valeu."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "That's it! Thanks, now get out?",
+   "pt": "É isso! Valeu, agora some daqui?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "Set19",
+   "en": "Look before you squeak. You'll enjoy. Be a shame to\r\n anger me, now . . . that I'm happy.",
+   "pt": "Olhe antes de chiar. Você vai gostar. Seria uma pena me irritar, agora... que estou feliz."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I apologize for my outburst, but I'm a little concerned\r\n here.",
+   "pt": "Peço desculpas pelo meu rompante, mas estou com uma certa preocupação aqui."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Sorry, no problem.",
+   "pt": "Desculpe, sem problema."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hey, I'm not settling for left-overs",
+   "pt": "Ei, eu não vou me contentar com sobras."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "Set20",
+   "en": "[Groan] Yeah, yeah. Follow Garret, and be showing your pearly whites too.\r\n And don't fret, I keep a straight-word. The Master runs the twist.",
+   "pt": "[Gemido] É, é. Siga Garret, e mostre os seus dentes brancos também. E não se preocupe, eu cumpro a palavra. O Mestre manda no jogo."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "The Master?",
+   "pt": "O Mestre?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "Set21",
+   "en": "You don't watch your back, you'll wear his knife, he'll wear your\r\n skin. His mutants shadow the wasteland, especially south of here.",
+   "pt": "Se você não cuida das costas, vai usar a faca dele, e ele vai usar a sua pele. Os mutantes dele sombreiam os Ermos, principalmente ao sul daqui."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "If the Master is so strong, who can challenge him?",
+   "pt": "Se o Mestre é tão forte, quem pode desafiá-lo?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "He doesn't scare me.",
+   "pt": "Ele não me assusta."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "Set21a",
+   "en": "He should.",
+   "pt": "Deveria."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "Set22",
+   "en": "Children of the Cathedral, cids of the Hub, even\r\n us Ghouls. No one can push his shadow now. But our\r\n light will be brighter next time. Ho-ho, yes.",
+   "pt": "Prole da Catedral, os cidadãos do Hub, até nós, necróticos. Ninguém consegue empurrar a sombra dele agora. Mas a nossa luz vai brilhar mais da próxima vez. Ho-ho, sim."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Good luck.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "Set23",
+   "en": "Follow Garret and get out.",
+   "pt": "Siga Garret e vá embora."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Frag off.",
+   "pt": "Vá se danar."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "Set24",
+   "en": "You can be left-overs. Leave now, without your\r\n reward, or you're on the table tonight.",
+   "pt": "Você pode ser sobra. Vá embora agora, sem a sua recompensa, ou esta noite você vai para a mesa."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "If that's the way you want it.",
+   "pt": "Se é assim que você quer."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Frag off.",
+   "pt": "Vá se danar."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "Set25",
+   "en": "No word runs to my ear about the water shed\r\n mutants ceasing to breathe. Major to my plans. Tell\r\n me it's a problem buried.",
+   "pt": "Nenhuma palavra chegou ao meu ouvido sobre os mutantes do galpão de água terem parado de respirar. É importante para os meus planos. Diga que é um problema enterrado."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Oh, yeah. No big deal, everything's been taken care of.\r\n Trust me.",
+   "pt": "Ah, sim. Nada demais, já cuidei de tudo. Confie em mim."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Nope, still working on it.",
+   "pt": "Não, ainda estou trabalhando nisso."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Nuh-uh.",
+   "pt": "Nada disso."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "Set26",
+   "en": "Ahhh, filling. Follow Garret to your reward. ",
+   "pt": "Ahhh, satisfatório. Siga Garret até a sua recompensa."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "Set27",
+   "en": "You steal my time with your lies. Leave my\r\n shadow before . . . die. Die! Just die! ",
+   "pt": "Você rouba o meu tempo com as suas mentiras. Saia da minha sombra antes que... morra. Morra! Simplesmente morra!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "Set28",
+   "en": "Walk now. Deal with the mutants, and then\r\n return. Not before.",
+   "pt": "Ande agora. Resolva os mutantes e depois volte. Não antes."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "Set29",
+   "en": "Caught by mine, huh? I gave you the straight\r\n on them. Now you pay. No credit.",
+   "pt": "Pego pelos meus, hein? Eu te dei a real sobre eles. Agora você paga. Sem fiado."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "Set30",
+   "en": "I am Set. Why do you tread my shadow?",
+   "pt": "Eu sou Set. Por que você pisa na minha sombra?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I am the bringer of death. Fall to your knees and beg\r\n for mercy.",
+   "pt": "Eu sou o portador da morte. Caia de joelhos e implore por misericórdia."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I am the bringer of death. Fall to your knees and beg\r\n for mercy . . . Or give me a sandwich, I'm pretty hungry.",
+   "pt": "Eu sou o portador da morte. Caia de joelhos e implore por misericórdia... Ou me dê um sanduíche, estou com bastante fome."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "I'm here to see the boss. That you?",
+   "pt": "Vim ver o chefe. É você?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Whoa, major case of acne!",
+   "pt": "Nossa, que caso sério de acne!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Uhh, ahdunno.",
+   "pt": "Hã, sei lá."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "Set31",
+   "en": "Normies. If you caused the trembles in me,\r\n would my gates be this open?",
+   "pt": "Normies. Se você tivesse me causado tremores, os meus portões estariam tão abertos assim?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I've killed ghouls. I've killed mutants. I've killed\r\n things that you couldn't even imagine. Nobody gets in\r\n my way.",
+   "pt": "Eu matei necróticos. Matei mutantes. Matei coisas que você nem imagina. Ninguém fica no meu caminho."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "How about a face lift . . . It'll look good on my wall.",
+   "pt": "Que tal uma plástica no rosto... Vai ficar bonito na minha parede."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "Set32",
+   "en": "You topped those at the watershed. I find that\r\n filling. For that, I'll give words. Then we walk\r\n opposite.",
+   "pt": "Você derrubou os do galpão de água. Acho isso satisfatório. Por isso, vou dar palavras. Depois seguimos em direções opostas."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Why don't we just 'walk opposite' now?",
+   "pt": "Por que não \"seguimos em direções opostas\" agora?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Works for me.",
+   "pt": "Por mim, tudo bem."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "Set33",
+   "en": "A warn. The South makes a big dog whimper and\r\n tuck tail. If ideas dance in your skull, I make\r\n big dogs play dead. On the other, you clean-wiped\r\n the shed. Garret will walk you to gratitude.",
+   "pt": "Um aviso. O Sul faz cachorro grande choramingar e esconder o rabo. Se ideias dançarem na sua cabeça, eu faço os cachorros grandes se fazerem de mortos. Por outro lado, você limpou o galpão. Garret vai te levar até a gratidão."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "Set34",
+   "en": "Laughter comes hard here. You clean-wiped the\r\n shed?",
+   "pt": "O riso é difícil por aqui. Você limpou o galpão?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "That's the fact.",
+   "pt": "É o fato."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Oh, no. Wasn't me.",
+   "pt": "Ah, não. Não fui eu."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "Set35",
+   "en": "My wrong, your loss. Work grows, you should walk\r\n now.",
+   "pt": "Meu erro, sua perda. O trabalho cresce, você deveria andar agora."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "Set36",
+   "en": "Ah, yes. No tracks in the sand. Good. Filling. Walk\r\n with Garret to gratitude.",
+   "pt": "Ah, sim. Nenhuma pegada na areia. Bom. Satisfatório. Ande com Garret até a gratidão."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "Set38",
+   "en": "I cast the shadow. If that's the lot, remove yourself. ",
+   "pt": "Eu projeto a sombra. Se isso é tudo, retire-se."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I'm here to collect the bounty for some mutants.",
+   "pt": "Vim receber a recompensa por uns mutantes."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Thanks, I think I will be going.",
+   "pt": "Valeu, acho que já vou indo."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "It'd be faster if I removed you.",
+   "pt": "Seria mais rápido se eu retirasse você."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "Set39",
+   "en": "Workable. Follow Garret to gratitude, then walk\r\n another path.",
+   "pt": "Viável. Siga Garret até a gratidão e depois ande por outro caminho."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "Set40",
+   "en": "Reasons for aggressions? Walk and mine will stand.\r\n Talk and mine will move.",
+   "pt": "Motivos para agressão? Ande e os meus ficam parados. Fale e os meus se mexem."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Sorry, bad attempt at humor.",
+   "pt": "Desculpe, tentativa ruim de humor."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "'Bout time. Getting bored waiting for your face to clear up.",
+   "pt": "Já era hora. Estava morrendo de tédio esperando o seu rosto melhorar."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "Set41",
+   "en": "Ahh, the thinker-normie. You killed those at the\r\n shed, yes? Came for reward?",
+   "pt": "Ahh, o normie pensador. Você matou os do galpão, sim? Veio pela recompensa?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Uh-huh",
+   "pt": "Aham."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Nuh-uh, me came kick ugly-butt.",
+   "pt": "Nada disso, mim vir chutar bunda feia."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "Set42a",
+   "en": "Now is bad. Walk. ",
+   "pt": "Agora é ruim. Ande."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "I deserve some information.",
+   "pt": "Eu mereço alguma informação."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "How about I walk on your face?",
+   "pt": "Que tal eu andar na sua cara?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Nuh-uh?",
+   "pt": "Nada disso?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "Set43",
+   "en": "Fine. Fast. What?",
+   "pt": "Tudo bem. Rápido. O quê?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "You wouldn't do the mutants yourself. I ask myself\r\n why? Answer, someone has you scared. Why?",
+   "pt": "Você não resolveria os mutantes por conta própria. Eu me pergunto por quê. Resposta: alguém te assusta. Por quê?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Why'd you need me to kill the mutants? Why not use\r\n your ghouls?",
+   "pt": "Por que precisou de mim para matar os mutantes? Por que não usou os seus necróticos?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "How in the hell can you call all this crap a reward?",
+   "pt": "Como diabos você tem coragem de chamar essa porcaria toda de recompensa?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "Set44",
+   "en": "I don't tremble. Use the tools of the time. You're\r\n used, you're rewarded, you're walking.",
+   "pt": "Eu não tremo. Uso as ferramentas do momento. Você serve, é recompensado, vai embora."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "You're bluffing.",
+   "pt": "Você está blefando."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "If you say so.",
+   "pt": "Se você diz."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "I think that's a threat!",
+   "pt": "Acho que isso é uma ameaça!"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "Set45",
+   "en": "You don't even read the lines. Unless Necropolis\r\n is forever your home to be, walk. I have no time for a\r\n foolish blood-bag.",
+   "pt": "Você nem lê as entrelinhas. A menos que Necropolis seja o seu lar para sempre, ande. Não tenho tempo para um saco de sangue tolo."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "How 'bout your own body-bag?",
+   "pt": "Que tal o seu próprio saco de cadáver?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Bite me.",
+   "pt": "Me morda."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "Set45a",
+   "en": "With pleasure . . .",
+   "pt": "Com prazer..."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "Set46",
+   "en": "No bluff, no twist. The Master does not tremble\r\n me. Walk. Your welcome has.",
+   "pt": "Nenhum blefe, nenhum truque. O Mestre não me faz tremer. Ande. A sua recepção acabou."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Thanks for your time.",
+   "pt": "Valeu pelo seu tempo."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Think smokin' you will bring back my welcome?\r\n Works for me.",
+   "pt": "Acha que te fumar vai trazer de volta a minha hospitalidade? Por mim, tudo bem."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "Set47",
+   "en": "Why send a ghoul for a child's work?\r\n Leave me.",
+   "pt": "Por que mandar um necrótico para um trabalho de criança? Me deixe em paz."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "Set48",
+   "en": "I'm weary. You're gone.",
+   "pt": "Estou cansado. Você já foi."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "Set49",
+   "en": "Sow and weep! I want you dead! Dead!",
+   "pt": "Semeie e chore! Quero você morto! Morto!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "Set50",
+   "en": "I spy your twist and it causes one of us pain.\r\n Short-list choice: Remove the mutants or die.",
+   "pt": "Vejo o seu truque e ele causa dor a um de nós. Escolha curta: remova os mutantes ou morra."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "I'll get right to it.",
+   "pt": "Já vou cuidar disso."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "It's a bigger list. #3 is: What if I twist off\r\n your head instead?",
+   "pt": "A lista é maior. O #3 é: e se eu arrancar a sua cabeça?"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "Set51",
+   "en": "Still in my shadow? Why do normie tongues waggle\r\n and take the movement from their bones? Clear-time, walk now.",
+   "pt": "Ainda na minha sombra? Por que as línguas dos normies balançam e tiram o movimento dos próprios ossos? Hora de sair, ande agora."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "Set52",
+   "en": "Your presence means?",
+   "pt": "O que significa a sua presença?"
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "Not much, just spreading the news that the Master\r\n is dead.",
+   "pt": "Pouca coisa, só espalhando a notícia de que o Mestre está morto."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Ran out of butt to kick and thought of your face.",
+   "pt": "Acabou a bunda para chutar e pensei no seu rosto."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Huh. Master go boom.",
+   "pt": "Hã. Mestre fazer bum."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "Set52a",
+   "en": "You mean dead?",
+   "pt": "Quer dizer morto?"
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "Set53",
+   "en": "Warm. Filling. Your needs are my desires. Name\r\n them.",
+   "pt": "Caloroso. Satisfatório. As suas necessidades são os meus desejos. Diga quais."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Need some info on the Vats.",
+   "pt": "Preciso de informação sobre os Tanques."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "I could use some more weapons and equipment.",
+   "pt": "Eu poderia usar mais armas e equipamento."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "No Thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Need stuff.",
+   "pt": "Preciso de coisas."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Naww.",
+   "pt": "Nada disso."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "Set54",
+   "en": "Some of mine slipped the bonds. Worked that\r\n mutant task.",
+   "pt": "Alguns dos meus escaparam das correntes. Fizeram aquele serviço dos mutantes."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "What did they say?",
+   "pt": "O que eles disseram?"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Mutants, huh? I'll probably need more guns.",
+   "pt": "Mutantes, hein? Provavelmente vou precisar de mais armas."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "Set55",
+   "en": "Big northwest, far from life. Busy with guards\r\n and tricky steering. If that's your path, walk it tight with my thoughts.",
+   "pt": "Grande noroeste, longe da vida. Ocupado com guardas e direção traiçoeira. Se esse é o seu caminho, ande por ele alinhado com os meus pensamentos."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "Set56",
+   "en": "Garret will pass what's available.",
+   "pt": "Garret vai passar o que estiver disponível."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "Set57",
+   "en": "You. Vanished our water processor chip. Exchanged\r\n it . . . for your life!",
+   "pt": "Você. Fez sumir o nosso chip processador de água. Trocou... pela sua vida!"
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "We both need working chips. Apparently there is only\r\n one. Is there another method we haven't thought about?",
+   "pt": "Nós dois precisamos de chips funcionando. Pelo visto só existe um. Tem algum outro método em que ainda não pensamos?"
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "I needed the chip to save my own vault. Sorry.",
+   "pt": "Eu precisava do chip para salvar o meu próprio Refúgio. Desculpe."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Will sorry do?",
+   "pt": "Um \"desculpe\" resolve?"
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Want it back?",
+   "pt": "Quer de volta?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "Uhh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "Set58",
+   "en": "A path, perhaps. An alternate pump exists, but not\r\n its actions. None of mine can breathe that life.",
+   "pt": "Um caminho, talvez. Existe uma bomba alternativa, mas não o seu funcionamento. Nenhum dos meus consegue respirar essa vida."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "Perhaps I should take a look at the pump.",
+   "pt": "Talvez eu devesse dar uma olhada na bomba."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Too bad. Guess you're going thirsty.",
+   "pt": "Que pena. Acho que vocês vão ficar com sede."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "Set59",
+   "en": "Garret will walk you. Revive the pump, keep the\r\n chip.",
+   "pt": "Garret vai te levar. Reviva a bomba, fique com o chip."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "Set60",
+   "en": "I'll drink from you warm, then take from you cold.",
+   "pt": "Vou beber de você ainda quente, depois tirar de você já frio."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "I don't have it on me.",
+   "pt": "Não está comigo."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "How 'bout eating dirt instead.",
+   "pt": "Que tal comer terra, em vez disso."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "Set61",
+   "en": "Then die before mine!",
+   "pt": "Então morra antes dos meus!"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "Set62",
+   "en": "Ideas will not matter to you again.",
+   "pt": "Ideias não vão mais importar para você."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "I take it that's a 'no?'",
+   "pt": "Pelo visto isso é um \"não\"?"
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "Set63",
+   "en": "Your price is to belong to Necropolis forever.",
+   "pt": "O seu preço é pertencer a Necropolis para sempre."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "Kind of expensive. How 'bout I remove you from office\r\n instead?",
+   "pt": "Meio caro. Que tal eu te tirar do cargo, em vez disso?"
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Nuh-uh!",
+   "pt": "Nada disso!"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "Set64",
+   "en": "For the chip, you may walk.",
+   "pt": "Pelo chip, você pode andar."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "Gotcha! I don't have it anymore!",
+   "pt": "Peguei! Não está mais comigo!"
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "OK, here it is.",
+   "pt": "Tá bom, aqui está."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "I'd rather see you dead.",
+   "pt": "Prefiro ver você morto."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "Set65",
+   "en": "[Set passes the water chip to a ghoul, who runs\r\n off with it.]  If your shadow touches Necropolis again, it will\r\n merge forever.",
+   "pt": "[Set passa o chip de água a um necrótico, que sai correndo com ele.] Se a sua sombra tocar Necropolis de novo, vai se fundir para sempre."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "Set200",
+   "en": "As said . . .",
+   "pt": "Como dito..."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "Set201",
+   "en": "Stated before . . .",
+   "pt": "Já afirmado..."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "Set202",
+   "en": "Don't do the deal with normies.",
+   "pt": "Não faço negócio com normies."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "Set203",
+   "en": "Natter to Garret. My time flies.",
+   "pt": "Converse com Garret. O meu tempo voa."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "Set204",
+   "en": "Is your head empty?",
+   "pt": "A sua cabeça está vazia?"
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "Set205",
+   "en": "Yours is the only benefit. This exchange lacks.",
+   "pt": "O benefício é só seu. Esta troca é falha."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "Set206",
+   "en": "Thoughts not in my possession",
+   "pt": "Pensamentos que não estão em minha posse"
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "Set207",
+   "en": "The time is wrong. Evening is proper for your shadow.",
+   "pt": "A hora é errada. A noite é apropriada para a sua sombra."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "Set208",
+   "en": "Guards! Seize the norm!",
+   "pt": "Guardas! Prendam o normie!"
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "Set209",
+   "en": "Guards, end this annoyance!",
+   "pt": "Guardas, acabem com este incômodo!"
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "Set300",
+   "en": "His meaning has no place here. None.",
+   "pt": "O significado dele não tem lugar aqui. Nenhum."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "Set301",
+   "en": "The future. Survival anywhere. We surpass the norms.",
+   "pt": "O futuro. Sobrevivência em qualquer lugar. Nós superamos os normies."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "Set302",
+   "en": "An error of the world. A blot on my sight. I hate every facet.",
+   "pt": "Um erro do mundo. Uma mancha na minha vista. Odeio cada faceta."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "Set303",
+   "en": "Where your shadow lies. My home. My rule. A place where strength\r\n grows.",
+   "pt": "Onde a sua sombra se deita. Meu lar. Minha regra. Um lugar onde a força cresce."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "Set304",
+   "en": "The beginning. World to ashes, ashes to growth. Our life.",
+   "pt": "O começo. Mundo em cinzas, cinzas em crescimento. A nossa vida."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "Set305",
+   "en": "Misguided ideals. Nothing to my sight, nothing at all.",
+   "pt": "Ideais equivocados. Nada para a minha vista, nada mesmo."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "Set306",
+   "en": "Many of yours. Some useful, but too many twists.",
+   "pt": "Muitos dos seus. Alguns úteis, mas há truques demais."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "Set307",
+   "en": "Relics. We surpass, they don't know. Their sight is narrow, only what\r\n they believe.",
+   "pt": "Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "Set308",
+   "en": "Center of the Necropolis water supply. Poisoned by presence of\r\n mutants. Makes me empty to think on it.",
+   "pt": "Centro do abastecimento de água de Necropolis. Envenenado pela presença dos mutantes. Me deixa vazio só de pensar."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "Set309",
+   "en": "Provides what is needed.",
+   "pt": "Fornece o que é necessário."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "Set311",
+   "en": "Not in my thoughts.",
+   "pt": "Fora dos meus pensamentos."
+  },
+  {
+   "i": 217,
+   "n": 970,
+   "som": "Set01",
+   "en": "Simple time. I'm Set. I'm in charge. Get it?",
+   "pt": "Hora simples. Eu sou Set. Eu mando. Entendeu?"
+  },
+  {
+   "i": 218,
+   "n": 980,
+   "som": "Set206",
+   "en": "Thoughts not in my possession",
+   "pt": "Pensamentos que não estão em minha posse"
+  },
+  {
+   "i": 219,
+   "n": 981,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 220,
+   "n": 982,
+   "som": "Set311",
+   "en": "Not in my thoughts.",
+   "pt": "Fora dos meus pensamentos."
+  },
+  {
+   "i": 221,
+   "n": 1000,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 222,
+   "n": 1001,
+   "som": "",
+   "en": "Ghouls",
+   "pt": "Necróticos"
+  },
+  {
+   "i": 223,
+   "n": 1002,
+   "som": "",
+   "en": "Mutants",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 224,
+   "n": 1003,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 225,
+   "n": 1004,
+   "som": "",
+   "en": "War",
+   "pt": "Guerra"
+  },
+  {
+   "i": 226,
+   "n": 1005,
+   "som": "",
+   "en": "Unity",
+   "pt": "Unidade"
+  },
+  {
+   "i": 227,
+   "n": 1006,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 228,
+   "n": 1007,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 229,
+   "n": 1008,
+   "som": "",
+   "en": "Shed",
+   "pt": "Galpão"
+  },
+  {
+   "i": 230,
+   "n": 1009,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 231,
+   "n": 1010,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 232,
+   "n": 1011,
+   "som": "",
+   "en": "Hall",
+   "pt": "Salão"
+  },
+  {
+   "i": 233,
+   "n": 1012,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 234,
+   "n": 1013,
+   "som": "",
+   "en": "Garret",
+   "pt": "Garret"
+  },
+  {
+   "i": 235,
+   "n": 1014,
+   "som": "",
+   "en": "Set",
+   "pt": "Set"
+  },
+  {
+   "i": 236,
+   "n": 1015,
+   "som": "",
+   "en": "Muties",
+   "pt": "Mutantes"
+  },
+  {
+   "i": 237,
+   "n": 1016,
+   "som": "",
+   "en": "Brotherhood of Steel",
+   "pt": "Irmandade do Aço"
+  },
+  {
+   "i": 238,
+   "n": 1017,
+   "som": "",
+   "en": "Water Shed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 239,
+   "n": 1018,
+   "som": "",
+   "en": "Children of the Cathedral",
+   "pt": "Prole da Catedral"
+  },
+  {
+   "i": 240,
+   "n": 1019,
+   "som": "",
+   "en": "Children",
+   "pt": "Prole"
+  },
+  {
+   "i": 241,
+   "n": 1020,
+   "som": "",
+   "en": "Watershed",
+   "pt": "Galpão de Água"
+  },
+  {
+   "i": 242,
+   "n": 1021,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 243,
+   "n": 1100,
+   "som": "Set300",
+   "en": "His meaning has no place here. None.",
+   "pt": "O significado dele não tem lugar aqui. Nenhum."
+  },
+  {
+   "i": 244,
+   "n": 1101,
+   "som": "Set301",
+   "en": "The future. Survival anywhere. We surpass the norms.",
+   "pt": "O futuro. Sobrevivência em qualquer lugar. Nós superamos os normies."
+  },
+  {
+   "i": 245,
+   "n": 1102,
+   "som": "Set302",
+   "en": "An error to the world. A blot on my sight. I hate every facet.",
+   "pt": "Um erro para o mundo. Uma mancha na minha vista. Odeio cada faceta."
+  },
+  {
+   "i": 246,
+   "n": 1103,
+   "som": "Set303",
+   "en": "Where your shadow lies. My home. My rule. A place where strength grows.",
+   "pt": "Onde a sua sombra se deita. Meu lar. Minha regra. Um lugar onde a força cresce."
+  },
+  {
+   "i": 247,
+   "n": 1104,
+   "som": "Set304",
+   "en": "The beginning. World to ashes, ashes to growth. Our life.",
+   "pt": "O começo. Mundo em cinzas, cinzas em crescimento. A nossa vida."
+  },
+  {
+   "i": 248,
+   "n": 1105,
+   "som": "Set305",
+   "en": "Misguided ideals. Nothing to my sight, nothing at all.",
+   "pt": "Ideais equivocados. Nada para a minha vista, nada mesmo."
+  },
+  {
+   "i": 249,
+   "n": 1106,
+   "som": "Set306",
+   "en": "Many of yours. Some useful, but too many twists.",
+   "pt": "Muitos dos seus. Alguns úteis, mas há truques demais."
+  },
+  {
+   "i": 250,
+   "n": 1107,
+   "som": "Set307",
+   "en": "Relics. We surpass, they don't know. Their sight is narrow, only what\r\n they believe.",
+   "pt": "Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam."
+  },
+  {
+   "i": 251,
+   "n": 1108,
+   "som": "Set309",
+   "en": "Provides what is needed.",
+   "pt": "Fornece o que é necessário."
+  },
+  {
+   "i": 252,
+   "n": 1109,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 253,
+   "n": 1110,
+   "som": "Set311",
+   "en": "Not in my thoughts.",
+   "pt": "Fora dos meus pensamentos."
+  },
+  {
+   "i": 254,
+   "n": 1111,
+   "som": "Set204",
+   "en": "Is your head empty?",
+   "pt": "A sua cabeça está vazia?"
+  },
+  {
+   "i": 255,
+   "n": 1112,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 256,
+   "n": 1113,
+   "som": "Set204",
+   "en": "Is your head empty?",
+   "pt": "A sua cabeça está vazia?"
+  },
+  {
+   "i": 257,
+   "n": 1114,
+   "som": "Set01",
+   "en": "Simple time. I'm Set. I'm in charge. Get it?",
+   "pt": "Hora simples. Eu sou Set. Eu mando. Entendeu?"
+  },
+  {
+   "i": 258,
+   "n": 1115,
+   "som": "Set302",
+   "en": "An error to the world. A blot on my sight. I hate every facet.",
+   "pt": "Um erro para o mundo. Uma mancha na minha vista. Odeio cada faceta."
+  },
+  {
+   "i": 259,
+   "n": 1116,
+   "som": "Set307",
+   "en": "Relics. We surpass, they don't know. Their sight is narrow, only what\r\n they believe.",
+   "pt": "Relíquias. Nós superamos, eles não sabem. A vista deles é estreita, só o que acreditam."
+  },
+  {
+   "i": 260,
+   "n": 1117,
+   "som": "Set309",
+   "en": "Provides what is needed.",
+   "pt": "Fornece o que é necessário."
+  },
+  {
+   "i": 261,
+   "n": 1118,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 262,
+   "n": 1119,
+   "som": "Set310",
+   "en": "Beneath my thoughts.",
+   "pt": "Abaixo dos meus pensamentos."
+  },
+  {
+   "i": 263,
+   "n": 1120,
+   "som": "Set309",
+   "en": "Provides what is needed.",
+   "pt": "Fornece o que é necessário."
+  },
+  {
+   "i": 264,
+   "n": 1121,
+   "som": "Set309",
+   "en": "Provides what is needed.",
+   "pt": "Fornece o que é necessário."
+  }
+ ]
+}

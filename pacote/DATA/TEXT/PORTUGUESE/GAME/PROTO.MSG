@@ -1,0 +1,244 @@
+#
+# Messages for Prototypes
+#
+# strings
+#
+{10}{}{<Nenhum>}
+
+#
+# Material Types
+#
+{100}{}{Vidro}
+{101}{}{Metal}
+{102}{}{Plástico}
+{103}{}{Madeira}
+{104}{}{Terra}
+{105}{}{Pedra}
+{106}{}{Cimento}
+{107}{}{Couro}
+
+#
+# Item Types
+#
+{150}{}{Armadura}
+{151}{}{Recipiente}
+{152}{}{Droga}
+{153}{}{Arma}
+{154}{}{Munição}
+{155}{}{Item Diverso}
+{156}{}{Chave}
+
+#
+# Scenery Types
+#
+{200}{}{Portal}
+{201}{}{Escada}
+{202}{}{Elevador}
+{203}{}{Base da Escada}
+{204}{}{Topo da Escada}
+{205}{}{Cenário Genérico}
+
+#
+# Damage Code Types
+#
+{250}{}{dano_normal}
+{251}{}{laser}
+{252}{}{fogo}
+{253}{}{plasma}
+{254}{}{elétrico}
+{255}{}{pem}
+{256}{}{explosão}
+
+#
+# Caliber Types for weapons
+#
+{300}{}{Nenhum}
+{301}{}{Foguete}
+{302}{}{Combustível de Lança-Chamas}
+{303}{}{Célula de Energia C}
+{304}{}{Célula de Energia D}
+{305}{}{.223}
+{306}{}{5mm}
+{307}{}{Calibre .40}
+{308}{}{10mm}
+{309}{}{Calibre .44}
+{310}{}{14mm}
+{311}{}{Calibre 12}
+{312}{}{9mm}
+{313}{}{BB}
+
+#
+# Race Types
+#
+{350}{}{Caucasiano}
+{351}{}{Africano}
+
+#
+# Body Types
+#
+{400}{}{Bípede}
+{401}{}{Quadrúpede}
+{402}{}{Robótico}
+#
+# Kill Types names
+#
+{450}{}{Homens}
+{451}{}{Mulheres}
+{452}{}{Crianças}
+{453}{}{Supermutantes}
+{454}{}{Necróticos}
+{455}{}{Brahmin}
+{456}{}{Escorpiões Radioativos}
+{457}{}{Ratos}
+{458}{}{Flutuadores}
+{459}{}{Centauros}
+{460}{}{Robôs}
+{461}{}{Cachorros}
+{462}{}{Mantis}
+{463}{}{Destroçadores}
+{464}{}{Mestre}       # Not displayed!
+#
+# Kill type info descriptions
+#
+{465}{}{Esta linha mostra o número de homens que você matou durante a sua aventura.}
+{466}{}{Esta linha mostra o número de mulheres que você matou durante a sua aventura.}
+{467}{}{Esta linha mostra o número de crianças que você matou durante a sua aventura. Que baixeza.}
+{468}{}{O número de Supermutantes que você abateu durante a sua aventura.}
+{469}{}{Esta linha mostra o número de necróticos, homens e mulheres, que você matou durante a sua aventura.}
+{470}{}{Esta linha mostra o número de Brahmin (vacas mutantes) que você esquartejou nas suas viagens.}
+{471}{}{O número de Escorpiões Radioativos mutantes que você matou durante a sua aventura.}
+{472}{}{O número de ratos que você matou. Inclui todos os membros da família dos ratos.}
+{473}{}{Este é o número de Flutuadores mutantes que você matou.}
+{474}{}{A sua contagem de Centauros mutantes mortos.}
+{475}{}{Este é o número de robôs que você destruiu ou desmontou.}
+{476}{}{O número total de cachorros que você mandou para o canil do além.}
+{477}{}{Esta linha mostra o número total de Mantis, grandes insetos mutantes parecidos com louva-a-deus, que você esmagou até agora.}
+{478}{}{Esta linha mostra que você matou o Destroçador e toda a sua cria.}
+{479}{}{Não exibido. Erro!}
+
+#
+# Use text
+#
+{480}{}{Você vê: %s.}
+
+#
+# Use Container text
+#
+{485}{}{Você revista: %s.}
+{486}{}{Você fecha: %s.}
+{487}{}{Está trancado.} # new
+
+#
+# Look text
+#
+{490}{}{Você vê: %s.}
+{491}{}{Você vê o corpo de: %s.}
+{492}{}{Você vê os restos de: %s.}
+{493}{}{Você não vê nada de extraordinário.}
+
+#
+# Examine text
+#
+{500}{}{Sem vida}
+{501}{}{À beira da morte}
+{502}{}{Com ferimentos graves}
+{503}{}{Com ferimentos}
+{504}{}{Sem um arranhão}
+
+#
+# Examine text messages
+#
+{518}{}{Você parece estar: %s }
+{519}{}{%s %s }
+{520}{}{Você parece estar: %s.}
+{521}{}{%s %s.}
+{522}{}{Ele parece estar: %s.}
+{523}{}{Ela parece estar: %s.}
+{524}{}{Parece estar: %s.}
+# (note: hps are short for hit-points)
+{525}{}{%s tem %d/%d PV.}
+# (note: this is for guns that have ammo)
+{526}{}{Tem %d/%d tiros de %s.}
+{530}{}{e com membros aleijados.}  # These append to lines 500-504
+{531}{}{mas com membros aleijados.}
+{532}{}{e com membros aleijados.}
+{533}{}{mas com membros aleijados.}
+# (note: hps are short for hit-points)
+{535}{}{Ele tem %d/%d PV}
+{536}{}{Ela tem %d/%d PV}
+{537}{}{Tem %d/%d PV}
+{540}{}{Pesa %d libras.}
+{541}{}{Pesa %d libra.}
+{544}{}{, }
+{545}{}{.}
+{546}{}{ e empunha: %s.}
+{547}{}{ e empunha: %s com %d/%d tiros de %s.}
+
+#
+# Examine text error messages
+#
+{550}{}{\nErro: lookup_val fora do intervalo!}
+{551}{}{\nErro: obj_examine: proto_ptr falhou!}
+
+#
+# Use text messages
+#
+{580}{}{Você usa: %s.}
+{581}{}{Você usa: %s em %s.}
+{582}{}{Isso não faz nada.}
+{583}{}{Para a sua decepção, você percebe que já está morto.}
+{584}{}{Ao se abaixar, você percebe que já morreu.}
+{585}{}{Que pena, é tarde demais.} # This is relating to a critter being dead.
+{586}{}{Isso não funciona com mortos.}
+{587}{}{Você acende a cápsula sinalizadora.}
+{588}{}{A cápsula sinalizadora já está acesa.}
+{589}{}{Você ajusta o timer.}
+{590}{}{O timer já está contando!}
+
+#
+# Experience-Point messages
+#
+{620}{}{Você ganha %d pontos de experiência por matar: %s.}
+{621}{}{%s você ganha %d pontos de XP.}
+{622}{}{Por derrotar os seus inimigos, }  # 622-626 prepend to line 621
+{623}{}{Por eliminar os seus adversários, }
+{624}{}{Vencendo o combate, }
+{625}{}{Por esmagar os seus inimigos, }
+{626}{}{Por destruir os seus inimigos sem sofrer um arranhão, }
+
+#
+# Dialog messages
+#
+{650}{}{[Pronto]}
+{651}{}{[Mais]}
+{652}{}{Mais}
+{653}{}{[Voltar]}
+{654}{}{Voltar}     # changed number from 653
+{655}{}{Continuar}    # new
+{656}{}{Hã...}   # new
+{660}{}{Você não consegue ver ali.}
+{661}{}{Longe demais.}
+
+#
+# Not Enough AP message
+#
+{700}{}{Você não tem pontos de ação suficientes.}
+#
+# Book messages
+#
+{800}{}{Você lê o livro.}
+{801}{}{Você não aprende nada de novo.}
+{802}{}{Você aprende novas informações de ciência.}
+{803}{}{Você aprende muito sobre como consertar eletrônicos quebrados.}
+{804}{}{Você aprende novas formas de tratar ferimentos.}
+{805}{}{Você aprende a manusear melhor as suas armas.}
+{806}{}{Você aprende muito sobre sobrevivência na natureza.}
+#
+# Use on messages (and some extra stuff that Jesse needed)
+#
+{900}{}{Os suprimentos da Bolsa de Médico acabaram.}
+{901}{}{Os suprimentos do Kit de Primeiros Socorros acabaram.}
+{902}{}{Você não pode fazer isso em combate.}
+{903}{}{Esta pessoa não quer negociar com você.}
+{904}{}{Esta pessoa não tem nada a lhe contar.}
+{905}{}{Você não pode pegar esse item. Você está no limite da capacidade de carga.}

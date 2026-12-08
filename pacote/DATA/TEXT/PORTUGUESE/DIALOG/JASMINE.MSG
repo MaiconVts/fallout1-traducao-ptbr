@@ -1,0 +1,33 @@
+{100}{}{Você vê Jasmine.}
+{101}{}{Com licença, senhor, esta pessoa é membro de uma das guildas de comerciantes.}
+{102}{}{Deixa eu ver se entendi: você atira no meu chefe e nos meus amigos e ainda quer conversar? Vá se catar!}
+{103}{}{A porta é ali. Não deixe ela bater em você na saída.}
+{104}{}{Oi. Boas-vindas ao Círculo dos Ladrões. Jogue bem as suas cartas e você entra.}
+{105}{}{Bem-vindo ao Círculo dos Ladrões. Eu sou a Jasmine. Estou aqui para tornar a sua infiltração na propriedade de Daren Hightower o mais indolor possível. A propriedade fica em Heights e tem no mínimo dois guardas de plantão o tempo todo. O colar provavelmente está num cofre, e eles costumam ter umas armadilhas simples, então cuidado. Aqui estão umas gazuas e duas cápsulas sinalizadoras para facilitar o seu trabalho... E uma garrafa de Nuka-Cola. Tente não matar o Sr. Hightower. Ele é uma das nossas pessoas "favoritas". Entendeu tudo?}
+{106}{}{O que você quer dizer com "favoritas"?}
+{107}{}{Gazuas e cápsulas sinalizadoras? Só isso?}
+{108}{}{Nuka-Cola?}
+{109}{}{Não matar? Sem promessas, mulher.}
+{110}{}{Esse trabalho é uma droga. Procure outra pessoa.}
+{111}{}{Sem problema. Estou fora.}
+{112}{}{Runk!}
+{113}{}{Com licença, senhor, mas não devia estar cuidando da sua missão?}
+{114}{}{Com licença, senhorita, mas não devia estar cuidando da sua missão?}
+{117}{}{Oi de novo. Se está com o colar, tem que entregá-lo ao Sr. Loxley antes de receber a recompensa.}
+{118}{}{Muito bem, rapaz. Aqui está a sua recompensa. [Jasmine entrega 3000 pratas]}
+{119}{}{Muito bem, moça. Aqui está a sua recompensa. [Jasmine entrega 3000 pratas]}
+{121}{}{Aliás, aqui vai um agrado extra para ajudar nas suas futuras incursões criminosas.}
+{122}{}{Olá de novo.}
+{123}{}{Bom, ele já foi nosso benfeitor em muitas ocasiões. Se você o matar, alguém mais esperto pode tomar o lugar dele. A gente não ia gostar disso.}
+{124}{}{Pfff! Ladrão de verdade vive da própria esperteza. Estamos sendo generosos com você. Agora xô!}
+{125}{}{Eles são o nosso patrocinador corporativo. O Loxley ficou com sede, e eles "doaram" algumas dúzias de garrafas para nós. Foi muito gentil da parte deles nos ajudar.}
+{126}{}{Hum, não gostei dessa atitude. Enfim, ninguém é perfeito.}
+{127}{}{Tudo bem. Acho que posso falar pelo Sr. Loxley quando digo que espero que nossos caminhos nunca mais se cruzem. Saia daqui.}
+{128}{}{Boa sorte. Diamantes são a minha segunda coisa favorita no mundo!}
+{129}{}{Certo. Runk. Claro.}
+{130}{}{Nós avisamos, mas você não ouviu. Que pena esse problema de audição.}
+{131}{}{Acho que você acabou de ser reprovado no teste! Não volte.}
+{132}{}{Com licença, senhor, esta pessoa é membro de uma das guildas de comerciantes.}
+{133}{}{Nós avisamos, mas você não ouviu. Que pena esse problema de audição.}
+{134}{}{Pfff! Ladra de verdade vive da própria esperteza. Estamos sendo generosos com você, moça. Agora xô!}
+{135}{}{[Jasmine entrega um conjunto de Gazuas Eletrônicas]}

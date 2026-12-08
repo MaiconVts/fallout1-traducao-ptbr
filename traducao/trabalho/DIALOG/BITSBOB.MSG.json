@@ -1,0 +1,999 @@
+{
+ "arquivo": "DIALOG/BITSBOB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Bob, proprietor of Bob's Iguana Bits.",
+   "pt": "Você vê Bob, dono do Bob's Iguana Bits."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ok, Ok, I've got your money.",
+   "pt": "Tá, tá, eu tenho o seu dinheiro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I've got more expenses.  I need to increase the payment.",
+   "pt": "Tenho mais despesas. Preciso aumentar o pagamento."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Screw this.  I want ALL of your money now, or you're a dead Bob.",
+   "pt": "Chega disso. Quero TODO o seu dinheiro agora, ou o Bob vira presunto."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I can't take the heat.  I'm calling off the payments.",
+   "pt": "Não aguento a pressão. Estou cancelando os pagamentos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I want information on Decker.",
+   "pt": "Quero informações sobre o Decker."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I want information on Doc Morbid.",
+   "pt": "Quero informações sobre o Doc Morbid."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Gimme' an iguana on a stick.",
+   "pt": "Me dá uma Iguana no Espeto."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm sorry.  I ain't payin' no more.  Do what you want with me.",
+   "pt": "Desculpe. Não pago mais nada. Faça o que quiser comigo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Bob, I thought we were pals!  In fact, I was thinking about giving you a promotion in my\r\n organization.  Instead, you betray me.  This is very disappointing...",
+   "pt": "Bob, achei que fôssemos amigos! Na verdade, eu estava pensando em dar a você uma promoção na minha organização. Em vez disso, você me trai. Isso é muito decepcionante..."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Bob, why should I take no for an answer?  Especially from a scumbag like you?",
+   "pt": "Bob, por que eu deveria aceitar um não? Ainda mais de um verme como você?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Glad to see you're standing up for yourself.",
+   "pt": "Que bom ver que você sabe se defender."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Your reputation is history, Bob.  Hi-sto-ree!",
+   "pt": "A sua reputação já era, Bob. Já-e-ra!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Fine, I'll decide what to do with you later.",
+   "pt": "Tudo bem, decido depois o que fazer com você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, it was nice knowing you Bob.  Say 'hi' to Satan for me.",
+   "pt": "Bom, foi um prazer conhecer você, Bob. Mande um abraço ao diabo por mim."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What are you doing back so soon?  It ain't time for the payment.",
+   "pt": "O que está fazendo de volta tão cedo? Ainda não é hora do pagamento."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You've got a lot of nerve showing your face around here.  Get lost!",
+   "pt": "Você tem muita coragem de aparecer por aqui. Suma daqui!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hey, I don't want any trouble!",
+   "pt": "Ei, eu não quero confusão!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hi!  Welcome to Bob's Iguana Bits, the family eating place.  Can I take your order?",
+   "pt": "Oi! Boas-vindas ao Bob's Iguana Bits, o restaurante da família. Posso anotar o seu pedido?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esqueça."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You are?  Well, Ok...",
+   "pt": "É mesmo? Bom, tudo bem..."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "He's a mean son of a bitch.  You don't want to mess with him.  Anything else?",
+   "pt": "Ele é um filho da mãe cruel. Você não quer se meter com ele. Mais alguma coisa?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Fine.  What do you want me to pay?",
+   "pt": "Certo. Quanto você quer que eu pague?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I want ",
+   "pt": "Eu quero "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " bucks every five days.",
+   "pt": " pratas a cada cinco dias."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Doc Morbid?  All I know is that he's up around Junktown and he's the cheapest source of\r\n food I could find.  That's all!",
+   "pt": "Doc Morbid? Só sei que ele fica lá perto de Junktown e que é a fonte de comida mais barata que consegui achar. Só isso!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Let's see what I've got in stock.",
+   "pt": "Vamos ver o que eu tenho no estoque."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I've got a whole iguana for twenty caps.",
+   "pt": "Tenho uma iguana inteira por vinte Tampas."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I've got prime cut choice for eight caps.",
+   "pt": "Tenho o corte nobre por oito Tampas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'll take one of the real ones.",
+   "pt": "Vou querer uma das de verdade."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Nothing for me right now.  I'm on a diet.",
+   "pt": "Nada para mim agora. Estou de dieta."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'll take one of the prime cuts.",
+   "pt": "Vou querer um dos cortes nobres."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I could go for some prime cut right now.  I'll even pay for it.",
+   "pt": "Eu toparia um corte nobre agora. Até pago por ele."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Uhh... Me no hungry now.",
+   "pt": "Hã... Eu sem fome agora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Fine!  Take your money and get out!",
+   "pt": "Tudo bem! Pegue o seu dinheiro e saia!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You can stick it!  I ain't ever payin' you!  Get lost!",
+   "pt": "Pode esquecer! Eu nunca vou pagar você! Suma daqui!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah, sure.  Why don't you find someone else to screw over.",
+   "pt": "É, claro. Por que você não acha outro para ferrar?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You can't throw crap without getting some of it on your fingers.  Get out of here!",
+   "pt": "Quem mexe com lixo acaba com a mão suja. Saia daqui!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Sure you will.  Get lost!",
+   "pt": "Claro que vai. Suma daqui!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Sorry.  We're all out of iguana.",
+   "pt": "Desculpe. A iguana acabou."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "We only have whole iguana on a stick.  Twenty bucks each.",
+   "pt": "Só temos iguana inteira no espeto. Vinte pratas cada."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "We only have prime select choice.  It tastes great, though.  Eight bucks each.",
+   "pt": "Só temos o corte nobre selecionado. Mas é uma delícia. Oito pratas cada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Sure.  We got whole iguana on a stick for twenty bucks, and our prime select pieces for eight bucks.",
+   "pt": "Claro. Temos iguana inteira no espeto por vinte pratas, e os nossos cortes nobres selecionados por oito pratas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I'll take a whole iguana.",
+   "pt": "Vou querer uma iguana inteira."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'll take your prime select.",
+   "pt": "Vou querer o seu corte nobre."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You know, I hear your prime select tastes like chicken.  Do you like eating cowardly guys?",
+   "pt": "Sabe, ouvi dizer que o seu corte nobre tem gosto de frango. Você gosta de comer gente covarde?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "No sissy portions!  Me want all iguana!  Ugh!",
+   "pt": "Nada de porção de fraco! Eu querer iguana toda! Ugh!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hmm, smell good!  Me want prime!",
+   "pt": "Hmm, cheiro bom! Eu querer corte nobre!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Never seen any of them around here.  Water Merchants don't need 'em.",
+   "pt": "Nunca vi nenhum deles por aqui. Os Water Merchants não precisam deles."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Water Merchants?",
+   "pt": "Water Merchants?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Mr. Decker is a distinguished businessman in a less than distinguished business.  Anything else?",
+   "pt": "O Sr. Decker é um empresário distinto num negócio nada distinto. Mais alguma coisa?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What kind of business?",
+   "pt": "Que tipo de negócio?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Your secret ingredients.  How fresh does the corpse have to be before it develops a bitter\r\n aftertaste?  Do you use mutants, humans, or a mix?",
+   "pt": "Os seus ingredientes secretos. Quanto tempo o cadáver precisa ter para criar um gosto amargo no final? Você usa mutantes, humanos ou uma mistura?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I found an invoice in Doc Morbid's lair.  An invoice for dead bodies...",
+   "pt": "Encontrei uma nota fiscal no covil do Doc Morbid. Uma nota fiscal de cadáveres..."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "If you've got a memory loss, I can talk to the sheriff.",
+   "pt": "Se você está com perda de memória, posso conversar com o xerife."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Prime Choice Select is made of people!!!!  It's made of people!!!",
+   "pt": "O Corte Nobre Selecionado é feito de gente!!!! É feito de gente!!!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Nothing.  Sorry to bring it up.  Now is there anything else I can do for you?",
+   "pt": "Nada. Desculpe ter tocado no assunto. Agora, posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Well, he's dead now, and my cash flow has increased because of it.",
+   "pt": "Bom, agora ele está morto, e o meu fluxo de caixa aumentou por causa disso."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Someone killed Decker.  We're in mourning. [snicker]",
+   "pt": "Alguém matou o Decker. Estamos de luto. [risadinha]"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Someone shot Sheriff Greene.  Don't know about the deputy, though.",
+   "pt": "Alguém atirou no Xerife Greene. Do agente, não sei."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Daren Hightower was murdered.  And all that money couldn't save him.  Ironic, ain't it?",
+   "pt": "Daren Hightower foi assassinado. E todo aquele dinheiro não conseguiu salvá-lo. Irônico, não é?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Someone stole a necklace from the Hightowers.  Man, did they ever make a big mistake.  They're dead for sure!",
+   "pt": "Alguém roubou um colar dos Hightower. Rapaz, que erro enorme! Estão mortos, com certeza!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Someone killed Jain over at the Cathedral.  I hear she was a real pain in the butt!",
+   "pt": "Alguém matou a Jain lá na Catedral. Ouvi dizer que ela era uma chata de galocha!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, the only new thing is that the Children of the Cathedral has taken over the Hospital.  It's\r\n pretty boring around here lately.",
+   "pt": "Bom, a única novidade é que a Prole da Catedral tomou conta do Hospital. Anda tudo bem chato por aqui ultimamente."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Man, I'm gonna be out of business in a week.  Anything else, oh high and mighty?",
+   "pt": "Rapaz, vou falir em uma semana. Mais alguma coisa, Vossa Majestade?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I don't like your attitude.",
+   "pt": "Não gosto da sua atitude."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Sorry, you can't afford it.",
+   "pt": "Desculpe, você não pode pagar por isso."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "One whole iguana coming up!  Anything else?",
+   "pt": "Uma iguana inteira saindo! Mais alguma coisa?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You know what they're made from and you still want one?  You make Decker look like a charity worker!  Anything else?",
+   "pt": "Você sabe do que elas são feitas e mesmo assim quer uma? Perto de você, o Decker parece um assistente social! Mais alguma coisa?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I don't like your attitude.",
+   "pt": "Não gosto da sua atitude."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Sorry, you can't afford it.",
+   "pt": "Desculpe, você não pode pagar por isso."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "One iguana prime select choice, coming up!  Anything else?",
+   "pt": "Um corte nobre selecionado saindo! Mais alguma coisa?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Smart choice.  You could stand to lose a few pounds.",
+   "pt": "Boa escolha. Você bem que poderia perder uns quilinhos."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Wh...what!  Oh, I see, you're joking...",
+   "pt": "O... o quê! Ah, entendi, você está brincando..."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Of course I am...",
+   "pt": "Claro que estou..."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No, I'm not.  I'm going to see that you pay for your crime.",
+   "pt": "Não, não estou. Vou garantir que você pague pelo seu crime."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "No, I'm not.  And I want a piece of the action.",
+   "pt": "Não, não estou. E eu quero uma parte do negócio."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You must be new in town if you're asking me about the Water Merchants.  Water is life, and you\r\n don't get much more powerful than life and death.",
+   "pt": "Você deve ser de fora se está me perguntando sobre os Water Merchants. Água é vida, e não existe muito poder maior que vida e morte."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Who's in charge of the Water Merchants?",
+   "pt": "Quem comanda os Water Merchants?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "If there's anything that involves misery and suffering in the Hub, Decker either controls it or\r\n wants to control it.  Anything else?",
+   "pt": "Se existe qualquer coisa que envolva miséria e sofrimento no Hub, o Decker ou controla ou quer controlar. Mais alguma coisa?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I don't know what you're talking about, and I don't appreciate your slander!  I suggest you don't\r\n show your face in here again.",
+   "pt": "Não sei do que você está falando, e não aprecio a sua calúnia! Sugiro que não apareça mais por aqui."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Don't do that!  Fine, I've been using some questionable portions.  But it's not like I'm\r\n committing murder.  Doc Morbid's stuff is already dead, isn't it?",
+   "pt": "Não faça isso! Tudo bem, andei usando umas porções duvidosas. Mas não é como se eu estivesse cometendo assassinato. O material do Doc Morbid já está morto, não está?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I'm sure it is, Bob.  Have a nice day...",
+   "pt": "Tenho certeza de que sim, Bob. Tenha um bom dia..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Cannibalism is a crime against humanity, Bob.  I'm going to see that you pay for it.",
+   "pt": "Canibalismo é um crime contra a humanidade, Bob. Vou garantir que você pague por isso."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Maybe it is.  Maybe it isn't.  I don't care.  I want a piece of the action.",
+   "pt": "Talvez seja. Talvez não. Não me importo. Eu quero uma parte do negócio."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Not so loud!  I don't need you saying that all over the Hub...",
+   "pt": "Fale baixo! Não preciso que você saia dizendo isso por todo o Hub..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "I guess I was rude.  Have a nice day...",
+   "pt": "Acho que fui rude. Tenha um bom dia..."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "You know, the police station is just across the street.  I really should take a little walk.",
+   "pt": "Sabe, a delegacia fica logo do outro lado da rua. Eu realmente deveria dar uma caminhada."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I can get even louder.  But I can also shut up.  Noise is cheap, silence is expensive.",
+   "pt": "Posso falar ainda mais alto. Mas também posso me calar. Barulho é barato, silêncio é caro."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "How the hell am I gonna pay you if you eat all my stock?  Fine!  Have another iguana!  I hope\r\n you choke on it!",
+   "pt": "Como diabos vou pagar você se você comer todo o meu estoque? Tudo bem! Leve outra iguana! Espero que engasgue!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "I don't like your attitude.",
+   "pt": "Não gosto da sua atitude."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Tough.  You want money, I'll give it to you.  You want food, I'll give it to you.  You want to\r\n die, I'll arrange it.  But \"like\" ain't part of the equation.",
+   "pt": "Que pena. Você quer dinheiro, eu dou. Quer comida, eu dou. Quer morrer, eu providencio. Mas \"gostar\" não faz parte da equação."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Nothing I can think of.  Now if you'll excuse me, I have a business to run.",
+   "pt": "Nada que eu me lembre. Agora, com licença, tenho um negócio para tocar."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Sorry, we're all out of iguana.",
+   "pt": "Desculpe, a iguana acabou."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "We only have whole iguana on a stick.  Twenty bucks.",
+   "pt": "Só temos iguana inteira no espeto. Vinte pratas."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "We only have prime select choice.  Eight bucks.",
+   "pt": "Só temos o corte nobre selecionado. Oito pratas."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Again?  Man you must be hungry.  We got whole iguana on a stick for twenty bucks, and our\r\n prime select pieces for eight bucks.",
+   "pt": "De novo? Rapaz, você deve estar com fome. Temos iguana inteira no espeto por vinte pratas, e os nossos cortes nobres selecionados por oito pratas."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I'll take a whole iguana.",
+   "pt": "Vou querer uma iguana inteira."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I'll take your prime select.",
+   "pt": "Vou querer o seu corte nobre."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "You know, I hear your prime select tastes like chicken.  Do you like eating cowardly guys?",
+   "pt": "Sabe, ouvi dizer que o seu corte nobre tem gosto de frango. Você gosta de comer gente covarde?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "No sissy portions!  Me want all iguana!  Ugh!",
+   "pt": "Nada de porção de fraco! Eu querer iguana toda! Ugh!"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Hmm, smell good!  Me want prime!",
+   "pt": "Hmm, cheiro bom! Eu querer corte nobre!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "How the hell am I gonna pay you if you eat all my stock?  Fine!  Have another iguana!  I hope you\r\n choke on it!",
+   "pt": "Como diabos vou pagar você se você comer todo o meu estoque? Tudo bem! Leve outra iguana! Espero que engasgue!"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I don't like your attitude.",
+   "pt": "Não gosto da sua atitude."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Uh, bye.",
+   "pt": "Hã, tchau."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Wait a minute.  We've got to find a way to reach a mutual understanding!",
+   "pt": "Espere um minuto. Temos que achar um jeito de chegar a um entendimento!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "The only way you'll be able to keep me quiet is to kill me.",
+   "pt": "O único jeito de me manter calado é me matando."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Sorry, no deal.",
+   "pt": "Desculpe, sem acordo."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Fine.  What can I get out of this?",
+   "pt": "Tudo bem. O que eu ganho com isso?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Fine.  What do you want me to pay?",
+   "pt": "Tudo bem. Quanto você quer que eu pague?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "I want ",
+   "pt": "Eu quero "
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "50",
+   "pt": "50"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "75",
+   "pt": "75"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "100",
+   "pt": "100"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "150",
+   "pt": "150"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "200",
+   "pt": "200"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": " bucks every five days.",
+   "pt": " pratas a cada cinco dias."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "I don't think I'll blackmail you.  Carry on.",
+   "pt": "Acho que não vou chantagear você. Continue."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I'd change your mind if I were you, friend.  People have died for less in the Hub.",
+   "pt": "Eu mudaria de ideia se fosse você, colega. Já morreu gente por menos no Hub."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Fine.  It's a deal. ",
+   "pt": "Tudo bem. Fechado. "
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": " bucks, due every five days.  I guess I'll see you in five...",
+   "pt": " pratas, a pagar a cada cinco dias. Acho que vejo você em cinco..."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "No way I'm going for that.  I can't afford more than what I'm paying you now.",
+   "pt": "De jeito nenhum. Não posso pagar mais do que já pago a você."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Too bad, Bob.  I'd hate to start singing.",
+   "pt": "Que pena, Bob. Eu odiaria ter que abrir o bico."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Fine.  We'll stay with the current arrangement... for now.",
+   "pt": "Tudo bem. Ficamos com o acordo atual... por enquanto."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Can you afford a funeral, Bob?",
+   "pt": "Você tem dinheiro para um funeral, Bob?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Fine.  Maybe it would be good if our paths didn't cross again.",
+   "pt": "Tudo bem. Talvez fosse bom se os nossos caminhos não se cruzassem de novo."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "You may be a songbird, but I'm the golden goose.  You ain't gonna sing, not when I'm the only\r\n goose you've got.  Now get out!",
+   "pt": "Você pode ser um passarinho cantor, mas eu sou a galinha dos ovos de ouro. Você não vai cantar, não quando sou a única galinha que você tem. Agora saia!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "First sensible thing I remember you saying.  Now get out!",
+   "pt": "A primeira coisa sensata que lembro de ouvir de você. Agora saia!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Gimme' an iguana on a stick.",
+   "pt": "Me dá uma Iguana no Espeto."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "What can you tell me about a Water Chip?",
+   "pt": "O que você pode me dizer sobre um chip de água?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "What can you tell me about Decker?",
+   "pt": "O que você pode me dizer sobre o Decker?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "I think we need to talk about Doc Morbid and some of your secret ingredients.",
+   "pt": "Acho que precisamos conversar sobre o Doc Morbid e alguns dos seus ingredientes secretos."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Do you know anything about the missing caravans?",
+   "pt": "Você sabe alguma coisa sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "What, me trouble?  What gives you that impression?",
+   "pt": "O quê, eu, problema? O que faz você pensar isso?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Anything interesting happening in the Hub?",
+   "pt": "Aconteceu alguma coisa interessante no Hub?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Me hungry!  Grrrrr!",
+   "pt": "Eu com fome! Grrrrr!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Terrible business.  Those poor people.  Oh, those poor people.  Losing their lives in such a ghastly\r\n way!  Is there anything else I can do for you?  Like feed you, perhaps?",
+   "pt": "Que negócio terrível. Aquelas pobres pessoas. Ah, aquelas pobres pessoas. Perder a vida de um jeito tão horrível! Posso fazer mais alguma coisa por você? Tipo alimentar você, quem sabe?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Nothing, bye.",
+   "pt": "Nada, tchau."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  }
+ ]
+}

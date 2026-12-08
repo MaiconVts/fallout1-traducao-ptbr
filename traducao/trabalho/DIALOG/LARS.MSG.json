@@ -1,0 +1,544 @@
+{
+ "arquivo": "DIALOG/LARS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a heavily muscled, scarred man with a mustache.",
+   "pt": "Você vê um homem musculoso e cheio de cicatrizes, de bigode."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lars, the sergeant of the Junktown guards.",
+   "pt": "Você vê Lars, o sargento da guarda de Junktown."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He bears the scars of previous wounds, and looks like an old hand.",
+   "pt": "Ele traz as cicatrizes de ferimentos antigos e tem cara de veterano."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "He has scars from knife and bullet injuries. His corded muscles show\r\n a man hardened by adversity.",
+   "pt": "Ele tem cicatrizes de facadas e tiros. Os músculos retesados mostram um homem endurecido pela adversidade."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You know, it's not wise to try to steal from the guards here in Junktown,\r\n punk!",
+   "pt": "Sabe, não é nada sábio tentar roubar os guardas aqui em Junktown. Fique esperto!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Can I help you, stranger?",
+   "pt": "Posso ajudar, viajante?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "So, what's there to do around here?",
+   "pt": "E aí, o que tem para fazer por aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can you give me the big picture on Junktown?",
+   "pt": "Pode me dar um panorama de Junktown?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who're you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Eergh.",
+   "pt": "Ergh."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "If you're in charge of the guards here, I think I have some information\r\n for you.",
+   "pt": "Se você comanda os guardas daqui, acho que tenho uma informação para você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hey! You! We know about you, you monster!",
+   "pt": "Ei! Você! Nós sabemos quem você é, seu monstro!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Plenty, so long as you stay on our good side. We got Killian Darkwaters'\r\n store, where you can do some trading. And there's Gizmo's Casino, if you're a\r\n gambler. Or if you just want a drink, you can head on over to the Skum Pitt.\r\n Just don't get too rowdy.",
+   "pt": "Bastante coisa, desde que você fique do nosso lado bom. Tem a loja do Killian Darkwater, onde você pode negociar. E tem o Gizmo's Casino, se você gosta de apostar. Ou, se quiser só beber alguma coisa, vá até o Skum Pitt. Mas não faça baderna."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hey, I like a rowdy time!",
+   "pt": "Ei, eu gosto de uma baderna!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, you'd best keep yourself under control. We're a free town but we\r\n don't tolerate stepping on other people's toes. Don't cause any problems and\r\n you won't give cause for me and my men to come down on you.",
+   "pt": "Pois é melhor se controlar. Aqui é uma cidade livre, mas não toleramos quem pisa no calo dos outros. Não cause problema e eu e meus homens não teremos motivo para cair em cima de você."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What a stick in the mud!",
+   "pt": "Que estraga-prazeres!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Look, buddy, my job here is to keep the peace, and if I have to break a\r\n few heads to do it, then a few people are going to be hurting. So just watch it.",
+   "pt": "Olha, meu trabalho aqui é manter a paz, e se eu tiver que quebrar umas cabeças para isso, algumas pessoas vão se machucar. Então cuidado."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Me and my men here work for Killian Darkwater. We keep some order in this\r\n town, dealing with all of the murderers, thieves, and other scumbags who come in\r\n from the desert. If you want my advice, you'll also stay away from Gizmo. That\r\n fathead runs a crooked operation, but we just haven't been able to prove anything.\r\n He and his lackeys, the Skulz, are going to take the fall sometime soon, if\r\n Killian has anything to say about it.",
+   "pt": "Eu e meus homens trabalhamos para o Killian Darkwater. Mantemos alguma ordem nesta cidade, lidando com todos os assassinos, ladrões e outros escrotos que chegam do deserto. Se quer um conselho, fique longe do Gizmo também. Aquele paspalhão toca um esquema torto, mas ainda não conseguimos provar nada. Ele e os capangas dele, os Skulz, vão pagar o pato em breve, se depender do Killian."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What a bummer. No fun here at all.",
+   "pt": "Que droga. Não tem diversão nenhuma aqui."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Good to know that someone's keeping the peace around here. Thanks.",
+   "pt": "Bom saber que alguém mantém a paz por aqui. Valeu."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "So, what keeps you lawboys from just busting Gizmo and the Skulz?",
+   "pt": "E o que impede vocês, homens da lei, de simplesmente prender o Gizmo e os Skulz?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hey, it's our job. But it's good to know that someone appreciates it.\r\n Thanks.",
+   "pt": "Ei, é nosso trabalho. Mas é bom saber que alguém valoriza. Obrigado."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Got to do it all proper like. We know that Gizmo runs a rigged operation\r\n and all, but we need hard evidence to bring him down. Same with the Skulz; they\r\n rough someone up, we bring one or two of 'em in, but nothing changes. We just\r\n don't have any direct evidence tying them to any of the killings or muggings.",
+   "pt": "Precisa ser tudo direitinho. Sabemos que o Gizmo toca um esquema com jogo viciado e tudo, mas precisamos de provas concretas para derrubá-lo. Com os Skulz é igual: eles espancam alguém, a gente prende um ou dois, mas nada muda. Não temos nenhuma prova direta ligando eles a qualquer assassinato ou assalto."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Maybe I can help you with that.",
+   "pt": "Talvez eu possa ajudar com isso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, good luck.",
+   "pt": "Bem, boa sorte."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Hell, if you think you can get some dirt on either of them, we'd appreciate\r\n the help. Killian's the one to talk to if you want to talk about Gizmo. But if you\r\n can get some info on the Skulz, just come back to me and me and the boys will\r\n take care of them.",
+   "pt": "Diabos, se você achar que consegue levantar alguma sujeira sobre qualquer um dos dois, agradecemos a ajuda. Para falar do Gizmo, procure o Killian. Mas se conseguir informação sobre os Skulz, volte aqui e eu e os rapazes cuidamos deles."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thanks. Watch your back.",
+   "pt": "Valeu. Cuidado com as costas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I'm the head of the guards here in Junktown. Name's Lars. For that matter,\r\n who are you, stranger?",
+   "pt": "Eu comando os guardas aqui em Junktown. Meu nome é Lars. Aliás, quem é você, viajante?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Buzz off, I don't have to tell you anything.",
+   "pt": "Some daqui, não tenho que contar nada para você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Welcome to Junktown, ",
+   "pt": "Boas-vindas a Junktown, "
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": ". What can I help you with?",
+   "pt": ". Em que posso ajudar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Can you fill me in on Junktown?",
+   "pt": "Pode me explicar como é Junktown?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Just lookin' for something to do. Got any suggestions?",
+   "pt": "Só estou procurando algo para fazer. Tem alguma sugestão?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Good day, traveler. Do you need something?",
+   "pt": "Bom dia, viajante. Precisa de alguma coisa?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm looking for a little work.",
+   "pt": "Estou procurando um servicinho."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Just stopping by to say hello.",
+   "pt": "Só passei para dar um oi."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I have testimony about the illegal activities that the Skulz\r\n were involved in.",
+   "pt": "Tenho um testemunho sobre as atividades ilegais em que os Skulz estavam envolvidos."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Yes, I'm in charge of the guards here. What do you have for me?",
+   "pt": "Sim, eu comando os guardas daqui. O que você tem para mim?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Nothing, just checking.",
+   "pt": "Nada, só dando uma olhada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I have some testimony from Sherry that the Skulz are involved in some\r\n illegal activities.",
+   "pt": "Tenho o testemunho da Sherry de que os Skulz estão envolvidos em atividades ilegais."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "So, you have some info on the Skulz, eh? What can you tell me?",
+   "pt": "Então você tem informações sobre os Skulz, é? O que pode me dizer?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "They're involved in some muggings and killings here.",
+   "pt": "Eles estão envolvidos em assaltos e assassinatos aqui."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I've convinced one of them, Sherry, to testify that they were involved\r\n in criminal activity.",
+   "pt": "Convenci uma deles, a Sherry, a testemunhar que eles estavam envolvidos em atividade criminosa."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That's great and all, but I can't just jail them all on one person's\r\n say-so. I need hard evidence or inside testimony.",
+   "pt": "Isso é ótimo e tudo, mas não posso prender todos eles com a palavra de uma pessoa só. Preciso de provas concretas ou de um testemunho de dentro."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que consigo fazer."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I've got testimony from Sherry, a former gang member.",
+   "pt": "Tenho o testemunho da Sherry, uma ex-integrante da gangue."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Excellent. I'll pick her up for a few questions, and I'm sure that I'll\r\n get all the information that I need to put them away.",
+   "pt": "Excelente. Vou buscá-la para algumas perguntas e tenho certeza de que terei toda a informação de que preciso para colocá-los atrás das grades."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Look, this isn't a game. People are getting hurt here. If you find some\r\n real evidence, come back, but otherwise, don't waste my time!",
+   "pt": "Olha, isto não é brincadeira. Tem gente se machucando aqui. Se achar uma prova de verdade, volte, mas senão, não perca meu tempo!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "If you're not averse to a little skullduggery, I need someone to get some\r\n hard evidence on the Skulz, proving that they're involved in illegal\r\n activities here. Or you can talk to Killian; he might have some work for you.",
+   "pt": "Se você não faz questão de ficar de mãos limpas, preciso de alguém para conseguir provas concretas contra os Skulz, provando que estão envolvidos em atividades ilegais aqui. Ou então fale com o Killian; talvez ele tenha algum serviço para você."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks for your assistance. Junktown's a little safer now, because of\r\n your help.",
+   "pt": "Obrigado pela ajuda. Junktown está um pouco mais segura agora, graças a você."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Move along there, fella.",
+   "pt": "Circulando, por favor."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "You gain 300 experience points for taking a risky turn against the Skulz.",
+   "pt": "Você ganha 300 pontos de experiência por assumir um risco contra os Skulz."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You ready to help take down Gizmo?",
+   "pt": "Já pode ajudar a derrubar o Gizmo?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You bet. Let's nail that tub.",
+   "pt": "Pode apostar. Vamos pegar aquele barril de banha."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "No, I changed my mind.",
+   "pt": "Não, mudei de ideia."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "All right, let's do it.",
+   "pt": "Certo, vamos lá."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Well, you'd best wait here so you don't get caught in the crossfire.",
+   "pt": "Bem, é melhor esperar aqui para não ficar no meio do fogo cruzado."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Killian sent me to help run Gizmo out of town.",
+   "pt": "O Killian me mandou ajudar a expulsar o Gizmo da cidade."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Killian sent me. We're going to take Gizmo down.",
+   "pt": "O Killian me mandou. Vamos derrubar o Gizmo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks for all your help. Here's 500 caps. You're always welcome in\r\n Junktown, friend.",
+   "pt": "Obrigado por toda a ajuda. Aqui estão 500 Tampas. Junktown sempre terá as portas abertas para você."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "What? Hmm. We'll see about that. I'll send some men over to ambush them\r\n when they try it. You gonna be there?",
+   "pt": "O quê? Hmm. Vamos ver. Vou mandar uns homens para emboscar eles quando tentarem. Você vai estar lá?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "No thanks, I've done my good deed for the day.",
+   "pt": "Não, valeu, já fiz minha boa ação do dia."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "The Skulz are planning on killing Neal!",
+   "pt": "Os Skulz estão planejando matar o Neal!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Lars's men quickly eliminate the Skulz.",
+   "pt": "Os homens do Lars eliminam os Skulz rapidamente."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Looks like Lars might still be alive, but he's definitely out of the fight.",
+   "pt": "Parece que o Lars ainda pode estar vivo, mas com certeza está fora da luta."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Wanderer, you just screwed up. We needed evidence so that we could take\r\n down Gizmo all nice and legal-like. Look, off the record, I'm happy to have that\r\n fat fuck out of the picture, but we can't condone murder. You better leave\r\n Junktown and never come back.",
+   "pt": "Viajante, você acabou de fazer besteira. Precisávamos de provas para derrubar o Gizmo direitinho, dentro da lei. Olha, extraoficialmente, fico feliz de ter aquele gordo desgraçado fora de cena, mas não podemos tolerar assassinato. É melhor deixar Junktown e nunca mais voltar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "We don't like your kind here. You've got about fifteen seconds before I\r\n blow your head off.",
+   "pt": "Não gostamos do seu tipo por aqui. Você tem uns quinze segundos antes que eu estoure sua cabeça."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hello again! What can I do for you?",
+   "pt": "De novo por aqui! Em que posso ajudar?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Han-han."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Nuh-uh.",
+   "pt": "Nã-nã."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You gain 500 experience points for assisting in the elimination of the\r\n Skulz gang.",
+   "pt": "Você ganha 500 pontos de experiência por ajudar a eliminar a gangue dos Skulz."
+  },
+  {
+   "i": 75,
+   "n": 1000,
+   "som": "",
+   "en": "Gizmo",
+   "pt": "Gizmo"
+  },
+  {
+   "i": 76,
+   "n": 1100,
+   "som": "",
+   "en": "He runs the casino. He's a crook.",
+   "pt": "Ele toca o cassino. É um trapaceiro."
+  }
+ ]
+}

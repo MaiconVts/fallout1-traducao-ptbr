@@ -1,0 +1,100 @@
+{100}{}{Você vê um homem grande e bem armado.}
+{101}{}{Você vê Gabriel, líder dos Gun Runners.}
+{102}{}{Não é sempre que recebemos visitas. Em que posso ajudar?}
+{103}{}{Por que vocês não recebem muitas visitas?}
+{104}{}{O que vocês fazem aqui?}
+{105}{}{Este lugar não é muito acessível, com um ninho daqueles malditos Destroçadores bem na frente da nossa fábrica.}
+{106}{}{Vocês parecem bem armados. Por que não vão exterminá-los?}
+{107}{}{Já fomos lá e acabamos com alguns, mas eles sempre voltam. Além disso, somos mecânicos, não lutadores.}
+{108}{}{O que vocês me dariam se eu entrasse lá e cuidasse deles para vocês?}
+{109}{}{Fabricamos armas e munição. Estamos nisso há 30 anos. Mas os últimos 10 foram um inferno.}
+{110}{}{Por quê?}
+{111}{}{Já esvaziamos a área em volta da fábrica de toda a sucata de metal que sobrou depois da guerra. Agora precisamos depender de Adytum para nos fornecer matéria-prima.}
+{112}{}{O que há de tão ruim em Adytum fornecer os seus materiais?}
+{113}{}{No começo estava tudo bem. Eles nos davam matéria-prima, nós fabricávamos e vendíamos as armas. Então, há 3 anos, o Zimmerman contratou uns mercenários para ajudar a proteger Adytum dos Destroçadores e de um ou outro ataque de invasores. Esses Regulators são uns desgraçados de coração frio e estão nos espremendo até o último centavo. Nós fazemos as armas e eles enriquecem com elas.}
+{114}{}{Por que vocês não vão embora e se instalam em outro lugar?}
+{115}{}{Que situação difícil. O que vocês me dariam para eu cuidar dos Destroçadores?}
+{116}{}{Iríamos, se pudéssemos. Mas mudar é uma tarefa enorme, com todos os tornos e fresadoras. Essas coisas não se pegam e levam assim tão fácil. Poderíamos mudar, mas os Destroçadores tornam isso impossível.}
+{117}{}{Vocês parecem bem armados. Por que não vão exterminá-los?}
+{118}{}{Se você se livrasse dos Destroçadores de uma vez por todas, poderia dizer o seu preço.}
+{119}{}{Quero armas e munição, e muita.}
+{120}{}{}
+{121}{}{Se você limpar aquela área, vamos embora, mas deixaremos para trás mais armas e munição do que você poderia usar.}
+{122}{}{Certo. Negócio fechado.}
+{123}{}{Vou ter que pensar a respeito.}
+{124}{}{Gente que resolveria todos os seus problemas com Adytum.}
+{125}{}{Você limpa os Destroçadores, todos eles, e fechamos negócio.}
+{126}{}{Certo. Eu faço.}
+{127}{}{Vou ter que pensar a respeito.}
+{128}{}{Olá de novo.}
+{129}{}{O que vocês fazem aqui?}
+{130}{}{Tchau.}
+{131}{}{}
+{132}{}{Está indo bem.}
+{133}{}{Acho que matei todos os Destroçadores.}
+{134}{}{Precisamos ter certeza. Já matamos mais de 20 nos últimos 2 anos e eles sempre parecem voltar. E nunca descobrimos como. Vamos esperar alguns dias e, se continuarem sumidos, vemos o que podemos fazer por você.}
+{135}{}{Certo, valeu.}
+{136}{}{Avise quando tiver acabado com os Destroçadores.}
+{137}{}{Pois é. A gente se vê por aí, talvez.}
+{138}{}{Eu sei, nem me fale.}
+{139}{}{A gente se vê por aí, talvez.}
+{140}{}{Não é sempre que recebemos visitas. Posso ajudar?}
+{141}{}{Por que vocês não recebem muitas visitas?}
+{142}{}{O que vocês fazem aqui?}
+{143}{}{Este lugar não é muito acessível, com um ninho daqueles malditos Destroçadores bem na frente da nossa fábrica.}
+{144}{}{Matei todos os Destroçadores. Até todos os malditos ovos.}
+{145}{}{Iríamos, se pudéssemos. Mas mudar é uma tarefa enorme, com todos os tornos e fresadoras. Essas coisas não se pegam e levam assim tão fácil. Poderíamos mudar, mas os Destroçadores tornam isso impossível.}
+{146}{}{Matei todos os Destroçadores. Até todos os malditos ovos.}
+{147}{}{}
+{148}{}{Quero armas e munição, e muita.}
+{149}{}{}
+{150}{}{Não precisa me pagar. O seu agradecimento já basta.}
+{151}{}{Combinado. Pegue o que quiser. Vamos sair daqui em um ou dois dias, mas deixaremos mais armas e munição do que você conseguiria carregar agora. Volte aqui sempre que precisar.}
+{152}{}{}
+{153}{}{}
+{154}{}{Valeu.}
+{155}{}{}
+{156}{}{Sem problema.}
+{157}{}{}
+{158}{}{}
+{159}{}{Vocês não iam embora?}
+{160}{}{Só vim buscar umas coisas. O que vocês têm hoje?}
+{161}{}{Nada. Valeu mesmo assim.}
+{162}{}{}
+{163}{}{Ótimo. O que vocês têm hoje?}
+{164}{}{Bem, a gente se vê, pessoal.}
+{165}{}{}
+{166}{}{Só vim buscar umas coisas. O que vocês têm hoje?}
+{167}{}{Nada. Valeu mesmo assim.}
+{168}{}{Desculpe, não posso falar com você agora, estou muito ocupado.}
+{169}{}{Armas! Eu gostar de armas!}
+
+#
+# TRANSLATION NOTE: The following three sets of lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+{170}{}{Tenho uns amigos que poderiam aproveitar muito algumas das suas armas.}
+{171}{}{Tenho uns amigos que poderiam aproveitar muito algumas das suas armas.}
+{172}{}{Como vão as coisas?}
+{173}{}{Como vão as coisas?}
+{174}{}{O quê?! Você matou todos? Graças aos deuses! Agora podemos nos mudar para onde conseguirmos os nossos próprios materiais e não depender daquelas cobras de Adytum. Peça o que quiser e é seu.}
+{175}{}{O quê?! Você matou todos? Graças aos deuses! Agora podemos nos mudar para onde conseguirmos os nossos próprios materiais e não depender daquelas cobras de Adytum. Peça o que quiser e é seu.}
+{176}{}{Justo. Foi um prazer fazer negócios com você.}
+{177}{}{Justo. Foi um prazer fazer negócios com você.}
+{178}{}{Combinado. Avise aos seus amigos que eles receberam as armas.}
+{179}{}{Combinado. Avise aos seus amigos que eles receberam as armas.}
+{180}{}{Obrigado.}
+{181}{}{Obrigado.}
+{182}{}{Desculpe não poder conversar, mas estamos ocupados empacotando tudo para a mudança. Fique à vontade para pegar o que precisar.}
+{183}{}{Desculpe não poder conversar, mas estamos ocupados empacotando tudo para a mudança. Fique à vontade para pegar o que precisar.}
+{184}{}{Não há motivo para sair agora que os seus amigos se livraram daqueles malditos Regulators.}
+{185}{}{Não há motivo para sair agora que os seus amigos se livraram daqueles malditos Regulators.}
+{186}{}{Boas-vindas! Em que posso ajudar?}
+{187}{}{Boas-vindas! Em que posso ajudar?}
+
+#
+# Following Line is just to be translated normally.
+#
+{188}{}{Você precisa falar com o Zack para comprar coisas.}

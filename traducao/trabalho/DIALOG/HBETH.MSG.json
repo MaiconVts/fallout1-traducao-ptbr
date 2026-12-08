@@ -1,0 +1,2084 @@
+{
+ "arquivo": "DIALOG/HBETH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Beth, owner of the Weapon Shop.",
+   "pt": "Você vê Beth, dona da Loja de Armas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Hi there.  How can I help you?",
+   "pt": "Olá. Como posso ajudar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso fazer algumas perguntas?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Could I ask you some more questions?",
+   "pt": "Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I want to buy something.",
+   "pt": "Quero comprar uma coisa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I have something to sell.",
+   "pt": "Tenho uma coisa para vender."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "How does someone make money around here?",
+   "pt": "Como alguém ganha dinheiro por aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ruk?",
+   "pt": "Ruk?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What's the word out on the street about the missing caravans? ",
+   "pt": "O que andam falando na rua sobre as caravanas desaparecidas?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What do you know about the Deathclaw?",
+   "pt": "O que você sabe sobre o Destroçador?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Could you tell me about the Deathclaw again?",
+   "pt": "Pode me falar do Destroçador de novo?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What can you tell me about Decker? ",
+   "pt": "O que você sabe sobre Decker?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What can you tell me about the different merchants?",
+   "pt": "O que você sabe sobre os diferentes comerciantes?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Have you heard any good rumors?",
+   "pt": "Ouviu algum boato interessante?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Thanks, that's all.  Bye.",
+   "pt": "Valeu, era só isso. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Umm, never mind.",
+   "pt": "Hã, deixa pra lá."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the assassination\r\n hit on Jain.",
+   "pt": "Bom, eu não sou de fofoca, mas ouvi dizer que a morte de Decker tem alguma relação com o atentado contra Jain."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, I usually don't talk behind people's backs, but I know someone who knows someone that says that they saw three\r\n extremely large robed figures go into the Maltese Falcon right before the murders.",
+   "pt": "Bom, eu costumo não falar dos outros pelas costas, mas conheço alguém que conhece alguém que diz ter visto três figuras de manto, enormes, entrando no Maltese Falcon logo antes dos assassinatos."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Well, I usually don't talk behind people's backs, but someone killed Jain, the High Priestess of the Children of the\r\n Cathedral. I don't care for them myself, but I don't know what she could have done to deserve that.",
+   "pt": "Bom, eu costumo não falar dos outros pelas costas, mas mataram Jain, a Suma Sacerdotisa da Prole da Catedral. Eu mesma não gosto deles, mas não sei o que ela poderia ter feito para merecer isso."
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Well, I usually don't talk behind people's backs, but a merchant friend of mine saw a group of mutants wandering around\r\n in the desert up past the Brotherhood of Steel, far to the Northwest.",
+   "pt": "Bom, eu costumo não falar dos outros pelas costas, mas um amigo meu, comerciante, viu um grupo de mutantes vagando pelo deserto, depois da Irmandade do Aço, lá no Noroeste."
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Well, I usually don't talk behind people's backs, but the Children of the Cathedral have been asking people where you are.\r\n I'd be careful. They're a strange bunch.",
+   "pt": "Bom, eu costumo não falar dos outros pelas costas, mas a Prole da Catedral anda perguntando por aí onde você está. Eu tomaria cuidado. Eles são uma turma esquisita."
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the assassination\r\n hit on Jain.",
+   "pt": "Bom, eu não sou de fofoca, mas ouvi dizer que a morte de Decker tem alguma relação com o atentado contra Jain."
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "There is something else. I know someone who knows someone that says that they saw three\r\n extremely large robed figures go into the Maltese Falcon right before the murders.",
+   "pt": "Tem mais uma coisa. Conheço alguém que conhece alguém que diz ter visto três figuras de manto, enormes, entrando no Maltese Falcon logo antes dos assassinatos."
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "There is something else. Someone killed Jain, the High Priestess of the Children of the\r\n Cathedral. I don't care for them myself, but I don't know what she could have done to deserve that.",
+   "pt": "Tem mais uma coisa. Mataram Jain, a Suma Sacerdotisa da Prole da Catedral. Eu mesma não gosto deles, mas não sei o que ela poderia ter feito para merecer isso."
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "There is something else. A merchant friend of mine saw a group of mutants wandering around\r\n in the desert up past the Brotherhood of Steel, far to the Northwest.",
+   "pt": "Tem mais uma coisa. Um amigo meu, comerciante, viu um grupo de mutantes vagando pelo deserto, depois da Irmandade do Aço, lá no Noroeste."
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "There is something else. The Children of the Cathedral have been asking people where you are.\r\n I'd be careful. They're a strange bunch.",
+   "pt": "Tem mais uma coisa. A Prole da Catedral anda perguntando por aí onde você está. Eu tomaria cuidado. Eles são uma turma esquisita."
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "Thanks, can I as you another question?",
+   "pt": "Valeu, posso fazer outra pergunta?"
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "I'm sorry, what was that?",
+   "pt": "Desculpe, o que foi isso?"
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "Klug?",
+   "pt": "Klug?"
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "Ruk!",
+   "pt": "Ruk!"
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "I'm sorry, I don't understand. Please come back when you are feeling better.",
+   "pt": "Desculpe, não entendo. Volte quando estiver se sentindo melhor."
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "Well I'm not hiring but there's a job post in the center of the Merchant Market, you might want\r\n to check there.",
+   "pt": "Bem, eu não estou contratando, mas tem um quadro de empregos no centro do Merchant Market. Talvez valha a pena dar uma olhada lá."
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "No, nothing good at least. Give me a chance to do some digging.\r\n <She winks at you>. Anything else?",
+   "pt": "Não, nada de bom, pelo menos. Me dê uma chance de fuçar um pouco. <Ela pisca para você>. Mais alguma coisa?"
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "What else can I do for you?",
+   "pt": "O que mais posso fazer por você?"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Of course you can, don't be silly.",
+   "pt": "Claro que pode, que pergunta!"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "Why sure, I'd be happy to help. What did you need to know?",
+   "pt": "Ora, claro, vou adorar ajudar. O que você queria saber?"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "All right. Well it's been nice talking to you, have a nice day.",
+   "pt": "Está bem. Foi um prazer conversar com você, tenha um bom dia."
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "No, that's all. Was there something else you wanted to talk about?",
+   "pt": "Não, só isso. Você queria falar de mais alguma coisa?"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Well come back soon.  Don't be a stranger.",
+   "pt": "Volte logo. Não suma."
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "Now there's someone you don't ever want to mess with, he scares me. He 'owns' the Maltese Falcon.",
+   "pt": "Esse é alguém com quem você nunca quer se meter, ele me dá medo. Ele é o 'dono' do Maltese Falcon."
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "Why did you say it like that? He 'owns' the Maltese Falcon.",
+   "pt": "Por que você falou desse jeito? Ele é o 'dono' do Maltese Falcon."
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "Why does he scare you? ",
+   "pt": "Por que ele te dá medo?"
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "Sorry, it just reminds me of a friend that used to own it before him.\r\n Decker wanted it really bad, but my friend wouldn't sell.\r\n Two days later they found him dead in a back alley of Old Town.",
+   "pt": "Desculpe, é que me lembra de um amigo que era dono do lugar antes dele. Decker queria muito, mas meu amigo não vendeu. Dois dias depois, encontraram ele morto num beco do Old Town."
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Why do you think Decker's responsible?",
+   "pt": "Por que você acha que Decker é o responsável?"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "Well he should have known better than to mess with Decker.",
+   "pt": "Bem, ele devia ter pensado melhor antes de se meter com Decker."
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Sorry, but I have to go.",
+   "pt": "Desculpe, mas preciso ir."
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "My friend was a clean freak. He wouldn't come within a hundred yards\r\n of Old Town.  He was shot with a Magnum; no one in Old Town could afford\r\n one of those. Plus, he was shot once in the head and twice in the back.\r\n Does that sound like a robbery? My friend was just trying to get his life back.",
+   "pt": "Meu amigo era um fanático por limpeza. Ele não chegava a cem metros do Old Town. Levou tiro de uma Magnum; ninguém no Old Town tem dinheiro pra comprar uma daquelas. Além disso, foi um tiro na cabeça e dois nas costas. Isso parece um assalto? Meu amigo só estava tentando retomar a vida dele."
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "Hey, I like his style. After you kill him, put his body in the\r\n place he despises the most.",
+   "pt": "Ei, eu gosto do estilo dele. Depois que você o matar, ponha o corpo no lugar que ele mais despreza."
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Get his life back?",
+   "pt": "Retomar a vida dele?"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "I'm sorry to hear that.",
+   "pt": "Sinto muito por isso."
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, certo."
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "You probably don't understand, but most of us look forward to the day when we own our own lives.\r\n When our lives don't belong to the merchants or the money lenders.",
+   "pt": "Talvez você não entenda, mas a maioria de nós espera pelo dia em que seremos donos da nossa própria vida. Quando a nossa vida não pertencer aos comerciantes nem aos agiotas."
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Oh, thanks.",
+   "pt": "Ah, valeu."
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Don't you ever stop talking?!",
+   "pt": "Você não para de falar nunca?!"
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "That's the dumbest thing I've ever heard!",
+   "pt": "Isso é a coisa mais idiota que já ouvi!"
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Is there anything else I can do for you?",
+   "pt": "Posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "Well, excuse me. YOU asked.",
+   "pt": "Ora, me desculpe. VOCÊ perguntou."
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "He's the deadliest person in the Hub; most say that he runs this place, not the merchants or the\r\n police. If you ever cross him, watch out.",
+   "pt": "Ele é a pessoa mais letal do Hub; dizem que é ele quem manda aqui, não os comerciantes nem a polícia. Se você algum dia cruzar o caminho dele, cuidado."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "That gives him no right to kill anyone.",
+   "pt": "Isso não dá a ele o direito de matar ninguém."
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "You make me sick, please leave. I'm sure he's missing your company.",
+   "pt": "Você me dá nojo, por favor, vá embora. Tenho certeza de que ele está sentindo falta da sua companhia."
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Well, there are three main merchant groups. There's the Water Merchants, the Crimson Caravan,\r\n and the Far Go Traders. They also run the city council. What do you want to know about?",
+   "pt": "Bem, são três grupos principais de comerciantes. Tem os Water Merchants, a Crimson Caravan e os Far Go Traders. Eles também comandam o conselho da cidade. Sobre o que você quer saber?"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "The Water Merchants.",
+   "pt": "Os Water Merchants."
+  },
+  {
+   "i": 70,
+   "n": 172,
+   "som": "",
+   "en": "The Crimson Caravan.",
+   "pt": "A Crimson Caravan."
+  },
+  {
+   "i": 71,
+   "n": 173,
+   "som": "",
+   "en": "The Far Go Traders.",
+   "pt": "Os Far Go Traders."
+  },
+  {
+   "i": 72,
+   "n": 174,
+   "som": "",
+   "en": "The City Council.",
+   "pt": "O Conselho da Cidade."
+  },
+  {
+   "i": 73,
+   "n": 175,
+   "som": "",
+   "en": "That's all. Thanks for the information.",
+   "pt": "É só isso. Valeu pelas informações."
+  },
+  {
+   "i": 74,
+   "n": 176,
+   "som": "",
+   "en": "Actually, never mind.",
+   "pt": "Na verdade, deixa pra lá."
+  },
+  {
+   "i": 75,
+   "n": 177,
+   "som": "",
+   "en": "They're in charge of all the water. Greedy people, I wouldn't want to work for them.  Their pay\r\n is the worst and the jobs are just as bad.",
+   "pt": "Eles controlam toda a água. Gente ambiciosa, eu não queria trabalhar pra eles. O pagamento é o pior e os trabalhos são tão ruins quanto."
+  },
+  {
+   "i": 76,
+   "n": 178,
+   "som": "",
+   "en": "Did they always control all the water? ",
+   "pt": "Eles sempre controlaram toda a água?"
+  },
+  {
+   "i": 77,
+   "n": 179,
+   "som": "",
+   "en": "Are they the ones behind the missing caravans?",
+   "pt": "Eles são os responsáveis pelas caravanas desaparecidas?"
+  },
+  {
+   "i": 78,
+   "n": 180,
+   "som": "",
+   "en": "Thanks, another question about the merchants . . .",
+   "pt": "Valeu, outra pergunta sobre os comerciantes..."
+  },
+  {
+   "i": 79,
+   "n": 181,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 80,
+   "n": 182,
+   "som": "",
+   "en": "What else would you like to know about?",
+   "pt": "Sobre o que mais você gostaria de saber?"
+  },
+  {
+   "i": 81,
+   "n": 183,
+   "som": "",
+   "en": "No. From what I've heard, a while back a group of merchants seized control of the water tower\r\n and proclaimed that they were the water merchants and people had to get water from them. The merchant war\r\n raged on for years until a man named Roy Greene - yeah, Justin's Grandfather, that's it - helped to\r\n negotiate an agreement that ended the war.",
+   "pt": "Não. Pelo que ouvi, há algum tempo um grupo de comerciantes tomou o controle da Torre d'Água e se proclamou Water Merchants, e quem quisesse água tinha que comprar deles. A guerra entre os comerciantes durou anos, até que um homem chamado Roy Greene - isso, o avô de Justin, é isso mesmo - ajudou a negociar um acordo que pôs fim à guerra."
+  },
+  {
+   "i": 82,
+   "n": 184,
+   "som": "",
+   "en": "What kind of agreement?",
+   "pt": "Que tipo de acordo?"
+  },
+  {
+   "i": 83,
+   "n": 185,
+   "som": "",
+   "en": "Damn! Sorry I asked.",
+   "pt": "Droga! Desculpe ter perguntado."
+  },
+  {
+   "i": 84,
+   "n": 186,
+   "som": "",
+   "en": "Thanks, another question about the merchants . . .",
+   "pt": "Valeu, outra pergunta sobre os comerciantes..."
+  },
+  {
+   "i": 85,
+   "n": 187,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 86,
+   "n": 188,
+   "som": "",
+   "en": "Well he set up the city council and set a limit on the price of water.\r\n Personally I think they should have beat the tar out of them - oh, sorry.\r\n I mean they should have showed them who's boss.",
+   "pt": "Bom, ele criou o conselho da cidade e estabeleceu um limite para o preço da água. Eu, pessoalmente, acho que deviam ter dado uma surra neles - ah, desculpe. Quis dizer que deviam ter mostrado quem manda."
+  },
+  {
+   "i": 87,
+   "n": 189,
+   "som": "",
+   "en": "Great. I didn't need quite that much information but thanks just the same.",
+   "pt": "Ótimo. Eu não precisava de tanta informação, mas valeu mesmo assim."
+  },
+  {
+   "i": 88,
+   "n": 190,
+   "som": "",
+   "en": "Thanks, another question about the merchants . . .",
+   "pt": "Valeu, outra pergunta sobre os comerciantes..."
+  },
+  {
+   "i": 89,
+   "n": 191,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 90,
+   "n": 192,
+   "som": "",
+   "en": "Sorry I tend to get carried away with myself.\r\n Was there anything else you wanted to know about?",
+   "pt": "Desculpe, eu tenho mania de me empolgar. Queria saber mais alguma coisa?"
+  },
+  {
+   "i": 91,
+   "n": 193,
+   "som": "",
+   "en": "The Crimson Caravan are a bunch of crazy people. They will do any job,\r\n no matter what the risk. I'm surprised they aren't missing more caravans\r\n than they are.",
+   "pt": "A Crimson Caravan é um bando de loucos. Eles aceitam qualquer trabalho, não importa o risco. Me surpreende que não percam mais caravanas do que perdem."
+  },
+  {
+   "i": 92,
+   "n": 194,
+   "som": "",
+   "en": "They're missing caravans too?",
+   "pt": "Eles também estão perdendo caravanas?"
+  },
+  {
+   "i": 93,
+   "n": 195,
+   "som": "",
+   "en": "How risky?",
+   "pt": "Qual o risco?"
+  },
+  {
+   "i": 94,
+   "n": 196,
+   "som": "",
+   "en": "Thanks, another question about the merchants . . .",
+   "pt": "Valeu, outra pergunta sobre os comerciantes..."
+  },
+  {
+   "i": 95,
+   "n": 197,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 96,
+   "n": 198,
+   "som": "",
+   "en": "They will pass right through an area known to be attacked by raiders.\r\n They charge a lot so they can hire extra hands. The pay's great but you have\r\n to be alive to spend it, right?",
+   "pt": "Eles passam direto por áreas conhecidas por ataques de invasores. Cobram caro para poder contratar reforços. O pagamento é ótimo, mas você precisa estar vivo pra gastar, não é?"
+  },
+  {
+   "i": 97,
+   "n": 199,
+   "som": "",
+   "en": "They're missing caravans too?",
+   "pt": "Eles também estão perdendo caravanas?"
+  },
+  {
+   "i": 98,
+   "n": 200,
+   "som": "",
+   "en": "Thanks, another question about the merchants.",
+   "pt": "Valeu, outra pergunta sobre os comerciantes."
+  },
+  {
+   "i": 99,
+   "n": 201,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 100,
+   "n": 202,
+   "som": "",
+   "en": "Actually all the merchants have had a few caravans disappear.\r\n The Far Go Traders are just unlucky, I suppose.",
+   "pt": "Na verdade, todos os comerciantes já tiveram algumas caravanas desaparecidas. Os Far Go Traders só estão com azar, imagino."
+  },
+  {
+   "i": 101,
+   "n": 203,
+   "som": "",
+   "en": "How risky?",
+   "pt": "Qual o risco?"
+  },
+  {
+   "i": 102,
+   "n": 204,
+   "som": "",
+   "en": "Thanks, another question about the merchants . . .",
+   "pt": "Valeu, outra pergunta sobre os comerciantes..."
+  },
+  {
+   "i": 103,
+   "n": 205,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 104,
+   "n": 206,
+   "som": "",
+   "en": "The Far Go Traders pay well and their jobs aren't too deadly.\r\n Butch owns this shop, a good man. They're fair and let me do as I please\r\n with the place; I like working with them.  Plus you get a discount\r\n on anything you buy here if you work for Butch.",
+   "pt": "Os Far Go Traders pagam bem e os trabalhos deles não são muito mortais. Butch é o dono desta loja, um homem bom. Eles são justos e me deixam fazer o que eu quiser com o lugar; gosto de trabalhar com eles. Além disso, quem trabalha para Butch ganha desconto em tudo o que compra aqui."
+  },
+  {
+   "i": 105,
+   "n": 207,
+   "som": "",
+   "en": "Personally I don't think so. I think it was the Deathclaw or maybe\r\n the Brotherhood of Steel.",
+   "pt": "Pessoalmente, acho que não. Acho que foi o Destroçador ou talvez a Irmandade do Aço."
+  },
+  {
+   "i": 106,
+   "n": 208,
+   "som": "",
+   "en": "Why don't you think it's the Water Merchants?",
+   "pt": "Por que você acha que não são os Water Merchants?"
+  },
+  {
+   "i": 107,
+   "n": 209,
+   "som": "",
+   "en": "What exactly is a Deathclaw?",
+   "pt": "O que exatamente é um Destroçador?"
+  },
+  {
+   "i": 108,
+   "n": 210,
+   "som": "",
+   "en": "Could you tell me about the Deathclaw again? ",
+   "pt": "Pode me falar do Destroçador de novo?"
+  },
+  {
+   "i": 109,
+   "n": 211,
+   "som": "",
+   "en": "Who are the Brotherhood?",
+   "pt": "Quem é a Irmandade?"
+  },
+  {
+   "i": 110,
+   "n": 212,
+   "som": "",
+   "en": "Why do you think it was the Brotherhood of Steel?",
+   "pt": "Por que você acha que foi a Irmandade do Aço?"
+  },
+  {
+   "i": 111,
+   "n": 213,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 112,
+   "n": 214,
+   "som": "",
+   "en": "Okay, well I got to go.",
+   "pt": "Certo, bom, preciso ir."
+  },
+  {
+   "i": 113,
+   "n": 215,
+   "som": "",
+   "en": "Some people think the Water Merchants are responsible, but I don't think so.  I think it was that\r\n darn Deathclaw, or maybe the people over at the Brotherhood of Steel.",
+   "pt": "Algumas pessoas acham que os Water Merchants são os responsáveis, mas eu não acho. Acho que foi aquele maldito Destroçador, ou talvez o pessoal da Irmandade do Aço."
+  },
+  {
+   "i": 114,
+   "n": 216,
+   "som": "",
+   "en": "Well, I thought that it was destroying the caravans, but I guess not.  It's still out there though.\r\n There are too many rumors floating around for it not to exist.",
+   "pt": "Bem, eu achava que ele estava destruindo as caravanas, mas parece que não. Ele ainda está por aí. Tem boato demais circulando pra ele não existir."
+  },
+  {
+   "i": 115,
+   "n": 217,
+   "som": "",
+   "en": "I think that's what's taking the caravans. It could also be the\r\n Brotherhood of Steel; they're a strange bunch. Some people think it's the\r\n Water Merchants, but they're wrong.",
+   "pt": "Acho que é isso que está levando as caravanas. Também poderia ser a Irmandade do Aço; eles são uma turma esquisita. Algumas pessoas acham que são os Water Merchants, mas estão erradas."
+  },
+  {
+   "i": 116,
+   "n": 218,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 117,
+   "n": 219,
+   "som": "",
+   "en": "Because, like I've been telling everyone, they've had a few caravans disappear too.  Nothing like\r\n what's happening to the Far Go Traders, but they are being affected.",
+   "pt": "Porque, como venho dizendo a todo mundo, eles também perderam algumas caravanas. Nada parecido com o que está acontecendo com os Far Go Traders, mas estão sendo afetados."
+  },
+  {
+   "i": 118,
+   "n": 220,
+   "som": "",
+   "en": "They could be lying or it could be part of their plan to make you believe them.",
+   "pt": "Eles podem estar mentindo, ou pode ser parte do plano deles para fazer você acreditar neles."
+  },
+  {
+   "i": 119,
+   "n": 221,
+   "som": "",
+   "en": "Why would it happen to the Far Go Traders more than the others? ",
+   "pt": "Por que aconteceria mais com os Far Go Traders do que com os outros?"
+  },
+  {
+   "i": 120,
+   "n": 222,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 121,
+   "n": 223,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants. ",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 122,
+   "n": 224,
+   "som": "",
+   "en": "You're full of crap!",
+   "pt": "Você está falando bobagem!"
+  },
+  {
+   "i": 123,
+   "n": 225,
+   "som": "",
+   "en": "Thanks, but I have to go.",
+   "pt": "Valeu, mas preciso ir."
+  },
+  {
+   "i": 124,
+   "n": 226,
+   "som": "",
+   "en": "Excuse you! You're awfully quick to judge, are you afraid of the truth?",
+   "pt": "Ora, como se atreve! Você julga rápido demais, está com medo da verdade?"
+  },
+  {
+   "i": 125,
+   "n": 227,
+   "som": "",
+   "en": "There are six representatives two from each of the main merchant groups.\r\n Everything needs at least four votes to be passed.\r\n They can never agree on anything.",
+   "pt": "São seis representantes, dois de cada um dos grupos principais. Tudo precisa de pelo menos quatro votos para ser aprovado. Eles nunca concordam em nada."
+  },
+  {
+   "i": 126,
+   "n": 228,
+   "som": "",
+   "en": "Good thought, but I highly doubt it. They've been sabotaging each other\r\n for years, but this is not their style. They wouldn't spend that much money to\r\n take out the caravans. Plus all the caravans are very heavily guarded.\r\n You would think someone would escape. They don't have the man power or\r\n the cash to pull that off. There would have been at least one survivor.",
+   "pt": "Boa ideia, mas duvido muito. Eles sabotam uns aos outros há anos, mas esse não é o estilo deles. Eles não gastariam tanto dinheiro para eliminar caravanas. Além disso, todas as caravanas são muito bem protegidas. Seria de esperar que alguém escapasse. Eles não têm gente nem dinheiro para fazer isso. Teria havido pelo menos um sobrevivente."
+  },
+  {
+   "i": 127,
+   "n": 229,
+   "som": "",
+   "en": "Yeah, but why would it happen to the Far Go Traders more than the others?",
+   "pt": "Sim, mas por que aconteceria mais com os Far Go Traders do que com os outros?"
+  },
+  {
+   "i": 128,
+   "n": 230,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 129,
+   "n": 231,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 130,
+   "n": 232,
+   "som": "",
+   "en": "Thanks, but I have to go. ",
+   "pt": "Valeu, mas preciso ir."
+  },
+  {
+   "i": 131,
+   "n": 233,
+   "som": "",
+   "en": "Bad luck? I don't know, maybe they're traveling along different routes\r\n than the others. Maybe because they aren't as heavily guarded as the Crimson\r\n Caravan but . . . they might have better cargo than the Water\r\n Merchants. Who knows. There doesn't seem to be any clear difference between\r\n the three.",
+   "pt": "Azar? Não sei, talvez eles viajem por rotas diferentes das dos outros. Talvez porque não sejam tão bem protegidos quanto a Crimson Caravan, mas... talvez tenham uma carga melhor que a dos Water Merchants. Quem sabe. Não parece haver nenhuma diferença clara entre os três."
+  },
+  {
+   "i": 132,
+   "n": 234,
+   "som": "",
+   "en": "The Water Merchants could be lying or it could be part of their plan,\r\n to make you believe them. ",
+   "pt": "Os Water Merchants podem estar mentindo, ou pode ser parte do plano deles, para fazer você acreditar neles."
+  },
+  {
+   "i": 133,
+   "n": 235,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 134,
+   "n": 236,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants. ",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 135,
+   "n": 237,
+   "som": "",
+   "en": "You NEVER stop talking do you!",
+   "pt": "Você NUNCA para de falar, não é?!"
+  },
+  {
+   "i": 136,
+   "n": 238,
+   "som": "",
+   "en": "Thanks, but I have to go.",
+   "pt": "Valeu, mas preciso ir."
+  },
+  {
+   "i": 137,
+   "n": 239,
+   "som": "",
+   "en": "Excuse me! You're free to leave at any time. If you didn't want the\r\n answer you shouldn't have asked.",
+   "pt": "Com licença! Você é livre para ir embora a qualquer momento. Se não queria a resposta, não devia ter perguntado."
+  },
+  {
+   "i": 138,
+   "n": 240,
+   "som": "",
+   "en": "The Deathclaw is the most evil thing to rise out of the ashes after the War.  Some say it's a\r\n powerful ghost from the war that haunts the land. It's no ghost, it's as real as you and me.\r\n It's 20 feet tall with teeth as big as your arm.  It's some kind of demon that found it's way here when\r\n the world was engulfed in fire.",
+   "pt": "O Destroçador é a coisa mais maligna que surgiu das cinzas depois da Guerra. Alguns dizem que é um fantasma poderoso da guerra que assombra a terra. Não é fantasma nenhum, é tão real quanto eu e você. Tem seis metros de altura e dentes do tamanho do seu braço. É algum tipo de demônio que veio parar aqui quando o mundo foi engolido pelo fogo."
+  },
+  {
+   "i": 139,
+   "n": 241,
+   "som": "",
+   "en": "Uh, sorry I asked.",
+   "pt": "Hã, desculpe ter perguntado."
+  },
+  {
+   "i": 140,
+   "n": 242,
+   "som": "",
+   "en": "You're crazy! I should just end your misery right here and now.",
+   "pt": "Você enlouqueceu! Eu devia acabar com o seu sofrimento agora mesmo."
+  },
+  {
+   "i": 141,
+   "n": 243,
+   "som": "",
+   "en": "Do you know anything else about the Deathclaw?",
+   "pt": "Você sabe mais alguma coisa sobre o Destroçador?"
+  },
+  {
+   "i": 142,
+   "n": 244,
+   "som": "",
+   "en": "Wow! Do you know where it is?",
+   "pt": "Uau! Você sabe onde ele está?"
+  },
+  {
+   "i": 143,
+   "n": 245,
+   "som": "",
+   "en": "Well, I know this old mutant in Old Town named Harold. He's seen it.\r\n He's the 'only' one that's seen it and lived.",
+   "pt": "Bom, conheço um velho mutante no Old Town chamado Harold. Ele já viu o bicho. É o 'único' que viu e sobreviveu."
+  },
+  {
+   "i": 144,
+   "n": 246,
+   "som": "",
+   "en": "The only one that's seen it and lived?",
+   "pt": "O único que viu e sobreviveu?"
+  },
+  {
+   "i": 145,
+   "n": 247,
+   "som": "",
+   "en": "Yeah, sure, and I'm the Deathclaw's daddy",
+   "pt": "Claro, sei, e eu sou o pai do Destroçador."
+  },
+  {
+   "i": 146,
+   "n": 248,
+   "som": "",
+   "en": "Yeah, sure, and I'm the Deathclaw's mommy.",
+   "pt": "Claro, sei, e eu sou a mãe do Destroçador."
+  },
+  {
+   "i": 147,
+   "n": 249,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 148,
+   "n": 250,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 149,
+   "n": 251,
+   "som": "",
+   "en": "I'll check it out. See ya.",
+   "pt": "Vou dar uma olhada. Até mais."
+  },
+  {
+   "i": 150,
+   "n": 252,
+   "som": "",
+   "en": "Uncle Slappy over in Old Town talks about it sometimes, but he's just\r\n a crazy old fool.",
+   "pt": "O Tio Slappy, lá no Old Town, fala disso às vezes, mas é só um velho maluco."
+  },
+  {
+   "i": 151,
+   "n": 253,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 152,
+   "n": 254,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 153,
+   "n": 255,
+   "som": "",
+   "en": "Thanks. I'll check it out. Bye.",
+   "pt": "Valeu. Vou dar uma olhada. Tchau."
+  },
+  {
+   "i": 154,
+   "n": 256,
+   "som": "",
+   "en": "You'll see!",
+   "pt": "Você vai ver!"
+  },
+  {
+   "i": 155,
+   "n": 257,
+   "som": "",
+   "en": "Yeah, pretty amazing isn't it. It's down to the southwest somewhere.\r\n There's an old mutant in Old Town named Harold who actually saw this thing\r\n in its lair. Nicest Skag I know.",
+   "pt": "Pois é, impressionante, não é? Fica em algum lugar ao sudoeste. Tem um velho mutante no Old Town chamado Harold que chegou a ver essa coisa na toca dela. O Skag mais simpático que conheço."
+  },
+  {
+   "i": 156,
+   "n": 258,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 157,
+   "n": 259,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 158,
+   "n": 260,
+   "som": "",
+   "en": "Thanks. I'll check it out. Bye.",
+   "pt": "Valeu. Vou dar uma olhada. Tchau."
+  },
+  {
+   "i": 159,
+   "n": 261,
+   "som": "",
+   "en": "The Brotherhood of Steel is full of crazy people that worship technology;\r\n they're to the northwest of here. They make human sacrifices and do all\r\n sorts of other terrible things.",
+   "pt": "A Irmandade do Aço é cheia de malucos que adoram tecnologia; ficam ao noroeste daqui. Fazem sacrifícios humanos e todo tipo de coisa terrível."
+  },
+  {
+   "i": 160,
+   "n": 262,
+   "som": "",
+   "en": "That's absurd! Who told you that?",
+   "pt": "Isso é um absurdo! Quem te disse isso?"
+  },
+  {
+   "i": 161,
+   "n": 263,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 162,
+   "n": 264,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 163,
+   "n": 265,
+   "som": "",
+   "en": "That's terrible, thanks for the warning. Bye.",
+   "pt": "Que horror, valeu pelo aviso. Tchau."
+  },
+  {
+   "i": 164,
+   "n": 266,
+   "som": "",
+   "en": "Well, um. I don't remember, but who ever it was wouldn't lie . . .\r\n I mean, it might be true! You should be careful just the same.",
+   "pt": "Bem, hã... não lembro, mas quem quer que tenha sido não mentiria... Quer dizer, pode ser verdade! Mesmo assim, tome cuidado."
+  },
+  {
+   "i": 165,
+   "n": 267,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 166,
+   "n": 268,
+   "som": "",
+   "en": "Well, let's get back to the merchants.",
+   "pt": "Bom, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 167,
+   "n": 269,
+   "som": "",
+   "en": "You're an idiot!",
+   "pt": "Você é idiota!"
+  },
+  {
+   "i": 168,
+   "n": 270,
+   "som": "",
+   "en": "Look at the time, I've got to go! See ya.",
+   "pt": "Olha a hora, preciso ir! Até mais."
+  },
+  {
+   "i": 169,
+   "n": 271,
+   "som": "",
+   "en": "Why, you don't know? [whispering] I heard that they make human sacrifices\r\n and do all sorts of other terrible things!",
+   "pt": "Ora, você não sabe? [sussurrando] Ouvi dizer que eles fazem sacrifícios humanos e todo tipo de coisa terrível!"
+  },
+  {
+   "i": 170,
+   "n": 272,
+   "som": "",
+   "en": "Yes, we do. What's wrong with that?",
+   "pt": "Sim, fazemos. Qual o problema?"
+  },
+  {
+   "i": 171,
+   "n": 273,
+   "som": "",
+   "en": "As a 'MEMBER' of the Brotherhood, I can ASSURE you that NOTHING\r\n like that is going on!",
+   "pt": "Como 'MEMBRO' da Irmandade, posso GARANTIR que NADA disso está acontecendo!"
+  },
+  {
+   "i": 172,
+   "n": 274,
+   "som": "",
+   "en": "Really? I've been there, they seemed strange but not that bad.",
+   "pt": "Sério? Já estive lá, eles pareceram estranhos, mas não tão ruins assim."
+  },
+  {
+   "i": 173,
+   "n": 275,
+   "som": "",
+   "en": "Really? I had no idea.",
+   "pt": "Sério? Eu não fazia ideia."
+  },
+  {
+   "i": 174,
+   "n": 276,
+   "som": "",
+   "en": "Like you don't know. You're obviously one of them, walking around in that\r\n metal suit. You're all a bunch of sick people.",
+   "pt": "Como se você não soubesse. É óbvio que você faz parte deles, andando por aí com essa armadura de metal. Vocês são um bando de doentes."
+  },
+  {
+   "i": 175,
+   "n": 277,
+   "som": "",
+   "en": "I don't know what you're getting at, but I can assure you nothing 'sick'\r\n is going on at the Brotherhood.",
+   "pt": "Não sei aonde você quer chegar, mas posso garantir que não há nada de 'doentio' acontecendo na Irmandade."
+  },
+  {
+   "i": 176,
+   "n": 278,
+   "som": "",
+   "en": "Yeah, so. Aren't we all?",
+   "pt": "Pois é, e daí? Não somos todos?"
+  },
+  {
+   "i": 177,
+   "n": 279,
+   "som": "",
+   "en": "I had no idea.",
+   "pt": "Eu não fazia ideia."
+  },
+  {
+   "i": 178,
+   "n": 280,
+   "som": "",
+   "en": "Excuse me, sir. Please put your weapon down.",
+   "pt": "Com licença, senhor. Por favor, abaixe a sua arma."
+  },
+  {
+   "i": 179,
+   "n": 281,
+   "som": "",
+   "en": "Excuse me, ma'am. Please put your weapon down.",
+   "pt": "Com licença, senhora. Por favor, abaixe a sua arma."
+  },
+  {
+   "i": 180,
+   "n": 282,
+   "som": "",
+   "en": "I'm sorry but I won't help you unless you put your weapon away.  This is a shop not an arena.",
+   "pt": "Sinto muito, mas não vou ajudar enquanto você não guardar a arma. Isto é uma loja, não uma arena."
+  },
+  {
+   "i": 181,
+   "n": 283,
+   "som": "",
+   "en": "Uhh . . . well, yeah . . . umm You . . . I . . . Is there anything\r\n else you needed?",
+   "pt": "Hã... bom, é... hmm Você... eu... Precisava de mais alguma coisa?"
+  },
+  {
+   "i": 182,
+   "n": 284,
+   "som": "",
+   "en": "You never know what a person's really like behind closed doors.  You've got to be careful with\r\n who you associate yourself with.  Was there anything else you needed?",
+   "pt": "A gente nunca sabe como uma pessoa realmente é a portas fechadas. É preciso tomar cuidado com quem a gente se associa. Precisava de mais alguma coisa?"
+  },
+  {
+   "i": 183,
+   "n": 285,
+   "som": "",
+   "en": "You're a . . . ?  I mean. I didn't mean . . . Umm . . .\r\n Lovely day we're having. Don't you think so?\r\n So, was there anything else I can do for you?",
+   "pt": "Você é...? Quer dizer, eu não quis... Hmm... Que dia lindo hoje, não acha? Então, precisava de mais alguma coisa?"
+  },
+  {
+   "i": 184,
+   "n": 286,
+   "som": "",
+   "en": "Another question about the missing caravans . . .",
+   "pt": "Outra pergunta sobre as caravanas desaparecidas..."
+  },
+  {
+   "i": 185,
+   "n": 287,
+   "som": "",
+   "en": "Thanks, let's get back to the merchants.",
+   "pt": "Valeu, vamos voltar aos comerciantes."
+  },
+  {
+   "i": 186,
+   "n": 288,
+   "som": "",
+   "en": "No, that's it. Bye.",
+   "pt": "Não, é só isso. Tchau."
+  },
+  {
+   "i": 187,
+   "n": 289,
+   "som": "",
+   "en": "Sure, whatever you say. Was there anything else that I can do for you?",
+   "pt": "Claro, o que você disser. Precisava de mais alguma coisa?"
+  },
+  {
+   "i": 188,
+   "n": 290,
+   "som": "",
+   "en": "Great! Let me show you what I've got.",
+   "pt": "Ótimo! Deixe eu mostrar o que tenho."
+  },
+  {
+   "i": 189,
+   "n": 291,
+   "som": "",
+   "en": "I've got the best goods, what are you looking for?",
+   "pt": "Tenho as melhores mercadorias, o que você procura?"
+  },
+  {
+   "i": 190,
+   "n": 292,
+   "som": "",
+   "en": "That's what I like to hear! What do you need?",
+   "pt": "É isso que eu gosto de ouvir! O que você precisa?"
+  },
+  {
+   "i": 191,
+   "n": 293,
+   "som": "",
+   "en": "Let's get down to business.",
+   "pt": "Vamos aos negócios."
+  },
+  {
+   "i": 192,
+   "n": 294,
+   "som": "",
+   "en": "If you've got money, you've got my attention.",
+   "pt": "Se você tem dinheiro, tem a minha atenção."
+  },
+  {
+   "i": 193,
+   "n": 295,
+   "som": "",
+   "en": "My favorite kind of customer!",
+   "pt": "Meu tipo favorito de cliente!"
+  },
+  {
+   "i": 194,
+   "n": 296,
+   "som": "",
+   "en": "You want to buy something? Maybe I was wrong about you.",
+   "pt": "Quer comprar alguma coisa? Talvez eu estivesse enganada a seu respeito."
+  },
+  {
+   "i": 195,
+   "n": 297,
+   "som": "",
+   "en": "Oh, that's right. You're working for Butch, you get the 15% discount.",
+   "pt": "Ah, é verdade. Você trabalha para Butch, tem 15% de desconto."
+  },
+  {
+   "i": 196,
+   "n": 298,
+   "som": "",
+   "en": "I'll still give you the 15% discount, because I like you.",
+   "pt": "Ainda vou te dar os 15% de desconto, porque gosto de você."
+  },
+  {
+   "i": 197,
+   "n": 299,
+   "som": "",
+   "en": "Sorry, you don't get a discount anymore.",
+   "pt": "Desculpe, você não tem mais desconto."
+  },
+  {
+   "i": 198,
+   "n": 300,
+   "som": "",
+   "en": "Show me what you've got.",
+   "pt": "Mostre o que você tem."
+  },
+  {
+   "i": 199,
+   "n": 301,
+   "som": "",
+   "en": "Do you have anything good?",
+   "pt": "Tem algo bom?"
+  },
+  {
+   "i": 200,
+   "n": 302,
+   "som": "",
+   "en": "Well, let's see.",
+   "pt": "Bom, vamos ver."
+  },
+  {
+   "i": 201,
+   "n": 303,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 202,
+   "n": 304,
+   "som": "",
+   "en": "What do you have for me today?",
+   "pt": "O que você tem para mim hoje?"
+  },
+  {
+   "i": 203,
+   "n": 305,
+   "som": "",
+   "en": "That's great. I can always use more merchandise.",
+   "pt": "Ótimo. Mais mercadoria sempre cai bem."
+  },
+  {
+   "i": 204,
+   "n": 306,
+   "som": "",
+   "en": "I'd be happy to take a look at what you've got.",
+   "pt": "Vou adorar dar uma olhada no que você tem."
+  },
+  {
+   "i": 205,
+   "n": 307,
+   "som": "",
+   "en": "Don't try to rip me off.",
+   "pt": "Não tente me passar a perna."
+  },
+  {
+   "i": 206,
+   "n": 308,
+   "som": "",
+   "en": "I might let you sell me something, it better be good.",
+   "pt": "Talvez eu deixe você me vender alguma coisa, mas é bom que seja boa."
+  },
+  {
+   "i": 207,
+   "n": 309,
+   "som": "",
+   "en": "You better not be wasting my time.",
+   "pt": "É melhor que você não esteja me fazendo perder tempo."
+  },
+  {
+   "i": 208,
+   "n": 310,
+   "som": "",
+   "en": "I hope you have something I need, this time.",
+   "pt": "Espero que você tenha algo de que eu precise, desta vez."
+  },
+  {
+   "i": 209,
+   "n": 311,
+   "som": "",
+   "en": "Hello again.  Nice to see you.  How can I help you on this fine day?",
+   "pt": "Olá de novo. Bom ver você. Como posso ajudar neste lindo dia?"
+  },
+  {
+   "i": 210,
+   "n": 312,
+   "som": "",
+   "en": "Why hello!  It's nice to see you again.  What can I do for you today?",
+   "pt": "Ora, olá! Que bom ver você de novo. O que posso fazer por você hoje?"
+  },
+  {
+   "i": 211,
+   "n": 313,
+   "som": "",
+   "en": "I wish I could get a day off, it's been so lovely out.",
+   "pt": "Queria poder tirar um dia de folga, está tão lindo lá fora."
+  },
+  {
+   "i": 212,
+   "n": 314,
+   "som": "",
+   "en": "Why hello again, aren't we looking handsome today?",
+   "pt": "Ora, olá de novo, não estamos com uma bela figura hoje?"
+  },
+  {
+   "i": 213,
+   "n": 315,
+   "som": "",
+   "en": "Back so soon? ",
+   "pt": "Já de volta?"
+  },
+  {
+   "i": 214,
+   "n": 316,
+   "som": "",
+   "en": "You just left.  Miss me already?",
+   "pt": "Você acabou de sair. Já sentiu saudade?"
+  },
+  {
+   "i": 215,
+   "n": 317,
+   "som": "",
+   "en": "Need something already.",
+   "pt": "Já precisa de alguma coisa."
+  },
+  {
+   "i": 216,
+   "n": 318,
+   "som": "",
+   "en": "Long time no see, what can I get you today?",
+   "pt": "Quanto tempo, o que posso lhe oferecer hoje?"
+  },
+  {
+   "i": 217,
+   "n": 319,
+   "som": "",
+   "en": "It's been a while, I hope you've been well.",
+   "pt": "Faz tempo, espero que você esteja bem."
+  },
+  {
+   "i": 218,
+   "n": 320,
+   "som": "",
+   "en": "Still alive I see. I was starting to worry. What can I get you today?",
+   "pt": "Ainda por aqui, pelo visto. Eu estava começando a me preocupar. O que posso lhe oferecer hoje?"
+  },
+  {
+   "i": 219,
+   "n": 321,
+   "som": "",
+   "en": "There you are. It's been more than a week since you last stopped in.\r\n You must stay in touch, you ARE my favorite customer!",
+   "pt": "Aí está você. Faz mais de uma semana que você não aparece. Precisa dar notícias, você É o meu cliente favorito!"
+  },
+  {
+   "i": 220,
+   "n": 322,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 221,
+   "n": 323,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 222,
+   "n": 324,
+   "som": "",
+   "en": "Are you hear to buy something or what?",
+   "pt": "Você veio aqui comprar alguma coisa ou o quê?"
+  },
+  {
+   "i": 223,
+   "n": 325,
+   "som": "",
+   "en": "This is my shop, you better behave.",
+   "pt": "Esta é a minha loja, é melhor se comportar."
+  },
+  {
+   "i": 224,
+   "n": 326,
+   "som": "",
+   "en": "What is it!",
+   "pt": "O que foi!"
+  },
+  {
+   "i": 225,
+   "n": 327,
+   "som": "",
+   "en": "You again?",
+   "pt": "Você de novo?"
+  },
+  {
+   "i": 226,
+   "n": 328,
+   "som": "",
+   "en": "Time is money, what is it?",
+   "pt": "Tempo é dinheiro, o que foi?"
+  },
+  {
+   "i": 227,
+   "n": 329,
+   "som": "",
+   "en": "Did you need something?",
+   "pt": "Precisava de alguma coisa?"
+  },
+  {
+   "i": 228,
+   "n": 330,
+   "som": "",
+   "en": "Did you hear? He's dead! I'm overjoyed!\r\n That's the best thing that's ever happened to this city.",
+   "pt": "Você soube? Ele morreu! Estou nas nuvens! É a melhor coisa que já aconteceu nesta cidade."
+  },
+  {
+   "i": 229,
+   "n": 331,
+   "som": "",
+   "en": "I already told you. He's dead! Let's just forget about him,\r\n his name brings back bad memories.",
+   "pt": "Eu já disse. Ele morreu! Vamos esquecer dele, o nome dele traz más lembranças."
+  },
+  {
+   "i": 230,
+   "n": 332,
+   "som": "",
+   "en": "Oh, yeah.",
+   "pt": "Ah, sim."
+  },
+  {
+   "i": 231,
+   "n": 333,
+   "som": "",
+   "en": "Yeah, he deserved it and I don't feel bad about doing it.",
+   "pt": "Sim, ele merecia e não me sinto mal por ter feito isso."
+  },
+  {
+   "i": 232,
+   "n": 334,
+   "som": "",
+   "en": "You did it? Really? I love you! [Beth looks over at Sid]\r\n Don't even think about it wise guy . . .  Here, to show my gratitude . . .\r\n [Beth gives you six stimpaks.] It's not much, but I really appreciate it!",
+   "pt": "Foi você? Sério? Eu te amo! [Beth olha para Sid] Nem pense nisso, espertinho... Tome, como forma de gratidão... [Beth lhe dá seis Stimpaks.] Não é muito, mas eu agradeço de verdade!"
+  },
+  {
+   "i": 233,
+   "n": 335,
+   "som": "",
+   "en": "You did it? Really? You're the best!\r\n You have no idea how happy I was to hear that he was dead. Here take these . . .\r\n [Beth gives you six stimpaks.] It's not much, but I really appreciate it!",
+   "pt": "Foi você? Sério? Você é o máximo! Você não faz ideia de como fiquei feliz ao saber que ele morreu. Tome isto... [Beth lhe dá seis Stimpaks.] Não é muito, mas eu agradeço de verdade!"
+  },
+  {
+   "i": 234,
+   "n": 336,
+   "som": "",
+   "en": "Sorry I don't have anything you like.",
+   "pt": "Desculpe, não tenho nada que lhe agrade."
+  },
+  {
+   "i": 235,
+   "n": 337,
+   "som": "",
+   "en": "Don't see anything you like? I'll try to get better goods.",
+   "pt": "Não viu nada que lhe agradasse? Vou tentar conseguir mercadorias melhores."
+  },
+  {
+   "i": 236,
+   "n": 338,
+   "som": "",
+   "en": "Sorry if you didn't like my offer, but I've got to be able to sell\r\n if for a profit.",
+   "pt": "Desculpe se você não gostou da minha oferta, mas preciso vender com lucro."
+  },
+  {
+   "i": 237,
+   "n": 339,
+   "som": "",
+   "en": "Don't want to sell after all? That's okay.",
+   "pt": "Não quer mais vender? Tudo bem."
+  },
+  {
+   "i": 238,
+   "n": 340,
+   "som": "",
+   "en": "Sorry I couldn't help you. Have a nice day.",
+   "pt": "Desculpe não ter podido ajudar. Tenha um bom dia."
+  },
+  {
+   "i": 239,
+   "n": 341,
+   "som": "",
+   "en": "Maybe next time. Bye.",
+   "pt": "Talvez da próxima vez. Tchau."
+  },
+  {
+   "i": 240,
+   "n": 342,
+   "som": "",
+   "en": "Hope I can help you better next time.",
+   "pt": "Espero poder ajudar melhor da próxima vez."
+  },
+  {
+   "i": 241,
+   "n": 343,
+   "som": "",
+   "en": "Stop wasting my time.",
+   "pt": "Pare de me fazer perder tempo."
+  },
+  {
+   "i": 242,
+   "n": 344,
+   "som": "",
+   "en": "If you're not going to buy anything, please leave.",
+   "pt": "Se você não vai comprar nada, por favor, vá embora."
+  },
+  {
+   "i": 243,
+   "n": 345,
+   "som": "",
+   "en": "If you didn't want to buy something I wish you would leave me alone.",
+   "pt": "Se você não queria comprar nada, queria que me deixasse em paz."
+  },
+  {
+   "i": 244,
+   "n": 346,
+   "som": "",
+   "en": "If you're not selling, please leave.",
+   "pt": "Se você não vai vender, por favor, vá embora."
+  },
+  {
+   "i": 245,
+   "n": 347,
+   "som": "",
+   "en": "Don't bother me if you don't want to sell.",
+   "pt": "Não me incomode se não quer vender."
+  },
+  {
+   "i": 246,
+   "n": 348,
+   "som": "",
+   "en": "Please leave.",
+   "pt": "Por favor, vá embora."
+  },
+  {
+   "i": 247,
+   "n": 349,
+   "som": "",
+   "en": "I knew you where going to waste my time again.",
+   "pt": "Eu sabia que você ia me fazer perder tempo de novo."
+  },
+  {
+   "i": 248,
+   "n": 350,
+   "som": "",
+   "en": "Figures, I knew you didn't have any money.",
+   "pt": "Como esperado, eu sabia que você não tinha dinheiro."
+  },
+  {
+   "i": 249,
+   "n": 351,
+   "som": "",
+   "en": "Thanks for all the business, maybe I'll go home early today.",
+   "pt": "Obrigada por todos os negócios, talvez eu vá para casa mais cedo hoje."
+  },
+  {
+   "i": 250,
+   "n": 352,
+   "som": "",
+   "en": "You almost cleaned me out!",
+   "pt": "Você quase me deixou sem nada!"
+  },
+  {
+   "i": 251,
+   "n": 353,
+   "som": "",
+   "en": "Hope you can carry all that!",
+   "pt": "Espero que você consiga carregar tudo isso!"
+  },
+  {
+   "i": 252,
+   "n": 354,
+   "som": "",
+   "en": "Thanks, I hope I can sell all this stuff!",
+   "pt": "Obrigada, espero conseguir vender tudo isso!"
+  },
+  {
+   "i": 253,
+   "n": 356,
+   "som": "",
+   "en": "These should sell well, thank you.",
+   "pt": "Estes devem vender bem, obrigada."
+  },
+  {
+   "i": 254,
+   "n": 357,
+   "som": "",
+   "en": "I can use these. Thanks.",
+   "pt": "Eu vou aproveitar isto. Obrigada."
+  },
+  {
+   "i": 255,
+   "n": 358,
+   "som": "",
+   "en": "I hope I have room for all this!",
+   "pt": "Espero ter espaço para tudo isso!"
+  },
+  {
+   "i": 256,
+   "n": 359,
+   "som": "",
+   "en": "Well thanks a lot! I hope you have a wonderful day!",
+   "pt": "Muito obrigada! Tenha um dia maravilhoso!"
+  },
+  {
+   "i": 257,
+   "n": 360,
+   "som": "",
+   "en": "Thanks for the business, please drop by anytime.",
+   "pt": "Obrigada pelos negócios, apareça quando quiser."
+  },
+  {
+   "i": 258,
+   "n": 361,
+   "som": "",
+   "en": "You're welcome here anytime, during business hours that is.",
+   "pt": "Pode vir aqui quando quiser, durante o horário comercial, claro."
+  },
+  {
+   "i": 259,
+   "n": 362,
+   "som": "",
+   "en": "Thanks you and have a nice day.",
+   "pt": "Obrigada e tenha um bom dia."
+  },
+  {
+   "i": 260,
+   "n": 363,
+   "som": "",
+   "en": "Bye! And thanks!",
+   "pt": "Tchau! E obrigada!"
+  },
+  {
+   "i": 261,
+   "n": 364,
+   "som": "",
+   "en": "That's it, just ammunition? I'm disappointed.\r\n Well, next time you'll need to spend more!",
+   "pt": "Só isso, só munição? Fiquei decepcionada. Bom, da próxima vez você vai precisar gastar mais!"
+  },
+  {
+   "i": 262,
+   "n": 365,
+   "som": "",
+   "en": "Stocking up on ammunition? It's a good idea. You can never have enough.",
+   "pt": "Estocando munição? Boa ideia. Nunca é demais."
+  },
+  {
+   "i": 263,
+   "n": 366,
+   "som": "",
+   "en": "Just the essentials, right? Bye!",
+   "pt": "Só o essencial, certo? Tchau!"
+  },
+  {
+   "i": 264,
+   "n": 367,
+   "som": "",
+   "en": "Well, I didn't think you where actually going to buy anything.",
+   "pt": "Bom, eu não achei que você fosse mesmo comprar alguma coisa."
+  },
+  {
+   "i": 265,
+   "n": 368,
+   "som": "",
+   "en": "Thanks for the business, you're not so bad.",
+   "pt": "Obrigada pelos negócios, você não é tão mau assim."
+  },
+  {
+   "i": 266,
+   "n": 369,
+   "som": "",
+   "en": "Thanks for the goods.",
+   "pt": "Obrigada pelas mercadorias."
+  },
+  {
+   "i": 267,
+   "n": 370,
+   "som": "",
+   "en": "Have a nice day.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 268,
+   "n": 371,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 269,
+   "n": 372,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Obrigada."
+  },
+  {
+   "i": 270,
+   "n": 373,
+   "som": "",
+   "en": "Thanks for the purchases, have a nice day.",
+   "pt": "Obrigada pelas compras, tenha um bom dia."
+  },
+  {
+   "i": 271,
+   "n": 374,
+   "som": "",
+   "en": "I heard that!",
+   "pt": "Eu ouvi isso!"
+  },
+  {
+   "i": 272,
+   "n": 375,
+   "som": "",
+   "en": "No kidding.",
+   "pt": "Fala sério."
+  },
+  {
+   "i": 273,
+   "n": 376,
+   "som": "",
+   "en": "Sid! Stop that!",
+   "pt": "Sid! Pare com isso!"
+  },
+  {
+   "i": 274,
+   "n": 377,
+   "som": "",
+   "en": "I'll give you a gift if you don't shut up.",
+   "pt": "Vou te dar um presente se você não calar a boca."
+  },
+  {
+   "i": 275,
+   "n": 378,
+   "som": "",
+   "en": "I heard that! You're fired!",
+   "pt": "Eu ouvi isso! Você está demitido!"
+  },
+  {
+   "i": 276,
+   "n": 379,
+   "som": "",
+   "en": "Ignore him, I always do.",
+   "pt": "Ignore ele, eu sempre ignoro."
+  },
+  {
+   "i": 277,
+   "n": 380,
+   "som": "",
+   "en": "Oh, you're just hilarious Sid.",
+   "pt": "Ah, você é hilário, Sid."
+  },
+  {
+   "i": 278,
+   "n": 381,
+   "som": "",
+   "en": "You wish.",
+   "pt": "Nos seus sonhos."
+  },
+  {
+   "i": 279,
+   "n": 382,
+   "som": "",
+   "en": "Shut up.",
+   "pt": "Cale a boca."
+  },
+  {
+   "i": 280,
+   "n": 383,
+   "som": "",
+   "en": "Hey.  Stay put Sid.",
+   "pt": "Ei. Fique quieto, Sid."
+  },
+  {
+   "i": 281,
+   "n": 384,
+   "som": "",
+   "en": "I don't think so slick.",
+   "pt": "Acho que não, galã."
+  },
+  {
+   "i": 282,
+   "n": 385,
+   "som": "",
+   "en": "I'll make you blue if you don't leave my customer's alone.",
+   "pt": "Vou te deixar roxo se você não deixar os meus clientes em paz."
+  },
+  {
+   "i": 283,
+   "n": 386,
+   "som": "",
+   "en": "Please excuse my 'obnoxious' guard.",
+   "pt": "Por favor, desculpe o meu guarda 'insuportável'."
+  },
+  {
+   "i": 284,
+   "n": 387,
+   "som": "",
+   "en": "You're such a knob!",
+   "pt": "Você é um babaca!"
+  },
+  {
+   "i": 285,
+   "n": 388,
+   "som": "",
+   "en": "Sid!",
+   "pt": "Sid!"
+  },
+  {
+   "i": 286,
+   "n": 389,
+   "som": "",
+   "en": "Honey? Where do you come up with these disturbing names?",
+   "pt": "Querido? Onde você arruma esses nomes perturbadores?"
+  },
+  {
+   "i": 287,
+   "n": 390,
+   "som": "",
+   "en": "[Beth sighs] I",
+   "pt": "[Beth suspira] Eu"
+  },
+  {
+   "i": 288,
+   "n": 391,
+   "som": "",
+   "en": " should lock him up. Don't you think?",
+   "pt": " devia trancá-lo. Não acha?"
+  },
+  {
+   "i": 289,
+   "n": 392,
+   "som": "",
+   "en": "I think he's jealous!",
+   "pt": "Acho que ele está com ciúme!"
+  },
+  {
+   "i": 290,
+   "n": 393,
+   "som": "",
+   "en": "Sid! Don't be rude to the customers!",
+   "pt": "Sid! Não seja grosseiro com os clientes!"
+  },
+  {
+   "i": 291,
+   "n": 394,
+   "som": "",
+   "en": "Anyone else you know who might have some information about the Death Claw?",
+   "pt": "Você conhece mais alguém que possa ter alguma informação sobre o Destroçador?"
+  },
+  {
+   "i": 292,
+   "n": 395,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 293,
+   "n": 396,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 294,
+   "n": 397,
+   "som": "",
+   "en": "Ook.",
+   "pt": "Ook."
+  },
+  {
+   "i": 295,
+   "n": 398,
+   "som": "",
+   "en": "Is there anyplace in town I should avoid?",
+   "pt": "Tem algum lugar na cidade que eu deva evitar?"
+  },
+  {
+   "i": 296,
+   "n": 399,
+   "som": "",
+   "en": "Oh yes. You ought to stay as far away from the Maltese Falcon\r\n as you possibly can. Decker and his greasy lapdog Kane are bad news.\r\n They'll eat you alive if you're not careful.\r\n I'd also give Lorenzo at the Friendly Lending company a wide berth.",
+   "pt": "Ah, sim. Fique o mais longe possível do Maltese Falcon. Decker e o capacho nojento dele, Kane, são má notícia. Eles comem você vivo se você não tomar cuidado. Eu também ficaria longe do Lorenzo, da Friendly Lending Company."
+  }
+ ]
+}

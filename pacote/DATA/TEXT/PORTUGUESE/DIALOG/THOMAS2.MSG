@@ -1,0 +1,41 @@
+{100}{}{Você vê o Irmão Thomas.}
+{101}{}{Ora, olá. Você deve ser a pessoa de quem o Talus me falou, a que acabou de entrar como Iniciante. É muito tarde para uma visita social, o que posso fazer por você?}
+{102}{}{Preciso de suprimentos.}
+{103}{}{Preciso de treinamento.}
+{104}{}{Queria ajuda médica.}
+{105}{}{Nada, desculpe incomodar.}
+{106}{}{Iuc iuc?}
+{107}{}{Ruh.}
+{108}{}{O que você poderia querer a esta hora?}
+{109}{}{Não tenho tempo para isso.}
+{110}{}{O quê? Eu pareço o encarregado de requisições? Se você nem sabe quem eu sou, por que está me incomodando? Por favor, vá embora!}
+{111}{}{Droga, }
+{112}{}{, eu sou treinador, não médico. Ela fica no segundo andar.}
+{113}{}{Bom, por que está me incomodando com isso? O Michael provavelmente está dormindo agora, a menos que o Talus o tenha colocado de sentinela. Passe no almoxarifado de manhã.}
+{114}{}{Bem, os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... claro. Você parece um bom rapaz. Eu odiaria que algo acontecesse com você lá fora, quando eu poderia ter ajudado. Em que você quer treinar?}
+{115}{}{Bem, os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... claro. Você parece uma boa moça. Eu odiaria que algo acontecesse com você lá fora, quando eu poderia ter ajudado. Em que você quer treinar?}
+{118}{}{Armas Pequenas.}
+{119}{}{Armas Pesadas.}
+{120}{}{Armas de Energia.}
+{121}{}{Combate desarmado.}
+{122}{}{Armas Brancas.}
+{123}{}{Arremesso.}
+{124}{}{Nada, desculpe.}
+{125}{}{Eu deveria expulsar você do meu quarto agora mesmo, mas sou um velho bonzinho. Os Anciãos disseram que não haveria treinamento de novos iniciantes, mas... talvez eu possa ajudar. Provavelmente não pensavam em você quando disseram isso. Em que você quer treinar?}
+{126}{}{Ora, olá de novo. Bom ver você. Não precisa ter vergonha, eu quase não durmo mais. Quer mais algum treinamento? O que vai ser hoje... quer dizer, esta noite?}
+{127}{}{Eu sabia que você voltaria! Do que você está a fim esta noite?}
+{128}{}{Você vai me fazer perguntas bobas de novo? Eu realmente não tenho tempo.}
+{129}{}{Bem, veja você, armas de calibres diferentes têm...}
+{130}{}{Depois de um dia de treinamento intenso, você sente que melhorou com armas pequenas.}
+{131}{}{Os...}
+{132}{}{Depois de dois dias de treinamento intenso, você sente que melhorou com armas pesadas.}
+{134}{}{Depois de alguns dias de treinamento intenso, você sente que melhorou com armas de energia.}
+{135}{}{Depois de um dia de treinamento intenso, você sente que melhorou em combate desarmado.}
+{136}{}{Depois de dois dias de treinamento intenso, você sente que melhorou com armas brancas.}
+{137}{}{Depois de um dia de treinamento intenso, você sente que melhorou em arremessar objetos.}
+{138}{}{Sem problema. Avise se mudar de ideia.}
+{139}{}{Não sei por que estou perdendo tempo com você.}
+{140}{}{Sim? Ah, suponho que esteja atrás de mais treinamento. Bem, eu quase não durmo mais mesmo, por que não? O que vai ser?}
+{141}{}{E agora? Mais perguntas idiotas?}
+{142}{}{Ah, tudo bem. Como eu disse, eu quase nunca durmo. Volte quando quiser.}
+{143}{}{Bem, então pare de me importunar. Sou um velho e preciso do meu sono de beleza.}

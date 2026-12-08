@@ -1,0 +1,82 @@
+{
+ "arquivo": "DIALOG/BARTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Barterman.",
+   "pt": "Você vê Barterman."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Do you want to trade?",
+   "pt": "Quer negociar?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Click Barter -->",
+   "pt": "Clique em Negociação -->"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We have been plagued by Rad Scorpions for some time\r\n now. All who have been sent to destroy these\r\n monsters have not returned. I will give you weapons\r\n and armor if you will follow my guide to their lair\r\n and kill them all.",
+   "pt": "Somos atormentados por Escorpiões Radioativos há algum tempo. Todos os que foram enviados para destruir esses monstros não voltaram. Darei armas e armadura a você se seguir o meu guia até o covil deles e matá-los todos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Sounds good.",
+   "pt": "Parece bom."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "That is a shame. Please leave.",
+   "pt": "Que pena. Por favor, retire-se."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Excellent. Sammy here will guide you to the lair.\r\n Take these items, they will come in useful. ",
+   "pt": "Excelente. Sammy aqui guiará você até o covil. Leve estes itens, vão ser úteis. "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Please help us as soon as possible. Time is wasting.",
+   "pt": "Por favor, ajude-nos o quanto antes. O tempo está se esgotando."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I don't talk to your kind, stranger.",
+   "pt": "Não falo com a sua laia, viajante."
+  }
+ ]
+}

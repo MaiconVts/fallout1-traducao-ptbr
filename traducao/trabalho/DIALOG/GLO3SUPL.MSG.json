@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/GLO3SUPL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "These doors have been blasted by the nuclear warhead.",
+   "pt": "Estas portas foram arrebentadas pela ogiva nuclear."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The door is welded too tight for you to open it.",
+   "pt": "A porta está soldada com força demais para você abri-la."
+  }
+ ]
+}

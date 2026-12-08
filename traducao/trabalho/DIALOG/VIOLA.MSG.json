@@ -1,0 +1,1461 @@
+{
+ "arquivo": "DIALOG/VIOLA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a woman.",
+   "pt": "Você vê uma mulher."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I do not wish to die, sir. I am not a soldier.",
+   "pt": "Não quero morrer, senhor. Não sou soldado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I do not wish to die, ma'am. I am not a soldier.",
+   "pt": "Não quero morrer, senhora. Não sou soldado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Start talking, and I'll let you live.",
+   "pt": "Comece a falar, e eu deixo você viver."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Neither am I. I only kill when I have to.",
+   "pt": "Nem eu. Só mato quando preciso."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Aren't you going to praise the Master or something!",
+   "pt": "Você não vai louvar o Mestre ou coisa assim?!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'll trade your life for a good stiff drink. Where do they keep the booze?",
+   "pt": "Troco a sua vida por uma bebida forte. Onde guardam a bebida?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Good night bitch!",
+   "pt": "Boa noite, vadia!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Me Big Soldier! Hah! Hah! Hah!",
+   "pt": "Eu Grande Soldado! Rá! Rá! Rá!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm glad you came to talk to me. I heard what you said to Laura. You mustn't do this.",
+   "pt": "Fico feliz que tenha vindo falar comigo. Ouvi o que você disse à Laura. Você não pode fazer isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What do you think I'm going to do?",
+   "pt": "O que você acha que eu vou fazer?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Laura? Who's Laura?",
+   "pt": "Laura? Quem é Laura?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Oh, oh.",
+   "pt": "Ai, ai."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, that was a big mistake! And it's gonna cost you.",
+   "pt": "Ah, isso foi um grande erro! E vai custar caro a você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Wha tak? Raar!",
+   "pt": "Quê fal? Rraar!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I think we've said all that needs to be said. Good bye.",
+   "pt": "Acho que já dissemos tudo o que precisava ser dito. Adeus."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I do not speak to people at the point of a weapon. Lower it, and we may talk.",
+   "pt": "Não falo com pessoas sob a mira de uma arma. Abaixe-a, e talvez possamos conversar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hello again. I hope you've found this place interesting.",
+   "pt": "Olá de novo. Espero que tenha achado este lugar interessante."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I've seen higher forms of entertainment.",
+   "pt": "Já vi formas de entretenimento melhores."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Of course, sister. Praise the Master! Praise the Holy Flame!",
+   "pt": "Claro, irmã. Louvado seja o Mestre! Louvada seja a Chama Sagrada!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You know, every time I talk to someone, people keep repeating everything they say over and over again.",
+   "pt": "Sabe, toda vez que falo com alguém, as pessoas ficam repetindo tudo o que dizem, de novo e de novo."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Entertainment? Where's the booze!",
+   "pt": "Entretenimento? Cadê a bebida?!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "This place is boring! Where's the blood? Where's the death?",
+   "pt": "Este lugar é um tédio! Cadê o sangue? Cadê a morte?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Greetings initiate. How may I be of service to you?",
+   "pt": "Saudações, iniciante. Em que posso ajudar?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I was a little nervous about our long range plans.",
+   "pt": "Os nossos planos de longo prazo me causaram certa apreensão."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Gimme a break sister. Nobody serves another person unless a gun's against their head!",
+   "pt": "Me poupe, irmã. Ninguém serve a outra pessoa a não ser com uma arma na cabeça!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hello, sir. Your reputation precedes you! Is there anything I can help you with?",
+   "pt": "Olá, senhor. A sua reputação o precede! Posso ajudar em algo?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hello, miss. Your reputation precedes you! Is there anything I can help you with?",
+   "pt": "Olá, senhorita. A sua reputação a precede! Posso ajudar em algo?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I was wondering what the Cathedral is all about.",
+   "pt": "Eu queria saber do que trata a Catedral."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "How does one become an initiate?",
+   "pt": "Como alguém se torna iniciante?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Gimme a break sister. Nobody serves another person unless a gun's against their head!",
+   "pt": "Me poupe, irmã. Ninguém serve a outra pessoa a não ser com uma arma na cabeça!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hello, sir. Your reputation precedes you! Is there anything I can help you with?",
+   "pt": "Olá, senhor. A sua reputação o precede! Posso ajudar em algo?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Hello, miss. Your reputation precedes you! Is there anything I can help you with?",
+   "pt": "Olá, senhorita. A sua reputação a precede! Posso ajudar em algo?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I was wondering what the Cathedral is all about.",
+   "pt": "Eu queria saber do que trata a Catedral."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "How does one become an initiate?",
+   "pt": "Como alguém se torna iniciante?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Gimme a break sister. Nobody serves another person unless a gun's against their head!",
+   "pt": "Me poupe, irmã. Ninguém serve a outra pessoa a não ser com uma arma na cabeça!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I know who you are. And you will forgive my rudeness, but I don't speak to psychotic killers. Good-bye.",
+   "pt": "Sei quem você é. Perdoe a minha grosseria, mas não converso com assassinos psicopatas. Adeus."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "My reputation has been greatly exaggerated. Does the Cathedral judge people on rumor and innuendo?",
+   "pt": "A minha reputação foi muito exagerada. A Catedral julga as pessoas por boatos e insinuações?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Psychotic killer? Who, me!",
+   "pt": "Assassino psicopata? Quem, eu?!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Baby, I'm no psycho, I'm just plain nuts, and if you don't answer my questions I'll prove it!",
+   "pt": "Querida, não sou psicopata, tenho é um parafuso solto, e se você não responder às minhas perguntas eu provo!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I do not form bonds of loyalty easily. And I do not break them easily either. I will tell you nothing.",
+   "pt": "Não crio laços de lealdade com facilidade. E também não os quebro com facilidade. Não direi nada."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Good. Then we can leave each other alone and call it even.",
+   "pt": "Ótimo. Então podemos deixar um ao outro em paz e ficar quites."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Praising the Master will not save my life. Go ahead, and do it. I can do nothing to stop you.",
+   "pt": "Louvar o Mestre não vai salvar a minha vida. Vá em frente e faça. Não posso fazer nada para impedir."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "There's a still somewhere away from the Cathedral. They don't permit chems or alcohol around here.",
+   "pt": "Existe um alambique em algum lugar longe da Catedral. Aqui não permitem narcos nem álcool."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Attempt to take the key to the secret entrance from Morpheus and kill the Master.",
+   "pt": "Tentar tirar de Morpheus a chave da entrada secreta e matar o Mestre."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Why wouldn't I want to do that?",
+   "pt": "Por que eu não iria querer isso?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Why would I want to do that?",
+   "pt": "Por que eu iria querer isso?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Have you ever heard about knowing too much?",
+   "pt": "Já ouviu falar em saber demais?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "The spy for the Followers of the Apocalypse who's currently in one of the meditation rooms.",
+   "pt": "A espiã dos Seguidores do Apocalipse que está agora em uma das salas de meditação."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "There's a spy here? We must inform the High Priests at once!",
+   "pt": "Há uma espiã aqui? Precisamos avisar os Sumos Sacerdotes imediatamente!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Why would I be spying on you?",
+   "pt": "Por que eu estaria espionando vocês?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Have you ever heard about knowing too much?",
+   "pt": "Já ouviu falar em saber demais?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "This place isn't about entertainment, it's about enlightenment. More importantly, it's about making the right choices about the destiny of the world. See you around.",
+   "pt": "Este lugar não é sobre entretenimento, é sobre iluminação. E, mais importante, é sobre fazer as escolhas certas quanto ao destino do mundo. Até mais."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Riight. Sure. Of course. See you later.",
+   "pt": "Cla-aro. Com certeza. Claro. Até mais."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I know. I have a tendency to do that too, when I have nothing original to say. See you later.",
+   "pt": "Eu sei. Também tenho essa tendência quando não tenho nada original a dizer. Até mais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "People who have the spirit of the Holy Flame need no other spirits. Or so they say. You know how that goes_",
+   "pt": "Quem tem o espírito da Chama Sagrada não precisa de outros espíritos. Ou assim dizem. Você sabe como é..."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Upstairs. Ask the Nightkin to shed your blood, they'll be more than happy to oblige.",
+   "pt": "No andar de cima. Peça aos Nightkin que derramem o seu sangue, eles terão o maior prazer."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Because the Master is a necessary evil. Because somebody has to unite the world, and he's the only one in the area who has a chance to unify it.",
+   "pt": "Porque o Mestre é um mal necessário. Porque alguém precisa unir o mundo, e ele é o único na região com chance de conseguir."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Anyone ever tell you that Unity is overrated?",
+   "pt": "Alguém já lhe disse que a Unidade é superestimada?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I don't believe in necessary evils.",
+   "pt": "Não acredito em males necessários."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I like this world just fine.",
+   "pt": "Eu gosto bastante deste mundo."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I don't think I like this conversation.",
+   "pt": "Acho que não gosto desta conversa."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Very well, if you won't acknowledge what you said, I won't help you. Good bye.",
+   "pt": "Muito bem, se você não reconhece o que disse, não vou ajudar. Adeus."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Because you think that it's wrong for the Children to invade our neighbors. Because you think that killing the Master will stop it.",
+   "pt": "Porque você acha errado que a Prole invada os nossos vizinhos. Porque você acha que matar o Mestre vai impedir isso."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "And if I believed that, why would I be wrong?",
+   "pt": "E se eu acreditasse nisso, onde estaria o erro?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "That's blasphemy!",
+   "pt": "Isso é blasfêmia!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "If you think that I believe it, why haven't you turned me over?",
+   "pt": "Se você acha que eu acredito nisso, por que não me denunciou?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Do I look like the sort of person who minds a good killing?",
+   "pt": "Eu pareço o tipo de pessoa que se incomoda com uma boa matança?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Have you ever heard of being in over your head? No one, however well-armed or trained, can defeat a half dozen Nightkin. I'm a woman of peace. I'm trying to save you.",
+   "pt": "Já ouviu falar em dar um passo maior que a perna? Ninguém, por mais armado ou treinado que seja, derrota meia dúzia de Nightkin. Sou uma mulher de paz. Estou tentando salvar você."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Look at the people who caused the Apocalypse! They didn't believe in peace and unity, and look what they did to us! Unity is the only way to prevent this from happening again, and Unity must happen NOW, before the other Vaults around the world have a chance to muster their forces.",
+   "pt": "Olhe para as pessoas que causaram o Apocalipse! Elas não acreditavam em paz e unidade, e veja o que fizeram conosco! A Unidade é a única maneira de impedir que isso aconteça de novo, e ela precisa acontecer AGORA, antes que os outros Refúgios do mundo tenham chance de reunir suas forças."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You seem a little too intelligent for this pack of zombies.",
+   "pt": "Você parece inteligente demais para este bando de zumbis."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You want everyone to act like the people in this room? That's worse than being dead!",
+   "pt": "Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que estar morto!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "You're crazy! That'll just lead to another Apocalypse.",
+   "pt": "Você está louca! Isso só vai levar a outro Apocalipse."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "And why is the Master the best one to lead us?",
+   "pt": "E por que o Mestre é o melhor para nos liderar?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "You've never taken a life? You aren't packing enough firepower to give the Brotherhood of Steel gun envy? Stop being such a hypocrite! You feel it's justified to defend yourself. The Master's defending humanity from another attack of self-destruction. It's all the same!",
+   "pt": "Você nunca tirou uma vida? Não está carregando armas suficientes para dar inveja à Irmandade do Aço? Pare de ser hipócrita! Você acha justo se defender. O Mestre está defendendo a humanidade de outro ataque de autodestruição. É tudo a mesma coisa!"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "How do you know there isn't someone better out there?",
+   "pt": "Como você sabe que não existe alguém melhor por aí?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Maybe I should consider this.",
+   "pt": "Talvez eu deva pensar nisso."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "So mass slaughter is all right if you intend to save the world?",
+   "pt": "Então massacre em massa é aceitável se a intenção é salvar o mundo?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "That's bullshit, Lady!",
+   "pt": "Isso é besteira, senhora!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "What the Hell kind of world do you think this is? It's a nightmare out there!",
+   "pt": "Que tipo de mundo você acha que é este? Lá fora é um pesadelo!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "How do you know there isn't something better out there?",
+   "pt": "Como você sabe que não existe algo melhor por aí?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Maybe I should consider this.",
+   "pt": "Talvez eu deva pensar nisso."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "A world where I can be free to live my own life as I choose.",
+   "pt": "Um mundo onde eu possa ser livre para viver a minha vida como eu escolher."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Life ain't pretty, sister. Never has been, never will be.",
+   "pt": "A vida não é bonita, irmã. Nunca foi e nunca será."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Tough. I don't like radiation and the FEV virus, but I didn't have a choice about it. You can't always get what you want in this world. Sometimes you have to make compromises. And sometimes you have to open your mind to unpleasant ideas.",
+   "pt": "Azar o seu. Eu também não gosto da radiação nem do vírus FEV, mas não tive escolha. Nem sempre se consegue o que se quer neste mundo. Às vezes é preciso fazer concessões. E às vezes é preciso abrir a mente para ideias desagradáveis."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Funny. I don't see the Master allowing his flock to do that.",
+   "pt": "Engraçado. Não vejo o Mestre permitindo que o rebanho dele faça isso."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "There's compromises, and there's genocide.",
+   "pt": "Há concessões, e há genocídio."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Get out of my face!",
+   "pt": "Saia da minha frente!"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "The only choice that concerns me right now is how long you're going to live.",
+   "pt": "A única escolha que me interessa agora é por quanto tempo você vai viver."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Maybe I'll be so intelligent that when the Master takes power, I'll be able to do something to help. Maybe you will too! Join us! Join us and change the world! Just think about it, that's all I ask!",
+   "pt": "Talvez eu seja tão inteligente que, quando o Mestre tomar o poder, eu consiga fazer algo para ajudar. Talvez você também! Una-se a nós! Una-se a nós e mude o mundo! Apenas pense a respeito, é só o que peço!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "There have always been drones in any society. Forget them! We need drones, but we also need soldiers and queens. And you look like a good soldier at least. Consider what you could do, you could be very useful to our cause. Help us. Think about what I've said, that's all I ask!",
+   "pt": "Sempre houve zangões em qualquer sociedade. Esqueça-os! Precisamos de zangões, mas também de soldados e rainhas. E você parece pelo menos um bom soldado. Pense no que poderia fazer, você poderia ser muito útil à nossa causa. Ajude-nos. Pense no que eu disse, é só o que peço!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Or maybe we can overwhelm their defenses before they have time to build up again. Maybe we can unite the other Vaults and cities with one swift, clean stroke. A united world won't be perfect, but it will have a better chance of holding itself together. Think about it!",
+   "pt": "Ou talvez possamos superar as defesas deles antes que tenham tempo de se reerguer. Talvez possamos unir os outros Refúgios e cidades com um golpe rápido e limpo. Um mundo unido não será perfeito, mas terá mais chance de se manter inteiro. Pense a respeito!"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I've looked at the locals. The Brotherhood of Steel and the Children of the Apocalypse just want to be left alone. The Hub thinks they can buy the world - what a pack of fools! Only the Master has the strength to do what must be done. Think about it!",
+   "pt": "Eu observei os locais. A Irmandade do Aço e os Seguidores do Apocalipse só querem ser deixados em paz. O Hub acha que pode comprar o mundo, que bando de tolos! Só o Mestre tem a força para fazer o que precisa ser feito. Pense a respeito!"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I'm glad to hear that. I hope you come to the right decision.",
+   "pt": "Fico feliz em ouvir isso. Espero que você chegue à decisão certa."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "No. It isn't all right. But it's the only option that has a chance of saving us over the long term, which is why I'm with these people. There's no better way! Think about it!",
+   "pt": "Não. Não é aceitável. Mas é a única opção com chance de nos salvar a longo prazo, e é por isso que estou com essas pessoas. Não há maneira melhor! Pense a respeito!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Is it? Think about it. Think real hard. If you continue to oppose us, you'll die. You've seen our forces, you know there's more where that came from. A lot more! You can't stop us! But If you join us, you could save lives. Just think about it!",
+   "pt": "É mesmo? Pense. Pense bem. Se continuar a nos enfrentar, você vai morrer. Você viu as nossas forças, sabe que há mais de onde elas vieram. Muito mais! Você não pode nos deter! Mas se se unir a nós, poderá salvar vidas. Pense a respeito!"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I don't. But if I see someone else I like, I'll be in position to help them. None of the locals have a chance. They're all dead, or converted if they're fortunate. You can be one of the fortunate ones. Join us. Just think about it!",
+   "pt": "Eu não sei. Mas se encontrar alguém de quem eu goste, estarei em posição de ajudar. Nenhum dos locais tem chance. Estão todos mortos ou, com sorte, convertidos. Você pode ser um dos sortudos. Una-se a nós. Pense a respeito!"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "The world won't stay like that. It never does. And if all we do is build packs of powerful enclaves, eventually one of them will get powerful enough to start the Apocalypse over again. Join us and unite the world before this happens! Think about it!",
+   "pt": "O mundo não vai continuar assim. Nunca continua. E se tudo o que fizermos for construir bandos de enclaves poderosos, mais cedo ou mais tarde um deles ficará forte o bastante para recomeçar o Apocalipse. Una-se a nós e una o mundo antes que isso aconteça! Pense a respeito!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "And that's just a cowardly excuse that solves nothing. If life is shitty, we should try to change it. We owe it to ourselves and to our children. Do you think the world will stay the same when we divide ourselves into warring pieces? Think about it!",
+   "pt": "Isso é só uma desculpa covarde que não resolve nada. Se a vida é uma droga, devemos tentar mudá-la. Devemos isso a nós mesmos e aos nossos filhos. Você acha que o mundo vai continuar o mesmo se nos dividirmos em pedaços em guerra? Pense a respeito!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Or maybe there's salvation disguised as genocide. Maybe the world won't be such a bad place if people work for the Master's vision. Perhaps we can even find ways to do it with less bloodshed. Think about it!",
+   "pt": "Ou talvez haja salvação disfarçada de genocídio. Talvez o mundo não seja um lugar tão ruim se as pessoas trabalharem pela visão do Mestre. Talvez até possamos achar um jeito de fazer isso com menos derramamento de sangue. Pense a respeito!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Fine. But if you continue on your current path, you will die. I thought I should warn you.",
+   "pt": "Tudo bem. Mas se você continuar no caminho em que está, vai morrer. Achei que devia avisar."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "You can kill me. You'll prove my point, of course, but I'll still die. Your choice.",
+   "pt": "Pode me matar. Vai provar o meu argumento, claro, mas eu vou morrer do mesmo jeito. A escolha é sua."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Because of the Apocalypse! Look what it did to us! Unity is the only way to prevent this from happening again, and Unity must happen NOW, before the other Vaults around the world have a chance to muster their forces.",
+   "pt": "Por causa do Apocalipse! Veja o que ele fez conosco! A Unidade é a única maneira de impedir que isso aconteça de novo, e ela precisa acontecer AGORA, antes que os outros Refúgios do mundo tenham chance de reunir suas forças."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "You seem a little too intelligent for this pack of zombies.",
+   "pt": "Você parece inteligente demais para este bando de zumbis."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "You want everyone to act like the people in this room? That's worse than being dead!",
+   "pt": "Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que estar morto!"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I'll consider it.",
+   "pt": "Vou pensar."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "You're crazy! That'll just lead to another Apocalypse.",
+   "pt": "Você está louca! Isso só vai levar a outro Apocalipse."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "And why is the Master the best one to lead us?",
+   "pt": "E por que o Mestre é o melhor para nos liderar?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I ain't a philosopher lady. I'm just someone who's good at killing.",
+   "pt": "Filosofia não é comigo, senhora. Eu só sei matar."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Because you're an intelligent and brave person who could be of great help to us. Yes, some of things we do are horrible. But our overall goal is not only good, it's necessary to the survival of the human race. Don't be so hasty to help the Followers. They don't have all the answers!",
+   "pt": "Porque você é uma pessoa inteligente e corajosa que poderia nos ajudar muito. Sim, algumas das coisas que fazemos são horríveis. Mas o nosso objetivo geral não só é bom como é necessário para a sobrevivência da raça humana. Não se apresse em ajudar os Seguidores. Eles não têm todas as respostas!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "You seem a little too intelligent for this pack of zombies.",
+   "pt": "Você parece inteligente demais para este bando de zumbis."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "You want everyone to act like the people in this room? That's worse than being dead!",
+   "pt": "Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que estar morto!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I'll consider it.",
+   "pt": "Vou pensar."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "You're crazy! That'll just lead to another Apocalypse.",
+   "pt": "Você está louca! Isso só vai levar a outro Apocalipse."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "And why is the Master the best one to lead us?",
+   "pt": "E por que o Mestre é o melhor para nos liderar?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "I ain't a philosopher lady. I'm just someone who's good at killing.",
+   "pt": "Filosofia não é comigo, senhora. Eu só sei matar."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "We all have a part to play. Some of us are mindless drones who do the work meant for stupid people. Some of us are thinkers. Some of us are killers. There's a place for you here if you want it. Please think about it!",
+   "pt": "Todos temos o nosso papel. Alguns são zangões sem mente que fazem o trabalho feito para gente estúpida. Alguns são pensadores. Alguns são assassinos. Há um lugar para você aqui, se quiser. Por favor, pense a respeito!"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "We have many things planned. The Holy Flame came first, which purged the world of evil. Then came the Master. Now we are at the time of Unity, when we struggle to conquer the divisions of the world. After Unity shall come Peace. The Age of Peace is the reason for all our struggles.",
+   "pt": "Temos muitas coisas planejadas. Primeiro veio a Chama Sagrada, que purgou o mundo do mal. Depois veio o Mestre. Agora estamos no tempo da Unidade, em que lutamos para vencer as divisões do mundo. Depois da Unidade virá a Paz. A Era da Paz é a razão de todas as nossas lutas."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Why must so many people die to attain peace?",
+   "pt": "Por que tantas pessoas precisam morrer para alcançar a paz?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "That sounds wonderful. Praise the Master!",
+   "pt": "Parece maravilhoso. Louvado seja o Mestre!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "But wasn't the fire of the Apocalypse evil?",
+   "pt": "Mas o fogo do Apocalipse não era mau?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "This all sounds like bullshit to me.",
+   "pt": "Tudo isso me parece besteira."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "I'm sure you are. Nervousness is a wise emotion, it keeps us from prying into unpleasant corners, and prevents us from doing stupid things. Good-bye.",
+   "pt": "Tenho certeza de que sim. O nervosismo é uma emoção sábia: nos impede de bisbilhotar cantos desagradáveis e de fazer besteiras. Adeus."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Initiates seek the answers to questions. Which is what you should be doing. Good-bye.",
+   "pt": "Os iniciantes buscam respostas para suas perguntas. É o que você deveria estar fazendo. Adeus."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "I don't know. People believe his spirit is within these walls. It certainly sounds like that to me.",
+   "pt": "Não sei. As pessoas acreditam que o espírito dele está dentro destas paredes. Com certeza é o que parece para mim."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "What do people say about his physical form?",
+   "pt": "O que as pessoas dizem sobre a forma física dele?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Did I hear a bit of skepticism?",
+   "pt": "Ouvi um pouco de ceticismo?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Is there even a Master, or is this a scam?",
+   "pt": "Existe mesmo um Mestre, ou isto é um golpe?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "That's an annoyingly vague answer.",
+   "pt": "Que resposta irritantemente vaga."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Thank you, sister.",
+   "pt": "Agradeço, irmã."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "The high priest of the Cathedral is Morpheus. He can be found in the Upper Sanctuary, but does not give personal audiences. You might persuade Father Lasher to vouch for you, he can be found down here, in the Rectory.",
+   "pt": "O sumo sacerdote da Catedral é Morpheus. Ele pode ser encontrado no Santuário Superior, mas não concede audiências pessoais. Talvez você consiga convencer o Padre Lasher a garantir por você, ele está aqui embaixo, na Reitoria."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Morpheus? Is he a good man?",
+   "pt": "Morpheus? Ele é um bom homem?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Why do they call him Lasher?",
+   "pt": "Por que chamam ele de Lasher?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "And what about the Master?",
+   "pt": "E o Mestre?"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Is there anything else I should know?",
+   "pt": "Há mais alguma coisa que eu deva saber?"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Thank you, sister.",
+   "pt": "Agradeço, irmã."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "You may change your mind. Or you may lose your life. This all depends on your actions and your point of view. Good-bye.",
+   "pt": "Você pode mudar de ideia. Ou pode perder a vida. Tudo depende das suas ações e do seu ponto de vista. Adeus."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "We have very similar interests. You have slain monsters and brigands and made the world a safer place. We plan to do the same, on a larger scale.",
+   "pt": "Temos interesses muito parecidos. Você matou monstros e bandidos e tornou o mundo mais seguro. Planejamos fazer o mesmo, em escala maior."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "What sort of scale?",
+   "pt": "Em que escala?"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Who are the monsters and brigands that you're planning to slay?",
+   "pt": "Quem são os monstros e bandidos que vocês planejam matar?"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Does this have anything to do with the Holy Flame I keep hearing about?",
+   "pt": "Isso tem alguma coisa a ver com a Chama Sagrada de que tanto ouço falar?"
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Sorry lady, but I don't believe a word of what you're saying.",
+   "pt": "Desculpe, senhora, mas não acredito numa palavra do que você está dizendo."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "How wonderful. Praise the Master! Praise the Holy Flame!",
+   "pt": "Que maravilha. Louvado seja o Mestre! Louvada seja a Chama Sagrada!"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Peace, love, and Unity, of course. What else could we be about? But you can discover these things for yourself. Good-bye.",
+   "pt": "Paz, amor e Unidade, é claro. De que mais poderíamos tratar? Mas você pode descobrir essas coisas por conta própria. Adeus."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "You should spend several weeks of meditation and fasting here, and then approach one of the elders. Or you could volunteer for service work.",
+   "pt": "Você deveria passar várias semanas em meditação e jejum aqui, e depois procurar um dos anciãos. Ou poderia se voluntariar para o serviço."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "I've noticed some of your people in other towns...",
+   "pt": "Notei alguns dos seus em outras cidades..."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Who do I approach about volunteering?",
+   "pt": "Quem devo procurar para me voluntariar?"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "Weeks! That's a long wait.",
+   "pt": "Semanas! É muito tempo de espera."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "What elder is the best to approach?",
+   "pt": "Qual ancião é o melhor para procurar?"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Service work? Like killing your enemies?",
+   "pt": "Serviço? Tipo matar os seus inimigos?"
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "My apologies. At the very least, you might be honestly seeking redemption for your crimes. How may I help you.",
+   "pt": "Minhas desculpas. No mínimo, você pode estar buscando honestamente redenção pelos seus crimes. Como posso ajudar?"
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "I was wondering what the Cathedral is all about.",
+   "pt": "Eu queria saber do que trata a Catedral."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "How does one become an initiate?",
+   "pt": "Como alguém se torna iniciante?"
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Where's the Master?",
+   "pt": "Onde está o Mestre?"
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Who's in charge here?",
+   "pt": "Quem manda aqui?"
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "Gimme a break sister! Nobody serves another person unless a gun's against their head!",
+   "pt": "Me poupe, irmã! Ninguém serve a outra pessoa a não ser com uma arma na cabeça!"
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "It is dangerous to allow a mad dog into one's house, just because you can't see its saliva. Good-bye.",
+   "pt": "É perigoso deixar um cachorro raivoso entrar em casa só porque não se vê a baba dele. Adeus."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Then you have been maligned, because the entire Boneyard tells horror stories about you. And I have no desire to find out if they're true. Good-bye.",
+   "pt": "Então alguém anda difamando você, porque todo o Boneyard conta histórias de horror a seu respeito. E não tenho o menor desejo de descobrir se são verdadeiras. Adeus."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "No struggle comes without a price, and the greatest struggle inevitably enacts the greatest cost. That is the paradox of peace, I fear. Words to think about, at any rate. Good-bye.",
+   "pt": "Nenhuma luta vem sem preço, e a maior luta inevitavelmente cobra o maior custo. Esse é o paradoxo da paz, infelizmente. Palavras para pensar, pelo menos. Adeus."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "That is a paradox. Of course it was, but the greatest evils can lead to the greatest good. All it requires is intelligence and courage on the part of those who survive. Words to think about, at any rate. Good-bye.",
+   "pt": "Isso é um paradoxo. Claro que era, mas os maiores males podem levar ao maior bem. Só é preciso inteligência e coragem de quem sobrevive. Palavras para pensar, pelo menos. Adeus."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "We shouldn't judge people by physical appearance. The Master's goal is noble, and that's all I need to know. As for what other people say, ask them.",
+   "pt": "Não devemos julgar as pessoas pela aparência. O objetivo do Mestre é nobre, e isso é tudo o que preciso saber. Quanto ao que os outros dizem, pergunte a eles."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "Perhaps a bit. The Master's vision is so ambitious and brilliant that I suppose I can be forgiven a few doubts. If I discouraged you, I apologize. I would suggest you seek hardier souls than mine for instruction. Good-bye.",
+   "pt": "Talvez um pouco. A visão do Mestre é tão ambiciosa e brilhante que acho que posso ser perdoada por algumas dúvidas. Se desanimei você, peço desculpas. Sugiro que procure almas mais fortes que a minha para se instruir. Adeus."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "Of course there's a Master! Why wouldn't there be? We do many things, even some things I'm not entirely proud of, but deceit isn't one of them. The Master's vision of Peace and Unity is a true one. Good-bye.",
+   "pt": "Claro que existe um Mestre! Por que não existiria? Fazemos muitas coisas, até algumas das quais não me orgulho inteiramente, mas enganar não é uma delas. A visão de Paz e Unidade do Mestre é verdadeira. Adeus."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "There's nothing vague about 'I don't know'. Goodbye sir.",
+   "pt": "Não há nada de vago em \"não sei\". Adeus, senhor."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "There's nothing vague about 'I don't know'. Goodbye miss].",
+   "pt": "Não há nada de vago em \"não sei\". Adeus, senhorita."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "You're welcome sir. May the Master bless you with wisdom.",
+   "pt": "De nada, senhor. Que o Mestre o abençoe com sabedoria."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "You're welcome miss. May the Master bless you with wisdom.",
+   "pt": "De nada, senhorita. Que o Mestre a abençoe com sabedoria."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "He's an intelligent man, and is trusted by the Master. That should be enough. May the Master bless you with wisdom. Good-bye.",
+   "pt": "Ele é um homem inteligente e tem a confiança do Mestre. Isso deveria bastar. Que o Mestre abençoe você com sabedoria. Adeus."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "He educates the children, and does so harshly. Is there anything else?",
+   "pt": "Ele educa as crianças, e de maneira dura. Mais alguma coisa?"
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "Morpheus? Is he a good man?",
+   "pt": "Morpheus? Ele é um bom homem?"
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Why should Lasher be allowed to hurt children?",
+   "pt": "Por que deixam Lasher machucar crianças?"
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "And what about the Master?",
+   "pt": "E o Mestre?"
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "Is there anything else I should know?",
+   "pt": "Há mais alguma coisa que eu deva saber?"
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Thank you, sister.",
+   "pt": "Agradeço, irmã."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "I can tell you nothing that you don't already know. My apologies.",
+   "pt": "Não posso lhe dizer nada que você já não saiba. Minhas desculpas."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Many things I'm sure. But these answers are best discovered on our own, not through rumor and innuendo. Good-bye.",
+   "pt": "Muitas coisas, tenho certeza. Mas essas respostas são melhor descobertas por conta própria, e não por boatos e insinuações. Adeus."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "You are welcome, sir.",
+   "pt": "De nada, senhor."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "You are welcome, miss.",
+   "pt": "De nada, senhorita."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "As large as possible. The world is in chaos. It needs order, or it will not survive. We will bring order, and prevent the monsters from hurting it again, as they did in the Apocalypse. Words to think about, at any rate. Good-bye.",
+   "pt": "O maior possível. O mundo está em caos. Precisa de ordem, ou não sobreviverá. Traremos ordem e impediremos que os monstros voltem a feri-lo, como fizeram no Apocalipse. Palavras para pensar, pelo menos. Adeus."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Those who would let their selfish desires oppose the better good of humanity. The Apocalypse was caused by human selfishness. If the world is to survive, this madness must be purged from the human heart. Words to think about, at any rate. Good-bye.",
+   "pt": "Aqueles que deixam seus desejos egoístas se opor ao bem maior da humanidade. O Apocalipse foi causado pelo egoísmo humano. Para o mundo sobreviver, essa loucura precisa ser purgada do coração humano. Palavras para pensar, pelo menos. Adeus."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "There was Deacon Olivier; no, she's gone now_ and Father Pinochet_ no, he's no longer available. I hesitate to mention Lasher, but he's the only one left now. Well, I'm sure you'll find a way. Good luck.",
+   "pt": "Havia a Diácona Olivier; não, ela já se foi... e o Padre Pinochet... não, ele não está mais disponível. Hesito em mencionar Lasher, mas ele é o único que sobrou. Bem, tenho certeza de que você dará um jeito. Boa sorte."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "Death is never a service, even when it's a necessity. Good bye sir.",
+   "pt": "A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhor."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "Death is never a service, even when it's a necessity. Good bye miss.",
+   "pt": "A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhorita."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "That is something I've wondered myself. But such criticism is not warranted,\r\n I'm certain. Perhaps you should speak to the children.",
+   "pt": "Eu mesma já me perguntei isso. Mas tenho certeza de que essa crítica não se justifica. Talvez você deva conversar com as crianças."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "",
+   "en": "[done]",
+   "pt": "[pronto]"
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu ir."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "We have taken initiates in sooner, but the Church is performing some\r\n major Crusades, and I think we're being more selective than usual about recruits.\r\n But faith will persevere, and patience is a virtue. Good luck, my friend.",
+   "pt": "Já aceitamos iniciantes mais cedo, mas a Igreja está realizando grandes Cruzadas, e acho que estamos mais seletivos que o normal com os recrutas. Mas a fé perseverará, e a paciência é uma virtude. Boa sorte a você."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "We have taken initiates in sooner, but the Church is performing some\r\n major Crusades, and I think we're being more selective than usual about recruits.\r\n But faith will persevere, and patience is a virtue. Good luck, my friend.",
+   "pt": "Já aceitamos iniciantes mais cedo, mas a Igreja está realizando grandes Cruzadas, e acho que estamos mais seletivos que o normal com os recrutas. Mas a fé perseverará, e a paciência é uma virtude. Boa sorte a você."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "I know of no plans to invoke the Holy Flame again. The Sacred Fire was\r\n sacred only because it gives us a chance to purge the world of imperfection.\r\n It is our actions that will make the flame Holy. We must take the evils of the\r\n world and make them tools for Good. Just as your weapons defend your life,\r\n our actions defend the world. Farewell, friend.",
+   "pt": "Não conheço nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado só foi sagrado porque nos dá a chance de purgar o mundo da imperfeição. São as nossas ações que farão a chama ser santa. Devemos pegar os males do mundo e transformá-los em ferramentas para o Bem. Assim como as suas armas defendem a sua vida, as nossas ações defendem o mundo. Até logo."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "I know of no plans to invoke the Holy Flame again. The Sacred Fire was\r\n sacred only because it gives us a chance to purge the world of imperfection.\r\n It is our actions that will make the flame Holy. We must take the evils of the\r\n world and make them tools for Good. Just as your weapons defend your life,\r\n our actions defend the world. Farewell, friend.",
+   "pt": "Não conheço nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado só foi sagrado porque nos dá a chance de purgar o mundo da imperfeição. São as nossas ações que farão a chama ser santa. Devemos pegar os males do mundo e transformá-los em ferramentas para o Bem. Assim como as suas armas defendem a sua vida, as nossas ações defendem o mundo. Até logo."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "",
+   "en": "We perform many services for people. Healing the sick, feeding the hungry,\r\n teaching the young. I am quite proud of them. If you corner Father Morpheus,\r\n he may be able to tell you how to get involved with our hospices. Farewell, friend.",
+   "pt": "Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos, ensinamos os jovens. Tenho muito orgulho deles. Se você procurar o Padre Morpheus, ele talvez possa dizer como participar dos nossos hospícios. Até logo."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "We perform many services for people. Healing the sick, feeding the hungry,\r\n teaching the young. I am quite proud of them. If you corner Father Morpheus,\r\n he may be able to tell you how to get involved with our hospices. Farewell, friend.",
+   "pt": "Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos, ensinamos os jovens. Tenho muito orgulho deles. Se você procurar o Padre Morpheus, ele talvez possa dizer como participar dos nossos hospícios. Até logo."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "If you corner Father Morpheus, he may be able to tell you how to get\r\n involved with our hospices. Farewell, friend.",
+   "pt": "Se você procurar o Padre Morpheus, ele talvez possa dizer como participar dos nossos hospícios. Até logo."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "If you corner Father Morpheus, he may be able to tell you how to get\r\n involved with our hospices. Farewell, friend.",
+   "pt": "Se você procurar o Padre Morpheus, ele talvez possa dizer como participar dos nossos hospícios. Até logo."
+  }
+ ]
+}

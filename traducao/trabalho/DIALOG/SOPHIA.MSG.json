@@ -1,0 +1,789 @@
+{
+ "arquivo": "DIALOG/SOPHIA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Sophia, an instructor for the Brotherhood Initiates.",
+   "pt": "Você vê Sophia, instrutora dos Iniciantes da Irmandade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Ok, does anyone have any questions?",
+   "pt": "Certo, alguém tem alguma pergunta?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Remember to ask questions if you don't understand something. Don't be shy.",
+   "pt": "Lembrem-se de perguntar se não entenderem alguma coisa. Não sejam tímidos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Review your notes.",
+   "pt": "Revisem as suas anotações."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "We'll be having another test tomorrow for those of you that are on section 14.",
+   "pt": "Amanhã teremos outra prova para quem está na seção 14."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm sorry, but I can't talk right now. I have a class to run.",
+   "pt": "Desculpe, mas não posso conversar agora. Tenho uma aula para dar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I understand you have something for me.",
+   "pt": "Pelo que sei, você tem algo para mim."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yes. Here you are.",
+   "pt": "Sim. Aqui está."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Yes, but I don't have it with me right now.",
+   "pt": "Sim, mas não estou com isso agora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You.",
+   "pt": "Você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm sorry, but I have a class to run. Please don't disturb me.",
+   "pt": "Desculpe, mas tenho uma aula para dar. Por favor, não me atrapalhe."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You shouldn't be here. Vree doesn't like to be bothered at night. This is the time we meditate.",
+   "pt": "Você não devia estar aqui. Vree não gosta de ser incomodada à noite. É o horário em que meditamos."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "We are meditating. Please leave. Come back in the morning.",
+   "pt": "Estamos meditando. Por favor, saia. Volte de manhã."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Leave us.",
+   "pt": "Deixe-nos."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Have some respect. Don't bother someone while they're meditating.",
+   "pt": "Tenha um pouco de respeito. Não incomode quem está meditando."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You Initiates have a lot to learn. Please leave.",
+   "pt": "Vocês, Iniciantes, têm muito o que aprender. Por favor, saiam."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me incomode."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We are not available during the night. Please see us in the morning.",
+   "pt": "Não atendemos durante a noite. Procure-nos de manhã."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It's night. You should be in bed, unless you have guard duty, in which case you should be at your post.",
+   "pt": "É noite. Você devia estar na cama, a menos que esteja de guarda, e nesse caso devia estar no seu posto."
+  },
+  {
+   "i": 19,
+   "n": 200,
+   "som": "",
+   "en": "Hello Initiate. How may I help you?",
+   "pt": "Olá, Iniciante. Em que posso ajudar?"
+  },
+  {
+   "i": 20,
+   "n": 201,
+   "som": "",
+   "en": "I understand you have something for me?",
+   "pt": "Pelo que sei, você tem algo para mim?"
+  },
+  {
+   "i": 21,
+   "n": 202,
+   "som": "",
+   "en": "Yes, here you are.",
+   "pt": "Sim, aqui está."
+  },
+  {
+   "i": 22,
+   "n": 203,
+   "som": "",
+   "en": "Yes, but I don't have it with me right now.",
+   "pt": "Sim, mas não estou com isso agora."
+  },
+  {
+   "i": 23,
+   "n": 204,
+   "som": "",
+   "en": "Me? Nope, sorry. You must have me mistaken for someone else.",
+   "pt": "Eu? Não, desculpe. Você deve estar me confundindo com outra pessoa."
+  },
+  {
+   "i": 24,
+   "n": 205,
+   "som": "",
+   "en": "Uk.",
+   "pt": "Uk."
+  },
+  {
+   "i": 25,
+   "n": 206,
+   "som": "",
+   "en": "Thank you very much. It was nice of you to drop these off.",
+   "pt": "Muito obrigada. Foi gentil da sua parte trazer isto."
+  },
+  {
+   "i": 26,
+   "n": 207,
+   "som": "",
+   "en": "Um, thank you. Are you okay? Well anyway, it was nice of you to drop these off.",
+   "pt": "Hum, obrigada. Você está bem? Enfim, foi gentil da sua parte trazer isto."
+  },
+  {
+   "i": 27,
+   "n": 208,
+   "som": "",
+   "en": "My research would have been delayed without them. It's good to see we have such a trustworthy Initiate.\r\n I knew getting an outsider wouldn't be a bad decision. If you go see Michael he will have something for you.",
+   "pt": "A minha pesquisa teria atrasado sem isto. É bom ver que temos uma pessoa tão confiável entre os Iniciantes. Eu sabia que aceitar alguém de fora não seria uma má decisão. Se você falar com Michael, ele terá algo para você."
+  },
+  {
+   "i": 28,
+   "n": 301,
+   "som": "",
+   "en": "Greetings.  I have not seen you here before, are you lost?\r\n May I be of service?",
+   "pt": "Saudações. Nunca vi você por aqui. Você se perdeu? Posso ajudar em algo?"
+  },
+  {
+   "i": 29,
+   "n": 302,
+   "som": "",
+   "en": "Uh......",
+   "pt": "Hã......"
+  },
+  {
+   "i": 30,
+   "n": 303,
+   "som": "",
+   "en": "Could you direct me to the library?",
+   "pt": "Pode me indicar onde fica a biblioteca?"
+  },
+  {
+   "i": 31,
+   "n": 304,
+   "som": "",
+   "en": "I am looking for Vree.",
+   "pt": "Estou procurando Vree."
+  },
+  {
+   "i": 32,
+   "n": 305,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 33,
+   "n": 306,
+   "som": "",
+   "en": "If I was lost I wouldn't be asking an idiot like you for help!",
+   "pt": "Se eu precisasse de ajuda, não pediria a um idiota como você!"
+  },
+  {
+   "i": 34,
+   "n": 307,
+   "som": "",
+   "en": "I can't believe the kind of people we accept as initiates these\r\n days.  God help us.",
+   "pt": "Não acredito no tipo de gente que aceitamos como iniciantes hoje em dia. Deus nos ajude."
+  },
+  {
+   "i": 35,
+   "n": 308,
+   "som": "",
+   "en": "This is the library.  Here we keep records of all technical data on\r\n weaponry and technology, and, of course, the history of the Brotherhood.",
+   "pt": "Esta é a biblioteca. Aqui guardamos os registros de todos os dados técnicos sobre armamentos e tecnologia e, claro, a história da Irmandade."
+  },
+  {
+   "i": 36,
+   "n": 309,
+   "som": "",
+   "en": "I need a water-chip repaired.  Can you help me?",
+   "pt": "Preciso de um chip de água consertado. Você pode me ajudar?"
+  },
+  {
+   "i": 37,
+   "n": 310,
+   "som": "",
+   "en": "I'd like to know more about the weapons you make here.",
+   "pt": "Gostaria de saber mais sobre as armas que vocês fazem aqui."
+  },
+  {
+   "i": 38,
+   "n": 311,
+   "som": "",
+   "en": "Is this the place where I would find holo-disks?",
+   "pt": "É aqui que eu encontraria holodiscos?"
+  },
+  {
+   "i": 39,
+   "n": 312,
+   "som": "",
+   "en": "Nevermind, thank you for your time.",
+   "pt": "Deixa pra lá, agradeço pelo seu tempo."
+  },
+  {
+   "i": 40,
+   "n": 313,
+   "som": "",
+   "en": "I'm looking for a big gun to improve my people-killing skills.",
+   "pt": "Estou procurando uma arma pesada para melhorar a minha habilidade de matar gente."
+  },
+  {
+   "i": 41,
+   "n": 314,
+   "som": "",
+   "en": "I am Vree's assistant.  Vree is over there.",
+   "pt": "Sou assistente de Vree. Vree está logo ali."
+  },
+  {
+   "i": 42,
+   "n": 315,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 43,
+   "n": 316,
+   "som": "",
+   "en": "What is it you do as Vree's assistant?",
+   "pt": "O que você faz como assistente de Vree?"
+  },
+  {
+   "i": 44,
+   "n": 317,
+   "som": "",
+   "en": "My area of expertise is the history of the Brotherhood.  It sounds\r\n like a manufacturing problem, perhaps you should ask Vree?",
+   "pt": "A minha área de especialidade é a história da Irmandade. Parece um problema de fabricação; talvez você deva perguntar a Vree."
+  },
+  {
+   "i": 45,
+   "n": 318,
+   "som": "",
+   "en": "I thought the scribes knew this kind of stuff.",
+   "pt": "Achei que os Escribas soubessem esse tipo de coisa."
+  },
+  {
+   "i": 46,
+   "n": 319,
+   "som": "",
+   "en": "I'd like to know about the Brotherhood's history.",
+   "pt": "Gostaria de saber sobre a história da Irmandade."
+  },
+  {
+   "i": 47,
+   "n": 320,
+   "som": "",
+   "en": "Lotta help you are!",
+   "pt": "Grande ajuda você é, hein!"
+  },
+  {
+   "i": 48,
+   "n": 321,
+   "som": "",
+   "en": "OK, thanks for your help.",
+   "pt": "Certo, agradeço a ajuda."
+  },
+  {
+   "i": 49,
+   "n": 322,
+   "som": "",
+   "en": "You must speak with Vree, the head scribe, about that.  I have more\r\n important things to do.",
+   "pt": "Você precisa falar com Vree, a Escriba-Chefe, sobre isso. Tenho coisas mais importantes a fazer."
+  },
+  {
+   "i": 50,
+   "n": 323,
+   "som": "",
+   "en": "I will go ask Vree.",
+   "pt": "Vou perguntar a Vree."
+  },
+  {
+   "i": 51,
+   "n": 324,
+   "som": "",
+   "en": "More important things to do?  Like what?",
+   "pt": "Coisas mais importantes? Como o quê?"
+  },
+  {
+   "i": 52,
+   "n": 325,
+   "som": "",
+   "en": "You don't consider the Brotherhood's weaponry to be important?",
+   "pt": "Você não considera importante o armamento da Irmandade?"
+  },
+  {
+   "i": 53,
+   "n": 326,
+   "som": "",
+   "en": "We have many holo-disks here in the library.  They are divided\r\n between history, technology and weapon design.",
+   "pt": "Temos muitos holodiscos aqui na biblioteca. Eles são divididos entre história, tecnologia e projeto de armas."
+  },
+  {
+   "i": 54,
+   "n": 327,
+   "som": "",
+   "en": "I would like to see a holo-disk on your technology.",
+   "pt": "Gostaria de ver um holodisco sobre a sua tecnologia."
+  },
+  {
+   "i": 55,
+   "n": 328,
+   "som": "",
+   "en": "I would like to see a holo-disk on weapon design.",
+   "pt": "Gostaria de ver um holodisco sobre projeto de armas."
+  },
+  {
+   "i": 56,
+   "n": 329,
+   "som": "",
+   "en": "I would like to see a holo-disk on the Brotherhood's history.",
+   "pt": "Gostaria de ver um holodisco sobre a história da Irmandade."
+  },
+  {
+   "i": 57,
+   "n": 330,
+   "som": "",
+   "en": "I was sent here to ask Vree about the history of the Brotherhood.",
+   "pt": "Mandaram-me aqui para perguntar a Vree sobre a história da Irmandade."
+  },
+  {
+   "i": 58,
+   "n": 331,
+   "som": "",
+   "en": "My area of specialty is the Brotherhood's history.  It seems that\r\n some people around here have forgotten the importance of our history.",
+   "pt": "A minha área de especialidade é a história da Irmandade. Parece que algumas pessoas por aqui esqueceram a importância da nossa história."
+  },
+  {
+   "i": 59,
+   "n": 332,
+   "som": "",
+   "en": "What can you tell me about the Brotherhood's history?",
+   "pt": "O que você pode me contar sobre a história da Irmandade?"
+  },
+  {
+   "i": 60,
+   "n": 333,
+   "som": "",
+   "en": "What could be more important than history?",
+   "pt": "O que poderia ser mais importante que a história?"
+  },
+  {
+   "i": 61,
+   "n": 334,
+   "som": "",
+   "en": "Must be near your time of the month, huh?",
+   "pt": "Deve estar chegando naqueles dias, hein?"
+  },
+  {
+   "i": 62,
+   "n": 335,
+   "som": "",
+   "en": "I'd like to ask somebody about weapons.",
+   "pt": "Gostaria de perguntar a alguém sobre armas."
+  },
+  {
+   "i": 63,
+   "n": 336,
+   "som": "",
+   "en": "Like keeping the history of the Brotherhood.  It seems some people\r\n around here have forgotten just how important our history is.",
+   "pt": "Como preservar a história da Irmandade. Parece que algumas pessoas por aqui esqueceram o quanto a nossa história é importante."
+  },
+  {
+   "i": 64,
+   "n": 337,
+   "som": "",
+   "en": "Vree seems to think that the research of new weaponry and the\r\n information gathered from Mutant autopsies is more important than our\r\n history.  She has forgotten that our history is a vital part of our lives.\r\n It has gotten so bad that many of the new initiates don't even know who\r\n Roger Maxson is or what exactly he did for us.",
+   "pt": "Vree parece achar que a pesquisa de armamentos novos e as informações colhidas nas autópsias de mutantes são mais importantes que a nossa história. Ela esqueceu que a nossa história é parte vital das nossas vidas. A situação ficou tão ruim que muitos dos novos iniciantes nem sabem quem foi Roger Maxson, nem o que exatamente ele fez por nós."
+  },
+  {
+   "i": 65,
+   "n": 338,
+   "som": "",
+   "en": "I'd like to learn more about the Brotherhood's history.  Do you have\r\n any information you can give me?",
+   "pt": "Gostaria de saber mais sobre a história da Irmandade. Você tem alguma informação para me dar?"
+  },
+  {
+   "i": 66,
+   "n": 339,
+   "som": "",
+   "en": "Hmmm, it looks like Vree is the person I want to talk to. Good Bye.",
+   "pt": "Hum, parece que Vree é a pessoa com quem quero falar. Tchau."
+  },
+  {
+   "i": 67,
+   "n": 341,
+   "som": "",
+   "en": "It sounds like Vree's got the right idea!  Who needs to know this\r\n garbage anyway!?!",
+   "pt": "Parece que Vree tem a ideia certa! Quem precisa saber dessa porcaria, afinal!?!"
+  },
+  {
+   "i": 68,
+   "n": 342,
+   "som": "",
+   "en": "I agree that history is important, but new technology and better\r\n weapons is what I'm looking for.",
+   "pt": "Concordo que a história é importante, mas o que procuro é tecnologia nova e armas melhores."
+  },
+  {
+   "i": 69,
+   "n": 343,
+   "som": "",
+   "en": "You need to speak with Vree about things of that nature.",
+   "pt": "Você precisa falar com Vree sobre assuntos desse tipo."
+  },
+  {
+   "i": 70,
+   "n": 344,
+   "som": "",
+   "en": "These are things that only Scribes and Paladins have access to.\r\n Vree may be able to help you.",
+   "pt": "Isso é coisa a que só Escribas e Paladinos têm acesso. Vree talvez possa ajudar."
+  },
+  {
+   "i": 71,
+   "n": 345,
+   "som": "",
+   "en": "Thank you, I'll go ask Vree.",
+   "pt": "Valeu, vou perguntar a Vree."
+  },
+  {
+   "i": 72,
+   "n": 346,
+   "som": "",
+   "en": "Is there any holo-disks that I can have access to?",
+   "pt": "Existe algum holodisco a que eu possa ter acesso?"
+  },
+  {
+   "i": 73,
+   "n": 347,
+   "som": "",
+   "en": "You're obviously not the right person to be talking to. Good Bye.",
+   "pt": "Obviamente você não é a pessoa certa para conversar. Tchau."
+  },
+  {
+   "i": 74,
+   "n": 348,
+   "som": "",
+   "en": "Well, it's good to see someone interested in our great history.\r\n Unlike others around here.  Here you go. This is a disk of some of our earliest writings.",
+   "pt": "Bem, é bom ver alguém interessado na nossa grande história. Ao contrário de outros por aqui. Tome. Este é um disco com alguns dos nossos primeiros escritos."
+  },
+  {
+   "i": 75,
+   "n": 349,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 76,
+   "n": 350,
+   "som": "",
+   "en": "I don't care about this crap.  Thanks for nothing.",
+   "pt": "Não me importo com essa porcaria. Valeu por nada."
+  },
+  {
+   "i": 77,
+   "n": 351,
+   "som": "",
+   "en": "Our history is available to everyone.  So that they may learn of our\r\n great history...Not that any one ever looks at them.",
+   "pt": "A nossa história está disponível para todos. Para que possam conhecer a nossa grande história... Não que alguém algum dia olhe para eles."
+  },
+  {
+   "i": 78,
+   "n": 352,
+   "som": "",
+   "en": "I would like to see anything you have on the Brother's history.",
+   "pt": "Gostaria de ver tudo o que você tiver sobre a história da Irmandade."
+  },
+  {
+   "i": 79,
+   "n": 353,
+   "som": "",
+   "en": "Really? I don't care either, just show me the guns.",
+   "pt": "Sério? Eu também não ligo, só me mostre as armas."
+  },
+  {
+   "i": 80,
+   "n": 354,
+   "som": "",
+   "en": "Greetings.  I have not seen you here before, are you lost?  May I be\r\n of service?",
+   "pt": "Saudações. Nunca vi você por aqui. Você se perdeu? Posso ajudar em algo?"
+  },
+  {
+   "i": 81,
+   "n": 355,
+   "som": "",
+   "en": "Uh......",
+   "pt": "Hã......"
+  },
+  {
+   "i": 82,
+   "n": 356,
+   "som": "",
+   "en": "Could you direct me to the library?",
+   "pt": "Pode me indicar onde fica a biblioteca?"
+  },
+  {
+   "i": 83,
+   "n": 357,
+   "som": "",
+   "en": "I was sent here to speak with Vree about the Brotherhood's history.",
+   "pt": "Mandaram-me aqui para falar com Vree sobre a história da Irmandade."
+  },
+  {
+   "i": 84,
+   "n": 358,
+   "som": "",
+   "en": "If I was lost I wouldn't be asking an idiot like you for help!",
+   "pt": "Se eu precisasse de ajuda, não pediria a um idiota como você!"
+  },
+  {
+   "i": 85,
+   "n": 359,
+   "som": "",
+   "en": "You didn't get far with that did you?  Vree is to busy with her\r\n \"experiments\" to care about history any more.",
+   "pt": "Não chegou longe com isso, não é? Vree está ocupada demais com os \"experimentos\" dela para se importar com história."
+  },
+  {
+   "i": 86,
+   "n": 360,
+   "som": "",
+   "en": "Well, then who can I talk to about the history of the Brotherhood?",
+   "pt": "Bem, então com quem posso falar sobre a história da Irmandade?"
+  },
+  {
+   "i": 87,
+   "n": 361,
+   "som": "",
+   "en": "Yeah, the Brotherhood seems to be filled with idiots.",
+   "pt": "É, a Irmandade parece estar cheia de idiotas."
+  },
+  {
+   "i": 88,
+   "n": 362,
+   "som": "",
+   "en": "Neither do I.  Good Bye.",
+   "pt": "Eu também não. Tchau."
+  },
+  {
+   "i": 89,
+   "n": 363,
+   "som": "",
+   "en": "I will not talk with you.",
+   "pt": "Não vou conversar com você."
+  },
+  {
+   "i": 90,
+   "n": 364,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Como posso ajudar?"
+  },
+  {
+   "i": 91,
+   "n": 365,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 92,
+   "n": 366,
+   "som": "",
+   "en": "Could you tell me about the Brotherhood's history.",
+   "pt": "Pode me falar sobre a história da Irmandade?"
+  },
+  {
+   "i": 93,
+   "n": 367,
+   "som": "",
+   "en": "Sorry, I thought you were someone else.  Good bye.",
+   "pt": "Desculpe, achei que você fosse outra pessoa. Tchau."
+  },
+  {
+   "i": 94,
+   "n": 368,
+   "som": "",
+   "en": "I am Vree's assistant.",
+   "pt": "Sou assistente de Vree."
+  },
+  {
+   "i": 95,
+   "n": 369,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 96,
+   "n": 370,
+   "som": "",
+   "en": "What is it you do as Vree's assistant?",
+   "pt": "O que você faz como assistente de Vree?"
+  },
+  {
+   "i": 97,
+   "n": 371,
+   "som": "",
+   "en": "Well, it's good to see someone interested in our great history.\r\n Unlike others around here.  Here you go. This is a disk of some of our earliest writings.",
+   "pt": "Bem, é bom ver alguém interessado na nossa grande história. Ao contrário de outros por aqui. Tome. Este é um disco com alguns dos nossos primeiros escritos."
+  },
+  {
+   "i": 98,
+   "n": 372,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 99,
+   "n": 373,
+   "som": "",
+   "en": "I don't care about this crap.  Thanks for nothing.",
+   "pt": "Não me importo com essa porcaria. Valeu por nada."
+  },
+  {
+   "i": 100,
+   "n": 374,
+   "som": "",
+   "en": "I gave you the disk with some of our early writings on it.  Just\r\n load it up into your PIPBoy 2000 and you will be able to read it.",
+   "pt": "Eu lhe dei o disco com alguns dos nossos primeiros escritos. É só carregá-lo no seu Pip-Boy 2000 e você poderá lê-lo."
+  },
+  {
+   "i": 101,
+   "n": 375,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 102,
+   "n": 376,
+   "som": "",
+   "en": "I don't care about this crap.  Thanks for nothing.",
+   "pt": "Não me importo com essa porcaria. Valeu por nada."
+  },
+  {
+   "i": 103,
+   "n": 377,
+   "som": "",
+   "en": "I don't like your attitude, and I choose not to talk to you.",
+   "pt": "Não gosto da sua atitude e prefiro não conversar com você."
+  },
+  {
+   "i": 104,
+   "n": 378,
+   "som": "",
+   "en": "So be it. Good bye!",
+   "pt": "Que seja. Tchau!"
+  },
+  {
+   "i": 105,
+   "n": 379,
+   "som": "",
+   "en": "I'm sorry, I was very rude and I apologize.",
+   "pt": "Desculpe, fui muito rude e peço desculpas."
+  },
+  {
+   "i": 106,
+   "n": 380,
+   "som": "",
+   "en": "I accept your apology.  Now how can I help you? ",
+   "pt": "Aceito as suas desculpas. Agora, como posso ajudar?"
+  },
+  {
+   "i": 107,
+   "n": 381,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 108,
+   "n": 382,
+   "som": "",
+   "en": "Could you tell me about the Brotherhood's history.",
+   "pt": "Pode me falar sobre a história da Irmandade?"
+  },
+  {
+   "i": 109,
+   "n": 383,
+   "som": "",
+   "en": "Sorry, I thought you were someone else.  Good bye.",
+   "pt": "Desculpe, achei que você fosse outra pessoa. Tchau."
+  },
+  {
+   "i": 110,
+   "n": 384,
+   "som": "",
+   "en": "I am Vree's assistant.  Vree is in the Learning Center.",
+   "pt": "Sou assistente de Vree. Vree está no Centro de Aprendizado."
+  },
+  {
+   "i": 111,
+   "n": 400,
+   "som": "",
+   "en": "You see an instructor for the Brotherhood Initiates.",
+   "pt": "Você vê um instrutor dos Iniciantes da Irmandade."
+  }
+ ]
+}

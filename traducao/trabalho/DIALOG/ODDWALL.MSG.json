@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/ODDWALL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "There is something odd about one of the east walls.",
+   "pt": "Há algo estranho em uma das paredes do leste."
+  }
+ ]
+}

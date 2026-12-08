@@ -1,0 +1,54 @@
+{
+ "arquivo": "CUTS/NAR_9.TXT",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 1,
+   "som": "1",
+   "en": "It is done.",
+   "pt": "Está feito."
+  },
+  {
+   "i": 1,
+   "n": 2,
+   "som": "2",
+   "en": "Vault Thirteen belongs to the Unity and the Master.",
+   "pt": "O Refúgio Treze pertence à Unidade e ao Mestre."
+  },
+  {
+   "i": 2,
+   "n": 3,
+   "som": "3",
+   "en": "Your knowledge of the Vault defenses saved many mutant lives during the attack.",
+   "pt": "O seu conhecimento das defesas do Refúgio salvou muitas vidas mutantes durante o ataque."
+  },
+  {
+   "i": 3,
+   "n": 4,
+   "som": "4",
+   "en": "You personally made the final kill when you took the life of the Overseer.",
+   "pt": "Foi você quem deu o golpe final, ao tirar a vida do Supervisor."
+  },
+  {
+   "i": 4,
+   "n": 5,
+   "som": "5",
+   "en": "You will certainly become one of the finest soldiers for the Unity, and your skills will see you rewarded often in the future.",
+   "pt": "Você certamente vai se tornar um dos melhores soldados da Unidade, e as suas habilidades serão recompensadas muitas vezes no futuro."
+  },
+  {
+   "i": 5,
+   "n": 6,
+   "som": "6",
+   "en": "You are happy.",
+   "pt": "Você está feliz."
+  },
+  {
+   "i": 6,
+   "n": 7,
+   "som": "7",
+   "en": "But there remains the tiniest doubt of what could have been...",
+   "pt": "Mas resta uma pequena dúvida sobre o que poderia ter sido..."
+  }
+ ]
+}

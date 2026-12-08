@@ -1,0 +1,7 @@
+{100}{}{Parece a porta da Sala de Controle dos Tanques.}
+{101}{}{A porta está trancada eletronicamente.}
+{102}{}{Você destranca a porta.}
+{103}{}{Você causa um curto-circuito na trava eletrônica, selando a porta. Fazer o quê.}
+{104}{}{A porta já está destrancada.}
+{105}{}{Sem sorte. Você precisará usar Gazuas Eletrônicas aqui.}
+{106}{}{Você mexe na fechadura, mas ainda não consegue contornar o código. É preciso continuar tentando!}

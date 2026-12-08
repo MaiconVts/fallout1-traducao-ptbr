@@ -1,0 +1,516 @@
+{
+ "arquivo": "DIALOG/KYLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Kyle.",
+   "pt": "Você vê Kyle."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Knight.",
+   "pt": "Você vê um Cavaleiro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Ahh...So you're the one, huh?",
+   "pt": "Ahh... Então é você, hein?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Well, who are you?",
+   "pt": "Bom, quem é você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing. It's just that no one has ever made it back from the\r\n Ancient Order.",
+   "pt": "Nada. É que ninguém nunca voltou da Ordem Antiga."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What? Then why did they send me down there?",
+   "pt": "O quê? Então por que me mandaram para lá?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "It was difficult, but not impossible.",
+   "pt": "Foi difícil, mas não impossível."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Heh, heh. I guess they just wanted to get rid of ya, huh?\r\n Well, the jokes on them.",
+   "pt": "Heh, heh. Acho que só queriam se livrar de você, hein? Bom, a piada é com eles."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yeah. Say, what do you do here?",
+   "pt": "É. Aliás, o que você faz aqui?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, the only reason I joined was to get some power armor.",
+   "pt": "Bom, a única razão de eu ter entrado foi conseguir uma Armadura Potente."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Screw all you guys. I'm leaving.",
+   "pt": "Danem-se todos vocês. Eu estou indo embora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I fix stuff, run maintenance checks, that sort of crap.",
+   "pt": "Eu conserto coisas, faço as vistorias de manutenção, esse tipo de porcaria."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Could you fix a water chip?",
+   "pt": "Você consegue consertar um chip de água?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What kind of \"stuff\"?",
+   "pt": "Que tipo de \"coisas\"?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That sounds like a real good time. I'll see ya later.",
+   "pt": "Parece uma diversão e tanto. A gente se vê."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Power armor and anything else that needs fixin'.",
+   "pt": "Armadura Potente e qualquer outra coisa que precise de conserto."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "How can I get my hands on some power armor?",
+   "pt": "Como eu consigo pôr as mãos numa Armadura Potente?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'd give ya this power armor right here, but it's missing it's\r\n Systolic Motivator. It's useless without it.",
+   "pt": "Eu daria esta Armadura Potente aqui mesmo pra você, mas falta o Motivador Sistólico. Sem ele é inútil."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Where could someone get one of those?",
+   "pt": "Onde alguém consegue um desses?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well, thanks anyway.",
+   "pt": "Bom, valeu mesmo assim."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, they've got more than enough up in the supply room, but\r\n Michael and his damn forms say that this particular suit isn't up to\r\n specs. Damn bureaucrats.",
+   "pt": "Bom, no almoxarifado lá em cima tem de sobra, mas o Michael e os malditos formulários dele dizem que essa armadura em particular não atende às especificações. Burocratas malditos."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What do you mean, not up to specs?",
+   "pt": "Como assim, não atende às especificações?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "So if I brought you a Systolic Motivator, would you fix it for\r\n me?",
+   "pt": "Então, se eu trouxer um Motivador Sistólico, você conserta pra mim?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You see this eye-piece right here? I had to re-solder it in\r\n place, and it don't look as pretty as it needs to for inspection, I\r\n guess.",
+   "pt": "Está vendo esta lente aqui? Tive que soldar de novo no lugar, e não ficou tão bonito quanto precisa para a inspeção, pelo jeito."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You're right. That looks like crap. I wouldn't be caught\r\n dead in that power armor.",
+   "pt": "Você tem razão. Isso está horrível. Eu jamais usaria essa Armadura Potente."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Get the hell out of here, buddy.",
+   "pt": "Dá o fora daqui, amigo."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Whoa, wait a minute there, fella, that would take a good\r\n coupla hours. I'd loan you a manual and my tools, but you'd hafta\r\n repair it yourself.",
+   "pt": "Opa, espera aí um minuto, camarada, isso levaria umas boas duas horas. Eu emprestaria um manual e as minhas ferramentas, mas você mesmo teria que consertar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Well, besides Michael, where else could I get one?",
+   "pt": "Bom, além do Michael, onde mais eu consigo um?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That's fair. I'll be back.",
+   "pt": "Justo. Eu volto."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Heh, well, Rhombus has a couple of 'em. I wouldn't ask him\r\n for one, though. Only \"the Honored\" are supposed to wear these here\r\n power suits. Besides, I think he has an unnatural attachment to them.",
+   "pt": "Heh, bom, o Rhombus tem uns dois. Eu não pediria um a ele, não. Só \"os Honrados\" podem usar essas armaduras potentes por aqui. Além disso, acho que ele tem um apego nada natural a elas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hmm. Okay, thanks a lot.",
+   "pt": "Hmm. Ok, valeu demais."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I don't think so. Don't even know what one is.",
+   "pt": "Acho que não. Nem sei o que é isso."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thanks anyway.",
+   "pt": "Valeu mesmo assim."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What kind of weak mechanic are you, can't even fix a water\r\n chip?",
+   "pt": "Que tipo de mecânico fraco é você, que nem consegue consertar um chip de água?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "How can I get some power armor without studying for a hundred\r\n years?",
+   "pt": "Como eu consigo uma Armadura Potente sem estudar por cem anos?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "The moniker's Kyle. I've never met a myth before.",
+   "pt": "O apelido é Kyle. Nunca conheci um mito antes."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What's that supposed to mean?",
+   "pt": "O que isso quer dizer?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Neither have I. I'll see you around.",
+   "pt": "Nem eu. A gente se vê por aí."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "To hear Maxson's stories you'd think it was the ninth level\r\n of hell.",
+   "pt": "Pelas histórias do Maxson, até parece que era o nono círculo do inferno."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Maxson? General Maxson?",
+   "pt": "Maxson? O General Maxson?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Not General Maxson, his grandfather, Roger Maxson. I heard you\r\n brought back a disk that told what happened to the guys who rebelled\r\n against him and went down there to recover the lost technology.",
+   "pt": "Não o General Maxson, o avô dele, Roger Maxson. Ouvi dizer que você trouxe um disco que contava o que aconteceu com os caras que se rebelaram contra ele e foram lá embaixo recuperar a tecnologia perdida."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yeah, I guess I did. I'm ",
+   "pt": "É, acho que trouxe. Eu sou "
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": ", who're you?",
+   "pt": ", e você, quem é?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'd rather not talk about it.",
+   "pt": "Prefiro não falar sobre isso."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yeah, lousy bastards. I can't believe they sent you down there\r\n like that.",
+   "pt": "É, desgraçados. Não acredito que mandaram você lá embaixo daquele jeito."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "And all they gave me for my trouble was a handful of ammo!",
+   "pt": "E tudo o que me deram pelo trabalho foi um punhado de munição!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Hey, initiate, got anything for me?",
+   "pt": "Ei, iniciante, trouxe alguma coisa pra mim?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "No, I told them you sent me and he wouldn't give me the part.",
+   "pt": "Não, eu disse que foi você que me mandou e ele não quis me dar a peça."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No I haven't even looked into it yet.",
+   "pt": "Não, nem comecei a procurar ainda."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "No luck yet.",
+   "pt": "Sem sorte ainda."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "No shit. And here I thought you was smart. I told ya that guy\r\n had official forms for brains.",
+   "pt": "Não brinca. E eu aqui achando que você tinha miolo. Eu avisei que aquele cara tinha formulários no lugar do cérebro."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Watch who you call an idiot.",
+   "pt": "Cuidado com quem você chama de idiota."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I was just tryin' to talk it out of Michael.",
+   "pt": "Eu só estava tentando convencer o Michael."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What can I do if Michael won't give it to me.",
+   "pt": "O que eu posso fazer se o Michael não quer me dar?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'm going.",
+   "pt": "Estou indo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Wella... I got to give you credit for that. But I think you blew\r\n your chances with getting it from the supply room. You'll just have to\r\n find another way to get it. Or find yourself Power Armor somewares else.",
+   "pt": "Bom... Tenho que reconhecer o mérito. Mas acho que você perdeu a chance de conseguir no almoxarifado. Vai ter que achar outro jeito. Ou arrumar uma Armadura Potente em outro lugar."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "OK, see you later.",
+   "pt": "Ok, até mais."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Where else can I dig one up?",
+   "pt": "Onde mais eu posso conseguir uma?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Good luck.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Get lost, I'm busy.",
+   "pt": "Sai fora, estou ocupado."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Hello, were you able to get that part?",
+   "pt": "Olá, conseguiu aquela peça?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Yes. Here it is.",
+   "pt": "Consegui. Aqui está."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Yes, but I think I'll hold on to it a little while.",
+   "pt": "Sim, mas acho que vou ficar com ela mais um tempinho."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Great! Here just let me install this into the unit.",
+   "pt": "Ótimo! Espera aí que eu instalo isto na unidade."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "OK you're all set to go. Here take this manual. If you have any\r\n kind of aptitude with repairing things you should have no problem.\r\n Good Luck.",
+   "pt": "Pronto, está tudo certo. Pega este manual. Se você tiver alguma aptidão para consertar coisas, não vai ter problema. Boa sorte."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "After all that? Okay, just let me know when you want me to put\r\n it in. Then you can get started on repairing it.",
+   "pt": "Depois de tudo isso? Ok, só me avise quando quiser que eu instale. Aí você pode começar a consertar."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well, I don't know what to tell you. I guess you need to\r\n polish up your repair skills a little. I'll keep the unit here for ya.",
+   "pt": "Bom, não sei o que dizer. Acho que você precisa melhorar um pouco as suas habilidades de conserto. Eu guardo a unidade aqui pra você."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Ok. Thank you. Good bye.",
+   "pt": "Ok. Valeu. Tchau."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hello agin. Can I help you?",
+   "pt": "Olá de novo. Posso ajudar?"
+  },
+  {
+   "i": 72,
+   "n": 300,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "arquivo": "DIALOG/VANCE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Vance.",
+   "pt": "Você vê o Vance."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I buY stufF.",
+   "pt": "eU cOmpRo cOisAs."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What goes on in this building?",
+   "pt": "O que acontece neste prédio?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I've heard you've got what I need.  Can I score some?",
+   "pt": "Ouvi dizer que você tem o que eu preciso. Dá pra arranjar um pouco?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "The name's Vance, and that's all you need to know. Can I get you anything?",
+   "pt": "O nome é Vance, e isso é tudo que você precisa saber. Posso arranjar alguma coisa pra você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How should I know, if you don't tell me what you're selling?",
+   "pt": "Como é que eu vou saber, se você não me diz o que está vendendo?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Good to meet you Vance. What do you have to sell?",
+   "pt": "Prazer, Vance. O que você tem pra vender?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Empty",
+   "pt": "Vazio"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "If you don't already know, you shouldn't be here. Now leave.",
+   "pt": "Se você ainda não sabe, não devia estar aqui. Agora saia."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I GO WHEREVER I DAMN WELL PLEASE! GO TO HELL!",
+   "pt": "EU VOU AONDE EU BEM ENTENDER! VÁ PRO INFERNO!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "OK.  I'll leave.",
+   "pt": "Tá bom. Eu vou embora."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nevermind is right!  Now get out of here!",
+   "pt": "Isso mesmo, deixa pra lá! Agora saia daqui!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Make me... if you can, freak!",
+   "pt": "Me obrigue... se for capaz, aberração!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "OK OK... I'm leavin'.",
+   "pt": "Tá, tá... já estou indo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You seem OK.  Here's what I've got.",
+   "pt": "Você parece gente boa. Aqui está o que eu tenho."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "<Barter>",
+   "pt": "<Negociar>"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "O que posso fazer por você?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "want morE.",
+   "pt": "qUero maiS."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I would like to buy some more stuff.",
+   "pt": "Eu gostaria de comprar mais coisas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I don't like your kind.",
+   "pt": "Não gosto do seu tipo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Who are your friends over there?",
+   "pt": "Quem são os seus amigos ali?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Who are your firends in the back room?",
+   "pt": "Quem são os seus amigos no quarto dos fundos?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Just hangin' out.",
+   "pt": "Só passando o tempo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry to hear that.  Now leave.",
+   "pt": "Que pena ouvir isso. Agora saia."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "NO!",
+   "pt": "NÃO!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm leaving.",
+   "pt": "Estou indo embora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That's Justin and Chad.  They're here to make sure nobody causes any trouble.",
+   "pt": "Esses são o Justin e o Chad. Estão aqui pra garantir que ninguém cause problema."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "They look like a couple of pansies.",
+   "pt": "Parecem um par de bundões."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Nice to meet you guys.",
+   "pt": "Prazer em conhecer vocês."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I'm just going to hang out for a while, if it's all right with you guys.",
+   "pt": "Vou ficar por aqui um tempo, se vocês não se importarem."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Just some friends of mine.  That's all you need to know.  Don't ask too many questions.",
+   "pt": "Só uns amigos meus. Isso é tudo que você precisa saber. Não faça muitas perguntas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Very well. What do you have to sell?",
+   "pt": "Muito bem. O que você tem pra vender?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I know what you're doing here and I don't like it.",
+   "pt": "Eu sei o que vocês estão fazendo aqui e não gosto disso."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm just going to hang out for a while, if it's all right with you guys.",
+   "pt": "Vou ficar por aqui um tempo, se vocês não se importarem."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Let's get down to business.",
+   "pt": "Vamos ao que interessa."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "OK, whadda' you got?",
+   "pt": "Beleza, o que você tem?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I think I'll just hang out for a while.",
+   "pt": "Acho que vou ficar por aqui um tempo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You're not welcome here.  Now get outta' here!",
+   "pt": "Aqui não tem lugar pra você. Agora some!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'm going to send you to Hell where your kind belongs.",
+   "pt": "Vou mandar você pro inferno, que é o lugar do seu tipo."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sorry. Excuse me.",
+   "pt": "Desculpe. Com licença."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hey, calm down.  We just had a misunderstanding.  Let's talk.",
+   "pt": "Ei, calma. Foi só um mal-entendido. Vamos conversar."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't want any trouble, so I think it would be best if you leave before I do something you'll regret.",
+   "pt": "Não quero confusão, então acho melhor você ir embora antes que eu faça algo de que vai se arrepender."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "noooooooo!",
+   "pt": "nããããão!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "OhhKaay. I go.",
+   "pt": "Tááá bom. Eu ir."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I don't care what you think.",
+   "pt": "Não ligo pro que você pensa."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Don't use it all in one place.",
+   "pt": "Não gaste tudo num lugar só."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  }
+ ]
+}

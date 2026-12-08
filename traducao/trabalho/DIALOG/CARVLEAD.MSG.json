@@ -1,0 +1,397 @@
+{
+ "arquivo": "DIALOG/CARVLEAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the caravan leader.",
+   "pt": "Você vê o líder da caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Well, here we are. Here's your payment of ",
+   "pt": "Bem, chegamos. Aqui está o seu pagamento de "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " caps. [He pulls out an old dog-eared money bag and gives you the money.] You'll get another ",
+   "pt": " Tampas. [Ele tira uma velha bolsa de dinheiro toda amassada e lhe entrega o dinheiro.] Você receberá mais "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " caps if you return with us to the Hub. We'll rest here for a while, but don't go too far or the caravan will leave without you.",
+   "pt": " tampas se voltar conosco para o Hub. Vamos descansar aqui um pouco, mas não vá longe demais, ou a caravana parte sem você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Aaa... OK.",
+   "pt": "Aaa... Certo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "How long before the caravan leaves?",
+   "pt": "Quanto falta para a caravana partir?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What can you tell me about Junktown?",
+   "pt": "O que pode me contar sobre Junktown?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What can you tell me about the Boneyard?",
+   "pt": "O que pode me contar sobre o Boneyard?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What can you tell me about the Brotherhood of Steel?",
+   "pt": "O que pode me contar sobre a Irmandade do Aço?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I don't know if you'll understand this, but we leave in two hours or whenever you're ready.",
+   "pt": "Não sei se você vai entender isso, mas partimos em duas horas ou quando você quiser."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Um...",
+   "pt": "Hum..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "go. Gud.",
+   "pt": "ir. Bon."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Man, we're hiring dumb ones these days.",
+   "pt": "Cara, ultimamente a gente só contrata gente burra."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "We usually leave two hours after arrival.  There's nothing here we haven't seen before, though,\r\n so if you want to leave earlier we're ready whenever you are.",
+   "pt": "Costumamos partir duas horas depois de chegar. Mas não tem nada aqui que a gente já não tenha visto, então se quiser partir antes, estamos prontos quando você estiver."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I think I'll take a look around before we go.  See you later.",
+   "pt": "Acho que vou dar uma olhada por aí antes de irmos. Até mais."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "OK.  Let's head back to the Hub.  Nothing I want to see here either.",
+   "pt": "Certo. Vamos voltar para o Hub. Também não tem nada aqui que eu queira ver."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What can you tell me about Junktown?",
+   "pt": "O que pode me contar sobre Junktown?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What can you tell me about the Boneyard?",
+   "pt": "O que pode me contar sobre o Boneyard?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What can you tell me about the Brotherhood of Steel?",
+   "pt": "O que pode me contar sobre a Irmandade do Aço?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well, it's quite a bit like the Hub, really.  It has its share of problems: gangs,\r\n thugs, thieves, you know... the usual stuff.  All in all, it's my kind of town. [Laughs]",
+   "pt": "Bem, é bem parecida com o Hub, na verdade. Tem a sua cota de problemas: gangues, bandidos, ladrões, sabe como é... o de sempre. No geral, é o meu tipo de cidade. [Ri]"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "How long before the caravan leaves?",
+   "pt": "Quanto falta para a caravana partir?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I think I'll take a look around before we go.  See you later.",
+   "pt": "Acho que vou dar uma olhada por aí antes de irmos. Até mais."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "This part of the Boneyard is called Adytum.  The Boneyard is basically run by gangs. Kind of a rough area, so watch your step here. Adytum is run by the Regulators.  They're trying to hold this place together in light of all the gang wars. They're understandably suspicious of strangers, so if you haven't spoken to them yet I suggest you do before you start wandering around.",
+   "pt": "Esta parte do Boneyard se chama Adytum. O Boneyard é basicamente controlado por gangues. Uma área meio pesada, então cuidado por onde pisa. Adytum é governada pelos Regulators. Eles tentam manter o lugar inteiro diante de tantas guerras de gangues. Desconfiam de estranhos, o que é compreensível, então se você ainda não falou com eles, sugiro que fale antes de sair andando por aí."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Empty",
+   "pt": "Vazio"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "How long before the caravan leaves?",
+   "pt": "Quanto falta para a caravana partir?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I think I'll take a look around before we go.  See you later.",
+   "pt": "Acho que vou dar uma olhada por aí antes de irmos. Até mais."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Not much I can tell you about them.  The Brotherhood keeps to themselves for the most part. A lot of people give them a bad rap, but from what I can tell they're good people.  A little fanatical, maybe, but good guys.",
+   "pt": "Não tenho muito a dizer sobre eles. A Irmandade fica na dela na maior parte do tempo. Muita gente fala mal deles, mas pelo que vejo são boa gente. Um pouco fanáticos, talvez, mas bons sujeitos."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "How long before the caravan leaves?",
+   "pt": "Quanto falta para a caravana partir?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I think I'll take a look around before we go.  See you later.",
+   "pt": "Acho que vou dar uma olhada por aí antes de irmos. Até mais."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Are you ready to go?",
+   "pt": "Já podemos partir?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "go!",
+   "pt": "ir!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "No.  I'm still looking around.",
+   "pt": "Não. Ainda estou olhando por aí."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yeah.  We can go.",
+   "pt": "Sim. Podemos ir."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "This part of the Boneyard is call Adytum.  The Boneyard is basically run by gangs. Kind of a rough area, so watch your step here.",
+   "pt": "Esta parte do Boneyard se chama Adytum. O Boneyard é basicamente controlado por gangues. Uma área meio pesada, então cuidado por onde pisa."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "How long before the caravan leaves?",
+   "pt": "Quanto falta para a caravana partir?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I think I'll take a look around before we go.  See you later.",
+   "pt": "Acho que vou dar uma olhada por aí antes de irmos. Até mais."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "OK.  You made it. Here's your ",
+   "pt": "Certo. Você chegou. Aqui estão os seus "
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": " caps.  If you want more work, just go talk to the boss again.  I'd be more than happy to work with you again. I'll put in a good word for you with the boss. Take it easy.",
+   "pt": " Tampas. Se quiser mais trabalho, é só falar com o chefe de novo. Eu ficaria muito feliz em trabalhar com você outra vez. Vou falar bem de você para o chefe. Se cuida."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "bY bY.",
+   "pt": "tchau tchau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "See ya.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Hey, how's it goin'?",
+   "pt": "Ei, como vai?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "If you want more work, go check with the boss.",
+   "pt": "Se quiser mais trabalho, procure o chefe."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You got somethin's wrong with you?",
+   "pt": "Tem algo de errado com você?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You're a freakin' psycho!",
+   "pt": "Você é um psicopata!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I'm not working with you!",
+   "pt": "Não vou trabalhar com você!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "200",
+   "pt": "200"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "400",
+   "pt": "400"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "600",
+   "pt": "600"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What can you tell me about the Necropolis?",
+   "pt": "O que pode me contar sobre Necropolis?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Nasty freakin' place, man!",
+   "pt": "Lugar nojento, cara!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "The caravan has left.",
+   "pt": "A caravana partiu."
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "Hmmmpf...",
+   "pt": "Hmmmpf..."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "Hmm... I wish I could read.",
+   "pt": "Hmm... queria saber ler."
+  },
+  {
+   "i": 54,
+   "n": 300,
+   "som": "",
+   "en": "Mind your own business, would you?",
+   "pt": "Cuide da sua vida, está bem?"
+  },
+  {
+   "i": 55,
+   "n": 400,
+   "som": "",
+   "en": "I'm not paid to talk.",
+   "pt": "Não me pagam para conversar."
+  }
+ ]
+}

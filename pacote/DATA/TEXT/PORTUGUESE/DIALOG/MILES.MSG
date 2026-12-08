@@ -1,0 +1,54 @@
+{100}{}{Você vê Miles, o químico de Adytum.}
+{101}{}{Você vê um homem magro de jaleco branco.}
+{102}{}{Acho que ainda não nos conhecemos. Sou Miles. Em que posso ajudar?}
+{103}{}{Só estou dando uma olhada, valeu.}
+{104}{}{Com esse jaleco, você parece um cientista. O que você estuda?}
+{105}{}{Hã?}
+{106}{}{Bem, aproveite a estadia na nossa cidadezinha.}
+{107}{}{Sou químico. Eu faço principalmente espoleta e pólvora, para podermos reaproveitar os cartuchos de latão das balas. Mas também me aventuro com outros produtos químicos.}
+{108}{}{Então você faz as balas de Adytum.}
+{109}{}{Onde você consegue enxofre, nitrato de potássio e os outros produtos químicos?}
+{110}{}{Com que outros produtos químicos você trabalha?}
+{111}{}{Valeu pela informação.}
+{112}{}{Sim, embora quem de fato molda as balas seja o Smitty. Eu só recarrego os cartuchos de latão.}
+{113}{}{Mas os comerciantes do Hub lucram em cima de vocês e da cidade.}
+{114}{}{É raro encontrar alguém que aprecie química! Mas, respondendo à sua pergunta, parte dos materiais vem dos comerciantes do Hub. Outros eu mesmo produzo ou simplesmente encontro por aqui. Por exemplo, o esterco dos Brahmin é uma boa fonte, assim como algumas linhagens de fungos que eu cultivo.}
+{115}{}{Bem, venho tentando arranjar ácidos fortes para o Smitty usar em gravuras. Também estou tentando fazer alguns corantes e tintas permanentes. Mas sem tintas naturais, é difícil.}
+{116}{}{Quando quiser.}
+{117}{}{Ah, meu Deus. Receio que não possa ajudar.}
+{118}{}{Olá de novo. Posso ajudar?}
+{119}{}{Sim, bem, temos que ganhar a vida. Como as fazendas hidropônicas não estão funcionando, temos que comprar comida dos comerciantes, e as balas são a única coisa que temos para vender.}
+{120}{}{Eu poderia tentar conseguir as peças para consertar as fazendas hidropônicas.}
+{121}{}{Ah. Que pena.}
+{122}{}{Sério? Seria maravilhoso! Falta só um punhado de peças, mas tenho certeza de que, se você conseguir juntar as peças certas, poderemos ser autossuficientes! Sammael talvez possa ajudar.}
+{123}{}{Já achou as peças?}
+{124}{}{Sim, aqui estão.}
+{125}{}{Ainda não. Com quem mesmo eu devia falar sobre elas?}
+{126}{}{Você precisa falar com o Sammael. Durante o dia, costuma encontrá-lo numa tenda perto das fazendas.}
+{127}{}{[Miles examina as peças] São elas, mas parece que o Smitty vai ter que trabalhar um pouco nelas. Pode levá-las até ele?}
+{128}{}{Tenho outras coisas para resolver. Você mesmo não pode fazer isso?}
+{129}{}{Claro, volto depois que ele consertar.}
+{130}{}{Claro, agradeço por tê-las encontrado para nós.}
+{131}{}{E...}
+{132}{}{Sem problema.}
+{133}{}{Ah. Quase esqueci. Aqui está uma coisinha pelo seu trabalho. [Miles entrega algumas Tampas e alguns Stimpaks.]}
+{134}{}{Conseguiu levar as peças até o Smitty?}
+{135}{}{[Miles pega de você as peças consertadas] Parece que o Smitty fez um ótimo trabalho nelas. Obrigado pela ajuda, e aqui está uma coisinha pelo seu trabalho.}
+{136}{}{[Miles entrega algumas Tampas e alguns Stimpaks.]}
+{137}{}{Se um dia voltar por aqui, procure a mim e ao Smitty. Talvez possamos ajudar com alguns ajustes no seu equipamento. O Smitty faz maravilhas com certas armas, e eu posso ajudar com certos tipos de armadura.}
+{138}{}{Parece que você encontrou uma Armadura Potente. Já ouvi falar de um processo químico que eu poderia usar para endurecer a superfície da armadura. Só que me faltam algumas informações que me dariam as últimas pistas sobre a fórmula e os reagentes necessários. Ouvi dizer que a bibliotecária do Hub, a Sra. Stapleton, tem alguns diários e livros que podem ser úteis. Se você conseguisse trazê-los de lá, eu provavelmente poderia testar o processo na sua armadura.}
+{139}{}{Parece bom. Vou falar com a Sra. Stapleton.}
+{140}{}{Tenho coisa melhor a fazer do que buscar mais uma coisa para você.}
+{141}{}{Bem, se mudar de ideia, é só ir ver a Sra. Stapleton e depois voltar aqui.}
+{142}{}{Já teve a chance de ir ao Hub e visitar a Sra. Stapleton?}
+{143}{}{Sim, aqui estão os livros.}
+{144}{}{Ainda não.}
+{145}{}{[Miles pega os livros e começa a folheá-los.] Hmmmm. Sim, hmmmm. [Ele murmura sozinho por mais alguns minutos.] Bem, acho que consigo decifrar, mas a ligação leva um dia inteiro para acontecer. Tudo bem?}
+{146}{}{Sem problema.}
+{147}{}{Desculpe, não tenho tempo.}
+{148}{}{Bem, quando tiver tempo, volte e eu faço o processo na sua armadura.}
+{149}{}{[Miles pega a sua armadura.]}
+{150}{}{[Miles devolve a sua armadura, que parece reluzir um pouco mais do que antes.] Bem, acho que funcionou! Espero que ajude.}
+{151}{}{O que aconteceu com a sua Armadura Potente? Só posso ajudar se você tiver uma Armadura Potente.}
+{152}{}{Prazer em ver você, mas estou bem no meio de uma pesquisa.}
+{153}{}{Não há nada que eu possa fazer com esse tipo de armadura. Desculpe.}

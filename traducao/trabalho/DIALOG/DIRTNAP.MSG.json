@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/DIRTNAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing ghoul.",
+   "pt": "Você vê um necrótico resplandecente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "A dirt nap will be given if alterations are made. Last\r\n one here tried.",
+   "pt": "Uma soneca na terra será dada se houver alterações. O\r\n último que tentou ficou por aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The flow ends. So does your life.",
+   "pt": "O fluxo termina. E a sua vida também."
+  }
+ ]
+}

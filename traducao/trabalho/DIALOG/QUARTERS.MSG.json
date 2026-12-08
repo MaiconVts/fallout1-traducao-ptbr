@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/QUARTERS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hey, you shouldn't be in here Initiate.",
+   "pt": "Ei, você não deveria estar aqui, Iniciante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What are you doing in here.",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "These are the Paladins' quarters, leave.",
+   "pt": "Estes são os aposentos dos Paladinos, saia."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Please leave, you shouldn't be here.",
+   "pt": "Por favor, saia, você não deveria estar aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hey, no Initiates allowed in here.",
+   "pt": "Ei, Iniciantes não podem entrar aqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "There's no training at night.",
+   "pt": "Não há treinamento à noite."
+  },
+  {
+   "i": 6,
+   "n": 105,
+   "som": "",
+   "en": "Hey, these are not Initiate quarters.",
+   "pt": "Ei, estes não são os dormitórios dos Iniciantes."
+  }
+ ]
+}

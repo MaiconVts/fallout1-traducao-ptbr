@@ -1,0 +1,201 @@
+{
+ "arquivo": "DIALOG/RICHIE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Richie.",
+   "pt": "Você vê o Richie."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You're not supposed to do that. I'm gonna have to stop you!",
+   "pt": "Você não devia fazer isso. Vou ter que impedir você!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You're not supposed to be here. Do you realize I'm supposed to kill you?",
+   "pt": "Você não devia estar aqui. Sabe que eu devia matar você?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Your shift is over. I'm your replacement.",
+   "pt": "O seu turno acabou. Vim substituir você."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hub vault inspector. I'm here to inspect the vault. Move aside.",
+   "pt": "Inspeção de cofres do Hub. Vim inspecionar o cofre. Saia da frente."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Kid, fight it. End the cycle of violence now!",
+   "pt": "Garoto, resista a isso. Acabe com o ciclo de violência agora!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Who told you that! Mister, if you attack me, it'll be the biggest mistake of your life!",
+   "pt": "Quem contou isso a você! Se você me atacar, será o maior erro da sua vida!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hi kid! What's in the steel vault?",
+   "pt": "Oi, garoto! O que tem no cofre de aço?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Too late, punk. You're dead.",
+   "pt": "Tarde demais, moleque. Você morreu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh… yeah… runk…",
+   "pt": "Hã... é... runk..."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm not supposed to be talking to you! Scram!",
+   "pt": "Eu não devia estar falando com você! Fora!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's about time! It's hot in here! Boring too! If I didn't need this job to feed my family, I'd tell\r\n Lorenzo to stick it. See you tomorrow.",
+   "pt": "Já não era sem tempo! Está quente aqui! E entediante também! Se eu não precisasse deste emprego para alimentar a minha família, mandava o Lorenzo enfiar no... bem, deixa pra lá. Até amanhã."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm not supposed to leave this place and you're not supposed to be here. Get out!",
+   "pt": "Eu não devia sair deste lugar e você não devia estar aqui. Fora!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You Hub officials make me sick! Inspecting my bosses' vault! What's next, higher taxes? Can't a man\r\n earn an honest living anymore without you bureaucrats trying to control everything? One of these days we're\r\n going to take a stand. Yeah, one of these days the common man is going to give you fatcats a knee to the\r\n balls like you deserve. One of these days we'll get you real good… I can't wait… By the way, it's not meant\r\n personal. I know you're just doing your job. I'll get out of your face while you do your inspection. Bye.",
+   "pt": "Vocês, oficiais do Hub, me dão nojo! Inspecionando o cofre dos meus patrões! Qual é a próxima, mais impostos? Um homem não pode mais ganhar a vida honestamente sem vocês, burocratas, tentando controlar tudo? Um dia desses a gente vai se levantar. É, um dia desses o homem comum vai dar um joelhaço no meio das pernas de vocês, ricaços, como merecem. Um dia desses a gente vai pegar vocês de jeito... mal posso esperar... A propósito, não é nada pessoal. Sei que você só está fazendo o seu trabalho. Vou sair da sua frente enquanto faz a inspeção. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Don't give me this crap! Get outta here now or I'll have to shoot you!",
+   "pt": "Não me venha com essa merda! Dê o fora daqui agora ou vou ter que atirar em você!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Oh yeah. Well no one pushes around Richie Glowsteader and gets away with it!",
+   "pt": "Ah, é? Pois ninguém empurra o Richie Glowsteader e fica por isso mesmo!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh just about ten thousand Hub Bucks. Hope you weren't thinking of stealing it. I'd have to kill\r\n you. I almost killed someone once, so you don't want to mess with me!",
+   "pt": "Ah, uns dez mil Hub Bucks. Espero que não esteja pensando em roubar. Eu teria que matar você. Eu quase matei alguém uma vez, então não mexa comigo!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Man, you're stupid. Oh, sorry, I didn't mean to offend you. Now let's try this again. \"Yes\" means I\r\n blow your head off. \"No\" means you get your butt out of here. Which is it going to be?",
+   "pt": "Cara, que burrice a sua. Ah, desculpe, não quis ofender. Agora vamos tentar de novo. \"Sim\" significa que eu estouro a sua cabeça. \"Não\" significa que você some daqui. Qual vai ser?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ah . . . yes . . .",
+   "pt": "Ah... sim..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh… no…",
+   "pt": "Hã... não..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Runk! Runk!",
+   "pt": "Runk! Runk!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Man, I can't do it! It'd be like shooting a dumb animal. Just get outta here, okay?",
+   "pt": "Cara, não consigo! Seria como atirar num animal burro. Dê o fora daqui, tá?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That's good. Now run along now. I'm sure you might find someone to feed you…",
+   "pt": "Ótimo. Agora vá embora. Tenho certeza de que você acha alguém para alimentar você..."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Maybe one runk means \"yes\" and two runks mean \"no\". Okay, \"runk\" means I kill you. \"Runk, runk\" means\r\n you leave. Okay?",
+   "pt": "Talvez um runk signifique \"sim\" e dois runks signifiquem \"não\". Certo, \"runk\" significa que eu mato você. \"Runk, runk\" significa que você vai embora. Certo?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Runk",
+   "pt": "Runk"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Runk, runk.",
+   "pt": "Runk, runk."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Runk, runk, runk!",
+   "pt": "Runk, runk, runk!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Three runks. Shit, this isn't working. Maybe I'll just ignore you and you'll wander off…",
+   "pt": "Três runks. Merda, isso não está funcionando. Talvez eu simplesmente ignore você e você vá embora..."
+  }
+ ]
+}

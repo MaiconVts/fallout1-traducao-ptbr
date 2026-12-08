@@ -1,0 +1,411 @@
+{
+ "arquivo": "DIALOG/GENSARG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Stop!",
+   "pt": "Parar!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Die, human!",
+   "pt": "Morra, humano!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "To the death.",
+   "pt": "Até a morte."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You will pay for your sins!",
+   "pt": "Você vai pagar pelos seus pecados!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I will crush you!",
+   "pt": "Eu vou esmagar você!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Unity forever!",
+   "pt": "Unidade para sempre!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "For the Master!",
+   "pt": "Pelo Mestre!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You are not supposed to be armed in this area, little brother. Explain\r\n yourself.",
+   "pt": "Você não tem permissão para estar armado nesta área, irmãozinho. Explique-se."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You are not supposed to be armed in this area, little sister. Explain\r\n yourself.",
+   "pt": "Você não tem permissão para estar armada nesta área, irmãzinha. Explique-se."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hngg.",
+   "pt": "Hngg."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "It's okay, I work here.",
+   "pt": "Tudo bem, eu trabalho aqui."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's okay, I have a pass.",
+   "pt": "Tudo bem, eu tenho um passe."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I am armed by permission of the Lieutenant.",
+   "pt": "Tenho permissão do Tenente para portar arma."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What manner of treason is this?!",
+   "pt": "Que tipo de traição é esta?!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Show me your pass, then.",
+   "pt": "Então mostre o seu passe."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I, uh, left it in my other robe.",
+   "pt": "Eu, ah, deixei na minha outra túnica."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It's right here, stapled to the front of my gun.",
+   "pt": "Está aqui mesmo, grampeado na frente da minha arma."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hurry on your task then, but be warned -- I'm watching you.",
+   "pt": "Cuide logo da sua tarefa, mas saiba que estou de olho em você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yes, little brother. What is it that you need from me?",
+   "pt": "Sim, irmãozinho. O que você precisa de mim?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes, little sister. What is it that you need from me?",
+   "pt": "Sim, irmãzinha. O que você precisa de mim?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hng!",
+   "pt": "Hng!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hmm, where's this Master guy?",
+   "pt": "Hmm, cadê esse tal de Mestre?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Praise to the Unity, brother.",
+   "pt": "Glória à Unidade, irmão."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I am not one to guide you on the path to Unity. Leave!",
+   "pt": "Não sou eu quem vai guiar você no caminho da Unidade. Saia!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You are obviously a heathen! Pay for your sins!",
+   "pt": "É óbvio que você é herege! Pague pelos seus pecados!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Here is here. Why do you ask?",
+   "pt": "Aqui é aqui. Por que pergunta?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Oh, uh, no reason.",
+   "pt": "Ah, é, sem motivo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I am going to kick his ass from here to, uh, someplace really far away!",
+   "pt": "Eu vou chutar a bunda dele daqui até, ah, algum lugar bem longe!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What question? I said 'Hail to the Master, goodbye.'",
+   "pt": "Que pergunta? Eu disse \"Salve o Mestre, adeus.\""
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You insult me! Die!",
+   "pt": "Você me insulta! Morra!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Praise to the Unity.",
+   "pt": "Glória à Unidade."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You sound like you do not believe what you say. Could this be true?\r\n Or have you left the path of righteous?",
+   "pt": "Você parece não acreditar no que diz. Será possível? Ou deixou o caminho da retidão?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You mistake the tremor in my voice for fear when it is actually\r\n a cold of some sort.",
+   "pt": "Você confunde o tremor na minha voz com medo, quando na verdade é um resfriado de algum tipo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I think your kind is doomed, actually. Here, let me prove it with\r\n some help from my friends . . .",
+   "pt": "Acho que o seu povo está condenado, na verdade. Aqui, deixe-me provar com a ajuda dos meus amigos..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "When you become one of us, you will not fear such minor things.\r\n Begone.",
+   "pt": "Quando você se juntar a nós, não temerá coisas tão pequenas. Suma."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What do you want this time? I have little time for your talk.",
+   "pt": "O que você quer desta vez? Tenho pouco tempo para a sua conversa."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Labbo!",
+   "pt": "Lábo!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I have little time for your life . . . Die!",
+   "pt": "Tenho pouco tempo para a sua vida... Morra!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Nothing, sorry.",
+   "pt": "Nada, desculpe."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Praise to the Unity, brother.",
+   "pt": "Glória à Unidade, irmão."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You are obviously an intruder!",
+   "pt": "É óbvio que você entrou aqui sem permissão!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Get out of my face.",
+   "pt": "Saia da minha frente."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I don't have time for you. Stop bothering me.",
+   "pt": "Não tenho tempo para você. Pare de me incomodar."
+  },
+  {
+   "i": 43,
+   "n": 200,
+   "som": "",
+   "en": "You see a Super Mutant Sargeant.",
+   "pt": "Você vê um Sargento Supermutante."
+  },
+  {
+   "i": 44,
+   "n": 201,
+   "som": "",
+   "en": "Hey, this looks like a nuclear bomb. Why is it here?",
+   "pt": "Ei, isto parece uma bomba nuclear. Por que está aqui?"
+  },
+  {
+   "i": 45,
+   "n": 202,
+   "som": "",
+   "en": "This is our Master's weapon of last resort. If we find\r\n an enemy we cannot defeat in battle, then we will destroy them\r\n with this. But I doubt this will ever happen. Even our Master\r\n does not want to unleash the dreaded power of the atom again!",
+   "pt": "Esta é a arma de último recurso do nosso Mestre. Se encontrarmos um inimigo que não conseguirmos derrotar em batalha, vamos destruí-lo com ela. Mas duvido que isso aconteça. Nem o nosso Mestre quer soltar de novo o terrível poder do átomo!"
+  },
+  {
+   "i": 46,
+   "n": 203,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Ok, valeu."
+  },
+  {
+   "i": 47,
+   "n": 204,
+   "som": "",
+   "en": "Is it functional?",
+   "pt": "Ela funciona?"
+  },
+  {
+   "i": 48,
+   "n": 205,
+   "som": "",
+   "en": "You're welcome. Now be quiet, I need to concentrate on\r\n guarding this device.",
+   "pt": "De nada. Agora fique em silêncio, preciso me concentrar em guardar este dispositivo."
+  },
+  {
+   "i": 49,
+   "n": 206,
+   "som": "",
+   "en": "Oh, yes, it is. We keep it in perfect working condition,\r\n ready to be detonated at a moment's notice. The Unity will not\r\n be defeated!",
+   "pt": "Ah, sim, funciona. Nós a mantemos em perfeito estado, pronta para ser detonada a qualquer momento. A Unidade não será derrotada!"
+  },
+  {
+   "i": 50,
+   "n": 207,
+   "som": "",
+   "en": "Ah, thanks.",
+   "pt": "Ah, valeu."
+  },
+  {
+   "i": 51,
+   "n": 208,
+   "som": "",
+   "en": "Aren't you worried that someone could steal some robes\r\n and sneak in here to set it off?",
+   "pt": "Você não se preocupa que alguém possa roubar umas túnicas e entrar aqui escondido para detoná-la?"
+  },
+  {
+   "i": 52,
+   "n": 209,
+   "som": "",
+   "en": "No. We are here to guard it from intruders. No one could\r\n access the device without us noticing. Besides, the nuclear arming\r\n key required to arm the device is not here.",
+   "pt": "Não. Estamos aqui para protegê-la contra intrusos. Ninguém poderia acessar o dispositivo sem que percebêssemos. Além disso, a chave de armação nuclear necessária para armá-lo não está aqui."
+  },
+  {
+   "i": 53,
+   "n": 210,
+   "som": "",
+   "en": "Oh, that makes sense. Thanks.",
+   "pt": "Ah, isso faz sentido. Valeu."
+  },
+  {
+   "i": 54,
+   "n": 211,
+   "som": "",
+   "en": "Well, for my sense of safety, could you tell me where the\r\n key is located?",
+   "pt": "Bem, para a minha tranquilidade, pode me dizer onde está a chave?"
+  },
+  {
+   "i": 55,
+   "n": 212,
+   "som": "",
+   "en": "Oh, sure, no problem. The Lieutenant keeps the key. He's\r\n at the Military Base, so he isn't even around here. That keeps\r\n the nuclear bomb from being set off under our beloved Master.",
+   "pt": "Ah, claro, sem problema. O Tenente guarda a chave. Ele está na Base Militar, então nem está por aqui. Isso impede que a bomba nuclear seja detonada debaixo do nosso amado Mestre."
+  },
+  {
+   "i": 56,
+   "n": 213,
+   "som": "",
+   "en": "Thanks for your time.",
+   "pt": "Valeu pelo seu tempo."
+  },
+  {
+   "i": 57,
+   "n": 214,
+   "som": "",
+   "en": "[The large mutant peers at you for a moment, with bushy\r\n eyebrows raised] I think you are asking too many questions.",
+   "pt": "[O grande mutante encara você por um momento, com as sobrancelhas espessas erguidas] Acho que você está fazendo perguntas demais."
+  }
+ ]
+}

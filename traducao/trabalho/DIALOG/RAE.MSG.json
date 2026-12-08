@@ -1,0 +1,537 @@
+{
+ "arquivo": "DIALOG/RAE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Rae.",
+   "pt": "Você vê Rae."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a super mutant.",
+   "pt": "Você vê um Supermutante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You don't belong here.",
+   "pt": "Você não pertence a este lugar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "(seems confused and sad) I believe I do, but.. why are you here?",
+   "pt": "(parece confuso e triste) Acho que pertenço, mas... por que você está aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Neither do you.",
+   "pt": "Você também não."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh.. yes I do. The master is having me scout around in disguise\r\n to check our security.",
+   "pt": "Ah... pertenço, sim. O Mestre me mandou fazer um reconhecimento disfarçado para verificar a nossa segurança."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes I do, I'm here to kill you.",
+   "pt": "Pertenço sim, estou aqui para matar você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Okay, I'm leaving.",
+   "pt": "Certo, estou indo embora."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "huh.",
+   "pt": "hã."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "(sigh) What do you want now?",
+   "pt": "(suspiro) O que você quer agora?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm lost.. can you show me how to get to the master? I need to kill\r\n him.",
+   "pt": "Estou sem rumo... pode me mostrar como chegar até o Mestre? Preciso matá-lo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nothing. Goodbye.",
+   "pt": "Nada. Adeus."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "To see what you look like with all your skin ripped off your body,\r\n you mutant scum.",
+   "pt": "Ver como você fica com toda a pele arrancada do corpo, seu lixo mutante."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What's wrong with you?",
+   "pt": "O que há de errado com você?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "great oogly moogly.",
+   "pt": "nossa senhora do ogro mogro."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm here to... contemplate the oneness of the master.",
+   "pt": "Estou aqui para... contemplar a unicidade do Mestre."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Of course. The unity brings peace. May I ask where you are from?",
+   "pt": "Claro. A Unidade traz paz. Posso perguntar de onde você vem?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I am as well. I made the pilgrimage from far away to see the master\r\n with my own eyes.",
+   "pt": "Eu também. Fiz a peregrinação de muito longe para ver o Mestre com os meus próprios olhos."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I have much to learn. How does one gain an audience with the master?",
+   "pt": "Tenho muito a aprender. Como alguém consegue uma audiência com o Mestre?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I did that yesterday. Today I'm contemplating what the master would\r\n look like if I lit him on fire and roasted marshmallows over his putrid\r\n carcass.",
+   "pt": "Isso eu fiz ontem. Hoje estou contemplando como o Mestre ficaria se eu botasse fogo nele e assasse marshmallows sobre a sua carcaça pútrida."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I think the master is insane.",
+   "pt": "Acho que o Mestre é louco."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm from... somewhere ..else.",
+   "pt": "Eu venho de... algum outro lugar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What a coincidence! So am I.",
+   "pt": "Que coincidência! Eu também."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Where?",
+   "pt": "Onde?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm from a vault... I'm a pure strain human.",
+   "pt": "Venho de um Refúgio... sou de linhagem humana pura."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What, are you an imbecile?",
+   "pt": "O que é você, um imbecil?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Where are you from?",
+   "pt": "De onde você vem?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "(whispers) I'm from a vault... I'm a pure strain human.",
+   "pt": "(sussurrando) Venho de um Refúgio... sou de linhagem humana pura."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'd rather not say. Goodbye.",
+   "pt": "Prefiro não dizer. Adeus."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "A small village to the north of here.",
+   "pt": "De uma pequena vila ao norte daqui."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Why should I tell you? You're just a lackey for the 'Man'.",
+   "pt": "Por que eu deveria dizer? Você é só um capacho do \"Sistema\"."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why would you tell me that? I should take you before the master...",
+   "pt": "Por que você me diria isso? Eu deveria levar você ao Mestre..."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "But you won't",
+   "pt": "Mas você não vai"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You're welcome to try.",
+   "pt": "Fique à vontade para tentar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, I should shove my gun down your throat and pull the trigger!",
+   "pt": "Bem, eu deveria enfiar a minha arma na sua garganta e puxar o gatilho!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Please don't.",
+   "pt": "Por favor, não."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I know why you're in so much pain.",
+   "pt": "Eu sei por que você está com tanta dor."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'll be going now.",
+   "pt": "Já estou indo."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You're right... if only I could clear my head. There's something...",
+   "pt": "Você tem razão... se ao menos eu conseguisse clarear a cabeça. Tem alguma coisa..."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I know why you can't clear your head.",
+   "pt": "Eu sei por que você não consegue clarear a cabeça."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "The master keeps you from thinking clearly. Thinking disturbs the\r\n unity.",
+   "pt": "O Mestre impede você de pensar com clareza. Pensar perturba a Unidade."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "The master is the reason you are in such pain.",
+   "pt": "O Mestre é o motivo da sua dor."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hey, I've got an idea - let's cut open the master and see what's\r\n inside!!!",
+   "pt": "Ei, tenho uma ideia: vamos abrir o Mestre e ver o que tem dentro!!!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Tell me! Please!!",
+   "pt": "Diga! Por favor!!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You used to be human, too. The master dipped you in the FEV virus and\r\n mutated you.",
+   "pt": "Você também já foi humano. O Mestre mergulhou você no vírus FEV e o transformou em mutante."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Sorry, I can't.",
+   "pt": "Desculpe, não posso."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Only the master can tell you everything.",
+   "pt": "Só o Mestre pode contar tudo a você."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Only the master can tell you everything. But you'd better talk to him\r\n quick, 'cause I'm on my way to kill him.",
+   "pt": "Só o Mestre pode contar tudo a você. Mas é melhor falar com ele logo, porque estou a caminho de matá-lo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sorry, got to go.",
+   "pt": "Desculpe, preciso ir."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I should kill you for taunting me!",
+   "pt": "Eu deveria matar você por me provocar!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I have a better idea - help me destroy the master for doing this to\r\n you.",
+   "pt": "Tenho uma ideia melhor: ajude-me a destruir o Mestre por ter feito isso com você."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No, you should kill the master for doing this to you. I'm on my way\r\n to do just that... would you like to join me?",
+   "pt": "Não, você deveria matar o Mestre por ter feito isso com você. Estou indo fazer exatamente isso... quer vir comigo?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Why? I'm not the one who turned you into a mutant!",
+   "pt": "Por quê? Não fui eu que transformei você em mutante!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You're welcome to try.",
+   "pt": "Fique à vontade para tentar."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No thanks. Bye!",
+   "pt": "Não, valeu. Tchau!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Let's twist his head until his eyes pop out.",
+   "pt": "Vamos torcer a cabeça dele até os olhos saltarem."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You will never kill the master. He cannot die.",
+   "pt": "Você nunca vai matar o Mestre. Ele não pode morrer."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You're right. I'd better get out of here.",
+   "pt": "Você tem razão. É melhor eu sair daqui."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "We'll see about that.",
+   "pt": "Veremos."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Hmmm. I wonder how he'll continue to live when his unity is destroyed...",
+   "pt": "Hmmm. Será que ele continuará vivo quando a sua unidade for destruída..."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "That can't be.. the master.. protects... unifies...",
+   "pt": "Não pode ser... o Mestre... protege... une..."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Well, you're a living example of 'unification', my friend. I know,\r\n I've seen the process. I'm here to stop the master from 'unifying' anyone\r\n else.",
+   "pt": "Bem, você é um exemplo vivo de \"unificação\", meu amigo. Eu sei, eu vi o processo. Estou aqui para impedir que o Mestre \"unifique\" mais alguém."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "How does it feel to be protected and unified?",
+   "pt": "Como é ser protegido e unificado?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yeah, he protects himself by controlling everyone else.",
+   "pt": "É, ele se protege controlando todo mundo."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I've had enough of this. Goodbye.",
+   "pt": "Já chega disso. Adeus."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Leave now or I will be forced to deal with you.",
+   "pt": "Saia agora ou serei forçado a lidar com você."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "AAAUGH!!! (Grabs his head in pain and confusion) I.. can't...",
+   "pt": "AAAUGH!!! (Segura a cabeça de dor e confusão) Eu... não posso..."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "That's right, your friend the master stripped you of everything\r\n you had in this world, including your humanity.",
+   "pt": "Isso mesmo, o seu amigo, o Mestre, tirou de você tudo o que tinha neste mundo, inclusive a sua humanidade."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You know that it's true... that's why you're so confused. You're\r\n fighting the mutation. Help me avenge you by destroying the master!",
+   "pt": "Você sabe que é verdade... por isso está tão confuso. Você está lutando contra a mutação. Ajude-me a vingá-lo destruindo o Mestre!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Sure you can. C'mon, let's kill the master, it will be fun.",
+   "pt": "Claro que pode. Vamos, vamos matar o Mestre, vai ser divertido."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I'd better leave.",
+   "pt": "É melhor eu ir embora."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'm sorry you're in such pain, but it's the master's fault.",
+   "pt": "Sinto muito que você esteja com tanta dor, mas a culpa é do Mestre."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I will pull his eye out!! I'll tear his slimy little head from\r\n its cables!!!! You, ...get out of here... I'll take care of the master.",
+   "pt": "Eu vou arrancar o olho dele!! Vou arrancar aquela cabecinha nojenta dele dos cabos!!!! Você... saia daqui... eu cuido do Mestre."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Great!!",
+   "pt": "Ótimo!!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Thanks for the offer, but I'd like to do the job myself. Would\r\n you like to help?",
+   "pt": "Agradeço a oferta, mas prefiro cuidar disso por conta própria. Quer ajudar?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm going to stay here. I have some unfinished business.",
+   "pt": "Vou ficar aqui. Tenho um assunto pendente."
+  }
+ ]
+}

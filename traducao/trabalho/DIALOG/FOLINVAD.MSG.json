@@ -1,0 +1,96 @@
+{
+ "arquivo": "DIALOG/FOLINVAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "We're not here to talk.",
+   "pt": "Não viemos aqui para conversar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I will follow you unto death.",
+   "pt": "Eu seguirei você até a morte."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This is a pretty important job, huh?",
+   "pt": "Esse é um trabalho bem importante, né?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Nicole says we must cause as much damage as possible.",
+   "pt": "A Nicole disse que temos que causar o máximo de estrago possível."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Who do I get to kill next.",
+   "pt": "Quem eu vou matar agora?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What are we doing chatting?",
+   "pt": "O que a gente está fazendo aqui de papo?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I don't like these brown robed shitheads, thank you very much.",
+   "pt": "Não vou com a cara desses merdas de manto marrom, e ponto final."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This could be dangerous.",
+   "pt": "Isso pode ser perigoso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Time to leave.",
+   "pt": "Hora de ir embora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "This place looks like shit on a wall.",
+   "pt": "Este lugar parece uma merda grudada na parede."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I think I'm going to be sick.",
+   "pt": "Acho que vou passar mal."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nicole told us to return as soon as you left the Cathedral.",
+   "pt": "A Nicole mandou voltarmos assim que você saísse da Catedral."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Glad to meet ya. Let's get it on.",
+   "pt": "Prazer em conhecer. Vamos nessa."
+  }
+ ]
+}

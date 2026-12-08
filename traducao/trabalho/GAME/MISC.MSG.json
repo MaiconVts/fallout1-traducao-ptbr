@@ -1,0 +1,285 @@
+{
+ "arquivo": "GAME/MISC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "Are you sure you want to quit?",
+   "pt": "Tem certeza de que quer sair?"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "Demo version",
+   "pt": "Versão demo"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "Default character will be used.",
+   "pt": "O personagem padrão será usado."
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "Saved screenshot.",
+   "pt": "Captura de tela salva."
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "Quick load game successfully loaded.",
+   "pt": "Quick load: jogo carregado com sucesso."
+  },
+  {
+   "i": 5,
+   "n": 5,
+   "som": "",
+   "en": "Quick save game successfully saved.",
+   "pt": "Quick save: jogo salvo com sucesso."
+  },
+  {
+   "i": 6,
+   "n": 6,
+   "som": "",
+   "en": "Demo time limit exceeded.",
+   "pt": "Limite de tempo da demo excedido."
+  },
+  {
+   "i": 7,
+   "n": 7,
+   "som": "",
+   "en": "Pipboy not available in combat!",
+   "pt": "O Pip-Boy não está disponível em combate!"
+  },
+  {
+   "i": 8,
+   "n": 8,
+   "som": "",
+   "en": "Error saving screenshot.",
+   "pt": "Erro ao salvar a captura de tela."
+  },
+  {
+   "i": 9,
+   "n": 9,
+   "som": "",
+   "en": "INTRO",
+   "pt": "INTRO"
+  },
+  {
+   "i": 10,
+   "n": 10,
+   "som": "",
+   "en": "NEW GAME",
+   "pt": "NOVO JOGO"
+  },
+  {
+   "i": 11,
+   "n": 11,
+   "som": "",
+   "en": "LOAD GAME",
+   "pt": "CARREGAR JOGO"
+  },
+  {
+   "i": 12,
+   "n": 12,
+   "som": "",
+   "en": "CREDITS",
+   "pt": "CRÉDITOS"
+  },
+  {
+   "i": 13,
+   "n": 13,
+   "som": "",
+   "en": "EXIT",
+   "pt": "SAIR"
+  },
+  {
+   "i": 14,
+   "n": 14,
+   "som": "",
+   "en": "Copyright(c) 1997 Interplay Productions.  All rights reserved.",
+   "pt": "Copyright(c) 1997 Interplay Productions.  Todos os direitos reservados."
+  },
+  {
+   "i": 15,
+   "n": 15,
+   "som": "",
+   "en": "Action Points",
+   "pt": "Pontos de Ação"
+  },
+  {
+   "i": 16,
+   "n": 16,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 17,
+   "n": 17,
+   "som": "",
+   "en": "The motion sensor option is not installed.",
+   "pt": "A opção de sensor de movimento não está instalada."
+  },
+  {
+   "i": 18,
+   "n": 18,
+   "som": "",
+   "en": "The motion sensor has no charges remaining.",
+   "pt": "O sensor de movimento não tem mais cargas."
+  },
+  {
+   "i": 19,
+   "n": 100,
+   "som": "",
+   "en": "Error saving game config file!",
+   "pt": "Erro ao salvar o arquivo de configuração do jogo!"
+  },
+  {
+   "i": 20,
+   "n": 101,
+   "som": "",
+   "en": "Game settings not saved.",
+   "pt": "Configurações do jogo não salvas."
+  },
+  {
+   "i": 21,
+   "n": 1000,
+   "som": "",
+   "en": "You feel very nauseous.",
+   "pt": "Você sente muita náusea."
+  },
+  {
+   "i": 22,
+   "n": 1001,
+   "som": "",
+   "en": "You feel very nauseous, and after some mild vomiting, slightly fatigued.",
+   "pt": "Você sente muita náusea e, depois de um leve vômito, uma certa fadiga."
+  },
+  {
+   "i": 23,
+   "n": 1002,
+   "som": "",
+   "en": "You are very fatigued, the vomiting does not stop, and your recovery time is impaired.",
+   "pt": "Você está com muita fadiga, o vômito não para e a sua recuperação está comprometida."
+  },
+  {
+   "i": 24,
+   "n": 1003,
+   "som": "",
+   "en": "You are hemorrhaging violently. You are very sick, and your hair is falling out.",
+   "pt": "Você está tendo uma hemorragia violenta. Você está muito doente e o seu cabelo está caindo."
+  },
+  {
+   "i": 25,
+   "n": 1004,
+   "som": "",
+   "en": "You are hemorrhaging violently and continuously. The vomitus is stained red from your blood. Your skin is falling off of your bones.",
+   "pt": "Você está tendo uma hemorragia violenta e contínua. O vômito está tingido de vermelho pelo seu sangue. A sua pele está se soltando dos ossos."
+  },
+  {
+   "i": 26,
+   "n": 1005,
+   "som": "",
+   "en": "There is bleeding from your intestines and you have severe diarrhea. You feel bloated and are in intense agony.",
+   "pt": "Há sangramento nos seus intestinos e você tem diarreia severa. Você sente o corpo inchado e uma agonia intensa."
+  },
+  {
+   "i": 27,
+   "n": 1006,
+   "som": "",
+   "en": "You have died from radiation sickness.",
+   "pt": "Você morreu de envenenamento por radiação."
+  },
+  {
+   "i": 28,
+   "n": 1007,
+   "som": "",
+   "en": "You have received a large dose of radiation.",
+   "pt": "Você recebeu uma grande dose de radiação."
+  },
+  {
+   "i": 29,
+   "n": 1008,
+   "som": "",
+   "en": "The geiger counter is clicking.",
+   "pt": "O contador Geiger está estalando."
+  },
+  {
+   "i": 30,
+   "n": 1009,
+   "som": "",
+   "en": "The geiger counter is clicking wildly.",
+   "pt": "O contador Geiger está estalando loucamente."
+  },
+  {
+   "i": 31,
+   "n": 2000,
+   "som": "",
+   "en": "You cannot get there.",
+   "pt": "Você não consegue chegar lá."
+  },
+  {
+   "i": 32,
+   "n": 2001,
+   "som": "",
+   "en": "The lock is jammed.",
+   "pt": "A fechadura está emperrada."
+  },
+  {
+   "i": 33,
+   "n": 3000,
+   "som": "",
+   "en": "You have been poisoned!",
+   "pt": "Você sofreu envenenamento!"
+  },
+  {
+   "i": 34,
+   "n": 3001,
+   "som": "",
+   "en": "You take damage from poison.",
+   "pt": "Você sofre dano do veneno."
+  },
+  {
+   "i": 35,
+   "n": 4000,
+   "som": "",
+   "en": "Due to your inept handling, the explosive detonates prematurely.",
+   "pt": "Por causa do seu manuseio inepto, o explosivo detona prematuramente."
+  },
+  {
+   "i": 36,
+   "n": 5000,
+   "som": "",
+   "en": "uses",
+   "pt": "usa"
+  },
+  {
+   "i": 37,
+   "n": 5001,
+   "som": "",
+   "en": "is out of ammo for the",
+   "pt": "está sem munição para"
+  },
+  {
+   "i": 38,
+   "n": 5002,
+   "som": "",
+   "en": "reloads the",
+   "pt": "recarrega"
+  },
+  {
+   "i": 39,
+   "n": 6000,
+   "som": "",
+   "en": "Ask about what?",
+   "pt": "Perguntar sobre o quê?"
+  }
+ ]
+}

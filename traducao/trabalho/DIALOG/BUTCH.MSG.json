@@ -1,0 +1,2602 @@
+{
+ "arquivo": "DIALOG/BUTCH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Butch.",
+   "pt": "Você vê Butch."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Tell me about yourself.",
+   "pt": "Fale sobre você."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Heard any good rumors?",
+   "pt": "Ouviu algum boato interessante?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What else is around here, besides the Hub?",
+   "pt": "O que mais tem por aqui, além do Hub?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What's in the Hub?",
+   "pt": "O que tem no Hub?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Thanks, that's it.",
+   "pt": "Valeu, é só isso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "BUTCH01",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I need to ask you a few questions.",
+   "pt": "Preciso te fazer algumas perguntas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "BUTCH02",
+   "en": "Time is money. Chit-chat is not money. You here about the job or what?",
+   "pt": "Tempo é dinheiro. Papo furado não é dinheiro. Veio pelo trabalho ou o quê?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What job?",
+   "pt": "Que trabalho?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Here for the what or the money?",
+   "pt": "Aqui pelo quê ou pela grana?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "BUTCH03",
+   "en": "Hot damn, someone with guts! Done and done. Go talk with my second, Rutger, and get the details.",
+   "pt": "Caramba, alguém com coragem! Feito e feito. Fale com o meu braço direito, o Rutger, e pegue os detalhes."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Wait! I have some questions about this job first!",
+   "pt": "Espere! Antes tenho algumas perguntas sobre esse trabalho!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "BUTCH04",
+   "en": "Ahh, don't spoil it! Make 'em quick.",
+   "pt": "Ah, não estrague a graça! Seja rápido."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How much does it pay?",
+   "pt": "Quanto paga?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh . . . what is the job?",
+   "pt": "Hã... qual é o trabalho?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Well, if you feel that way, I'll just go talk to Rutger.",
+   "pt": "Bom, se você pensa assim, vou falar com o Rutger."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "BUTCH05",
+   "en": "Uh . . . Rutger'll handle that. He does all the trivial stuff for the Far Go Traders. Now get on out, cause I got work to do!",
+   "pt": "Hã... o Rutger cuida disso. Ele faz todo o serviço chato dos Far Go Traders. Agora some daqui, que eu tenho trabalho!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "One more question, okay?",
+   "pt": "Mais uma pergunta, pode ser?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "butch06",
+   "en": "Just one. ",
+   "pt": "Só uma. "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": " [You notice that he seems tense.]",
+   "pt": " [Você nota que ele parece tenso.]"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Uh . . . what's the job?",
+   "pt": "Hã... qual é o trabalho?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Is there a time limit on the job?",
+   "pt": "Esse trabalho tem prazo?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Uh, how much does it pay again?",
+   "pt": "Hã, quanto paga mesmo?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Just how stupid are you?",
+   "pt": "Qual é o seu nível de burrice?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You seem tense. Want to talk about it?",
+   "pt": "Você parece tenso. Quer conversar sobre isso?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "BUTCH07",
+   "en": "What's the . . . you agreed to a job without knowing what it is? Hot damn, you must be desperate. I like that!",
+   "pt": "Como é que é... você topou um trabalho sem saber qual é? Caramba, deve estar desesperado. Gostei disso!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Just tell me what it is, okay?",
+   "pt": "Só me diga o que é, tá?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, you seem pretty desperate, too, so we're even.",
+   "pt": "Bom, você também parece bem desesperado, então estamos quites."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "BUTCH08",
+   "en": "Well, some caravans have been disappearing on us lately. Damn if anyone can figure out what happened to 'em.",
+   "pt": "Bom, ultimamente umas caravanas andam sumindo. E ninguém consegue descobrir o que aconteceu com elas, maldição."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "So what do you want me to do?",
+   "pt": "E o que você quer que eu faça?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I bet you didn't even look for them.",
+   "pt": "Aposto que você nem procurou por elas."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "BUTCH09",
+   "en": "Simple. Find out who's doing it, and tell me. Or take 'em out. It makes no damn difference to me. Just get that job done!",
+   "pt": "Simples. Descubra quem está fazendo isso e me conte. Ou elimine-os. Pra mim tanto faz, maldição. Só faça o serviço!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Any clues on who's doing this?",
+   "pt": "Alguma pista de quem está fazendo isso?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'll take them out.",
+   "pt": "Vou eliminá-los."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Sounds scary . . . I better pass.",
+   "pt": "Parece assustador... acho melhor passar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "BUTCH10",
+   "en": "Nah. Just the normal stuff.",
+   "pt": "Nah. Só o de sempre."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Oh come on. There has to be something I can use.",
+   "pt": "Ah, vamos lá. Tem que haver algo que eu possa usar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "butch11",
+   "en": "Listen, I don't have time to swap stories with you.",
+   "pt": "Escute, eu não tenho tempo de ficar trocando histórias com você."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "butch12",
+   "en": "Well there's uh . . . something, but I never listen to those rumors.",
+   "pt": "Bom, tem uh... alguma coisa, mas eu nunca dou ouvido a esses boatos."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Well, I do. What is it?",
+   "pt": "Pois eu dou. O que é?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "BUTCH13",
+   "en": "You uh . . . you really want to hear it, huh? Well, some say it's the Death Claw, but . . . but I don't know nothin' about that.",
+   "pt": "Você uh... quer mesmo ouvir, é? Bom, tem gente que diz que é o Destroçador, mas... mas eu não sei nada sobre isso."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You sound scared.",
+   "pt": "Parece que você está com medo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Thanks. Can I ask you a few questions?",
+   "pt": "Valeu. Posso te fazer algumas perguntas?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "How do I find out about the Death Claw?",
+   "pt": "Como eu descubro mais sobre o Destroçador?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "butch13a",
+   "en": "How do ya . . . Go talk to Beth, she knows more about that crap.",
+   "pt": "Como é que você... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Yep, you're as scared as a whipped dog.",
+   "pt": "É, você está com medo feito cachorro surrado."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I'll go check it out.",
+   "pt": "Vou dar uma olhada."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I need some more information.",
+   "pt": "Preciso de mais informações."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "BUTCH14",
+   "en": "Listen you, I ain't scared. I'm . . . cautious. You'd be stupid not to be, with the Death Claw. Go talk to Beth, she'll tell ya more.",
+   "pt": "Escute aqui, eu não tenho medo. Eu sou... cauteloso. Seria burrice não ser, com o Destroçador por aí. Fale com a Beth, ela te conta mais."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You sound as scared as a whipped dog.",
+   "pt": "Você está com medo feito cachorro surrado."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Sorrrry. I'll go check it out.",
+   "pt": "Descuuulpe. Vou dar uma olhada."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I need some more information.",
+   "pt": "Preciso de mais informações."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "BUTCH15",
+   "en": "I'm tired of your insults you . . . you pinhead! Don't come back! Rutger, take this annoying bug away!",
+   "pt": "Cansei dos seus insultos, seu... seu cabeça-oca! Nem volte! Rutger, tire esse inseto chato daqui!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "BUTCH16",
+   "en": "Done and done. Now get on outta here, but come back and talk to me when you've found something.",
+   "pt": "Feito e feito. Agora saia daqui, mas volte e fale comigo quando tiver descoberto alguma coisa."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "BUTCH17",
+   "en": "Make it quick.",
+   "pt": "Seja rápido."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "BUTCH18",
+   "en": "Then what the hell am I doing still looking at you? Get out!",
+   "pt": "Então que diabos eu ainda estou fazendo olhando pra você? Fora!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "butch19",
+   "en": "Uh . . . what did you say?",
+   "pt": "Hã... o que você disse?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I was implying that you were too frightened to go look for them.",
+   "pt": "Eu quis dizer que você está com medo demais para ir procurá-las."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Nothing. So what do you want me to do?",
+   "pt": "Nada. Então, o que você quer que eu faça?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "BUTCH20",
+   "en": "You know, I don't like you. But that doesn't matter. You want the job or not?",
+   "pt": "Sabe, eu não gosto de você. Mas isso não importa. Quer o trabalho ou não?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "butch19",
+   "en": "Uh . . . what did you say?",
+   "pt": "Hã... o que você disse?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You heard me.",
+   "pt": "Você ouviu muito bem."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Nothing. So, what do you want me to do?",
+   "pt": "Nada. Então, o que você quer que eu faça?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "BUTCH22",
+   "en": "Yeah, yesterday! Get going!",
+   "pt": "É, ontem! Vá logo!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "BUTCH23",
+   "en": "Hmmm. Whatta ya want'a know?",
+   "pt": "Hmmm. O que você quer saber?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Just curious.",
+   "pt": "Só curiosidade."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "No reason.",
+   "pt": "Sem motivo."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Nevermind.   I have some more questions.",
+   "pt": "Deixa pra lá. Tenho mais algumas perguntas."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "BUTCH24",
+   "en": "Well, I've run the Far Go Traders for about five years. Before that I was in Adytum. Before that, near the Glow.",
+   "pt": "Bom, eu comando os Far Go Traders faz uns cinco anos. Antes disso eu estava em Adytum. E antes, perto do Glow."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Well, thanks.",
+   "pt": "Bom, valeu."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "BUTCH25",
+   "en": "Not really.",
+   "pt": "Na verdade, não."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "BUTCH26",
+   "en": "Yeah, well I don't like going around talking about my personal life and such.",
+   "pt": "É, bom, eu não gosto de ficar falando da minha vida pessoal e essas coisas."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Oh come on, please?",
+   "pt": "Ah, vamos lá, por favor?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Oh, all right.",
+   "pt": "Ah, tudo bem."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "BUTCH27",
+   "en": "What do I look like, a . . . a . . . one of those tourist things? Jeez.",
+   "pt": "Eu tenho cara de quê, de um... um... uma dessas coisas de turista? Nossa."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "No, you seem to be a brilliant man.",
+   "pt": "Não, você parece alguém brilhante."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I just want to know some general places.",
+   "pt": "Só quero saber de alguns lugares em geral."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "BUTCH28",
+   "en": "Thanks. Now, is there anything else?",
+   "pt": "Valeu. Agora, mais alguma coisa?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "BUTCH29",
+   "en": "Well, you got Old Town and the Heights, but that's just houses. Downtown's got all the stores and stuff.",
+   "pt": "Bom, tem Old Town e Heights, mas aquilo é só casa. Downtown é que tem as lojas e tal."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "What stores?",
+   "pt": "Que lojas?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "BUTCH30",
+   "en": "Just stuff. you wanta' see the town, go look around yourself!",
+   "pt": "Só umas coisas. Se quer conhecer a cidade, vá dar uma volta por conta própria!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Uh, thanks for nothing.",
+   "pt": "Hã, valeu por nada."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "butch19",
+   "en": "Uh . . . what did you say?",
+   "pt": "Hã... o que você disse?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Are you deaf?",
+   "pt": "Está com cera no ouvido?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Nothing. I need to ask you a few more questions, though.",
+   "pt": "Nada. Mas preciso te fazer mais algumas perguntas."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "BUTCH32",
+   "en": "Well, you got the Maltese Falcon, a nice place to eat,\r\n believe you me. And then . . . let's see, the All in One Store,\r\n the Weapons Shop . . . and, of course, Bob's Iguana Bits.",
+   "pt": "Bom, tem o Maltese Falcon, um lugar ótimo pra comer, pode acreditar. E depois... deixe ver, a All-N-One Store, a Loja de Armas... e, claro, o Bob's Iguana Bits."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "BUTCH33",
+   "en": "Got the Children of the Cathedral's hospital over on the\r\n west side of Downtown. And then, of course, you got the Water Merchants south,\r\n and the Crimson Caravan west.",
+   "pt": "Tem o hospital da Prole da Catedral no lado oeste de Downtown. E depois, claro, tem os Water Merchants ao sul e a Crimson Caravan a oeste."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "BUTCH34",
+   "en": "Well, you got the Junktown to the north, and the\r\n Brotherhood of Steel to the northwest. And, of course, the Boneyard\r\n to the south.",
+   "pt": "Bom, tem Junktown ao norte e a Irmandade do Aço a noroeste. E, claro, o Boneyard ao sul."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "butch35",
+   "en": "Well, Necropolis is east. But uh . . . I wouldn't spit there\r\n if it came out gold, if ya' get my drift. Those ghouls'll eat a man's face\r\n faster than an old lady shopping at bargain day.",
+   "pt": "Bom, Necropolis fica a leste. Mas uh... eu não cuspiria lá nem que saísse ouro, se é que me entende. Aqueles necróticos comem a cara de um homem mais rápido que velhinha em dia de liquidação."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Sounds like fun.",
+   "pt": "Parece divertido."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "butch35a",
+   "en": "Puhh. Maybe for you! If you like that, then the Glow's down south.\r\n It's a radioactive pit.",
+   "pt": "Puhh. Talvez pra você! Se você gosta disso, então o Glow fica ao sul. É um buraco radioativo."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Maybe I'll work on my tan.",
+   "pt": "Talvez eu aproveite pra pegar um bronzeado."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "BUTCH36",
+   "en": "Just a bunch of different places. Go find out for yourself!",
+   "pt": "Só um monte de lugares diferentes. Vá descobrir por conta própria!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Well, thanks for nothing.",
+   "pt": "Bom, valeu por nada."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "BUTCH37",
+   "en": "Well, what do you have?",
+   "pt": "Bom, o que você tem?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Well, I found out who's taking the caravans.",
+   "pt": "Bom, descobri quem está levando as caravanas."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Well, I know it wasn't the Death Claw who took the caravans.",
+   "pt": "Bom, sei que não foi o Destroçador que levou as caravanas."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Nothing right now. Goodbye.",
+   "pt": "Nada por enquanto. Tchau."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "BUTCH38",
+   "en": "Really?  Who?",
+   "pt": "Sério? Quem?"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "It's these big mutant guys.",
+   "pt": "São uns mutantes grandalhões."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Rats! BIG rats with BIG teeth . . .",
+   "pt": "Ratos! Ratos GRANDES com dentes GRANDES..."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "BUTCH39",
+   "en": "Wha . . . what would mutants want with our caravans?",
+   "pt": "O que... o que mutantes iam querer com as nossas caravanas?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I don't know, but they seem to be taking the humans prisoner.",
+   "pt": "Não sei, mas parece que eles estão levando as pessoas prisioneiras."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "I don't know for sure. But it's mutants, not the Death Claw.",
+   "pt": "Não tenho certeza. Mas são mutantes, não o Destroçador."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "BUTCH40",
+   "en": "What, do I look a crate shy of a load? Did you even see\r\n the Death Claw?",
+   "pt": "O quê, eu tenho cara de quem está com uma caixa a menos no carregamento? Você chegou a ver o Destroçador?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Been there, saw that, killed it.",
+   "pt": "Já fui lá, vi, e matei."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "I'm telling you that it wasn't the Death Claw.",
+   "pt": "Estou dizendo que não foi o Destroçador."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "BUTCH41",
+   "en": "You . . . you killed it? Well . . . I uh . . . um . . . uh,\r\n where did these mutants come from?",
+   "pt": "Você... você matou? Bom... eu uh... hum... uh, de onde esses mutantes vieram?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "I don't know yet. But they have an outpost in the mountains.",
+   "pt": "Ainda não sei. Mas eles têm um posto avançado nas montanhas."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "They work for The Master. They aren't your regular mutants, either.",
+   "pt": "Eles trabalham para o Mestre. E não são mutantes comuns."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "BUTCH42",
+   "en": "An outpost? Well . . . um . . . well uh. I'll have to talk to\r\n the Committee. Yeah . . . yeah, they'll know what to do. Done and done.\r\n Get out, 'cause I got stuff to do . . . okay?",
+   "pt": "Um posto avançado? Bom... hum... bom, uh. Vou ter que falar com o Comitê. É... é, eles vão saber o que fazer. Feito e feito. Saia daqui, porque eu tenho coisa pra fazer... tá?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "BUTCH43",
+   "en": "The Master?  H-He's more of a myth than the Death Claw.\r\n You . . . you don't think he's real, do you?",
+   "pt": "O Mestre? E-ele é mais mito que o Destroçador. Você... você não acha que ele é real, acha?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "I'm not sure. But I intend to find out.",
+   "pt": "Não tenho certeza. Mas pretendo descobrir."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Yep, I've seen him! And he's coming to get you!",
+   "pt": "Sim, eu vi! E ele está vindo te pegar!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "BUTCH44",
+   "en": "Yeah, done and  . . . yeah, you do that! Uh, I need to\r\n talk to the Committee. They'll know what to do. N-N-Now get out!\r\n I've got a lot to do . . . okay?",
+   "pt": "É, feito e... é, faça isso! Uh, preciso falar com o Comitê. Eles vão saber o que fazer. A-A-Agora saia! Eu tenho muita coisa pra fazer... tá?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "BUTCH45",
+   "en": "What! Well . . . well . . . I'm not afraid! Rutger!\r\n I got guns! Rutger!",
+   "pt": "O quê! Bom... bom... eu não tenho medo! Rutger! Eu tenho armas! Rutger!"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "BUTCH46",
+   "en": "Alright, so it wasn't the Death Claw. But what would\r\n the mutants in Old Town want with our caravans? Unless it's some\r\n kind of conspiracy.",
+   "pt": "Tá bom, então não foi o Destroçador. Mas o que os mutantes de Old Town iam querer com as nossas caravanas? A não ser que seja algum tipo de conspiração."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "No, no, no, you pinhead. These mutants are big\r\n and green and they have an army in the mountains to the north.",
+   "pt": "Não, não, não, seu cabeça-oca. Esses mutantes são grandes e verdes e têm um exército nas montanhas ao norte."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "You really are stupid, aren't you? You're not listening!",
+   "pt": "Você não tem jeito, hein? Não está ouvindo!"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "BUTCH47",
+   "en": "What? Get out! I need to tell the Committee about this.\r\n Go on, get out!",
+   "pt": "O quê? Fora! Preciso contar ao Comitê sobre isso. Vamos, fora!"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "BUTCH48",
+   "en": "Come on. You can do better than that.",
+   "pt": "Vamos lá. Você pode fazer melhor que isso."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "No, really. They're these big, green mutant guys.",
+   "pt": "Não, sério. São uns mutantes grandes e verdes."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "You're right.",
+   "pt": "Você tem razão."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Oh come on. You think a woman like me would lie?",
+   "pt": "Ah, vamos lá. Você acha que uma mulher como eu mentiria?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "BUTCH49",
+   "en": "I don't have time for this. Get out, and don't\r\n come back until you find something useful!",
+   "pt": "Não tenho tempo pra isso. Fora, e só volte quando tiver descoberto algo útil!"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "BUTCH50",
+   "en": "Well then, what is it?",
+   "pt": "Então, o que é?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Actually, it IS these big mutant guys . . . ",
+   "pt": "Na verdade, SÃO uns mutantes grandalhões... "
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Rats, I tell you! Big, hairy . . . ",
+   "pt": "Ratos, estou dizendo! Grandes, peludos... "
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "BUTCH51",
+   "en": "Rats? You've got to be kidding me.",
+   "pt": "Ratos? Só pode estar brincando comigo."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "No, really. BIG rats!",
+   "pt": "Não, sério. Ratos GRANDES!"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "You're right. I was just kidding.",
+   "pt": "Você tem razão. Eu só estava brincando."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "BUTCH52",
+   "en": "Well . . . okay. I'll tell the Committee, but I don't\r\n think they'll believe it. Although I have seen mighty big rats around . . .",
+   "pt": "Bom... tá. Vou contar ao Comitê, mas acho que eles não vão acreditar. Embora eu tenha visto uns ratos bem grandes por aí..."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "BUTCH53",
+   "en": "How do you know? Did you see the Death Claw?",
+   "pt": "Como você sabe? Você viu o Destroçador?"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Been there, saw that, killed it.",
+   "pt": "Já fui lá, vi, e matei."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Just trust me. I know.",
+   "pt": "Confie em mim. Eu sei."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "butch54",
+   "en": "You . . . you killed it?",
+   "pt": "Você... você matou?"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Yep, sure did.",
+   "pt": "É, matei mesmo."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "butch54a",
+   "en": "Well then, then who's stealing my caravans?",
+   "pt": "Bom, então, quem está roubando as minhas caravanas?"
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "I don't know yet, but I'll find out.",
+   "pt": "Ainda não sei, mas vou descobrir."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Ralph did it.",
+   "pt": "Foi o Ralph."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "BUTCH55",
+   "en": "Uhh, do that.  And come back and tell me  . . . okay?",
+   "pt": "Uhh, faça isso. E volte e me conte... tá?"
+  },
+  {
+   "i": 158,
+   "n": 500,
+   "som": "butch55a",
+   "en": "Uhh, do that.  And come back and tell me . . . okay?",
+   "pt": "Uhh, faça isso. E volte e me conte... tá?"
+  },
+  {
+   "i": 159,
+   "n": 258,
+   "som": "BUTCH56",
+   "en": "Who the hell's Ralph?",
+   "pt": "Quem diabos é Ralph?"
+  },
+  {
+   "i": 160,
+   "n": 259,
+   "som": "",
+   "en": "Nevermind. I'll get more info on the caravan problem.",
+   "pt": "Deixa pra lá. Vou levantar mais informações sobre o problema das caravanas."
+  },
+  {
+   "i": 161,
+   "n": 260,
+   "som": "",
+   "en": "He's coming for your soul!",
+   "pt": "Ele está vindo atrás da sua alma!"
+  },
+  {
+   "i": 162,
+   "n": 261,
+   "som": "BUTCH57",
+   "en": "Hey! You're making fun of me, aren't you? Rutger, show this\r\n jerk the street! And don't come back without some real information!",
+   "pt": "Ei! Você está zombando de mim, não está? Rutger, mostre a rua pra esse idiota! E não volte sem informação de verdade!"
+  },
+  {
+   "i": 163,
+   "n": 262,
+   "som": "BUTCH58",
+   "en": "Yeah, right. Like I'd believe that. Get out until you\r\n can find me something useful.",
+   "pt": "Sei, claro. Como se eu fosse acreditar nisso. Fora daqui até você achar algo útil."
+  },
+  {
+   "i": 164,
+   "n": 263,
+   "som": "BUTCH59",
+   "en": "Well, whatta'ya got for me?",
+   "pt": "Bom, o que você tem pra mim?"
+  },
+  {
+   "i": 165,
+   "n": 264,
+   "som": "",
+   "en": "It was Mutants.",
+   "pt": "Foram os mutantes."
+  },
+  {
+   "i": 166,
+   "n": 265,
+   "som": "",
+   "en": "Well, I know it wasn't the Death Claw who took the caravans.",
+   "pt": "Bom, sei que não foi o Destroçador que levou as caravanas."
+  },
+  {
+   "i": 167,
+   "n": 266,
+   "som": "BUTCH60",
+   "en": "Leave me alone! You got your reward, now get out!",
+   "pt": "Me deixe em paz! Você já recebeu a recompensa, agora fora!"
+  },
+  {
+   "i": 168,
+   "n": 267,
+   "som": "BUTCH61",
+   "en": "Hey, put that down!",
+   "pt": "Ei, largue isso!"
+  },
+  {
+   "i": 169,
+   "n": 268,
+   "som": "BUTCH62",
+   "en": "That's it. Rutger's gonna take it out of your hide!",
+   "pt": "Chega. O Rutger vai arrancar o seu couro!"
+  },
+  {
+   "i": 170,
+   "n": 269,
+   "som": "BUTCH63",
+   "en": "Stop that right now!",
+   "pt": "Pare com isso agora mesmo!"
+  },
+  {
+   "i": 171,
+   "n": 501,
+   "som": "butch63a",
+   "en": "Hey! Knock that off!",
+   "pt": "Ei! Pare com isso!"
+  },
+  {
+   "i": 172,
+   "n": 270,
+   "som": "BUTCH64",
+   "en": "Well, what are you doing in here? Get out!",
+   "pt": "Bom, o que você está fazendo aqui? Fora!"
+  },
+  {
+   "i": 173,
+   "n": 272,
+   "som": "butch65",
+   "en": "Oh . . . well, it's not so get out!",
+   "pt": "Oh... bom, não é assim que se manda alguém sair!"
+  },
+  {
+   "i": 174,
+   "n": 273,
+   "som": "BUTCH66",
+   "en": "Rutger's going to turn you into a human pretzel. Have fun. RUTGER!",
+   "pt": "O Rutger vai te transformar num pretzel humano. Divirta-se. RUTGER!"
+  },
+  {
+   "i": 175,
+   "n": 274,
+   "som": "BUTCH67",
+   "en": "Well, you're a bright one, ain't you? Here's the job:\r\n Find out who's stealing my caravans. Money, big. You fail, hurt, big.\r\n Understand? Now get outta here!",
+   "pt": "Bom, você é esperto, hein? Eis o trabalho: descubra quem está roubando as minhas caravanas. Dinheiro, muito. Falhar, dor, muita. Entendeu? Agora saia daqui!"
+  },
+  {
+   "i": 176,
+   "n": 275,
+   "som": "butch67a",
+   "en": "Wow, you're dumb. I don't have time for this. Go talk to Rutger.",
+   "pt": "Nossa, que burrice. Não tenho tempo pra isso. Fale com o Rutger."
+  },
+  {
+   "i": 177,
+   "n": 276,
+   "som": "BUTCH68",
+   "en": "Go talk to Rutger. He can tell you more about that crap.",
+   "pt": "Fale com o Rutger. Ele te conta mais dessa porcaria."
+  },
+  {
+   "i": 178,
+   "n": 277,
+   "som": "butch69",
+   "en": "Like I told you . . .",
+   "pt": "Como eu te falei..."
+  },
+  {
+   "i": 179,
+   "n": 502,
+   "som": "butch69a",
+   "en": "Like I told you . . .",
+   "pt": "Como eu te falei..."
+  },
+  {
+   "i": 180,
+   "n": 278,
+   "som": "butch70a",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 181,
+   "n": 503,
+   "som": "butch70b",
+   "en": "As I said . . .",
+   "pt": "Como eu disse..."
+  },
+  {
+   "i": 182,
+   "n": 279,
+   "som": "BUTCH71",
+   "en": "I ain't gonna repeat myself again!",
+   "pt": "Eu não vou repetir de novo!"
+  },
+  {
+   "i": 183,
+   "n": 280,
+   "som": "BUTCH72",
+   "en": "Listen, I ain't gonna say it again!",
+   "pt": "Escute, eu não vou dizer de novo!"
+  },
+  {
+   "i": 184,
+   "n": 281,
+   "som": "BUTCH73",
+   "en": "He's the owner of the Maltese Falcon over on the west side.\r\n I'd stay clear of him; he's not honest, like me.",
+   "pt": "Ele é o dono do Maltese Falcon, no lado oeste. Eu ficaria longe dele; ele não é honesto, que nem eu."
+  },
+  {
+   "i": 185,
+   "n": 282,
+   "som": "BUTCH74",
+   "en": "Uh, no. Uh no, we don't talk about that.",
+   "pt": "Hã, não. Hã, não, a gente não fala disso."
+  },
+  {
+   "i": 186,
+   "n": 283,
+   "som": "BUTCH75",
+   "en": "The Maltese Falcon is a nightclub on the west side.\r\n Hope sings there. What a doll.",
+   "pt": "O Maltese Falcon é uma casa noturna no lado oeste. A Hope canta lá. Que boneca."
+  },
+  {
+   "i": 187,
+   "n": 284,
+   "som": "BUTCH76",
+   "en": "What a pain they are. We think their hideout's in Old Town,\r\n but we can't prove it.",
+   "pt": "Que praga eles são. A gente acha que o esconderijo deles fica em Old Town, mas não dá pra provar."
+  },
+  {
+   "i": 188,
+   "n": 285,
+   "som": "BUTCH77",
+   "en": "Oh, he's the sheriff. But if you see a crime, report to me.\r\n Justin doesn't rule the roost around here.",
+   "pt": "Ah, ele é o xerife. Mas se você vir um crime, avise a mim. O Justin não manda por aqui."
+  },
+  {
+   "i": 189,
+   "n": 286,
+   "som": "BUTCH78",
+   "en": "Old Harold? What do you want with that old mutant? He's in Old Town.\r\n Just ask there.",
+   "pt": "O velho Harold? O que você quer com aquele velho mutante? Ele está em Old Town. Pergunte por lá."
+  },
+  {
+   "i": 190,
+   "n": 287,
+   "som": "BUTCH79",
+   "en": "Those bastards. Daren Hightower thinks he owns the damn Hub,\r\n just because of the Water Tower.",
+   "pt": "Aqueles desgraçados. O Daren Hightower acha que é dono do Hub inteiro, só por causa da Torre d'Água."
+  },
+  {
+   "i": 191,
+   "n": 288,
+   "som": "BUTCH80",
+   "en": "He heads the Water Merchants. Nasty, greedy bastard is what he is.",
+   "pt": "Ele comanda os Water Merchants. Um desgraçado nojento e ganancioso, isso sim."
+  },
+  {
+   "i": 192,
+   "n": 289,
+   "som": "BUTCH81",
+   "en": "You can find them over on the northwest edge of Downtown.\r\n They controlled the hospital before the Children moved in.\r\n Talk about trading the strange for the weird.",
+   "pt": "Você os encontra no extremo noroeste de Downtown. Eles controlavam o hospital antes da Prole chegar. Trocar o estranho pelo esquisito, como se diz."
+  },
+  {
+   "i": 193,
+   "n": 290,
+   "som": "BUTCH82",
+   "en": "He's the boss of the Crimson Caravan. If you ask me he's nuts.",
+   "pt": "Ele é o chefe da Crimson Caravan. Se quer saber, é maluco."
+  },
+  {
+   "i": 194,
+   "n": 291,
+   "som": "BUTCH83",
+   "en": "Don't you know where your own feet are?",
+   "pt": "Você não sabe nem onde estão os seus próprios pés?"
+  },
+  {
+   "i": 195,
+   "n": 292,
+   "som": "BUTCH84",
+   "en": "That's me. You blind or something?",
+   "pt": "Sou eu. Tem algum problema de vista?"
+  },
+  {
+   "i": 196,
+   "n": 293,
+   "som": "BUTCH85",
+   "en": "Uh, Beth's the manager of the Weapon Store.\r\n She hears lots of rumors, if you're into that kind of stuff.",
+   "pt": "Hã, a Beth é a gerente da Loja de Armas. Ela ouve um monte de boatos, se você gosta dessas coisas."
+  },
+  {
+   "i": 197,
+   "n": 294,
+   "som": "BUTCH86",
+   "en": "Rutger's my assistant.",
+   "pt": "O Rutger é o meu assistente."
+  },
+  {
+   "i": 198,
+   "n": 295,
+   "som": "BUTCH87",
+   "en": "It's south of the Merchant Market. The only source of water here\r\n and for a lot of the surrounding area. The Water Merchants own the damn thing.",
+   "pt": "Fica ao sul do Merchant Market. A única fonte de água daqui e de boa parte da região em volta. Os Water Merchants são donos dessa porcaria."
+  },
+  {
+   "i": 199,
+   "n": 296,
+   "som": "BUTCH88",
+   "en": "Three of my caravans have disappeared in the past month.\r\n At first I thought it was either the Water Merchants or the Crimson Caravan,\r\n but they've had disappearances too.",
+   "pt": "Três das minhas caravanas desapareceram no último mês. No começo achei que fossem os Water Merchants ou a Crimson Caravan, mas eles também tiveram desaparecimentos."
+  },
+  {
+   "i": 200,
+   "n": 297,
+   "som": "BUTCH89",
+   "en": "It's where everybody trades. Smack dab middle of town.",
+   "pt": "É onde todo mundo negocia. Bem no meio da cidade."
+  },
+  {
+   "i": 201,
+   "n": 298,
+   "som": "BUTCH90",
+   "en": "Uh, no I-I don't  . . . Go talk to Beth, she knows more about\r\n that crap.",
+   "pt": "Hã, não, eu n-não... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "i": 202,
+   "n": 299,
+   "som": "BUTCH91",
+   "en": "The Glow is a radioactive pit way, way down south.\r\n Too much radiation for anyone to live there.",
+   "pt": "O Glow é um buraco radioativo bem, bem ao sul. Radiação demais pra alguém viver lá."
+  },
+  {
+   "i": 203,
+   "n": 300,
+   "som": "BUTCH92",
+   "en": "Old Town's over on the east side. The skags hang out there.",
+   "pt": "Old Town fica no lado leste. Os skags ficam por lá."
+  },
+  {
+   "i": 204,
+   "n": 301,
+   "som": "butch93",
+   "en": "It's over on the west side.",
+   "pt": "Fica no lado oeste."
+  },
+  {
+   "i": 205,
+   "n": 302,
+   "som": "BUTCH94",
+   "en": "Junktown? Yeah, I've been up north to that place a few times.\r\n Got some great booze.",
+   "pt": "Junktown? É, já fui lá no norte algumas vezes. Tem uma bebida ótima."
+  },
+  {
+   "i": 206,
+   "n": 303,
+   "som": "BUTCH95",
+   "en": "Junktown? It's up north. Heard they're having some trouble,\r\n what with their mayor Killian getting killed and all.",
+   "pt": "Junktown? Fica ao norte. Ouvi dizer que eles estão com problemas, com o prefeito Killian morto e tudo."
+  },
+  {
+   "i": 207,
+   "n": 304,
+   "som": "BUTCH96",
+   "en": "He's the mayor of Junktown, that's all I know.",
+   "pt": "Ele é o prefeito de Junktown, é só isso que eu sei."
+  },
+  {
+   "i": 208,
+   "n": 305,
+   "som": "BUTCH97",
+   "en": "I heard he's dead. What more do you need to know?",
+   "pt": "Ouvi dizer que ele morreu. O que mais você precisa saber?"
+  },
+  {
+   "i": 209,
+   "n": 306,
+   "som": "BUTCH98",
+   "en": "Oh, they're a bunch of gun freaks up to the northwest.\r\n Really weird. They do make a damn fine weapon, though.",
+   "pt": "Ah, é um bando de loucos por armas lá no noroeste. Bem esquisitos. Mas fazem uma arma muito boa, isso fazem."
+  },
+  {
+   "i": 210,
+   "n": 307,
+   "som": "BUTCH99",
+   "en": "He leads the Brotherhood. It's about all I know.",
+   "pt": "Ele lidera a Irmandade. É quase tudo o que eu sei."
+  },
+  {
+   "i": 211,
+   "n": 308,
+   "som": "butch100",
+   "en": "Well, it's a big ruined city to the south. The Children,\r\n the Followers and Adytum are there, along with all the gangs and stuff.",
+   "pt": "Bom, é uma cidade grande em ruínas ao sul. A Prole, os Seguidores e Adytum estão lá, junto com todas as gangues e tal."
+  },
+  {
+   "i": 212,
+   "n": 309,
+   "som": "butch101",
+   "en": "Why? What've you heard? I heard it'd been ransacked,\r\n but no one knows who did it. But uh, I'm not worried. No one can take the Hub.",
+   "pt": "Por quê? O que você ouviu? Ouvi dizer que foi saqueado, mas ninguém sabe quem foi. Mas uh, eu não estou preocupado. Ninguém toma o Hub."
+  },
+  {
+   "i": 213,
+   "n": 310,
+   "som": "butch102",
+   "en": "Well, it's the place where everyone goes to trade in the\r\n Boneyard. It's the only place civilized enough to do it.",
+   "pt": "Bom, é o lugar onde todo mundo vai negociar no Boneyard. É o único lugar civilizado o bastante pra isso."
+  },
+  {
+   "i": 214,
+   "n": 311,
+   "som": "butch103",
+   "en": "Last I heard, he's the mayor of Adytum.",
+   "pt": "Pelo que ouvi, ele é o prefeito de Adytum."
+  },
+  {
+   "i": 215,
+   "n": 312,
+   "som": "butch104",
+   "en": "Well, they run a big, ol' hospital on the southwest side\r\n of Downtown. Bunch of religious nuts, if you ask me.",
+   "pt": "Bom, eles tocam um hospital enorme e velho no sudoeste de Downtown. Um bando de fanáticos religiosos, se quer saber."
+  },
+  {
+   "i": 216,
+   "n": 313,
+   "som": "butch105",
+   "en": "He heads up the Children of the Cathedral down in the Boneyard.",
+   "pt": "Ele comanda a Prole da Catedral lá no Boneyard."
+  },
+  {
+   "i": 217,
+   "n": 314,
+   "som": "buth105a",
+   "en": "Jain's the High Priestess of the Children of the Cathedral\r\n and sets up the hospital here in the Hub.",
+   "pt": "A Jain é a Suma Sacerdotisa da Prole da Catedral e montou o hospital aqui no Hub."
+  },
+  {
+   "i": 218,
+   "n": 504,
+   "som": "buth105b",
+   "en": "I've no idea what you're talking about.",
+   "pt": "Não faço ideia do que você está falando."
+  },
+  {
+   "i": 219,
+   "n": 315,
+   "som": "butch106",
+   "en": "I uh . . . heard stories, that's all. No truth to them.",
+   "pt": "Eu uh... ouvi histórias, só isso. Não têm nada de verdade."
+  },
+  {
+   "i": 220,
+   "n": 316,
+   "som": "butch107",
+   "en": "Best prices on the best guns in town. Everyone says so,\r\n it's not just that I own it! Just trot out this door and make a right.\r\n You can't miss it.",
+   "pt": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "i": 221,
+   "n": 317,
+   "som": "butch108",
+   "en": "Now there's some good eating. Bob's has got the best charred\r\n iguana this side of the desert.",
+   "pt": "Aí sim é boa comida. O Bob's tem a melhor iguana grelhada deste lado do deserto."
+  },
+  {
+   "i": 222,
+   "n": 318,
+   "som": "butch109",
+   "en": "Well, you . . . uh . . . you don't want to go there.\r\n The prices are really high and the quality's bad.",
+   "pt": "Bom, você... uh... você não quer ir lá. Os preços são altíssimos e a qualidade é ruim."
+  },
+  {
+   "i": 223,
+   "n": 319,
+   "som": "butch110",
+   "en": "What do you want with them wackos? Jeez, all that peace\r\n preaching and tree hugging. Makes me sick.",
+   "pt": "O que você quer com esses malucos? Nossa, toda essa pregação de paz e abraço em árvore. Me dá enjoo."
+  },
+  {
+   "i": 224,
+   "n": 320,
+   "som": "butch111",
+   "en": "Don't know anything 'bout that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 225,
+   "n": 321,
+   "som": "butch112",
+   "en": "I . . . uh . . . don't think I want to tell you. Yeah, that's it.",
+   "pt": "Eu... uh... acho que não quero te contar. É, é isso."
+  },
+  {
+   "i": 226,
+   "n": 322,
+   "som": "butch113",
+   "en": "Never heard of it. You must have made it up or something.",
+   "pt": "Nunca ouvi falar. Você deve ter inventado isso ou algo assim."
+  },
+  {
+   "i": 227,
+   "n": 323,
+   "som": "butch114",
+   "en": "Well, last I heard it was trashed by someone. Don't know who, though.",
+   "pt": "Bom, pelo que ouvi, alguém destruiu o lugar. Não sei quem, porém."
+  },
+  {
+   "i": 228,
+   "n": 324,
+   "som": "",
+   "en": "I'm busy right now.  Talk to Rutger.  He'll let me know if you're worth seeing.",
+   "pt": "Estou ocupado agora. Fale com o Rutger. Ele me avisa se você valer o meu tempo."
+  },
+  {
+   "i": 229,
+   "n": 325,
+   "som": "",
+   "en": "I've got nothing to say to you.",
+   "pt": "Não tenho nada a dizer pra você."
+  },
+  {
+   "i": 230,
+   "n": 326,
+   "som": "",
+   "en": "Where do I get my reward?",
+   "pt": "Onde eu pego a minha recompensa?"
+  },
+  {
+   "i": 231,
+   "n": 327,
+   "som": "",
+   "en": "What was I supposed to do again?",
+   "pt": "O que eu devia fazer mesmo?"
+  },
+  {
+   "i": 232,
+   "n": 328,
+   "som": "",
+   "en": "Get the hell out of here!",
+   "pt": "Saia daqui, maldição!"
+  },
+  {
+   "i": 233,
+   "n": 329,
+   "som": "",
+   "en": "Nothing yet.",
+   "pt": "Ainda nada."
+  },
+  {
+   "i": 234,
+   "n": 330,
+   "som": "",
+   "en": "Snargle!!!",
+   "pt": "Snargle!!!"
+  },
+  {
+   "i": 235,
+   "n": 331,
+   "som": "",
+   "en": "Get out of here, you moron.",
+   "pt": "Saia daqui, seu idiota."
+  },
+  {
+   "i": 236,
+   "n": 980,
+   "som": "butch111",
+   "en": "Don't know anything 'bout that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 237,
+   "n": 981,
+   "som": "butch112",
+   "en": "I . . . uh . . . don't think I want to tell you. Yeah, that's it.",
+   "pt": "Eu... uh... acho que não quero te contar. É, é isso."
+  },
+  {
+   "i": 238,
+   "n": 982,
+   "som": "butch113",
+   "en": "Never heard of it. You must have made it up or something.",
+   "pt": "Nunca ouvi falar. Você deve ter inventado isso ou algo assim."
+  },
+  {
+   "i": 239,
+   "n": 1000,
+   "som": "",
+   "en": "Decker",
+   "pt": "Decker"
+  },
+  {
+   "i": 240,
+   "n": 1001,
+   "som": "",
+   "en": "Underground",
+   "pt": "Underground"
+  },
+  {
+   "i": 241,
+   "n": 1002,
+   "som": "",
+   "en": "Maltese",
+   "pt": "Maltese"
+  },
+  {
+   "i": 242,
+   "n": 1003,
+   "som": "",
+   "en": "Thieves",
+   "pt": "Ladrões"
+  },
+  {
+   "i": 243,
+   "n": 1004,
+   "som": "",
+   "en": "Justin",
+   "pt": "Justin"
+  },
+  {
+   "i": 244,
+   "n": 1005,
+   "som": "",
+   "en": "Harold",
+   "pt": "Harold"
+  },
+  {
+   "i": 245,
+   "n": 1006,
+   "som": "",
+   "en": "Merchants",
+   "pt": "Merchants"
+  },
+  {
+   "i": 246,
+   "n": 1007,
+   "som": "",
+   "en": "Daren",
+   "pt": "Daren"
+  },
+  {
+   "i": 247,
+   "n": 1008,
+   "som": "",
+   "en": "Crimson",
+   "pt": "Crimson"
+  },
+  {
+   "i": 248,
+   "n": 1009,
+   "som": "",
+   "en": "Demetre",
+   "pt": "Demetre"
+  },
+  {
+   "i": 249,
+   "n": 1010,
+   "som": "",
+   "en": "Trader",
+   "pt": "Trader"
+  },
+  {
+   "i": 250,
+   "n": 1011,
+   "som": "",
+   "en": "Butch",
+   "pt": "Butch"
+  },
+  {
+   "i": 251,
+   "n": 1012,
+   "som": "",
+   "en": "Beth",
+   "pt": "Beth"
+  },
+  {
+   "i": 252,
+   "n": 1013,
+   "som": "",
+   "en": "Rutger",
+   "pt": "Rutger"
+  },
+  {
+   "i": 253,
+   "n": 1014,
+   "som": "",
+   "en": "Water",
+   "pt": "Água"
+  },
+  {
+   "i": 254,
+   "n": 1015,
+   "som": "",
+   "en": "Missing",
+   "pt": "Desaparecidos"
+  },
+  {
+   "i": 255,
+   "n": 1016,
+   "som": "",
+   "en": "Market",
+   "pt": "Market"
+  },
+  {
+   "i": 256,
+   "n": 1017,
+   "som": "",
+   "en": "Claw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 257,
+   "n": 1018,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 258,
+   "n": 1019,
+   "som": "",
+   "en": "Town",
+   "pt": "Town"
+  },
+  {
+   "i": 259,
+   "n": 1020,
+   "som": "",
+   "en": "Heights",
+   "pt": "Heights"
+  },
+  {
+   "i": 260,
+   "n": 1021,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 261,
+   "n": 1022,
+   "som": "",
+   "en": "Killian",
+   "pt": "Killian"
+  },
+  {
+   "i": 262,
+   "n": 1023,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 263,
+   "n": 1024,
+   "som": "",
+   "en": "Elder",
+   "pt": "Ancião"
+  },
+  {
+   "i": 264,
+   "n": 1025,
+   "som": "",
+   "en": "Angel's",
+   "pt": "Angel's"
+  },
+  {
+   "i": 265,
+   "n": 1026,
+   "som": "",
+   "en": "Adytum",
+   "pt": "Adytum"
+  },
+  {
+   "i": 266,
+   "n": 1027,
+   "som": "",
+   "en": "Jon",
+   "pt": "Jon"
+  },
+  {
+   "i": 267,
+   "n": 1028,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 268,
+   "n": 1029,
+   "som": "",
+   "en": "Morpheus",
+   "pt": "Morpheus"
+  },
+  {
+   "i": 269,
+   "n": 1030,
+   "som": "",
+   "en": "Jain",
+   "pt": "Jain"
+  },
+  {
+   "i": 270,
+   "n": 1031,
+   "som": "",
+   "en": "Master",
+   "pt": "Mestre"
+  },
+  {
+   "i": 271,
+   "n": 1032,
+   "som": "",
+   "en": "Weapon",
+   "pt": "Armas"
+  },
+  {
+   "i": 272,
+   "n": 1033,
+   "som": "",
+   "en": "Bob's",
+   "pt": "Bob's"
+  },
+  {
+   "i": 273,
+   "n": 1034,
+   "som": "",
+   "en": "All-In-One",
+   "pt": "All-N-One"
+  },
+  {
+   "i": 274,
+   "n": 1035,
+   "som": "",
+   "en": "Followers",
+   "pt": "Seguidores"
+  },
+  {
+   "i": 275,
+   "n": 1036,
+   "som": "",
+   "en": "Harris",
+   "pt": "Harris"
+  },
+  {
+   "i": 276,
+   "n": 1037,
+   "som": "",
+   "en": "Falcon",
+   "pt": "Falcon"
+  },
+  {
+   "i": 277,
+   "n": 1038,
+   "som": "",
+   "en": "Nightclub",
+   "pt": "Casa Noturna"
+  },
+  {
+   "i": 278,
+   "n": 1039,
+   "som": "",
+   "en": "Merchant",
+   "pt": "Merchant"
+  },
+  {
+   "i": 279,
+   "n": 1040,
+   "som": "",
+   "en": "Hightower",
+   "pt": "Hightower"
+  },
+  {
+   "i": 280,
+   "n": 1041,
+   "som": "",
+   "en": "Greene",
+   "pt": "Greene"
+  },
+  {
+   "i": 281,
+   "n": 1042,
+   "som": "",
+   "en": "Caravan",
+   "pt": "Caravan"
+  },
+  {
+   "i": 282,
+   "n": 1043,
+   "som": "",
+   "en": "Romara",
+   "pt": "Romara"
+  },
+  {
+   "i": 283,
+   "n": 1044,
+   "som": "",
+   "en": "Traders",
+   "pt": "Traders"
+  },
+  {
+   "i": 284,
+   "n": 1045,
+   "som": "",
+   "en": "Tower",
+   "pt": "Torre"
+  },
+  {
+   "i": 285,
+   "n": 1046,
+   "som": "",
+   "en": "Caravans",
+   "pt": "Caravanas"
+  },
+  {
+   "i": 286,
+   "n": 1047,
+   "som": "",
+   "en": "Darkwater",
+   "pt": "Darkwater"
+  },
+  {
+   "i": 287,
+   "n": 1048,
+   "som": "",
+   "en": "Steel",
+   "pt": "Aço"
+  },
+  {
+   "i": 288,
+   "n": 1049,
+   "som": "",
+   "en": "Angels",
+   "pt": "Angels"
+  },
+  {
+   "i": 289,
+   "n": 1050,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 290,
+   "n": 1051,
+   "som": "",
+   "en": "Zimmerman",
+   "pt": "Zimmerman"
+  },
+  {
+   "i": 291,
+   "n": 1052,
+   "som": "",
+   "en": "Weapons",
+   "pt": "Armas"
+  },
+  {
+   "i": 292,
+   "n": 1053,
+   "som": "",
+   "en": "Store",
+   "pt": "Loja"
+  },
+  {
+   "i": 293,
+   "n": 1054,
+   "som": "",
+   "en": "guns",
+   "pt": "armas"
+  },
+  {
+   "i": 294,
+   "n": 1055,
+   "som": "",
+   "en": "Bobs",
+   "pt": "Bobs"
+  },
+  {
+   "i": 295,
+   "n": 1056,
+   "som": "",
+   "en": "Iguana",
+   "pt": "Iguana"
+  },
+  {
+   "i": 296,
+   "n": 1057,
+   "som": "",
+   "en": "Apocalypse",
+   "pt": "Apocalipse"
+  },
+  {
+   "i": 297,
+   "n": 1058,
+   "som": "",
+   "en": "Death",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 298,
+   "n": 1059,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 299,
+   "n": 1060,
+   "som": "",
+   "en": "Hot",
+   "pt": "Hot"
+  },
+  {
+   "i": 300,
+   "n": 1061,
+   "som": "",
+   "en": "Oldtown",
+   "pt": "Oldtown"
+  },
+  {
+   "i": 301,
+   "n": 1062,
+   "som": "",
+   "en": "Old",
+   "pt": "Old"
+  },
+  {
+   "i": 302,
+   "n": 1063,
+   "som": "",
+   "en": "Maxson",
+   "pt": "Maxson"
+  },
+  {
+   "i": 303,
+   "n": 1064,
+   "som": "",
+   "en": "All",
+   "pt": "All"
+  },
+  {
+   "i": 304,
+   "n": 1065,
+   "som": "",
+   "en": "Junk",
+   "pt": "Junk"
+  },
+  {
+   "i": 305,
+   "n": 1100,
+   "som": "BUTCH73",
+   "en": "He's the owner of the Maltese Falcon over on the west side.\r\n I'd stay clear of him; he's not honest, like me.",
+   "pt": "Ele é o dono do Maltese Falcon, no lado oeste. Eu ficaria longe dele; ele não é honesto, que nem eu."
+  },
+  {
+   "i": 306,
+   "n": 1101,
+   "som": "BUTCH74",
+   "en": "Uh, no. Uh no, we don't talk about that.",
+   "pt": "Hã, não. Hã, não, a gente não fala disso."
+  },
+  {
+   "i": 307,
+   "n": 1102,
+   "som": "BUTCH75",
+   "en": "The Maltese Falcon is a nightclub on the west side.\r\n Hope sings there. What a doll.",
+   "pt": "O Maltese Falcon é uma casa noturna no lado oeste. A Hope canta lá. Que boneca."
+  },
+  {
+   "i": 308,
+   "n": 1103,
+   "som": "BUTCH76",
+   "en": "What a pain they are. We think their hideout's in Old Town,\r\n but we can't prove it.",
+   "pt": "Que praga eles são. A gente acha que o esconderijo deles fica em Old Town, mas não dá pra provar."
+  },
+  {
+   "i": 309,
+   "n": 1104,
+   "som": "BUTCH77",
+   "en": "Oh, he's the sheriff. But if you see a crime, report to me.\r\n Justin doesn't rule the roost around here.",
+   "pt": "Ah, ele é o xerife. Mas se você vir um crime, avise a mim. O Justin não manda por aqui."
+  },
+  {
+   "i": 310,
+   "n": 1105,
+   "som": "BUTCH78",
+   "en": "Old Harold? What do you want with that old mutant?\r\n He's in Old Town. Just ask there.",
+   "pt": "O velho Harold? O que você quer com aquele velho mutante? Ele está em Old Town. Pergunte por lá."
+  },
+  {
+   "i": 311,
+   "n": 1106,
+   "som": "BUTCH79",
+   "en": "Those bastards. Daren Hightower thinks he owns the damn Hub,\r\n just because of the Water Tower.",
+   "pt": "Aqueles desgraçados. O Daren Hightower acha que é dono do Hub inteiro, só por causa da Torre d'Água."
+  },
+  {
+   "i": 312,
+   "n": 1107,
+   "som": "BUTCH80",
+   "en": "He heads the Water Merchants. Nasty, greedy bastard is what he is.",
+   "pt": "Ele comanda os Water Merchants. Um desgraçado nojento e ganancioso, isso sim."
+  },
+  {
+   "i": 313,
+   "n": 1108,
+   "som": "BUTCH81",
+   "en": "You can find them over on the northwest edge of Downtown.\r\n They controlled the hospital before the Children moved in.\r\n Talk about trading the strange for the weird.",
+   "pt": "Você os encontra no extremo noroeste de Downtown. Eles controlavam o hospital antes da Prole chegar. Trocar o estranho pelo esquisito, como se diz."
+  },
+  {
+   "i": 314,
+   "n": 1109,
+   "som": "BUTCH82",
+   "en": "He's the boss of the Crimson Caravan. If you ask me he's nuts.",
+   "pt": "Ele é o chefe da Crimson Caravan. Se quer saber, é maluco."
+  },
+  {
+   "i": 315,
+   "n": 1110,
+   "som": "BUTCH83",
+   "en": "Don't you know where your own feet are?",
+   "pt": "Você não sabe nem onde estão os seus próprios pés?"
+  },
+  {
+   "i": 316,
+   "n": 1111,
+   "som": "BUTCH84",
+   "en": "That's me. You blind or something?",
+   "pt": "Sou eu. Tem algum problema de vista?"
+  },
+  {
+   "i": 317,
+   "n": 1112,
+   "som": "BUTCH85",
+   "en": "Uh, Beth's the manager of the Weapon Store.\r\n She hears lots of rumors, if you're into that kind of stuff.",
+   "pt": "Hã, a Beth é a gerente da Loja de Armas. Ela ouve um monte de boatos, se você gosta dessas coisas."
+  },
+  {
+   "i": 318,
+   "n": 1113,
+   "som": "BUTCH86",
+   "en": "Rutger's my assistant.",
+   "pt": "O Rutger é o meu assistente."
+  },
+  {
+   "i": 319,
+   "n": 1114,
+   "som": "BUTCH87",
+   "en": "It's south of the Merchant Market. The only source of water\r\n here and for a lot of the surrounding area. The Water Merchants own the damn thing.",
+   "pt": "Fica ao sul do Merchant Market. A única fonte de água daqui e de boa parte da região em volta. Os Water Merchants são donos dessa porcaria."
+  },
+  {
+   "i": 320,
+   "n": 1115,
+   "som": "BUTCH88",
+   "en": "Three of my caravans have disappeared in the past month.\r\n At first I thought it was either the Water Merchants or the Crimson Caravan,\r\n but they've had disappearances too.",
+   "pt": "Três das minhas caravanas desapareceram no último mês. No começo achei que fossem os Water Merchants ou a Crimson Caravan, mas eles também tiveram desaparecimentos."
+  },
+  {
+   "i": 321,
+   "n": 1116,
+   "som": "BUTCH89",
+   "en": "It's where everybody trades. Smack dab middle of town.",
+   "pt": "É onde todo mundo negocia. Bem no meio da cidade."
+  },
+  {
+   "i": 322,
+   "n": 1117,
+   "som": "BUTCH90",
+   "en": "Uh, no I-I don't . . . Go talk to Beth, she knows more about\r\n that crap.",
+   "pt": "Hã, não, eu n-não... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "i": 323,
+   "n": 1118,
+   "som": "BUTCH91",
+   "en": "The Glow is a radioactive pit way, way down south.\r\n Too much radiation for anyone to live there.",
+   "pt": "O Glow é um buraco radioativo bem, bem ao sul. Radiação demais pra alguém viver lá."
+  },
+  {
+   "i": 324,
+   "n": 1119,
+   "som": "BUTCH92",
+   "en": "Old Town's over on the east side. The skags hang out there.",
+   "pt": "Old Town fica no lado leste. Os skags ficam por lá."
+  },
+  {
+   "i": 325,
+   "n": 1120,
+   "som": "butch93",
+   "en": "It's over on the west side.",
+   "pt": "Fica no lado oeste."
+  },
+  {
+   "i": 326,
+   "n": 1121,
+   "som": "BUTCH94",
+   "en": "Junktown? Yeah, I've been up north to that place a few times.\r\n Got some great booze.",
+   "pt": "Junktown? É, já fui lá no norte algumas vezes. Tem uma bebida ótima."
+  },
+  {
+   "i": 327,
+   "n": 1122,
+   "som": "BUTCH96",
+   "en": "He's the mayor of Junktown, that's all I know.",
+   "pt": "Ele é o prefeito de Junktown, é só isso que eu sei."
+  },
+  {
+   "i": 328,
+   "n": 1123,
+   "som": "BUTCH98",
+   "en": "Oh, they're a bunch of gun freaks up to the northwest. Really weird.  They do make a damn fine weapon, though.",
+   "pt": "Ah, é um bando de loucos por armas lá no noroeste. Bem esquisitos. Mas fazem uma arma muito boa, isso fazem."
+  },
+  {
+   "i": 329,
+   "n": 1124,
+   "som": "BUTCH99",
+   "en": "He leads the Brotherhood. It's about all I know.",
+   "pt": "Ele lidera a Irmandade. É quase tudo o que eu sei."
+  },
+  {
+   "i": 330,
+   "n": 1125,
+   "som": "butch100",
+   "en": "Well, it's a big ruined city to the south. The Children,\r\n the Followers and Adytum are there, along with all the gangs and stuff.",
+   "pt": "Bom, é uma cidade grande em ruínas ao sul. A Prole, os Seguidores e Adytum estão lá, junto com todas as gangues e tal."
+  },
+  {
+   "i": 331,
+   "n": 1126,
+   "som": "butch102",
+   "en": "Well, it's the place where everyone goes to trade in the Boneyard.\r\n It's the only place civilized enough to do it.",
+   "pt": "Bom, é o lugar onde todo mundo vai negociar no Boneyard. É o único lugar civilizado o bastante pra isso."
+  },
+  {
+   "i": 332,
+   "n": 1127,
+   "som": "butch103",
+   "en": "Last I heard, he's the mayor of Adytum.",
+   "pt": "Pelo que ouvi, ele é o prefeito de Adytum."
+  },
+  {
+   "i": 333,
+   "n": 1128,
+   "som": "butch104",
+   "en": "Well, they run a big, ol' hospital on the southwest side\r\n of Downtown. Bunch of religious nuts, if you ask me.",
+   "pt": "Bom, eles tocam um hospital enorme e velho no sudoeste de Downtown. Um bando de fanáticos religiosos, se quer saber."
+  },
+  {
+   "i": 334,
+   "n": 1129,
+   "som": "butch105",
+   "en": "He heads up the Children of the Cathedral down in the Boneyard.",
+   "pt": "Ele comanda a Prole da Catedral lá no Boneyard."
+  },
+  {
+   "i": 335,
+   "n": 1130,
+   "som": "buth105a",
+   "en": "Jain's the High Priestess of the Children of the Cathedral and\r\n sets up the hospital here in the Hub.",
+   "pt": "A Jain é a Suma Sacerdotisa da Prole da Catedral e montou o hospital aqui no Hub."
+  },
+  {
+   "i": 336,
+   "n": 1131,
+   "som": "butch106",
+   "en": "I uh . . . heard stories, that's all. No truth to them.",
+   "pt": "Eu uh... ouvi histórias, só isso. Não têm nada de verdade."
+  },
+  {
+   "i": 337,
+   "n": 1132,
+   "som": "butch107",
+   "en": "Best prices on the best guns in town. Everyone says so,\r\n it's not just that I own it! Just trot out this door and make a right.\r\n You can't miss it.",
+   "pt": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "i": 338,
+   "n": 1133,
+   "som": "butch108",
+   "en": "Now there's some good eating. Bob's has got the best charred\r\n iguana this side of the desert.",
+   "pt": "Aí sim é boa comida. O Bob's tem a melhor iguana grelhada deste lado do deserto."
+  },
+  {
+   "i": 339,
+   "n": 1134,
+   "som": "butch109",
+   "en": "Well, you . . . uh . . . you don't want to go there.\r\n The prices are really high and the quality's bad.",
+   "pt": "Bom, você... uh... você não quer ir lá. Os preços são altíssimos e a qualidade é ruim."
+  },
+  {
+   "i": 340,
+   "n": 1135,
+   "som": "butch110",
+   "en": "What do you want with them wackos? Jeez, all that peace\r\n preaching and tree hugging. Makes me sick.",
+   "pt": "O que você quer com esses malucos? Nossa, toda essa pregação de paz e abraço em árvore. Me dá enjoo."
+  },
+  {
+   "i": 341,
+   "n": 1136,
+   "som": "BUTCH84",
+   "en": "That's me. You blind or something?",
+   "pt": "Sou eu. Tem algum problema de vista?"
+  },
+  {
+   "i": 342,
+   "n": 1137,
+   "som": "BUTCH75",
+   "en": "The Maltese Falcon is a nightclub on the west side.\r\n Hope sings there. What a doll.",
+   "pt": "O Maltese Falcon é uma casa noturna no lado oeste. A Hope canta lá. Que boneca."
+  },
+  {
+   "i": 343,
+   "n": 1138,
+   "som": "BUTCH75",
+   "en": "The Maltese Falcon is a nightclub on the west side.\r\n Hope sings there. What a doll.",
+   "pt": "O Maltese Falcon é uma casa noturna no lado oeste. A Hope canta lá. Que boneca."
+  },
+  {
+   "i": 344,
+   "n": 1139,
+   "som": "BUTCH79",
+   "en": "Those bastards. Daren Hightower thinks he owns the damn Hub,\r\n just because of the Water Tower.",
+   "pt": "Aqueles desgraçados. O Daren Hightower acha que é dono do Hub inteiro, só por causa da Torre d'Água."
+  },
+  {
+   "i": 345,
+   "n": 1140,
+   "som": "BUTCH80",
+   "en": "He heads the Water Merchants. Nasty, greedy bastard is what he is.",
+   "pt": "Ele comanda os Water Merchants. Um desgraçado nojento e ganancioso, isso sim."
+  },
+  {
+   "i": 346,
+   "n": 1141,
+   "som": "BUTCH77",
+   "en": "Oh, he's the sheriff. But if you see a crime, report to me.\r\n Justin doesn't rule the roost around here.",
+   "pt": "Ah, ele é o xerife. Mas se você vir um crime, avise a mim. O Justin não manda por aqui."
+  },
+  {
+   "i": 347,
+   "n": 1142,
+   "som": "BUTCH81",
+   "en": "You can find them over on the northwest edge of Downtown.\r\n They controlled the hospital before the Children moved in.\r\n Talk about trading the strange for the weird.",
+   "pt": "Você os encontra no extremo noroeste de Downtown. Eles controlavam o hospital antes da Prole chegar. Trocar o estranho pelo esquisito, como se diz."
+  },
+  {
+   "i": 348,
+   "n": 1143,
+   "som": "BUTCH82",
+   "en": "He's the boss of the Crimson Caravan. If you ask me he's nuts.",
+   "pt": "Ele é o chefe da Crimson Caravan. Se quer saber, é maluco."
+  },
+  {
+   "i": 349,
+   "n": 1144,
+   "som": "BUTCH83",
+   "en": "Don't you know where your own feet are?",
+   "pt": "Você não sabe nem onde estão os seus próprios pés?"
+  },
+  {
+   "i": 350,
+   "n": 1145,
+   "som": "BUTCH87",
+   "en": "It's south of the Merchant Market. The only source of water\r\n here and for a lot of the surrounding area. The Water Merchants own the damn thing.",
+   "pt": "Fica ao sul do Merchant Market. A única fonte de água daqui e de boa parte da região em volta. Os Water Merchants são donos dessa porcaria."
+  },
+  {
+   "i": 351,
+   "n": 1146,
+   "som": "BUTCH88",
+   "en": "Three of my caravans have disappeared in the past month.\r\n At first I thought it was either the Water Merchants or the Crimson Caravan,\r\n but they've had disappearances too.",
+   "pt": "Três das minhas caravanas desapareceram no último mês. No começo achei que fossem os Water Merchants ou a Crimson Caravan, mas eles também tiveram desaparecimentos."
+  },
+  {
+   "i": 352,
+   "n": 1147,
+   "som": "BUTCH96",
+   "en": "He's the mayor of Junktown, that's all I know.",
+   "pt": "Ele é o prefeito de Junktown, é só isso que eu sei."
+  },
+  {
+   "i": 353,
+   "n": 1148,
+   "som": "BUTCH98",
+   "en": "Oh, they're a bunch of gun freaks up to the northwest. Really weird.  They do make a damn fine weapon, though.",
+   "pt": "Ah, é um bando de loucos por armas lá no noroeste. Bem esquisitos. Mas fazem uma arma muito boa, isso fazem."
+  },
+  {
+   "i": 354,
+   "n": 1149,
+   "som": "butch100",
+   "en": "Well, it's a big ruined city to the south. The Children,\r\n the Followers and Adytum are there, along with all the gangs and stuff.",
+   "pt": "Bom, é uma cidade grande em ruínas ao sul. A Prole, os Seguidores e Adytum estão lá, junto com todas as gangues e tal."
+  },
+  {
+   "i": 355,
+   "n": 1150,
+   "som": "butch100",
+   "en": "Well, it's a big ruined city to the south. The Children,\r\n the Followers and Adytum are there, along with all the gangs and stuff.",
+   "pt": "Bom, é uma cidade grande em ruínas ao sul. A Prole, os Seguidores e Adytum estão lá, junto com todas as gangues e tal."
+  },
+  {
+   "i": 356,
+   "n": 1151,
+   "som": "butch103",
+   "en": "Last I heard, he's the mayor of Adytum.",
+   "pt": "Pelo que ouvi, ele é o prefeito de Adytum."
+  },
+  {
+   "i": 357,
+   "n": 1152,
+   "som": "butch107",
+   "en": "Best prices on the best guns in town. Everyone says so,\r\n it's not just that I own it! Just trot out this door and make a right.\r\n You can't miss it.",
+   "pt": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "i": 358,
+   "n": 1153,
+   "som": "butch107",
+   "en": "Best prices on the best guns in town. Everyone says so,\r\n it's not just that I own it! Just trot out this door and make a right.\r\n You can't miss it.",
+   "pt": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "i": 359,
+   "n": 1154,
+   "som": "butch107",
+   "en": "Best prices on the best guns in town. Everyone says so,\r\n it's not just that I own it! Just trot out this door and make a right.\r\n You can't miss it.",
+   "pt": "Os melhores preços nas melhores armas da cidade. Todo mundo diz, não é só porque eu sou o dono! É só sair por essa porta e virar à direita. Não tem como errar."
+  },
+  {
+   "i": 360,
+   "n": 1155,
+   "som": "butch108",
+   "en": "Now there's some good eating. Bob's has got the best charred\r\n iguana this side of the desert.",
+   "pt": "Aí sim é boa comida. O Bob's tem a melhor iguana grelhada deste lado do deserto."
+  },
+  {
+   "i": 361,
+   "n": 1156,
+   "som": "butch108",
+   "en": "Now there's some good eating. Bob's has got the best charred\r\n iguana this side of the desert.",
+   "pt": "Aí sim é boa comida. O Bob's tem a melhor iguana grelhada deste lado do deserto."
+  },
+  {
+   "i": 362,
+   "n": 1157,
+   "som": "butch110",
+   "en": "What do you want with them wackos? Jeez, all that peace\r\n preaching and tree hugging. Makes me sick.",
+   "pt": "O que você quer com esses malucos? Nossa, toda essa pregação de paz e abraço em árvore. Me dá enjoo."
+  },
+  {
+   "i": 363,
+   "n": 1158,
+   "som": "BUTCH90",
+   "en": "Uh, no I-I don't . . . Go talk to Beth, she knows more about\r\n that crap.",
+   "pt": "Hã, não, eu n-não... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "i": 364,
+   "n": 1159,
+   "som": "BUTCH90",
+   "en": "Uh, no I-I don't . . . Go talk to Beth, she knows more about\r\n that crap.",
+   "pt": "Hã, não, eu n-não... Fale com a Beth, ela sabe mais dessa porcaria."
+  },
+  {
+   "i": 365,
+   "n": 1160,
+   "som": "BUTCH91",
+   "en": "The Glow is a radioactive pit way, way down south.\r\n Too much radiation for anyone to live there.",
+   "pt": "O Glow é um buraco radioativo bem, bem ao sul. Radiação demais pra alguém viver lá."
+  },
+  {
+   "i": 366,
+   "n": 1161,
+   "som": "BUTCH92",
+   "en": "Old Town's over on the east side. The skags hang out there.",
+   "pt": "Old Town fica no lado leste. Os skags ficam por lá."
+  },
+  {
+   "i": 367,
+   "n": 1162,
+   "som": "BUTCH92",
+   "en": "Old Town's over on the east side. The skags hang out there.",
+   "pt": "Old Town fica no lado leste. Os skags ficam por lá."
+  },
+  {
+   "i": 368,
+   "n": 1163,
+   "som": "BUTCH99",
+   "en": "He leads the Brotherhood. It's about all I know.",
+   "pt": "Ele lidera a Irmandade. É quase tudo o que eu sei."
+  },
+  {
+   "i": 369,
+   "n": 1164,
+   "som": "butch109",
+   "en": "Well, you . . . uh . . . you don't want to go there.\r\n The prices are really high and the quality's bad.",
+   "pt": "Bom, você... uh... você não quer ir lá. Os preços são altíssimos e a qualidade é ruim."
+  },
+  {
+   "i": 370,
+   "n": 1165,
+   "som": "BUTCH94",
+   "en": "Junktown? Yeah, I've been up north to that place a few times.\r\n Got some great booze.",
+   "pt": "Junktown? É, já fui lá no norte algumas vezes. Tem uma bebida ótima."
+  }
+ ]
+}

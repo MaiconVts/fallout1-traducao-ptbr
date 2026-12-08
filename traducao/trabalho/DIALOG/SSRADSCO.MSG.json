@@ -1,0 +1,12 @@
+{
+ "arquivo": "DIALOG/SSRADSCO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You gain 500 experience points for stopping the Radscorpions.",
+   "pt": "Você ganha 500 pontos de experiência por deter os Escorpiões Radioativos."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{100}{}{Você vê um mexicano de aparência suspeita, com cabelo engomado.}
+{101}{}{Você vê Hernandez, o jogador malandro.}
+{102}{}{Oye, muchacho, permita que eu me apresente. Eu sou Hernandez, um homem de mucho gusto! Parece que você chegou há pouco por aqui. Por favor, permita que eu seja o seu informante do cassino.}
+{103}{}{Pode me falar do cassino?}
+{104}{}{Não, valeu.}
+{105}{}{Bloo?}
+{106}{}{Mas é claro! Este fino estabelecimento é dirigido pelo famoso Gizmo. Um verdadeiro visionário e um homem muito rico.}
+{107}{}{Valeu.}
+{108}{}{Você diz que Gizmo é um visionário. Qual é a visão dele?}
+{109}{}{Como são as chances nos jogos daqui?}
+{110}{}{Meu amigo, odeio incomodar, mas talvez você possa me ajudar. Desenvolvi um sistema infalível, porque descobri como Gizmo comanda as mesas, mas não tenho as Tampas para jogar.}
+{111}{}{ [Você tem a impressão de que ele está tentando aplicar um golpe em você.]}
+{112}{}{Talvez você possa me ceder algumas Tampas? Garanto o sucesso.}
+{113}{}{Claro, parece bom.}
+{114}{}{Não, valeu.}
+{115}{}{Acho que você está mentindo. Está tentando me enganar.}
+{116}{}{Sinto muito, mi amigo. Ei, deixa eu te mostrar um joguinho legal...}
+{117}{}{Muito obrigado, mi amigo! Em poucos dias poderei pagar a você, com juros. Meu sistema é lento, entende, exige muita paciência, mas com certeza vai render grandes lucros!}
+{118}{}{Muito bem, mas garanto o sucesso! Se quer participar das riquezas que estão esperando, volte logo, ou arranjarei outro sócio!}
+{119}{}{Meu amigo, vejo que você também tem muito bom gosto. Talvez um simples jogo de dados?}
+{120}{}{Beleza!}
+{121}{}{Não, valeu, prefiro tentar outra coisa.}
+{122}{}{Gizmo sonhava em montar um lugar onde as pessoas pudessem se encontrar e se divertir. Teve a ambição de realizar isso. O resultado é o cassino que você vê aqui.}
+{123}{}{Ele dá às pessoas uma chance de esquecer as preocupações do mundo destruído lá fora. E ainda traz dinheiro para Junktown!}
+{124}{}{Parece uma boa ideia.}
+{125}{}{A vida já é difícil o bastante. Não confio nos motivos de quem incentiva as pessoas a perderem dinheiro.}
+{126}{}{Você obviamente não compartilha da genialidade de Gizmo. Este lugar é uma pausa na dureza do dia a dia.}
+{127}{}{Bem, Gizmo comanda uma casa muito boa, embora os jogos sejam, como dizer, bastante favoráveis à casa. Não que os carteadores dele trapaceiem. Mas, a menos que você tenha um sistema, como eu, precisará ser muito esperto.}
+{128}{}{Valeu.}
+{129}{}{}
+{130}{}{Como vai o seu sistema?}
+{131}{}{Nada, valeu.}
+{132}{}{Meu sistema está se desenvolvendo devagar. Tenho despesas de moradia e coisas assim, sabe, mas está funcionando!}
+{133}{}{Que ótimo!}
+{134}{}{Acho que você é um mentiroso e um trapaceiro. Cadê o meu dinheiro?}
+{135}{}{Então acha que me descobriu, é? Pois não vai conseguir nada de mim!}
+
+#
+# TRANSLATION NOTE: The following two lines are identical in English, but they
+# differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{136}{}{Buenos dias, mi amigo! O que posso fazer por você hoje?}
+{137}{}{Buenos dias, mi amigo! O que posso fazer por você hoje?}

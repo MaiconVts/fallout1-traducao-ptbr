@@ -1,0 +1,19 @@
+{
+ "arquivo": "DIALOG/COOKSHEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "The shelf contains bottles of various items.",
+   "pt": "A prateleira contém garrafas de itens variados."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The cooks are extremely watchful of their store of food\r\n and prevent you from taking anything.",
+   "pt": "Os cozinheiros vigiam de perto o seu estoque de comida e não deixam você pegar nada."
+  }
+ ]
+}

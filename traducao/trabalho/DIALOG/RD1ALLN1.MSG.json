@@ -1,0 +1,229 @@
+{
+ "arquivo": "DIALOG/RD1ALLN1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mitch, the manager of the All-In-One Store.",
+   "pt": "Você vê Mitch, o gerente da All-N-One Store."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Looking for something?",
+   "pt": "Procurando alguma coisa?"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What're you looking for today?",
+   "pt": "O que está procurando hoje?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I've got it all, what's it you need?",
+   "pt": "Tenho de tudo, o que você precisa?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Need supplies?",
+   "pt": "Precisa de suprimentos?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Looking to buy?",
+   "pt": "Quer comprar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What'll it be?",
+   "pt": "O que vai ser?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Got anything good to trade?",
+   "pt": "Tem algo bom para negociar?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What ya got?",
+   "pt": "O que você tem?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Make me an offer.",
+   "pt": "Faça uma oferta."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'll cut you a deal.",
+   "pt": "Eu faço um preço bom para você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Come again.",
+   "pt": "Volte sempre."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks, see you again soon.",
+   "pt": "Valeu, até a próxima."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Watch your purse.",
+   "pt": "Cuidado com a carteira."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "If you need anything, just let me know.",
+   "pt": "Se precisar de alguma coisa, é só falar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Watch your step.",
+   "pt": "Olhe por onde anda."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Find anything good, bring it back.",
+   "pt": "Se achar algo bom, traga de volta."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Don't be a stranger.",
+   "pt": "Apareça sempre."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I have all the good stuff.",
+   "pt": "Tenho todas as coisas boas."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Mitch runs this place not me.",
+   "pt": "Quem toca este lugar é o Mitch, não eu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm off to the Falcon when I'm off!",
+   "pt": "Assim que eu sair, vou direto para o Falcon!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Stay out of trouble.",
+   "pt": "Fique longe de encrenca."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Watch it.",
+   "pt": "Olhe lá."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You lookin' at me?",
+   "pt": "Está olhando para mim?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I better not catch you stealing.",
+   "pt": "É bom eu não pegar você roubando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Welcome to the All-In-One Store.",
+   "pt": "Boas-vindas à All-N-One Store."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Buy something already!",
+   "pt": "Compre alguma coisa logo!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You trying to cause trouble?",
+   "pt": "Está querendo causar problema?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "We're close.",
+   "pt": "Estamos fechados."
+  }
+ ]
+}

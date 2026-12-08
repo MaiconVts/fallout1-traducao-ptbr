@@ -1,0 +1,26 @@
+{100}{}{Você vê Abel.}
+{101}{}{Você vê um grande mutante.}
+{102}{}{Você não deveria estar aqui.}
+{103}{}{Hng.}
+{104}{}{Claro que não. Vim aqui para matar você!}
+{105}{}{Por que você diz isso?}
+{106}{}{Ah, é? E a sua mãe!}
+{107}{}{Pik!}
+{108}{}{Eu chutar sua bunda se você dizer isso de novo!}
+{109}{}{Pik! Pik!}
+{110}{}{Ah, agora você vai levar!}
+{111}{}{Você humano. Eu mutante. Mutante matar humano.}
+{112}{}{Como você pode fazer isso? E o campo de força?}
+{113}{}{Abel cuidar disso. Depois Abel chutar sua bunda!}
+{114}{}{Prole não permitida aqui. Este lugar de mutante. Vá embora.}
+{115}{}{Hng!}
+{116}{}{Preciso atravessar este campo de força. Por favor, desligue-o.}
+{117}{}{Não.}
+{118}{}{Você de novo. Abel chutar sua bunda!}
+
+# tell me about name
+{970}{}{Eu Abel.}
+
+# tell me about generic
+{980}{}{Hng.}
+{981}{}{Por que você diz isso?}

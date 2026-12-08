@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/SINK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sink.",
+   "pt": "Você vê uma pia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You wash your hands.",
+   "pt": "Você lava as mãos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You wash your ",
+   "pt": "Você lava o(a) "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ". It is a bit cleaner.",
+   "pt": ". Está um pouco mais limpo(a)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{100}{}{Você vê: Habitante do Refúgio.}
+{101}{}{Você vê: Habitante do Refúgio, aborrecido.}
+{102}{}{}
+{103}{}{}
+{104}{}{}
+{105}{}{Obrigado por nos salvar.}
+{106}{}{Eu estava meio inseguro se você conseguiria, mas agora confio em você.}
+{107}{}{Obrigado! Obrigado!}
+{108}{}{Você é um herói. O meu pequeno Bobby quer ser igualzinho a você quando crescer. Não sei se gosto disso.}
+{109}{}{Você é uma heroína. O meu pequeno Bobby quer ser igualzinho a você quando crescer. Não sei se gosto disso.}
+{110}{}{Você é um cara e tanto!}
+{111}{}{Você é uma moça e tanto!}
+{112}{}{Tem certeza de que precisa disso aqui dentro?}
+{113}{}{Isso é uma arma!}
+{114}{}{Você já usou isso contra alguém de verdade?}
+{115}{}{Por que você acha necessário carregar uma arma aqui dentro?}
+{116}{}{Olá! Como vai a busca?}
+{117}{}{Até que bem.}
+{118}{}{Não muito bem.}
+{119}{}{Ugh.}
+{120}{}{Bem, é bom ouvir isso. Continue o bom trabalho, eu acho.}
+{121}{}{Sem problema.}
+{122}{}{Sabíamos que não havia esperança. Acho que não vamos conseguir um chip novo a tempo. Acho que alguns de nós deveriam sair antes que seja tarde demais.}
+{123}{}{Não acho que seja uma boa ideia.}
+{124}{}{Hmm. Talvez seja o melhor.}
+{125}{}{Por favor, apresse-se.}
+{126}{}{Não se preocupe, eu vou achar o chip.}
+{127}{}{Talvez você devesse vir a uma das nossas reuniões. A Theresa tem boas ideias. Nos reunimos no quarto dela, no segundo nível, às cinco horas de cada tarde.}
+{128}{}{Vou pensar.}
+{129}{}{Não, valeu. Tenho trabalho a fazer.}
+{130}{}{É o que a Theresa pensa. Ela tem tudo planejado. Estamos pensando em deixar o Refúgio em breve.}
+{131}{}{Boa sorte.}
+{132}{}{Acho que você não deveria ir embora ainda.}
+{133}{}{Por que o Supervisor escolheu você? É óbvio que você não acharia nem os próprios cadarços, quanto mais um chip de água novo. Enfim.}
+{134}{}{Urgh.}
+{135}{}{Você não tem um trabalho a fazer? Corra e ache o chip!}
+{136}{}{Não me diga o que fazer, seu perdedor!}
+{137}{}{Tudo bem! Tem gente que...}
+{138}{}{Gdorf!}
+{139}{}{Você selou o destino de todos neste Refúgio, e isso é traição. Espero que esteja feliz com isso.}
+
+{1000}{}{Supervisor}
+{1001}{}{Refúgio13}
+{1002}{}{Refúgio-13}
+{1003}{}{Refúgio}
+{1100}{}{O Supervisor só quer manter todo mundo aqui dentro sob o seu controle. Precisamos sair pelo mundo por conta própria.}
+{1101}{}{O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar.}
+{1102}{}{O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar.}
+{1103}{}{O Refúgio foi o nosso lar, mas não vai durar muito mais. É hora de construir um novo lar.}

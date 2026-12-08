@@ -1,0 +1,89 @@
+{
+ "arquivo": "DIALOG/LOOKOUT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Ghoul Lookout.",
+   "pt": "Você vê um Vigia Necrótico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "I can't talk now. I'm watching out for danger.",
+   "pt": "Não posso falar agora. Estou vigiando contra perigos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "A human spy!",
+   "pt": "Um espião humano!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What are you doing down here?",
+   "pt": "O que você está fazendo aqui embaixo?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hmm, not much. What are you doing?",
+   "pt": "Hmm, nada demais. E você, o que está fazendo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm looking around.",
+   "pt": "Estou dando uma olhada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Huh.",
+   "pt": "Hum."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Why, nothing. I live here.",
+   "pt": "Ora, nada. Eu moro aqui."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You won't find anything here. Go away.",
+   "pt": "Você não vai achar nada aqui. Vá embora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Pronto]"
+  },
+  {
+   "i": 10,
+   "n": 200,
+   "som": "",
+   "en": "We wont be able to survive without water.",
+   "pt": "Não vamos conseguir sobreviver sem água."
+  },
+  {
+   "i": 11,
+   "n": 201,
+   "som": "",
+   "en": "Please talk to our Leader before you leave.",
+   "pt": "Por favor, fale com o nosso Líder antes de ir embora."
+  }
+ ]
+}

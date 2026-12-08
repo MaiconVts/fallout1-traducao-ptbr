@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/AVERY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard for the Friendly Lending Company.",
+   "pt": "Você vê um guarda da Friendly Lending Company."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "What the Hell! Get him!",
+   "pt": "Mas que inferno! Peguem ele!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What the Hell! Get her!",
+   "pt": "Mas que inferno! Peguem ela!"
+  }
+ ]
+}

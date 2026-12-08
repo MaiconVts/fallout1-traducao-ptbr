@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/GUNCACHE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This locker is locked.",
+   "pt": "Este armário está trancado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You unlock the locker.",
+   "pt": "Você destranca o armário."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You pick the lock on the locker.",
+   "pt": "Você arromba a fechadura do armário."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to pick the lock on the locker.",
+   "pt": "Você não consegue arrombar a fechadura do armário."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You break your lockpicks while trying to unlock the door.",
+   "pt": "Você quebra as suas gazuas ao tentar abrir a porta."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This lock seems too complicated for you.",
+   "pt": "Esta fechadura parece complicada demais para você."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/GENGLOW1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing ghoul.",
+   "pt": "Você vê um Necrótico Brilhante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Arrrr!",
+   "pt": "Arrrr!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Mmmm!",
+   "pt": "Mmmm!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Uck!",
+   "pt": "Argh!"
+  }
+ ]
+}

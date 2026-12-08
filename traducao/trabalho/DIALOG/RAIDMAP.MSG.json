@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/RAIDMAP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " experience points for freeing Tandi.",
+   "pt": " pontos de experiência por libertar Tandi."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": " experience points for befriending the Khans.",
+   "pt": " pontos de experiência por fazer amizade com os Khans."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": " experience points for the rescue of a slave.",
+   "pt": " pontos de experiência pelo resgate de um escravo."
+  }
+ ]
+}

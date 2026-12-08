@@ -1,0 +1,411 @@
+{
+ "arquivo": "DIALOG/JTBOB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the haggard shape of Bob.",
+   "pt": "Você vê a figura abatida do Bob."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Please don't kill me! I swear I'll get you your money.!",
+   "pt": "Por favor, não me mate! Juro que consigo o seu dinheiro!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Duh-huh.",
+   "pt": "Duh-huh."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yeah, you'd better pay up.",
+   "pt": "É, é bom pagar logo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I think I have the wrong room.",
+   "pt": "Acho que errei de quarto."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ack! You must be Dumb Fred, Merciless Killer of the Dirt. Please\r\n don't kill me!",
+   "pt": "Ai! Você deve ser o Fred Burro, Matador Impiedoso da Terra. Por favor, não me mate!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Here. Here. Take this. It's all I have.",
+   "pt": "Tome. Tome isto. É tudo que eu tenho."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You mean you're not here to kill me?",
+   "pt": "Quer dizer que você não veio me matar?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nope. It's your lucky day.",
+   "pt": "Não. É o seu dia de sorte."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No. Who would be threatening you?",
+   "pt": "Não. Quem estaria ameaçando você?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Thanks. I just got a little nervous when you walked in here with a ",
+   "pt": "Valeu. Só fiquei um pouco nervoso quando você entrou aqui com isto na mão: "
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": " in your hand.",
+   "pt": "."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Thanks. I just got a little nervous when you walked in here with a ",
+   "pt": "Valeu. Só fiquei um pouco nervoso quando você entrou aqui com isto na mão: "
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": " in your hand.",
+   "pt": "."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Geez, I thought you were from the Casino. Sure as sand in the\r\n desert, I owe them a lot of money.",
+   "pt": "Nossa, achei que você fosse do Casino. Tão certo quanto areia no deserto, devo muito dinheiro a eles."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Why do you owe them so much money?",
+   "pt": "Por que você deve tanto dinheiro a eles?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Who at the casino do you owe this money to?",
+   "pt": "Para quem do cassino você deve esse dinheiro?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "How much money do you owe?",
+   "pt": "Quanto dinheiro você deve?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "They cheat. I played a little slots and some poker. But I'm a better\r\n player than that. I swear those machines are rigged. I lost a lot of money.",
+   "pt": "Eles trapaceiam. Joguei um pouco de caça-níquel e um pouco de pôquer. Mas sou melhor jogador do que isso. Juro que aquelas máquinas são viciadas. Perdi muito dinheiro."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Who at the casino do you owe this money to?",
+   "pt": "Para quem do cassino você deve esse dinheiro?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How much money do you owe?",
+   "pt": "Quanto dinheiro você deve?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Some goons. They say they work for the Casino Boss, but I never\r\n saw him. One was called Izo, I think, and the other was some big Guido\r\n looking guy. Damn cheaters.",
+   "pt": "Uns capangas. Dizem que trabalham para o chefe do Casino, mas nunca vi ele. Um se chamava Izo, acho, e o outro era um grandalhão com cara de Guido. Malditos trapaceiros."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Why do you owe them so much money?",
+   "pt": "Por que você deve tanto dinheiro a eles?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "How much money do you owe?",
+   "pt": "Quanto dinheiro você deve?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Oh, not too much. A couple thousand. I only played for four or\r\n five hours. Well, maybe a little longer. They gave me some markers, and\r\n I don't have enough here to cover it. I gotta get back to the Hub and get\r\n some cash. I'm afraid they'll beat me up if I try to leave.",
+   "pt": "Ah, não muito. Uns dois mil. Joguei só quatro ou cinco horas. Bom, talvez um pouco mais. Eles me deram uns pagarés, e não tenho o suficiente aqui para cobrir. Preciso voltar ao Hub e pegar dinheiro. Tenho medo de que me espanquem se eu tentar sair."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Why do you owe them so much money?",
+   "pt": "Por que você deve tanto dinheiro a eles?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Who at the casino do you owe this money to?",
+   "pt": "Para quem do cassino você deve esse dinheiro?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Oh, it's you again. I hope you did better than me.",
+   "pt": "Ah, é você de novo. Espero que você tenha se saído melhor que eu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey, what are you doing in my room? Are you from the Casino?",
+   "pt": "Ei, o que você está fazendo no meu quarto? Você é do Casino?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Nhhh!",
+   "pt": "Nhhh!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Yeah, I'm from the Casino.",
+   "pt": "É, sou do Casino."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No, I'm just looking around.",
+   "pt": "Não, só estou dando uma olhada."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What's wrong with the Casino?",
+   "pt": "O que há de errado com o Casino?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Oh gosh. I thought you were from the Casino. You scared me.",
+   "pt": "Nossa. Achei que você fosse do Casino. Você me assustou."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Oh, Ok. Bye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Well, I got into some trouble there. I owe them a lot of money.",
+   "pt": "Bem, me meti em uma encrenca lá. Devo muito dinheiro a eles."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Why do you owe them so much money?",
+   "pt": "Por que você deve tanto dinheiro a eles?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Who at the casino do you owe this money to?",
+   "pt": "Para quem do cassino você deve esse dinheiro?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "How much money do you owe?",
+   "pt": "Quanto dinheiro você deve?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Oh, it's you again. You scared me for a moment. You haven't seen anyone\r\n from the Casino around here, have you?",
+   "pt": "Ah, é você de novo. Você me assustou por um momento. Não viu ninguém do Casino por aqui, viu?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Hnnn!",
+   "pt": "Hnnn!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yep, sure did.",
+   "pt": "Sim, vi mesmo."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hey, I got some questions for you.",
+   "pt": "Ei, tenho umas perguntas para você."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Good, good. I just need a couple more days, and I'll make their money\r\n back and much more. I'm a better gambler than they think.",
+   "pt": "Ótimo, ótimo. Só preciso de mais uns dois dias, e vou recuperar o dinheiro deles e muito mais. Sou melhor apostador do que eles pensam."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Ack! Ohmygawd! I'm in trouble! Bye.",
+   "pt": "Ai! Meudeus! Estou encrencado! Tchau."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Go ahead, shoot. Oh, bad choice of words, Bob. Bad choice of words.",
+   "pt": "Pode atirar. Ah, péssima escolha de palavras, Bob. Péssima escolha de palavras."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Why do you owe them so much money?",
+   "pt": "Por que você deve tanto dinheiro a eles?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Who at the casino do you owe this money to?",
+   "pt": "Para quem do cassino você deve esse dinheiro?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "How much money do you owe?",
+   "pt": "Quanto dinheiro você deve?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Hmmm. Thanks for the info.",
+   "pt": "Hmmm. Valeu pela informação."
+  }
+ ]
+}

@@ -1,0 +1,712 @@
+{
+ "arquivo": "DIALOG/NEIL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Neil, the head of the guard for the Followers.",
+   "pt": "Você vê Neil, o chefe da guarda dos Seguidores."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Neil, the head of the guard for the Followers.",
+   "pt": "Você vê Neil, o chefe da guarda dos Seguidores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "If you seek someone to talk to, talk to Peter. I'm\r\n trying to get some sleep.",
+   "pt": "Se procura alguém para conversar, fale com o Peter. Estou tentando dormir."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Why are you here?",
+   "pt": "Por que você está aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hrr. Arrooo?",
+   "pt": "Hrr. Arrooo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nuh nuh.",
+   "pt": "Nuh nuh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "KILL!!",
+   "pt": "MATAR!!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": ". I was sent to look for you.",
+   "pt": ". Mandaram-me procurar você."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": ". And you are dead.",
+   "pt": ". E você vai morrer."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What can you tell me about the Followers?",
+   "pt": "O que você pode me contar sobre os Seguidores?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I have come to offer my assistance.",
+   "pt": "Vim oferecer a minha ajuda."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I seek ways in which to instill peace upon this desolate wasteland.",
+   "pt": "Busco meios de implantar a paz nestes Ermos desolados."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I am sorry, but I can't understand you. Now, what are you doing here?",
+   "pt": "Sinto muito, mas não consigo entender você. Agora, o que está fazendo aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nuh nuh.",
+   "pt": "Nuh nuh."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Me Kill!!",
+   "pt": "Eu Matar!!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hep. Me hep.",
+   "pt": "Ajudar. Eu ajudar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "If you are doing nothing, then I suggest that you leave. Now!",
+   "pt": "Se não está fazendo nada, sugiro que vá embora. Agora!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You wish to help? Maybe I can use you.",
+   "pt": "Você deseja ajudar? Talvez eu possa usar você."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes. Me hep! Me hep!",
+   "pt": "Sim. Eu ajudar! Eu ajudar!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No. No hep!",
+   "pt": "Não. Não ajudar!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You are simple enough to find this person that others are\r\n too smart to find. There is a spy around here who is giving\r\n our secrets to the Children. Find the spy. Kill the spy. Go.",
+   "pt": "Você é simples o bastante para achar esta pessoa que outros são espertos demais para achar. Há um espião por aqui passando os nossos segredos para a Prole. Ache o espião. Mate o espião. Vá."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I thought as much. Be off with you.",
+   "pt": "Foi o que pensei. Fora daqui."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Figures that Jake doesn't think that I can get the job\r\n done right. He's the only one who could have sent you.\r\n Then you know about the spy.",
+   "pt": "Claro que o Jake acha que não consigo fazer o trabalho direito. Só ele poderia ter mandado você. Então você sabe do espião."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Jake didn't send me. One of your guards did.",
+   "pt": "O Jake não me mandou. Foi um dos seus guardas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I know some. Jake was very short with words.",
+   "pt": "Sei de algumas coisas. O Jake foi muito econômico com as palavras."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What is this about a spy? Maybe I can help.",
+   "pt": "Que história é essa de espião? Talvez eu possa ajudar."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "My guards are no fools. They sent you to the right person.\r\n There is a leak in here, and we need to find out where it is and seal it.",
+   "pt": "Meus guardas não são tolos. Mandaram você à pessoa certa. Há um vazamento aqui dentro, e precisamos descobrir onde fica e vedá-lo."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Have any leads?",
+   "pt": "Alguma pista?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I'm a fighter, not a plumber. If you have leaks, talk to someone else.",
+   "pt": "Sei lutar, não sei mexer em encanamento. Se você tem vazamentos, fale com outra pessoa."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I think you are the leak. Die!!",
+   "pt": "Acho que o vazamento é você. Morra!!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Forget it. I'm nobody's lackey.",
+   "pt": "Esqueça. Não vou servir de capacho para ninguém."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The only thing that we know so far is that the person has\r\n to have access to the Children's Cathedral. I think it may be one of our scouts.",
+   "pt": "A única coisa que sabemos até agora é que a pessoa precisa ter acesso à Catedral da Prole. Acho que pode ser um dos nossos batedores."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay. I will check it out right now.",
+   "pt": "Certo. Vou verificar agora mesmo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Are you sure it is not a guard?",
+   "pt": "Tem certeza de que não é um guarda?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Tough luck then. You'll never catch the person now.",
+   "pt": "Que azar, então. Agora você nunca vai pegar essa pessoa."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I am quite certain. They only have access to the halls\r\n of the Followers. They are not allowed outside.",
+   "pt": "Tenho certeza. Eles só têm acesso aos salões dos Seguidores. Não podem sair."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Then I don't know who it could be.",
+   "pt": "Então não sei quem pode ser."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I'll look into the scouts then.",
+   "pt": "Vou investigar os batedores, então."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I think there is a cover-up here. You die!",
+   "pt": "Acho que há um acobertamento aqui. Você morre!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "That is why I am asking you to look around and see\r\n if you can find someone. Will you help?",
+   "pt": "É por isso que estou pedindo que dê uma olhada por aí e veja se encontra alguém. Você ajuda?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you. This means a lot to us.",
+   "pt": "Obrigado. Isso significa muito para nós."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Then I must detain you from warning anyone.",
+   "pt": "Então preciso deter você para que não avise ninguém."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "How he ever became second in command is beyond me. Since he\r\n was so scarce in words, I will fill you in. We have a leak who\r\n is feeding the Children some of our movement patterns.",
+   "pt": "Como ele chegou a ser o segundo em comando está além da minha compreensão. Como ele foi tão econômico com as palavras, eu informo você. Temos um vazamento que está passando à Prole alguns dos nossos padrões de movimentação."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Have any leads?",
+   "pt": "Alguma pista?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I'm a fighter, not a plumber. If you have leaks, talk to someone else.",
+   "pt": "Sei lutar, não sei mexer em encanamento. Se você tem vazamentos, fale com outra pessoa."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I think you are the leak. Die!!",
+   "pt": "Acho que o vazamento é você. Morra!!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Forget it. I'm nobody's lackey.",
+   "pt": "Esqueça. Não vou servir de capacho para ninguém."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You don't even know? I guess you wouldn't; most people\r\n in here don't. Someone is sneaking information of our\r\n movements to the Children. We need that person gone.",
+   "pt": "Você nem sabe? Acho que não saberia; a maioria aqui dentro não sabe. Alguém está passando informações sobre os nossos movimentos à Prole. Precisamos dessa pessoa fora do caminho."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Have any leads?",
+   "pt": "Alguma pista?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I think you are the leak. Die!!",
+   "pt": "Acho que o vazamento é você. Morra!!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Forget it. I'm nobody's lackey.",
+   "pt": "Esqueça. Não vou servir de capacho para ninguém."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "How much are you willing to offer?",
+   "pt": "Quanto você oferece?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I don't have much money. How about 200 caps?",
+   "pt": "Não tenho muito dinheiro. Que tal 200 Tampas?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Sorry, I'm broke.",
+   "pt": "Desculpe, estou sem dinheiro."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Your life.",
+   "pt": "A sua vida."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Sounds fair to me.",
+   "pt": "Parece justo para mim."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Now I will end this leak in the Followers!",
+   "pt": "Agora vou acabar com esse vazamento nos Seguidores!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Tough luck then.",
+   "pt": "Que azar, então."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Who is the leader?",
+   "pt": "Quem é o líder?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Why are you attacking the Children?",
+   "pt": "Por que vocês estão atacando a Prole?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Where can I get some first aid?",
+   "pt": "Onde posso conseguir primeiros socorros?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Nothing. Just checking.",
+   "pt": "Nada. Só conferindo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Nothing. Thank you.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Our leader is Nicole. Really nice person, but a bit flighty.\r\n Anything else you want to know?",
+   "pt": "Nossa líder é a Nicole. Pessoa muito simpática, mas um pouco avoada. Mais alguma coisa que queira saber?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Why are you attacking the Children?",
+   "pt": "Por que vocês estão atacando a Prole?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Where can I get some healing?",
+   "pt": "Onde posso conseguir cura?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Nothing. Just checking. *smack*",
+   "pt": "Nada. Só conferindo. *tapa*"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Nothing. Thank you.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "The Children are not what they appear to be. They\r\n are hiding something. Something related to those Nightkin. Anything else?",
+   "pt": "A Prole não é o que parece. Eles estão escondendo algo. Algo relacionado àqueles Nightkin. Mais alguma coisa?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Who is the leader?",
+   "pt": "Quem é o líder?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Where can I get some healing?",
+   "pt": "Onde posso conseguir cura?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Nothing. Just checking. *smack*",
+   "pt": "Nada. Só conferindo. *tapa*"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Nothing. Thank you.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "There is the Children's healer, but I don't trust them. We\r\n also have a doctor or nurse on duty here at all times. Anything else?",
+   "pt": "Há o curandeiro da Prole, mas não confio neles. Também temos um médico ou enfermeiro de plantão aqui o tempo todo. Mais alguma coisa?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Who is the leader?",
+   "pt": "Quem é o líder?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Why are you attacking the Children?",
+   "pt": "Por que vocês estão atacando a Prole?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Nothing. Just checking. *smack*",
+   "pt": "Nada. Só conferindo. *tapa*"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Nothing. Thank you.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I am truly sorry to hear that. Pieces be with you!",
+   "pt": "Lamento muito saber disso. Que os pedaços estejam com você!"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Who sent you?",
+   "pt": "Quem mandou você?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Your guard sent me.",
+   "pt": "O seu guarda me mandou."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Jake sent me.",
+   "pt": "O Jake me mandou."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I sent me.",
+   "pt": "Eu mandei eu."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Never mind. Good bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "A bit sure of yourself. I have no need for you.\r\n Talk to Nicole if you wish to offer your services.  Good night.",
+   "pt": "Um pouco confiante demais. Não preciso de você. Fale com a Nicole se quiser oferecer os seus serviços. Boa noite."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Then you will want to search out Nicole. She can help\r\n you better with that. Good evening.",
+   "pt": "Então procure a Nicole. Ela pode ajudar melhor com isso. Boa noite."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Go find that spy. We need to keep our plans secret still longer.",
+   "pt": "Vá achar aquele espião. Precisamos manter os nossos planos em segredo por mais tempo."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Good job on finding and removing Heather. Her meddling\r\n nearly got everyone killed. I wish there was something more we could do.",
+   "pt": "Bom trabalho ao achar e remover a Heather. A interferência dela quase matou todos nós. Queria que houvesse algo mais que pudéssemos fazer."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Perhaps I can help you once more.",
+   "pt": "Talvez eu possa ajudar você mais uma vez."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Good luck to you.",
+   "pt": "Boa sorte."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "How so?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I can train the Followers in some skills for war. Maybe\r\n your chances will improve.",
+   "pt": "Posso treinar os Seguidores em algumas habilidades de guerra. Talvez as suas chances melhorem."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I can leave. Good bye.",
+   "pt": "Posso ir embora. Tchau."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "That would be wonderful. Thank you.",
+   "pt": "Isso seria maravilhoso. Valeu."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Now you are a bit more prepared. Good evening.",
+   "pt": "Agora você tem um pouco mais de preparo. Boa noite."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Thank you for your teachings. Now we have a chance to\r\n beat back those Children.",
+   "pt": "Obrigado pelos seus ensinamentos. Agora temos uma chance de repelir aqueles da Prole."
+  }
+ ]
+}
